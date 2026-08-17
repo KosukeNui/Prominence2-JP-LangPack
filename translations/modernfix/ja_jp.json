@@ -1,0 +1,750 @@
+{
+  "asynclocator.map.locating": {
+    "en": "Map (Locating...)",
+    "en_changed": false,
+    "ja": "マップ(ロケーティング)"
+  },
+  "asynclocator.map.none": {
+    "en": "Map (No nearby feature found)",
+    "en_changed": false,
+    "ja": "マップ (近くの機能が見つかりません)"
+  },
+  "key.modernfix": {
+    "en": "ModernFix",
+    "ja": "ModernFix"
+  },
+  "key.modernfix.config": {
+    "en": "Open config screen",
+    "en_changed": false,
+    "ja": "設定ファイルを開く"
+  },
+  "modernfix.config": {
+    "en": "ModernFix mixin config",
+    "en_changed": false,
+    "ja": "ModernFixによるmixinの設定"
+  },
+  "modernfix.config.done_restart": {
+    "en": "Done (restart required)",
+    "en_changed": false,
+    "ja": "完了 (再起動が必要)"
+  },
+  "modernfix.config.not_default": {
+    "en": " (modified)",
+    "en_changed": false,
+    "ja": " [変更済]"
+  },
+  "modernfix.config.wiki": {
+    "en": "Open wiki",
+    "en_changed": false,
+    "ja": "wikiを開く"
+  },
+  "modernfix.connectedness_dynresoruces": {
+    "en": "Connectedness and ModernFix's dynamic resources option are not compatible. Remove Connectedness or disable dynamic resources in the ModernFix config.",
+    "en_changed": false,
+    "ja": "ConnectednessとModernFixのダイナミックリソースオプションは互換性がありません。ModernFixの設定でConnectednessを削除するか、ダイナミックリソースを無効にしてください。"
+  },
+  "modernfix.jei_load": {
+    "en": "Loading JEI, this may take a while",
+    "en_changed": false,
+    "ja": "JEIを読み込み中... しばらく時間がかかる可能性があります。"
+  },
+  "modernfix.message.reload_config": {
+    "en": "A mod config file change was detected. To prevent loading files that aren't done saving, reloading must be triggered by running /mfrc.",
+    "en_changed": false,
+    "ja": "MODコンフィグファイルの変更が検出されました。保存が完了していないファイルのロードを防ぐため、/mfrc を実行してリロードをトリガーする必要があります。"
+  },
+  "modernfix.no_ferritecore": {
+    "en": "FerriteCore is not installed. Memory usage will be very high.",
+    "en_changed": false,
+    "ja": "FerriteCoreがインストールされていません。メモリ使用量は非常に高くなります。"
+  },
+  "modernfix.no_lazydfu": {
+    "en": "LazyDFU is not installed. If Minecraft needs to update game data from an older version, there may be noticeable lag.",
+    "en_changed": false,
+    "ja": "LazyDFUがインストールされていません。Minecraftが古いバージョンのゲームデータを更新する必要がある場合、目立つラグが発生する可能性があります。"
+  },
+  "modernfix.option.category.bugfixes": {
+    "en": "Bugfixes",
+    "en_changed": false,
+    "ja": "バグ修正"
+  },
+  "modernfix.option.category.bugfixes.description": {
+    "en": "Core bugfixes to improve game stability",
+    "en_changed": false,
+    "ja": "ゲームの安定性を向上させるためのコアバグ修正"
+  },
+  "modernfix.option.category.expert_only": {
+    "en": "Expert only",
+    "en_changed": false,
+    "ja": "上級者のみ"
+  },
+  "modernfix.option.category.expert_only.description": {
+    "en": "Do not change unless you know what you are doing",
+    "en_changed": false,
+    "ja": "あなたが何をしているかを知っていない限り、これを変更しないでください!"
+  },
+  "modernfix.option.category.performance": {
+    "en": "Performance",
+    "en_changed": false,
+    "ja": "パフォーマンス"
+  },
+  "modernfix.option.category.performance.description": {
+    "en": "Features that help improve game/launch performance",
+    "en_changed": false,
+    "ja": "ゲーム/起動パフォーマンスの向上に役立つ機能"
+  },
+  "modernfix.option.category.troubleshooting": {
+    "en": "Troubleshooting/Utilities",
+    "en_changed": false,
+    "ja": "トラブルシューティング/ユーティリティ"
+  },
+  "modernfix.option.category.troubleshooting.description": {
+    "en": "Features intended to assist in diagnosing problems",
+    "en_changed": false,
+    "ja": "問題の診断に役立つ機能"
+  },
+  "modernfix.option.disabled": {
+    "en": "disabled",
+    "en_changed": false,
+    "ja": "無効"
+  },
+  "modernfix.option.enabled": {
+    "en": "enabled",
+    "en_changed": false,
+    "ja": "有効"
+  },
+  "modernfix.option.mixin.bugfix.blueprint_modif_memory_leak": {
+    "en": "Fixes Blueprint's ObjectModificationManager leaking vanilla resources, reducing memory usage. Despite the fix being contributed in PR #195 a release was not yet made.",
+    "en_changed": false,
+    "ja": "解決法 設計図のObjectModificationManagerがバニラリソースをリークしているので、メモリ使用量を削減します。PR #195では修正が貢献されているにもかかわらず、リリースはまだ行われていません。"
+  },
+  "modernfix.option.mixin.bugfix.buffer_builder_leak": {
+    "en": "Attempts to work around mods constructing BufferBuilder objects that leak memory. This can cause the JVM to crash with an hs_err_pid file in some rare cases. If you experience this type of crash, try disabling this option.",
+    "ja": "メモリリークを起こすBufferBuilderオブジェクトを生成するMODへの対処を試みる。まれにJVMがhs_err_pidファイルと共にクラッシュすることがある。この種のクラッシュが発生する場合はこのオプションの無効化を試すこと。"
+  },
+  "modernfix.option.mixin.bugfix.chunk_deadlock": {
+    "en": "Attempts to prevent chunk system deadlocks or provide additional debug information in the log when they occur. These deadlocks usually manifest as the server freezing indefinitely (e.g. entities not moving), while the client continues to work just fine.",
+    "en_changed": false,
+    "ja": "チャンクシステムのデッドロックを防ぐか、ログに追加のデバッグ情報を提供しようとします。 これらのデッドロックは通常、サーバーが無期限にフリーズする(例えば、エンティティが移動しない)としてマニフェストされ、クライアントは正常に動作し続けます。"
+  },
+  "modernfix.option.mixin.bugfix.chunk_deadlock.valhesia": {
+    "en": "Patches Valhesia Structures to fix an issue in its code that causes frequent worldgen/chunkloading deadlocks.",
+    "en_changed": false,
+    "ja": "パッチValhesia Structures to fix an problem in its code that cause frequent worldgen/chunkloading deadlocks."
+  },
+  "modernfix.option.mixin.bugfix.cofh_core_crash": {
+    "en": "Fixes a multithreading issue in CoFH Core that can cause rare crashes during launch.",
+    "en_changed": false,
+    "ja": "CoFHコアで起動中にまれなクラッシュを引き起こすマルチスレッドの問題を修正しました。"
+  },
+  "modernfix.option.mixin.bugfix.concurrency": {
+    "en": "The patches in this group fix concurrency-related issues within Minecraft and/or Forge. Most of them result in rare, hard-to-diagnose crashes during loading.",
+    "en_changed": false,
+    "ja": "このグループのパッチは、Minecraft や Forge 内で同時に発生する問題を修正します。ほとんどのパッチは、読み込み中に稀で診断が難しいクラッシュを引き起こします。"
+  },
+  "modernfix.option.mixin.bugfix.ctm_resourceutil_cme": {
+    "en": "Fixes a multithreading issue in ConnectedTexturesMod that can cause rare crashes during launch.",
+    "en_changed": false,
+    "ja": "ConnectedTexturesModで起動中にまれなクラッシュを引き起こすマルチスレッドの問題を修正しました。"
+  },
+  "modernfix.option.mixin.bugfix.edge_chunk_not_saved": {
+    "en": "This option is a port of SuperCoder's Chunk Saving Fix mod (because I didn't realize it was already available for Forge at the time).",
+    "en_changed": false,
+    "ja": "このオプションは、SuperCoder のチャンク節約修正モジュールのポートです(その時点で Forge ではすでに利用可能であることに気付いていませんでした)。"
+  },
+  "modernfix.option.mixin.bugfix.ender_dragon_leak": {
+    "en": "Fixes a memory leak in vanilla caused by the ender dragon retaining a reference to the previous client world.",
+    "en_changed": false,
+    "ja": "以前のクライアントの世界への参照を保持しているエンダードラゴンによって引き起こされるバニラのメモリリークを修正しました。"
+  },
+  "modernfix.option.mixin.bugfix.entity_load_deadlock": {
+    "en": "Fixes many issues where EntityJoinWorldEvent/EntityJoinLevelEvent cause a worldgen deadlock, by slightly deferring entity loading. Should not, however, cause any noticeable behavior changes in-game.",
+    "en_changed": false,
+    "ja": "EntityJoinWorldEvent/EntityJoinLevelEvent がエンティティの読み込みを少し遅らせることによって世界的なデッドロックを引き起こす多くの問題を修正します。ただし、ゲーム内で顕著な動作変更を引き起こす必要があります。"
+  },
+  "modernfix.option.mixin.bugfix.entity_pose_stack": {
+    "en": "Fixes Forge issue #9118, where mods can cause undebuggable render crashes by pushing the matrix stack without popping it.",
+    "en_changed": false,
+    "ja": "Forge issue #9118を修正します。MODがマトリクススタックをポップせずにプッシュすることでデバッグ困難なレンダークラッシュを引き起こす問題です。"
+  },
+  "modernfix.option.mixin.bugfix.extra_experimental_screen": {
+    "en": "Fixes the experimental feature warning being shown still being shown the first time you reopen a world that was created as experimental.",
+    "ja": "実験的機能として作成されたワールドを再度開いた際に、初回起動時の実験的機能の警告が再表示され続けてしまう問題を修正する。"
+  },
+  "modernfix.option.mixin.bugfix.file_dialog_title": {
+    "en": "Fixes a security issue with the worldgen settings file dialog",
+    "en_changed": false,
+    "ja": "ワールド生成設定ファイルダイアログのセキュリティ問題を修正します"
+  },
+  "modernfix.option.mixin.bugfix.fix_config_crashes": {
+    "en": "Fixes Forge configs occasionally becoming corrupted when launching the game.",
+    "en_changed": false,
+    "ja": "修正されたForgeはゲームを起動する際に時々壊れてしまうことがあります。"
+  },
+  "modernfix.option.mixin.bugfix.forge_at_inject_error": {
+    "en": "Fixes a major oversight in Forge's early error handling code that causes some parts of mods to load, but not others, which usually results in the game crashing rather than displaying the intended error screen. This issue was fixed in NeoForge, and eventually fixed in new enough versions of Forge.",
+    "ja": "Forgeの初期エラー処理コードにある重大な見落としを修正する。この問題により、MODの一部だけが読み込まれ他が読み込まれず、本来表示されるべきエラー画面の代わりにゲームがクラッシュしてしまうことがある。この問題はNeoForgeでは修正済みで、十分新しいバージョンのForgeでも最終的に修正された。"
+  },
+  "modernfix.option.mixin.bugfix.forge_vehicle_packets": {
+    "en": "Fixes a bug introduced by a Forge patch that causes excessive amounts of chunk data packets to be sent to the player if they are riding a vehicle on a chunk border.",
+    "en_changed": false,
+    "ja": "チャンク境界で乗り物に乗っているプレイヤーに過剰なチャンクデータパケットが送信されるForgeパッチのバグを修正します。"
+  },
+  "modernfix.option.mixin.bugfix.item_cache_flag": {
+    "en": "Fixes MC-258939",
+    "en_changed": false,
+    "ja": "MC-258939を修正"
+  },
+  "modernfix.option.mixin.bugfix.mantle_model_cme": {
+    "en": "Fixes a bug in Mantle that can cause random ConcurrentModificationException crashes when rendering Tinkers Construct content.",
+    "en_changed": false,
+    "ja": "Tinkers Constructコンテンツのレンダリング時にランダムなConcurrentModificationExceptionクラッシュを引き起こすMantleのバグを修正します。"
+  },
+  "modernfix.option.mixin.bugfix.mc218112": {
+    "en": "This option fixes a deadlock that can occur if an exception is thrown while processing entity data. Vanilla does not correctly unlock the data manager when it should. This is tracked as MC-218112 on the bug tracker, and was fixed by Mojang in 1.17.",
+    "en_changed": false,
+    "ja": "このオプションは、エンティティデータの処理中に例外が発生した場合に発生するデッドロックを修正します。 バニラは必要なときにデータマネージャのロックを正しく解除しません。 これはバグトラッカーでMC-218112として追跡され、1.17でMojangによって修正されました。"
+  },
+  "modernfix.option.mixin.bugfix.missing_block_entities": {
+    "en": "Hypixel sends chunks to the client that are missing some block entity data, which makes chests etc. appear invisible. This 'fixes' the problem by creating the needed data on the client. Has no effect for properly behaved servers or in singleplayer.",
+    "ja": "Hypixelはブロックエンティティデータの一部が欠けたチャンクをクライアントに送信するため、チェスト等が透明に見えてしまう。これはクライアント側で必要なデータを生成することで問題を「修正」する。正常に動作するサーバーやシングルプレイでは効果がない。"
+  },
+  "modernfix.option.mixin.bugfix.model_data_manager_cme": {
+    "en": "Works around design flaws in the Forge ModelDataManager system that can cause unexpected concurrency issues.",
+    "en_changed": false,
+    "ja": "予期しない並行処理の問題を引き起こす可能性があるForge ModelDataManagerシステムの設計上の欠陥を回避します。"
+  },
+  "modernfix.option.mixin.bugfix.packet_leak": {
+    "en": "**Experimental**, not enabled by default. An attempted fix for the memory leak issue that occurs after playing long enough on 1.16.",
+    "en_changed": false,
+    "ja": "**実験**はデフォルトで有効になっていません。1.16で十分な長時間再生した後に発生するメモリリーク問題の修正を試みました。"
+  },
+  "modernfix.option.mixin.bugfix.paper_chunk_patches": {
+    "en": "1.18 and newer. **A key optimization.** Ports a patch from Paper that fixes issues on 1.17 with chunkloading requiring huge amounts of memory and generating many `CompletableFuture` instances. 1.18+ are now able to load worlds on only 400MB of memory like 1.16 could.",
+    "en_changed": false,
+    "ja": "1.18 以降。**鍵の最適化** 1の問題を修正する紙のパッチをポートします。 chunkloadは膨大なメモリを必要とし、多くの`ComplettableFuture`インスタンスを生成します。 1.18以降では、1.16のように400MBのメモリでワールドを読み込むことができます。"
+  },
+  "modernfix.option.mixin.bugfix.preserve_early_window_pos": {
+    "en": "Makes the game window retain its existing size when control is handed over from Forge's early loading to Minecraft code. Fixes the window teleporting back to the center of the screen after being dragged, etc.",
+    "en_changed": false,
+    "ja": "Forge の初期ロードから Minecraft コードにコントロールが渡されると、ゲームウィンドウが既存のサイズを保持します。 ドラッグされた後、画面の中心に戻ってテレポートするウィンドウを修正します。"
+  },
+  "modernfix.option.mixin.bugfix.recipe_book_type_desync": {
+    "en": "Fixes Forge clients being disconnected when connecting to a vanilla server if mods add custom recipe book entry types.",
+    "en_changed": false,
+    "ja": "MODがカスタムレシピブック種別を追加する場合、バニラサーバーへの接続時にForgeクライアントが切断される問題を修正します。"
+  },
+  "modernfix.option.mixin.bugfix.refinedstorage.te_bug": {
+    "en": "Fixes Refined Storage external storage blocks occasionally failing to show contents of drawers, etc. when loaded. Backport of Refined Storage PR #3435, which was only applied to 1.18 and later.",
+    "en_changed": false,
+    "ja": "修理済みストレージ外部ストレージブロックに引き出しの内容などが表示されない場合があります。 ときにロードされます。Refined Storage PR #3435のバックポート。これは1.18以降にのみ適用されました。"
+  },
+  "modernfix.option.mixin.bugfix.remove_block_chunkloading": {
+    "en": "Fixes zombie pigmen keeping the 0, 0 chunk loaded perpetually on Forge. Backport of Forge PR #8583.",
+    "en_changed": false,
+    "ja": "Forgeで0チャンクを永久にロードしたゾンビピッグマンを修正。ForgeのPR#8583のバックポート。"
+  },
+  "modernfix.option.mixin.bugfix.removed_dimensions": {
+    "en": "Fixes the game failing to load worlds if dimension mods are removed. Backport of Forge PR #8959.",
+    "en_changed": false,
+    "ja": "ディメンションMODが削除された場合、ゲームがワールドの読み込みに失敗する問題を修正しました。Forge PR #899のバックポート。"
+  },
+  "modernfix.option.mixin.bugfix.restore_old_dragon_movement": {
+    "en": "Fixes MC-272431, which tracks the ender dragon being unable to dive to the portal as it did in 1.13 and older. This causes the dragon to fly quite a bit differently from what modern players are used to and also patches out one-cycling, so it's not enabled by default. Thanks to Jukitsu for identifying the regression in the vanilla code.",
+    "en_changed": false,
+    "ja": "MC-272431を修正します。エンダードラゴンが1.13以前のようにポータルへダイブできなくなっている問題です。現代のプレイヤーが慣れているのとは異なる飛行パターンになり、ワンサイクルキルも封じられるためデフォルト無効です。"
+  },
+  "modernfix.option.mixin.bugfix.starlight_emptiness": {
+    "en": "Fixes an occasional Starlight crash due to emptiness maps not being initialized. Backport of the same fix in Starlight for 1.18.x.",
+    "en_changed": false,
+    "ja": "初期化されていない空マップのために時折Starlightがクラッシュする問題を修正します。1.18.xのStarlightで同じ修正をバックポートします。"
+  },
+  "modernfix.option.mixin.bugfix.tf_cme_on_load": {
+    "en": "Patches Twilight Forest to perform non-thread-safe client setup using the main thread as it should, rather than the FML worker thread.",
+    "en_changed": false,
+    "ja": "パッチTwilight Forestは、FML ワーカースレッドではなく、メインスレッドを使用して非スレッドセーフなクライアント設定を実行します。"
+  },
+  "modernfix.option.mixin.bugfix.unsafe_modded_shape_caches": {
+    "en": "Fixes various ConcurrentModificationExceptions that can occur in content mods when computing block shapes",
+    "en_changed": false,
+    "ja": "コンテンツMODがブロック形状を計算する際に発生する可能性のある様々なConcurrentModificationExceptionを修正します"
+  },
+  "modernfix.option.mixin.bugfix.world_leaks": {
+    "en": "Reduces the memory usage of old client-side worlds that aren't needed after switching dimensions. These are normally garbage collected in vanilla, but mods sometimes retain references to them.",
+    "en_changed": false,
+    "ja": "ディメンションを切り替えた後に不要になった古いクライアントサイド・ワールドのメモリ使用量を減らす.これらは通常バニラではガベージコレクションされますが、MODがそれらへの参照を保持することがあります."
+  },
+  "modernfix.option.mixin.bugfix.world_screen_skipped": {
+    "en": "Fixes MC-251068, where deleting the last world takes you back to an empty world list.",
+    "ja": "最後のワールドを削除すると空のワールド一覧に戻ってしまうMC-251068を修正する。"
+  },
+  "modernfix.option.mixin.core": {
+    "en": "Core patches required for ModernFix to work",
+    "en_changed": false,
+    "ja": "ModernFixが動作するために必要なコアパッチです"
+  },
+  "modernfix.option.mixin.devenv": {
+    "en": "Patches used when running in a development environment, for speed improvement and/or testing",
+    "en_changed": false,
+    "ja": "開発環境で実行するときに使用されるパッチ、速度向上および/またはテストのために使用されるパッチ。"
+  },
+  "modernfix.option.mixin.feature.blockentity_incorrect_thread": {
+    "en": "**This is a debug option and should not be enabled for regular gameplay.** Attempts to detect mods interacting with block entities on the wrong thread and crash the game with more information, rather than an unclear ConcurrentModificationException",
+    "ja": "**これはデバッグ用オプションであり、通常のプレイでは有効にすべきではない。** 不明瞭なConcurrentModificationExceptionの代わりに、より詳細な情報と共にゲームをクラッシュさせることで、誤ったスレッドでブロックエンティティを操作しているMODの検出を試みる。"
+  },
+  "modernfix.option.mixin.feature.branding": {
+    "en": "Adds ModernFix to the branding list on the title screen, and also to the F3 screen.",
+    "en_changed": false,
+    "ja": "タイトル画面のブランドリストにModernFixを追加し、F3画面にも追加します。"
+  },
+  "modernfix.option.mixin.feature.cause_lag_by_disabling_threads": {
+    "en": "Disables the game's use of worker threads for the server and for chunk rendering. **This will make performance worse on almost all hardware**, and should only be enabled on a client, when you know exactly what you are doing, and probably only on hardware with very few (2 or less) physical CPU cores. In those rare cases, it can reduce lag spikes since there is less contention over the limited cores.",
+    "ja": "サーバーおよびチャンク描画のためのワーカースレッドの使用を無効化する。**ほぼ全てのハードウェアでパフォーマンスが悪化する。** 何をしているか正確に理解している場合のみ、かつ物理CPUコア数が非常に少ない（2個以下）環境のクライアントでのみ有効化すべき。そのような稀なケースでは、限られたコアへの競合が減りラグスパイクを軽減できることがある。"
+  },
+  "modernfix.option.mixin.feature.direct_stack_trace": {
+    "en": "Normally off, can be enabled to force the raw stack trace to be dumped to the log when a crash occurs. Occasionally vanilla's crash report system fails to work properly and gives an entirely irrelevant stack trace/report.",
+    "en_changed": false,
+    "ja": "通常は off にすることで、クラッシュ時にrawスタックトレースをログにダンプさせることができます。 場合によっては、バニラのクラッシュレポートシステムが正常に動作せず、スタックトレース/レポートを完全に無関係にすることがあります。"
+  },
+  "modernfix.option.mixin.feature.integrated_server_watchdog": {
+    "en": "Adds the vanilla watchdog to singleplayer worlds as well, but just prints out the stacktraces rather than forcefully terminating the world. This version includes the functionality of Fullstack Watchdog, but the latter is still needed for multiplayer.",
+    "en_changed": false,
+    "ja": "バニラウォッチドッグをシングルプレイヤーの世界にも追加しますが、強制的に世界を終了するのではなくスタックトレースをプリントアウトします。 このバージョンには、Fullstack Watchdog の機能が含まれていますが、後者はマルチプレイにはまだ必要です。"
+  },
+  "modernfix.option.mixin.feature.measure_time": {
+    "en": "Uses a couple injections to measure world load time, datapack reload time, resource reload time, bootstrap time, and adds the necessary hooks to enable vanilla's unused profiler logic for resource reloading if so configured.",
+    "en_changed": false,
+    "ja": "ワールドロード時間、データパックのリロード時間、リロード時間、ブートストラップ時間を測定するために、2つの注射を使用します。 そして、必要なフックを追加して、バニラの未使用のプロファイラロジックをリソースの再ロードに有効にします。"
+  },
+  "modernfix.option.mixin.feature.registry_event_progress": {
+    "en": "Runs the Forge loading screen on a background thread for part of the loading process, to allow progress to be shown while content is being registered. May have compatibility issues with some GPU drivers (e.g. macOS), so do not enable it by default in a modpack.",
+    "ja": "読み込み処理の一部でForgeの読み込み画面をバックグラウンドスレッドで実行し、コンテンツ登録中も進捗を表示できるようにする。一部のGPUドライバ（macOS等）と互換性の問題を起こす可能性があるため、モッドパックではデフォルトで有効にしないこと。"
+  },
+  "modernfix.option.mixin.feature.remove_chat_signing": {
+    "en": "Prevents the Minecraft client from obtaining the keypair for chat signing. This disables the client's ability to sign chat messages (like No Chat Reports, but in a simpler, albeit less user-friendly way).",
+    "ja": "Minecraftクライアントがチャット署名用の鍵ペアを取得しないようにする。これによりクライアントがチャットメッセージに署名する機能が無効化される（No Chat Reportsに似ているが、より単純でユーザーフレンドリーさに劣る方式）。"
+  },
+  "modernfix.option.mixin.feature.remove_telemetry": {
+    "en": "Prevents the Minecraft client from sending telemetry to Mojang. The telemetry is generally not relevant to them anyway for a modded instance.",
+    "ja": "Minecraftクライアントが遠隔測定データをMojangに送信しないようにする。この遠隔測定データは通常、MOD入りインスタンスにとってはあまり意味を持たない。"
+  },
+  "modernfix.option.mixin.feature.snapshot_easter_egg": {
+    "en": "Adds easter egg features (does not affect any vanilla visuals or behavior) when running on a snapshot version.",
+    "en_changed": false,
+    "ja": "スナップショット版で実行中にイースターエッグ機能を追加します (バニラビジュアルや動作には影響しません)。"
+  },
+  "modernfix.option.mixin.feature.spam_thread_dump": {
+    "en": "**To be used for debugging purposes only.** Causes a thread dump to be output to the log every 60 seconds. This can help to diagnose unexplained freezes during loading/gameplay.",
+    "en_changed": false,
+    "ja": "**デバッグ目的のみに使用するために使用します。** スレッドダンプを60秒ごとにログに出力します。 これにより、読み込み/ゲームプレイ中に解明されていないフリーズを診断するのに役立ちます。"
+  },
+  "modernfix.option.mixin.feature.spark_profile_launch": {
+    "en": "If enabled, and a compatible version of Spark is installed, the entire launch sequence will be profiled until the main menu.",
+    "en_changed": false,
+    "ja": "有効にすると、互換性のあるバージョンの Spark がインストールされている場合、起動シーケンス全体がメインメニューまでプロファイルされます。"
+  },
+  "modernfix.option.mixin.feature.stalled_chunk_load_detection": {
+    "en": "This option may help to detect the cause of chunkloading freezes. However, leaving it enabled may cause slightly worse performance.",
+    "en_changed": false,
+    "ja": "チャンク読み込みフリーズの原因検出に役立つ可能性があります。ただし有効のままにしておくとパフォーマンスがわずかに低下することがあります。"
+  },
+  "modernfix.option.mixin.feature.warn_missing_perf_mods": {
+    "en": "Shows a warning on startup if other performance mods considered essential and highly compatible are not present",
+    "en_changed": false,
+    "ja": "本質的で互換性が高いと考えられる他のパフォーマンスMODが存在しない場合、起動時に警告を表示します"
+  },
+  "modernfix.option.mixin.launch.class_search_cache": {
+    "en": "Replaces Forge's resource finder (used to find game and a mod code) with a significantly faster version, speeding up launch",
+    "en_changed": false,
+    "ja": "Forgeのリソースファインダー（ゲームとModコードの検索に使用）を大幅に高速なバージョンに置き換え、起動を加速します。"
+  },
+  "modernfix.option.mixin.perf.async_jei": {
+    "en": "1.16 only. **A key optimization.** Patches JEI to perform its reloading on a background thread, completely eliminating the long delay it adds to world loading.",
+    "en_changed": false,
+    "ja": "1.16のみ。**キーの最適化** JEIがバックグラウンドスレッドでリロードされるようにパッチを適用することで、世界の読み込みに追加される長い遅延が完全になくなります。"
+  },
+  "modernfix.option.mixin.perf.async_locator": {
+    "en": "1.16 only. Backports the Async Locator mod's patches to eliminate server freezes associated with `/locate`, loot table generation, etc.",
+    "en_changed": false,
+    "ja": "1.16 のみ。`/locate`に関連付けられているサーバーのフリーズや、戦利品テーブルの生成などを解消するために、Async Locator modのパッチをバックアップします。"
+  },
+  "modernfix.option.mixin.perf.biome_zoomer": {
+    "en": "1.16 only. Minor optimization to improve the performance of the biome zoomer using logic from 1.18.",
+    "en_changed": false,
+    "ja": "1.16のみ。1.18からのロジックを使用してバイオームズームのパフォーマンスを向上させるためのマイナーな最適化。"
+  },
+  "modernfix.option.mixin.perf.blast_search_trees": {
+    "en": "All versions. If REI or JEI are installed, construction of the vanilla search trees for creative searching is disabled, and searching is instead done using these mods' search implementations. This saves several seconds during world loading, and probably also saves some RAM as well (although I have not measured).",
+    "en_changed": false,
+    "ja": "すべてのバージョン。 REIまたはJEIがインストールされている場合、レシピ検索のためのバニラ検索ツリーの構築が無効になります。 代わりに、これらのmodsの検索実装を使用して検索を行います。 これにより、世界の読み込み中に数秒節約でき、おそらくいくつかのRAMも節約できます(私は測定していませんが)。"
+  },
+  "modernfix.option.mixin.perf.boost_worker_count": {
+    "en": "1.16 only. Removes the hardcoded cap on worker thread count, similarly to what Mojang did in 1.18.",
+    "en_changed": false,
+    "ja": "1.16 のみ。Mojang が 1.18 と同様に、ワーカースレッド数のハードコードされたキャップを削除します。"
+  },
+  "modernfix.option.mixin.perf.cache_blockstate_cache_arrays": {
+    "en": "All versions. Avoids creating fresh copies of enum arrays each time a blockstate cache is initialized. Minor optimization, but easy to do.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。ブロック状態キャッシュが初期化されるたびに列挙型配列の新規コピーを作成するのを避けます。マイナーな最適化ですが、簡単に行えます。"
+  },
+  "modernfix.option.mixin.perf.cache_model_materials": {
+    "en": "All versions. Memoizes the `RenderMaterial` (texture) collection and dependency list that models return instead of requiring them to be recalculated on each request. Helps accelerate the model load/bake process.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。リクエストごとに再計算する代わりにモデルが返す`RenderMaterial` (テクスチャ) コレクションと依存関係リストをメモします。 モデルのロード/焼成プロセスを加速するのに役立ちます。"
+  },
+  "modernfix.option.mixin.perf.cache_profile_texture_url": {
+    "en": "Avoids pointlessly creating a URL object and speeds up skull block rendering.",
+    "ja": "無駄なURLオブジェクトの生成を回避し、頭ブロックの描画を高速化する。"
+  },
+  "modernfix.option.mixin.perf.cache_strongholds": {
+    "en": "All versions. Saves the generated list of stronghold positions with the world, instead of regenerating it on every world load. Saves a little bit of time on 1.16, and quite a bit more on 1.18 and 1.19.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。全てのワールドロード時に再生成するのではなく、ワールドで生成された要塞位置のリストを保存します。 1.16で少し時間を節約し、1.18と1.19ではかなり多くの時間を節約します。"
+  },
+  "modernfix.option.mixin.perf.cache_upgraded_structures": {
+    "en": "All versions. Many mods ship outdated structure files, which requires the game to upgrade them using DFU every single time they are loaded. This can be quite slow. This patch adds logic to instead save the upgraded version of the structure, and reuse it on the next load. To handle the case that the mod changes a structure file but not the name, the original file's hash is compared against the cached version, and if they do not match the structure will be upgraded again.",
+    "en_changed": false,
+    "ja": "すべてのバージョンです。多くのMODは古い構造ファイルを出荷しています。DFUを使用してゲームをアップグレードする必要があります。 これはかなり遅い可能性があります。このパッチは、アップグレードされたバージョンの構造を保存する代わりにロジックを追加し、次のロードで再利用します。 modが名前ではなく構造ファイルを変更する場合を処理する 元のファイルのハッシュはキャッシュされたバージョンと比較され、一致しない場合は再び構造がアップグレードされます。"
+  },
+  "modernfix.option.mixin.perf.chunk_meshing": {
+    "en": "Implements some minor optimizations to the vanilla chunk meshing logic (they will have no effect with a mod that replaces chunk rendering entirely).",
+    "ja": "バニラのチャンクメッシュ処理ロジックに軽微な最適化を実装する（チャンク描画を完全に置き換えるMODがある場合、この最適化は効果がない）。"
+  },
+  "modernfix.option.mixin.perf.clear_fabric_mapping_tables": {
+    "en": "Reduces memory usage by clearing mapping data structures in Fabric Loader that are either redundant or rarely used by mods. Off by default for compatibility reasons.",
+    "en_changed": false,
+    "ja": "Modで冗長またはまれに使用されているFabric Loader のマッピングデータ構造をクリアすることで、メモリ使用量を削減します。 互換性の理由により、デフォルトではオフになります。"
+  },
+  "modernfix.option.mixin.perf.clear_mixin_classinfo": {
+    "en": "Force-loads all mixins when launch finishes and then clears out mixin data structures to remove most of Mixin's memory footprint. Disabled by default for compatibility reasons.",
+    "en_changed": false,
+    "ja": "起動時にすべてのミックスインを強制ロードし、ミックスインのデータ構造をクリアして、Mixinのメモリフットプリントの大部分を削除します。 互換性の理由によりデフォルトで無効になっています。"
+  },
+  "modernfix.option.mixin.perf.compact_bit_storage": {
+    "en": "Fixes memory waste caused by some legacy servers (e.g. Hypixel) sending empty chunks as if they contain blocks. Reduces memory usage significantly on these servers.",
+    "en_changed": false,
+    "ja": "ブロックが含まれているかのように空のチャンクを送信する旧式のサーバー (Hypixel など) によって引き起こされるメモリの浪費を修正します。これらのサーバーでメモリ使用量を大幅に削減します。"
+  },
+  "modernfix.option.mixin.perf.compact_mojang_registries": {
+    "en": "(Fabric) Experimental option that reduces the memory usage of registries by roughly 50%. Not useful in most modpacks unless they contain millions of blocks and items.",
+    "en_changed": false,
+    "ja": "(Fabric)レジストリのメモリ使用量をおよそ50%削減する実験的なオプション.何百万ものブロックやアイテムが含まれていない限り、ほとんどのMODパックでは役に立ちません."
+  },
+  "modernfix.option.mixin.perf.compress_biome_container": {
+    "en": "1.16 only. Minor optimization borrowed from Hydrogen, which attempts to save space in the biome container when possible. This gets disabled automatically if conflicting mods like BetterEnd or Chocolate are installed.",
+    "en_changed": false,
+    "ja": "1.16 のみ。可能であればバイオームコンテナ内のスペースを節約しようとする、Hydrogenから借りたマイナーな最適化。 BetterEnd や Chocolate のような競合する Mod がインストールされている場合、自動的に無効になります。"
+  },
+  "modernfix.option.mixin.perf.compress_unihex_font": {
+    "en": "Stores the glyphs for the Unicode font more efficiently. Kudos to @AnAwesomGuy for the trick.",
+    "ja": "Unicodeフォントのグリフをより効率的に保存する。このトリックは@AnAwesomGuy氏に感謝。"
+  },
+  "modernfix.option.mixin.perf.datapack_reload_exceptions": {
+    "en": "All versions. Reduces log spam and possibly slightly improves loading speed by not printing the stacktraces for some commonly thrown exceptions during datapack reload (e.g. missing items in loot tables/recipes). The message is still printed.",
+    "en_changed": false,
+    "ja": "すべてのバージョン. ログスパムを削減し、データパックの再ロード中にいくつかの一般的にスローされる例外のスタックトレースを印刷しないことにより、ロード速度をわずかに向上させます (e. を選択します。戦利品のテーブル/レシピに欠落しています。メッセージは印刷されます。"
+  },
+  "modernfix.option.mixin.perf.dedicated_reload_executor": {
+    "en": "All versions. Moves resource pack and data pack reloading to a dedicated worker pool instead of using the default `Worker-Main` threads. This allows mods to Smooth Boot to still potentially improve singleplayer performance at runtime while not slowing down launch due to a limited thread count.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。デフォルトの `Worker-Main` スレッドを使用する代わりに、リソースパックとデータパックを専用のワーカープールにリロードします。 これにより、Modはスムーズブートを可能にし、限られたスレッド数で起動を遅らせずに実行時のシングルプレイヤーのパフォーマンスを向上させることができます。"
+  },
+  "modernfix.option.mixin.perf.deduplicate_climate_parameters": {
+    "en": "Deduplicates climate parameter objects used by the new biome system, can save ~2MB but also slows down datapack reload somewhat.",
+    "en_changed": false,
+    "ja": "新しいバイオームシステムによって使用される気候パラメータオブジェクトをdeduplicates, 〜2MBを保存することができますが、また、データパックのリロードが少し遅くなります。"
+  },
+  "modernfix.option.mixin.perf.deduplicate_location": {
+    "en": "All versions, but disabled by default due to load time impact. Deduplicates resource location namespaces and paths. This saves RAM but also increases the cost of constructing a new `ResourceLocation` by quite a bit.",
+    "en_changed": false,
+    "ja": "すべてのバージョンですが、時間の影響によりデフォルトでは無効になります。リソースロケーションの名前空間とパスをDeduplicatesします。 これによりRAMは節約されますが、新しい「ResourceLocation」を構築するコストもかなり増加します。"
+  },
+  "modernfix.option.mixin.perf.deduplicate_wall_shapes": {
+    "en": "Makes most wall blocks share the same shape object instead of each one having its own copy. Can reduce memory usage substantially when lots of wall blocks are added by mods.",
+    "en_changed": false,
+    "ja": "ほとんどの壁ブロックは、それぞれのブロックがそれぞれのブロックにコピーを持つのではなく、同じ形状のオブジェクトを共有するようにします。 Modで多くのウォールブロックを追加すると、メモリ使用量を大幅に削減できます。"
+  },
+  "modernfix.option.mixin.perf.dynamic_block_codecs": {
+    "en": "Avoids storing a codec for every block(state) and instead generates and caches it on the fly when needed. Generally not worth enabling unless you have a million blocks/items.",
+    "en_changed": false,
+    "ja": "ブロック(状態)ごとにコーデックを保存するのを避け,代わりに必要なときにその場で生成してキャッシュする.一般的に,100万個のブロックやアイテムがない限り,有効にする必要はありません."
+  },
+  "modernfix.option.mixin.perf.dynamic_dfu": {
+    "en": "All versions. Modifies DFU initialization to happen the first time something needs to be upgraded. This sounds similar to LazyDFU but is distinctly implemented, as it avoids loading *any* DFU classes/data structures, while LazyDFU only disables rule optimization. Essentially, this option is a safer version of DataFixerSlayer as it will still load DFU when needed.\n\nYou should typically continue to use LazyDFU even with this option enabled, as otherwise DFU rule optimization will cause lag.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。何かをアップグレードする必要があるときにDFU初期化を変更します。 これはLazyDFUに似ているように聞こえますが、LazyDFUはルールの最適化のみを無効にするので、明確に実装されています。 基本的に、このオプションはDataFixerSlayerの安全なバージョンであり、必要に応じてDFUをロードします。\n\nDFUルールの最適化が遅れるため、通常はこのオプションを有効にしてもLazyDFUを使用し続ける必要があります。"
+  },
+  "modernfix.option.mixin.perf.dynamic_entity_renderers": {
+    "en": "Constructs entity models the first time they are seen instead of during launch. Some mods are not compatible with this option and will cause EntityRenderer crashes.",
+    "en_changed": false,
+    "ja": "起動時の代わりにエンティティモデルを初めて見るときに構築します。 一部の Mod はこのオプションと互換性がないため、EntityRenderer がクラッシュします。"
+  },
+  "modernfix.option.mixin.perf.dynamic_resources": {
+    "en": "All versions. See https://github.com/embeddedt/ModernFix/wiki/Dynamic-Resources-FAQ.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。https://github.com/embeddedt/ModernFix/wiki/Dynamic-Resources-FAQを参照してください。"
+  },
+  "modernfix.option.mixin.perf.dynamic_resources.ae2": {
+    "en": "AE2 compatibility patch for dynamic resources",
+    "en_changed": false,
+    "ja": "動的リソースのためのAE2互換性パッチ。"
+  },
+  "modernfix.option.mixin.perf.dynamic_resources.ctm": {
+    "en": "CTM compatibility patch for dynamic resources",
+    "en_changed": false,
+    "ja": "動的リソース用のCTM互換性パッチ"
+  },
+  "modernfix.option.mixin.perf.dynamic_resources.diagonalfences": {
+    "en": "Diagonal Fences compatibility patch for dynamic resources",
+    "en_changed": false,
+    "ja": "動的リソースのためのAE2互換性パッチ。"
+  },
+  "modernfix.option.mixin.perf.dynamic_resources.ldlib": {
+    "en": "LDLib compatibility patch for dynamic resources",
+    "ja": "動的リソース向けLDLib互換性パッチ"
+  },
+  "modernfix.option.mixin.perf.dynamic_resources.rs": {
+    "en": "Refined Storage compatibility patch for dynamic resources",
+    "en_changed": false,
+    "ja": "動的リソースのためのAE2互換性パッチ。"
+  },
+  "modernfix.option.mixin.perf.dynamic_resources.supermartijncore": {
+    "en": "SuperMartijn642CoreLib compatibility patch for dynamic resources",
+    "en_changed": false,
+    "ja": "動的リソースのためのAE2互換性パッチ。"
+  },
+  "modernfix.option.mixin.perf.dynamic_sounds": {
+    "en": "All versions. Allows the game to unload sounds, instead of sounds indefinitely persisting after being loaded.",
+    "en_changed": false,
+    "ja": "すべてのバージョン.サウンドがロードされた後に無期限に存続するのではなく,ゲームがサウンドをアンロードできるようにします."
+  },
+  "modernfix.option.mixin.perf.dynamic_structure_manager": {
+    "en": "All versions. Allows the game to unload structure files after generation concludes instead of keeping them loaded forever.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。生成後、ゲームは永久に読み込まれるのではなく、構造ファイルをアンロードすることができます。"
+  },
+  "modernfix.option.mixin.perf.fast_forge_dummies": {
+    "en": "Speeds up Forge registry freezing during launch by using a faster code path",
+    "en_changed": false,
+    "ja": "より高速なコードパスを使用することで、起動中に Forge レジストリの凍結を高速化する"
+  },
+  "modernfix.option.mixin.perf.fast_registry_validation": {
+    "en": "All versions. Forge needlessly looks up a method via reflection every single time a registry is validated. This patch simply caches the returned value since it will be the same every time.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。Forge はレジストリが検証されるたびに反射を使ってメソッドを検索します。 このパッチは、毎回同じになるため、返された値をキャッシュするだけです。"
+  },
+  "modernfix.option.mixin.perf.faster_advancements": {
+    "en": "Rewrites the advancement checking logic to be faster and not cause StackOverflowError in large packs. Port of Advancements Debug from Fabric.",
+    "en_changed": false,
+    "ja": "前進チェックロジックを高速化し、大きなパックで StackOverflowError を引き起こさないように書き換えます。前進ポートは Fabric からデバッグします。"
+  },
+  "modernfix.option.mixin.perf.faster_command_suggestions": {
+    "en": "Mitigate lag when there are hundreds of thousands of suggestions while typing a command",
+    "en_changed": false,
+    "ja": "コマンド入力中に何十万もの候補が表示された場合のラグを軽減する."
+  },
+  "modernfix.option.mixin.perf.faster_font_loading": {
+    "en": "All versions. Optimizes the font renderer to load fonts faster, speeding up resource reload.",
+    "en_changed": false,
+    "ja": "すべてのバージョンです。フォントレンダラーを最適化し、フォントの読み込みを高速化し、リソースのリロードを高速化します。"
+  },
+  "modernfix.option.mixin.perf.faster_item_rendering": {
+    "en": "All versions. Avoids rendering the sides of items in GUIs. (Yes, vanilla appears to do that.)\n\nThis can triple FPS with a mod like REI/JEI installed on weaker GPUs, if enough items are visible. Disabled by default since it's new and not tested much, but should be safe. The most likely issue is items being completely invisible in GUIs, or appearing flat in the world.",
+    "en_changed": false,
+    "ja": "すべてのバージョンです。GUI内のアイテムの側面をレンダリングするのを避けます。(はい、バニラがそうするように見えます。\n\n十分なアイテムが表示されている場合、弱いGPUにREI/JEIのようなModがインストールされているとFPSを3倍にすることができます。 新しいものでテストされていないため、デフォルトで無効になっていますが、安全である必要があります。 おそらく、GUIで全く見えないアイテムや、世界中でフラットに見えるアイテムが問題です。"
+  },
+  "modernfix.option.mixin.perf.faster_structure_location": {
+    "en": "Improves the speed at which structures like buried treasure can be located.",
+    "ja": "埋蔵された財宝などの構造物を検索する速度を向上させる。"
+  },
+  "modernfix.option.mixin.perf.faster_texture_loading": {
+    "en": "All versions pre 1.19.4. Avoids reading textures twice (the first time using a very slow code path) and instead does one faster load (similar to 1.19.3+).",
+    "en_changed": false,
+    "ja": "1.19.4より前のすべてのバージョン。 テクスチャを2回(非常に遅いコードパスを使用する最初の時) 読み取りを避け、代わりに1回高速負荷を行います(1.19.3以降と同様)。"
+  },
+  "modernfix.option.mixin.perf.faster_texture_stitching": {
+    "en": "All versions. Enables the game to use a faster texture stitching system originally written by SuperCoder79 for lwjgl3ify on 1.7.10, which can save some time during loading. Rarely, it's been reported to cause weird artifacts on blocks or in GUIs, this may be a Sodium bug.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。スーパーCoder79が1.7でlwjgl3ify用に作成した、より高速なテクスチャステッチシステムを使用できるようになります。 0は読み込み中に時間を節約できます。 まれに、ブロックやGUIに奇妙なアーティファクトが発生することが報告されています。これはナトリウムバグかもしれません。"
+  },
+  "modernfix.option.mixin.perf.fix_loop_spin_waiting": {
+    "en": "Fixes Minecraft's built-in wait function consuming excessive amounts of CPU resources.",
+    "en_changed": false,
+    "ja": "Minecraftの組み込み待機関数が過剰なCPUリソースを消費する問題を修正します。"
+  },
+  "modernfix.option.mixin.perf.forge_cap_retrieval": {
+    "en": "Small micro-optimization that makes retrieving custom entity data slightly more efficient on Forge.",
+    "en_changed": false,
+    "ja": "Forgeでカスタムエンティティデータの取得をわずかに効率化する小さなマイクロ最適化です。"
+  },
+  "modernfix.option.mixin.perf.forge_registry_alloc": {
+    "en": "Fixes more oversights in Forge that lead to excessive allocation in hot registry methods.",
+    "ja": "頻繁に呼ばれるレジストリメソッドで過剰なメモリ確保が発生するForgeの見落としをさらに修正する。"
+  },
+  "modernfix.option.mixin.perf.forge_registry_lambda": {
+    "en": "Fixes oversights in Forge that lead to excessive allocation in hot registry methods.",
+    "en_changed": false,
+    "ja": "ホットなレジストリメソッドで過剰なアロケーションを引き起こすForgeの見落としを修正します。"
+  },
+  "modernfix.option.mixin.perf.jeresources_startup": {
+    "en": "1.16 only. Optimizes Just Enough Resources to not needlessly recreate villager entities many times for the same profession, which saves time during JEI startup.",
+    "en_changed": false,
+    "ja": "1.16のみ。村人を同じ職業に何度も再現しないように十分なリソースを最適化します。JEIのスタートアップ時の時間を節約できます。"
+  },
+  "modernfix.option.mixin.perf.kubejs": {
+    "en": "1.16 only. Optimizations to KubeJS to avoid needless `ItemStack` copying, etc., which reduces the time taken to load datapacks.",
+    "en_changed": false,
+    "ja": "1.16 のみ。不必要な `ItemStack` のコピーなどを避けるために KubeJS への最適化により、データパックの読み込みにかかる時間が短縮されます。"
+  },
+  "modernfix.option.mixin.perf.memoize_creative_tab_build": {
+    "en": "Improves on vanilla's existing caching for creative tab contents in a way that is compatible with the timing requirements of mods like JEI/EMI. This can reduce the lag spike when opening the creative inventory for the first time in a modpack.",
+    "ja": "JEI/EMIのようなMODのタイミング要件と互換性を保ちながら、バニラのクリエイティブタブ内容のキャッシュ機構を改善する。モッドパックで初めてクリエイティブインベントリを開いた際のラグスパイクを軽減できる。"
+  },
+  "modernfix.option.mixin.perf.model_optimizations": {
+    "en": "All versions. Implements optimizations to speed up the model loading process.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。最適化を実装して、モデルの読み込みプロセスを高速化します。"
+  },
+  "modernfix.option.mixin.perf.mojang_registry_size": {
+    "en": "Fixes an issue causing registration of blocks/items to slow down proportional to the number already registered. This improves startup time.",
+    "en_changed": false,
+    "ja": "ブロック/アイテムの登録が,すでに登録されている数に比例して遅くなる問題を修正します．これにより起動時間が改善されます."
+  },
+  "modernfix.option.mixin.perf.nbt_memory_usage": {
+    "en": "All versions. Uses a more efficient backing map for compound NBT tags that deduplicates key names and also uses an array map for very small compounds. This reduces the overhead of storing many compound tags in memory.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。 キー名をdeduplicateし、非常に小さな化合物の配列マップを使用する複合NBTタグに、より効率的なバッキングマップを使用します。 これにより、メモリに多くの複合タグを格納するオーバーヘッドが軽減されます。"
+  },
+  "modernfix.option.mixin.perf.nuke_empty_chunk_sections": {
+    "en": "1.16 only, inspired by Hydrogen. Avoids storing chunk sections that are full of air in memory, instead marking them as empty.",
+    "en_changed": false,
+    "ja": "1.16 は Hydrogen に触発されています。空気がいっぱいのチャンクセクションをメモリに保存しないでください。"
+  },
+  "modernfix.option.mixin.perf.patchouli_deduplicate_books": {
+    "en": "Fix Patchouli books storing many empty items with NBT tags, reducing memory usage.",
+    "en_changed": false,
+    "ja": "メモリ使用量を削減し、NBTタグで多くの空のアイテムを格納するパッチョリ本を修正しました。"
+  },
+  "modernfix.option.mixin.perf.potential_spawns_alloc": {
+    "en": "Optimizes the Forge event for finding potential mobs that can spawn. This reduces allocations and the overhead of rebuilding a weighted list when no mods modify the potential spawns.",
+    "ja": "湧き得るモブを探索するForgeのイベントを最適化する。MODが湧き候補リストを変更しない場合のメモリ確保と重み付きリスト再構築のオーバーヘッドを削減する。"
+  },
+  "modernfix.option.mixin.perf.reduce_blockstate_cache_rebuilds": {
+    "en": "All versions. **A key optimization.** Newer Minecraft versions (after 1.12) implemented a blockstate cache system that caches frequently used information about a blockstate, such as whether it is solid, its collision shape, etc. Rebuilding this cache is quite fast in vanilla (it takes only a second or two) but is quite slow with many mods installed, as there are many more blockstates present in the game which all must have their caches rebuilt.\n\nThis problem is exacerbated by Forge as the cache is rebuilt at many points when the data would almost certainly be unused before the next rebuild. Examples include right before reaching the main menu (during the \"Freezing data\" stage), as well as multiple (!) times when a world is being loaded.\n\nModernFix solves this performance bottleneck by instead making cache rebuilds lazy. Each blockstate rebuilds its cache the first time the data would be accessed. At any point when vanilla or Forge would attempt to rebuild caches for all blockstates, this is redirected to simply invalidate the cache on each blockstate instead.\n\nThis should not have any impact on TPS after startup concludes.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。 **主要な最適化。** 新しい Minecraft バージョン (1.12 以降) では、ブロックステートについて頻繁に使用される情報 (ソリッドかどうか、衝突形状など) をキャッシュするブロックステート キャッシュ システムが実装されました。このキャッシュの再構築はバニラでは非常に高速です。 (わずか 1 ～ 2 秒しかかかりません) ただし、ゲーム内にはさらに多くのブロックステートが存在し、キャッシュを再構築する必要があるため、多くの MOD がインストールされていると非常に遅くなります。 Forge では、次の再構築までにデータがほぼ確実に未使用になる多くの時点でキャッシュが再構築されるため、この問題はさらに悪化します。 例には、メイン メニューに到達する直前 (「データの凍結」段階中) や、ワールドがロードされている複数回 (!) の時間が含まれます。 ModernFix は、代わりにキャッシュの再構築を遅延させることで、このパフォーマンスのボトルネックを解決します。 各ブロック状態は、データが初めてアクセスされるときにキャッシュを再構築します。 バニラまたは Forge がすべてのブロック状態のキャッシュを再構築しようとする時点で、これはリダイレクトされ、代わりに各ブロック状態のキャッシュを単に無効化します。 これは、起動完了後の TPS には影響しません。"
+  },
+  "modernfix.option.mixin.perf.remove_biome_temperature_cache": {
+    "en": "All versions. Removes the biome temperature cache as Lithium does on modern versions.",
+    "en_changed": false,
+    "ja": "すべてのバージョンです。Lithiumが最新バージョンで行うように、バイオーム温度キャッシュを削除します。"
+  },
+  "modernfix.option.mixin.perf.remove_spawn_chunks": {
+    "en": "Completely removes spawn chunks from the game. They are no longer loaded at all, unlike Ksyxis.",
+    "en_changed": false,
+    "ja": "ゲームからスポーンチャンクを完全に削除します。これらは、Ksyxis とは異なり、もはや読み込まれなくなります。"
+  },
+  "modernfix.option.mixin.perf.resourcepacks": {
+    "en": "All versions. **A key optimization.** Launches on modern versions are heavily bottlenecked by filesystem access. Many requests are frequently made to resource packs to list resources or check if a given resource exists, and each of these result in a very slow file API call.\n\nModernFix completely eliminates most of the bottleneck here by simply caching a listing of all resources that exist within mod-provided and vanilla resourcepacks. The cache is rebuilt on resource reload (except for the vanilla resources, since they should never change while the game is running).\n\nThere are no known compatibility issues with this patch except for OptiFine (its CTM resources do not load correctly). However I do not recommend using OptiFine in any scenario, as it adds several minutes to launch time by itself and is not tested with ModernFix at all.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。**最近のバージョンでは、ファイルシステムへのアクセスが起動の大きなボトルネックとなっている。リソースをリストアップしたり、指定されたリソースが存在するかどうかをチェックするために、リソースパックに多くのリクエストが頻繁に行われ、これらのそれぞれが非常に遅いファイルAPI呼び出しになります。\n\nModernFixは、MODが提供するリソースパックとバニラリソースパック内に存在するすべてのリソースのリストをキャッシュするだけで、このボトルネックのほとんどを完全に排除します。キャッシュはリソースのリロード時に再構築されます（バニラリソースを除く。）\n\nこのパッチには、OptiFine（そのCTMリソースが正しくロードされない）を除いて、既知の互換性の問題はありません。しかし、OptiFineはそれだけで起動時間が数分長くなり、ModernFixとのテストが全く行われていないため、どのようなシナリオでもOptiFineを使用することはお勧めしません。"
+  },
+  "modernfix.option.mixin.perf.reuse_datapacks": {
+    "en": "1.16 only. Attempts to speed up switching between singleplayer worlds by skipping the datapack reload when possible. May cause compatibility issues with some mods, but is currently enabled by default.",
+    "en_changed": false,
+    "ja": "1.16 のみ。可能な場合、データパックのリロードをスキップしてシングルプレイヤー間の切り替えをスピードアップしようとします。 一部のMODとの互換性に問題が生じる可能性がありますが、現在デフォルトで有効になっています。"
+  },
+  "modernfix.option.mixin.perf.rewrite_registry": {
+    "en": "All versions. **Currently semi-broken.** Aggressively replaces some internals of the Forge registry system with faster versions, however it currently causes freezes when loading some modpacks. Off by default for obvious reasons.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。**現在半分壊れています。 * 積極的に Forge レジストリシステムのいくつかの内部をより高速なバージョンに置き換えますが、Modpackをロードすると現在フリーズします。 明白な理由により、デフォルトでオフになります。"
+  },
+  "modernfix.option.mixin.perf.skip_first_datapack_reload": {
+    "en": "1.16 & 1.19 only. **A key optimization.**\n\nIn the middle of the 1.16 development cycle, Forge patched the game to reload datapacks twice when loading an existing world, in order to fix an issue with biome ID shifting. Unfortunately, datapack reloads often take upwards of 30 seconds and so this very severely affects world loading times.\n\nModernFix makes the necessary changes to avoid this reload, based on the unfinished Forge PR #8163.\n\nThis change was removed by Forge in 1.18, but then a similar patch was added *again* in 1.19 to fix mod datapacks not being loaded when creating new singleplayer worlds. Fortunately, the issue is localized to the world creation screen in 1.19, and existing worlds only require a single reload. However, this still doubles the length of the lag spike when clicking \"Create New World\" in 1.19, and so ModernFix again makes changes to not perform a redundant reload.",
+    "en_changed": false,
+    "ja": "1.16の開発サイクルの途中で、ForgeはバイオームIDシフトの問題を修正するために、既存のワールドをロードする際にデータパックを2回リロードするようにパッチを適用しました。残念なことに、データパックのリロードには30秒以上かかることが多いため、ワールドのロード時間に深刻な影響を及ぼしています。\n\nModernFixは、未完成のForge PR #8163に基づいて、このリロードを回避するために必要な変更を行います。\n\nこの変更は1.18でForgeによって削除されましたが、その後1.19で同様のパッチが*再び*追加され、新しいシングルプレイヤーワールドを作成する際にMODデータパックがロードされない問題が修正されました。幸いなことに、1.19ではこの問題はワールド作成画面に限定され、既存のワールドは1回のリロードで済むようになりました。しかし、それでも1.19の \"Create New World \"をクリックしたときのラグ・スパイクの長さは2倍になるため、ModernFixは冗長なリロードを行わないように再び変更を加えています。"
+  },
+  "modernfix.option.mixin.perf.state_definition_construct": {
+    "en": "All versions. Enabled only if FerriteCore is installed. Takes advantage of FerriteCore's handling of blockstates to speed up their creation. This can help speed up launch with mods that add lots of blockstates, such as furniture mods.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。FerriteCoreがインストールされている場合にのみ有効です。FerriteCoreのブロック状態の処理を利用して、作成をスピードアップします。 これは、家具モッドなどの多くのブロック状態を追加するModでの立ち上げを加速することができます。"
+  },
+  "modernfix.option.mixin.perf.sync_executor_sleep": {
+    "en": "All versions. Avoids having the main thread spin idly consuming one CPU core while waiting for the modloading workers to finish.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。Modloadingワーカーが終了するのを待っている間に、メインスレッドが一度だけCPUコアを消費することを回避します。"
+  },
+  "modernfix.option.mixin.perf.tag_id_caching": {
+    "en": "Speeds up uses of tag entries by caching the location object instead of recreating it every time",
+    "en_changed": false,
+    "ja": "毎回再作成する代わりにlocationオブジェクトをキャッシュすることでタグエントリの使用を高速化します。"
+  },
+  "modernfix.option.mixin.perf.thread_priorities": {
+    "en": "All versions. Adjusts the worker and server thread priorities to be lower than the client thread. This helps improve FPS stability on machines with few CPU cores, provided that the Java implementation in use respects priorities.",
+    "en_changed": false,
+    "ja": "すべてのバージョン。ワーカーとサーバースレッドの優先度をクライアントスレッドよりも低く調整します。 これは、Java実装が優先順位を尊重していれば、CPUコアが少ないマシンでのFPSの安定性を向上させるのに役立ちます。"
+  },
+  "modernfix.option.mixin.perf.ticking_chunk_alloc": {
+    "en": "Optimizes chunk ticking in vanilla to reduce allocations.",
+    "ja": "バニラのチャンクティック処理を最適化し、メモリ確保を削減する。"
+  },
+  "modernfix.option.mixin.perf.twilightforest.structure_spawn_fix": {
+    "en": "Fixes lag caused by Twilight Forest worldgen checking structures very inefficiently",
+    "en_changed": false,
+    "ja": "Twilight Forest worldgen のチェック構造によって引き起こされる遅延を修正しました。"
+  },
+  "modernfix.option.mixin.perf.use_integrated_resources": {
+    "en": "Mostly for 1.16. Patches JEResources to use the integrated server's loot table data if playing singleplayer, rather than pointlessly reloading loot tables. Saves a couple more seconds during JEI startup.",
+    "en_changed": false,
+    "ja": "主に1.16の場合、JEResourcesがシングルプレイヤーをプレイする場合、戦利品テーブルを無意味にリロードするのではなく、統合サーバーの戦利品テーブルデータを使用するようにパッチします。 JEIの起動中にもう数秒節約します。"
+  },
+  "modernfix.option.mixin.perf.use_integrated_resources.jepb": {
+    "en": "",
+    "en_changed": false,
+    "ja": "[空]"
+  },
+  "modernfix.option.mixin.perf.use_integrated_resources.jeresources": {
+    "en": "",
+    "en_changed": false,
+    "ja": "[空]"
+  },
+  "modernfix.option.mixin.perf.worldgen_allocation": {
+    "en": "Optimizes some world generation logic in vanilla to reduce object allocations.",
+    "ja": "バニラのワールド生成ロジックの一部を最適化し、オブジェクトのメモリ確保を削減する。"
+  },
+  "modernfix.option.mixin.safety": {
+    "en": "Concurrency patches to prevent crashes during launch",
+    "en_changed": false,
+    "ja": "起動時にクラッシュを防ぐためにパッチを並行します。"
+  },
+  "modernfix.option.mod_override": {
+    "en": " by mods [%s]",
+    "en_changed": false,
+    "ja": " 改造者 [%s]"
+  },
+  "modernfix.option.name.mixin.perf.async_jei": {
+    "en": "Background JEI loading",
+    "en_changed": false,
+    "ja": "JEIのバックグラウンド読み込み"
+  },
+  "modernfix.option.off": {
+    "en": "off",
+    "en_changed": false,
+    "ja": "オフ"
+  },
+  "modernfix.option.on": {
+    "en": "on",
+    "en_changed": false,
+    "ja": "オン"
+  },
+  "modernfix.perf_mod_warning": {
+    "en": "ModernFix mod warnings can be disabled by turning off mixin.feature.warn_missing_perf_mods in the ModernFix config.",
+    "en_changed": false,
+    "ja": "Modをインストールすることをお勧めしますが、警告はModernFixの設定で無効にできます。"
+  },
+  "modernfix.redirector_installed": {
+    "en": "ModernFix detected that Redirector is installed. Redirector is known to cause many strange and hard-to-debug issues, and removing it is strongly recommended.",
+    "ja": "ModernFixはRedirectorがインストールされていることを検出した。Redirectorは多くの奇妙でデバッグしづらい問題を引き起こすことが知られており、削除することを強く推奨する。"
+  }
+}

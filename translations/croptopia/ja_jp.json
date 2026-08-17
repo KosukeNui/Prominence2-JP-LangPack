@@ -1,0 +1,2446 @@
+{
+  "advancements.croptopia.cinnamon.description": {
+    "en": "Strip a cinnamon tree from your local jungle",
+    "ja": "近くのジャングルでシナモンの木の樹皮を剥ぐ"
+  },
+  "advancements.croptopia.cinnamon.title": {
+    "en": "Oddly tasty sticks",
+    "ja": "妙に美味しい棒"
+  },
+  "advancements.croptopia.eatbig.description": {
+    "en": "Eat anything with five or more ingredients",
+    "ja": "5種類以上の材料が入った料理を食べる"
+  },
+  "advancements.croptopia.eatbig.title": {
+    "en": "Fully Stuffed",
+    "ja": "満腹満足"
+  },
+  "advancements.croptopia.eatcrafted.description": {
+    "en": "Eat anything crafted",
+    "ja": "クラフトされた料理を食べる"
+  },
+  "advancements.croptopia.eatcrafted.title": {
+    "en": "Hearty Meal",
+    "ja": "しっかりごはん"
+  },
+  "advancements.croptopia.food_press.description": {
+    "en": "Make an All Purpose Food Press",
+    "ja": "万能フードプレスを作る"
+  },
+  "advancements.croptopia.food_press.title": {
+    "en": "Blendern't",
+    "ja": "ブレンダーではない"
+  },
+  "advancements.croptopia.frying_pan.description": {
+    "en": "Make a Frying Pan",
+    "ja": "フライパンを作る"
+  },
+  "advancements.croptopia.frying_pan.title": {
+    "en": "Can't Be Used as a Weapon",
+    "ja": "武器としては使えない"
+  },
+  "advancements.croptopia.gather_all.description": {
+    "en": "Gather every seed from Croptopia",
+    "ja": "Croptopiaの全ての種を集める"
+  },
+  "advancements.croptopia.gather_all.title": {
+    "en": "Land Seed Record",
+    "ja": "陸の種コレクター記録"
+  },
+  "advancements.croptopia.gather_desert.description": {
+    "en": "Gather all the seeds from the desert",
+    "ja": "砂漠にある全ての種を集める"
+  },
+  "advancements.croptopia.gather_desert.title": {
+    "en": "Undried Seeds",
+    "ja": "乾いていない種"
+  },
+  "advancements.croptopia.gather_drinks.description": {
+    "en": "Drink every drink",
+    "ja": "全ての飲み物を飲む"
+  },
+  "advancements.croptopia.gather_drinks.title": {
+    "en": "Mundane Cocktail",
+    "ja": "ありふれたカクテル"
+  },
+  "advancements.croptopia.gather_food.description": {
+    "en": "Eat everything there is to eat",
+    "ja": "食べられるもの全てを食べる"
+  },
+  "advancements.croptopia.gather_food.title": {
+    "en": "Food Critic",
+    "ja": "フードクリティック"
+  },
+  "advancements.croptopia.gather_forest.description": {
+    "en": "Gather all the seeds from the forest",
+    "ja": "森にある全ての種を集める"
+  },
+  "advancements.croptopia.gather_forest.title": {
+    "en": "Saplings Lite",
+    "ja": "苗木ライト"
+  },
+  "advancements.croptopia.gather_jungle.description": {
+    "en": "Gather all the seeds from the jungle",
+    "ja": "ジャングルにある全ての種を集める"
+  },
+  "advancements.croptopia.gather_jungle.title": {
+    "en": "Wild Seeds",
+    "ja": "野生の種"
+  },
+  "advancements.croptopia.gather_plains.description": {
+    "en": "Gather all the seeds from the plains",
+    "ja": "平原にある全ての種を集める"
+  },
+  "advancements.croptopia.gather_plains.title": {
+    "en": "Really Plain Seeds",
+    "ja": "実にありふれた種"
+  },
+  "advancements.croptopia.gather_savanna.description": {
+    "en": "Gather all the seeds from the savanna",
+    "ja": "サバンナにある全ての種を集める"
+  },
+  "advancements.croptopia.gather_savanna.title": {
+    "en": "Hot Seeds",
+    "ja": "熱い種"
+  },
+  "advancements.croptopia.gather_swamp.description": {
+    "en": "Gather all the seeds from the swamp",
+    "ja": "沼地にある全ての種を集める"
+  },
+  "advancements.croptopia.gather_swamp.title": {
+    "en": "Watery seeds",
+    "ja": "水浸しの種"
+  },
+  "advancements.croptopia.gather_tree_all.description": {
+    "en": "Gather every sapling Croptopia has to offer",
+    "ja": "Croptopiaにある全ての苗木を集める"
+  },
+  "advancements.croptopia.gather_tree_all.title": {
+    "en": "Streeking Treeathlon",
+    "ja": "全裸ツリーアスロン"
+  },
+  "advancements.croptopia.gather_tree_dark_forest.description": {
+    "en": "Gather every sapling from a dark forest or variants",
+    "ja": "暗い森またはその亜種にある全ての苗木を集める"
+  },
+  "advancements.croptopia.gather_tree_dark_forest.title": {
+    "en": "Trees of the Dark Side",
+    "ja": "闇の木々"
+  },
+  "advancements.croptopia.gather_tree_forest.description": {
+    "en": "Gather every sapling from a forest or variants",
+    "ja": "森またはその亜種にある全ての苗木を集める"
+  },
+  "advancements.croptopia.gather_tree_forest.title": {
+    "en": "Your Bargain Bin Saplings",
+    "ja": "お買い得な苗木"
+  },
+  "advancements.croptopia.gather_tree_jungle.description": {
+    "en": "Gather every sapling from a jungle or variants",
+    "ja": "ジャングルまたはその亜種にある全ての苗木を集める"
+  },
+  "advancements.croptopia.gather_tree_jungle.title": {
+    "en": "Feral Huge Broccoli",
+    "ja": "野生の巨大ブロッコリー"
+  },
+  "advancements.croptopia.gather_tree_plains.description": {
+    "en": "Gather every sapling from a plains or variants",
+    "ja": "平原またはその亜種にある全ての苗木を集める"
+  },
+  "advancements.croptopia.gather_tree_plains.title": {
+    "en": "Distinct Shrubs",
+    "ja": "個性的な低木たち"
+  },
+  "advancements.croptopia.getdrinks.description": {
+    "en": "Craft any kind of drink",
+    "ja": "何らかの飲み物をクラフトする"
+  },
+  "advancements.croptopia.getdrinks.title": {
+    "en": "Fancy Water",
+    "ja": "お洒落な水"
+  },
+  "advancements.croptopia.getsapling.description": {
+    "en": "Gather some fruit and make a tree from it",
+    "ja": "果物を集めてそこから木を育てる"
+  },
+  "advancements.croptopia.getsapling.title": {
+    "en": "Forestree Territree",
+    "ja": "フォレストリー・テリトリー"
+  },
+  "advancements.croptopia.getseed.description": {
+    "en": "Break a wild plant to get seeds!",
+    "ja": "野生の植物を壊して種を手に入れる！"
+  },
+  "advancements.croptopia.getseed.title": {
+    "en": "An Extra Seedy Place",
+    "ja": "種だらけの場所"
+  },
+  "advancements.croptopia.knife.description": {
+    "en": "Make a Knife",
+    "ja": "ナイフを作る"
+  },
+  "advancements.croptopia.knife.title": {
+    "en": "Iron Torch",
+    "ja": "鉄のトーチ"
+  },
+  "advancements.croptopia.mortar_and_pestle.description": {
+    "en": "Make a Mortar and Pestle",
+    "ja": "すり鉢とすりこぎを作る"
+  },
+  "advancements.croptopia.mortar_and_pestle.title": {
+    "en": "A Deadly Weapon For... Crushing",
+    "ja": "すり潰すための凶器"
+  },
+  "advancements.croptopia.pot.description": {
+    "en": "Make a Cooking Pot",
+    "ja": "調理鍋を作る"
+  },
+  "advancements.croptopia.pot.title": {
+    "en": "Potted",
+    "ja": "鍋持ち"
+  },
+  "advancements.croptopia.root.description": {
+    "en": "'You Won't Get Anything Done Hoeing Like That'",
+    "ja": "「そんな鍬の使い方じゃ何も終わらないぞ」"
+  },
+  "advancements.croptopia.salt.description": {
+    "en": "Find Salt in the depths of nearby rivers",
+    "ja": "近くの川の深みで塩を見つける"
+  },
+  "advancements.croptopia.salt.title": {
+    "en": "Sadly, Won't Give More FPS",
+    "ja": "残念ながらFPSは上がらない"
+  },
+  "advancements.croptopia.tofu.description": {
+    "en": "Make Tofu",
+    "ja": "豆腐を作る"
+  },
+  "advancements.croptopia.tofu.title": {
+    "en": "Meaty beans",
+    "ja": "肉っぽい豆"
+  },
+  "block.croptopia.almond_crop": {
+    "en": "Almond Crop",
+    "ja": "アーモンドの作物"
+  },
+  "block.croptopia.almond_sapling": {
+    "en": "Almond Sapling",
+    "ja": "アーモンドの苗木"
+  },
+  "block.croptopia.apple_crop": {
+    "en": "Apple Crop",
+    "ja": "リンゴの作物"
+  },
+  "block.croptopia.apple_sapling": {
+    "en": "Apple Sapling",
+    "ja": "リンゴの苗木"
+  },
+  "block.croptopia.apricot_crop": {
+    "en": "Apricot Crop",
+    "ja": "アプリコットの作物"
+  },
+  "block.croptopia.apricot_sapling": {
+    "en": "Apricot Sapling",
+    "ja": "アプリコットの苗木"
+  },
+  "block.croptopia.artichoke_crop": {
+    "en": "Artichoke Crop",
+    "ja": "アーティチョークの作物"
+  },
+  "block.croptopia.asparagus_crop": {
+    "en": "Asparagus Crop",
+    "ja": "アスパラガスの作物"
+  },
+  "block.croptopia.avocado_crop": {
+    "en": "Avocado Crop",
+    "ja": "アボカドの作物"
+  },
+  "block.croptopia.avocado_sapling": {
+    "en": "Avocado Sapling",
+    "ja": "アボカドの苗木"
+  },
+  "block.croptopia.banana_crop": {
+    "en": "Banana Crop",
+    "ja": "バナナの作物"
+  },
+  "block.croptopia.banana_sapling": {
+    "en": "Banana Sapling",
+    "ja": "バナナの苗木"
+  },
+  "block.croptopia.barley_crop": {
+    "en": "Barley Crop",
+    "ja": "大麦の作物"
+  },
+  "block.croptopia.basil_crop": {
+    "en": "Basil Crop",
+    "ja": "バジルの作物"
+  },
+  "block.croptopia.bellpepper_crop": {
+    "en": "Bellpepper Crop",
+    "ja": "ピーマンの作物"
+  },
+  "block.croptopia.blackbean_crop": {
+    "en": "Blackbean Crop",
+    "ja": "ブラックビーンズの作物"
+  },
+  "block.croptopia.blackberry_crop": {
+    "en": "Blackberry Crop",
+    "ja": "ブラックベリーの作物"
+  },
+  "block.croptopia.blueberry_crop": {
+    "en": "Blueberry Crop",
+    "ja": "ブルーベリーの作物"
+  },
+  "block.croptopia.broccoli_crop": {
+    "en": "Broccoli Crop",
+    "ja": "ブロッコリーの作物"
+  },
+  "block.croptopia.cabbage_crop": {
+    "en": "Cabbage Crop",
+    "ja": "キャベツの作物"
+  },
+  "block.croptopia.cantaloupe_crop": {
+    "en": "Cantaloupe Crop",
+    "ja": "カンタロープメロンの作物"
+  },
+  "block.croptopia.cashew_crop": {
+    "en": "Cashew Crop",
+    "ja": "カシューナッツの作物"
+  },
+  "block.croptopia.cashew_sapling": {
+    "en": "Cashew Sapling",
+    "ja": "カシューナッツの苗木"
+  },
+  "block.croptopia.cauliflower_crop": {
+    "en": "Cauliflower Crop",
+    "ja": "カリフラワーの作物"
+  },
+  "block.croptopia.celery_crop": {
+    "en": "Celery Crop",
+    "ja": "セロリの作物"
+  },
+  "block.croptopia.cherry_crop": {
+    "en": "Cherry Crop",
+    "ja": "チェリーの作物"
+  },
+  "block.croptopia.cherry_sapling": {
+    "en": "Cherry Sapling",
+    "ja": "チェリーの苗木"
+  },
+  "block.croptopia.chile_pepper_crop": {
+    "en": "Chile Pepper Crop",
+    "ja": "チリペッパーの作物"
+  },
+  "block.croptopia.cinnamon_leaves": {
+    "en": "Cinnamon Leaves",
+    "ja": "シナモンの葉"
+  },
+  "block.croptopia.cinnamon_log": {
+    "en": "Cinnamon Log",
+    "ja": "シナモンの原木"
+  },
+  "block.croptopia.cinnamon_sapling": {
+    "en": "Cinnamon Sapling",
+    "ja": "シナモンの苗木"
+  },
+  "block.croptopia.cinnamon_wood": {
+    "en": "Cinnamon Wood",
+    "ja": "シナモンの木材"
+  },
+  "block.croptopia.coconut_crop": {
+    "en": "Coconut Crop",
+    "ja": "ココナッツの作物"
+  },
+  "block.croptopia.coconut_sapling": {
+    "en": "Coconut Sapling",
+    "ja": "ココナッツの苗木"
+  },
+  "block.croptopia.coffee_crop": {
+    "en": "Coffee Crop",
+    "ja": "コーヒーの作物"
+  },
+  "block.croptopia.corn_crop": {
+    "en": "Corn Crop",
+    "ja": "トウモロコシの作物"
+  },
+  "block.croptopia.cranberry_crop": {
+    "en": "Cranberry Crop",
+    "ja": "クランベリーの作物"
+  },
+  "block.croptopia.cucumber_crop": {
+    "en": "Cucumber Crop",
+    "ja": "キュウリの作物"
+  },
+  "block.croptopia.currant_crop": {
+    "en": "Currant Crop",
+    "ja": "カラントの作物"
+  },
+  "block.croptopia.date_crop": {
+    "en": "Date Crop",
+    "ja": "デーツの作物"
+  },
+  "block.croptopia.date_sapling": {
+    "en": "Date Sapling",
+    "ja": "デーツの苗木"
+  },
+  "block.croptopia.dragonfruit_crop": {
+    "en": "Dragonfruit Crop",
+    "ja": "ドラゴンフルーツの作物"
+  },
+  "block.croptopia.dragonfruit_sapling": {
+    "en": "Dragonfruit Sapling",
+    "ja": "ドラゴンフルーツの苗木"
+  },
+  "block.croptopia.eggplant_crop": {
+    "en": "Eggplant Crop",
+    "ja": "ナスの作物"
+  },
+  "block.croptopia.elderberry_crop": {
+    "en": "Elderberry Crop",
+    "ja": "エルダーベリーの作物"
+  },
+  "block.croptopia.fig_crop": {
+    "en": "Fig Crop",
+    "ja": "イチジクの作物"
+  },
+  "block.croptopia.fig_sapling": {
+    "en": "Fig Sapling",
+    "ja": "イチジクの苗木"
+  },
+  "block.croptopia.garlic_crop": {
+    "en": "Garlic Crop",
+    "ja": "ニンニクの作物"
+  },
+  "block.croptopia.ginger_crop": {
+    "en": "Ginger Crop",
+    "ja": "ショウガの作物"
+  },
+  "block.croptopia.grape_crop": {
+    "en": "Grape Crop",
+    "ja": "ブドウの作物"
+  },
+  "block.croptopia.grapefruit_crop": {
+    "en": "Grapefruit Crop",
+    "ja": "グレープフルーツの作物"
+  },
+  "block.croptopia.grapefruit_sapling": {
+    "en": "Grapefruit Sapling",
+    "ja": "グレープフルーツの苗木"
+  },
+  "block.croptopia.greenbean_crop": {
+    "en": "Greenbean Crop",
+    "ja": "インゲン豆の作物"
+  },
+  "block.croptopia.greenonion_crop": {
+    "en": "Greenonion Crop",
+    "ja": "青ネギの作物"
+  },
+  "block.croptopia.honeydew_crop": {
+    "en": "Honeydew Crop",
+    "ja": "ハネデューメロンの作物"
+  },
+  "block.croptopia.hops_crop": {
+    "en": "Hops Crop",
+    "ja": "ホップの作物"
+  },
+  "block.croptopia.kale_crop": {
+    "en": "Kale Crop",
+    "ja": "ケールの作物"
+  },
+  "block.croptopia.kiwi_crop": {
+    "en": "Kiwi Crop",
+    "ja": "キウイの作物"
+  },
+  "block.croptopia.kumquat_crop": {
+    "en": "Kumquat Crop",
+    "ja": "キンカンの作物"
+  },
+  "block.croptopia.kumquat_sapling": {
+    "en": "Kumquat Sapling",
+    "ja": "キンカンの苗木"
+  },
+  "block.croptopia.leek_crop": {
+    "en": "Leek Crop",
+    "ja": "リーキの作物"
+  },
+  "block.croptopia.lemon_crop": {
+    "en": "Lemon Crop",
+    "ja": "レモンの作物"
+  },
+  "block.croptopia.lemon_sapling": {
+    "en": "Lemon Sapling",
+    "ja": "レモンの苗木"
+  },
+  "block.croptopia.lettuce_crop": {
+    "en": "Lettuce Crop",
+    "ja": "レタスの作物"
+  },
+  "block.croptopia.lime_crop": {
+    "en": "Lime Crop",
+    "ja": "ライムの作物"
+  },
+  "block.croptopia.lime_sapling": {
+    "en": "Lime Sapling",
+    "ja": "ライムの苗木"
+  },
+  "block.croptopia.mango_crop": {
+    "en": "Mango Crop",
+    "ja": "マンゴーの作物"
+  },
+  "block.croptopia.mango_sapling": {
+    "en": "Mango Sapling",
+    "ja": "マンゴーの苗木"
+  },
+  "block.croptopia.mustard_crop": {
+    "en": "Mustard Crop",
+    "ja": "マスタードの作物"
+  },
+  "block.croptopia.nectarine_crop": {
+    "en": "Nectarine Crop",
+    "ja": "ネクタリンの作物"
+  },
+  "block.croptopia.nectarine_sapling": {
+    "en": "Nectarine Sapling",
+    "ja": "ネクタリンの苗木"
+  },
+  "block.croptopia.nutmeg_crop": {
+    "en": "Nutmeg Crop",
+    "ja": "ナツメグの作物"
+  },
+  "block.croptopia.nutmeg_sapling": {
+    "en": "Nutmeg Sapling",
+    "ja": "ナツメグの苗木"
+  },
+  "block.croptopia.oat_crop": {
+    "en": "Oat Crop",
+    "ja": "オーツ麦の作物"
+  },
+  "block.croptopia.olive_crop": {
+    "en": "Olive Crop",
+    "ja": "オリーブの作物"
+  },
+  "block.croptopia.onion_crop": {
+    "en": "Onion Crop",
+    "ja": "タマネギの作物"
+  },
+  "block.croptopia.orange_crop": {
+    "en": "Orange Crop",
+    "ja": "オレンジの作物"
+  },
+  "block.croptopia.orange_sapling": {
+    "en": "Orange Sapling",
+    "ja": "オレンジの苗木"
+  },
+  "block.croptopia.peach_crop": {
+    "en": "Peach Crop",
+    "ja": "モモの作物"
+  },
+  "block.croptopia.peach_sapling": {
+    "en": "Peach Sapling",
+    "ja": "モモの苗木"
+  },
+  "block.croptopia.peanut_crop": {
+    "en": "Peanut Crop",
+    "ja": "ピーナッツの作物"
+  },
+  "block.croptopia.pear_crop": {
+    "en": "Pear Crop",
+    "ja": "洋ナシの作物"
+  },
+  "block.croptopia.pear_sapling": {
+    "en": "Pear Sapling",
+    "ja": "洋ナシの苗木"
+  },
+  "block.croptopia.pecan_crop": {
+    "en": "Pecan Crop",
+    "ja": "ピーカンナッツの作物"
+  },
+  "block.croptopia.pecan_sapling": {
+    "en": "Pecan Sapling",
+    "ja": "ピーカンナッツの苗木"
+  },
+  "block.croptopia.pepper_crop": {
+    "en": "Pepper Crop",
+    "ja": "コショウの作物"
+  },
+  "block.croptopia.persimmon_crop": {
+    "en": "Persimmon Crop",
+    "ja": "柿の作物"
+  },
+  "block.croptopia.persimmon_sapling": {
+    "en": "Persimmon Sapling",
+    "ja": "柿の苗木"
+  },
+  "block.croptopia.pineapple_crop": {
+    "en": "Pineapple Crop",
+    "ja": "パイナップルの作物"
+  },
+  "block.croptopia.plum_crop": {
+    "en": "Plum Crop",
+    "ja": "プラムの作物"
+  },
+  "block.croptopia.plum_sapling": {
+    "en": "Plum Sapling",
+    "ja": "プラムの苗木"
+  },
+  "block.croptopia.radish_crop": {
+    "en": "Radish Crop",
+    "ja": "ラディッシュの作物"
+  },
+  "block.croptopia.raspberry_crop": {
+    "en": "Raspberry Crop",
+    "ja": "ラズベリーの作物"
+  },
+  "block.croptopia.rhubarb_crop": {
+    "en": "Rhubarb Crop",
+    "ja": "ルバーブの作物"
+  },
+  "block.croptopia.rice_crop": {
+    "en": "Rice Crop",
+    "ja": "米の作物"
+  },
+  "block.croptopia.rutabaga_crop": {
+    "en": "Rutabaga Crop",
+    "ja": "ルタバガの作物"
+  },
+  "block.croptopia.saguaro_crop": {
+    "en": "Saguaro Crop",
+    "ja": "サワロサボテンの作物"
+  },
+  "block.croptopia.salt_ore": {
+    "en": "Salt Ore",
+    "ja": "塩鉱石"
+  },
+  "block.croptopia.soybean_crop": {
+    "en": "Soybean Crop",
+    "ja": "大豆の作物"
+  },
+  "block.croptopia.spinach_crop": {
+    "en": "Spinach Crop",
+    "ja": "ホウレンソウの作物"
+  },
+  "block.croptopia.squash_crop": {
+    "en": "Squash Crop",
+    "ja": "西洋カボチャの作物"
+  },
+  "block.croptopia.starfruit_crop": {
+    "en": "Starfruit Crop",
+    "ja": "スターフルーツの作物"
+  },
+  "block.croptopia.starfruit_sapling": {
+    "en": "Starfruit Sapling",
+    "ja": "スターフルーツの苗木"
+  },
+  "block.croptopia.strawberry_crop": {
+    "en": "Strawberry Crop",
+    "ja": "イチゴの作物"
+  },
+  "block.croptopia.stripped_cinnamon_log": {
+    "en": "Stripped Cinnamon Log",
+    "ja": "樹皮を剥いだシナモンの原木"
+  },
+  "block.croptopia.stripped_cinnamon_wood": {
+    "en": "Stripped Cinnamon Wood",
+    "ja": "樹皮を剥いだシナモンの木材"
+  },
+  "block.croptopia.sweetpotato_crop": {
+    "en": "Sweetpotato Crop",
+    "ja": "サツマイモの作物"
+  },
+  "block.croptopia.tea_crop": {
+    "en": "Tea Crop",
+    "ja": "茶の作物"
+  },
+  "block.croptopia.tomatillo_crop": {
+    "en": "Tomatillo Crop",
+    "ja": "トマティージョの作物"
+  },
+  "block.croptopia.tomato_crop": {
+    "en": "Tomato Crop",
+    "ja": "トマトの作物"
+  },
+  "block.croptopia.turmeric_crop": {
+    "en": "Turmeric Crop",
+    "ja": "ウコンの作物"
+  },
+  "block.croptopia.turnip_crop": {
+    "en": "Turnip Crop",
+    "ja": "カブの作物"
+  },
+  "block.croptopia.vanilla_crop": {
+    "en": "Vanilla Crop",
+    "ja": "バニラの作物"
+  },
+  "block.croptopia.walnut_crop": {
+    "en": "Walnut Crop",
+    "ja": "クルミの作物"
+  },
+  "block.croptopia.walnut_sapling": {
+    "en": "Walnut Sapling",
+    "ja": "クルミの苗木"
+  },
+  "block.croptopia.yam_crop": {
+    "en": "Yam Crop",
+    "ja": "ヤムイモの作物"
+  },
+  "block.croptopia.zucchini_crop": {
+    "en": "Zucchini Crop",
+    "ja": "ズッキーニの作物"
+  },
+  "info.croptopia.seed": {
+    "en": "This seed will drop in biomes\n categorized as:",
+    "ja": "この種は以下に分類される\nバイオームでドロップします："
+  },
+  "item.croptopia.ajvar": {
+    "en": "Ajvar",
+    "ja": "アイヴァル"
+  },
+  "item.croptopia.ajvar_toast": {
+    "en": "Ajvar Toast",
+    "ja": "アイヴァルトースト"
+  },
+  "item.croptopia.almond": {
+    "en": "Almond",
+    "ja": "アーモンド"
+  },
+  "item.croptopia.almond_brittle": {
+    "en": "Almond Brittle",
+    "ja": "アーモンドブリトル"
+  },
+  "item.croptopia.almond_sapling": {
+    "en": "Almond Sapling",
+    "ja": "アーモンドの苗木"
+  },
+  "item.croptopia.anchovy": {
+    "en": "Anchovy",
+    "ja": "アンチョビ"
+  },
+  "item.croptopia.anchovy_pizza": {
+    "en": "Anchovy Pizza",
+    "ja": "アンチョビピザ"
+  },
+  "item.croptopia.apple_juice": {
+    "en": "Apple Juice",
+    "ja": "リンゴジュース"
+  },
+  "item.croptopia.apple_pie": {
+    "en": "Apple Pie",
+    "ja": "アップルパイ"
+  },
+  "item.croptopia.apple_sapling": {
+    "en": "Apple Sapling",
+    "ja": "リンゴの苗木"
+  },
+  "item.croptopia.apricot": {
+    "en": "Apricot",
+    "ja": "アプリコット"
+  },
+  "item.croptopia.apricot_jam": {
+    "en": "Apricot Jam",
+    "ja": "アプリコットジャム"
+  },
+  "item.croptopia.apricot_sapling": {
+    "en": "Apricot Sapling",
+    "ja": "アプリコットの苗木"
+  },
+  "item.croptopia.artichoke": {
+    "en": "Artichoke",
+    "ja": "アーティチョーク"
+  },
+  "item.croptopia.artichoke_dip": {
+    "en": "Artichoke Dip",
+    "ja": "アーティチョークディップ"
+  },
+  "item.croptopia.artichoke_seed": {
+    "en": "Artichoke Seeds",
+    "ja": "アーティチョークの種"
+  },
+  "item.croptopia.asparagus": {
+    "en": "Asparagus",
+    "ja": "アスパラガス"
+  },
+  "item.croptopia.asparagus_seed": {
+    "en": "Asparagus Seeds",
+    "ja": "アスパラガスの種"
+  },
+  "item.croptopia.avocado": {
+    "en": "Avocado",
+    "ja": "アボカド"
+  },
+  "item.croptopia.avocado_sapling": {
+    "en": "Avocado Sapling",
+    "ja": "アボカドの苗木"
+  },
+  "item.croptopia.avocado_toast": {
+    "en": "Avocado Toast",
+    "ja": "アボカドトースト"
+  },
+  "item.croptopia.bacon": {
+    "en": "Bacon",
+    "ja": "ベーコン"
+  },
+  "item.croptopia.baked_beans": {
+    "en": "Baked Beans",
+    "ja": "ベイクドビーンズ"
+  },
+  "item.croptopia.baked_crepes": {
+    "en": "Baked Crêpes",
+    "ja": "焼きクレープ"
+  },
+  "item.croptopia.baked_sweet_potato": {
+    "en": "Baked Sweet Potato",
+    "ja": "焼きサツマイモ"
+  },
+  "item.croptopia.baked_yam": {
+    "en": "Baked Yam",
+    "ja": "焼きヤムイモ"
+  },
+  "item.croptopia.banana": {
+    "en": "Banana",
+    "ja": "バナナ"
+  },
+  "item.croptopia.banana_cream_pie": {
+    "en": "Banana Cream Pie",
+    "ja": "バナナクリームパイ"
+  },
+  "item.croptopia.banana_nut_bread": {
+    "en": "Banana Nut Bread",
+    "ja": "バナナナッツブレッド"
+  },
+  "item.croptopia.banana_sapling": {
+    "en": "Banana Sapling",
+    "ja": "バナナの苗木"
+  },
+  "item.croptopia.banana_smoothie": {
+    "en": "Banana Smoothie",
+    "ja": "バナナスムージー"
+  },
+  "item.croptopia.barley": {
+    "en": "Barley",
+    "ja": "大麦"
+  },
+  "item.croptopia.barley_seed": {
+    "en": "Barley Seeds",
+    "ja": "大麦の種"
+  },
+  "item.croptopia.basil": {
+    "en": "Basil",
+    "ja": "バジル"
+  },
+  "item.croptopia.basil_seed": {
+    "en": "Basil Seeds",
+    "ja": "バジルの種"
+  },
+  "item.croptopia.beef_jerky": {
+    "en": "Beef Jerky",
+    "ja": "ビーフジャーキー"
+  },
+  "item.croptopia.beef_stew": {
+    "en": "Beef Stew",
+    "ja": "ビーフシチュー"
+  },
+  "item.croptopia.beef_stir_fry": {
+    "en": "Beef Stir Fry",
+    "ja": "ビーフの炒め物"
+  },
+  "item.croptopia.beef_wellington": {
+    "en": "Beef Wellington",
+    "ja": "ビーフウェリントン"
+  },
+  "item.croptopia.beer": {
+    "en": "Beer",
+    "ja": "ビール"
+  },
+  "item.croptopia.beetroot_salad": {
+    "en": "Beetroot Salad",
+    "ja": "ビートルートサラダ"
+  },
+  "item.croptopia.bellpepper": {
+    "en": "Bell Pepper",
+    "ja": "ピーマン"
+  },
+  "item.croptopia.bellpepper_seed": {
+    "en": "Bell Pepper Seeds",
+    "ja": "ピーマンの種"
+  },
+  "item.croptopia.blackbean": {
+    "en": "Black Bean",
+    "ja": "ブラックビーンズ"
+  },
+  "item.croptopia.blackbean_seed": {
+    "en": "Black Bean Seeds",
+    "ja": "ブラックビーンズの種"
+  },
+  "item.croptopia.blackberry": {
+    "en": "Blackberry",
+    "ja": "ブラックベリー"
+  },
+  "item.croptopia.blackberry_jam": {
+    "en": "Blackberry Jam",
+    "ja": "ブラックベリージャム"
+  },
+  "item.croptopia.blackberry_seed": {
+    "en": "Blackberry Seeds",
+    "ja": "ブラックベリーの種"
+  },
+  "item.croptopia.blt": {
+    "en": "Bacon Lettuce Tomato Sandwich",
+    "ja": "BLTサンドイッチ"
+  },
+  "item.croptopia.blueberry": {
+    "en": "Blueberry",
+    "ja": "ブルーベリー"
+  },
+  "item.croptopia.blueberry_jam": {
+    "en": "Blueberry Jam",
+    "ja": "ブルーベリージャム"
+  },
+  "item.croptopia.blueberry_seed": {
+    "en": "Blueberry Seeds",
+    "ja": "ブルーベリーの種"
+  },
+  "item.croptopia.borscht": {
+    "en": "Borscht",
+    "ja": "ボルシチ"
+  },
+  "item.croptopia.broccoli": {
+    "en": "Broccoli",
+    "ja": "ブロッコリー"
+  },
+  "item.croptopia.broccoli_seed": {
+    "en": "Broccoli Seeds",
+    "ja": "ブロッコリーの種"
+  },
+  "item.croptopia.brownies": {
+    "en": "Brownies",
+    "ja": "ブラウニー"
+  },
+  "item.croptopia.burrito": {
+    "en": "Burrito",
+    "ja": "ブリトー"
+  },
+  "item.croptopia.butter": {
+    "en": "Butter",
+    "ja": "バター"
+  },
+  "item.croptopia.buttered_green_beans": {
+    "en": "Buttered Green Beans",
+    "ja": "バター炒めインゲン豆"
+  },
+  "item.croptopia.buttered_toast": {
+    "en": "Buttered Toast",
+    "ja": "バタートースト"
+  },
+  "item.croptopia.cabbage": {
+    "en": "Cabbage",
+    "ja": "キャベツ"
+  },
+  "item.croptopia.cabbage_roll": {
+    "en": "Cabbage Roll",
+    "ja": "キャベツのロール巻き"
+  },
+  "item.croptopia.cabbage_seed": {
+    "en": "Cabbage Seeds",
+    "ja": "キャベツの種"
+  },
+  "item.croptopia.caesar_salad": {
+    "en": "Caesar Salad",
+    "ja": "シーザーサラダ"
+  },
+  "item.croptopia.calamari": {
+    "en": "Calamari",
+    "ja": "カラマリ"
+  },
+  "item.croptopia.candied_kumquats": {
+    "en": "Candied Kumquats",
+    "ja": "キンカンの砂糖漬け"
+  },
+  "item.croptopia.candied_nuts": {
+    "en": "Candied Nuts",
+    "ja": "ナッツの砂糖漬け"
+  },
+  "item.croptopia.candy_corn": {
+    "en": "Candy Corn",
+    "ja": "キャンディコーン"
+  },
+  "item.croptopia.cantaloupe": {
+    "en": "Cantaloupe",
+    "ja": "カンタロープメロン"
+  },
+  "item.croptopia.cantaloupe_seed": {
+    "en": "Cantaloupe Seeds",
+    "ja": "カンタロープメロンの種"
+  },
+  "item.croptopia.caramel": {
+    "en": "Caramel",
+    "ja": "キャラメル"
+  },
+  "item.croptopia.carnitas": {
+    "en": "Carnitas",
+    "ja": "カルニタス"
+  },
+  "item.croptopia.cashew": {
+    "en": "Cashew",
+    "ja": "カシューナッツ"
+  },
+  "item.croptopia.cashew_chicken": {
+    "en": "Cashew Chicken",
+    "ja": "カシューナッツチキン"
+  },
+  "item.croptopia.cashew_sapling": {
+    "en": "Cashew Sapling",
+    "ja": "カシューナッツの苗木"
+  },
+  "item.croptopia.cauliflower": {
+    "en": "Cauliflower",
+    "ja": "カリフラワー"
+  },
+  "item.croptopia.cauliflower_seed": {
+    "en": "Cauliflower Seeds",
+    "ja": "カリフラワーの種"
+  },
+  "item.croptopia.celery": {
+    "en": "Celery",
+    "ja": "セロリ"
+  },
+  "item.croptopia.celery_seed": {
+    "en": "Celery Seeds",
+    "ja": "セロリの種"
+  },
+  "item.croptopia.cheese": {
+    "en": "Cheese",
+    "ja": "チーズ"
+  },
+  "item.croptopia.cheese_cake": {
+    "en": "Cheese Cake",
+    "ja": "チーズケーキ"
+  },
+  "item.croptopia.cheese_pizza": {
+    "en": "Cheese Pizza",
+    "ja": "チーズピザ"
+  },
+  "item.croptopia.cheeseburger": {
+    "en": "Cheeseburger",
+    "ja": "チーズバーガー"
+  },
+  "item.croptopia.cheesy_asparagus": {
+    "en": "Cheesy Asparagus",
+    "ja": "チーズ風味のアスパラガス"
+  },
+  "item.croptopia.cherry": {
+    "en": "Cherry",
+    "ja": "チェリー"
+  },
+  "item.croptopia.cherry_jam": {
+    "en": "Cherry Jam",
+    "ja": "チェリージャム"
+  },
+  "item.croptopia.cherry_pie": {
+    "en": "Cherry Pie",
+    "ja": "チェリーパイ"
+  },
+  "item.croptopia.cherry_sapling": {
+    "en": "Cherry Sapling",
+    "ja": "チェリーの苗木"
+  },
+  "item.croptopia.chicken_and_dumplings": {
+    "en": "Chicken and Dumplings",
+    "ja": "チキンとダンプリング"
+  },
+  "item.croptopia.chicken_and_noodles": {
+    "en": "Chicken and Noodles",
+    "ja": "チキンと麺"
+  },
+  "item.croptopia.chicken_and_rice": {
+    "en": "Chicken and Rice",
+    "ja": "チキンライス"
+  },
+  "item.croptopia.chile_pepper": {
+    "en": "Chile Pepper",
+    "ja": "チリペッパー"
+  },
+  "item.croptopia.chile_pepper_seed": {
+    "en": "Chile Pepper Seeds",
+    "ja": "チリペッパーの種"
+  },
+  "item.croptopia.chili_relleno": {
+    "en": "Chili Relleno",
+    "ja": "チリレジェーノ"
+  },
+  "item.croptopia.chimichanga": {
+    "en": "Chimichanga",
+    "ja": "チミチャンガ"
+  },
+  "item.croptopia.chocolate": {
+    "en": "Chocolate",
+    "ja": "チョコレート"
+  },
+  "item.croptopia.chocolate_ice_cream": {
+    "en": "Chocolate Ice Cream",
+    "ja": "チョコレートアイスクリーム"
+  },
+  "item.croptopia.chocolate_milkshake": {
+    "en": "Chocolate Milkshake",
+    "ja": "チョコレートミルクシェイク"
+  },
+  "item.croptopia.churros": {
+    "en": "Churros",
+    "ja": "チュロス"
+  },
+  "item.croptopia.cinnamon": {
+    "en": "Cinnamon",
+    "ja": "シナモン"
+  },
+  "item.croptopia.cinnamon_log": {
+    "en": "Cinnamon Log",
+    "ja": "シナモンの原木"
+  },
+  "item.croptopia.cinnamon_roll": {
+    "en": "Cinnamon Roll",
+    "ja": "シナモンロール"
+  },
+  "item.croptopia.cinnamon_sapling": {
+    "en": "Cinnamon Sapling",
+    "ja": "シナモンの苗木"
+  },
+  "item.croptopia.cinnamon_wood": {
+    "en": "Cinnamon Wood",
+    "ja": "シナモンの木材"
+  },
+  "item.croptopia.clam": {
+    "en": "Clam",
+    "ja": "ハマグリ"
+  },
+  "item.croptopia.coconut": {
+    "en": "Coconut",
+    "ja": "ココナッツ"
+  },
+  "item.croptopia.coconut_sapling": {
+    "en": "Coconut Sapling",
+    "ja": "ココナッツの苗木"
+  },
+  "item.croptopia.coffee": {
+    "en": "Coffee",
+    "ja": "コーヒー"
+  },
+  "item.croptopia.coffee_beans": {
+    "en": "Coffee Beans",
+    "ja": "コーヒー豆"
+  },
+  "item.croptopia.coffee_seed": {
+    "en": "Coffee Seeds",
+    "ja": "コーヒーの種"
+  },
+  "item.croptopia.cooked_anchovy": {
+    "en": "Cooked Anchovy",
+    "ja": "焼いたアンチョビ"
+  },
+  "item.croptopia.cooked_bacon": {
+    "en": "Cooked Bacon",
+    "ja": "焼いたベーコン"
+  },
+  "item.croptopia.cooked_calamari": {
+    "en": "Cooked Calamari",
+    "ja": "焼いたカラマリ"
+  },
+  "item.croptopia.cooked_shrimp": {
+    "en": "Cooked Shrimp",
+    "ja": "焼いたエビ"
+  },
+  "item.croptopia.cooked_tuna": {
+    "en": "Cooked Tuna",
+    "ja": "焼いたツナ"
+  },
+  "item.croptopia.cooking_pot": {
+    "en": "Cooking Pot",
+    "ja": "調理鍋"
+  },
+  "item.croptopia.corn": {
+    "en": "Corn",
+    "ja": "トウモロコシ"
+  },
+  "item.croptopia.corn_bread": {
+    "en": "Corn Bread",
+    "ja": "コーンブレッド"
+  },
+  "item.croptopia.corn_husk": {
+    "en": "Corn Husk",
+    "ja": "トウモロコシの皮"
+  },
+  "item.croptopia.corn_seed": {
+    "en": "Corn Seeds",
+    "ja": "トウモロコシの種"
+  },
+  "item.croptopia.cornish_pasty": {
+    "en": "Cornish Pasty",
+    "ja": "コーニッシュ・パスティ"
+  },
+  "item.croptopia.crab": {
+    "en": "Crab",
+    "ja": "カニ"
+  },
+  "item.croptopia.crab_legs": {
+    "en": "Crab Legs",
+    "ja": "カニの脚"
+  },
+  "item.croptopia.cranberry": {
+    "en": "Cranberry",
+    "ja": "クランベリー"
+  },
+  "item.croptopia.cranberry_juice": {
+    "en": "Cranberry Juice",
+    "ja": "クランベリージュース"
+  },
+  "item.croptopia.cranberry_seed": {
+    "en": "Cranberry Seeds",
+    "ja": "クランベリーの種"
+  },
+  "item.croptopia.crema": {
+    "en": "Crema",
+    "ja": "クレマ"
+  },
+  "item.croptopia.croque_madame": {
+    "en": "Croque Madame",
+    "ja": "クロックマダム"
+  },
+  "item.croptopia.croque_monsieur": {
+    "en": "Croque Monsieur",
+    "ja": "クロックムッシュ"
+  },
+  "item.croptopia.cucumber": {
+    "en": "Cucumber",
+    "ja": "キュウリ"
+  },
+  "item.croptopia.cucumber_salad": {
+    "en": "Cucumber Salad",
+    "ja": "キュウリのサラダ"
+  },
+  "item.croptopia.cucumber_seed": {
+    "en": "Cucumber Seeds",
+    "ja": "キュウリの種"
+  },
+  "item.croptopia.currant": {
+    "en": "Currant",
+    "ja": "カラント"
+  },
+  "item.croptopia.currant_seed": {
+    "en": "Currant Seeds",
+    "ja": "カラントの種"
+  },
+  "item.croptopia.date": {
+    "en": "Date",
+    "ja": "デーツ"
+  },
+  "item.croptopia.date_sapling": {
+    "en": "Date Sapling",
+    "ja": "デーツの苗木"
+  },
+  "item.croptopia.dauphine_potatoes": {
+    "en": "Dauphine Potatoes",
+    "ja": "ポテト・ドーフィーヌ"
+  },
+  "item.croptopia.deep_fried_shrimp": {
+    "en": "Deep Fried Shrimp",
+    "ja": "エビフライ"
+  },
+  "item.croptopia.dough": {
+    "en": "Dough",
+    "ja": "生地"
+  },
+  "item.croptopia.doughnut": {
+    "en": "Doughnut",
+    "ja": "ドーナツ"
+  },
+  "item.croptopia.dragonfruit": {
+    "en": "Dragon Fruit",
+    "ja": "ドラゴンフルーツ"
+  },
+  "item.croptopia.dragonfruit_sapling": {
+    "en": "Dragon Fruit Sapling",
+    "ja": "ドラゴンフルーツの苗木"
+  },
+  "item.croptopia.dumpling": {
+    "en": "Dumpling",
+    "ja": "ダンプリング"
+  },
+  "item.croptopia.egg_roll": {
+    "en": "Egg Roll",
+    "ja": "エッグロール"
+  },
+  "item.croptopia.eggplant": {
+    "en": "Eggplant",
+    "ja": "ナス"
+  },
+  "item.croptopia.eggplant_parmesan": {
+    "en": "Eggplant Parmesan",
+    "ja": "ナスのパルミジャーナ"
+  },
+  "item.croptopia.eggplant_seed": {
+    "en": "Eggplant Seeds",
+    "ja": "ナスの種"
+  },
+  "item.croptopia.elderberry": {
+    "en": "Elderberry",
+    "ja": "エルダーベリー"
+  },
+  "item.croptopia.elderberry_jam": {
+    "en": "Elderberry Jam",
+    "ja": "エルダーベリージャム"
+  },
+  "item.croptopia.elderberry_seed": {
+    "en": "Elderberry Seeds",
+    "ja": "エルダーベリーの種"
+  },
+  "item.croptopia.enchilada": {
+    "en": "Enchilada",
+    "ja": "エンチラーダ"
+  },
+  "item.croptopia.eton_mess": {
+    "en": "Eton Mess",
+    "ja": "イートンメス"
+  },
+  "item.croptopia.fajitas": {
+    "en": "Fajitas",
+    "ja": "ファヒータ"
+  },
+  "item.croptopia.fig": {
+    "en": "Fig",
+    "ja": "イチジク"
+  },
+  "item.croptopia.fig_sapling": {
+    "en": "Fig Sapling",
+    "ja": "イチジクの苗木"
+  },
+  "item.croptopia.figgy_pudding": {
+    "en": "Figgy Pudding",
+    "ja": "フィッギープディング"
+  },
+  "item.croptopia.fish_and_chips": {
+    "en": "Fish and Chips",
+    "ja": "フィッシュ&チップス"
+  },
+  "item.croptopia.flour": {
+    "en": "Flour",
+    "ja": "小麦粉"
+  },
+  "item.croptopia.food_press": {
+    "en": "All Purpose Food Press",
+    "ja": "万能フードプレス"
+  },
+  "item.croptopia.french_fries": {
+    "en": "French Fries",
+    "ja": "フライドポテト"
+  },
+  "item.croptopia.fried_calamari": {
+    "en": "Fried Calamari",
+    "ja": "フライドカラマリ"
+  },
+  "item.croptopia.fried_chicken": {
+    "en": "Fried Chicken",
+    "ja": "フライドチキン"
+  },
+  "item.croptopia.fried_frog_legs": {
+    "en": "Fried Frog Legs",
+    "ja": "カエルの脚のフライ"
+  },
+  "item.croptopia.frog_legs": {
+    "en": "Frog Legs",
+    "ja": "カエルの脚"
+  },
+  "item.croptopia.fruit_cake": {
+    "en": "Fruit Cake",
+    "ja": "フルーツケーキ"
+  },
+  "item.croptopia.fruit_salad": {
+    "en": "Fruit Salad",
+    "ja": "フルーツサラダ"
+  },
+  "item.croptopia.fruit_smoothie": {
+    "en": "Fruit Smoothie",
+    "ja": "フルーツスムージー"
+  },
+  "item.croptopia.frying_pan": {
+    "en": "Frying Pan",
+    "ja": "フライパン"
+  },
+  "item.croptopia.garlic": {
+    "en": "Garlic",
+    "ja": "ニンニク"
+  },
+  "item.croptopia.garlic_seed": {
+    "en": "Garlic Seeds",
+    "ja": "ニンニクの種"
+  },
+  "item.croptopia.ginger": {
+    "en": "Ginger",
+    "ja": "ショウガ"
+  },
+  "item.croptopia.ginger_seed": {
+    "en": "Ginger Seeds",
+    "ja": "ショウガの種"
+  },
+  "item.croptopia.glowing_calamari": {
+    "en": "Glowing Calamari",
+    "ja": "光るカラマリ"
+  },
+  "item.croptopia.goulash": {
+    "en": "Goulash",
+    "ja": "グヤーシュ"
+  },
+  "item.croptopia.grape": {
+    "en": "Grape",
+    "ja": "ブドウ"
+  },
+  "item.croptopia.grape_jam": {
+    "en": "Grape Jam",
+    "ja": "ブドウジャム"
+  },
+  "item.croptopia.grape_juice": {
+    "en": "Grape Juice",
+    "ja": "ブドウジュース"
+  },
+  "item.croptopia.grape_seed": {
+    "en": "Grape Seeds",
+    "ja": "ブドウの種"
+  },
+  "item.croptopia.grapefruit": {
+    "en": "Grapefruit",
+    "ja": "グレープフルーツ"
+  },
+  "item.croptopia.grapefruit_sapling": {
+    "en": "Grapefruit Sapling",
+    "ja": "グレープフルーツの苗木"
+  },
+  "item.croptopia.greenbean": {
+    "en": "Green Bean",
+    "ja": "インゲン豆"
+  },
+  "item.croptopia.greenbean_seed": {
+    "en": "Green Bean Seeds",
+    "ja": "インゲン豆の種"
+  },
+  "item.croptopia.greenonion": {
+    "en": "Green Onion",
+    "ja": "青ネギ"
+  },
+  "item.croptopia.greenonion_seed": {
+    "en": "Green Onion Seeds",
+    "ja": "青ネギの種"
+  },
+  "item.croptopia.grilled_cheese": {
+    "en": "Grilled Cheese",
+    "ja": "グリルドチーズサンド"
+  },
+  "item.croptopia.grilled_eggplant": {
+    "en": "Grilled Eggplant",
+    "ja": "焼きナス"
+  },
+  "item.croptopia.grilled_oysters": {
+    "en": "Grilled Oysters",
+    "ja": "焼き牡蠣"
+  },
+  "item.croptopia.ground_pork": {
+    "en": "Ground Pork",
+    "ja": "豚ひき肉"
+  },
+  "item.croptopia.guide": {
+    "en": "Croptopia",
+    "ja": "Croptopia"
+  },
+  "item.croptopia.ham_sandwich": {
+    "en": "Ham Sandwich",
+    "ja": "ハムサンドイッチ"
+  },
+  "item.croptopia.hamburger": {
+    "en": "Hamburger",
+    "ja": "ハンバーガー"
+  },
+  "item.croptopia.hashed_brown": {
+    "en": "Hashed Browns",
+    "ja": "ハッシュドポテト"
+  },
+  "item.croptopia.honeydew": {
+    "en": "Honeydew",
+    "ja": "ハネデューメロン"
+  },
+  "item.croptopia.honeydew_seed": {
+    "en": "Honeydew Seeds",
+    "ja": "ハネデューメロンの種"
+  },
+  "item.croptopia.hops": {
+    "en": "Hops",
+    "ja": "ホップ"
+  },
+  "item.croptopia.hops_seed": {
+    "en": "Hops Seeds",
+    "ja": "ホップの種"
+  },
+  "item.croptopia.horchata": {
+    "en": "Horchata",
+    "ja": "オルチャータ"
+  },
+  "item.croptopia.kale": {
+    "en": "Kale",
+    "ja": "ケール"
+  },
+  "item.croptopia.kale_chips": {
+    "en": "Kale Chips",
+    "ja": "ケールチップス"
+  },
+  "item.croptopia.kale_seed": {
+    "en": "Kale Seeds",
+    "ja": "ケールの種"
+  },
+  "item.croptopia.kale_smoothie": {
+    "en": "Kale Smoothie",
+    "ja": "ケールスムージー"
+  },
+  "item.croptopia.kiwi": {
+    "en": "Kiwi",
+    "ja": "キウイ"
+  },
+  "item.croptopia.kiwi_seed": {
+    "en": "Kiwi Seeds",
+    "ja": "キウイの種"
+  },
+  "item.croptopia.kiwi_sorbet": {
+    "en": "Kiwi Sorbet",
+    "ja": "キウイシャーベット"
+  },
+  "item.croptopia.knife": {
+    "en": "Knife",
+    "ja": "ナイフ"
+  },
+  "item.croptopia.kumquat": {
+    "en": "Kumquat",
+    "ja": "キンカン"
+  },
+  "item.croptopia.kumquat_sapling": {
+    "en": "Kumquat Sapling",
+    "ja": "キンカンの苗木"
+  },
+  "item.croptopia.leafy_salad": {
+    "en": "Leafy Salad",
+    "ja": "葉物サラダ"
+  },
+  "item.croptopia.leek": {
+    "en": "Leek",
+    "ja": "リーキ"
+  },
+  "item.croptopia.leek_seed": {
+    "en": "Leek Seeds",
+    "ja": "リーキの種"
+  },
+  "item.croptopia.leek_soup": {
+    "en": "Leek Soup",
+    "ja": "リーキスープ"
+  },
+  "item.croptopia.lemon": {
+    "en": "Lemon",
+    "ja": "レモン"
+  },
+  "item.croptopia.lemon_chicken": {
+    "en": "Lemon Chicken",
+    "ja": "レモンチキン"
+  },
+  "item.croptopia.lemon_coconut_bar": {
+    "en": "Lemon Coconut Bar",
+    "ja": "レモンココナッツバー"
+  },
+  "item.croptopia.lemon_sapling": {
+    "en": "Lemon Sapling",
+    "ja": "レモンの苗木"
+  },
+  "item.croptopia.lemonade": {
+    "en": "Lemonade",
+    "ja": "レモネード"
+  },
+  "item.croptopia.lettuce": {
+    "en": "Lettuce",
+    "ja": "レタス"
+  },
+  "item.croptopia.lettuce_seed": {
+    "en": "Lettuce Seeds",
+    "ja": "レタスの種"
+  },
+  "item.croptopia.lime": {
+    "en": "Lime",
+    "ja": "ライム"
+  },
+  "item.croptopia.lime_sapling": {
+    "en": "Lime Sapling",
+    "ja": "ライムの苗木"
+  },
+  "item.croptopia.limeade": {
+    "en": "Limeade",
+    "ja": "ライムエード"
+  },
+  "item.croptopia.macaron": {
+    "en": "Macaron",
+    "ja": "マカロン"
+  },
+  "item.croptopia.mango": {
+    "en": "Mango",
+    "ja": "マンゴー"
+  },
+  "item.croptopia.mango_ice_cream": {
+    "en": "Mango Ice Cream",
+    "ja": "マンゴーアイスクリーム"
+  },
+  "item.croptopia.mango_sapling": {
+    "en": "Mango Sapling",
+    "ja": "マンゴーの苗木"
+  },
+  "item.croptopia.mashed_potatoes": {
+    "en": "Mashed Potatoes",
+    "ja": "マッシュポテト"
+  },
+  "item.croptopia.mead": {
+    "en": "Mead",
+    "ja": "ミード"
+  },
+  "item.croptopia.melon_juice": {
+    "en": "Melon Juice",
+    "ja": "メロンジュース"
+  },
+  "item.croptopia.meringue": {
+    "en": "Meringue",
+    "ja": "メレンゲ"
+  },
+  "item.croptopia.milk_bottle": {
+    "en": "Milk Bottle",
+    "ja": "ミルクの瓶"
+  },
+  "item.croptopia.molasses": {
+    "en": "Molasses",
+    "ja": "モラセス"
+  },
+  "item.croptopia.mortar_and_pestle": {
+    "en": "Mortar and Pestle",
+    "ja": "すり鉢とすりこぎ"
+  },
+  "item.croptopia.mustard": {
+    "en": "Mustard",
+    "ja": "マスタード"
+  },
+  "item.croptopia.mustard_seed": {
+    "en": "Mustard Seeds",
+    "ja": "マスタードの種"
+  },
+  "item.croptopia.nectarine": {
+    "en": "Nectarine",
+    "ja": "ネクタリン"
+  },
+  "item.croptopia.nectarine_sapling": {
+    "en": "Nectarine Sapling",
+    "ja": "ネクタリンの苗木"
+  },
+  "item.croptopia.nether_wart_stew": {
+    "en": "Nether Wart Stew",
+    "ja": "ネザーウォートシチュー"
+  },
+  "item.croptopia.noodle": {
+    "en": "Noodle",
+    "ja": "麺"
+  },
+  "item.croptopia.nougat": {
+    "en": "Nougat",
+    "ja": "ヌガー"
+  },
+  "item.croptopia.nutmeg": {
+    "en": "Nutmeg",
+    "ja": "ナツメグ"
+  },
+  "item.croptopia.nutmeg_sapling": {
+    "en": "Nutmeg Sapling",
+    "ja": "ナツメグの苗木"
+  },
+  "item.croptopia.nutty_cookie": {
+    "en": "Nutty Cookie",
+    "ja": "ナッツクッキー"
+  },
+  "item.croptopia.oat": {
+    "en": "Oats",
+    "ja": "オーツ麦"
+  },
+  "item.croptopia.oat_seed": {
+    "en": "Oats Seeds",
+    "ja": "オーツ麦の種"
+  },
+  "item.croptopia.oatmeal": {
+    "en": "Oatmeal",
+    "ja": "オートミール"
+  },
+  "item.croptopia.olive": {
+    "en": "Olive",
+    "ja": "オリーブ"
+  },
+  "item.croptopia.olive_oil": {
+    "en": "Olive Oil",
+    "ja": "オリーブオイル"
+  },
+  "item.croptopia.olive_seed": {
+    "en": "Olive Seeds",
+    "ja": "オリーブの種"
+  },
+  "item.croptopia.onion": {
+    "en": "Onion",
+    "ja": "タマネギ"
+  },
+  "item.croptopia.onion_rings": {
+    "en": "Onion Rings",
+    "ja": "オニオンリング"
+  },
+  "item.croptopia.onion_seed": {
+    "en": "Onion Seeds",
+    "ja": "タマネギの種"
+  },
+  "item.croptopia.orange": {
+    "en": "Orange",
+    "ja": "オレンジ"
+  },
+  "item.croptopia.orange_juice": {
+    "en": "Orange Juice",
+    "ja": "オレンジジュース"
+  },
+  "item.croptopia.orange_sapling": {
+    "en": "Orange Sapling",
+    "ja": "オレンジの苗木"
+  },
+  "item.croptopia.oyster": {
+    "en": "Oyster",
+    "ja": "牡蠣"
+  },
+  "item.croptopia.paprika": {
+    "en": "Paprika",
+    "ja": "パプリカ"
+  },
+  "item.croptopia.peach": {
+    "en": "Peach",
+    "ja": "モモ"
+  },
+  "item.croptopia.peach_jam": {
+    "en": "Peach Jam",
+    "ja": "モモジャム"
+  },
+  "item.croptopia.peach_sapling": {
+    "en": "Peach Sapling",
+    "ja": "モモの苗木"
+  },
+  "item.croptopia.peanut": {
+    "en": "Peanut",
+    "ja": "ピーナッツ"
+  },
+  "item.croptopia.peanut_butter": {
+    "en": "Peanut Butter",
+    "ja": "ピーナッツバター"
+  },
+  "item.croptopia.peanut_butter_and_jam": {
+    "en": "Peanut Butter and Jam",
+    "ja": "ピーナッツバター&ジャム"
+  },
+  "item.croptopia.peanut_butter_with_celery": {
+    "en": "Peanut Butter With Celery",
+    "ja": "セロリ添えピーナッツバター"
+  },
+  "item.croptopia.peanut_seed": {
+    "en": "Peanut Seeds",
+    "ja": "ピーナッツの種"
+  },
+  "item.croptopia.pear": {
+    "en": "Pear",
+    "ja": "洋ナシ"
+  },
+  "item.croptopia.pear_sapling": {
+    "en": "Pear Sapling",
+    "ja": "洋ナシの苗木"
+  },
+  "item.croptopia.pecan": {
+    "en": "Pecan",
+    "ja": "ピーカンナッツ"
+  },
+  "item.croptopia.pecan_ice_cream": {
+    "en": "Pecan Ice Cream",
+    "ja": "ピーカンアイスクリーム"
+  },
+  "item.croptopia.pecan_pie": {
+    "en": "Pecan Pie",
+    "ja": "ピーカンパイ"
+  },
+  "item.croptopia.pecan_sapling": {
+    "en": "Pecan Sapling",
+    "ja": "ピーカンナッツの苗木"
+  },
+  "item.croptopia.pepper": {
+    "en": "Pepper",
+    "ja": "コショウ"
+  },
+  "item.croptopia.pepper_seed": {
+    "en": "Pepper Seeds",
+    "ja": "コショウの種"
+  },
+  "item.croptopia.pepperoni": {
+    "en": "Pepperoni",
+    "ja": "ペパロニ"
+  },
+  "item.croptopia.persimmon": {
+    "en": "Persimmon",
+    "ja": "柿"
+  },
+  "item.croptopia.persimmon_sapling": {
+    "en": "Persimmon Sapling",
+    "ja": "柿の苗木"
+  },
+  "item.croptopia.pineapple": {
+    "en": "Pineapple",
+    "ja": "パイナップル"
+  },
+  "item.croptopia.pineapple_juice": {
+    "en": "Pineapple Juice",
+    "ja": "パイナップルジュース"
+  },
+  "item.croptopia.pineapple_pepperoni_pizza": {
+    "en": "Pineapple Pepperoni Pizza",
+    "ja": "パイナップルペパロニピザ"
+  },
+  "item.croptopia.pineapple_seed": {
+    "en": "Pineapple Seeds",
+    "ja": "パイナップルの種"
+  },
+  "item.croptopia.pizza": {
+    "en": "Pizza",
+    "ja": "ピザ"
+  },
+  "item.croptopia.plum": {
+    "en": "Plum",
+    "ja": "プラム"
+  },
+  "item.croptopia.plum_sapling": {
+    "en": "Plum Sapling",
+    "ja": "プラムの苗木"
+  },
+  "item.croptopia.popcorn": {
+    "en": "Popcorn",
+    "ja": "ポップコーン"
+  },
+  "item.croptopia.pork_and_beans": {
+    "en": "Pork and Beans",
+    "ja": "ポークアンドビーンズ"
+  },
+  "item.croptopia.pork_jerky": {
+    "en": "Pork Jerky",
+    "ja": "ポークジャーキー"
+  },
+  "item.croptopia.potato_chips": {
+    "en": "Potato Chips",
+    "ja": "ポテトチップス"
+  },
+  "item.croptopia.potato_soup": {
+    "en": "Potato Soup",
+    "ja": "ポテトスープ"
+  },
+  "item.croptopia.protein_bar": {
+    "en": "Protein Bar",
+    "ja": "プロテインバー"
+  },
+  "item.croptopia.pumpkin_bars": {
+    "en": "Pumpkin Bar",
+    "ja": "パンプキンバー"
+  },
+  "item.croptopia.pumpkin_soup": {
+    "en": "Pumpkin Soup",
+    "ja": "パンプキンスープ"
+  },
+  "item.croptopia.pumpkin_spice_latte": {
+    "en": "Pumpkin Spice Latte",
+    "ja": "パンプキンスパイスラテ"
+  },
+  "item.croptopia.quesadilla": {
+    "en": "Quesadilla",
+    "ja": "ケサディーヤ"
+  },
+  "item.croptopia.quiche": {
+    "en": "Quiche",
+    "ja": "キッシュ"
+  },
+  "item.croptopia.radish": {
+    "en": "Radish",
+    "ja": "ラディッシュ"
+  },
+  "item.croptopia.radish_seed": {
+    "en": "Radish Seeds",
+    "ja": "ラディッシュの種"
+  },
+  "item.croptopia.raisin_oatmeal_cookie": {
+    "en": "Raisin Oatmeal Cookie",
+    "ja": "レーズンオートミールクッキー"
+  },
+  "item.croptopia.raisins": {
+    "en": "Raisins",
+    "ja": "レーズン"
+  },
+  "item.croptopia.raspberry": {
+    "en": "Raspberry",
+    "ja": "ラズベリー"
+  },
+  "item.croptopia.raspberry_jam": {
+    "en": "Raspberry Jam",
+    "ja": "ラズベリージャム"
+  },
+  "item.croptopia.raspberry_seed": {
+    "en": "Raspberry Seeds",
+    "ja": "ラズベリーの種"
+  },
+  "item.croptopia.ratatouille": {
+    "en": "Ratatouille",
+    "ja": "ラタトゥイユ"
+  },
+  "item.croptopia.ravioli": {
+    "en": "Ravioli",
+    "ja": "ラビオリ"
+  },
+  "item.croptopia.refried_beans": {
+    "en": "Refried Beans",
+    "ja": "リフライドビーンズ"
+  },
+  "item.croptopia.rhubarb": {
+    "en": "Rhubarb",
+    "ja": "ルバーブ"
+  },
+  "item.croptopia.rhubarb_crisp": {
+    "en": "Rhubarb Crisp",
+    "ja": "ルバーブクリスプ"
+  },
+  "item.croptopia.rhubarb_pie": {
+    "en": "Rhubarb Pie",
+    "ja": "ルバーブパイ"
+  },
+  "item.croptopia.rhubarb_seed": {
+    "en": "Rhubarb Seeds",
+    "ja": "ルバーブの種"
+  },
+  "item.croptopia.rice": {
+    "en": "Rice",
+    "ja": "米"
+  },
+  "item.croptopia.rice_seed": {
+    "en": "Rice Seeds",
+    "ja": "米の種"
+  },
+  "item.croptopia.roasted_asparagus": {
+    "en": "Roasted Asparagus",
+    "ja": "ローストアスパラガス"
+  },
+  "item.croptopia.roasted_nuts": {
+    "en": "Roasted Nuts",
+    "ja": "ローストナッツ"
+  },
+  "item.croptopia.roasted_pumpkin_seeds": {
+    "en": "Roasted Pumpkin Seeds",
+    "ja": "ローストカボチャの種"
+  },
+  "item.croptopia.roasted_radishes": {
+    "en": "Roasted Radishes",
+    "ja": "ローストラディッシュ"
+  },
+  "item.croptopia.roasted_squash": {
+    "en": "Roasted Squash",
+    "ja": "ロースト西洋カボチャ"
+  },
+  "item.croptopia.roasted_sunflower_seeds": {
+    "en": "Roasted Sunflower Seeds",
+    "ja": "ローストヒマワリの種"
+  },
+  "item.croptopia.roasted_turnips": {
+    "en": "Roasted Turnips",
+    "ja": "ローストカブ"
+  },
+  "item.croptopia.roe": {
+    "en": "Roe",
+    "ja": "魚卵"
+  },
+  "item.croptopia.rum": {
+    "en": "Rum",
+    "ja": "ラム酒"
+  },
+  "item.croptopia.rum_raisin_ice_cream": {
+    "en": "Rum Raisin Ice Cream",
+    "ja": "ラムレーズンアイスクリーム"
+  },
+  "item.croptopia.rutabaga": {
+    "en": "Rutabaga",
+    "ja": "ルタバガ"
+  },
+  "item.croptopia.rutabaga_seed": {
+    "en": "Rutabaga Seeds",
+    "ja": "ルタバガの種"
+  },
+  "item.croptopia.saguaro": {
+    "en": "Saguaro",
+    "ja": "サワロサボテン"
+  },
+  "item.croptopia.saguaro_juice": {
+    "en": "Saguaro Juice",
+    "ja": "サワロサボテンジュース"
+  },
+  "item.croptopia.saguaro_seed": {
+    "en": "Saguaro Seeds",
+    "ja": "サワロサボテンの種"
+  },
+  "item.croptopia.salsa": {
+    "en": "Salsa",
+    "ja": "サルサ"
+  },
+  "item.croptopia.salt": {
+    "en": "Salt",
+    "ja": "塩"
+  },
+  "item.croptopia.salt_ore": {
+    "en": "Salt Ore",
+    "ja": "塩鉱石"
+  },
+  "item.croptopia.saucy_chips": {
+    "en": "Saucy Chips",
+    "ja": "ソースがけチップス"
+  },
+  "item.croptopia.sausage": {
+    "en": "Sausage",
+    "ja": "ソーセージ"
+  },
+  "item.croptopia.scones": {
+    "en": "Scones",
+    "ja": "スコーン"
+  },
+  "item.croptopia.scrambled_eggs": {
+    "en": "Scrambled Eggs",
+    "ja": "スクランブルエッグ"
+  },
+  "item.croptopia.sea_lettuce": {
+    "en": "Sea Lettuce",
+    "ja": "アオサ"
+  },
+  "item.croptopia.shepherds_pie": {
+    "en": "Shepherd's Pie",
+    "ja": "シェパーズパイ"
+  },
+  "item.croptopia.shrimp": {
+    "en": "Shrimp",
+    "ja": "エビ"
+  },
+  "item.croptopia.snicker_doodle": {
+    "en": "Snicker Doodle",
+    "ja": "スニッカードゥードル"
+  },
+  "item.croptopia.soy_milk": {
+    "en": "Soy Milk",
+    "ja": "豆乳"
+  },
+  "item.croptopia.soy_sauce": {
+    "en": "Soy Sauce",
+    "ja": "醤油"
+  },
+  "item.croptopia.soybean": {
+    "en": "Soybeans",
+    "ja": "大豆"
+  },
+  "item.croptopia.soybean_seed": {
+    "en": "Soybean Seeds",
+    "ja": "大豆の種"
+  },
+  "item.croptopia.spaghetti_squash": {
+    "en": "Spaghetti Squash",
+    "ja": "スパゲッティスカッシュ"
+  },
+  "item.croptopia.spinach": {
+    "en": "Spinach",
+    "ja": "ホウレンソウ"
+  },
+  "item.croptopia.spinach_seed": {
+    "en": "Spinach Seeds",
+    "ja": "ホウレンソウの種"
+  },
+  "item.croptopia.squash": {
+    "en": "Squash",
+    "ja": "西洋カボチャ"
+  },
+  "item.croptopia.squash_seed": {
+    "en": "Squash Seeds",
+    "ja": "西洋カボチャの種"
+  },
+  "item.croptopia.starfruit": {
+    "en": "Star Fruit",
+    "ja": "スターフルーツ"
+  },
+  "item.croptopia.starfruit_sapling": {
+    "en": "Star Fruit Sapling",
+    "ja": "スターフルーツの苗木"
+  },
+  "item.croptopia.steamed_broccoli": {
+    "en": "Steamed Broccoli",
+    "ja": "蒸しブロッコリー"
+  },
+  "item.croptopia.steamed_clams": {
+    "en": "Steamed Clams",
+    "ja": "ハマグリの酒蒸し"
+  },
+  "item.croptopia.steamed_crab": {
+    "en": "Steamed Crab",
+    "ja": "蒸しガニ"
+  },
+  "item.croptopia.steamed_green_beans": {
+    "en": "Steamed Green Beans",
+    "ja": "蒸しインゲン豆"
+  },
+  "item.croptopia.steamed_rice": {
+    "en": "Steamed Rice",
+    "ja": "白米"
+  },
+  "item.croptopia.sticky_toffee_pudding": {
+    "en": "Sticky Toffee Pudding",
+    "ja": "スティッキートフィープディング"
+  },
+  "item.croptopia.stir_fry": {
+    "en": "Stir Fry",
+    "ja": "炒め物"
+  },
+  "item.croptopia.strawberry": {
+    "en": "Strawberry",
+    "ja": "イチゴ"
+  },
+  "item.croptopia.strawberry_ice_cream": {
+    "en": "Strawberry Ice Cream",
+    "ja": "イチゴアイスクリーム"
+  },
+  "item.croptopia.strawberry_jam": {
+    "en": "Strawberry Jam",
+    "ja": "イチゴジャム"
+  },
+  "item.croptopia.strawberry_seed": {
+    "en": "Strawberry Seeds",
+    "ja": "イチゴの種"
+  },
+  "item.croptopia.strawberry_smoothie": {
+    "en": "Strawberry Smoothie",
+    "ja": "イチゴスムージー"
+  },
+  "item.croptopia.stripped_cinnamon_log": {
+    "en": "Stripped Cinnamon Log",
+    "ja": "樹皮を剥いだシナモンの原木"
+  },
+  "item.croptopia.stripped_cinnamon_wood": {
+    "en": "Stripped Cinnamon Wood",
+    "ja": "樹皮を剥いだシナモンの木材"
+  },
+  "item.croptopia.stuffed_artichoke": {
+    "en": "Stuffed Artichoke",
+    "ja": "アーティチョークの詰め物"
+  },
+  "item.croptopia.stuffed_poblanos": {
+    "en": "Stuffed Poblanos",
+    "ja": "ポブラノの詰め物"
+  },
+  "item.croptopia.sunny_side_eggs": {
+    "en": "Sunny Side Up Eggs",
+    "ja": "目玉焼き"
+  },
+  "item.croptopia.supreme_pizza": {
+    "en": "Supreme Pizza",
+    "ja": "スプリームピザ"
+  },
+  "item.croptopia.sushi": {
+    "en": "Sushi",
+    "ja": "寿司"
+  },
+  "item.croptopia.sweet_crepes": {
+    "en": "Sweet Crêpes",
+    "ja": "スイートクレープ"
+  },
+  "item.croptopia.sweet_potato_fries": {
+    "en": "Sweet Potato Fries",
+    "ja": "スイートポテトフライ"
+  },
+  "item.croptopia.sweetpotato": {
+    "en": "Sweet Potato",
+    "ja": "サツマイモ"
+  },
+  "item.croptopia.sweetpotato_seed": {
+    "en": "Sweet Potato Seeds",
+    "ja": "サツマイモの種"
+  },
+  "item.croptopia.taco": {
+    "en": "Taco",
+    "ja": "タコス"
+  },
+  "item.croptopia.tamales": {
+    "en": "Tamales",
+    "ja": "タマレス"
+  },
+  "item.croptopia.tea": {
+    "en": "Tea",
+    "ja": "茶"
+  },
+  "item.croptopia.tea_leaves": {
+    "en": "Tea Leaves",
+    "ja": "茶葉"
+  },
+  "item.croptopia.tea_seed": {
+    "en": "Tea Seeds",
+    "ja": "茶の種"
+  },
+  "item.croptopia.the_big_breakfast": {
+    "en": "The Big Breakfast",
+    "ja": "ビッグブレックファスト"
+  },
+  "item.croptopia.toast": {
+    "en": "Toast",
+    "ja": "トースト"
+  },
+  "item.croptopia.toast_sandwich": {
+    "en": "Toast Sandwich",
+    "ja": "トーストサンドイッチ"
+  },
+  "item.croptopia.toast_with_jam": {
+    "en": "Toast With Jam",
+    "ja": "ジャムトースト"
+  },
+  "item.croptopia.tofu": {
+    "en": "Tofu",
+    "ja": "豆腐"
+  },
+  "item.croptopia.tofu_and_dumplings": {
+    "en": "Tofu and Dumplings",
+    "ja": "豆腐とダンプリング"
+  },
+  "item.croptopia.tofuburger": {
+    "en": "Tofuburger",
+    "ja": "豆腐バーガー"
+  },
+  "item.croptopia.tomatillo": {
+    "en": "Tomatillo",
+    "ja": "トマティージョ"
+  },
+  "item.croptopia.tomatillo_seed": {
+    "en": "Tomatillo Seeds",
+    "ja": "トマティージョの種"
+  },
+  "item.croptopia.tomato": {
+    "en": "Tomato",
+    "ja": "トマト"
+  },
+  "item.croptopia.tomato_juice": {
+    "en": "Tomato Juice",
+    "ja": "トマトジュース"
+  },
+  "item.croptopia.tomato_seed": {
+    "en": "Tomato Seeds",
+    "ja": "トマトの種"
+  },
+  "item.croptopia.tortilla": {
+    "en": "Tortilla",
+    "ja": "トルティーヤ"
+  },
+  "item.croptopia.tostada": {
+    "en": "Tostada",
+    "ja": "トスターダ"
+  },
+  "item.croptopia.trail_mix": {
+    "en": "Trail Mix",
+    "ja": "トレイルミックス"
+  },
+  "item.croptopia.treacle_tart": {
+    "en": "Treacle Tart",
+    "ja": "トリークルタルト"
+  },
+  "item.croptopia.tres_leche_cake": {
+    "en": "Tres Leche Cake",
+    "ja": "トレスレチェケーキ"
+  },
+  "item.croptopia.trifle": {
+    "en": "Trifle",
+    "ja": "トライフル"
+  },
+  "item.croptopia.tuna": {
+    "en": "Tuna",
+    "ja": "ツナ"
+  },
+  "item.croptopia.tuna_roll": {
+    "en": "Tuna Roll",
+    "ja": "ツナロール"
+  },
+  "item.croptopia.tuna_sandwich": {
+    "en": "Tuna Sandwich",
+    "ja": "ツナサンドイッチ"
+  },
+  "item.croptopia.turmeric": {
+    "en": "Turmeric",
+    "ja": "ウコン"
+  },
+  "item.croptopia.turmeric_seed": {
+    "en": "Turmeric Seeds",
+    "ja": "ウコンの種"
+  },
+  "item.croptopia.turnip": {
+    "en": "Turnip",
+    "ja": "カブ"
+  },
+  "item.croptopia.turnip_seed": {
+    "en": "Turnip Seeds",
+    "ja": "カブの種"
+  },
+  "item.croptopia.vanilla": {
+    "en": "Vanilla",
+    "ja": "バニラ"
+  },
+  "item.croptopia.vanilla_ice_cream": {
+    "en": "Vanilla Ice Cream",
+    "ja": "バニラアイスクリーム"
+  },
+  "item.croptopia.vanilla_seeds": {
+    "en": "Vanilla Seeds",
+    "ja": "バニラの種"
+  },
+  "item.croptopia.veggie_salad": {
+    "en": "Veggie Salad",
+    "ja": "野菜サラダ"
+  },
+  "item.croptopia.walnut": {
+    "en": "Walnut",
+    "ja": "クルミ"
+  },
+  "item.croptopia.walnut_sapling": {
+    "en": "Walnut Sapling",
+    "ja": "クルミの苗木"
+  },
+  "item.croptopia.water_bottle": {
+    "en": "Water Bottle",
+    "ja": "水の瓶"
+  },
+  "item.croptopia.whipping_cream": {
+    "en": "Whipping Cream",
+    "ja": "ホイップクリーム"
+  },
+  "item.croptopia.wine": {
+    "en": "Wine",
+    "ja": "ワイン"
+  },
+  "item.croptopia.yam": {
+    "en": "Yam",
+    "ja": "ヤムイモ"
+  },
+  "item.croptopia.yam_jam": {
+    "en": "Yam Jam",
+    "ja": "ヤムイモジャム"
+  },
+  "item.croptopia.yam_seed": {
+    "en": "Yam Seeds",
+    "ja": "ヤムイモの種"
+  },
+  "item.croptopia.yoghurt": {
+    "en": "Yoghurt",
+    "ja": "ヨーグルト"
+  },
+  "item.croptopia.zucchini": {
+    "en": "Zucchini",
+    "ja": "ズッキーニ"
+  },
+  "item.croptopia.zucchini_seed": {
+    "en": "Zucchini Seeds",
+    "ja": "ズッキーニの種"
+  },
+  "itemGroup.croptopia": {
+    "en": "Croptopia",
+    "ja": "Croptopia"
+  },
+  "itemGroup.croptopia.croptopia": {
+    "en": "Croptopia",
+    "ja": "Croptopia"
+  },
+  "tag.c.crops": {
+    "en": "Crops",
+    "ja": "作物"
+  },
+  "tag.c.fruits": {
+    "en": "Fruits",
+    "ja": "果物"
+  },
+  "tag.c.grain": {
+    "en": "Grain",
+    "ja": "穀物"
+  },
+  "tag.c.jams": {
+    "en": "Jams",
+    "ja": "ジャム"
+  },
+  "tag.c.juices": {
+    "en": "Juices",
+    "ja": "ジュース"
+  },
+  "tag.c.nuts": {
+    "en": "Nuts",
+    "ja": "ナッツ"
+  },
+  "tag.c.saplings": {
+    "en": "Saplings",
+    "ja": "苗木"
+  },
+  "tag.c.seeds": {
+    "en": "Seeds",
+    "ja": "種"
+  },
+  "tag.c.tools.knives": {
+    "en": "Knives",
+    "ja": "ナイフ"
+  },
+  "tag.c.vegetables": {
+    "en": "Vegetables",
+    "ja": "野菜"
+  },
+  "tag.croptopia.beef_mutton": {
+    "en": "Beef Mutton",
+    "ja": "牛肉・マトン"
+  },
+  "tag.croptopia.beef_replacements": {
+    "en": "Beef Replacements",
+    "ja": "牛肉の代替品"
+  },
+  "tag.croptopia.chicken_replacements": {
+    "en": "Chicken Replacements",
+    "ja": "鶏肉の代替品"
+  },
+  "tag.croptopia.cinnamon_logs": {
+    "en": "Cinnamon Logs",
+    "ja": "シナモンの原木"
+  },
+  "tag.croptopia.fishes": {
+    "en": "Fishes",
+    "ja": "魚"
+  },
+  "tag.croptopia.flourable": {
+    "en": "Flourable",
+    "ja": "小麦粉にできる"
+  },
+  "tag.croptopia.meat_replacements": {
+    "en": "Meat Replacements",
+    "ja": "肉の代替品"
+  },
+  "tag.croptopia.melons": {
+    "en": "Melons",
+    "ja": "メロン"
+  },
+  "tag.croptopia.nuts": {
+    "en": "Nuts",
+    "ja": "ナッツ"
+  },
+  "tag.croptopia.peppers": {
+    "en": "Peppers",
+    "ja": "唐辛子類"
+  },
+  "tag.croptopia.pork_replacements": {
+    "en": "Pork Replacements",
+    "ja": "豚肉の代替品"
+  },
+  "tag.croptopia.sauces": {
+    "en": "Sauces",
+    "ja": "ソース"
+  }
+}

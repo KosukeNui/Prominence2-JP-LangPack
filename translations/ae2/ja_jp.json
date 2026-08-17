@@ -1,0 +1,5057 @@
+{
+  "achievement.ae2.ChargedQuartz": {
+    "en": "Shocking",
+    "en_changed": false,
+    "ja": "衝撃的な出会い"
+  },
+  "achievement.ae2.ChargedQuartz.desc": {
+    "en": "Charge Quartz with a Charger",
+    "en_changed": false,
+    "ja": "チャージャーでクォーツを充電する"
+  },
+  "achievement.ae2.Charger": {
+    "en": "It's Chargin' Time !",
+    "en_changed": false,
+    "ja": "充電の時間だ！"
+  },
+  "achievement.ae2.Charger.desc": {
+    "en": "Craft a Charger",
+    "en_changed": false,
+    "ja": "チャージャーをクラフトする"
+  },
+  "achievement.ae2.Compass": {
+    "en": "Meteorite Hunter",
+    "en_changed": false,
+    "ja": "隕石ハンター"
+  },
+  "achievement.ae2.Compass.desc": {
+    "en": "Craft a Meteorite Compass",
+    "en_changed": false,
+    "ja": "隕石コンパスをクラフトする"
+  },
+  "achievement.ae2.Controller": {
+    "en": "Networking Switchboard",
+    "en_changed": false,
+    "ja": "ネットワーク配電盤"
+  },
+  "achievement.ae2.Controller.desc": {
+    "en": "Craft a Controller",
+    "en_changed": false,
+    "ja": "コントローラーをクラフトする"
+  },
+  "achievement.ae2.CraftingCPU": {
+    "en": "Next Gen Crafting",
+    "en_changed": false,
+    "ja": "次世代クラフト"
+  },
+  "achievement.ae2.CraftingCPU.desc": {
+    "en": "Craft a Crafting Unit",
+    "en_changed": false,
+    "ja": "クラフトユニットをクラフトする"
+  },
+  "achievement.ae2.CraftingTerminal": {
+    "en": "A (Much) Bigger Table",
+    "en_changed": false,
+    "ja": "(マジで)でかいテーブル"
+  },
+  "achievement.ae2.CraftingTerminal.desc": {
+    "en": "Craft a Crafting Terminal",
+    "en_changed": false,
+    "ja": "クラフトターミナルをクラフトする"
+  },
+  "achievement.ae2.CrystalGrowthAccelerator": {
+    "en": "Accelerator is an understatement",
+    "en_changed": false,
+    "ja": "ゆっくりな加速器"
+  },
+  "achievement.ae2.CrystalGrowthAccelerator.desc": {
+    "en": "Craft a Crystal Growth Accelerator",
+    "en_changed": false,
+    "ja": "水晶成長加速器をクラフトする"
+  },
+  "achievement.ae2.Facade": {
+    "en": "Network Aesthetics",
+    "en_changed": false,
+    "ja": "ネットワークの美学"
+  },
+  "achievement.ae2.Facade.desc": {
+    "en": "Craft a Cable Facade",
+    "en_changed": false,
+    "ja": "外装ケーブルをクラフトする"
+  },
+  "achievement.ae2.Fluix": {
+    "en": "Unnatural",
+    "en_changed": false,
+    "ja": "不自然"
+  },
+  "achievement.ae2.Fluix.desc": {
+    "en": "Create Fluix Crystals",
+    "en_changed": false,
+    "ja": "フルーシュの水晶を作成"
+  },
+  "achievement.ae2.GlassCable": {
+    "en": "Fluix Energy Connection",
+    "en_changed": false,
+    "ja": "フルーシュエネルギー接続"
+  },
+  "achievement.ae2.GlassCable.desc": {
+    "en": "Craft ME Glass Cable",
+    "en_changed": false,
+    "ja": "MEガラスケーブルをクラフトする"
+  },
+  "achievement.ae2.IOPort": {
+    "en": "Storage Cell Shuffle",
+    "en_changed": false,
+    "ja": "ストレージセルシャッフル"
+  },
+  "achievement.ae2.IOPort.desc": {
+    "en": "Craft an IO Port",
+    "en_changed": false,
+    "ja": "入出力ポートをクラフトする"
+  },
+  "achievement.ae2.NetworkTool": {
+    "en": "Network Diagnostics",
+    "en_changed": false,
+    "ja": "ネットワーク診断"
+  },
+  "achievement.ae2.NetworkTool.desc": {
+    "en": "Craft a Network Tool",
+    "en_changed": false,
+    "ja": "ネットワークツールをクラフトする"
+  },
+  "achievement.ae2.Networking1": {
+    "en": "Network Apprentice",
+    "en_changed": false,
+    "ja": "ネットワーク見習い"
+  },
+  "achievement.ae2.Networking1.desc": {
+    "en": "Reach 8 channels using devices on a network.",
+    "en_changed": false,
+    "ja": "ネットワークにデバイスを使って8つのチャンネルを繋ぐ。"
+  },
+  "achievement.ae2.Networking2": {
+    "en": "Network Engineer",
+    "en_changed": false,
+    "ja": "ネットワークエンジニア"
+  },
+  "achievement.ae2.Networking2.desc": {
+    "en": "Reach 128 channels using devices on a network.",
+    "en_changed": false,
+    "ja": "ネットワークにデバイスを使って128のチャンネルを繋ぐ。"
+  },
+  "achievement.ae2.Networking3": {
+    "en": "Network Administrator",
+    "en_changed": false,
+    "ja": "ネットワーク管理者"
+  },
+  "achievement.ae2.Networking3.desc": {
+    "en": "Reach 2048 channels using devices on a network.",
+    "en_changed": false,
+    "ja": "ネットワークにデバイスを使って2048のチャンネルを繋ぐ。"
+  },
+  "achievement.ae2.P2P": {
+    "en": "Point to Point Networking",
+    "en_changed": false,
+    "ja": "ポイント・トゥ・ポイント・ネットワーク"
+  },
+  "achievement.ae2.P2P.desc": {
+    "en": "Craft a P2P Tunnel",
+    "en_changed": false,
+    "ja": "P2Pトンネルをクラフトする"
+  },
+  "achievement.ae2.PatternTerminal": {
+    "en": "Crafting Maestro",
+    "en_changed": false,
+    "ja": "クラフトの巨匠"
+  },
+  "achievement.ae2.PatternTerminal.desc": {
+    "en": "Craft a Pattern Encoding Terminal",
+    "en_changed": false,
+    "ja": "パターンターミナルをクラフトする"
+  },
+  "achievement.ae2.PortableCell": {
+    "en": "Storage Nomad",
+    "en_changed": false,
+    "ja": "ストレージ放浪者"
+  },
+  "achievement.ae2.PortableCell.desc": {
+    "en": "Craft a Portable Cell",
+    "en_changed": false,
+    "ja": "ポータブルセルをクラフトする"
+  },
+  "achievement.ae2.Presses": {
+    "en": "Unknown Technology",
+    "en_changed": false,
+    "ja": "未知の技術"
+  },
+  "achievement.ae2.Presses.desc": {
+    "en": "Find all Processor Presses",
+    "en_changed": false,
+    "ja": "金型を見つける"
+  },
+  "achievement.ae2.QNB": {
+    "en": "Quantum Tunneling",
+    "en_changed": false,
+    "ja": "量子トンネル"
+  },
+  "achievement.ae2.QNB.desc": {
+    "en": "Craft a Quantum Link",
+    "en_changed": false,
+    "ja": "量子リンクをクラフトする"
+  },
+  "achievement.ae2.Recursive": {
+    "en": "Recursive Networking",
+    "en_changed": false,
+    "ja": "再帰的ネットワーク"
+  },
+  "achievement.ae2.Recursive.desc": {
+    "en": "Place a Storage Bus on an Interface.",
+    "en_changed": false,
+    "ja": "ストレージバスにインターフェースを設置する。"
+  },
+  "achievement.ae2.Root": {
+    "en": "Applied Energistics",
+    "en_changed": false,
+    "ja": "Applied Energistics"
+  },
+  "achievement.ae2.Root.desc": {
+    "en": "When a chest is simply not enough. Acquire Copper to start your AE2 adventure.",
+    "en_changed": false,
+    "ja": "チェストだけでは物足りないとき、銅を獲得してAE2の冒険を始めよう。"
+  },
+  "achievement.ae2.SpatialIO": {
+    "en": "Spatial Coordination",
+    "en_changed": false,
+    "ja": "空間座標"
+  },
+  "achievement.ae2.SpatialIO.desc": {
+    "en": "Craft a Spatial IO Port",
+    "en_changed": false,
+    "ja": "空間入出力ポートをクラフトする"
+  },
+  "achievement.ae2.SpatialIOExplorer": {
+    "en": "To boldly go",
+    "en_changed": false,
+    "ja": "大胆に"
+  },
+  "achievement.ae2.SpatialIOExplorer.desc": {
+    "en": "Get stored in a spatial storage cell",
+    "en_changed": false,
+    "ja": "空間ストレージセルに保管する"
+  },
+  "achievement.ae2.StorageBus": {
+    "en": "Limitless Potential",
+    "en_changed": false,
+    "ja": "無限の可能性"
+  },
+  "achievement.ae2.StorageBus.desc": {
+    "en": "Craft a Storage Bus",
+    "en_changed": false,
+    "ja": "ストレージバスをクラフトする"
+  },
+  "achievement.ae2.StorageCell": {
+    "en": "Better Than Chests",
+    "en_changed": false,
+    "ja": "チェストよりも優れてる"
+  },
+  "achievement.ae2.StorageCell.desc": {
+    "en": "Craft a Storage Cell",
+    "en_changed": false,
+    "ja": "ストレージセルをクラフトする"
+  },
+  "ae2.emi_integration.category_charger": {
+    "en": "Charger",
+    "en_changed": false,
+    "ja": "チャージャー"
+  },
+  "ae2.emi_integration.category_condenser": {
+    "en": "Condenser",
+    "en_changed": false,
+    "ja": "コンデンサー"
+  },
+  "ae2.emi_integration.category_entropy_manipulator": {
+    "en": "Entropy Manipulator",
+    "en_changed": false,
+    "ja": "エントロピーマニュピレーター"
+  },
+  "ae2.emi_integration.category_inscriber": {
+    "en": "Inscriber",
+    "en_changed": false,
+    "ja": "刻印機"
+  },
+  "ae2.guidebook.Close": {
+    "en": "Close",
+    "en_changed": false,
+    "ja": "閉じる"
+  },
+  "ae2.guidebook.ContentFrom": {
+    "en": "Content from",
+    "en_changed": false,
+    "ja": "コンテンツ提供元"
+  },
+  "ae2.guidebook.HideAnnotations": {
+    "en": "Hide Annotations",
+    "en_changed": false,
+    "ja": "アノテーションを非表示"
+  },
+  "ae2.guidebook.HistoryGoBack": {
+    "en": "Go back one page",
+    "en_changed": false,
+    "ja": "1ページ戻る"
+  },
+  "ae2.guidebook.HistoryGoForward": {
+    "en": "Go forward one page",
+    "en_changed": false,
+    "ja": "1ページ進む"
+  },
+  "ae2.guidebook.HoldToShow": {
+    "en": "Hold [%s] to open guide",
+    "en_changed": false,
+    "ja": "[%s]を長押ししてガイドを開く"
+  },
+  "ae2.guidebook.ResetView": {
+    "en": "Reset View",
+    "en_changed": false,
+    "ja": "表示をリセット"
+  },
+  "ae2.guidebook.Search": {
+    "en": "Search",
+    "en_changed": false,
+    "ja": "検索"
+  },
+  "ae2.guidebook.ShowAnnotations": {
+    "en": "Show Annotations",
+    "en_changed": false,
+    "ja": "アノテーションを表示"
+  },
+  "ae2.guidebook.ZoomIn": {
+    "en": "Zoom In",
+    "en_changed": false,
+    "ja": "拡大"
+  },
+  "ae2.guidebook.ZoomOut": {
+    "en": "Zoom Out",
+    "en_changed": false,
+    "ja": "縮小"
+  },
+  "ae2.permission_denied": {
+    "en": "You lack permission to access this.",
+    "en_changed": false,
+    "ja": "アクセスする権限がありません。"
+  },
+  "ae2.rei_jei_integration.budding_quartz_creation_and_worldgen": {
+    "en": "Budding quartz can be found in meteorites, or be regenerated using charged quartz in water.",
+    "en_changed": false,
+    "ja": "芽生えたクォーツは隕石で見つけられるか、水中でチャージ済みクォーツを使用して再生成できます。"
+  },
+  "ae2.rei_jei_integration.budding_quartz_decays_when_broken": {
+    "en": "Budding quartz decays when broken.",
+    "en_changed": false,
+    "ja": "芽生えたクォーツは破壊すると劣化します。"
+  },
+  "ae2.rei_jei_integration.buds_drop_dust_when_not_fully_grown": {
+    "en": "A quartz bud drops dust when not fully grown.",
+    "en_changed": false,
+    "ja": "クォーツの芽は完全に成長していない場合、ダストを落とします。"
+  },
+  "ae2.rei_jei_integration.certus_quartz_growth": {
+    "en": "Certus Quartz Growth",
+    "en_changed": false,
+    "ja": "ケルタスクォーツの成長度"
+  },
+  "ae2.rei_jei_integration.charger_required_power": {
+    "en": "%d turns or %d AE",
+    "en_changed": false,
+    "ja": "%d回転または%dAE"
+  },
+  "ae2.rei_jei_integration.consumed": {
+    "en": "Consumed",
+    "en_changed": false,
+    "ja": "消費"
+  },
+  "ae2.rei_jei_integration.crank_description": {
+    "en": "Attach the crank to a charger to power it manually.",
+    "en_changed": false,
+    "ja": "手動で給電するにはチャージャーへクランクを接続します。"
+  },
+  "ae2.rei_jei_integration.crystal_growth_accelerators_effect": {
+    "en": "Powered crystal growth accelerators speed up the growth of adjacent budding quartz.",
+    "en_changed": false,
+    "ja": "電力を供給した水晶成長加速器は、隣接する芽生えたクォーツの成長を加速させます。"
+  },
+  "ae2.rei_jei_integration.ctrl_click_to_craft": {
+    "en": "CTRL + click to craft unavailable items",
+    "en_changed": false,
+    "ja": "使用不可アイテムをクラフトするにはCTRLを押しながらクリック"
+  },
+  "ae2.rei_jei_integration.decay_chance": {
+    "en": "%d%% chance",
+    "en_changed": false,
+    "ja": "%d%%の確率"
+  },
+  "ae2.rei_jei_integration.encode_pattern": {
+    "en": "Encode pattern",
+    "en_changed": false,
+    "ja": "エンコードパターン"
+  },
+  "ae2.rei_jei_integration.entropy_manipulator_cool": {
+    "en": "Cool (%d AE)",
+    "en_changed": false,
+    "ja": "冷却 (%d AE)"
+  },
+  "ae2.rei_jei_integration.entropy_manipulator_heat": {
+    "en": "Heat (%d AE)",
+    "en_changed": false,
+    "ja": "加熱 (%d AE)"
+  },
+  "ae2.rei_jei_integration.explosion": {
+    "en": "Explosion",
+    "en_changed": false,
+    "ja": "爆発"
+  },
+  "ae2.rei_jei_integration.flawless_budding_quartz_description": {
+    "en": "Flawless budding quartz never decays when growing buds. It may only be found in meteorites.",
+    "en_changed": false,
+    "ja": "芽が成長しても、完璧な芽生えたクオーツは決して劣化しません。これは隕石の中でのみ見つけることができます。"
+  },
+  "ae2.rei_jei_integration.flowing_fluid_name": {
+    "en": "%s (flowing)",
+    "en_changed": false,
+    "ja": "%s (フローリング)"
+  },
+  "ae2.rei_jei_integration.fortune_applies": {
+    "en": "Fortune enchantment applies",
+    "en_changed": false,
+    "ja": "幸運のエンチャントが適用されます"
+  },
+  "ae2.rei_jei_integration.fully_grown_buds_drop_crystals": {
+    "en": "A fully grown quartz bud drops crystals.",
+    "en_changed": false,
+    "ja": "完全に成長したクォーツの芽は水晶をドロップします。"
+  },
+  "ae2.rei_jei_integration.has_encoded_ingredients": {
+    "en": "Highlighted elements are already craftable",
+    "en_changed": false,
+    "ja": "ハイライトされた要素はすでにクラフト可能"
+  },
+  "ae2.rei_jei_integration.imperfect_budding_quartz_decays": {
+    "en": "Imperfect budding quartz has a chance to decay when buds grow.",
+    "en_changed": false,
+    "ja": "不完全な芽生えたクォーツは、芽が成長すると劣化する可能性があります。"
+  },
+  "ae2.rei_jei_integration.incompatible_recipe": {
+    "en": "Incompatible recipe",
+    "en_changed": false,
+    "ja": "互換性のないレシピ"
+  },
+  "ae2.rei_jei_integration.missing_id": {
+    "en": "Cannot identify recipe",
+    "en_changed": false,
+    "ja": "レシピを特定できません"
+  },
+  "ae2.rei_jei_integration.missing_items": {
+    "en": "Missing items will be skipped",
+    "en_changed": false,
+    "ja": "不足しているアイテムはスキップされます"
+  },
+  "ae2.rei_jei_integration.move_items": {
+    "en": "Move items",
+    "en_changed": false,
+    "ja": "アイテムを移動"
+  },
+  "ae2.rei_jei_integration.no_items": {
+    "en": "Found no compatible items",
+    "en_changed": false,
+    "ja": "互換性のあるアイテムが見つかりませんでした"
+  },
+  "ae2.rei_jei_integration.no_output": {
+    "en": "Recipe has no output",
+    "en_changed": false,
+    "ja": "レシピには出力がありません"
+  },
+  "ae2.rei_jei_integration.p2p_api_attunement": {
+    "en": "Attune with any:",
+    "en_changed": false,
+    "ja": "あらゆるものに適合します:"
+  },
+  "ae2.rei_jei_integration.p2p_tag_attunement": {
+    "en": "Attune with any shown item",
+    "en_changed": false,
+    "ja": "表示された任意のアイテムに適合します"
+  },
+  "ae2.rei_jei_integration.p2p_tunnel_attunement": {
+    "en": "P2P Tunnel Attunement",
+    "en_changed": false,
+    "ja": "P2Pトンネルの適合"
+  },
+  "ae2.rei_jei_integration.quartz_buds_grow_on_budding_quartz": {
+    "en": "Quartz buds grow on budding quartz.",
+    "en_changed": false,
+    "ja": "クォーツの芽は芽生えたクォーツで成長します。"
+  },
+  "ae2.rei_jei_integration.recipe_too_large": {
+    "en": "Recipe larger than 3x3",
+    "en_changed": false,
+    "ja": "レシピが3x3より大きいです"
+  },
+  "ae2.rei_jei_integration.requires_processing_mode": {
+    "en": "Requires processing mode",
+    "en_changed": false,
+    "ja": "処理モードが必要です"
+  },
+  "ae2.rei_jei_integration.right_click": {
+    "en": "Right-Click",
+    "en_changed": false,
+    "ja": "右クリック"
+  },
+  "ae2.rei_jei_integration.shift_right_click": {
+    "en": "Shift+Right-Click",
+    "en_changed": false,
+    "ja": "Shift+右クリック"
+  },
+  "ae2.rei_jei_integration.silk_touch_prevents_decay_for_imperfect": {
+    "en": "Silk touch prevents decay for imperfect budding quartz.",
+    "en_changed": false,
+    "ja": "シルクタッチは不完全な芽生えたクォーツの劣化を防ぎます。"
+  },
+  "ae2.rei_jei_integration.spatial_io_never_causes_any_decay": {
+    "en": "Spatial I/O never causes any decay.",
+    "en_changed": false,
+    "ja": "空間入出力によって劣化が発生することはありません。"
+  },
+  "ae2.rei_jei_integration.submerge_in": {
+    "en": "Submerge in",
+    "en_changed": false,
+    "ja": "浸す"
+  },
+  "ae2.rei_jei_integration.transform_category": {
+    "en": "In-World Transformation",
+    "en_changed": false,
+    "ja": "ワールド内での変換"
+  },
+  "ae2.rei_jei_integration.will_craft": {
+    "en": "Will craft unavailable items",
+    "en_changed": false,
+    "ja": "使用できないアイテムをクラフトします"
+  },
+  "biome.ae2.spatial_storage": {
+    "en": "Spatial Storage",
+    "en_changed": false,
+    "ja": "空間ストレージ"
+  },
+  "block.ae2.16k_crafting_storage": {
+    "en": "16k Crafting Storage",
+    "en_changed": false,
+    "ja": "16k クラフトストレージ"
+  },
+  "block.ae2.1k_crafting_storage": {
+    "en": "1k Crafting Storage",
+    "en_changed": false,
+    "ja": "1k クラフトストレージ"
+  },
+  "block.ae2.256k_crafting_storage": {
+    "en": "256k Crafting Storage",
+    "en_changed": false,
+    "ja": "256k クラフトストレージ"
+  },
+  "block.ae2.4k_crafting_storage": {
+    "en": "4k Crafting Storage",
+    "en_changed": false,
+    "ja": "4k クラフトストレージ"
+  },
+  "block.ae2.64k_crafting_storage": {
+    "en": "64k Crafting Storage",
+    "en_changed": false,
+    "ja": "64k クラフトストレージ"
+  },
+  "block.ae2.cable_bus": {
+    "en": "AE2 Cable and/or Bus",
+    "en_changed": false,
+    "ja": "AE2ケーブルまたはバス"
+  },
+  "block.ae2.cell_workbench": {
+    "en": "Cell Workbench",
+    "en_changed": false,
+    "ja": "セル作業台"
+  },
+  "block.ae2.charger": {
+    "en": "Charger",
+    "en_changed": false,
+    "ja": "チャージャー"
+  },
+  "block.ae2.chest": {
+    "en": "ME Chest",
+    "en_changed": false,
+    "ja": "MEチェスト"
+  },
+  "block.ae2.chipped_budding_quartz": {
+    "en": "Chipped Budding Certus Quartz",
+    "en_changed": false,
+    "ja": "欠けた芽生えたケルタスクォーツ"
+  },
+  "block.ae2.chiseled_quartz_block": {
+    "en": "Chiseled Certus Quartz Block",
+    "en_changed": false,
+    "ja": "模様入りのケルタスクォーツブロック"
+  },
+  "block.ae2.chiseled_quartz_slab": {
+    "en": "Chiseled Certus Quartz Slab",
+    "en_changed": false,
+    "ja": "模様入りのケルタスクォーツのハーフブロック"
+  },
+  "block.ae2.chiseled_quartz_stairs": {
+    "en": "Chiseled Certus Quartz Stairs",
+    "en_changed": false,
+    "ja": "模様入りのケルタスクォーツの階段"
+  },
+  "block.ae2.chiseled_quartz_wall": {
+    "en": "Chiseled Certus Quartz Wall",
+    "en_changed": false,
+    "ja": "模様入りのケルタスクォーツの塀"
+  },
+  "block.ae2.condenser": {
+    "en": "Matter Condenser",
+    "en_changed": false,
+    "ja": "マターコンデンサー"
+  },
+  "block.ae2.controller": {
+    "en": "ME Controller",
+    "en_changed": false,
+    "ja": "MEコントローラー"
+  },
+  "block.ae2.crafting_accelerator": {
+    "en": "Crafting Co-Processing Unit",
+    "en_changed": false,
+    "ja": "並列クラフトユニット"
+  },
+  "block.ae2.crafting_monitor": {
+    "en": "Crafting Monitor",
+    "en_changed": false,
+    "ja": "クラフトモニター"
+  },
+  "block.ae2.crafting_unit": {
+    "en": "Crafting Unit",
+    "en_changed": false,
+    "ja": "クラフトユニット"
+  },
+  "block.ae2.crank": {
+    "en": "Wooden Crank",
+    "en_changed": false,
+    "ja": "木のクランク"
+  },
+  "block.ae2.creative_energy_cell": {
+    "en": "Creative Energy Cell",
+    "en_changed": false,
+    "ja": "クリエイティブエネルギーセル"
+  },
+  "block.ae2.crystal_resonance_generator": {
+    "en": "Crystal Resonance Generator",
+    "en_changed": false,
+    "ja": "水晶共振発生器"
+  },
+  "block.ae2.cut_quartz_block": {
+    "en": "Cut Certus Quartz Block",
+    "en_changed": false,
+    "ja": "切り込み入りのケルタスクォーツブロック"
+  },
+  "block.ae2.cut_quartz_slab": {
+    "en": "Cut Certus Quartz Slab",
+    "en_changed": false,
+    "ja": "切り込み入りのケルタスクォーツのハーフブロック"
+  },
+  "block.ae2.cut_quartz_stairs": {
+    "en": "Cut Certus Quartz Stairs",
+    "en_changed": false,
+    "ja": "切り込み入りのケルタスクォーツの階段"
+  },
+  "block.ae2.cut_quartz_wall": {
+    "en": "Cut Certus Quartz Wall",
+    "en_changed": false,
+    "ja": "切り込み入りのケルタスクォーツの塀"
+  },
+  "block.ae2.damaged_budding_quartz": {
+    "en": "Damaged Budding Certus Quartz",
+    "en_changed": false,
+    "ja": "壊れかけの芽生えたケルタスクォーツ"
+  },
+  "block.ae2.debug_chunk_loader": {
+    "en": "Dev.ChunkLoader",
+    "en_changed": false,
+    "ja": "開発用チャンクローダー"
+  },
+  "block.ae2.debug_cube_gen": {
+    "en": "Dev.CubeGen",
+    "en_changed": false,
+    "ja": "開発用キューブジェネレーター"
+  },
+  "block.ae2.debug_energy_gen": {
+    "en": "Dev.EnergyGen",
+    "en_changed": false,
+    "ja": "開発用エネルギージェネレーター"
+  },
+  "block.ae2.debug_item_gen": {
+    "en": "Dev.ItemGen",
+    "en_changed": false,
+    "ja": "開発用アイテムジェネレーター"
+  },
+  "block.ae2.debug_phantom_node": {
+    "en": "Dev.PhantomNode",
+    "en_changed": false,
+    "ja": "開発用ファントムノード"
+  },
+  "block.ae2.dense_energy_cell": {
+    "en": "Dense Energy Cell",
+    "en_changed": false,
+    "ja": "濃縮エネルギーセル"
+  },
+  "block.ae2.drive": {
+    "en": "ME Drive",
+    "en_changed": false,
+    "ja": "MEドライブ"
+  },
+  "block.ae2.energy_acceptor": {
+    "en": "Energy Acceptor",
+    "en_changed": false,
+    "ja": "エネルギーアクセプター"
+  },
+  "block.ae2.energy_cell": {
+    "en": "Energy Cell",
+    "en_changed": false,
+    "ja": "エネルギーセル"
+  },
+  "block.ae2.flawed_budding_quartz": {
+    "en": "Flawed Budding Certus Quartz",
+    "en_changed": false,
+    "ja": "傷ついた芽生えたケルタスクォーツ"
+  },
+  "block.ae2.flawless_budding_quartz": {
+    "en": "Flawless Budding Certus Quartz",
+    "en_changed": false,
+    "ja": "完璧な芽生えたケルタスクォーツ"
+  },
+  "block.ae2.fluix_block": {
+    "en": "Fluix Block",
+    "en_changed": false,
+    "ja": "フルーシュブロック"
+  },
+  "block.ae2.fluix_slab": {
+    "en": "Fluix Slab",
+    "en_changed": false,
+    "ja": "フルーシュのハーフブロック"
+  },
+  "block.ae2.fluix_stairs": {
+    "en": "Fluix Stairs",
+    "en_changed": false,
+    "ja": "フルーシュの階段"
+  },
+  "block.ae2.fluix_wall": {
+    "en": "Fluix Wall",
+    "en_changed": false,
+    "ja": "フルーシュの塀"
+  },
+  "block.ae2.growth_accelerator": {
+    "en": "Growth Accelerator",
+    "en_changed": false,
+    "ja": "成長加速器"
+  },
+  "block.ae2.inscriber": {
+    "en": "Inscriber",
+    "en_changed": false,
+    "ja": "刻印機"
+  },
+  "block.ae2.interface": {
+    "en": "ME Interface",
+    "en_changed": false,
+    "ja": "MEインターフェース"
+  },
+  "block.ae2.io_port": {
+    "en": "ME IO Port",
+    "en_changed": false,
+    "ja": "ME入出力ポート"
+  },
+  "block.ae2.large_quartz_bud": {
+    "en": "Large Certus Quartz Bud",
+    "en_changed": false,
+    "ja": "大きなケルタスクォーツの芽"
+  },
+  "block.ae2.light_detector": {
+    "en": "Light Detecting Fixture",
+    "en_changed": false,
+    "ja": "光検知器"
+  },
+  "block.ae2.matrix_frame": {
+    "en": "Matrix Frame",
+    "en_changed": false,
+    "ja": "マトリックスフレーム"
+  },
+  "block.ae2.medium_quartz_bud": {
+    "en": "Medium Certus Quartz Bud",
+    "en_changed": false,
+    "ja": "中くらいのケルタスクォーツの芽"
+  },
+  "block.ae2.molecular_assembler": {
+    "en": "Molecular Assembler",
+    "en_changed": false,
+    "ja": "分子組立機"
+  },
+  "block.ae2.mysterious_cube": {
+    "en": "Mysterious Cube",
+    "en_changed": false,
+    "ja": "神秘的なキューブ"
+  },
+  "block.ae2.not_so_mysterious_cube": {
+    "en": "Not So Mysterious Cube",
+    "en_changed": false,
+    "ja": "それほど神秘的ではないキューブ"
+  },
+  "block.ae2.paint": {
+    "en": "Paint",
+    "en_changed": false,
+    "ja": "ペイント"
+  },
+  "block.ae2.pattern_provider": {
+    "en": "ME Pattern Provider",
+    "en_changed": false,
+    "ja": "MEパターンプロバイダー"
+  },
+  "block.ae2.quantum_link": {
+    "en": "ME Quantum Link Chamber",
+    "en_changed": false,
+    "ja": "ME量子リンク室"
+  },
+  "block.ae2.quantum_ring": {
+    "en": "ME Quantum Ring",
+    "en_changed": false,
+    "ja": "ME量子リング"
+  },
+  "block.ae2.quartz_block": {
+    "en": "Certus Quartz Block",
+    "en_changed": false,
+    "ja": "ケルタスクォーツブロック"
+  },
+  "block.ae2.quartz_brick_slab": {
+    "en": "Certus Quartz Brick Slab",
+    "en_changed": false,
+    "ja": "ケルタスクォーツレンガのハーフブロック"
+  },
+  "block.ae2.quartz_brick_stairs": {
+    "en": "Certus Quartz Brick Stairs",
+    "en_changed": false,
+    "ja": "ケルタスクォーツレンガの階段"
+  },
+  "block.ae2.quartz_brick_wall": {
+    "en": "Certus Quartz Brick Wall",
+    "en_changed": false,
+    "ja": "ケルタスクォーツレンガの塀"
+  },
+  "block.ae2.quartz_bricks": {
+    "en": "Certus Quartz Bricks",
+    "en_changed": false,
+    "ja": "ケルタスクォーツレンガ"
+  },
+  "block.ae2.quartz_cluster": {
+    "en": "Certus Quartz Cluster",
+    "en_changed": false,
+    "ja": "ケルタスクォーツの塊"
+  },
+  "block.ae2.quartz_fixture": {
+    "en": "Charged Quartz Fixture",
+    "en_changed": false,
+    "ja": "チャージ済みケルタスクォーツ電灯"
+  },
+  "block.ae2.quartz_glass": {
+    "en": "Quartz Glass",
+    "en_changed": false,
+    "ja": "クォーツガラス"
+  },
+  "block.ae2.quartz_pillar": {
+    "en": "Certus Quartz Pillar",
+    "en_changed": false,
+    "ja": "ケルタスクォーツの柱ブロック"
+  },
+  "block.ae2.quartz_pillar_slab": {
+    "en": "Certus Quartz Pillar Slab",
+    "en_changed": false,
+    "ja": "ケルタスクォーツの柱のハーフブロック"
+  },
+  "block.ae2.quartz_pillar_stairs": {
+    "en": "Certus Quartz Pillar Stairs",
+    "en_changed": false,
+    "ja": "ケルタスクォーツの柱の階段"
+  },
+  "block.ae2.quartz_pillar_wall": {
+    "en": "Certus Quartz Pillar Wall",
+    "en_changed": false,
+    "ja": "ケルタスクォーツの柱の塀"
+  },
+  "block.ae2.quartz_slab": {
+    "en": "Certus Quartz Slab",
+    "en_changed": false,
+    "ja": "ケルタスクォーツのハーフブロック"
+  },
+  "block.ae2.quartz_stairs": {
+    "en": "Certus Quartz Stairs",
+    "en_changed": false,
+    "ja": "ケルタスクォーツの階段"
+  },
+  "block.ae2.quartz_vibrant_glass": {
+    "en": "Vibrant Quartz Glass",
+    "en_changed": false,
+    "ja": "彩光クォーツガラス"
+  },
+  "block.ae2.quartz_wall": {
+    "en": "Certus Quartz Wall",
+    "en_changed": false,
+    "ja": "ケルタスクォーツの塀"
+  },
+  "block.ae2.sky_stone_block": {
+    "en": "Sky Stone",
+    "en_changed": false,
+    "ja": "スカイストーン"
+  },
+  "block.ae2.sky_stone_brick": {
+    "en": "Sky Stone Brick",
+    "en_changed": false,
+    "ja": "スカイストーンレンガ"
+  },
+  "block.ae2.sky_stone_brick_slab": {
+    "en": "Sky Stone Brick Slab",
+    "en_changed": false,
+    "ja": "スカイストーンレンガのハーフブロック"
+  },
+  "block.ae2.sky_stone_brick_stairs": {
+    "en": "Sky Stone Brick Stairs",
+    "en_changed": false,
+    "ja": "スカイストーンレンガの階段"
+  },
+  "block.ae2.sky_stone_brick_wall": {
+    "en": "Sky Stone Brick Wall",
+    "en_changed": false,
+    "ja": "スカイストーンレンガの塀"
+  },
+  "block.ae2.sky_stone_chest": {
+    "en": "Sky Stone Chest",
+    "en_changed": false,
+    "ja": "スカイストーンチェスト"
+  },
+  "block.ae2.sky_stone_slab": {
+    "en": "Sky Stone Slab",
+    "en_changed": false,
+    "ja": "スカイストーンのハーフブロック"
+  },
+  "block.ae2.sky_stone_small_brick": {
+    "en": "Sky Stone Small Brick",
+    "en_changed": false,
+    "ja": "スカイストーン小レンガ"
+  },
+  "block.ae2.sky_stone_small_brick_slab": {
+    "en": "Sky Stone Small Brick Slab",
+    "en_changed": false,
+    "ja": "スカイストーン小レンガのハーフブロック"
+  },
+  "block.ae2.sky_stone_small_brick_stairs": {
+    "en": "Sky Stone Small Brick Stairs",
+    "en_changed": false,
+    "ja": "スカイストーン小レンガの階段"
+  },
+  "block.ae2.sky_stone_small_brick_wall": {
+    "en": "Sky Stone Small Brick Wall",
+    "en_changed": false,
+    "ja": "スカイストーン小レンガの塀"
+  },
+  "block.ae2.sky_stone_stairs": {
+    "en": "Sky Stone Stairs",
+    "en_changed": false,
+    "ja": "スカイストーンの階段"
+  },
+  "block.ae2.sky_stone_tank": {
+    "en": "Sky Stone Tank",
+    "en_changed": false,
+    "ja": "スカイストーンのタンク"
+  },
+  "block.ae2.sky_stone_wall": {
+    "en": "Sky Stone Wall",
+    "en_changed": false,
+    "ja": "スカイストーンの塀"
+  },
+  "block.ae2.small_quartz_bud": {
+    "en": "Small Certus Quartz Bud",
+    "en_changed": false,
+    "ja": "小さなケルタスクォーツの芽"
+  },
+  "block.ae2.smooth_quartz_block": {
+    "en": "Smooth Certus Quartz Block",
+    "en_changed": false,
+    "ja": "滑らかなケルタスクォーツブロック"
+  },
+  "block.ae2.smooth_quartz_slab": {
+    "en": "Smooth Certus Quartz Slab",
+    "en_changed": false,
+    "ja": "滑らかなケルタスクォーツのハーフブロック"
+  },
+  "block.ae2.smooth_quartz_stairs": {
+    "en": "Smooth Certus Quartz Stairs",
+    "en_changed": false,
+    "ja": "滑らかなケルタスクォーツの階段"
+  },
+  "block.ae2.smooth_quartz_wall": {
+    "en": "Smooth Certus Quartz Wall",
+    "en_changed": false,
+    "ja": "滑らかなケルタスクォーツの塀"
+  },
+  "block.ae2.smooth_sky_stone_block": {
+    "en": "Sky Stone Block",
+    "en_changed": false,
+    "ja": "スカイストーンブロック"
+  },
+  "block.ae2.smooth_sky_stone_chest": {
+    "en": "Sky Stone Block Chest",
+    "en_changed": false,
+    "ja": "スカイストーンブロックチェスト"
+  },
+  "block.ae2.smooth_sky_stone_slab": {
+    "en": "Sky Stone Block Slab",
+    "en_changed": false,
+    "ja": "スカイストーンブロックのハーフブロック"
+  },
+  "block.ae2.smooth_sky_stone_stairs": {
+    "en": "Sky Stone Block Stairs",
+    "en_changed": false,
+    "ja": "スカイストーンブロックの階段"
+  },
+  "block.ae2.smooth_sky_stone_wall": {
+    "en": "Sky Stone Block Wall",
+    "en_changed": false,
+    "ja": "スカイストーンブロックの塀"
+  },
+  "block.ae2.spatial_anchor": {
+    "en": "Spatial Anchor",
+    "en_changed": false,
+    "ja": "空間アンカー"
+  },
+  "block.ae2.spatial_io_port": {
+    "en": "Spatial IO Port",
+    "en_changed": false,
+    "ja": "空間入出力ポート"
+  },
+  "block.ae2.spatial_pylon": {
+    "en": "Spatial Pylon",
+    "en_changed": false,
+    "ja": "空間標識"
+  },
+  "block.ae2.tiny_tnt": {
+    "en": "Tiny TNT",
+    "en_changed": false,
+    "ja": "極小TNT"
+  },
+  "block.ae2.vibration_chamber": {
+    "en": "Vibration Chamber",
+    "en_changed": false,
+    "ja": "火力発電機"
+  },
+  "block.ae2.wireless_access_point": {
+    "en": "ME Wireless Access Point",
+    "en_changed": false,
+    "ja": "ME無線アクセスポイント"
+  },
+  "chat.ae2.AmmoDepleted": {
+    "en": "Ammo Depleted.",
+    "en_changed": false,
+    "ja": "弾薬がなくなりました。"
+  },
+  "chat.ae2.ChannelModeCurrent": {
+    "en": "Current channel mode: %s",
+    "en_changed": false,
+    "ja": "現在のチャンネルモード: %s"
+  },
+  "chat.ae2.ChannelModeSet": {
+    "en": "Channel mode set to %s. Updated %d grids.",
+    "en_changed": false,
+    "ja": "チャンネルモードが%sに設定されました。%d個のグリッドが更新されました。"
+  },
+  "chat.ae2.ChestCannotReadStorageCell": {
+    "en": "ME Chest cannot read storage cell.",
+    "en_changed": false,
+    "ja": "MEチェストがストレージセルを読み込めません。"
+  },
+  "chat.ae2.ClickToShowDetails": {
+    "en": "Click to show details",
+    "en_changed": false,
+    "ja": "クリックして詳細表示"
+  },
+  "chat.ae2.ClickToTeleport": {
+    "en": "Click to teleport into plot",
+    "en_changed": false,
+    "ja": "クリックしてプロットにテレポート"
+  },
+  "chat.ae2.CommunicationError": {
+    "en": "Error Communicating with Network.",
+    "en_changed": false,
+    "ja": "ネットワークとの通信中にエラーが発生しました。"
+  },
+  "chat.ae2.CompassTestSection": {
+    "en": "Section [y=%d-%d] %d: %b",
+    "en_changed": false,
+    "ja": "セクション [y=%d-%d] %d: %b"
+  },
+  "chat.ae2.DeviceNotLinked": {
+    "en": "Device is not linked.",
+    "en_changed": false,
+    "ja": "デバイスはリンクされていません。"
+  },
+  "chat.ae2.DeviceNotPowered": {
+    "en": "Device is low on power.",
+    "en_changed": false,
+    "ja": "デバイスの電力が低下しています。"
+  },
+  "chat.ae2.InvalidMachine": {
+    "en": "Could not restore configuration for an incompatible device.",
+    "en_changed": false,
+    "ja": "互換性のないデバイスの設定を復元できませんでした。"
+  },
+  "chat.ae2.InvalidMachinePartiallyRestored": {
+    "en": "Partially restored configuration for an incompatible device: %s.",
+    "en_changed": false,
+    "ja": "非互換デバイスの設定を部分的に復元しました: %s。"
+  },
+  "chat.ae2.LastTransition": {
+    "en": "Last Transition:",
+    "en_changed": false,
+    "ja": "最終遷移:"
+  },
+  "chat.ae2.LastTransitionUnknown": {
+    "en": "Last Transition unknown",
+    "en_changed": false,
+    "ja": "最終遷移は不明"
+  },
+  "chat.ae2.LinkedNetworkNotFound": {
+    "en": "Linked network cannot be found",
+    "en_changed": false,
+    "ja": "リンクされたネットワークが見つかりません"
+  },
+  "chat.ae2.LoadedSettings": {
+    "en": "Loaded device configuration from memory card.",
+    "en_changed": false,
+    "ja": "メモリーカードからデバイス構成を読み込みました。"
+  },
+  "chat.ae2.MachineNotPowered": {
+    "en": "Machine is not powered.",
+    "en_changed": false,
+    "ja": "マシンの電源が入っていません。"
+  },
+  "chat.ae2.MaxUpgradesInstalled": {
+    "en": "The upgrade capacity of this machine has been reached.",
+    "en_changed": false,
+    "ja": "このマシンのアップグレード容量に達しました。"
+  },
+  "chat.ae2.MaxUpgradesOfTypeInstalled": {
+    "en": "No further upgrade cards of this type can be installed.",
+    "en_changed": false,
+    "ja": "これ以上このタイプのアップグレードカードをインストールできません。"
+  },
+  "chat.ae2.MinecraftProfile": {
+    "en": "Minecraft profile (%s)",
+    "en_changed": false,
+    "ja": "マインクラフトプロファイル (%s)"
+  },
+  "chat.ae2.MissingBlankPatterns": {
+    "en": "Not enough blank pattern to restore patterns (missing %d).",
+    "en_changed": false,
+    "ja": "パターンを復元するのに十分な空白パターン(%d)がありません。"
+  },
+  "chat.ae2.MissingUpgrades": {
+    "en": "Not enough %s to restore upgrades (missing %d).",
+    "en_changed": false,
+    "ja": "アップグレードを復元するために%s(%d)が足りません。"
+  },
+  "chat.ae2.NoLastTransition": {
+    "en": "This plot doesn't have a last known transition.",
+    "en_changed": false,
+    "ja": "このプロットには最後に認識された遷移がありません。"
+  },
+  "chat.ae2.NoSpatialIOLevel": {
+    "en": "The spatial I/O level is missing: %s",
+    "en_changed": false,
+    "ja": "空間入出力レベルが不足しています: %s"
+  },
+  "chat.ae2.NoSpatialIOPlots": {
+    "en": "There are no spatial I/O plots.",
+    "en_changed": false,
+    "ja": "空間入出力プロットはありません。"
+  },
+  "chat.ae2.NotInSpatialStorageLevel": {
+    "en": "Must be within the spatial storage level.",
+    "en_changed": false,
+    "ja": "空間ストレージレベル内に収める必要があります。"
+  },
+  "chat.ae2.NotStorageCell": {
+    "en": "Storage cell items don't implement the storage cell interface!",
+    "en_changed": false,
+    "ja": "ストレージセルアイテムはストレージセルインターフェースを実装していません！"
+  },
+  "chat.ae2.OnlyEmptyCellsCanBeDisassembled": {
+    "en": "Only empty storage cells can be disassembled.",
+    "en_changed": false,
+    "ja": "分解できるのは空のストレージセルのみです。"
+  },
+  "chat.ae2.Origin": {
+    "en": "Origin",
+    "en_changed": false,
+    "ja": "原点"
+  },
+  "chat.ae2.OutOfRange": {
+    "en": "Wireless Out Of Range.",
+    "en_changed": false,
+    "ja": "無線が範囲外です。"
+  },
+  "chat.ae2.Owner": {
+    "en": "Owner",
+    "en_changed": false,
+    "ja": "所有者"
+  },
+  "chat.ae2.PlayerConnected": {
+    "en": "%s [Connected]",
+    "en_changed": false,
+    "ja": "%s [接続しました]"
+  },
+  "chat.ae2.PlayerDisconnected": {
+    "en": "%s [Disconnected]",
+    "en_changed": false,
+    "ja": "%s [切断しました]"
+  },
+  "chat.ae2.Plot": {
+    "en": "Plot",
+    "en_changed": false,
+    "ja": "プロット"
+  },
+  "chat.ae2.PlotID": {
+    "en": "Plot ID",
+    "en_changed": false,
+    "ja": "プロットID"
+  },
+  "chat.ae2.PlotNotFound": {
+    "en": "Plot not found: %d",
+    "en_changed": false,
+    "ja": "プロットが見つかりません: %d"
+  },
+  "chat.ae2.PlotNotFoundForCurrentPosition": {
+    "en": "Couldn't find a plot for the current position.",
+    "en_changed": false,
+    "ja": "現在の位置のプロットが見つかりませんでした。"
+  },
+  "chat.ae2.RegionFile": {
+    "en": "Region file",
+    "en_changed": false,
+    "ja": "リージョンファイル"
+  },
+  "chat.ae2.ResetSettings": {
+    "en": "New device configuration created and copied to memory card.",
+    "en_changed": false,
+    "ja": "新しいデバイス構成が作成され、メモリーカードにコピーされました。"
+  },
+  "chat.ae2.SavedSettings": {
+    "en": "Copied current device configuration to memory card.",
+    "en_changed": false,
+    "ja": "現在のデバイス構成をメモリーカードにコピーしました。"
+  },
+  "chat.ae2.SettingCleared": {
+    "en": "Memory card cleared.",
+    "en_changed": false,
+    "ja": "メモリーカードを消去しました。"
+  },
+  "chat.ae2.Size": {
+    "en": "Size",
+    "en_changed": false,
+    "ja": "サイズ"
+  },
+  "chat.ae2.Source": {
+    "en": "Source",
+    "en_changed": false,
+    "ja": "起点"
+  },
+  "chat.ae2.SourceLink": {
+    "en": "%s - %s to %s",
+    "en_changed": false,
+    "ja": "%s - %s から %s"
+  },
+  "chat.ae2.SpecialThanks": {
+    "en": "Special thanks to %s",
+    "en_changed": false,
+    "ja": "スペシャルサンクス: %s"
+  },
+  "chat.ae2.TestWorldNotInCreativeMode": {
+    "en": "Command can only be used in creative mode.",
+    "en_changed": false,
+    "ja": "コマンドはクリエイティブモードでのみ使用できます。"
+  },
+  "chat.ae2.TestWorldNotInSuperflat": {
+    "en": "A test world can only be set up in a Superflat world!",
+    "en_changed": false,
+    "ja": "テストワールドはスーパーフラットワールドでのみ設定できます。"
+  },
+  "chat.ae2.TestWorldSetupComplete": {
+    "en": "Test world setup completed in %s",
+    "en_changed": false,
+    "ja": "テストワールドのセットアップが %sで完了しました"
+  },
+  "chat.ae2.TestWorldSetupFailed": {
+    "en": "Setting up the test world failed: %s",
+    "en_changed": false,
+    "ja": "テストワールドのセットアップに失敗しました: %s"
+  },
+  "chat.ae2.Unknown": {
+    "en": "Unknown",
+    "en_changed": false,
+    "ja": "不明"
+  },
+  "chat.ae2.UnknownAE2Player": {
+    "en": "Unknown AE2 Player (%s)",
+    "en_changed": false,
+    "ja": "不明なAE2プレイヤー (%s)"
+  },
+  "chat.ae2.UnknownHotkey": {
+    "en": "Unknown Hotkey: ",
+    "en_changed": false,
+    "ja": "不明なホットキー: "
+  },
+  "chat.ae2.UnsupportedUpgrade": {
+    "en": "This upgrade is not supported by this machine.",
+    "en_changed": false,
+    "ja": "このアップグレードはこのマシンではサポートされていません。"
+  },
+  "chat.ae2.When": {
+    "en": "When",
+    "en_changed": false,
+    "ja": "日時"
+  },
+  "chat.ae2.isNowLocked": {
+    "en": "Monitor is now Locked.",
+    "en_changed": false,
+    "ja": "モニターはロックされました。"
+  },
+  "chat.ae2.isNowUnlocked": {
+    "en": "Monitor is now Unlocked.",
+    "en_changed": false,
+    "ja": "モニターのロックが解除されました。"
+  },
+  "commands.ae2.ChunkLoggerOff": {
+    "en": "Chunk Logging is now off",
+    "en_changed": false,
+    "ja": "チャンクロギング: オフ"
+  },
+  "commands.ae2.ChunkLoggerOn": {
+    "en": "Chunk Logging is now on",
+    "en_changed": false,
+    "ja": "チャンクロギング: オン"
+  },
+  "commands.ae2.permissions": {
+    "en": "You do not have adequate permissions to run this command.",
+    "en_changed": false,
+    "ja": "このコマンドを実行するための権限がありません。"
+  },
+  "commands.ae2.usage": {
+    "en": "Commands provided by Applied Energistics 2 - use /ae2 list for a list, and /ae2 help _____ for help with a command.",
+    "en_changed": false,
+    "ja": "Applied Energistics 2によるコマンド - /ae2 list でリストを表示、/ae2 help _____ でヘルプを表示。"
+  },
+  "config.jade.plugin_ae2.charger": {
+    "en": "AE2 Charger",
+    "en_changed": false,
+    "ja": "AE2チャージャー"
+  },
+  "config.jade.plugin_ae2.crafting_monitor": {
+    "en": "AE2 Crafting Monitor",
+    "en_changed": false,
+    "ja": "AE2クラフトモニター"
+  },
+  "config.jade.plugin_ae2.debug": {
+    "en": "AE2 Debug Info",
+    "en_changed": false,
+    "ja": "AE2デバッグ情報"
+  },
+  "config.jade.plugin_ae2.grid_node_state": {
+    "en": "AE2 Network State",
+    "en_changed": false,
+    "ja": "AE2ネットワーク状態"
+  },
+  "config.jade.plugin_ae2.part_icon": {
+    "en": "AE2 Part Icon",
+    "en_changed": false,
+    "ja": "AE2パートアイコン"
+  },
+  "config.jade.plugin_ae2.part_mod_name": {
+    "en": "AE2 Mod Name",
+    "en_changed": false,
+    "ja": "AE2 MOD名"
+  },
+  "config.jade.plugin_ae2.part_name": {
+    "en": "AE2 Part Name",
+    "en_changed": false,
+    "ja": "AE2パーツ名"
+  },
+  "config.jade.plugin_ae2.part_tooltip": {
+    "en": "AE2 Part Tooltip",
+    "en_changed": false,
+    "ja": "AE2パーツツールチップ"
+  },
+  "config.jade.plugin_ae2.pattern_provider": {
+    "en": "AE2 Pattern Provider",
+    "en_changed": false,
+    "ja": "AE2パターンプロバイダー"
+  },
+  "config.jade.plugin_ae2.power_storage": {
+    "en": "AE2 Power State",
+    "en_changed": false,
+    "ja": "AE2電力状態"
+  },
+  "dimension.ae2.spatial_storage": {
+    "en": "Spatial Storage",
+    "en_changed": false,
+    "ja": "空間ストレージ"
+  },
+  "entity.ae2.tiny_tnt_primed": {
+    "en": "Tiny TNT Primed",
+    "en_changed": false,
+    "ja": "極小TNTが起爆"
+  },
+  "entity.minecraft.villager.fluix_researcher": {
+    "en": "Fluix Researcher",
+    "en_changed": false,
+    "ja": "フルーシュ研究員"
+  },
+  "gui.ae2.AdjacentToDifferentMachines": {
+    "en": "Adjacent to Different Machines",
+    "en_changed": false,
+    "ja": "異なるマシンに隣接しています"
+  },
+  "gui.ae2.And": {
+    "en": "and",
+    "en_changed": false,
+    "ja": "と"
+  },
+  "gui.ae2.AttachedTo": {
+    "en": "Attached to: %s",
+    "en_changed": false,
+    "ja": "アタッチ: %s"
+  },
+  "gui.ae2.AutoCrafting": {
+    "en": "Auto-Crafting",
+    "en_changed": false,
+    "ja": "自動クラフト"
+  },
+  "gui.ae2.Automatic": {
+    "en": "Automatic",
+    "en_changed": false,
+    "ja": "自動"
+  },
+  "gui.ae2.Black": {
+    "en": "Black",
+    "en_changed": false,
+    "ja": "黒色"
+  },
+  "gui.ae2.Blank": {
+    "en": "Blank",
+    "en_changed": false,
+    "ja": "空"
+  },
+  "gui.ae2.Blue": {
+    "en": "Blue",
+    "en_changed": false,
+    "ja": "青色"
+  },
+  "gui.ae2.Brown": {
+    "en": "Brown",
+    "en_changed": false,
+    "ja": "茶色"
+  },
+  "gui.ae2.BytesUsed": {
+    "en": "%s Bytes Used",
+    "en_changed": false,
+    "ja": "%s バイト使用済み"
+  },
+  "gui.ae2.CPUs": {
+    "en": "CPU",
+    "en_changed": false,
+    "ja": "CPU"
+  },
+  "gui.ae2.CalculatingWait": {
+    "en": "Calculating Please Wait...",
+    "en_changed": false,
+    "ja": "計算中 しばらくお待ち下さい..."
+  },
+  "gui.ae2.CanBeEnchanted": {
+    "en": "Can be enchanted",
+    "en_changed": false,
+    "ja": "エンチャント可能"
+  },
+  "gui.ae2.Cancel": {
+    "en": "Cancel",
+    "en_changed": false,
+    "ja": "キャンセル"
+  },
+  "gui.ae2.CantFitInsideStorageCell": {
+    "en": "This item does not fit in other storage cells",
+    "en_changed": false,
+    "ja": "このアイテムは他のストレージセルに収まりません"
+  },
+  "gui.ae2.CantStoreItems": {
+    "en": "Can't Store Contents!",
+    "en_changed": false,
+    "ja": "コンテンツを保存できません！"
+  },
+  "gui.ae2.CellWorkbench": {
+    "en": "Cell Workbench",
+    "en_changed": false,
+    "ja": "セル作業台"
+  },
+  "gui.ae2.CertusQuartzObtain": {
+    "en": "Certus Quartz is grown by the various Budding Certus Quartz blocks, which can be found in meteors, or crafted from regular Certus Quartz blocks.",
+    "en_changed": false,
+    "ja": "ケルタスクォーツは、隕石から見つかる様々なケルタスクォーツブロック、または通常のケルタスクォーツブロックからクラフトされる芽生えたケルタスクォーツブロックによって成長します。"
+  },
+  "gui.ae2.ChannelEnergyDrain": {
+    "en": "Channel Passive Drain: %s",
+    "en_changed": false,
+    "ja": "チャンネル受動排出: %s"
+  },
+  "gui.ae2.Chest": {
+    "en": "ME Chest",
+    "en_changed": false,
+    "ja": "MEチェスト"
+  },
+  "gui.ae2.Clean": {
+    "en": "Clean",
+    "en_changed": false,
+    "ja": "消去"
+  },
+  "gui.ae2.CompatibleUpgrade": {
+    "en": "%s (%s)",
+    "en_changed": false,
+    "ja": "%s (%s)"
+  },
+  "gui.ae2.CompatibleUpgrades": {
+    "en": "Compatible Upgrades:",
+    "en_changed": false,
+    "ja": "互換性のあるアップグレード:"
+  },
+  "gui.ae2.Condenser": {
+    "en": "Matter Condenser",
+    "en_changed": false,
+    "ja": "マターコンデンサー"
+  },
+  "gui.ae2.Config": {
+    "en": "Config",
+    "en_changed": false,
+    "ja": "コンフィグ"
+  },
+  "gui.ae2.ConfirmCraftCpuStatus": {
+    "en": "Storage: %s : Co Processors: %s",
+    "en_changed": false,
+    "ja": "ストレージ: %s : 並列プロセッサ: %s"
+  },
+  "gui.ae2.ConfirmCraftNoCpu": {
+    "en": "Storage: N/A : Co Processors: N/A",
+    "en_changed": false,
+    "ja": "ストレージ: N/A : 並列プロセッサ: N/A"
+  },
+  "gui.ae2.CopyMode": {
+    "en": "Copy Mode",
+    "en_changed": false,
+    "ja": "コピーモード"
+  },
+  "gui.ae2.CopyModeDesc": {
+    "en": "Controls if the contents of the configuration pane are cleared when you remove the cell.",
+    "en_changed": false,
+    "ja": "セルを削除するときに構成ペインの内容をクリアするかどうかをコントロールします。"
+  },
+  "gui.ae2.CraftErrorCpuBusy": {
+    "en": "The selected CPU is already working on another job.",
+    "en_changed": false,
+    "ja": "選択したCPUはすでに他のジョブで使用されています。"
+  },
+  "gui.ae2.CraftErrorCpuOffline": {
+    "en": "The selected CPU is offline.",
+    "en_changed": false,
+    "ja": "選択したCPUはオフラインです。"
+  },
+  "gui.ae2.CraftErrorCpuTooSmall": {
+    "en": "The selected CPU does not have enough storage.",
+    "en_changed": false,
+    "ja": "選択したCPUのストレージが不足しています。"
+  },
+  "gui.ae2.CraftErrorIncompletePlan": {
+    "en": "An incomplete plan cannot be submitted.",
+    "en_changed": false,
+    "ja": "不完全な計画は提出できません。"
+  },
+  "gui.ae2.CraftErrorMissingIngredient": {
+    "en": "Some ingredients could not be extracted from the network.",
+    "en_changed": false,
+    "ja": "ネットワークから一部の成分を抽出できませんでした。"
+  },
+  "gui.ae2.CraftErrorNoCpuFound": {
+    "en": "There are no crafting CPUs on the network.",
+    "en_changed": false,
+    "ja": "ネットワーク上にクラフトCPUがありません。"
+  },
+  "gui.ae2.CraftErrorNoSuitableCpu": {
+    "en": "None of the crafting CPUs are suitable for this job.",
+    "en_changed": false,
+    "ja": "このジョブに適したクラフトCPUはありません。"
+  },
+  "gui.ae2.CraftErrorNoSuitableCpuBusy": {
+    "en": "%d busy",
+    "en_changed": false,
+    "ja": "%dがビジー"
+  },
+  "gui.ae2.CraftErrorNoSuitableCpuExcluded": {
+    "en": "%d excluded",
+    "en_changed": false,
+    "ja": "%dが除外済み"
+  },
+  "gui.ae2.CraftErrorNoSuitableCpuOffline": {
+    "en": "%d offline",
+    "en_changed": false,
+    "ja": "%dがオフライン"
+  },
+  "gui.ae2.CraftErrorNoSuitableCpuTooSmall": {
+    "en": "%d too small",
+    "en_changed": false,
+    "ja": "%dが小さすぎる"
+  },
+  "gui.ae2.CraftErrorReplan": {
+    "en": "Replan",
+    "en_changed": false,
+    "ja": "再計画"
+  },
+  "gui.ae2.CraftErrorRetry": {
+    "en": "Retry",
+    "en_changed": false,
+    "ja": "再試行"
+  },
+  "gui.ae2.Crafting": {
+    "en": "Crafting: %s",
+    "en_changed": false,
+    "ja": "クラフト: %s"
+  },
+  "gui.ae2.CraftingCPUs": {
+    "en": "Crafting CPUs",
+    "en_changed": false,
+    "ja": "クラフトCPU"
+  },
+  "gui.ae2.CraftingInterface": {
+    "en": "ME Pattern Provider",
+    "en_changed": false,
+    "ja": "MEパターンプロバイダー"
+  },
+  "gui.ae2.CraftingLockIsLocked": {
+    "en": "Crafting is locked",
+    "en_changed": false,
+    "ja": "クラフトはロックされています"
+  },
+  "gui.ae2.CraftingLockIsUnlocked": {
+    "en": "Crafting is unlocked",
+    "en_changed": false,
+    "ja": "クラフトがアンロックされました"
+  },
+  "gui.ae2.CraftingPattern": {
+    "en": "Crafting Patterns",
+    "en_changed": false,
+    "ja": "クラフトパターン"
+  },
+  "gui.ae2.CraftingPlan": {
+    "en": "Crafting Plan - %s",
+    "en_changed": false,
+    "ja": "クラフト計画 - %s"
+  },
+  "gui.ae2.CraftingStatus": {
+    "en": "Crafting Status",
+    "en_changed": false,
+    "ja": "クラフト状況"
+  },
+  "gui.ae2.CraftingTerminal": {
+    "en": "Crafting Terminal",
+    "en_changed": false,
+    "ja": "クラフトターミナル"
+  },
+  "gui.ae2.Crafts": {
+    "en": "Crafts",
+    "en_changed": false,
+    "ja": "クラフト"
+  },
+  "gui.ae2.CreativeTab": {
+    "en": "Applied Energistics 2",
+    "en_changed": false,
+    "ja": "Applied Energistics 2"
+  },
+  "gui.ae2.CreativeTabFacades": {
+    "en": "Applied Energistics 2 - Facades",
+    "en_changed": false,
+    "ja": "Applied Energistics 2 - 外装"
+  },
+  "gui.ae2.Cyan": {
+    "en": "Cyan",
+    "en_changed": false,
+    "ja": "空色"
+  },
+  "gui.ae2.Deprecated": {
+    "en": "Deprecated",
+    "en_changed": false,
+    "ja": "非推奨"
+  },
+  "gui.ae2.Drive": {
+    "en": "ME Drive",
+    "en_changed": false,
+    "ja": "MEドライブ"
+  },
+  "gui.ae2.ETAFormat": {
+    "en": "HH:mm:ss",
+    "en_changed": false,
+    "ja": "HH:mm:ss"
+  },
+  "gui.ae2.Efficiency": {
+    "en": "Efficiency: %s%%",
+    "en_changed": false,
+    "ja": "効率: %s%%"
+  },
+  "gui.ae2.Empty": {
+    "en": "Empty",
+    "en_changed": false,
+    "ja": "空"
+  },
+  "gui.ae2.Encoded": {
+    "en": "Encoded",
+    "en_changed": false,
+    "ja": "エンコード済み"
+  },
+  "gui.ae2.EnergyDrain": {
+    "en": "Passive Drain: %s",
+    "en_changed": false,
+    "ja": "受動排出: %s"
+  },
+  "gui.ae2.EnergyGenerationCapacity": {
+    "en": "Generation Capacity: %s",
+    "en_changed": false,
+    "ja": "生成能力: %s"
+  },
+  "gui.ae2.EnergyLevelEmitter": {
+    "en": "ME Energy Level Emitter",
+    "en_changed": false,
+    "ja": "MEエネルギーレベルエミッター"
+  },
+  "gui.ae2.Excluded": {
+    "en": "Excluded",
+    "en_changed": false,
+    "ja": "除外済み"
+  },
+  "gui.ae2.ExportBus": {
+    "en": "ME Export Bus",
+    "en_changed": false,
+    "ja": "MEエクスポートバス"
+  },
+  "gui.ae2.ExportBusFluids": {
+    "en": "ME Fluid Export Bus",
+    "en_changed": false,
+    "ja": "ME流体エクスポートバス"
+  },
+  "gui.ae2.ExternalStorage": {
+    "en": "External Storage (%s)",
+    "en_changed": false,
+    "ja": "外部ストレージ (%s)"
+  },
+  "gui.ae2.Facade": {
+    "en": "Facade (%s)",
+    "en_changed": false,
+    "ja": "外装 (%s)"
+  },
+  "gui.ae2.FacadeCrafting": {
+    "en": "Facade Crafting",
+    "en_changed": false,
+    "ja": "外装クラフト中"
+  },
+  "gui.ae2.Fluids": {
+    "en": "Fluids",
+    "en_changed": false,
+    "ja": "流体"
+  },
+  "gui.ae2.Fluix": {
+    "en": "Fluix",
+    "en_changed": false,
+    "ja": "フルーシュ"
+  },
+  "gui.ae2.FormationPlane": {
+    "en": "Formation Plane",
+    "en_changed": false,
+    "ja": "形成プレーン"
+  },
+  "gui.ae2.FromStorage": {
+    "en": "Available: %s",
+    "en_changed": false,
+    "ja": "有効: %s"
+  },
+  "gui.ae2.Fuzzy": {
+    "en": "Fuzzy",
+    "en_changed": false,
+    "ja": "あいまい"
+  },
+  "gui.ae2.Gray": {
+    "en": "Gray",
+    "en_changed": false,
+    "ja": "灰色"
+  },
+  "gui.ae2.Green": {
+    "en": "Green",
+    "en_changed": false,
+    "ja": "緑色"
+  },
+  "gui.ae2.IOBuses": {
+    "en": "ME Import/Export Bus",
+    "en_changed": false,
+    "ja": "MEインポート/エクスポートバス"
+  },
+  "gui.ae2.IOPort": {
+    "en": "ME IO Port",
+    "en_changed": false,
+    "ja": "ME入出力ポート"
+  },
+  "gui.ae2.ImportBus": {
+    "en": "ME Import Bus",
+    "en_changed": false,
+    "ja": "MEインポートバス"
+  },
+  "gui.ae2.ImportBusFluids": {
+    "en": "ME Fluid Import Bus",
+    "en_changed": false,
+    "ja": "ME流体インポートバス"
+  },
+  "gui.ae2.InWorldCrafting": {
+    "en": "AE2 In World Crafting",
+    "en_changed": false,
+    "ja": "AE2のワールド内のクラフト"
+  },
+  "gui.ae2.Included": {
+    "en": "Included",
+    "en_changed": false,
+    "ja": "付属済み"
+  },
+  "gui.ae2.IncreasedEnergyUseFromEnchants": {
+    "en": "Enchants increase energy use",
+    "en_changed": false,
+    "ja": "エンチャントはエネルギー消費量を増やします"
+  },
+  "gui.ae2.Inscriber": {
+    "en": "Inscriber",
+    "en_changed": false,
+    "ja": "刻印機"
+  },
+  "gui.ae2.Installed": {
+    "en": "Installed: %s",
+    "en_changed": false,
+    "ja": "インストール済み: %s"
+  },
+  "gui.ae2.Interface": {
+    "en": "ME Interface",
+    "en_changed": false,
+    "ja": "MEインターフェース"
+  },
+  "gui.ae2.Interfaces": {
+    "en": "ME Interfaces",
+    "en_changed": false,
+    "ja": "MEインターフェース"
+  },
+  "gui.ae2.IntrinsicEnchant": {
+    "en": "Always has at least %s",
+    "en_changed": false,
+    "ja": "常に少なくとも%sがあります"
+  },
+  "gui.ae2.InvalidNumber": {
+    "en": "Please enter a number or a mathematical expression e.g. : 3*4",
+    "en_changed": false,
+    "ja": "数値または数式を入力してください。例: 3*4"
+  },
+  "gui.ae2.InvalidPattern": {
+    "en": "Invalid Pattern",
+    "en_changed": false,
+    "ja": "無効なパターン"
+  },
+  "gui.ae2.InvalidSingularity": {
+    "en": "Invalid Singularity",
+    "en_changed": false,
+    "ja": "無効なシンギュラリティ"
+  },
+  "gui.ae2.Items": {
+    "en": "Items",
+    "en_changed": false,
+    "ja": "アイテム"
+  },
+  "gui.ae2.LargeFontCraft": {
+    "en": "+",
+    "en_changed": false,
+    "ja": "+"
+  },
+  "gui.ae2.LevelEmitter": {
+    "en": "ME Level Emitter",
+    "en_changed": false,
+    "ja": "MEレベルエミッター"
+  },
+  "gui.ae2.LightBlue": {
+    "en": "Light Blue",
+    "en_changed": false,
+    "ja": "空色"
+  },
+  "gui.ae2.LightGray": {
+    "en": "Light Gray",
+    "en_changed": false,
+    "ja": "薄灰色"
+  },
+  "gui.ae2.Lime": {
+    "en": "Lime",
+    "en_changed": false,
+    "ja": "黄緑色"
+  },
+  "gui.ae2.Linked": {
+    "en": "Linked",
+    "en_changed": false,
+    "ja": "リンク済み"
+  },
+  "gui.ae2.Lumen": {
+    "en": "Lumen",
+    "en_changed": false,
+    "ja": "ルーメン"
+  },
+  "gui.ae2.MENetworkStorage": {
+    "en": "ME Network Storage",
+    "en_changed": false,
+    "ja": "MEネットワークストレージ"
+  },
+  "gui.ae2.Magenta": {
+    "en": "Magenta",
+    "en_changed": false,
+    "ja": "赤紫色"
+  },
+  "gui.ae2.MaxPower": {
+    "en": "Max Power: %s",
+    "en_changed": false,
+    "ja": "最大電力: %s"
+  },
+  "gui.ae2.Missing": {
+    "en": "Missing: %s",
+    "en_changed": false,
+    "ja": "不足: %s"
+  },
+  "gui.ae2.MolecularAssembler": {
+    "en": "Molecular Assembler",
+    "en_changed": false,
+    "ja": "分子組立機"
+  },
+  "gui.ae2.MultipleOutputs": {
+    "en": "%1$d%% second, %2$d%% third output.",
+    "en_changed": false,
+    "ja": "2番目 %1$d%%、3番目の出力率 %2$d%%。"
+  },
+  "gui.ae2.MysteriousQuote": {
+    "en": "\"Through others we become ourselves.\"",
+    "en_changed": false,
+    "ja": "「他者を通して自分自身になる。」"
+  },
+  "gui.ae2.NetworkDetails": {
+    "en": "Network Details (%d Channels)",
+    "en_changed": false,
+    "ja": "ネットワークの詳細 (%dチャンネル)"
+  },
+  "gui.ae2.NetworkTool": {
+    "en": "Network Tool",
+    "en_changed": false,
+    "ja": "ネットワークツール"
+  },
+  "gui.ae2.Next": {
+    "en": "Next",
+    "en_changed": false,
+    "ja": "次"
+  },
+  "gui.ae2.No": {
+    "en": "No",
+    "en_changed": false,
+    "ja": "いいえ"
+  },
+  "gui.ae2.NoChannel": {
+    "en": "Missing Channel",
+    "en_changed": false,
+    "ja": "チャンネルがありません"
+  },
+  "gui.ae2.NoCraftingCPUs": {
+    "en": "No Crafting CPUs are Available",
+    "en_changed": false,
+    "ja": "クラフトCPUが有効ではありません"
+  },
+  "gui.ae2.NoCraftingJobs": {
+    "en": "No Crafting Job Active",
+    "en_changed": false,
+    "ja": "有効なクラフトジョブはありません"
+  },
+  "gui.ae2.NoSecondOutput": {
+    "en": "No Secondary Output",
+    "en_changed": false,
+    "ja": "2番目の出力無し"
+  },
+  "gui.ae2.NotSoMysteriousQuote": {
+    "en": "\"So far, no matter how close.\"",
+    "en_changed": false,
+    "ja": "「ここまで、どんなに近くても。」"
+  },
+  "gui.ae2.Nothing": {
+    "en": "Nothing",
+    "en_changed": false,
+    "ja": "無し"
+  },
+  "gui.ae2.NumberGreaterThanMaxValue": {
+    "en": "Please enter a number less than or equal to %s",
+    "en_changed": false,
+    "ja": "%s以下の数値を入力してください"
+  },
+  "gui.ae2.NumberLessThanMinValue": {
+    "en": "Please enter a number greater than or equal to %s",
+    "en_changed": false,
+    "ja": "%s以上の数値を入力してください"
+  },
+  "gui.ae2.NumberNonInteger": {
+    "en": "Must be whole number",
+    "en_changed": false,
+    "ja": "整数でなければなりません"
+  },
+  "gui.ae2.OCTunnel": {
+    "en": "OpenComputers",
+    "en_changed": false,
+    "ja": "OpenComputers"
+  },
+  "gui.ae2.Of": {
+    "en": "of",
+    "en_changed": false,
+    "ja": "の"
+  },
+  "gui.ae2.OfSecondOutput": {
+    "en": "%1$d%% Chance for second output.",
+    "en_changed": false,
+    "ja": "2番目の出力率 %1$d%%。"
+  },
+  "gui.ae2.Or": {
+    "en": "or",
+    "en_changed": false,
+    "ja": "または"
+  },
+  "gui.ae2.Orange": {
+    "en": "Orange",
+    "en_changed": false,
+    "ja": "橙色"
+  },
+  "gui.ae2.P2PAttunementEnergy": {
+    "en": "Portable Energy Storage (i.e. Batteries)",
+    "en_changed": false,
+    "ja": "ポータブルエネルギーストレージ(＝バッテリー)"
+  },
+  "gui.ae2.P2PAttunementFluid": {
+    "en": "Portable Fluid Storage (i.e. Tanks, Buckets)",
+    "en_changed": false,
+    "ja": "ポータブル流体ストレージ(＝タンク、バケツ)"
+  },
+  "gui.ae2.PartialPlan": {
+    "en": "Partial Plan (Missing Ingredients)",
+    "en_changed": false,
+    "ja": "不完全な計画(材料不足)"
+  },
+  "gui.ae2.Partitioned": {
+    "en": "Partitioned",
+    "en_changed": false,
+    "ja": "仕切られた"
+  },
+  "gui.ae2.PatternAccessTerminal": {
+    "en": "Pattern Access Terminal",
+    "en_changed": false,
+    "ja": "パターンアクセスターミナル"
+  },
+  "gui.ae2.PatternAccessTerminalHint": {
+    "en": "Show Or Hide on Pattern Access Terminal.",
+    "en_changed": false,
+    "ja": "パターンアクセスターミナルで表示/非表示を切り替えます。"
+  },
+  "gui.ae2.PatternAccessTerminalShort": {
+    "en": "Pattern A. Terminal",
+    "en_changed": false,
+    "ja": "パターンAのターミナル"
+  },
+  "gui.ae2.PatternEncoding": {
+    "en": "Pattern Encoding",
+    "en_changed": false,
+    "ja": "パターンエンコーディング"
+  },
+  "gui.ae2.PatternEncoding.primary_processing_result_hint": {
+    "en": "Can be requested through the automated crafting system.",
+    "en_changed": false,
+    "ja": "自動クラフトシステムでリクエストできます。"
+  },
+  "gui.ae2.PatternEncoding.primary_processing_result_tooltip": {
+    "en": "Primary Processing Result",
+    "en_changed": false,
+    "ja": "一次処理結果"
+  },
+  "gui.ae2.PatternEncoding.secondary_processing_result_hint": {
+    "en": "Can not be directly requested through the automated crafting system, but will be used before stored items in multi-step recipes.",
+    "en_changed": false,
+    "ja": "自動クラフトシステムを通じて直接リクエストすることはできませんが、複数ステップのレシピでは保存されたアイテムの前に使用されます。"
+  },
+  "gui.ae2.PatternEncoding.secondary_processing_result_tooltip": {
+    "en": "Secondary Processing Result",
+    "en_changed": false,
+    "ja": "二次処理結果"
+  },
+  "gui.ae2.Patterns": {
+    "en": "Patterns",
+    "en_changed": false,
+    "ja": "パターン"
+  },
+  "gui.ae2.Pink": {
+    "en": "Pink",
+    "en_changed": false,
+    "ja": "桃色"
+  },
+  "gui.ae2.PortableCell": {
+    "en": "Portable Cell",
+    "en_changed": false,
+    "ja": "ポータブルセル"
+  },
+  "gui.ae2.PortableCells": {
+    "en": "Portable Cells",
+    "en_changed": false,
+    "ja": "ポータブルセル"
+  },
+  "gui.ae2.PowerInputRate": {
+    "en": "Energy Generation: %s",
+    "en_changed": false,
+    "ja": "エネルギー充電率: %s"
+  },
+  "gui.ae2.PowerUsageRate": {
+    "en": "Energy Usage: %s",
+    "en_changed": false,
+    "ja": "エネルギー使用率: %s"
+  },
+  "gui.ae2.Precise": {
+    "en": "Precise",
+    "en_changed": false,
+    "ja": "正確"
+  },
+  "gui.ae2.PressShiftForFullList": {
+    "en": "Press [Shift] for full list",
+    "en_changed": false,
+    "ja": "[Shift] を押して全リストを表示"
+  },
+  "gui.ae2.PressureTunnel": {
+    "en": "Pressure",
+    "en_changed": false,
+    "ja": "圧力"
+  },
+  "gui.ae2.Priority": {
+    "en": "Priority",
+    "en_changed": false,
+    "ja": "優先度"
+  },
+  "gui.ae2.PriorityExtractionHint": {
+    "en": "Extraction: Lower priority first",
+    "en_changed": false,
+    "ja": "取り出し: 優先度の低い順"
+  },
+  "gui.ae2.PriorityInsertionHint": {
+    "en": "Insertion: Higher priority first",
+    "en_changed": false,
+    "ja": "挿入: 優先度の高い順"
+  },
+  "gui.ae2.ProcessingPattern": {
+    "en": "Processing Patterns",
+    "en_changed": false,
+    "ja": "処理パターン"
+  },
+  "gui.ae2.Produces": {
+    "en": "Produces",
+    "en_changed": false,
+    "ja": "クリエイト"
+  },
+  "gui.ae2.Purple": {
+    "en": "Purple",
+    "en_changed": false,
+    "ja": "紫色"
+  },
+  "gui.ae2.PutAFluixBlock": {
+    "en": "Put a Fluix Block here",
+    "en_changed": false,
+    "ja": "ここにフルーシュブロックを設置する"
+  },
+  "gui.ae2.PutAQuartzTool": {
+    "en": "Put a Quartz weapon or tool here",
+    "en_changed": false,
+    "ja": "ここにクォーツの武器または道具を設置する"
+  },
+  "gui.ae2.QuantumLinkChamber": {
+    "en": "Quantum Link Chamber",
+    "en_changed": false,
+    "ja": "量子リンク室"
+  },
+  "gui.ae2.QuartzCuttingKnife": {
+    "en": "Quartz Cutting Knife",
+    "en_changed": false,
+    "ja": "クォーツナイフ"
+  },
+  "gui.ae2.QuartzTools": {
+    "en": "Quartz Tools",
+    "en_changed": false,
+    "ja": "クォーツの道具"
+  },
+  "gui.ae2.Red": {
+    "en": "Red",
+    "en_changed": false,
+    "ja": "赤色"
+  },
+  "gui.ae2.RequiredPower": {
+    "en": "Required Power: %s",
+    "en_changed": false,
+    "ja": "必要な電力: %s"
+  },
+  "gui.ae2.RestoredGenericSettingConfigInv": {
+    "en": "config inventory",
+    "en_changed": false,
+    "ja": "コンフィグインベントリ"
+  },
+  "gui.ae2.RestoredGenericSettingPriority": {
+    "en": "priority",
+    "en_changed": false,
+    "ja": "優先度"
+  },
+  "gui.ae2.RestoredGenericSettingSettings": {
+    "en": "settings",
+    "en_changed": false,
+    "ja": "設定"
+  },
+  "gui.ae2.RestoredGenericSettingUpgrades": {
+    "en": "upgrades",
+    "en_changed": false,
+    "ja": "アップグレード"
+  },
+  "gui.ae2.ReturnInventory": {
+    "en": "Return Inventory",
+    "en_changed": false,
+    "ja": "インベントリを返す"
+  },
+  "gui.ae2.SCSInvalid": {
+    "en": "SCS Size: Invalid",
+    "en_changed": false,
+    "ja": "SCSサイズ: 無効"
+  },
+  "gui.ae2.SCSSize": {
+    "en": "SCS Size: %sx%sx%s",
+    "en_changed": false,
+    "ja": "SCSサイズ: %sx%sx%s"
+  },
+  "gui.ae2.Scheduled": {
+    "en": "Scheduled: %s",
+    "en_changed": false,
+    "ja": "予約済み: %s"
+  },
+  "gui.ae2.SearchPlaceholder": {
+    "en": "Search...",
+    "en_changed": false,
+    "ja": "検索..."
+  },
+  "gui.ae2.SearchSettingsAutoFocus": {
+    "en": "Auto-Focus on open",
+    "en_changed": false,
+    "ja": "開いた時に自動フォーカス"
+  },
+  "gui.ae2.SearchSettingsClearExternal": {
+    "en": "Clear %s search on open",
+    "en_changed": false,
+    "ja": "開いた時に%sの検索をクリア"
+  },
+  "gui.ae2.SearchSettingsRememberSearch": {
+    "en": "Remember last search",
+    "en_changed": false,
+    "ja": "最後の検索を記憶"
+  },
+  "gui.ae2.SearchSettingsReplaceWithExternal": {
+    "en": "Replace with %s search",
+    "en_changed": false,
+    "ja": "%sの検索に置換"
+  },
+  "gui.ae2.SearchSettingsSyncWithExternal": {
+    "en": "Sync with %s search",
+    "en_changed": false,
+    "ja": "%sの検索と同期"
+  },
+  "gui.ae2.SearchSettingsTitle": {
+    "en": "Search Settings",
+    "en_changed": false,
+    "ja": "検索設定"
+  },
+  "gui.ae2.SearchSettingsUseExternalSearch": {
+    "en": "Use %s",
+    "en_changed": false,
+    "ja": "%sを使用"
+  },
+  "gui.ae2.SearchSettingsUseInternalSearch": {
+    "en": "Use AE",
+    "en_changed": false,
+    "ja": "AEを使用"
+  },
+  "gui.ae2.SearchTooltip": {
+    "en": "Search in Name",
+    "en_changed": false,
+    "ja": "名前で検索"
+  },
+  "gui.ae2.SearchTooltipItemId": {
+    "en": "Use * to search by id (*cell)",
+    "en_changed": false,
+    "ja": "*を使ってID名で検索する (*cell)"
+  },
+  "gui.ae2.SearchTooltipModId": {
+    "en": "Use @ to search by mod (@ae2)",
+    "en_changed": false,
+    "ja": "@を使ってMod名で検索する (@ae2)"
+  },
+  "gui.ae2.SearchTooltipTag": {
+    "en": "Use $ to search by tags ($ingot)",
+    "en_changed": false,
+    "ja": "#を使ってタグ名で検索する (例：#ores)"
+  },
+  "gui.ae2.SearchTooltipToolTips": {
+    "en": "Use # to search in tooltips (#looting)",
+    "en_changed": false,
+    "ja": "ツールチップ内を検索するには#を使用（例: #looting）"
+  },
+  "gui.ae2.SelectAmount": {
+    "en": "Select Amount",
+    "en_changed": false,
+    "ja": "数量を選択"
+  },
+  "gui.ae2.SelectedCraftingCPU": {
+    "en": "Crafting CPU: %s",
+    "en_changed": false,
+    "ja": "クラフトCPU: %s"
+  },
+  "gui.ae2.SerialNumber": {
+    "en": "Serial Number: %s",
+    "en_changed": false,
+    "ja": "シリアル番号: %s"
+  },
+  "gui.ae2.Set": {
+    "en": "Set",
+    "en_changed": false,
+    "ja": "設定"
+  },
+  "gui.ae2.ShowingOf": {
+    "en": "Showing %d of %d",
+    "en_changed": false,
+    "ja": "%2$d件中%1$d件を表示中"
+  },
+  "gui.ae2.SkyChest": {
+    "en": "Sky Stone Chest",
+    "en_changed": false,
+    "ja": "スカイストーンチェスト"
+  },
+  "gui.ae2.SmallFontCraft": {
+    "en": "Craft",
+    "en_changed": false,
+    "ja": "クラフト"
+  },
+  "gui.ae2.SmithingTablePattern": {
+    "en": "Smithing Table Patterns",
+    "en_changed": false,
+    "ja": "鍛冶台パターン"
+  },
+  "gui.ae2.SpatialAnchor": {
+    "en": "Spatial Anchor",
+    "en_changed": false,
+    "ja": "空間アンカー"
+  },
+  "gui.ae2.SpatialAnchorAll": {
+    "en": "Spanning: %d chunks in %d worlds",
+    "en_changed": false,
+    "ja": "スパニング中: %2$dつのワールドに%1$dつのチャンク"
+  },
+  "gui.ae2.SpatialAnchorAllLoaded": {
+    "en": "Loading: %d chunks in %d worlds",
+    "en_changed": false,
+    "ja": "読み込み中: %2$dつのワールドに%1$dつのチャンク"
+  },
+  "gui.ae2.SpatialAnchorLoadedChunks": {
+    "en": "Chunks loaded: %s",
+    "en_changed": false,
+    "ja": "読込済みチャンク数: %s"
+  },
+  "gui.ae2.SpatialAnchorStatistics": {
+    "en": "Network Statistics",
+    "en_changed": false,
+    "ja": "ネットワーク統計"
+  },
+  "gui.ae2.SpatialAnchorUsedPower": {
+    "en": "Energy Usage: %s",
+    "en_changed": false,
+    "ja": "エネルギー使用率: %s"
+  },
+  "gui.ae2.SpatialCapacity": {
+    "en": "Capacity: %dx%dx%d",
+    "en_changed": false,
+    "ja": "容量: %dx%dx%d"
+  },
+  "gui.ae2.SpatialIOPort": {
+    "en": "Spatial IO Port",
+    "en_changed": false,
+    "ja": "空間入出力ポート"
+  },
+  "gui.ae2.Start": {
+    "en": "Start",
+    "en_changed": false,
+    "ja": "スタート"
+  },
+  "gui.ae2.StonecuttingPattern": {
+    "en": "Stonecutting Patterns",
+    "en_changed": false,
+    "ja": "石切台パターン"
+  },
+  "gui.ae2.StorageBus": {
+    "en": "Storage Bus",
+    "en_changed": false,
+    "ja": "ストレージバス"
+  },
+  "gui.ae2.StorageBusFluids": {
+    "en": "Fluid Storage Bus",
+    "en_changed": false,
+    "ja": "流体ストレージバス"
+  },
+  "gui.ae2.StorageCellTooltipUpgrades": {
+    "en": "Upgrades:",
+    "en_changed": false,
+    "ja": "アップグレード:"
+  },
+  "gui.ae2.StorageCells": {
+    "en": "ME Storage Cells",
+    "en_changed": false,
+    "ja": "MEストレージセル"
+  },
+  "gui.ae2.Stored": {
+    "en": "Stored",
+    "en_changed": false,
+    "ja": "保管済み"
+  },
+  "gui.ae2.StoredEnergy": {
+    "en": "Stored Energy",
+    "en_changed": false,
+    "ja": "蓄積エネルギー"
+  },
+  "gui.ae2.StoredFluids": {
+    "en": "Stored Fluids",
+    "en_changed": false,
+    "ja": "保管済み流体"
+  },
+  "gui.ae2.StoredItems": {
+    "en": "Stored Items",
+    "en_changed": false,
+    "ja": "保管済みアイテム"
+  },
+  "gui.ae2.StoredPower": {
+    "en": "Stored Power: %s",
+    "en_changed": false,
+    "ja": "充電済み電力: %s"
+  },
+  "gui.ae2.StoredSize": {
+    "en": "Stored Size: %dx%dx%d",
+    "en_changed": false,
+    "ja": "保管済みサイズ: %dx%dx%d"
+  },
+  "gui.ae2.Stores": {
+    "en": "Stores",
+    "en_changed": false,
+    "ja": "保管"
+  },
+  "gui.ae2.Substitute": {
+    "en": "Using Substitutions:",
+    "en_changed": false,
+    "ja": "置き換えの使用:"
+  },
+  "gui.ae2.TankAmount": {
+    "en": "Amount: %d",
+    "en_changed": false,
+    "ja": "数量: %d"
+  },
+  "gui.ae2.TankBucketCapacity": {
+    "en": "Can Store up to %d Buckets",
+    "en_changed": false,
+    "ja": "最大%d個のバケツを保存できます"
+  },
+  "gui.ae2.TankCapacity": {
+    "en": "Capacity: %d",
+    "en_changed": false,
+    "ja": "容量: %d"
+  },
+  "gui.ae2.Terminal": {
+    "en": "Terminal",
+    "en_changed": false,
+    "ja": "ターミナル"
+  },
+  "gui.ae2.TerminalSettingsClearGridOnClose": {
+    "en": "Automatically clear terminal grid on close (if applicable)",
+    "en_changed": false,
+    "ja": "終了時にターミナルグリッドを自動的に消去する(該当する場合)"
+  },
+  "gui.ae2.TerminalSettingsNotifyForFinishedJobs": {
+    "en": "Notify about finished crafting jobs (requires wireless terminal)",
+    "en_changed": false,
+    "ja": "完了したクラフトを通知する(無線ターミナルが必要)"
+  },
+  "gui.ae2.TerminalSettingsPinAutoCraftedItems": {
+    "en": "Pin auto-crafted items to first row",
+    "en_changed": false,
+    "ja": "自動クラフトアイテムを最初の列にピンで固定する"
+  },
+  "gui.ae2.TerminalSettingsTitle": {
+    "en": "Terminal Settings",
+    "en_changed": false,
+    "ja": "ターミナル設定"
+  },
+  "gui.ae2.TerminalViewCellsTooltip": {
+    "en": "View Cells",
+    "en_changed": false,
+    "ja": "表示セル"
+  },
+  "gui.ae2.ToCraft": {
+    "en": "To Craft: %s",
+    "en_changed": false,
+    "ja": "クラフトへ: %s"
+  },
+  "gui.ae2.ToastCraftingJobFinishedText": {
+    "en": "%d %s",
+    "en_changed": false,
+    "ja": "%d %s"
+  },
+  "gui.ae2.ToastCraftingJobFinishedTitle": {
+    "en": "Auto-Crafting Complete",
+    "en_changed": false,
+    "ja": "自動クラフトが完了しました"
+  },
+  "gui.ae2.TransparentFacades": {
+    "en": "Transparent Facades",
+    "en_changed": false,
+    "ja": "透明な外装"
+  },
+  "gui.ae2.TransparentFacadesHint": {
+    "en": "Controls visibility of facades while the network tool is on your toolbar.",
+    "en_changed": false,
+    "ja": "ネットワークツールが手持ちにあるときに、外装の可視性を制御します。"
+  },
+  "gui.ae2.Types": {
+    "en": "Types",
+    "en_changed": false,
+    "ja": "タイプ"
+  },
+  "gui.ae2.Unattached": {
+    "en": "Unattached",
+    "en_changed": false,
+    "ja": "添付なし"
+  },
+  "gui.ae2.Unformatted": {
+    "en": "Unformatted",
+    "en_changed": false,
+    "ja": "書式なし"
+  },
+  "gui.ae2.Unlinked": {
+    "en": "Unlinked",
+    "en_changed": false,
+    "ja": "リンクされてない"
+  },
+  "gui.ae2.UpgradeToolbelt": {
+    "en": "Upgrade Toolbelt",
+    "en_changed": false,
+    "ja": "ツールベルトをアップグレード"
+  },
+  "gui.ae2.VibrationChamber": {
+    "en": "Vibration Chamber",
+    "en_changed": false,
+    "ja": "火力発電機"
+  },
+  "gui.ae2.White": {
+    "en": "White",
+    "en_changed": false,
+    "ja": "白色"
+  },
+  "gui.ae2.Wireless": {
+    "en": "Wireless Access Point",
+    "en_changed": false,
+    "ja": "無線アクセスポイント"
+  },
+  "gui.ae2.WirelessRange": {
+    "en": "Range: %s m",
+    "en_changed": false,
+    "ja": "範囲: %sm"
+  },
+  "gui.ae2.WirelessTerminal": {
+    "en": "Wireless Term",
+    "en_changed": false,
+    "ja": "無線ターミナル"
+  },
+  "gui.ae2.WirelessTerminals": {
+    "en": "Wireless Terminals",
+    "en_changed": false,
+    "ja": "無線ターミナル"
+  },
+  "gui.ae2.With": {
+    "en": "with",
+    "en_changed": false,
+    "ja": "と"
+  },
+  "gui.ae2.Yellow": {
+    "en": "Yellow",
+    "en_changed": false,
+    "ja": "黄色"
+  },
+  "gui.ae2.Yes": {
+    "en": "Yes",
+    "en_changed": false,
+    "ja": "はい"
+  },
+  "gui.ae2.inWorldCraftingPresses": {
+    "en": "Crafting Presses are obtained by breaking a Mysterious Cube. Mysterious Cubes are in the center of meteorites which can be found in around the world. They can be located by using a meteorite compass.",
+    "en_changed": false,
+    "ja": "クラフトの金型は神秘的なキューブを破壊することで入手できます。ワールドの至る所にある隕石の中心に神秘的なキューブがあります。それらは隕石コンパスを使用して見つけることができます。"
+  },
+  "gui.ae2.inWorldSingularity": {
+    "en": "To create drop 1 Singularity and 1 Ender Dust and cause an explosion within range of the items.",
+    "en_changed": false,
+    "ja": "作成するにはシンギュラリティ1つとエンダーダスト1つを置いて、爆発に巻き込ませてください。"
+  },
+  "gui.ae2.units.appliedenergistics": {
+    "en": "AE",
+    "en_changed": false,
+    "ja": "AE"
+  },
+  "gui.ae2.units.tr": {
+    "en": "E",
+    "en_changed": false,
+    "ja": "E"
+  },
+  "gui.tooltips.ae2.ActiveOnPulse": {
+    "en": "Activate once per pulse",
+    "en_changed": false,
+    "ja": "信号ごとに1回有効"
+  },
+  "gui.tooltips.ae2.ActiveWithSignal": {
+    "en": "Active with signal",
+    "en_changed": false,
+    "ja": "信号有りで有効"
+  },
+  "gui.tooltips.ae2.ActiveWithoutSignal": {
+    "en": "Active without signal",
+    "en_changed": false,
+    "ja": "信号無しで有効"
+  },
+  "gui.tooltips.ae2.AlwaysActive": {
+    "en": "Always active",
+    "en_changed": false,
+    "ja": "常に有効"
+  },
+  "gui.tooltips.ae2.Amount": {
+    "en": "Amount: %d",
+    "en_changed": false,
+    "ja": "数量: %d"
+  },
+  "gui.tooltips.ae2.Ascending": {
+    "en": "Ascending",
+    "en_changed": false,
+    "ja": "昇順"
+  },
+  "gui.tooltips.ae2.AutoExport": {
+    "en": "Auto-Export",
+    "en_changed": false,
+    "ja": "自動エクスポート"
+  },
+  "gui.tooltips.ae2.AutoExportOff": {
+    "en": "Produced items will be not be auto-exported.",
+    "en_changed": false,
+    "ja": "生成されたアイテムは自動エクスポートされません。"
+  },
+  "gui.tooltips.ae2.AutoExportOn": {
+    "en": "Produced items will be auto-exported through any extraction side.",
+    "en_changed": false,
+    "ja": "生産されたアイテムは、任意の抽出側を通じて自動的にエクスポートされます。"
+  },
+  "gui.tooltips.ae2.BlockPlacement": {
+    "en": "Block Placement",
+    "en_changed": false,
+    "ja": "ブロックの設置"
+  },
+  "gui.tooltips.ae2.BlockPlacementNo": {
+    "en": "Blocks will be dropped as item.",
+    "en_changed": false,
+    "ja": "アイテムとしてドロップします。"
+  },
+  "gui.tooltips.ae2.BlockPlacementYes": {
+    "en": "Blocks will be placed as block.",
+    "en_changed": false,
+    "ja": "ブロックとして設置されます。"
+  },
+  "gui.tooltips.ae2.Blocking": {
+    "en": "Do not push crafting ingredients if inventory contains a pattern input.",
+    "en_changed": false,
+    "ja": "インベントリにアイテムが含まれている場合、クラフトアイテムを送信しないでください。"
+  },
+  "gui.tooltips.ae2.CanExtractFrom": {
+    "en": "Can extract from %s",
+    "en_changed": false,
+    "ja": "%sから抽出可能"
+  },
+  "gui.tooltips.ae2.CanInsertFrom": {
+    "en": "Can insert from %s",
+    "en_changed": false,
+    "ja": "%sから挿入可能"
+  },
+  "gui.tooltips.ae2.Clear": {
+    "en": "Clear",
+    "en_changed": false,
+    "ja": "消去"
+  },
+  "gui.tooltips.ae2.ClearSettings": {
+    "en": "Clear Config/Settings",
+    "en_changed": false,
+    "ja": "設定の削除"
+  },
+  "gui.tooltips.ae2.CondenserOutput": {
+    "en": "ME Condenser - Output",
+    "en_changed": false,
+    "ja": "MEコンデンサー - 出力"
+  },
+  "gui.tooltips.ae2.CpuSelectionMode": {
+    "en": "CPU Auto-Selection Mode",
+    "en_changed": false,
+    "ja": "CPU自動選択モード"
+  },
+  "gui.tooltips.ae2.CpuSelectionModeAny": {
+    "en": "For requests by players or automation",
+    "en_changed": false,
+    "ja": "プレイヤーまたは自動化のリクエストに対応"
+  },
+  "gui.tooltips.ae2.CpuSelectionModeAutomationOnly": {
+    "en": "Only for requests by automation",
+    "en_changed": false,
+    "ja": "自動化によるリクエストのみ"
+  },
+  "gui.tooltips.ae2.CpuSelectionModePlayersOnly": {
+    "en": "Only for requests by players",
+    "en_changed": false,
+    "ja": "プレイヤーのリクエストのみ"
+  },
+  "gui.tooltips.ae2.CpuStatusCoProcessor": {
+    "en": "%s Co-Processor",
+    "en_changed": false,
+    "ja": "%s 並列プロセッサ"
+  },
+  "gui.tooltips.ae2.CpuStatusCoProcessors": {
+    "en": "%s Co-Processors",
+    "en_changed": false,
+    "ja": "%s 並列プロセッサ"
+  },
+  "gui.tooltips.ae2.CpuStatusCraftedIn": {
+    "en": "Crafted %s in %s",
+    "en_changed": false,
+    "ja": "%s 個を %s でクラフト"
+  },
+  "gui.tooltips.ae2.CpuStatusCrafting": {
+    "en": "Crafting %s",
+    "en_changed": false,
+    "ja": "%sをクラフト中"
+  },
+  "gui.tooltips.ae2.CpuStatusStorage": {
+    "en": "%s Storage",
+    "en_changed": false,
+    "ja": "%s ストレージ"
+  },
+  "gui.tooltips.ae2.Craft": {
+    "en": "Crafting Behavior",
+    "en_changed": false,
+    "ja": "クラフト動作"
+  },
+  "gui.tooltips.ae2.CraftEither": {
+    "en": "Use stocked items, or craft items while exporting.",
+    "en_changed": false,
+    "ja": "エクスポート中にストックされたアイテムまたはクラフトアイテムを使用します。"
+  },
+  "gui.tooltips.ae2.CraftOnly": {
+    "en": "Do not use stocked items, only craft items while exporting.",
+    "en_changed": false,
+    "ja": "エクスポート中は、ストックされたアイテムを使用せず、クラフトアイテムのみを使用してください。"
+  },
+  "gui.tooltips.ae2.CraftViaRedstone": {
+    "en": "Emit Redstone to craft item.",
+    "en_changed": false,
+    "ja": "アイテムをクラフトしたときレッドストーン出力。"
+  },
+  "gui.tooltips.ae2.Craftable": {
+    "en": "Craftable",
+    "en_changed": false,
+    "ja": "クラフト可能"
+  },
+  "gui.tooltips.ae2.CycleProcessingOutput": {
+    "en": "Cycle Outputs",
+    "en_changed": false,
+    "ja": "サイクル出力"
+  },
+  "gui.tooltips.ae2.CycleProcessingOutputTooltip": {
+    "en": "Change the primary output of this pattern",
+    "en_changed": false,
+    "ja": "このパターンのプライマリ出力を変更する"
+  },
+  "gui.tooltips.ae2.Descending": {
+    "en": "Descending",
+    "en_changed": false,
+    "ja": "降順"
+  },
+  "gui.tooltips.ae2.DoesntDespawn": {
+    "en": "This item won't de-spawn.",
+    "en_changed": false,
+    "ja": "このアイテムはデスポーンしません。"
+  },
+  "gui.tooltips.ae2.DurationFormatDays": {
+    "en": "%sd",
+    "en_changed": false,
+    "ja": "%s日"
+  },
+  "gui.tooltips.ae2.DurationFormatHours": {
+    "en": "%sh",
+    "en_changed": false,
+    "ja": "%s時間"
+  },
+  "gui.tooltips.ae2.DurationFormatMinutes": {
+    "en": "%sm",
+    "en_changed": false,
+    "ja": "%s分"
+  },
+  "gui.tooltips.ae2.DurationFormatSeconds": {
+    "en": "%ss",
+    "en_changed": false,
+    "ja": "%s秒"
+  },
+  "gui.tooltips.ae2.EmitLevelAbove": {
+    "en": "Emit when levels are above or equal to limit.",
+    "en_changed": false,
+    "ja": "レベルが制限以上の場合に放出します。"
+  },
+  "gui.tooltips.ae2.EmitLevelsBelow": {
+    "en": "Emit when levels are below limit.",
+    "en_changed": false,
+    "ja": "レベルが制限以下の場合に放出します。"
+  },
+  "gui.tooltips.ae2.EmitWhenCrafting": {
+    "en": "Emit Redstone while item is crafting.",
+    "en_changed": false,
+    "ja": "アイテムのクラフト中にレッドストーンを放出します。"
+  },
+  "gui.tooltips.ae2.EmitterMode": {
+    "en": "Crafting Emitter Mode",
+    "en_changed": false,
+    "ja": "クラフトエミッターモード"
+  },
+  "gui.tooltips.ae2.Encode": {
+    "en": "Encode Pattern",
+    "en_changed": false,
+    "ja": "エンコードパターン"
+  },
+  "gui.tooltips.ae2.EncodeDescription": {
+    "en": "Write the entered pattern to the current encoded pattern, or to available blank pattern.",
+    "en_changed": false,
+    "ja": "入力したパターンを現在のエンコードされたパターン、または利用可能な空のパターンに書き込みます。"
+  },
+  "gui.tooltips.ae2.FZIgnoreAll": {
+    "en": "Match Any",
+    "en_changed": false,
+    "ja": "いずれかに一致"
+  },
+  "gui.tooltips.ae2.FZPercent_25": {
+    "en": "Split Damage at 25%",
+    "en_changed": false,
+    "ja": "ダメージを25%に分割"
+  },
+  "gui.tooltips.ae2.FZPercent_50": {
+    "en": "Split Damage at 50%",
+    "en_changed": false,
+    "ja": "ダメージを50%に分割"
+  },
+  "gui.tooltips.ae2.FZPercent_75": {
+    "en": "Split Damage at 75%",
+    "en_changed": false,
+    "ja": "ダメージを75%に分割"
+  },
+  "gui.tooltips.ae2.FZPercent_99": {
+    "en": "Split Damaged Items",
+    "en_changed": false,
+    "ja": "壊れたアイテムを分割"
+  },
+  "gui.tooltips.ae2.FilterMode": {
+    "en": "Search Filter Mode",
+    "en_changed": false,
+    "ja": "検索フィルターモード"
+  },
+  "gui.tooltips.ae2.FilterModeClear": {
+    "en": "Clear on each opening.",
+    "en_changed": false,
+    "ja": "開いたときに消去します。"
+  },
+  "gui.tooltips.ae2.FilterModeKeep": {
+    "en": "Restore previous search filter.",
+    "en_changed": false,
+    "ja": "以前の検索フィルターを復元します。"
+  },
+  "gui.tooltips.ae2.FilterOnExtract": {
+    "en": "Filtered Operations",
+    "en_changed": false,
+    "ja": "フィルタされた操作"
+  },
+  "gui.tooltips.ae2.FilterOnExtractDisabled": {
+    "en": "Filter on insertion only.",
+    "en_changed": false,
+    "ja": "挿入時のみフィルタリングします。"
+  },
+  "gui.tooltips.ae2.FilterOnExtractEnabled": {
+    "en": "Filter on insert and extract.",
+    "en_changed": false,
+    "ja": "挿入と抽出をフィルタリングします。"
+  },
+  "gui.tooltips.ae2.FluidSubstitutions": {
+    "en": "Fluid Substitutions",
+    "en_changed": false,
+    "ja": "流体置換"
+  },
+  "gui.tooltips.ae2.FluidSubstitutionsDescDisabled": {
+    "en": "Don't use fluids.",
+    "en_changed": false,
+    "ja": "流体を使用しません。"
+  },
+  "gui.tooltips.ae2.FluidSubstitutionsDescEnabled": {
+    "en": "Try to use fluids instead of items.\nSubstitutable ingredients are marked in green.",
+    "en_changed": false,
+    "ja": "アイテムの代わりに流体を使用してみてください。\n代用可能な材料は緑色でマークされています。"
+  },
+  "gui.tooltips.ae2.FuzzyMode": {
+    "en": "Fuzzy Comparison",
+    "en_changed": false,
+    "ja": "ファジー比較"
+  },
+  "gui.tooltips.ae2.IOMode": {
+    "en": "Input/Output Mode",
+    "en_changed": false,
+    "ja": "入力/出力モード"
+  },
+  "gui.tooltips.ae2.InscriberBufferHigh": {
+    "en": "Stack to 64",
+    "en_changed": false,
+    "ja": "64までスタック"
+  },
+  "gui.tooltips.ae2.InscriberBufferLow": {
+    "en": "Stack to 4",
+    "en_changed": false,
+    "ja": "4までスタック"
+  },
+  "gui.tooltips.ae2.InscriberBufferSize": {
+    "en": "Input Slot Stack Size",
+    "en_changed": false,
+    "ja": "入力スロットスタックサイズ"
+  },
+  "gui.tooltips.ae2.InscriberSideness": {
+    "en": "Automation Access Mode",
+    "en_changed": false,
+    "ja": "自動化アクセスモード"
+  },
+  "gui.tooltips.ae2.InscriberSidenessCombined": {
+    "en": "Automation can access any slot from any side. Input slots cannot be extracted from.",
+    "en_changed": false,
+    "ja": "自動化はどの辺からでも任意のスロットにアクセスできます。入力スロットは抽出できません。"
+  },
+  "gui.tooltips.ae2.InscriberSidenessSeparate": {
+    "en": "Automation can access slots from specific sides. Top and bottom slots can be extracted from.",
+    "en_changed": false,
+    "ja": "自動化は特定の側面からスロットにアクセスできます。上部と下部のスロットは抽出できます。"
+  },
+  "gui.tooltips.ae2.InterfaceBlockingMode": {
+    "en": "Blocking Mode",
+    "en_changed": false,
+    "ja": "ブロックモード"
+  },
+  "gui.tooltips.ae2.InterfaceCraftingMode": {
+    "en": "Crafting Mode",
+    "en_changed": false,
+    "ja": "クラフトモード"
+  },
+  "gui.tooltips.ae2.InterfaceSetStockAmount": {
+    "en": "Set amount to stock",
+    "en_changed": false,
+    "ja": "ストック数を設定"
+  },
+  "gui.tooltips.ae2.InterfaceTerminalDisplayMode": {
+    "en": "Display Mode",
+    "en_changed": false,
+    "ja": "表示モード"
+  },
+  "gui.tooltips.ae2.InventoryTweaks": {
+    "en": "Inventory Tweaks",
+    "en_changed": false,
+    "ja": "インベントリの調整"
+  },
+  "gui.tooltips.ae2.ItemName": {
+    "en": "Item name",
+    "en_changed": false,
+    "ja": "アイテム名"
+  },
+  "gui.tooltips.ae2.LeftClick": {
+    "en": "Left-Click",
+    "en_changed": false,
+    "ja": "左クリック"
+  },
+  "gui.tooltips.ae2.LevelType": {
+    "en": "Level Type",
+    "en_changed": false,
+    "ja": "レベルタイプ"
+  },
+  "gui.tooltips.ae2.LevelType_Energy": {
+    "en": "Energy",
+    "en_changed": false,
+    "ja": "エネルギー"
+  },
+  "gui.tooltips.ae2.LevelType_Item": {
+    "en": "Item",
+    "en_changed": false,
+    "ja": "アイテム"
+  },
+  "gui.tooltips.ae2.LinkWirelessTerminal": {
+    "en": "Link Wireless Terminals here",
+    "en_changed": false,
+    "ja": "無線ターミナルをここにリンク"
+  },
+  "gui.tooltips.ae2.LockCraftingMode": {
+    "en": "Lock Crafting",
+    "en_changed": false,
+    "ja": "クラフトをロック"
+  },
+  "gui.tooltips.ae2.LockCraftingModeNone": {
+    "en": "Never",
+    "en_changed": false,
+    "ja": "一切なし"
+  },
+  "gui.tooltips.ae2.LockCraftingUntilRedstonePulse": {
+    "en": "Until redstone pulse is received",
+    "en_changed": false,
+    "ja": "レッドストーン信号が受信されるまで"
+  },
+  "gui.tooltips.ae2.LockCraftingUntilResultReturned": {
+    "en": "Until primary crafting result is returned",
+    "en_changed": false,
+    "ja": "一次クラフト結果が出るまで"
+  },
+  "gui.tooltips.ae2.LockCraftingWhileRedstoneHigh": {
+    "en": "With redstone signal",
+    "en_changed": false,
+    "ja": "レッドストーン信号あり"
+  },
+  "gui.tooltips.ae2.LockCraftingWhileRedstoneLow": {
+    "en": "Without redstone signal",
+    "en_changed": false,
+    "ja": "レッドストーン信号なし"
+  },
+  "gui.tooltips.ae2.MatterBalls": {
+    "en": "Condense Into Matter Balls\n%s per item",
+    "en_changed": false,
+    "ja": "マターボールへの凝縮\\nアイテムごとに%s個"
+  },
+  "gui.tooltips.ae2.MiddleClick": {
+    "en": "Middle-Click",
+    "en_changed": false,
+    "ja": "中クリック"
+  },
+  "gui.tooltips.ae2.Mod": {
+    "en": "Mod",
+    "en_changed": false,
+    "ja": "MOD"
+  },
+  "gui.tooltips.ae2.ModifyAmountAction": {
+    "en": "%s: Modify Amount",
+    "en_changed": false,
+    "ja": "%s: 数量の変更"
+  },
+  "gui.tooltips.ae2.MouseButton": {
+    "en": "Mouse %d",
+    "en_changed": false,
+    "ja": "マウス %d"
+  },
+  "gui.tooltips.ae2.MoveWhenEmpty": {
+    "en": "Move to output when empty.",
+    "en_changed": false,
+    "ja": "空の場合は出力に移行します。"
+  },
+  "gui.tooltips.ae2.MoveWhenFull": {
+    "en": "Move to output when full.",
+    "en_changed": false,
+    "ja": "いっぱいになったら出力に移行します。"
+  },
+  "gui.tooltips.ae2.MoveWhenWorkIsDone": {
+    "en": "Move to output when work is done.",
+    "en_changed": false,
+    "ja": "作業が完了したら出力に移行します。"
+  },
+  "gui.tooltips.ae2.NoSuchMessage": {
+    "en": "No Such Message",
+    "en_changed": false,
+    "ja": "そのようなメッセージはありません"
+  },
+  "gui.tooltips.ae2.NonBlocking": {
+    "en": "Ignore the contents of the target inventory.",
+    "en_changed": false,
+    "ja": "ターゲットインベントリの内容を無視します。"
+  },
+  "gui.tooltips.ae2.NumberOfItems": {
+    "en": "Number of items",
+    "en_changed": false,
+    "ja": "アイテムの数"
+  },
+  "gui.tooltips.ae2.Off": {
+    "en": "Off",
+    "en_changed": false,
+    "ja": "オフ"
+  },
+  "gui.tooltips.ae2.On": {
+    "en": "On",
+    "en_changed": false,
+    "ja": "オン"
+  },
+  "gui.tooltips.ae2.OpenGuide": {
+    "en": "Open Guide",
+    "en_changed": false,
+    "ja": "ガイドを開く"
+  },
+  "gui.tooltips.ae2.OpenGuideDetail": {
+    "en": "Get help from the AE2 guide",
+    "en_changed": false,
+    "ja": "AE2ガイドからヘルプを入手"
+  },
+  "gui.tooltips.ae2.OperationMode": {
+    "en": "Operation Mode",
+    "en_changed": false,
+    "ja": "演算モード"
+  },
+  "gui.tooltips.ae2.OverlayMode": {
+    "en": "Overlay Mode",
+    "en_changed": false,
+    "ja": "オーバーレイモード"
+  },
+  "gui.tooltips.ae2.OverlayModeNo": {
+    "en": "Loaded area is hidden.",
+    "en_changed": false,
+    "ja": "読み込まれた領域は非表示になります。"
+  },
+  "gui.tooltips.ae2.OverlayModeYes": {
+    "en": "Shows the loaded area within the world.",
+    "en_changed": false,
+    "ja": "ワールド内に読み込まれた領域を表示します。"
+  },
+  "gui.tooltips.ae2.PartitionStorage": {
+    "en": "Partition Storage",
+    "en_changed": false,
+    "ja": "パーティションストレージ"
+  },
+  "gui.tooltips.ae2.PartitionStorageHint": {
+    "en": "Configures Partition based on currently stored items.",
+    "en_changed": false,
+    "ja": "現在保存されているアイテムに基づいてパーティションを構成します。"
+  },
+  "gui.tooltips.ae2.PlaceWirelessBooster": {
+    "en": "Increase range with Wireless Boosters",
+    "en_changed": false,
+    "ja": "無線ブースターで範囲を拡大"
+  },
+  "gui.tooltips.ae2.PowerUnits": {
+    "en": "Power Units",
+    "en_changed": false,
+    "ja": "電力ユニット"
+  },
+  "gui.tooltips.ae2.Read": {
+    "en": "Extract Only",
+    "en_changed": false,
+    "ja": "抽出のみ"
+  },
+  "gui.tooltips.ae2.ReadWrite": {
+    "en": "Bi-Directional",
+    "en_changed": false,
+    "ja": "双方向"
+  },
+  "gui.tooltips.ae2.RedstoneMode": {
+    "en": "Redstone Mode",
+    "en_changed": false,
+    "ja": "レッドストーンモード"
+  },
+  "gui.tooltips.ae2.ReportInaccessibleFluids": {
+    "en": "Report Inaccessible Fluids",
+    "en_changed": false,
+    "ja": "アクセスできない流体の報告"
+  },
+  "gui.tooltips.ae2.ReportInaccessibleFluidsNo": {
+    "en": "No: Only extractable fluids will be visible.",
+    "en_changed": false,
+    "ja": "いいえ: 抽出可能な流体のみが表示されます。"
+  },
+  "gui.tooltips.ae2.ReportInaccessibleFluidsYes": {
+    "en": "Yes: Fluids that cannot be extracted will be visible.",
+    "en_changed": false,
+    "ja": "はい: 抽出できない流体が表示されます。"
+  },
+  "gui.tooltips.ae2.ReportInaccessibleItems": {
+    "en": "Report Inaccessible Items",
+    "en_changed": false,
+    "ja": "アクセスできないアイテムの報告"
+  },
+  "gui.tooltips.ae2.ReportInaccessibleItemsNo": {
+    "en": "No: Only extractable items will be visible.",
+    "en_changed": false,
+    "ja": "いいえ: 抽出可能なアイテムのみが表示されます。"
+  },
+  "gui.tooltips.ae2.ReportInaccessibleItemsYes": {
+    "en": "Yes: Items that cannot be extracted will be visible.",
+    "en_changed": false,
+    "ja": "はい: 抽出できないアイテムが表示されます。"
+  },
+  "gui.tooltips.ae2.RequestableAmount": {
+    "en": "Requestable: %s",
+    "en_changed": false,
+    "ja": "要求可能: %s"
+  },
+  "gui.tooltips.ae2.RightClick": {
+    "en": "Right-Click",
+    "en_changed": false,
+    "ja": "右クリック"
+  },
+  "gui.tooltips.ae2.SchedulingMode": {
+    "en": "Scheduling Mode",
+    "en_changed": false,
+    "ja": "スケジュールモード"
+  },
+  "gui.tooltips.ae2.SchedulingModeDefault": {
+    "en": "Export the first item until the network is empty, then try the next ones.",
+    "en_changed": false,
+    "ja": "ネットワークが空になるまで最初のアイテムを出力し、次のアイテムを試します。"
+  },
+  "gui.tooltips.ae2.SchedulingModeRandom": {
+    "en": "Export items in random mode.",
+    "en_changed": false,
+    "ja": "エクスポートにランダムモードを使います。"
+  },
+  "gui.tooltips.ae2.SchedulingModeRoundRobin": {
+    "en": "Export using round robin mode.",
+    "en_changed": false,
+    "ja": "エクスポートにラウンドロビンモードを使います。"
+  },
+  "gui.tooltips.ae2.SearchSettingsTooltip": {
+    "en": "Show Search Settings",
+    "en_changed": false,
+    "ja": "検索設定を表示"
+  },
+  "gui.tooltips.ae2.Serial": {
+    "en": "Serial: %d",
+    "en_changed": false,
+    "ja": "シリアル: %d"
+  },
+  "gui.tooltips.ae2.SetAction": {
+    "en": "%s: Set %s",
+    "en_changed": false,
+    "ja": "%s: %sを設定"
+  },
+  "gui.tooltips.ae2.ShowAll": {
+    "en": "Show All",
+    "en_changed": false,
+    "ja": "すべて表示"
+  },
+  "gui.tooltips.ae2.ShowAllProviders": {
+    "en": "Show all Pattern Providers",
+    "en_changed": false,
+    "ja": "すべてのパターンプロバイダーを表示"
+  },
+  "gui.tooltips.ae2.ShowFluidsOnly": {
+    "en": "Show Fluids only",
+    "en_changed": false,
+    "ja": "液体のみ表示"
+  },
+  "gui.tooltips.ae2.ShowItemsOnly": {
+    "en": "Show Items only",
+    "en_changed": false,
+    "ja": "アイテムのみ表示"
+  },
+  "gui.tooltips.ae2.ShowNonFullProviders": {
+    "en": "Show visible Pattern Providers with empty slots",
+    "en_changed": false,
+    "ja": "空のスロットを持つ見えるパターンプロバイダーを表示"
+  },
+  "gui.tooltips.ae2.ShowVisibleProviders": {
+    "en": "Show visible Pattern Providers",
+    "en_changed": false,
+    "ja": "見えるパターンプロバイダーを表示"
+  },
+  "gui.tooltips.ae2.SideAny": {
+    "en": "any side",
+    "en_changed": false,
+    "ja": "どの辺でも"
+  },
+  "gui.tooltips.ae2.SideBack": {
+    "en": "back",
+    "en_changed": false,
+    "ja": "後"
+  },
+  "gui.tooltips.ae2.SideBottom": {
+    "en": "bottom",
+    "en_changed": false,
+    "ja": "下"
+  },
+  "gui.tooltips.ae2.SideFront": {
+    "en": "front",
+    "en_changed": false,
+    "ja": "前"
+  },
+  "gui.tooltips.ae2.SideLeft": {
+    "en": "left",
+    "en_changed": false,
+    "ja": "左"
+  },
+  "gui.tooltips.ae2.SideRight": {
+    "en": "right",
+    "en_changed": false,
+    "ja": "右"
+  },
+  "gui.tooltips.ae2.SideTop": {
+    "en": "top",
+    "en_changed": false,
+    "ja": "上"
+  },
+  "gui.tooltips.ae2.Singularity": {
+    "en": "Condense Into Singularities\n%s per item",
+    "en_changed": false,
+    "ja": "シンギュラリティへの凝縮\nアイテムごとに%s個"
+  },
+  "gui.tooltips.ae2.SortBy": {
+    "en": "Sort By",
+    "en_changed": false,
+    "ja": "並び替え"
+  },
+  "gui.tooltips.ae2.SortOrder": {
+    "en": "Sort Order",
+    "en_changed": false,
+    "ja": "ソート順"
+  },
+  "gui.tooltips.ae2.Stash": {
+    "en": "Store Items",
+    "en_changed": false,
+    "ja": "保管済みアイテム"
+  },
+  "gui.tooltips.ae2.StashDesc": {
+    "en": "Return items on the crafting grid to network storage.",
+    "en_changed": false,
+    "ja": "クラフトグリッド上のアイテムをネットワークストレージに戻します。"
+  },
+  "gui.tooltips.ae2.StashToPlayer": {
+    "en": "Take Items",
+    "en_changed": false,
+    "ja": "アイテムを取得"
+  },
+  "gui.tooltips.ae2.StashToPlayerDesc": {
+    "en": "Return items on the crafting grid to player inventory.",
+    "en_changed": false,
+    "ja": "クラフトグリッド上のアイテムをプレイヤーのインベントリに戻します。"
+  },
+  "gui.tooltips.ae2.StoreAction": {
+    "en": "%s: Store %s",
+    "en_changed": false,
+    "ja": "%s: %sを格納"
+  },
+  "gui.tooltips.ae2.StoredAmount": {
+    "en": "Stored: %s",
+    "en_changed": false,
+    "ja": "蓄電量: %s"
+  },
+  "gui.tooltips.ae2.StoredCraftable": {
+    "en": "Stored / Craftable",
+    "en_changed": false,
+    "ja": "保管済み / クラフト可能"
+  },
+  "gui.tooltips.ae2.StoredItems": {
+    "en": "Stored Items",
+    "en_changed": false,
+    "ja": "保管済みアイテム"
+  },
+  "gui.tooltips.ae2.SubstitutionsDescDisabled": {
+    "en": "Click to allow alternate items in the recipe.",
+    "en_changed": false,
+    "ja": "クリックでレシピの代替アイテムの使用を許可"
+  },
+  "gui.tooltips.ae2.SubstitutionsDescEnabled": {
+    "en": "Click to prevent alternate items in the recipe.",
+    "en_changed": false,
+    "ja": "クリックでレシピの代替アイテムの使用を許可しない"
+  },
+  "gui.tooltips.ae2.SubstitutionsOff": {
+    "en": "Substitutions Disabled",
+    "en_changed": false,
+    "ja": "置換無効"
+  },
+  "gui.tooltips.ae2.SubstitutionsOn": {
+    "en": "Substitutions Enabled",
+    "en_changed": false,
+    "ja": "置換有効"
+  },
+  "gui.tooltips.ae2.SupportedBy": {
+    "en": "Supported by:",
+    "en_changed": false,
+    "ja": "対応:"
+  },
+  "gui.tooltips.ae2.TerminalSettings": {
+    "en": "Terminal Settings",
+    "en_changed": false,
+    "ja": "ターミナル設定"
+  },
+  "gui.tooltips.ae2.TerminalStyle": {
+    "en": "Terminal Style",
+    "en_changed": false,
+    "ja": "ターミナルスタイル"
+  },
+  "gui.tooltips.ae2.TerminalStyle_Full": {
+    "en": "Full-Height Terminal",
+    "en_changed": false,
+    "ja": "最大"
+  },
+  "gui.tooltips.ae2.TerminalStyle_Medium": {
+    "en": "Medium Centered Terminal",
+    "en_changed": false,
+    "ja": "中"
+  },
+  "gui.tooltips.ae2.TerminalStyle_Small": {
+    "en": "Small Centered Terminal",
+    "en_changed": false,
+    "ja": "ウインドウターミナル小"
+  },
+  "gui.tooltips.ae2.TerminalStyle_Tall": {
+    "en": "Tall Centered Terminal",
+    "en_changed": false,
+    "ja": "ウインドウターミナル大"
+  },
+  "gui.tooltips.ae2.TransferDirection": {
+    "en": "Transfer Direction",
+    "en_changed": false,
+    "ja": "転送方向"
+  },
+  "gui.tooltips.ae2.TransferToNetwork": {
+    "en": "Transfer data to Network",
+    "en_changed": false,
+    "ja": "ネットワークへのデータ転送"
+  },
+  "gui.tooltips.ae2.TransferToStorageCell": {
+    "en": "Transfer data to Storage Cell",
+    "en_changed": false,
+    "ja": "ストレージセルへのデータ転送"
+  },
+  "gui.tooltips.ae2.Trash": {
+    "en": "Destroy Items",
+    "en_changed": false,
+    "ja": "アイテムを消去"
+  },
+  "gui.tooltips.ae2.TrashController": {
+    "en": "Deletion via Shift / Space Clicking.",
+    "en_changed": false,
+    "ja": "Shift / スペースによる削除です。"
+  },
+  "gui.tooltips.ae2.TypeFilter": {
+    "en": "Filter Types",
+    "en_changed": false,
+    "ja": "フィルタータイプ"
+  },
+  "gui.tooltips.ae2.View": {
+    "en": "View",
+    "en_changed": false,
+    "ja": "表示"
+  },
+  "gui.tooltips.ae2.Write": {
+    "en": "Insert Only",
+    "en_changed": false,
+    "ja": "挿入のみ"
+  },
+  "item.ae2.advanced_card": {
+    "en": "Advanced Card",
+    "en_changed": false,
+    "ja": "上級カード"
+  },
+  "item.ae2.annihilation_core": {
+    "en": "Annihilation Core",
+    "en_changed": false,
+    "ja": "消滅コア"
+  },
+  "item.ae2.annihilation_plane": {
+    "en": "ME Annihilation Plane",
+    "en_changed": false,
+    "ja": "ME消滅プレーン"
+  },
+  "item.ae2.basic_card": {
+    "en": "Basic Card",
+    "en_changed": false,
+    "ja": "基本カード"
+  },
+  "item.ae2.black_covered_cable": {
+    "en": "Black ME Covered Cable",
+    "en_changed": false,
+    "ja": "黒色のMEカバーケーブル"
+  },
+  "item.ae2.black_covered_dense_cable": {
+    "en": "Black ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "黒色のME高密度カバーケーブル"
+  },
+  "item.ae2.black_glass_cable": {
+    "en": "Black ME Glass Cable",
+    "en_changed": false,
+    "ja": "黒色のMEガラスケーブル"
+  },
+  "item.ae2.black_lumen_paint_ball": {
+    "en": "Black Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "黒色の輝くペイントボール"
+  },
+  "item.ae2.black_paint_ball": {
+    "en": "Black Paint Ball",
+    "en_changed": false,
+    "ja": "黒色のペイントボール"
+  },
+  "item.ae2.black_smart_cable": {
+    "en": "Black ME Smart Cable",
+    "en_changed": false,
+    "ja": "黒色のMEスマートケーブル"
+  },
+  "item.ae2.black_smart_dense_cable": {
+    "en": "Black ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "黒色のME高密度スマートケーブル"
+  },
+  "item.ae2.blank_pattern": {
+    "en": "Blank Pattern",
+    "en_changed": false,
+    "ja": "空のパターン"
+  },
+  "item.ae2.blue_covered_cable": {
+    "en": "Blue ME Covered Cable",
+    "en_changed": false,
+    "ja": "青色のMEカバーケーブル"
+  },
+  "item.ae2.blue_covered_dense_cable": {
+    "en": "Blue ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "青色のME高密度カバーケーブル"
+  },
+  "item.ae2.blue_glass_cable": {
+    "en": "Blue ME Glass Cable",
+    "en_changed": false,
+    "ja": "青色のMEガラスケーブル"
+  },
+  "item.ae2.blue_lumen_paint_ball": {
+    "en": "Blue Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "青色の輝くペイントボール"
+  },
+  "item.ae2.blue_paint_ball": {
+    "en": "Blue Paint Ball",
+    "en_changed": false,
+    "ja": "青色のペイントボール"
+  },
+  "item.ae2.blue_smart_cable": {
+    "en": "Blue ME Smart Cable",
+    "en_changed": false,
+    "ja": "青色のMEスマートケーブル"
+  },
+  "item.ae2.blue_smart_dense_cable": {
+    "en": "Blue ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "青色のME高密度スマートケーブル"
+  },
+  "item.ae2.brown_covered_cable": {
+    "en": "Brown ME Covered Cable",
+    "en_changed": false,
+    "ja": "茶色のMEカバーケーブル"
+  },
+  "item.ae2.brown_covered_dense_cable": {
+    "en": "Brown ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "茶色のME高密度カバーケーブル"
+  },
+  "item.ae2.brown_glass_cable": {
+    "en": "Brown ME Glass Cable",
+    "en_changed": false,
+    "ja": "茶色のMEガラスケーブル"
+  },
+  "item.ae2.brown_lumen_paint_ball": {
+    "en": "Brown Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "茶色の輝くペイントボール"
+  },
+  "item.ae2.brown_paint_ball": {
+    "en": "Brown Paint Ball",
+    "en_changed": false,
+    "ja": "茶色のペイントボール"
+  },
+  "item.ae2.brown_smart_cable": {
+    "en": "Brown ME Smart Cable",
+    "en_changed": false,
+    "ja": "茶色のMEスマートケーブル"
+  },
+  "item.ae2.brown_smart_dense_cable": {
+    "en": "Brown ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "茶色のME高密度スマートケーブル"
+  },
+  "item.ae2.cable_anchor": {
+    "en": "Cable Anchor",
+    "en_changed": false,
+    "ja": "ケーブルアンカー"
+  },
+  "item.ae2.cable_energy_acceptor": {
+    "en": "Energy Acceptor",
+    "en_changed": false,
+    "ja": "エネルギーアクセプター"
+  },
+  "item.ae2.cable_interface": {
+    "en": "ME Interface",
+    "en_changed": false,
+    "ja": "MEインターフェース"
+  },
+  "item.ae2.cable_pattern_provider": {
+    "en": "ME Pattern Provider",
+    "en_changed": false,
+    "ja": "MEパターンプロバイダー"
+  },
+  "item.ae2.calculation_processor": {
+    "en": "Calculation Processor",
+    "en_changed": false,
+    "ja": "演算プロセッサ"
+  },
+  "item.ae2.calculation_processor_press": {
+    "en": "Inscriber Calculation Press",
+    "en_changed": false,
+    "ja": "演算回路の金型"
+  },
+  "item.ae2.capacity_card": {
+    "en": "Capacity Card",
+    "en_changed": false,
+    "ja": "容量カード"
+  },
+  "item.ae2.cell_component_16k": {
+    "en": "16k ME Storage Component",
+    "en_changed": false,
+    "ja": "16k MEストレージコンポーネント"
+  },
+  "item.ae2.cell_component_1k": {
+    "en": "1k ME Storage Component",
+    "en_changed": false,
+    "ja": "1k MEストレージコンポーネント"
+  },
+  "item.ae2.cell_component_256k": {
+    "en": "256k ME Storage Component",
+    "en_changed": false,
+    "ja": "256k MEストレージコンポーネント"
+  },
+  "item.ae2.cell_component_4k": {
+    "en": "4k ME Storage Component",
+    "en_changed": false,
+    "ja": "4k MEストレージコンポーネント"
+  },
+  "item.ae2.cell_component_64k": {
+    "en": "64k ME Storage Component",
+    "en_changed": false,
+    "ja": "64k MEストレージコンポーネント"
+  },
+  "item.ae2.certus_quartz_axe": {
+    "en": "Certus Quartz Axe",
+    "en_changed": false,
+    "ja": "ケルタスクォーツの斧"
+  },
+  "item.ae2.certus_quartz_crystal": {
+    "en": "Certus Quartz Crystal",
+    "en_changed": false,
+    "ja": "ケルタスクォーツの水晶"
+  },
+  "item.ae2.certus_quartz_cutting_knife": {
+    "en": "Certus Quartz Cutting Knife",
+    "en_changed": false,
+    "ja": "ケルタスクォーツのナイフ"
+  },
+  "item.ae2.certus_quartz_dust": {
+    "en": "Certus Quartz Dust",
+    "en_changed": false,
+    "ja": "ケルタスクォーツダスト"
+  },
+  "item.ae2.certus_quartz_hoe": {
+    "en": "Certus Quartz Hoe",
+    "en_changed": false,
+    "ja": "ケルタスクォーツのクワ"
+  },
+  "item.ae2.certus_quartz_pickaxe": {
+    "en": "Certus Quartz Pickaxe",
+    "en_changed": false,
+    "ja": "ケルタスクォーツのピッケル"
+  },
+  "item.ae2.certus_quartz_shovel": {
+    "en": "Certus Quartz Shovel",
+    "en_changed": false,
+    "ja": "ケルタスクォーツのシャベル"
+  },
+  "item.ae2.certus_quartz_sword": {
+    "en": "Certus Quartz Sword",
+    "en_changed": false,
+    "ja": "ケルタスクォーツの剣"
+  },
+  "item.ae2.certus_quartz_wrench": {
+    "en": "Certus Quartz Wrench",
+    "en_changed": false,
+    "ja": "ケルタスクォーツのレンチ"
+  },
+  "item.ae2.charged_certus_quartz_crystal": {
+    "en": "Charged Certus Quartz Crystal",
+    "en_changed": false,
+    "ja": "チャージ済みケルタスクォーツの水晶"
+  },
+  "item.ae2.charged_staff": {
+    "en": "Charged Staff",
+    "en_changed": false,
+    "ja": "チャージ済みのスタッフ"
+  },
+  "item.ae2.color_applicator": {
+    "en": "Color Applicator",
+    "en_changed": false,
+    "ja": "染料塗布器"
+  },
+  "item.ae2.conversion_monitor": {
+    "en": "ME Conversion Monitor",
+    "en_changed": false,
+    "ja": "ME変換モニター"
+  },
+  "item.ae2.crafting_card": {
+    "en": "Crafting Card",
+    "en_changed": false,
+    "ja": "クラフトカード"
+  },
+  "item.ae2.crafting_pattern": {
+    "en": "Crafting Pattern",
+    "en_changed": false,
+    "ja": "クラフトパターン"
+  },
+  "item.ae2.crafting_terminal": {
+    "en": "ME Crafting Terminal",
+    "en_changed": false,
+    "ja": "MEクラフトターミナル"
+  },
+  "item.ae2.creative_fluid_cell": {
+    "en": "Creative ME Fluid Cell",
+    "en_changed": false,
+    "ja": "クリエイティブME液体セル"
+  },
+  "item.ae2.creative_item_cell": {
+    "en": "Creative ME Item Cell",
+    "en_changed": false,
+    "ja": "クリエイティブMEストレージセル"
+  },
+  "item.ae2.cyan_covered_cable": {
+    "en": "Cyan ME Covered Cable",
+    "en_changed": false,
+    "ja": "青緑色のMEカバーケーブル"
+  },
+  "item.ae2.cyan_covered_dense_cable": {
+    "en": "Cyan ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "青緑色のME高密度カバーケーブル"
+  },
+  "item.ae2.cyan_glass_cable": {
+    "en": "Cyan ME Glass Cable",
+    "en_changed": false,
+    "ja": "青緑色のMEガラスケーブル"
+  },
+  "item.ae2.cyan_lumen_paint_ball": {
+    "en": "Cyan Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "青緑色の輝くペイントボール"
+  },
+  "item.ae2.cyan_paint_ball": {
+    "en": "Cyan Paint Ball",
+    "en_changed": false,
+    "ja": "青緑色のペイントボール"
+  },
+  "item.ae2.cyan_smart_cable": {
+    "en": "Cyan ME Smart Cable",
+    "en_changed": false,
+    "ja": "青緑色のMEスマートケーブル"
+  },
+  "item.ae2.cyan_smart_dense_cable": {
+    "en": "Cyan ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "青緑色のME高密度スマートケーブル"
+  },
+  "item.ae2.dark_monitor": {
+    "en": "Dark Illuminated Panel",
+    "en_changed": false,
+    "ja": "暗い照明パネル"
+  },
+  "item.ae2.debug_card": {
+    "en": "Dev.DebugCard",
+    "en_changed": false,
+    "ja": "開発用デバッグカード"
+  },
+  "item.ae2.debug_eraser": {
+    "en": "Dev.Eraser",
+    "en_changed": false,
+    "ja": "開発用イレーサー"
+  },
+  "item.ae2.debug_meteorite_placer": {
+    "en": "Dev.MeteoritePlacer",
+    "en_changed": false,
+    "ja": "開発用隕石プレーサー"
+  },
+  "item.ae2.debug_replicator_card": {
+    "en": "Dev.ReplicatorCard",
+    "en_changed": false,
+    "ja": "開発用レプリケーターカード"
+  },
+  "item.ae2.ender_dust": {
+    "en": "Ender Dust",
+    "en_changed": false,
+    "ja": "エンダーダスト"
+  },
+  "item.ae2.energy_card": {
+    "en": "Energy Card",
+    "en_changed": false,
+    "ja": "エネルギーカード"
+  },
+  "item.ae2.energy_level_emitter": {
+    "en": "ME Energy Level Emitter",
+    "en_changed": false,
+    "ja": "MEエネルギーレベルエミッター"
+  },
+  "item.ae2.engineering_processor": {
+    "en": "Engineering Processor",
+    "en_changed": false,
+    "ja": "情報処理プロセッサ"
+  },
+  "item.ae2.engineering_processor_press": {
+    "en": "Inscriber Engineering Press",
+    "en_changed": false,
+    "ja": "情報処理回路の金型"
+  },
+  "item.ae2.entropy_manipulator": {
+    "en": "Entropy Manipulator",
+    "en_changed": false,
+    "ja": "エントロピーマニュピレーター"
+  },
+  "item.ae2.equal_distribution_card": {
+    "en": "Equal Distribution Card",
+    "en_changed": false,
+    "ja": "等分配カード"
+  },
+  "item.ae2.export_bus": {
+    "en": "ME Export Bus",
+    "en_changed": false,
+    "ja": "MEエクスポートバス"
+  },
+  "item.ae2.facade": {
+    "en": "Cable Facade",
+    "en_changed": false,
+    "ja": "外装ケーブル"
+  },
+  "item.ae2.fe_p2p_tunnel": {
+    "en": "Energy P2P Tunnel",
+    "en_changed": false,
+    "ja": "エネルギーP2Pトンネル"
+  },
+  "item.ae2.fluid_cell_housing": {
+    "en": "ME Fluid Cell Housing",
+    "en_changed": false,
+    "ja": "ME流体セル筐体"
+  },
+  "item.ae2.fluid_p2p_tunnel": {
+    "en": "Fluid P2P Tunnel",
+    "en_changed": false,
+    "ja": "流体P2Pトンネル"
+  },
+  "item.ae2.fluid_storage_cell_16k": {
+    "en": "16k ME Fluid Storage Cell",
+    "en_changed": false,
+    "ja": "16k ME流体ストレージセル"
+  },
+  "item.ae2.fluid_storage_cell_1k": {
+    "en": "1k ME Fluid Storage Cell",
+    "en_changed": false,
+    "ja": "1k ME流体ストレージセル"
+  },
+  "item.ae2.fluid_storage_cell_256k": {
+    "en": "256k ME Fluid Storage Cell",
+    "en_changed": false,
+    "ja": "256k ME流体ストレージセル"
+  },
+  "item.ae2.fluid_storage_cell_4k": {
+    "en": "4k ME Fluid Storage Cell",
+    "en_changed": false,
+    "ja": "4k ME流体ストレージセル"
+  },
+  "item.ae2.fluid_storage_cell_64k": {
+    "en": "64k ME Fluid Storage Cell",
+    "en_changed": false,
+    "ja": "64k ME流体ストレージセル"
+  },
+  "item.ae2.fluix_axe": {
+    "en": "Fluix Axe",
+    "en_changed": false,
+    "ja": "フルーシュの斧"
+  },
+  "item.ae2.fluix_covered_cable": {
+    "en": "Fluix ME Covered Cable",
+    "en_changed": false,
+    "ja": "フルーシュのMEカバーケーブル"
+  },
+  "item.ae2.fluix_covered_dense_cable": {
+    "en": "Fluix ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "フルーシュのME高密度カバーケーブル"
+  },
+  "item.ae2.fluix_crystal": {
+    "en": "Fluix Crystal",
+    "en_changed": false,
+    "ja": "フルーシュの水晶"
+  },
+  "item.ae2.fluix_dust": {
+    "en": "Fluix Dust",
+    "en_changed": false,
+    "ja": "フルーシュダスト"
+  },
+  "item.ae2.fluix_glass_cable": {
+    "en": "Fluix ME Glass Cable",
+    "en_changed": false,
+    "ja": "フルーシュのMEガラスケーブル"
+  },
+  "item.ae2.fluix_hoe": {
+    "en": "Fluix Hoe",
+    "en_changed": false,
+    "ja": "フルーシュのクワ"
+  },
+  "item.ae2.fluix_pearl": {
+    "en": "Fluix Pearl",
+    "en_changed": false,
+    "ja": "フルーシュパール"
+  },
+  "item.ae2.fluix_pickaxe": {
+    "en": "Fluix Pickaxe",
+    "en_changed": false,
+    "ja": "フルーシュのツルハシ"
+  },
+  "item.ae2.fluix_shovel": {
+    "en": "Fluix Shovel",
+    "en_changed": false,
+    "ja": "フルーシュのシャベル"
+  },
+  "item.ae2.fluix_smart_cable": {
+    "en": "Fluix ME Smart Cable",
+    "en_changed": false,
+    "ja": "フルーシュのMEスマートケーブル"
+  },
+  "item.ae2.fluix_smart_dense_cable": {
+    "en": "Fluix ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "フルーシュのME高密度スマートケーブル"
+  },
+  "item.ae2.fluix_sword": {
+    "en": "Fluix Sword",
+    "en_changed": false,
+    "ja": "フルーシュの剣"
+  },
+  "item.ae2.fluix_upgrade_smithing_template": {
+    "en": "Fluix Upgrade",
+    "en_changed": false,
+    "ja": "フルーシュ強化"
+  },
+  "item.ae2.formation_core": {
+    "en": "Formation Core",
+    "en_changed": false,
+    "ja": "形成コア"
+  },
+  "item.ae2.formation_plane": {
+    "en": "ME Formation Plane",
+    "en_changed": false,
+    "ja": "ME形成プレーン"
+  },
+  "item.ae2.fuzzy_card": {
+    "en": "Fuzzy Card",
+    "en_changed": false,
+    "ja": "ファジーカード"
+  },
+  "item.ae2.gray_covered_cable": {
+    "en": "Gray ME Covered Cable",
+    "en_changed": false,
+    "ja": "灰色のMEカバーケーブル"
+  },
+  "item.ae2.gray_covered_dense_cable": {
+    "en": "Gray ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "灰色のME高密度カバーケーブル"
+  },
+  "item.ae2.gray_glass_cable": {
+    "en": "Gray ME Glass Cable",
+    "en_changed": false,
+    "ja": "灰色のMEガラスケーブル"
+  },
+  "item.ae2.gray_lumen_paint_ball": {
+    "en": "Gray Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "灰色の輝くペイントボール"
+  },
+  "item.ae2.gray_paint_ball": {
+    "en": "Gray Paint Ball",
+    "en_changed": false,
+    "ja": "灰色のペイントボール"
+  },
+  "item.ae2.gray_smart_cable": {
+    "en": "Gray ME Smart Cable",
+    "en_changed": false,
+    "ja": "灰色のMEスマートケーブル"
+  },
+  "item.ae2.gray_smart_dense_cable": {
+    "en": "Gray ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "灰色のME高密度スマートケーブル"
+  },
+  "item.ae2.green_covered_cable": {
+    "en": "Green ME Covered Cable",
+    "en_changed": false,
+    "ja": "緑色のMEカバーケーブル"
+  },
+  "item.ae2.green_covered_dense_cable": {
+    "en": "Green ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "緑色のME高密度カバーケーブル"
+  },
+  "item.ae2.green_glass_cable": {
+    "en": "Green ME Glass Cable",
+    "en_changed": false,
+    "ja": "緑色のMEガラスケーブル"
+  },
+  "item.ae2.green_lumen_paint_ball": {
+    "en": "Green Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "緑色の輝くペイントボール"
+  },
+  "item.ae2.green_paint_ball": {
+    "en": "Green Paint Ball",
+    "en_changed": false,
+    "ja": "緑色のペイントボール"
+  },
+  "item.ae2.green_smart_cable": {
+    "en": "Green ME Smart Cable",
+    "en_changed": false,
+    "ja": "緑色のMEスマートケーブル"
+  },
+  "item.ae2.green_smart_dense_cable": {
+    "en": "Green ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "緑色のME高密度スマートケーブル"
+  },
+  "item.ae2.guide": {
+    "en": "Guide",
+    "en_changed": false,
+    "ja": "ガイド"
+  },
+  "item.ae2.import_bus": {
+    "en": "ME Import Bus",
+    "en_changed": false,
+    "ja": "MEインポートバス"
+  },
+  "item.ae2.inverted_toggle_bus": {
+    "en": "ME Inverted Toggle Bus",
+    "en_changed": false,
+    "ja": "ME反転トグルバス"
+  },
+  "item.ae2.inverter_card": {
+    "en": "Inverter Card",
+    "en_changed": false,
+    "ja": "反転カード"
+  },
+  "item.ae2.item_cell_housing": {
+    "en": "ME Item Cell Housing",
+    "en_changed": false,
+    "ja": "MEアイテムセル筐体"
+  },
+  "item.ae2.item_p2p_tunnel": {
+    "en": "Item P2P Tunnel",
+    "en_changed": false,
+    "ja": "アイテムP2Pトンネル"
+  },
+  "item.ae2.item_storage_cell_16k": {
+    "en": "16k ME Item Storage Cell",
+    "en_changed": false,
+    "ja": "16k MEアイテムストレージセル"
+  },
+  "item.ae2.item_storage_cell_1k": {
+    "en": "1k ME Item Storage Cell",
+    "en_changed": false,
+    "ja": "1k MEアイテムストレージセル"
+  },
+  "item.ae2.item_storage_cell_256k": {
+    "en": "256k ME Item Storage Cell",
+    "en_changed": false,
+    "ja": "256k MEアイテムストレージセル"
+  },
+  "item.ae2.item_storage_cell_4k": {
+    "en": "4k ME Item Storage Cell",
+    "en_changed": false,
+    "ja": "4k MEアイテムストレージセル"
+  },
+  "item.ae2.item_storage_cell_64k": {
+    "en": "64k ME Item Storage Cell",
+    "en_changed": false,
+    "ja": "64k MEアイテムストレージセル"
+  },
+  "item.ae2.level_emitter": {
+    "en": "ME Level Emitter",
+    "en_changed": false,
+    "ja": "MEレベルエミッター"
+  },
+  "item.ae2.light_blue_covered_cable": {
+    "en": "Light Blue ME Covered Cable",
+    "en_changed": false,
+    "ja": "空色のMEカバーケーブル"
+  },
+  "item.ae2.light_blue_covered_dense_cable": {
+    "en": "Light Blue ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "空色のME高密度カバーケーブル"
+  },
+  "item.ae2.light_blue_glass_cable": {
+    "en": "Light Blue ME Glass Cable",
+    "en_changed": false,
+    "ja": "空色のMEガラスケーブル"
+  },
+  "item.ae2.light_blue_lumen_paint_ball": {
+    "en": "Light Blue Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "空色の輝くペイントボール"
+  },
+  "item.ae2.light_blue_paint_ball": {
+    "en": "Light Blue Paint Ball",
+    "en_changed": false,
+    "ja": "空色のペイントボール"
+  },
+  "item.ae2.light_blue_smart_cable": {
+    "en": "Light Blue ME Smart Cable",
+    "en_changed": false,
+    "ja": "空色のMEスマートケーブル"
+  },
+  "item.ae2.light_blue_smart_dense_cable": {
+    "en": "Light Blue ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "空色のME高密度スマートケーブル"
+  },
+  "item.ae2.light_gray_covered_cable": {
+    "en": "Light Gray ME Covered Cable",
+    "en_changed": false,
+    "ja": "薄灰色のMEカバーケーブル"
+  },
+  "item.ae2.light_gray_covered_dense_cable": {
+    "en": "Light Gray ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "薄灰色のME高密度カバーケーブル"
+  },
+  "item.ae2.light_gray_glass_cable": {
+    "en": "Light Gray ME Glass Cable",
+    "en_changed": false,
+    "ja": "薄灰色のMEガラスケーブル"
+  },
+  "item.ae2.light_gray_lumen_paint_ball": {
+    "en": "Light Gray Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "薄灰色の輝くペイントボール"
+  },
+  "item.ae2.light_gray_paint_ball": {
+    "en": "Light Gray Paint Ball",
+    "en_changed": false,
+    "ja": "薄灰色のペイントボール"
+  },
+  "item.ae2.light_gray_smart_cable": {
+    "en": "Light Gray ME Smart Cable",
+    "en_changed": false,
+    "ja": "薄灰色のMEスマートケーブル"
+  },
+  "item.ae2.light_gray_smart_dense_cable": {
+    "en": "Light Gray ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "薄灰色のME高密度スマートケーブル"
+  },
+  "item.ae2.light_p2p_tunnel": {
+    "en": "Light P2P Tunnel",
+    "en_changed": false,
+    "ja": "ライトP2Pトンネル"
+  },
+  "item.ae2.lime_covered_cable": {
+    "en": "Lime ME Covered Cable",
+    "en_changed": false,
+    "ja": "黄緑色のMEカバーケーブル"
+  },
+  "item.ae2.lime_covered_dense_cable": {
+    "en": "Lime ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "黄緑色のME高密度カバーケーブル"
+  },
+  "item.ae2.lime_glass_cable": {
+    "en": "Lime ME Glass Cable",
+    "en_changed": false,
+    "ja": "黄緑色のMEガラスケーブル"
+  },
+  "item.ae2.lime_lumen_paint_ball": {
+    "en": "Lime Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "黄緑色の輝くペイントボール"
+  },
+  "item.ae2.lime_paint_ball": {
+    "en": "Lime Paint Ball",
+    "en_changed": false,
+    "ja": "黄緑色のペイントボール"
+  },
+  "item.ae2.lime_smart_cable": {
+    "en": "Lime ME Smart Cable",
+    "en_changed": false,
+    "ja": "黄緑色のMEスマートケーブル"
+  },
+  "item.ae2.lime_smart_dense_cable": {
+    "en": "Lime ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "黄緑色のME高密度スマートケーブル"
+  },
+  "item.ae2.logic_processor": {
+    "en": "Logic Processor",
+    "en_changed": false,
+    "ja": "論理プロセッサ"
+  },
+  "item.ae2.logic_processor_press": {
+    "en": "Inscriber Logic Press",
+    "en_changed": false,
+    "ja": "論理回路の金型"
+  },
+  "item.ae2.magenta_covered_cable": {
+    "en": "Magenta ME Covered Cable",
+    "en_changed": false,
+    "ja": "赤紫色のMEカバーケーブル"
+  },
+  "item.ae2.magenta_covered_dense_cable": {
+    "en": "Magenta ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "赤紫色のME高密度カバーケーブル"
+  },
+  "item.ae2.magenta_glass_cable": {
+    "en": "Magenta ME Glass Cable",
+    "en_changed": false,
+    "ja": "赤紫色のMEガラスケーブル"
+  },
+  "item.ae2.magenta_lumen_paint_ball": {
+    "en": "Magenta Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "赤紫色の輝くペイントボール"
+  },
+  "item.ae2.magenta_paint_ball": {
+    "en": "Magenta Paint Ball",
+    "en_changed": false,
+    "ja": "赤紫色のペイントボール"
+  },
+  "item.ae2.magenta_smart_cable": {
+    "en": "Magenta ME Smart Cable",
+    "en_changed": false,
+    "ja": "赤紫色のMEスマートケーブル"
+  },
+  "item.ae2.magenta_smart_dense_cable": {
+    "en": "Magenta ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "赤紫色のME高密度スマートケーブル"
+  },
+  "item.ae2.matter_ball": {
+    "en": "Matter Ball",
+    "en_changed": false,
+    "ja": "マターボール"
+  },
+  "item.ae2.matter_cannon": {
+    "en": "Matter Cannon",
+    "en_changed": false,
+    "ja": "マターキャノン"
+  },
+  "item.ae2.me_p2p_tunnel": {
+    "en": "ME P2P Tunnel",
+    "en_changed": false,
+    "ja": "ME P2Pトンネル"
+  },
+  "item.ae2.memory_card": {
+    "en": "Memory Card",
+    "en_changed": false,
+    "ja": "メモリーカード"
+  },
+  "item.ae2.meteorite_compass": {
+    "en": "Meteorite Compass",
+    "en_changed": false,
+    "ja": "隕石コンパス"
+  },
+  "item.ae2.monitor": {
+    "en": "Bright Illuminated Panel",
+    "en_changed": false,
+    "ja": "明るい照明パネル"
+  },
+  "item.ae2.name_press": {
+    "en": "Inscriber Name Press",
+    "en_changed": false,
+    "ja": "名称の金型"
+  },
+  "item.ae2.nether_quartz_axe": {
+    "en": "Nether Quartz Axe",
+    "en_changed": false,
+    "ja": "ネザークォーツの斧"
+  },
+  "item.ae2.nether_quartz_cutting_knife": {
+    "en": "Nether Quartz Cutting Knife",
+    "en_changed": false,
+    "ja": "ネザークォーツのナイフ"
+  },
+  "item.ae2.nether_quartz_hoe": {
+    "en": "Nether Quartz Hoe",
+    "en_changed": false,
+    "ja": "ネザークォーツのクワ"
+  },
+  "item.ae2.nether_quartz_pickaxe": {
+    "en": "Nether Quartz Pickaxe",
+    "en_changed": false,
+    "ja": "ネザークォーツのピッケル"
+  },
+  "item.ae2.nether_quartz_shovel": {
+    "en": "Nether Quartz Shovel",
+    "en_changed": false,
+    "ja": "ネザークォーツのシャベル"
+  },
+  "item.ae2.nether_quartz_sword": {
+    "en": "Nether Quartz Sword",
+    "en_changed": false,
+    "ja": "ネザークォーツの剣"
+  },
+  "item.ae2.nether_quartz_wrench": {
+    "en": "Nether Quartz Wrench",
+    "en_changed": false,
+    "ja": "ネザークォーツのレンチ"
+  },
+  "item.ae2.network_tool": {
+    "en": "Network Tool",
+    "en_changed": false,
+    "ja": "ネットワークツール"
+  },
+  "item.ae2.orange_covered_cable": {
+    "en": "Orange ME Covered Cable",
+    "en_changed": false,
+    "ja": "橙色のMEカバーケーブル"
+  },
+  "item.ae2.orange_covered_dense_cable": {
+    "en": "Orange ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "橙色のME高密度カバーケーブル"
+  },
+  "item.ae2.orange_glass_cable": {
+    "en": "Orange ME Glass Cable",
+    "en_changed": false,
+    "ja": "橙色のMEガラスケーブル"
+  },
+  "item.ae2.orange_lumen_paint_ball": {
+    "en": "Orange Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "橙色の輝くペイントボール"
+  },
+  "item.ae2.orange_paint_ball": {
+    "en": "Orange Paint Ball",
+    "en_changed": false,
+    "ja": "橙色のペイントボール"
+  },
+  "item.ae2.orange_smart_cable": {
+    "en": "Orange ME Smart Cable",
+    "en_changed": false,
+    "ja": "橙色のMEスマートケーブル"
+  },
+  "item.ae2.orange_smart_dense_cable": {
+    "en": "Orange ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "橙色のME高密度スマートケーブル"
+  },
+  "item.ae2.pattern_access_terminal": {
+    "en": "ME Pattern Access Terminal",
+    "en_changed": false,
+    "ja": "MEパターンアクセスターミナル"
+  },
+  "item.ae2.pattern_encoding_terminal": {
+    "en": "ME Pattern Encoding Terminal",
+    "en_changed": false,
+    "ja": "MEパターンエンコーディングターミナル"
+  },
+  "item.ae2.pink_covered_cable": {
+    "en": "Pink ME Covered Cable",
+    "en_changed": false,
+    "ja": "桃色のMEカバーケーブル"
+  },
+  "item.ae2.pink_covered_dense_cable": {
+    "en": "Pink ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "桃色のME高密度カバーケーブル"
+  },
+  "item.ae2.pink_glass_cable": {
+    "en": "Pink ME Glass Cable",
+    "en_changed": false,
+    "ja": "桃色のMEガラスケーブル"
+  },
+  "item.ae2.pink_lumen_paint_ball": {
+    "en": "Pink Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "桃色の輝くペイントボール"
+  },
+  "item.ae2.pink_paint_ball": {
+    "en": "Pink Paint Ball",
+    "en_changed": false,
+    "ja": "桃色のペイントボール"
+  },
+  "item.ae2.pink_smart_cable": {
+    "en": "Pink ME Smart Cable",
+    "en_changed": false,
+    "ja": "桃色のMEスマートケーブル"
+  },
+  "item.ae2.pink_smart_dense_cable": {
+    "en": "Pink ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "桃色のME高密度スマートケーブル"
+  },
+  "item.ae2.portable_fluid_cell_16k": {
+    "en": "16k Portable Fluid Cell",
+    "en_changed": false,
+    "ja": "16k ポータブル流体セル"
+  },
+  "item.ae2.portable_fluid_cell_1k": {
+    "en": "1k Portable Fluid Cell",
+    "en_changed": false,
+    "ja": "1k ポータブル流体セル"
+  },
+  "item.ae2.portable_fluid_cell_256k": {
+    "en": "256k Portable Fluid Cell",
+    "en_changed": false,
+    "ja": "256k ポータブル流体セル"
+  },
+  "item.ae2.portable_fluid_cell_4k": {
+    "en": "4k Portable Fluid Cell",
+    "en_changed": false,
+    "ja": "4k ポータブル流体セル"
+  },
+  "item.ae2.portable_fluid_cell_64k": {
+    "en": "64k Portable Fluid Cell",
+    "en_changed": false,
+    "ja": "64k ポータブル流体セル"
+  },
+  "item.ae2.portable_item_cell_16k": {
+    "en": "16k Portable Item Cell",
+    "en_changed": false,
+    "ja": "16k ポータブルアイテムセル"
+  },
+  "item.ae2.portable_item_cell_1k": {
+    "en": "1k Portable Item Cell",
+    "en_changed": false,
+    "ja": "ポータブルセル"
+  },
+  "item.ae2.portable_item_cell_256k": {
+    "en": "256k Portable Item Cell",
+    "en_changed": false,
+    "ja": "256k ポータブルアイテムセル"
+  },
+  "item.ae2.portable_item_cell_4k": {
+    "en": "4k Portable Item Cell",
+    "en_changed": false,
+    "ja": "4k ポータブルアイテムセル"
+  },
+  "item.ae2.portable_item_cell_64k": {
+    "en": "64k Portable Item Cell",
+    "en_changed": false,
+    "ja": "64k ポータブルアイテムセル"
+  },
+  "item.ae2.printed_calculation_processor": {
+    "en": "Printed Calculation Circuit",
+    "en_changed": false,
+    "ja": "演算回路"
+  },
+  "item.ae2.printed_engineering_processor": {
+    "en": "Printed Engineering Circuit",
+    "en_changed": false,
+    "ja": "情報処理回路"
+  },
+  "item.ae2.printed_logic_processor": {
+    "en": "Printed Logic Circuit",
+    "en_changed": false,
+    "ja": "論理回路"
+  },
+  "item.ae2.printed_silicon": {
+    "en": "Printed Silicon",
+    "en_changed": false,
+    "ja": "シリコン基板"
+  },
+  "item.ae2.processing_pattern": {
+    "en": "Processing Pattern",
+    "en_changed": false,
+    "ja": "処理パターン"
+  },
+  "item.ae2.purple_covered_cable": {
+    "en": "Purple ME Covered Cable",
+    "en_changed": false,
+    "ja": "紫色のMEカバーケーブル"
+  },
+  "item.ae2.purple_covered_dense_cable": {
+    "en": "Purple ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "紫色のME高密度カバーケーブル"
+  },
+  "item.ae2.purple_glass_cable": {
+    "en": "Purple ME Glass Cable",
+    "en_changed": false,
+    "ja": "紫色のMEガラスケーブル"
+  },
+  "item.ae2.purple_lumen_paint_ball": {
+    "en": "Purple Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "紫色の輝くペイントボール"
+  },
+  "item.ae2.purple_paint_ball": {
+    "en": "Purple Paint Ball",
+    "en_changed": false,
+    "ja": "紫色のペイントボール"
+  },
+  "item.ae2.purple_smart_cable": {
+    "en": "Purple ME Smart Cable",
+    "en_changed": false,
+    "ja": "紫色のMEスマートケーブル"
+  },
+  "item.ae2.purple_smart_dense_cable": {
+    "en": "Purple ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "紫色のME高密度スマートケーブル"
+  },
+  "item.ae2.quantum_entangled_singularity": {
+    "en": "Quantum Entangled Singularity",
+    "en_changed": false,
+    "ja": "量子もつれシンギュラリティ"
+  },
+  "item.ae2.quartz_fiber": {
+    "en": "Quartz Fiber",
+    "en_changed": false,
+    "ja": "クォーツファイバー"
+  },
+  "item.ae2.red_covered_cable": {
+    "en": "Red ME Covered Cable",
+    "en_changed": false,
+    "ja": "赤色のMEカバーケーブル"
+  },
+  "item.ae2.red_covered_dense_cable": {
+    "en": "Red ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "赤色のME高密度カバーケーブル"
+  },
+  "item.ae2.red_glass_cable": {
+    "en": "Red ME Glass Cable",
+    "en_changed": false,
+    "ja": "赤色のMEガラスケーブル"
+  },
+  "item.ae2.red_lumen_paint_ball": {
+    "en": "Red Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "赤色の輝くペイントボール"
+  },
+  "item.ae2.red_paint_ball": {
+    "en": "Red Paint Ball",
+    "en_changed": false,
+    "ja": "赤色のペイントボール"
+  },
+  "item.ae2.red_smart_cable": {
+    "en": "Red ME Smart Cable",
+    "en_changed": false,
+    "ja": "赤色のMEスマートケーブル"
+  },
+  "item.ae2.red_smart_dense_cable": {
+    "en": "Red ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "赤色のME高密度スマートケーブル"
+  },
+  "item.ae2.redstone_card": {
+    "en": "Redstone Card",
+    "en_changed": false,
+    "ja": "レッドストーンカード"
+  },
+  "item.ae2.redstone_p2p_tunnel": {
+    "en": "Redstone P2P Tunnel",
+    "en_changed": false,
+    "ja": "レッドストーンP2Pトンネル"
+  },
+  "item.ae2.semi_dark_monitor": {
+    "en": "Illuminated Panel",
+    "en_changed": false,
+    "ja": "照明パネル"
+  },
+  "item.ae2.silicon": {
+    "en": "Silicon",
+    "en_changed": false,
+    "ja": "シリコン"
+  },
+  "item.ae2.silicon_press": {
+    "en": "Inscriber Silicon Press",
+    "en_changed": false,
+    "ja": "シリコン基盤の金型"
+  },
+  "item.ae2.singularity": {
+    "en": "Singularity",
+    "en_changed": false,
+    "ja": "シンギュラリティ"
+  },
+  "item.ae2.sky_dust": {
+    "en": "Sky Stone Dust",
+    "en_changed": false,
+    "ja": "スカイストーンダスト"
+  },
+  "item.ae2.smithing_table_pattern": {
+    "en": "Smithing Table Pattern",
+    "en_changed": false,
+    "ja": "鍛冶台パターン"
+  },
+  "item.ae2.spatial_cell_component_128": {
+    "en": "128³ Spatial Component",
+    "en_changed": false,
+    "ja": "128³ 空間コンポーネント"
+  },
+  "item.ae2.spatial_cell_component_16": {
+    "en": "16³ Spatial Component",
+    "en_changed": false,
+    "ja": "16³ 空間コンポーネント"
+  },
+  "item.ae2.spatial_cell_component_2": {
+    "en": "2³ Spatial Component",
+    "en_changed": false,
+    "ja": "2³ 空間コンポーネント"
+  },
+  "item.ae2.spatial_storage_cell_128": {
+    "en": "128³ Spatial Storage Cell",
+    "en_changed": false,
+    "ja": "128³ 空間ストレージセル"
+  },
+  "item.ae2.spatial_storage_cell_16": {
+    "en": "16³ Spatial Storage Cell",
+    "en_changed": false,
+    "ja": "16³ 空間ストレージセル"
+  },
+  "item.ae2.spatial_storage_cell_2": {
+    "en": "2³ Spatial Storage Cell",
+    "en_changed": false,
+    "ja": "2³ 空間ストレージセル"
+  },
+  "item.ae2.speed_card": {
+    "en": "Acceleration Card",
+    "en_changed": false,
+    "ja": "加速カード"
+  },
+  "item.ae2.stonecutting_pattern": {
+    "en": "Stonecutting Pattern",
+    "en_changed": false,
+    "ja": "石切台パターン"
+  },
+  "item.ae2.storage_bus": {
+    "en": "ME Storage Bus",
+    "en_changed": false,
+    "ja": "MEストレージバス"
+  },
+  "item.ae2.storage_monitor": {
+    "en": "ME Storage Monitor",
+    "en_changed": false,
+    "ja": "MEストレージモニター"
+  },
+  "item.ae2.terminal": {
+    "en": "ME Terminal",
+    "en_changed": false,
+    "ja": "MEターミナル"
+  },
+  "item.ae2.toggle_bus": {
+    "en": "ME Toggle Bus",
+    "en_changed": false,
+    "ja": "MEトグルバス"
+  },
+  "item.ae2.view_cell": {
+    "en": "View Cell",
+    "en_changed": false,
+    "ja": "表示セル"
+  },
+  "item.ae2.void_card": {
+    "en": "Overflow Destruction Card",
+    "en_changed": false,
+    "ja": "オーバーフロー破棄カード"
+  },
+  "item.ae2.white_covered_cable": {
+    "en": "White ME Covered Cable",
+    "en_changed": false,
+    "ja": "白色のMEカバーケーブル"
+  },
+  "item.ae2.white_covered_dense_cable": {
+    "en": "White ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "白色のME高密度カバーケーブル"
+  },
+  "item.ae2.white_glass_cable": {
+    "en": "White ME Glass Cable",
+    "en_changed": false,
+    "ja": "白色のMEガラスケーブル"
+  },
+  "item.ae2.white_lumen_paint_ball": {
+    "en": "White Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "白色の輝くペイントボール"
+  },
+  "item.ae2.white_paint_ball": {
+    "en": "White Paint Ball",
+    "en_changed": false,
+    "ja": "白色のペイントボール"
+  },
+  "item.ae2.white_smart_cable": {
+    "en": "White ME Smart Cable",
+    "en_changed": false,
+    "ja": "白色のMEスマートケーブル"
+  },
+  "item.ae2.white_smart_dense_cable": {
+    "en": "White ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "白色のME高密度スマートケーブル"
+  },
+  "item.ae2.wireless_booster": {
+    "en": "Wireless Booster",
+    "en_changed": false,
+    "ja": "無線ブースター"
+  },
+  "item.ae2.wireless_crafting_terminal": {
+    "en": "Wireless Crafting Terminal",
+    "en_changed": false,
+    "ja": "無線クラフトターミナル"
+  },
+  "item.ae2.wireless_receiver": {
+    "en": "Wireless Receiver",
+    "en_changed": false,
+    "ja": "無線受信機"
+  },
+  "item.ae2.wireless_terminal": {
+    "en": "Wireless Terminal",
+    "en_changed": false,
+    "ja": "無線ターミナル"
+  },
+  "item.ae2.wrapped_generic_stack": {
+    "en": "Wrapped Generic Stack",
+    "en_changed": false,
+    "ja": "ラップされた汎用スタック"
+  },
+  "item.ae2.yellow_covered_cable": {
+    "en": "Yellow ME Covered Cable",
+    "en_changed": false,
+    "ja": "黄色のMEカバーケーブル"
+  },
+  "item.ae2.yellow_covered_dense_cable": {
+    "en": "Yellow ME Dense Covered Cable",
+    "en_changed": false,
+    "ja": "黄色のME高密度カバーケーブル"
+  },
+  "item.ae2.yellow_glass_cable": {
+    "en": "Yellow ME Glass Cable",
+    "en_changed": false,
+    "ja": "黄色のMEガラスケーブル"
+  },
+  "item.ae2.yellow_lumen_paint_ball": {
+    "en": "Yellow Lumen Paint Ball",
+    "en_changed": false,
+    "ja": "黄色の輝くペイントボール"
+  },
+  "item.ae2.yellow_paint_ball": {
+    "en": "Yellow Paint Ball",
+    "en_changed": false,
+    "ja": "黄色のペイントボール"
+  },
+  "item.ae2.yellow_smart_cable": {
+    "en": "Yellow ME Smart Cable",
+    "en_changed": false,
+    "ja": "黄色のMEスマートケーブル"
+  },
+  "item.ae2.yellow_smart_dense_cable": {
+    "en": "Yellow ME Dense Smart Cable",
+    "en_changed": false,
+    "ja": "黄色のME高密度スマートケーブル"
+  },
+  "key.ae2.category": {
+    "en": "Applied Energistics 2",
+    "en_changed": false,
+    "ja": "Applied Energistics 2"
+  },
+  "key.ae2.guide": {
+    "en": "Open Guide for Items",
+    "en_changed": false,
+    "ja": "アイテムのガイドを開く"
+  },
+  "key.ae2.portable_fluid_cell": {
+    "en": "Open Portable Fluid Cell",
+    "en_changed": false,
+    "ja": "ポータブル流体セルを開く"
+  },
+  "key.ae2.portable_item_cell": {
+    "en": "Open Portable Item Cell",
+    "en_changed": false,
+    "ja": "ポータブルアイテムセルを開く"
+  },
+  "key.ae2.wireless_terminal": {
+    "en": "Open Wireless Terminal",
+    "en_changed": false,
+    "ja": "無線ターミナルを開く"
+  },
+  "key.toggle_focus.desc": {
+    "en": "Toggle search box focus",
+    "en_changed": false,
+    "ja": "検索ボックスのフォーカスの切り替え"
+  },
+  "stat.ae2.items_extracted": {
+    "en": "Items extracted from ME Storage",
+    "en_changed": false,
+    "ja": "アイテムをMEストレージから取り出した回数"
+  },
+  "stat.ae2.items_inserted": {
+    "en": "Items added to ME Storage",
+    "en_changed": false,
+    "ja": "アイテムをMEストレージへ追加した回数"
+  },
+  "theoneprobe.ae2.channels": {
+    "en": "%1$d Channels",
+    "en_changed": false,
+    "ja": "%1$dチャンネル"
+  },
+  "theoneprobe.ae2.channels_of": {
+    "en": "%1$d of %2$d Channels",
+    "en_changed": false,
+    "ja": "%1$d / %2$dチャンネル"
+  },
+  "theoneprobe.ae2.contains": {
+    "en": "Contains",
+    "en_changed": false,
+    "ja": "含まれる"
+  },
+  "theoneprobe.ae2.crafting": {
+    "en": "Crafting: %1$s",
+    "en_changed": false,
+    "ja": "クラフト中: %1$s"
+  },
+  "theoneprobe.ae2.device_missing_channel": {
+    "en": "Device Missing Channel",
+    "en_changed": false,
+    "ja": "デバイスのチャンネル未探知"
+  },
+  "theoneprobe.ae2.device_offline": {
+    "en": "Device Offline",
+    "en_changed": false,
+    "ja": "デバイスオフライン"
+  },
+  "theoneprobe.ae2.device_online": {
+    "en": "Device Online",
+    "en_changed": false,
+    "ja": "デバイスオンライン"
+  },
+  "theoneprobe.ae2.locked": {
+    "en": "Locked",
+    "en_changed": false,
+    "ja": "ロックされた"
+  },
+  "theoneprobe.ae2.nested_p2p_tunnel": {
+    "en": "Error: Nested P2P Tunnel",
+    "en_changed": false,
+    "ja": "エラー: ネストされたP2Pトンネル"
+  },
+  "theoneprobe.ae2.p2p_frequency": {
+    "en": "Frequency: %1$s",
+    "en_changed": false,
+    "ja": "周波数: %1$s"
+  },
+  "theoneprobe.ae2.p2p_input_many_outputs": {
+    "en": "Linked (Input Side) - %d Outputs",
+    "en_changed": false,
+    "ja": "リンク済み(入力側) - 出力: %d"
+  },
+  "theoneprobe.ae2.p2p_input_one_output": {
+    "en": "Linked (Input Side)",
+    "en_changed": false,
+    "ja": "リンク済み(入力側)"
+  },
+  "theoneprobe.ae2.p2p_output": {
+    "en": "Linked (Output Side)",
+    "en_changed": false,
+    "ja": "リンク済み(出力側)"
+  },
+  "theoneprobe.ae2.p2p_unlinked": {
+    "en": "Unlinked",
+    "en_changed": false,
+    "ja": "リンクされてない"
+  },
+  "theoneprobe.ae2.showing": {
+    "en": "Showing",
+    "en_changed": false,
+    "ja": "表示中"
+  },
+  "theoneprobe.ae2.stored_energy": {
+    "en": "%1$d / %2$d",
+    "en_changed": false,
+    "ja": "%1$d / %2$d"
+  },
+  "theoneprobe.ae2.unlocked": {
+    "en": "Unlocked",
+    "en_changed": false,
+    "ja": "解錠された"
+  },
+  "waila.ae2.Channels": {
+    "en": "%1$d Channels",
+    "en_changed": false,
+    "ja": "%1$dチャンネル"
+  },
+  "waila.ae2.ChannelsOf": {
+    "en": "%1$d of %2$d Channels",
+    "en_changed": false,
+    "ja": "%1$d / %2$dチャンネル"
+  },
+  "waila.ae2.Charged": {
+    "en": "%d%% charged",
+    "en_changed": false,
+    "ja": "%d%% チャージ済み"
+  },
+  "waila.ae2.Contains": {
+    "en": "Contains: %s",
+    "en_changed": false,
+    "ja": "含まれるもの: %s"
+  },
+  "waila.ae2.Crafting": {
+    "en": "Crafting: %s",
+    "en_changed": false,
+    "ja": "クラフト中: %s"
+  },
+  "waila.ae2.CraftingLockedByLackOfRedstoneSignal": {
+    "en": "Locked by lack of redstone signal",
+    "en_changed": false,
+    "ja": "レッドストーン信号不足によりロックされています"
+  },
+  "waila.ae2.CraftingLockedByRedstoneSignal": {
+    "en": "Locked by redstone signal",
+    "en_changed": false,
+    "ja": "レッドストーン信号でロックされました"
+  },
+  "waila.ae2.CraftingLockedUntilPulse": {
+    "en": "Waiting for redstone pulse to unlock",
+    "en_changed": false,
+    "ja": "レッドストーン信号のロック解除を待機中"
+  },
+  "waila.ae2.CraftingLockedUntilResult": {
+    "en": "Waiting for %s (%d) to unlock",
+    "en_changed": false,
+    "ja": "%s(%d)のロック解除を待機中"
+  },
+  "waila.ae2.DeviceMissingChannel": {
+    "en": "Device Missing Channel",
+    "en_changed": false,
+    "ja": "デバイスのチャンネル未探知"
+  },
+  "waila.ae2.DeviceOffline": {
+    "en": "Device Offline",
+    "en_changed": false,
+    "ja": "デバイスオフライン"
+  },
+  "waila.ae2.DeviceOnline": {
+    "en": "Device Online",
+    "en_changed": false,
+    "ja": "デバイスオンライン"
+  },
+  "waila.ae2.EnchantedWith": {
+    "en": "Enchanted with:",
+    "en_changed": false,
+    "ja": "エンチャント対象:"
+  },
+  "waila.ae2.ErrorControllerConflict": {
+    "en": "Error: Controller Conflict",
+    "en_changed": false,
+    "ja": "エラー: コントローラーの競合"
+  },
+  "waila.ae2.ErrorNestedP2PTunnel": {
+    "en": "Error: Nested P2P Tunnel",
+    "en_changed": false,
+    "ja": "エラー: ネストされたP2Pトンネル"
+  },
+  "waila.ae2.ErrorTooManyChannels": {
+    "en": "Error: Too Many Channels",
+    "en_changed": false,
+    "ja": "エラー: チャンネルが多すぎます"
+  },
+  "waila.ae2.Locked": {
+    "en": "Locked",
+    "en_changed": false,
+    "ja": "ロックされた"
+  },
+  "waila.ae2.NetworkBooting": {
+    "en": "Network Booting",
+    "en_changed": false,
+    "ja": "ネットワーク起動中"
+  },
+  "waila.ae2.P2PFrequency": {
+    "en": "Frequency: %s",
+    "en_changed": false,
+    "ja": "周波数: %s"
+  },
+  "waila.ae2.P2PInputManyOutputs": {
+    "en": "Linked (Input Side) - %d Outputs",
+    "en_changed": false,
+    "ja": "リンク済み(入力側) - 出力: %d"
+  },
+  "waila.ae2.P2PInputOneOutput": {
+    "en": "Linked (Input Side)",
+    "en_changed": false,
+    "ja": "リンク済み(入力側)"
+  },
+  "waila.ae2.P2PMECarriedChannels": {
+    "en": "Carried Channels: %d",
+    "en_changed": false,
+    "ja": "配送済みチャンネル: %d"
+  },
+  "waila.ae2.P2POutput": {
+    "en": "Linked (Output Side)",
+    "en_changed": false,
+    "ja": "リンク済み(出力側)"
+  },
+  "waila.ae2.P2PUnlinked": {
+    "en": "Unlinked",
+    "en_changed": false,
+    "ja": "リンクされてない"
+  },
+  "waila.ae2.Showing": {
+    "en": "Showing",
+    "en_changed": false,
+    "ja": "表示中"
+  },
+  "waila.ae2.Stored": {
+    "en": "Stored: %s / %s",
+    "en_changed": false,
+    "ja": "保管済み: %s / %s"
+  },
+  "waila.ae2.Suppressed": {
+    "en": "Suppressed",
+    "en_changed": false,
+    "ja": "抑制されました"
+  },
+  "waila.ae2.Unlocked": {
+    "en": "Unlocked",
+    "en_changed": false,
+    "ja": "解錠された"
+  }
+}

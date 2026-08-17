@@ -1,0 +1,450 @@
+{
+  "attribute.name.death_knights.blood_power": {
+    "en": "Blood Spell Power",
+    "ja": "血の呪文力"
+  },
+  "attribute.name.death_knights.unholy_power": {
+    "en": "Unholy Spell Power",
+    "ja": "邪悪の呪文力"
+  },
+  "effect.death_knights.atrocious_plague": {
+    "en": "Atrocious Plague",
+    "ja": "凶悪な疫病"
+  },
+  "effect.death_knights.atrocious_plague.desc": {
+    "en": "Reduces the damage dealt by the target by 10% per stack.",
+    "ja": "対象の与えるダメージをスタックごとに10%%減少させる。"
+  },
+  "effect.death_knights.blood_plague": {
+    "en": "Blood Plague",
+    "ja": "血の疫病"
+  },
+  "effect.death_knights.blood_plague.desc": {
+    "en": "Deals constant damage per second based on the nearest's blood death knight's power.",
+    "ja": "最も近い血のデスナイトの力に応じて、継続ダメージを毎秒与える。"
+  },
+  "effect.death_knights.blood_power": {
+    "en": "Blood Power",
+    "ja": "血の力"
+  },
+  "effect.death_knights.blood_thirst": {
+    "en": "Blood Thirst",
+    "ja": "血の渇望"
+  },
+  "effect.death_knights.blood_thirst.desc": {
+    "en": "Bloodlust takes over, allowing to damage nearby enemies affected by Blood Plague.",
+    "ja": "血への渇望が主導権を握り、血の疫病を受けた近くの敵にダメージを与えられるようになる。"
+  },
+  "effect.death_knights.enraged": {
+    "en": "Enraged",
+    "ja": "激怒"
+  },
+  "effect.death_knights.enraged.desc": {
+    "en": "Enraged by bloodlust. You deal 20% less damage.",
+    "ja": "血への渇望により激怒している。与えるダメージが20%%減少する。"
+  },
+  "effect.death_knights.festering_wound": {
+    "en": "Festering Wound",
+    "ja": "膿んだ傷"
+  },
+  "effect.death_knights.grevious_plague": {
+    "en": "Grevious Plague",
+    "ja": "重篤な疫病"
+  },
+  "effect.death_knights.grevious_plague.desc": {
+    "en": "Reduces the healing received by the target by 15% per stack.",
+    "ja": "対象の受ける回復量をスタックごとに15%%減少させる。"
+  },
+  "effect.death_knights.marrowshield": {
+    "en": "Marrowshield",
+    "ja": "骨髄の盾"
+  },
+  "effect.death_knights.marrowshield.desc": {
+    "en": "Protected by the bones of the fallen, gaining stacked Resistance lost by getting hit.",
+    "ja": "倒れし者の骨に守られ、被弾するたびにスタック式の耐性を得る。"
+  },
+  "effect.death_knights.unholy_power": {
+    "en": "Unholy Power",
+    "ja": "邪悪の力"
+  },
+  "enchantment.death_knights.decaying": {
+    "en": "Decaying",
+    "ja": "腐敗"
+  },
+  "enchantment.death_knights.decaying.desc": {
+    "en": "Increases the damage dealt by Unholy and Blood Spell Powers.",
+    "ja": "邪悪と血の呪文力によるダメージを増加させる。"
+  },
+  "enchantment.death_knights.decaying.description": {
+    "en": "Increases the damage dealt by Unholy and Blood Spell Powers.",
+    "ja": "邪悪と血の呪文力によるダメージを増加させる。"
+  },
+  "item.death_knights.aeternium_runeblade": {
+    "en": "Aeternium Runeblade",
+    "ja": "エターニウムルーンブレード"
+  },
+  "item.death_knights.blightbringer_armor_chest": {
+    "en": "Chestplate of the Blightbringer",
+    "ja": "疫病もたらす者のチェストプレート"
+  },
+  "item.death_knights.blightbringer_armor_feet": {
+    "en": "Boots of the Blightbringer",
+    "ja": "疫病もたらす者のブーツ"
+  },
+  "item.death_knights.blightbringer_armor_head": {
+    "en": "Helm of the Blightbringer",
+    "ja": "疫病もたらす者のヘルム"
+  },
+  "item.death_knights.blightbringer_armor_legs": {
+    "en": "Legplates of the Blightbringer",
+    "ja": "疫病もたらす者のレッグプレート"
+  },
+  "item.death_knights.blood_dk_necklace": {
+    "en": "Necklace of the Blood Queen",
+    "ja": "血の女王のネックレス"
+  },
+  "item.death_knights.blood_dk_necklace.lore": {
+    "en": "Forged from the blood of a queen, may hold a curse.",
+    "ja": "女王の血から鍛えられた。呪いを宿しているかもしれない。"
+  },
+  "item.death_knights.blood_dk_ring": {
+    "en": "Ring of Bloodthirst",
+    "ja": "血への渇望の指輪"
+  },
+  "item.death_knights.blood_dk_ring.lore": {
+    "en": "The blood of those who used this ring still drips to this day.",
+    "ja": "この指輪を使った者たちの血は、今日もまだ滴り続けている。"
+  },
+  "item.death_knights.blood_spell_book": {
+    "en": "Tome of Vampiric Knowledge",
+    "ja": "吸血の知識の書"
+  },
+  "item.death_knights.blood_stone": {
+    "en": "Blood Rune",
+    "ja": "血のルーン"
+  },
+  "item.death_knights.crimson_guard_armor_chest": {
+    "en": "Crimson Guard's Chestplate",
+    "ja": "深紅の守護者のチェストプレート"
+  },
+  "item.death_knights.crimson_guard_armor_feet": {
+    "en": "Crimson Guard's Boots",
+    "ja": "深紅の守護者のブーツ"
+  },
+  "item.death_knights.crimson_guard_armor_head": {
+    "en": "Crimson Guard's Helmet",
+    "ja": "深紅の守護者のヘルメット"
+  },
+  "item.death_knights.crimson_guard_armor_legs": {
+    "en": "Crimson Guard's Legplates",
+    "ja": "深紅の守護者のレッグプレート"
+  },
+  "item.death_knights.crimson_knight_armor_chest": {
+    "en": "Chestplate of the Crimson Knight",
+    "ja": "深紅の騎士のチェストプレート"
+  },
+  "item.death_knights.crimson_knight_armor_feet": {
+    "en": "Boots of the Crimson Knight",
+    "ja": "深紅の騎士のブーツ"
+  },
+  "item.death_knights.crimson_knight_armor_head": {
+    "en": "Helm of the Crimson Knight",
+    "ja": "深紅の騎士のヘルム"
+  },
+  "item.death_knights.crimson_knight_armor_legs": {
+    "en": "Legplates of the Crimson Knight",
+    "ja": "深紅の騎士のレッグプレート"
+  },
+  "item.death_knights.diamond_runeblade": {
+    "en": "Diamond Runeblade",
+    "ja": "ダイヤモンドルーンブレード"
+  },
+  "item.death_knights.frost_dk_necklace": {
+    "en": "A Dragon's Bane",
+    "ja": "竜殺しの首飾り"
+  },
+  "item.death_knights.frost_dk_necklace.lore": {
+    "en": "Crafted from the remains of an ancient frozen dragon.",
+    "ja": "古代の氷に閉ざされたドラゴンの遺骸から作られた。"
+  },
+  "item.death_knights.frost_dk_ring": {
+    "en": "Ring of the Eternal Winter",
+    "ja": "永遠の冬の指輪"
+  },
+  "item.death_knights.frost_dk_ring.lore": {
+    "en": "Born of death and cold, no one knows where this ancient ring came from.",
+    "ja": "死と冷気から生まれた。この古代の指輪がどこから来たのか、誰も知らない。"
+  },
+  "item.death_knights.frost_spell_book": {
+    "en": "Tome of the Eternal Winter",
+    "ja": "永遠の冬の書"
+  },
+  "item.death_knights.frozen_champion_armor_chest": {
+    "en": "Chestplate of the Frozen Champion",
+    "ja": "凍てついた勇者のチェストプレート"
+  },
+  "item.death_knights.frozen_champion_armor_feet": {
+    "en": "Boots of the Frozen Champion",
+    "ja": "凍てついた勇者のブーツ"
+  },
+  "item.death_knights.frozen_champion_armor_head": {
+    "en": "Helm of the Frozen Champion",
+    "ja": "凍てついた勇者のヘルム"
+  },
+  "item.death_knights.frozen_champion_armor_legs": {
+    "en": "Legplates of the Frozen Champion",
+    "ja": "凍てついた勇者のレッグプレート"
+  },
+  "item.death_knights.great_aeternium_runeaxe": {
+    "en": "Great Aeternium Runeaxe",
+    "ja": "グレートエターニウムルーンアックス"
+  },
+  "item.death_knights.great_aeternium_runeblade": {
+    "en": "Great Aeternium Runeblade",
+    "ja": "グレートエターニウムルーンブレード"
+  },
+  "item.death_knights.great_diamond_runeaxe": {
+    "en": "Great Diamond Runeaxe",
+    "ja": "グレートダイヤモンドルーンアックス"
+  },
+  "item.death_knights.great_diamond_runeblade": {
+    "en": "Great Diamond Runeblade",
+    "ja": "グレートダイヤモンドルーンブレード"
+  },
+  "item.death_knights.great_iron_runeaxe": {
+    "en": "Great Iron Runeaxe",
+    "ja": "グレート鉄ルーンアックス"
+  },
+  "item.death_knights.great_iron_runeblade": {
+    "en": "Great Iron Runeblade",
+    "ja": "グレート鉄ルーンブレード"
+  },
+  "item.death_knights.great_netherite_runeaxe": {
+    "en": "Great Netherite Runeaxe",
+    "ja": "グレートネザライトルーンアックス"
+  },
+  "item.death_knights.great_netherite_runeblade": {
+    "en": "Great Netherite Runeblade",
+    "ja": "グレートネザライトルーンブレード"
+  },
+  "item.death_knights.great_ruby_runeaxe": {
+    "en": "Great Ruby Runeaxe",
+    "ja": "グレートルビールーンアックス"
+  },
+  "item.death_knights.great_ruby_runeblade": {
+    "en": "Great Ruby Runeblade",
+    "ja": "グレートルビールーンブレード"
+  },
+  "item.death_knights.icebound_knight_armor_chest": {
+    "en": "Chestplate of the Icebound Knight",
+    "ja": "氷縛りの騎士のチェストプレート"
+  },
+  "item.death_knights.icebound_knight_armor_feet": {
+    "en": "Boots of the Icebound Knight",
+    "ja": "氷縛りの騎士のブーツ"
+  },
+  "item.death_knights.icebound_knight_armor_head": {
+    "en": "Helm of the Icebound Knight",
+    "ja": "氷縛りの騎士のヘルム"
+  },
+  "item.death_knights.icebound_knight_armor_legs": {
+    "en": "Legplates of the Icebound Knight",
+    "ja": "氷縛りの騎士のレッグプレート"
+  },
+  "item.death_knights.initiate_armor_chest": {
+    "en": "Tunic of Death's Call",
+    "ja": "死の呼び声のチュニック"
+  },
+  "item.death_knights.initiate_armor_feet": {
+    "en": "Boots of Death's Call",
+    "ja": "死の呼び声のブーツ"
+  },
+  "item.death_knights.initiate_armor_head": {
+    "en": "Hood of Death's Call",
+    "ja": "死の呼び声のフード"
+  },
+  "item.death_knights.initiate_armor_legs": {
+    "en": "Leggings of Death's Call",
+    "ja": "死の呼び声のレギンス"
+  },
+  "item.death_knights.initiate_runeblade": {
+    "en": "Iron Runeblade",
+    "ja": "鉄のルーンブレード"
+  },
+  "item.death_knights.netherite_runeblade": {
+    "en": "Netherite Runeblade",
+    "ja": "ネザライトルーンブレード"
+  },
+  "item.death_knights.plaguebringer_armor_chest": {
+    "en": "Chestplate of the Plaguebringer",
+    "ja": "疫病もたらす者のチェストプレート"
+  },
+  "item.death_knights.plaguebringer_armor_feet": {
+    "en": "Boots of the Plaguebringer",
+    "ja": "疫病もたらす者のブーツ"
+  },
+  "item.death_knights.plaguebringer_armor_head": {
+    "en": "Helm of the Plaguebringer",
+    "ja": "疫病もたらす者のヘルム"
+  },
+  "item.death_knights.plaguebringer_armor_legs": {
+    "en": "Legplates of the Plaguebringer",
+    "ja": "疫病もたらす者のレッグプレート"
+  },
+  "item.death_knights.ruby_runeblade": {
+    "en": "Ruby Runeblade",
+    "ja": "ルビールーンブレード"
+  },
+  "item.death_knights.runecarved_stone": {
+    "en": "Runecarved Stone",
+    "ja": "ルーン彫刻の石"
+  },
+  "item.death_knights.unholy_dk_necklace": {
+    "en": "Echoes of the Damned",
+    "ja": "呪われし者たちの残響"
+  },
+  "item.death_knights.unholy_dk_necklace.lore": {
+    "en": "Passed by many generations, says to be cursed by the soul of each owner it had.",
+    "ja": "多くの世代を経て受け継がれ、持ち主それぞれの魂に呪われていると言われている。"
+  },
+  "item.death_knights.unholy_dk_ring": {
+    "en": "Signet of Death",
+    "ja": "死の印章"
+  },
+  "item.death_knights.unholy_dk_ring.lore": {
+    "en": "Listen closely... hear the pain and suffering of the damned souls within this ring.",
+    "ja": "よく耳を澄ませ…この指輪の中に囚われた魂たちの苦痛と苦悩が聞こえるだろう。"
+  },
+  "item.death_knights.unholy_spell_book": {
+    "en": "Tome of Unholy Teachings",
+    "ja": "邪悪なる教えの書"
+  },
+  "item.death_knights.unholy_stone": {
+    "en": "Unholy Rune",
+    "ja": "邪悪のルーン"
+  },
+  "itemGroup.death_knights.main": {
+    "en": "Death Knights",
+    "ja": "Death Knights"
+  },
+  "spell.death_knights.agonizing_breath.description": {
+    "en": "Breathe a cone of frost, dealing high frost damage to all enemies in front of you. If no targets are hit, the breath will stop.",
+    "ja": "円錐状に冷気のブレスを吐き、前方の全ての敵に強力な氷ダメージを与える。対象に命中しない場合、ブレスは停止する。"
+  },
+  "spell.death_knights.agonizing_breath.name": {
+    "en": "Agonizing Breath",
+    "ja": "アゴナイジングブレス"
+  },
+  "spell.death_knights.blood_boil.description": {
+    "en": "Boil the blood of all enemies within 8 blocks, dealing {damage} blood damage and applying Blood Plague. Dealing Blood Damage to enemies affected by Blood Plague will heal you a percentage of your maximum health.",
+    "ja": "8ブロック以内の全ての敵の血を沸騰させ、{damage}の血ダメージを与えつつ血の疫病を付与する。血の疫病を受けた敵に血ダメージを与えると、最大体力の一定割合を回復する。"
+  },
+  "spell.death_knights.blood_boil.name": {
+    "en": "Blood Boil",
+    "ja": "ブラッドボイル"
+  },
+  "spell.death_knights.dark_command.description": {
+    "en": "Shout to command the target and enrage it, forcing it to attack you. Enraged enemies deal 20% less damage.",
+    "ja": "叫んで対象を挑発し激怒させ、自分を攻撃するよう強制する。激怒した敵は与えるダメージが20%%減少する。"
+  },
+  "spell.death_knights.dark_command.name": {
+    "en": "Dark Command",
+    "ja": "ダークコマンド"
+  },
+  "spell.death_knights.death_coil.description": {
+    "en": "Unleash a coil of death, dealing {damage} unholy damage to the target. If the target is affected by a disease, it will explode up to 4 stacks and apply a single stack of that disease to nearby non-infected targets.",
+    "ja": "死のコイルを解き放ち、対象に{damage}の邪悪ダメージを与える。対象が疫病にかかっている場合、最大4スタックまで爆発させ、近くの未感染の対象に疫病を1スタック付与する。"
+  },
+  "spell.death_knights.death_coil.name": {
+    "en": "Death Coil",
+    "ja": "デスコイル"
+  },
+  "spell.death_knights.death_grip.description": {
+    "en": "Grip the target with the power of death, pulling them towards you, and giving them slowness.",
+    "ja": "死の力で対象を掴み、自分の方へ引き寄せて鈍化を与える。"
+  },
+  "spell.death_knights.death_grip.name": {
+    "en": "Death Grip",
+    "ja": "デスグリップ"
+  },
+  "spell.death_knights.death_strike.description": {
+    "en": "Strike the target with a powerful attack, dealing {damage_1} physical damage and {damage_2} blood damage. You heal 10% of your maximum health, if you are already at maximum health, you get an absorption equivalent to 10% of your max health.",
+    "ja": "対象に強力な一撃を与え、{damage_1}の物理ダメージと{damage_2}の血ダメージを与える。最大体力の10%%を回復する。既に最大体力の場合、最大体力の10%%相当の衝撃吸収を得る。"
+  },
+  "spell.death_knights.death_strike.name": {
+    "en": "Death Strike",
+    "ja": "デスストライク"
+  },
+  "spell.death_knights.epidemic.description": {
+    "en": "Explode up to 2 stacks of an active disease of all nearby targets, and deal unholy damage per stack to each affected target.",
+    "ja": "近くの全ての対象にかかっている疫病を最大2スタックまで爆発させ、感染した対象それぞれにスタックごとの邪悪ダメージを与える。"
+  },
+  "spell.death_knights.epidemic.name": {
+    "en": "Epidemic",
+    "ja": "エピデミック"
+  },
+  "spell.death_knights.festering_strike.description": {
+    "en": "Strike the target with a festering attack, dealing {damage_1} physical damage and {damage_2} unholy damage. Applies two stacks of a random disease to the target if they have no active disease, or increases the stacks of the active disease by 2.",
+    "ja": "対象に膿んだ一撃を与え、{damage_1}の物理ダメージと{damage_2}の邪悪ダメージを与える。対象が疫病にかかっていない場合はランダムな疫病を2スタック付与し、既にかかっている場合はそのスタックを2増加させる。"
+  },
+  "spell.death_knights.festering_strike.name": {
+    "en": "Festering Strike",
+    "ja": "フェスタリングストライク"
+  },
+  "spell.death_knights.frost_strike.description": {
+    "en": "Infuse your runeblade with frost, dealing {damage_2} frost damage and {damage_1} physical damage. If the victim is frozen, icicles will be be thrown to all nearby enemies, dealing {damage_2} frost damage.",
+    "ja": "ルーンブレードに冷気を纏わせ、{damage_2}の氷ダメージと{damage_1}の物理ダメージを与える。対象が凍結している場合、近くの全ての敵につららが飛び、{damage_2}の氷ダメージを与える。"
+  },
+  "spell.death_knights.frost_strike.name": {
+    "en": "Frost Strike",
+    "ja": "フロストストライク"
+  },
+  "spell.death_knights.lesser_death_strike.description": {
+    "en": "Strike the target with a powerful attack, dealing {damage_1} physical damage and {damage_2} blood damage.",
+    "ja": "対象に強力な一撃を与え、{damage_1}の物理ダメージと{damage_2}の血ダメージを与える。"
+  },
+  "spell.death_knights.lesser_death_strike.name": {
+    "en": "Death Strike",
+    "ja": "デスストライク"
+  },
+  "spell.death_knights.lesser_festering_strike.description": {
+    "en": "Strike the target with a festering attack, dealing {damage_1} physical damage and {damage_2} unholy damage.",
+    "ja": "対象に膿んだ一撃を与え、{damage_1}の物理ダメージと{damage_2}の邪悪ダメージを与える。"
+  },
+  "spell.death_knights.lesser_festering_strike.name": {
+    "en": "Festering Strike",
+    "ja": "フェスタリングストライク"
+  },
+  "spell.death_knights.lesser_obliterate.description": {
+    "en": "Strikes a powerful attack against the target, dealing {damage_1} physical damage and {damage_2} frost damage.",
+    "ja": "対象に強力な一撃を放ち、{damage_1}の物理ダメージと{damage_2}の氷ダメージを与える。"
+  },
+  "spell.death_knights.lesser_obliterate.name": {
+    "en": "Obliterate",
+    "ja": "オブリタレイト"
+  },
+  "spell.death_knights.marrowrend.description": {
+    "en": "Rend the target, dealing {damage_1} physical damage and {damage_2} blood damage. Applies 3 stacks of Resistance to the caster, taking damage will reduce a stack. The stacks can go up to 4.",
+    "ja": "対象を切り裂き、{damage_1}の物理ダメージと{damage_2}の血ダメージを与える。詠唱者に耐性を3スタック付与し、ダメージを受けるとスタックが1減少する。最大4スタックまで蓄積できる。"
+  },
+  "spell.death_knights.marrowrend.name": {
+    "en": "Marrowrend",
+    "ja": "マローレンド"
+  },
+  "spell.death_knights.obliterate.description": {
+    "en": "Strikes a powerful attack against the target, dealing {damage_1} physical damage and {damage_2} frost damage. Applies freezing to the target for 2 seconds and extends the duration of Remorseless Winter and Agonizing Breath.",
+    "ja": "対象に強力な一撃を放ち、{damage_1}の物理ダメージと{damage_2}の氷ダメージを与える。対象を2秒間凍結させ、リモースレスウィンターとアゴナイジングブレスの持続時間を延長する。"
+  },
+  "spell.death_knights.obliterate.name": {
+    "en": "Obliterate",
+    "ja": "オブリタレイト"
+  },
+  "spell.death_knights.remorseless_winter.description": {
+    "en": "Surround yourself with a remorseless winter, dealing constant frost damage to all enemies within 8 blocks every second, having a small chance of freezing them for a second every time it deals damage.",
+    "ja": "自分の周囲を情け容赦のない冬で包み、8ブロック以内の全ての敵に毎秒継続的な氷ダメージを与え、ダメージを与えるたびに低確率で1秒間凍結させる。"
+  },
+  "spell.death_knights.remorseless_winter.name": {
+    "en": "Remorseless Winter",
+    "ja": "リモースレスウィンター"
+  }
+}

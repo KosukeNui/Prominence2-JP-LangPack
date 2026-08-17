@@ -1,0 +1,322 @@
+{
+  "_comment1": {
+    "en": "Items",
+    "ja": "アイテム"
+  },
+  "_comment2": {
+    "en": "Blocks",
+    "ja": "ブロック"
+  },
+  "_comment3": {
+    "en": "Entities",
+    "ja": "エンティティ"
+  },
+  "_comment4": {
+    "en": "Config",
+    "ja": "設定"
+  },
+  "block.swampier_swamps.big_lily_pad": {
+    "en": "Big Lily Pad",
+    "en_changed": false,
+    "ja": "大きなスイレンの葉"
+  },
+  "block.swampier_swamps.black_froglight": {
+    "en": "Black Froglight",
+    "en_changed": false,
+    "ja": "黒色のフロッグライト"
+  },
+  "block.swampier_swamps.blue_froglight": {
+    "en": "Blue Froglight",
+    "en_changed": false,
+    "ja": "青色のフロッグライト"
+  },
+  "block.swampier_swamps.brown_froglight": {
+    "en": "Brown Froglight",
+    "en_changed": false,
+    "ja": "茶色のフロッグライト"
+  },
+  "block.swampier_swamps.cattail": {
+    "en": "Cattail",
+    "en_changed": false,
+    "ja": "ガマ"
+  },
+  "block.swampier_swamps.cyan_froglight": {
+    "en": "Cyan Froglight",
+    "en_changed": false,
+    "ja": "青緑色のフロッグライト"
+  },
+  "block.swampier_swamps.decaying_kelp": {
+    "en": "Decaying Kelp",
+    "en_changed": false,
+    "ja": "腐った昆布"
+  },
+  "block.swampier_swamps.fertile_farmland": {
+    "en": "Fertile Farmland",
+    "en_changed": false,
+    "ja": "肥沃な耕地"
+  },
+  "block.swampier_swamps.gas_lamp": {
+    "en": "Gas Lamp",
+    "en_changed": false,
+    "ja": "ガス灯"
+  },
+  "block.swampier_swamps.gray_froglight": {
+    "en": "Gray Froglight",
+    "en_changed": false,
+    "ja": "灰色のフロッグライト"
+  },
+  "block.swampier_swamps.light_blue_froglight": {
+    "en": "Light Blue Froglight",
+    "en_changed": false,
+    "ja": "空色のフロッグライト"
+  },
+  "block.swampier_swamps.light_gray_froglight": {
+    "en": "Light Gray Froglight",
+    "en_changed": false,
+    "ja": "薄灰色のフロッグライト"
+  },
+  "block.swampier_swamps.lime_froglight": {
+    "en": "Lime Froglight",
+    "en_changed": false,
+    "ja": "黄緑色のフロッグライト"
+  },
+  "block.swampier_swamps.magenta_froglight": {
+    "en": "Magenta Froglight",
+    "en_changed": false,
+    "ja": "赤紫色のフロッグライト"
+  },
+  "block.swampier_swamps.mud_slab": {
+    "en": "Mud Slab",
+    "en_changed": false,
+    "ja": "泥のハーフブロック"
+  },
+  "block.swampier_swamps.mud_stairs": {
+    "en": "Mud Stairs",
+    "en_changed": false,
+    "ja": "泥の階段"
+  },
+  "block.swampier_swamps.pink_froglight": {
+    "en": "Pink Froglight",
+    "en_changed": false,
+    "ja": "桃色のフロッグライト"
+  },
+  "block.swampier_swamps.red_froglight": {
+    "en": "Red Froglight",
+    "en_changed": false,
+    "ja": "赤色のフロッグライト"
+  },
+  "block.swampier_swamps.sinking_lily_pad": {
+    "en": "Sinking Lily Pad",
+    "en_changed": false,
+    "ja": "沈んだスイレンの葉"
+  },
+  "block.swampier_swamps.small_lily_pad": {
+    "en": "Small Lily Pads",
+    "en_changed": false,
+    "ja": "小さなスイレンの葉"
+  },
+  "block.swampier_swamps.swamp_vine": {
+    "en": "Swamp Vines",
+    "en_changed": false,
+    "ja": "沼のツル"
+  },
+  "block.swampier_swamps.white_froglight": {
+    "en": "White Froglight",
+    "en_changed": false,
+    "ja": "白色のフロッグライト"
+  },
+  "block.swampier_swamps.yellow_froglight": {
+    "en": "Yellow Froglight",
+    "en_changed": false,
+    "ja": "黄色のフロッグライト"
+  },
+  "entity.swampier_swamps.dragonfly": {
+    "en": "Dragonfly",
+    "en_changed": false,
+    "ja": "トンボ"
+  },
+  "item.swampier_swamps.cooked_frog_leg": {
+    "en": "Cooked Frog Leg",
+    "en_changed": false,
+    "ja": "焼いたカエルの足"
+  },
+  "item.swampier_swamps.dragonfly_spawn_egg": {
+    "en": "Dragonfly Spawn Egg",
+    "en_changed": false,
+    "ja": "トンボのスポーンエッグ"
+  },
+  "item.swampier_swamps.frog_leg": {
+    "en": "Frog Leg",
+    "en_changed": false,
+    "ja": "カエルの足"
+  },
+  "item.swampier_swamps.gas_bottle": {
+    "en": "Swamp Gas Bottle",
+    "en_changed": false,
+    "ja": "沼気入りの瓶"
+  },
+  "text.autoconfig.swampier_swamps.category.client": {
+    "en": "Client",
+    "ja": "クライアント"
+  },
+  "text.autoconfig.swampier_swamps.category.common": {
+    "en": "Common",
+    "ja": "共通"
+  },
+  "text.autoconfig.swampier_swamps.option.SSClientConfig.dragonflySizeModifier": {
+    "en": "Dragonfly Size Modifier",
+    "ja": "トンボのサイズ補正"
+  },
+  "text.autoconfig.swampier_swamps.option.SSClientConfig.dragonflySizeModifier.@PrefixText": {
+    "en": "This value is used to Randomize the Dragonfly sizes, smaller values result in smaller difference in between the Dragonfly sizes.",
+    "ja": "この値はトンボのサイズをランダム化するために使用されます。値が小さいほどトンボのサイズの差が小さくなります。"
+  },
+  "text.autoconfig.swampier_swamps.option.SSClientConfig.randomizeDragonflySizes": {
+    "en": "Randomize Dragonfly Sizes",
+    "ja": "トンボのサイズをランダム化"
+  },
+  "text.autoconfig.swampier_swamps.option.SSClientConfig.randomizeDragonflySizes.@PrefixText": {
+    "en": "Toggles whether Dragonflies should be rendered with size variations. This setting is purely cosmetic, and does not affect the Hit Boxes.",
+    "ja": "トンボのサイズにばらつきを持たせて描画するかどうかを切り替えます。この設定は見た目のみで、当たり判定には影響しません。"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.allowWaldo": {
+    "en": "Allow Waldo",
+    "ja": "Waldoを許可"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.allowWaldo.@PrefixText": {
+    "en": "This can be used to prevent Frogs from becoming \"killers\" when named Swallow Me Waldo.",
+    "ja": "「Swallow Me Waldo」と名付けられたカエルが「殺し屋」になるのを防ぐために使用できます。"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.alterRecipes": {
+    "en": "Alter Recipes",
+    "ja": "レシピを変更"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.alterRecipes.@PrefixText": {
+    "en": "This can be used to disable all changes done to Brewing by Swampier Swamps, in case of compatibility issues, or any other reason. The changes are:\n * Altered Leaping Potion Recipe to use Frog Legs instead of Rabbit Paws\n + Added Recipe for Luck Potions, crafted with Rabbit Paws",
+    "ja": "互換性の問題やその他の理由で、Swampier Swampsによる調合の変更を全て無効化するために使用できます。変更内容は次の通りです:\n * 跳躍のポーションのレシピをウサギの足からカエルの脚に変更\n + ウサギの足で作れる幸運のポーションのレシピを追加"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.burnTime": {
+    "en": "Burn Time",
+    "ja": "燃焼時間"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.burnTime.@PrefixText": {
+    "en": "How long the Swamp Gas fuels a Furnace. (Measured in Ticks)",
+    "ja": "沼のガスがかまどの燃料として持続する時間。（tick単位）"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.doLilyPadsBreak": {
+    "en": "Do Lily Pads Break",
+    "ja": "スイレンの葉が壊れるか"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.doLilyPadsBreak.@PrefixText": {
+    "en": "This is used to determine whether Lily Pads break once they reach their final sink stage. Values:\n true: Lily Pads will break\n false: Lily Pads wont break, and instead become collision-less (like dripleafs)",
+    "ja": "スイレンの葉が最終的な沈下段階に達した時に壊れるかどうかを決定します。値:\n true: スイレンの葉が壊れる\n false: スイレンの葉は壊れず、代わりに（ドリップリーフのように）当たり判定がなくなる"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.doLilyPadsSink": {
+    "en": "Do Lily Pads Sink",
+    "ja": "スイレンの葉が沈むか"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.doLilyPadsSink.@PrefixText": {
+    "en": "This can be used to disable Lily Pad sinking completely. Values:\n true: Lily Pads will sink when a big Entity stands on them\n false: Lily Pads wont sink when any Entity stands on them",
+    "ja": "スイレンの葉の沈下を完全に無効化するために使用できます。値:\n true: 大きなエンティティが乗るとスイレンの葉が沈む\n false: どんなエンティティが乗ってもスイレンの葉は沈まない"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.explosionStrength": {
+    "en": "Explosion Strength",
+    "ja": "爆発の強さ"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.explosionStrength.@PrefixText": {
+    "en": "This can be used to alter how big the Swamp Gas explosions are.",
+    "ja": "沼のガスの爆発の大きさを変更するために使用できます。"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.givesNegativeEffects": {
+    "en": "Gives Negative Effects",
+    "ja": "悪い効果を与えるか"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.givesNegativeEffects.@PrefixText": {
+    "en": "Whether the Swamp Gas Cloud will give Living Entities negative effects, when they walk through it (for example Effects like Poison).",
+    "ja": "沼のガス雲の中を歩いた生物に悪い効果（例: 毒等）を与えるかどうか。"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.growBaldCypressFromSaplings": {
+    "en": "Grow Bald Cypress From Saplings",
+    "ja": "オークの苗木からラクウショウを育てられるか"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.growBaldCypressFromSaplings.@PrefixText": {
+    "en": "Used to determine whether Bald Cypress Trees can grow from planting Oak Saplings in a 2x2 pattern. (Like Big Jungle Trees) Values:\n 0: Disables Bald Cypress growth from Oak Saplings completely\n 1: Bald Cypresses only grow from Oak Saplings, in Biomes specified in #can_bald_cypress_grow_in\n 2: Enables Bald Cypress growth from Oak Saplings, in all biomes",
+    "ja": "オークの苗木を2x2に植えることでラクウショウの木を育てられるかどうかを決定します（大きなジャングルの木のように）。値:\n 0: オークの苗木からのラクウショウ生育を完全に無効化\n 1: #can_bald_cypress_grow_in で指定されたバイオームでのみオークの苗木からラクウショウが育つ\n 2: 全てのバイオームでオークの苗木からのラクウショウ生育を有効化"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.growthMultiplier": {
+    "en": "Growth Multiplier",
+    "ja": "成長倍率"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.growthMultiplier.@PrefixText": {
+    "en": "The multiplier used to speed up Crop growth.",
+    "ja": "作物の成長を早めるために使用する倍率。"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.isFurnaceFuel": {
+    "en": "Is Furnace Fuel",
+    "ja": "かまどの燃料になるか"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.isFurnaceFuel.@PrefixText": {
+    "en": "This can be used to prevent Swamp Gas from being used as Furnace Fuel.",
+    "ja": "沼のガスがかまどの燃料として使用されるのを防ぐために使用できます。"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.lilyPadResetTime": {
+    "en": "Lily Pad Reset Time",
+    "ja": "スイレンの葉のリセット時間"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.lilyPadResetTime.@PrefixText": {
+    "en": "These values control how long it takes for the Lily Pad to advance/reset its sink stage. This is measured in ticks.",
+    "ja": "これらの値は、スイレンの葉が沈下段階を進める/リセットするのにかかる時間を制御します。tick単位で測定されます。"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.lilyPadSinkTimeStage1": {
+    "en": "Lily Pad Sink Time Stage 1",
+    "ja": "スイレンの葉の沈下時間 段階1"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.lilyPadSinkTimeStage1.@PrefixText": {
+    "en": "These values control how long it takes for the Lily Pad to advance/reset its sink stage. This is measured in ticks.",
+    "ja": "これらの値は、スイレンの葉が沈下段階を進める/リセットするのにかかる時間を制御します。tick単位で測定されます。"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.lilyPadSinkTimeStage2": {
+    "en": "Lily Pad Sink Time Stage 2",
+    "ja": "スイレンの葉の沈下時間 段階2"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.lilyPadSinkTimeStage2.@PrefixText": {
+    "en": "These values control how long it takes for the Lily Pad to advance/reset its sink stage. This is measured in ticks.",
+    "ja": "これらの値は、スイレンの葉が沈下段階を進める/リセットするのにかかる時間を制御します。tick単位で測定されます。"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.lilyPadSinkTimeStage3": {
+    "en": "Lily Pad Sink Time Stage 3",
+    "ja": "スイレンの葉の沈下時間 段階3"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.lilyPadSinkTimeStage3.@PrefixText": {
+    "en": "These values control how long it takes for the Lily Pad to advance/reset its sink stage. This is measured in ticks.",
+    "ja": "これらの値は、スイレンの葉が沈下段階を進める/リセットするのにかかる時間を制御します。tick単位で測定されます。"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.shouldLilyPadsGrow": {
+    "en": "Should Lily Pads Grow",
+    "ja": "スイレンの葉が成長するか"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.shouldLilyPadsGrow.@PrefixText": {
+    "en": "Whether Lily Pads should grow. To be specific, this makes Small Lily Pads grow into Lily Pads, which grow into Large Lily Pads. And lastly Large Lily Pads create Small ones around themselves. Values:\n 0: Disables Lily Pad growth completely\n 1: Lily Pads only grow in Biomes specified in #can_lily_pad_grow_in\n 2: Enables Lily Pad growth in all biomes",
+    "ja": "スイレンの葉が成長するかどうか。具体的には、小さいスイレンの葉がスイレンの葉に成長し、それが大きなスイレンの葉に成長します。そして大きなスイレンの葉は自身の周囲に小さいものを生み出します。値:\n 0: スイレンの葉の成長を完全に無効化\n 1: #can_lily_pad_grow_in で指定されたバイオームでのみスイレンの葉が成長する\n 2: 全てのバイオームでスイレンの葉の成長を有効化"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.waldoDamageModifier": {
+    "en": "Waldo Damage Modifier",
+    "ja": "Waldoダメージ補正"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.waldoDamageModifier.@PrefixText": {
+    "en": "This value is a Damage multiplier for the \"Swallow Me Waldo\" Frog, meaning the value used will be multiplied with the Waldo Frogs base damage. (10 by Default) This can get out of hand quickly, so be careful with it. Unless you want a Frog that can swallow a Wither.",
+    "ja": "この値は「Swallow Me Waldo」カエルのダメージ倍率です。つまり、この値はWaldoカエルの基礎ダメージ（デフォルト10）に乗算されます。すぐに手に負えなくなる可能性があるため注意してください。ウィザーを飲み込めるカエルが欲しいのでない限り。"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.waterRange": {
+    "en": "Water Range",
+    "ja": "水の範囲"
+  },
+  "text.autoconfig.swampier_swamps.option.SSCommonConfig.waterRange.@PrefixText": {
+    "en": "This can be used to adjust how far away from Water, Fertile Farmland can turn into Moist Fertile Farmland. Vanilla Farmland uses 4 as its value.",
+    "ja": "肥沃な農地が湿った肥沃な農地に変化する、水からの距離を調整するために使用できます。バニラの農地は4を値として使用します。"
+  },
+  "text.autoconfig.swampier_swamps.title": {
+    "en": "Swampier Swamps Configs",
+    "ja": "Swampier Swamps 設定"
+  }
+}

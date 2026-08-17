@@ -1,0 +1,454 @@
+{
+  "advancement.sortilege.dye_staff": {
+    "en": "The Colour of Magic",
+    "ja": "魔法の色彩"
+  },
+  "advancement.sortilege.dye_staff.desc": {
+    "en": "Use dye on a staff to change its beam color.",
+    "ja": "杖に染料を使ってビームの色を変える。"
+  },
+  "advancement.sortilege.fill_knowledge_book": {
+    "en": "Knowledge is Power",
+    "ja": "知識は力なり"
+  },
+  "advancement.sortilege.fill_knowledge_book.desc": {
+    "en": "Fill a knowledge book with every single enchantment.",
+    "ja": "全てのエンチャントを知識の本に記録する。"
+  },
+  "advancement.sortilege.get_knowledge_book": {
+    "en": "It Belongs in a Library!",
+    "ja": "図書館にあるべきものだ！"
+  },
+  "advancement.sortilege.get_knowledge_book.desc": {
+    "en": "Craft a knowledge book to learn from enchanted loot.",
+    "ja": "知識の本をクラフトし、エンチャント済みの戦利品から学ぶ。"
+  },
+  "advancement.sortilege.get_netherite_staff": {
+    "en": "The Elder Wand",
+    "ja": "エルダーワンド"
+  },
+  "advancement.sortilege.get_netherite_staff.desc": {
+    "en": "Upgrade a diamond staff to Netherite.",
+    "ja": "ダイヤモンドの杖をネザライトにアップグレードする。"
+  },
+  "advancement.sortilege.get_witch_hat": {
+    "en": "Mad Hatter",
+    "ja": "マッドハッター"
+  },
+  "advancement.sortilege.get_witch_hat.desc": {
+    "en": "Kill a witch and get her hat.",
+    "ja": "魔女を倒してその帽子を手に入れる。"
+  },
+  "advancement.sortilege.get_wooden_staff": {
+    "en": "You are a Wizard, {playerName}",
+    "ja": "君は魔法使いだ、{playerName}"
+  },
+  "advancement.sortilege.get_wooden_staff.desc": {
+    "en": "Get your first magic staff.",
+    "ja": "初めての魔法の杖を手に入れる。"
+  },
+  "advancement.sortilege.use_limitite": {
+    "en": "Infinity +1",
+    "ja": "インフィニティ+1"
+  },
+  "advancement.sortilege.use_limitite.desc": {
+    "en": "Increase an item's enchantment limit using limitite.",
+    "ja": "リミタイトを使ってアイテムのエンチャント上限を増やす。"
+  },
+  "aquaculture.neptunium_staff.tooltip.desc": {
+    "en": "Conjures water at your foes, even in hot environments",
+    "ja": "高温の環境でも敵に水を呼び出す"
+  },
+  "aquaculture.neptunium_staff.tooltip.title": {
+    "en": "Neptune's Flood",
+    "ja": "ネプチューンの洪水"
+  },
+  "attribute.name.generic.staff_damage": {
+    "en": "Magic Damage",
+    "ja": "魔法ダメージ"
+  },
+  "attribute.name.generic.staff_pierce": {
+    "en": "Pierce",
+    "ja": "貫通"
+  },
+  "attribute.name.generic.staff_range": {
+    "en": "Range",
+    "ja": "射程"
+  },
+  "emi.category.sortilege.cauldron_brewing": {
+    "en": "Cauldron Brewing",
+    "ja": "大釜での醸造"
+  },
+  "emi.category.sortilege.enchanting": {
+    "en": "Enchanting",
+    "ja": "エンチャント"
+  },
+  "enchantment.sortilege.arcane": {
+    "en": "Arcane",
+    "ja": "秘術"
+  },
+  "enchantment.sortilege.arcane.desc": {
+    "en": "Converts damage dealt to magic type.",
+    "ja": "与えるダメージを魔法タイプに変換する。"
+  },
+  "enchantment.sortilege.blast": {
+    "en": "Blast",
+    "ja": "爆撃"
+  },
+  "enchantment.sortilege.blast.desc": {
+    "en": "Make the Staff's beam explode on impact.",
+    "ja": "杖のビームが命中時に爆発するようになる。"
+  },
+  "enchantment.sortilege.blessing": {
+    "en": "Blessing",
+    "ja": "祝福"
+  },
+  "enchantment.sortilege.blessing.desc": {
+    "en": "Smites the undead and heals the living.",
+    "ja": "アンデッドに天罰を与え、生者を回復する。"
+  },
+  "enchantment.sortilege.blitz": {
+    "en": "Blitz",
+    "ja": "電撃"
+  },
+  "enchantment.sortilege.blitz.desc": {
+    "en": "Shocks targets hit with the staff.",
+    "ja": "杖で命中した対象を感電させる。"
+  },
+  "enchantment.sortilege.blizzard": {
+    "en": "Blizzard",
+    "ja": "吹雪"
+  },
+  "enchantment.sortilege.blizzard.desc": {
+    "en": "Freezes targets hit with the Staff.",
+    "ja": "杖で命中した対象を凍結させる。"
+  },
+  "enchantment.sortilege.bonk": {
+    "en": "Bonk",
+    "ja": "打撃"
+  },
+  "enchantment.sortilege.bonk.desc": {
+    "en": "Makes the Staff usable as a melee weapon.",
+    "ja": "杖を近接武器として使用できるようにする。"
+  },
+  "enchantment.sortilege.brazier": {
+    "en": "Brazier",
+    "ja": "火鉢"
+  },
+  "enchantment.sortilege.brazier.desc": {
+    "en": "Burns targets hit with the Staff.",
+    "ja": "杖で命中した対象を燃やす。"
+  },
+  "enchantment.sortilege.chaining": {
+    "en": "Chaining",
+    "ja": "連鎖"
+  },
+  "enchantment.sortilege.chaining.desc": {
+    "en": "Increases Staff pierce.",
+    "ja": "杖の貫通力を上昇させる。"
+  },
+  "enchantment.sortilege.focus": {
+    "en": "Focus",
+    "ja": "集中"
+  },
+  "enchantment.sortilege.focus.desc": {
+    "en": "Reduces Staff cooldown.",
+    "ja": "杖のクールダウンを短縮する。"
+  },
+  "enchantment.sortilege.ignorance_curse": {
+    "en": "Curse of Ignorance",
+    "ja": "無知の呪い"
+  },
+  "enchantment.sortilege.ignorance_curse.desc": {
+    "en": "Makes the Staff use XP to cast.",
+    "ja": "杖が発動に経験値を使用するようになる。"
+  },
+  "enchantment.sortilege.magic_protection": {
+    "en": "Magic Protection",
+    "ja": "魔法防御"
+  },
+  "enchantment.sortilege.magic_protection.desc": {
+    "en": "Reduces damage from magic.",
+    "ja": "魔法によるダメージを軽減する。"
+  },
+  "enchantment.sortilege.potency": {
+    "en": "Potency",
+    "ja": "効力"
+  },
+  "enchantment.sortilege.potency.desc": {
+    "en": "Increases Staff damage.",
+    "ja": "杖のダメージを上昇させる。"
+  },
+  "enchantment.sortilege.pull": {
+    "en": "Pull",
+    "ja": "引き寄せ"
+  },
+  "enchantment.sortilege.pull.desc": {
+    "en": "Attracts targets hit with the Staff along the beam.",
+    "ja": "杖で命中した対象をビームに沿って引き寄せる。"
+  },
+  "enchantment.sortilege.push": {
+    "en": "Push",
+    "ja": "押し出し"
+  },
+  "enchantment.sortilege.push.desc": {
+    "en": "Launches targets hit with the Staff along the beam.",
+    "ja": "杖で命中した対象をビームに沿って打ち飛ばす。"
+  },
+  "enchantment.sortilege.soulbound": {
+    "en": "Soulbound",
+    "ja": "魂の絆"
+  },
+  "enchantment.sortilege.soulbound.desc": {
+    "en": "Stays after death.",
+    "ja": "死亡してもアイテムが残る。"
+  },
+  "enchantment.sortilege.stability": {
+    "en": "Stability",
+    "ja": "安定"
+  },
+  "enchantment.sortilege.stability.desc": {
+    "en": "Increases Staff range.",
+    "ja": "杖の射程を上昇させる。"
+  },
+  "enchantment.sortilege.storytelling_curse": {
+    "en": "Curse of Storytelling",
+    "ja": "語り部の呪い"
+  },
+  "enchantment.sortilege.storytelling_curse.desc": {
+    "en": "Prevents the item from being lost. Ever.",
+    "ja": "アイテムが決して失われなくなる。"
+  },
+  "enchantment.sortilege.wisdom": {
+    "en": "Wisdom",
+    "ja": "知恵"
+  },
+  "enchantment.sortilege.wisdom.desc": {
+    "en": "Decreases Staff XP cost.",
+    "ja": "杖の経験値消費を減少させる。"
+  },
+  "item.sortilege.antidote": {
+    "en": "Antidote",
+    "ja": "解毒剤"
+  },
+  "item.sortilege.diamond_staff": {
+    "en": "Diamond Staff",
+    "ja": "ダイヤモンドの杖"
+  },
+  "item.sortilege.electrum_staff.desc": {
+    "en": "Speeds you up",
+    "ja": "自分を加速させる"
+  },
+  "item.sortilege.fireball_rod.desc": {
+    "en": "Launches an explosive fireball",
+    "ja": "爆発するファイアーボールを発射する"
+  },
+  "item.sortilege.golden_staff": {
+    "en": "Golden Staff",
+    "ja": "金の杖"
+  },
+  "item.sortilege.heart_rhodonite_staff.desc": {
+    "en": "Heals you on hit",
+    "ja": "命中時に自分を回復する"
+  },
+  "item.sortilege.iron_staff": {
+    "en": "Iron Staff",
+    "ja": "鉄の杖"
+  },
+  "item.sortilege.knowledge_book": {
+    "en": "Knowledge Book",
+    "ja": "知識の本"
+  },
+  "item.sortilege.knowledge_book.desc": {
+    "en": "Grind with loot items to learn their enchantments.\nHold in your inventory while enchanting to access.",
+    "ja": "戦利品アイテムをすり潰してそのエンチャントを学ぶ。\nエンチャント時にインベントリに入れて所持していると使用できる。"
+  },
+  "item.sortilege.lapis_shield": {
+    "en": "Lapis Shield",
+    "ja": "ラピスの盾"
+  },
+  "item.sortilege.lapis_shield.desc": {
+    "en": " Passively blocks front attacks every %ss",
+    "ja": " %s秒ごとに正面からの攻撃を自動でブロックする"
+  },
+  "item.sortilege.limitite": {
+    "en": "Limitite",
+    "ja": "リミタイト"
+  },
+  "item.sortilege.limitite.desc": {
+    "en": "Use with Lapis on a Smithing Table to increase an item's enchantment slots!",
+    "ja": "金床でラピスと一緒に使うと、アイテムのエンチャントスロットを増やせる！"
+  },
+  "item.sortilege.necromium_staff.desc": {
+    "en": "Slows targets down",
+    "ja": "対象を鈍化させる"
+  },
+  "item.sortilege.netherite_staff": {
+    "en": "Netherite Staff",
+    "ja": "ネザライトの杖"
+  },
+  "item.sortilege.spawner_staff.desc": {
+    "en": "Heals you on hit",
+    "ja": "命中時に自分を回復する"
+  },
+  "item.sortilege.spider_kunzite_staff.desc": {
+    "en": "Poisons targets",
+    "ja": "対象を毒状態にする"
+  },
+  "item.sortilege.stone_staff": {
+    "en": "Stone Staff",
+    "ja": "石の杖"
+  },
+  "item.sortilege.ultima_staff.desc": {
+    "en": "Heals you on hit\nPoisons targets",
+    "ja": "命中時に自分を回復する\n対象を毒状態にする"
+  },
+  "item.sortilege.witch_hat": {
+    "en": "Witch Hat",
+    "ja": "魔女の帽子"
+  },
+  "item.sortilege.wooden_staff": {
+    "en": "Wooden Staff",
+    "ja": "木の杖"
+  },
+  "screen.sortilege.crafting.emi.locked_recipe": {
+    "en": "Locked recipe",
+    "ja": "ロックされたレシピ"
+  },
+  "screen.sortilege.crafting.requires_advancement": {
+    "en": "You need to complete %s",
+    "ja": "%sを達成する必要があります"
+  },
+  "screen.sortilege.crafting.requires_level": {
+    "en": "You need at least %s levels",
+    "ja": "少なくとも%sレベル必要です"
+  },
+  "screen.sortilege.death_screen.position": {
+    "en": "Position:",
+    "ja": "座標:"
+  },
+  "screen.sortilege.enchanting.requires_catalyst": {
+    "en": "You must use a catalyst!",
+    "ja": "触媒を使用する必要があります！"
+  },
+  "screen.sortilege.knowledge_book.invalid": {
+    "en": "This book does not recognize you as its author.",
+    "ja": "この本はあなたを著者として認識していません。"
+  },
+  "tag.item.sortilege.is_limit_break_material": {
+    "en": "Limit Breakers",
+    "ja": "リミットブレイク素材"
+  },
+  "tag.item.sortilege.is_soulbind_material": {
+    "en": "Soulbinders",
+    "ja": "ソウルバインド素材"
+  },
+  "tag.item.sortilege.kept_on_death": {
+    "en": "Kept on Death",
+    "ja": "死亡時に保持"
+  },
+  "tag.item.sortilege.refills_cauldrons": {
+    "en": "Cauldron Fuel",
+    "ja": "大釜の燃料"
+  },
+  "tag.item.sortilege.staffs": {
+    "en": "Staffs",
+    "ja": "杖"
+  },
+  "tag.item.sortilege.unbreakable": {
+    "en": "Unbreakable",
+    "ja": "破壊不能"
+  },
+  "tooltip.press_shift.center": {
+    "en": "Shift",
+    "ja": "シフト"
+  },
+  "tooltip.press_shift.left": {
+    "en": "Press [",
+    "ja": "【"
+  },
+  "tooltip.press_shift.right": {
+    "en": "]",
+    "ja": "】を押す"
+  },
+  "tooltip.sortilege.antidote.cures": {
+    "en": "Cures:",
+    "ja": "治療:"
+  },
+  "tooltip.sortilege.catalyst": {
+    "en": "When used to Enchant:",
+    "ja": "エンチャントに使用すると:"
+  },
+  "tooltip.sortilege.enchantments": {
+    "en": "Enchantments",
+    "ja": "エンチャント"
+  },
+  "tooltip.sortilege.knowledge_book.authors": {
+    "en": "Authors:",
+    "ja": "著者:"
+  },
+  "tooltip.sortilege.knowledge_book.completion": {
+    "en": "Learnt: %s",
+    "ja": "習得済み: %s"
+  },
+  "tooltip.sortilege.learnable": {
+    "en": " [Learnable]",
+    "ja": " 【習得可能】"
+  },
+  "tooltip.sortilege.potion.drinking_time": {
+    "en": "Takes %ss to drink",
+    "ja": "飲むのに%s秒かかる"
+  },
+  "tooltip.sortilege.staff.affinity": {
+    "en": "Damage varies with environmental aethum",
+    "ja": "環境のアエトゥムによってダメージが変動する"
+  },
+  "tooltip.sortilege.staff.botania": {
+    "en": "Use while sneaking to fire a mana burst",
+    "ja": "スニーク中に使用するとマナバーストを発射する"
+  },
+  "tooltip.sortilege.staff.cooldown": {
+    "en": "%ss Cooldown",
+    "ja": "クールダウン%s秒"
+  },
+  "tooltip.sortilege.staff.cost.energy": {
+    "en": "Uses %s",
+    "ja": "%s使用"
+  },
+  "tooltip.sortilege.staff.cost.experience": {
+    "en": "Costs %s XP",
+    "ja": "経験値%s消費"
+  },
+  "tooltip.sortilege.staff.cost.feathers": {
+    "en": "Exhausts %s Feathers",
+    "ja": "羽根%s消費"
+  },
+  "tooltip.sortilege.staff.cost.health": {
+    "en": "Consumes %s HP",
+    "ja": "体力%s消費"
+  },
+  "tooltip.sortilege.staff.cost.hunger": {
+    "en": "Exhausts %s Hunger",
+    "ja": "満腹度%s消費"
+  },
+  "tooltip.sortilege.staff.cost.item": {
+    "en": "Uses %s %s as ammo",
+    "ja": "弾薬として%s %sを使用"
+  },
+  "tooltip.sortilege.staff.cost.item.single": {
+    "en": "Uses %s as ammo",
+    "ja": "弾薬として%sを使用"
+  },
+  "tooltip.sortilege.staff.cost.item.spell_engine": {
+    "en": "Requires: %s",
+    "ja": "必要: %s"
+  },
+  "tooltip.sortilege.staff.cost.mana": {
+    "en": "Costs %s Mana",
+    "ja": "マナ%s消費"
+  },
+  "tooltip.sortilege.staff.cost.origins_resource": {
+    "en": "Costs %s %s",
+    "ja": "%s %s消費"
+  }
+}

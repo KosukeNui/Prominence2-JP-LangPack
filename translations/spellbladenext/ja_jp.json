@@ -1,0 +1,958 @@
+{
+  "attribute.name.spellbladenext.convertfromarcane": {
+    "en": "Arcane Power gained as Attack Damage",
+    "ja": "秘術力から攻撃力への変換"
+  },
+  "attribute.name.spellbladenext.convertfromfire": {
+    "en": "Fire Power gained as Attack Damage",
+    "ja": "炎の力から攻撃力への変換"
+  },
+  "attribute.name.spellbladenext.convertfromfrost": {
+    "en": "Frost Power gained as Attack Damage",
+    "ja": "氷の力から攻撃力への変換"
+  },
+  "attribute.name.spellbladenext.converttoarcane": {
+    "en": "Attack Damage gained as Arcane Power",
+    "ja": "攻撃力から秘術力への変換"
+  },
+  "attribute.name.spellbladenext.converttofire": {
+    "en": "Attack Damage gained as Fire Power",
+    "ja": "攻撃力から炎の力への変換"
+  },
+  "attribute.name.spellbladenext.converttofrost": {
+    "en": "Attack Damage gained as Frost Power",
+    "ja": "攻撃力から氷の力への変換"
+  },
+  "attribute.name.spellbladenext.converttoheal": {
+    "en": "Attack Damage gained as Healing Power",
+    "ja": "攻撃力から治癒力への変換"
+  },
+  "attribute.name.spellbladenext.purpose": {
+    "en": "of Non-Healing Spell Power gained as Healing Power",
+    "ja": "非治癒呪文力から治癒力への変換割合"
+  },
+  "attribute.name.spellbladenext.warding": {
+    "en": "Reactive Ward",
+    "ja": "リアクティブウォード"
+  },
+  "biome.spellbladenext.glassocean": {
+    "en": "Mirror's Edge",
+    "ja": "ミラーズエッジ"
+  },
+  "block.spellbladenext.hexblade": {
+    "en": "The Hexblade",
+    "ja": "ヘクスブレイド"
+  },
+  "dimension.spellbladenext.glassocean": {
+    "en": "Glass Ocean",
+    "ja": "グラスオーシャン"
+  },
+  "dimensiontype.spellbladenext.glassocean": {
+    "en": "Glass Ocean",
+    "ja": "グラスオーシャン"
+  },
+  "effect.spellbladenext.bolster": {
+    "en": "Bolstered",
+    "ja": "増強"
+  },
+  "effect.spellbladenext.challenged": {
+    "en": "Aggravated",
+    "ja": "挑発"
+  },
+  "effect.spellbladenext.collapse": {
+    "en": "Collapse",
+    "ja": "崩壊"
+  },
+  "effect.spellbladenext.deathchill": {
+    "en": "Deathchill",
+    "ja": "死の冷気"
+  },
+  "effect.spellbladenext.defiance": {
+    "en": "Defiance",
+    "ja": "反抗"
+  },
+  "effect.spellbladenext.fervor": {
+    "en": "Fervor",
+    "ja": "熱情"
+  },
+  "effect.spellbladenext.hexed": {
+    "en": "Hexed",
+    "ja": "呪詛"
+  },
+  "effect.spellbladenext.magisterfriend": {
+    "en": "Magisters' Approval",
+    "ja": "マギスターの承認"
+  },
+  "effect.spellbladenext.phoenixcurse": {
+    "en": "Phoenix Curse",
+    "ja": "フェニックスの呪い"
+  },
+  "effect.spellbladenext.portalsickness": {
+    "en": "Portal Sickness",
+    "ja": "ポータル酔い"
+  },
+  "effect.spellbladenext.runicabsorption": {
+    "en": "Runic Absorption",
+    "ja": "ルーン吸収"
+  },
+  "effect.spellbladenext.slamming": {
+    "en": "Dragon Slam",
+    "ja": "ドラゴンスラム"
+  },
+  "effect.spellbladenext.spellstrike": {
+    "en": "Spellstrike",
+    "ja": "スペルストライク"
+  },
+  "effect.spellbladenext.sundered": {
+    "en": "Sundered",
+    "ja": "破砕"
+  },
+  "effect.spellbladenext.unleash": {
+    "en": "Unleash",
+    "ja": "解放"
+  },
+  "entity.spellbladenext.amethyst": {
+    "en": "Amethyst",
+    "ja": "アメジスト"
+  },
+  "entity.spellbladenext.cycloneentity": {
+    "en": "Cyclone",
+    "ja": "サイクロン"
+  },
+  "entity.spellbladenext.flamewaveprojectile": {
+    "en": "Flame Wave",
+    "ja": "フレイムウェイブ"
+  },
+  "entity.spellbladenext.gladius": {
+    "en": "Frost Blade",
+    "ja": "フロストブレイド"
+  },
+  "entity.spellbladenext.hexbladeportal": {
+    "en": "Hexblade Portal",
+    "ja": "ヘクスブレイドポータル"
+  },
+  "entity.spellbladenext.magister": {
+    "en": "Hexblade Magister",
+    "ja": "ヘクスブレイドマギスター"
+  },
+  "entity.spellbladenext.magus": {
+    "en": "Magus",
+    "ja": "マグス"
+  },
+  "error.spellbladenext.shieldreq": {
+    "en": "I need a shield to do this.",
+    "ja": "これを行うには盾が必要です。"
+  },
+  "item.spellbladenext.arcane_battlemage_spell_book": {
+    "en": "Arcane Techniques",
+    "ja": "秘術の技法書"
+  },
+  "item.spellbladenext.arcane_blade": {
+    "en": "Arcane Spellblade",
+    "ja": "秘術のスペルブレイド"
+  },
+  "item.spellbladenext.arcane_claymore": {
+    "en": "Arcane Claymore",
+    "ja": "秘術のクレイモア"
+  },
+  "item.spellbladenext.arcane_orb": {
+    "en": "Arcane Orb",
+    "ja": "秘術のオーブ"
+  },
+  "item.spellbladenext.arcaneherald_chest": {
+    "en": "Enigmatic Herald Chestplate",
+    "ja": "謎めきし使者のチェストプレート"
+  },
+  "item.spellbladenext.arcaneherald_feet": {
+    "en": "Enigmatic Herald Boots",
+    "ja": "謎めきし使者のブーツ"
+  },
+  "item.spellbladenext.arcaneherald_head": {
+    "en": "Enigmatic Herald Helmet",
+    "ja": "謎めきし使者のヘルメット"
+  },
+  "item.spellbladenext.arcaneherald_legs": {
+    "en": "Enigmatic Herald Leggings",
+    "ja": "謎めきし使者のレギンス"
+  },
+  "item.spellbladenext.ashes": {
+    "en": "Ashes of the Stars",
+    "ja": "星々の灰"
+  },
+  "item.spellbladenext.ashherald_chest": {
+    "en": "Ashen Herald Chestplate",
+    "ja": "灰の使者のチェストプレート"
+  },
+  "item.spellbladenext.ashherald_feet": {
+    "en": "Ashen Herald Boots",
+    "ja": "灰の使者のブーツ"
+  },
+  "item.spellbladenext.ashherald_head": {
+    "en": "Ashen Herald Helmet",
+    "ja": "灰の使者のヘルメット"
+  },
+  "item.spellbladenext.ashherald_legs": {
+    "en": "Ashen Herald Leggings",
+    "ja": "灰の使者のレギンス"
+  },
+  "item.spellbladenext.blazing_chest": {
+    "en": "Blazing Magister Chestplate",
+    "ja": "灼熱のマギスターのチェストプレート"
+  },
+  "item.spellbladenext.blazing_feet": {
+    "en": "Blazing Magister Boots",
+    "ja": "灼熱のマギスターのブーツ"
+  },
+  "item.spellbladenext.blazing_head": {
+    "en": "Magebreaker Helmet",
+    "ja": "メイジブレイカーのヘルメット"
+  },
+  "item.spellbladenext.blazing_legs": {
+    "en": "Blazing Magister Leggings",
+    "ja": "灼熱のマギスターのレギンス"
+  },
+  "item.spellbladenext.crystal_cutlass": {
+    "en": "Crystal Cutlass",
+    "ja": "クリスタルカットラス"
+  },
+  "item.spellbladenext.deathchill_spell_book": {
+    "en": "Deathchill Tome",
+    "ja": "死の冷気の書"
+  },
+  "item.spellbladenext.debug": {
+    "en": "Debug Item",
+    "ja": "デバッグアイテム"
+  },
+  "item.spellbladenext.defiance_spell_book": {
+    "en": "Oath of Defiance",
+    "ja": "反抗の誓い"
+  },
+  "item.spellbladenext.eviscerateoil": {
+    "en": "Massacre Oil",
+    "ja": "虐殺のオイル"
+  },
+  "item.spellbladenext.finalstrikeoil": {
+    "en": "Sonic Strike Oil",
+    "ja": "ソニックストライクのオイル"
+  },
+  "item.spellbladenext.fire_battlemage_spell_book": {
+    "en": "Fire Techniques",
+    "ja": "炎の技法書"
+  },
+  "item.spellbladenext.fire_blade": {
+    "en": "Fire Spellblade",
+    "ja": "炎のスペルブレイド"
+  },
+  "item.spellbladenext.fire_claymore": {
+    "en": "Fire Claymore",
+    "ja": "炎のクレイモア"
+  },
+  "item.spellbladenext.fire_orb": {
+    "en": "Fire Orb",
+    "ja": "炎のオーブ"
+  },
+  "item.spellbladenext.flaming_falchion": {
+    "en": "Flaming Falchion",
+    "ja": "炎のファルシオン"
+  },
+  "item.spellbladenext.flickerstrikeoil": {
+    "en": "Flicker Strike Oil",
+    "ja": "フリッカーストライクのオイル"
+  },
+  "item.spellbladenext.frost_battlemage_spell_book": {
+    "en": "Frost Techniques",
+    "ja": "氷の技法書"
+  },
+  "item.spellbladenext.frost_blade": {
+    "en": "Frost Spellblade",
+    "ja": "氷のスペルブレイド"
+  },
+  "item.spellbladenext.frost_claymore": {
+    "en": "Frost Claymore",
+    "ja": "氷のクレイモア"
+  },
+  "item.spellbladenext.frost_orb": {
+    "en": "Frost Orb",
+    "ja": "氷のオーブ"
+  },
+  "item.spellbladenext.frostherald_chest": {
+    "en": "Frigid Herald Raiment",
+    "ja": "極寒の使者の衣"
+  },
+  "item.spellbladenext.frostherald_feet": {
+    "en": "Frigid Herald Boots",
+    "ja": "極寒の使者のブーツ"
+  },
+  "item.spellbladenext.frostherald_head": {
+    "en": "Frigid Herald Helmet",
+    "ja": "極寒の使者のヘルメット"
+  },
+  "item.spellbladenext.frostherald_legs": {
+    "en": "Frigid Herald Leggings",
+    "ja": "極寒の使者のレギンス"
+  },
+  "item.spellbladenext.frozen_chest": {
+    "en": "Deathchill Magister Chestplate",
+    "ja": "死の冷気のマギスターのチェストプレート"
+  },
+  "item.spellbladenext.frozen_feet": {
+    "en": "Deathchill Magister Boots",
+    "ja": "死の冷気のマギスターのブーツ"
+  },
+  "item.spellbladenext.frozen_head": {
+    "en": "Mageseeker Hat",
+    "ja": "メイジシーカーの帽子"
+  },
+  "item.spellbladenext.frozen_legs": {
+    "en": "Deathchill Magister Leggings",
+    "ja": "死の冷気のマギスターのレギンス"
+  },
+  "item.spellbladenext.glacial_gladius": {
+    "en": "Glacial Gladius",
+    "ja": "氷河のグラディウス"
+  },
+  "item.spellbladenext.gleaming_chest": {
+    "en": "Gleaming Magister Chestplate",
+    "ja": "煌めきのマギスターのチェストプレート"
+  },
+  "item.spellbladenext.gleaming_feet": {
+    "en": "Gleaming Magister Boots",
+    "ja": "煌めきのマギスターのブーツ"
+  },
+  "item.spellbladenext.gleaming_head": {
+    "en": "Magebane Crown",
+    "ja": "メイジベインの王冠"
+  },
+  "item.spellbladenext.gleaming_legs": {
+    "en": "Gleaming Magister Leggings",
+    "ja": "煌めきのマギスターのレギンス"
+  },
+  "item.spellbladenext.hexbladeitem": {
+    "en": "The Hexblade",
+    "ja": "ヘクスブレイド"
+  },
+  "item.spellbladenext.higherpurpose": {
+    "en": "Higher Purpose",
+    "ja": "高次の目的"
+  },
+  "item.spellbladenext.magus_chest": {
+    "en": "Magus Robe",
+    "ja": "マグスのローブ"
+  },
+  "item.spellbladenext.magus_feet": {
+    "en": "Magus Boots",
+    "ja": "マグスのブーツ"
+  },
+  "item.spellbladenext.magus_head": {
+    "en": "Magus Hood",
+    "ja": "マグスのフード"
+  },
+  "item.spellbladenext.magus_legs": {
+    "en": "Magus Leggings",
+    "ja": "マグスのレギンス"
+  },
+  "item.spellbladenext.magus_spawn_egg": {
+    "en": "Magus Spawn Egg",
+    "ja": "マグスのスポーンエッグ"
+  },
+  "item.spellbladenext.monkeystaff": {
+    "en": "Pillar of the Monkey King",
+    "ja": "猴王の杖"
+  },
+  "item.spellbladenext.offering": {
+    "en": "Hexblade Offering",
+    "ja": "ヘクスブレイドの供物"
+  },
+  "item.spellbladenext.omni": {
+    "en": "Crystallised Omniscience",
+    "ja": "結晶化した全知"
+  },
+  "item.spellbladenext.phoenix_spell_book": {
+    "en": "Phoenix Rites",
+    "ja": "フェニックスの儀式書"
+  },
+  "item.spellbladenext.prismatic": {
+    "en": "Prismatic Pearl",
+    "ja": "プリズマティックパール"
+  },
+  "item.spellbladenext.rifle": {
+    "en": "Runeblaze Rifle",
+    "ja": "ルーンブレイズライフル"
+  },
+  "item.spellbladenext.runeblaze_ingot": {
+    "en": "Runeblaze Ingot",
+    "ja": "ルーンブレイズインゴット"
+  },
+  "item.spellbladenext.runeblaze_nugget": {
+    "en": "Blazing Runebolt",
+    "ja": "灼熱のルーンボルト"
+  },
+  "item.spellbladenext.runeblaze_plate": {
+    "en": "Blazing Runeplates",
+    "ja": "灼熱のルーンプレート"
+  },
+  "item.spellbladenext.runeblazing_chest": {
+    "en": "Runeblaze Chestplate",
+    "ja": "ルーンブレイズのチェストプレート"
+  },
+  "item.spellbladenext.runeblazing_feet": {
+    "en": "Runeblaze Boots",
+    "ja": "ルーンブレイズのブーツ"
+  },
+  "item.spellbladenext.runeblazing_head": {
+    "en": "Runeblaze Helmet",
+    "ja": "ルーンブレイズのヘルメット"
+  },
+  "item.spellbladenext.runeblazing_legs": {
+    "en": "Runeblaze Leggings",
+    "ja": "ルーンブレイズのレギンス"
+  },
+  "item.spellbladenext.runefrost_ingot": {
+    "en": "Runefrost Ingot",
+    "ja": "ルーンフロストインゴット"
+  },
+  "item.spellbladenext.runefrost_nugget": {
+    "en": "Frigid Runebolt",
+    "ja": "極寒のルーンボルト"
+  },
+  "item.spellbladenext.runefrost_plate": {
+    "en": "Frigid Runeplates",
+    "ja": "極寒のルーンプレート"
+  },
+  "item.spellbladenext.runefrosted_chest": {
+    "en": "Runefrost Chestplate",
+    "ja": "ルーンフロストのチェストプレート"
+  },
+  "item.spellbladenext.runefrosted_feet": {
+    "en": "Runefrost Boots",
+    "ja": "ルーンフロストのブーツ"
+  },
+  "item.spellbladenext.runefrosted_head": {
+    "en": "Runefrost Helmet",
+    "ja": "ルーンフロストのヘルメット"
+  },
+  "item.spellbladenext.runefrosted_legs": {
+    "en": "Runefrost Leggings",
+    "ja": "ルーンフロストのレギンス"
+  },
+  "item.spellbladenext.runegleam_ingot": {
+    "en": "Runegleam Ingot",
+    "ja": "ルーングリームインゴット"
+  },
+  "item.spellbladenext.runegleam_nugget": {
+    "en": "Gleaming Runebolt",
+    "ja": "煌めきのルーンボルト"
+  },
+  "item.spellbladenext.runegleam_plate": {
+    "en": "Gleaming Runeplates",
+    "ja": "煌めきのルーンプレート"
+  },
+  "item.spellbladenext.runegleaming_chest": {
+    "en": "Runegleam Chestplate",
+    "ja": "ルーングリームのチェストプレート"
+  },
+  "item.spellbladenext.runegleaming_feet": {
+    "en": "Runegleam Boots",
+    "ja": "ルーングリームのブーツ"
+  },
+  "item.spellbladenext.runegleaming_head": {
+    "en": "Runegleam Helmet",
+    "ja": "ルーングリームのヘルメット"
+  },
+  "item.spellbladenext.runegleaming_legs": {
+    "en": "Runegleam Leggings",
+    "ja": "ルーングリームのレギンス"
+  },
+  "item.spellbladenext.runic_echoes_spell_book": {
+    "en": "Echoes Unleashed",
+    "ja": "解き放たれし残響"
+  },
+  "item.spellbladenext.smiteoil": {
+    "en": "Smite Oil",
+    "ja": "神罰のオイル"
+  },
+  "item.spellbladenext.spelloil": {
+    "en": "Spell Oil",
+    "ja": "呪文オイル"
+  },
+  "item.spellbladenext.spelloil.desc1": {
+    "en": "Binds the spell to an item that can cast spells, but does not already have a spell bound.",
+    "ja": "呪文を詠唱可能なアイテムに呪文を結びつけます。既に呪文が結び付けられているアイテムには使用できません。"
+  },
+  "item.spellbladenext.spelloil.desc2": {
+    "en": "Drag to an item and right click to apply. IRREVERSIBLE. See Spell Engine Keybind 1 if used incorrrectly.",
+    "ja": "アイテムにドラッグして右クリックで適用します。元に戻せません。誤って使用した場合はSpell Engineのキーバインド1を確認してください。"
+  },
+  "item.spellbladenext.starforge": {
+    "en": "Starforge",
+    "ja": "スターフォージ"
+  },
+  "item.spellbladenext.tabula_rasa": {
+    "en": "Tabula Rasa",
+    "ja": "タブラ・ラサ"
+  },
+  "item.spellbladenext.tabula_rasa.desc": {
+    "en": "If you wish to be reborn, empty is the best way to be.",
+    "ja": "生まれ変わりたいのなら、空であることが一番良い方法だ。"
+  },
+  "item.spellbladenext.tabula_rasa.desc2": {
+    "en": "Apply up to six Spell Oils onto this item.",
+    "ja": "このアイテムに最大6つの呪文オイルを適用してください。"
+  },
+  "item.spellbladenext.theavatar": {
+    "en": "The Avatar",
+    "ja": "アバター"
+  },
+  "item.spellbladenext.thesis_spell_book": {
+    "en": "Thesis of Awakening",
+    "ja": "覚醒の論文"
+  },
+  "item.spellbladenext.thesis_spell_book.desc": {
+    "en": "Fear not the mage who has cast a thousand different spells once, fear the mage who has cast a single spell a thousand times.",
+    "ja": "千の呪文を一度ずつ唱えた魔導師を恐れるな。ただ一つの呪文を千回唱えた魔導師を恐れよ。"
+  },
+  "item.spellbladenext.thesis_spell_book.desc2": {
+    "en": "Awaken your spell at a spell binding table.",
+    "ja": "呪文結合台であなたの呪文を覚醒させましょう。"
+  },
+  "item.spellbladenext.thread": {
+    "en": "Thread of Hope",
+    "ja": "希望の糸"
+  },
+  "item.spellbladenext.vengeance_spell_book": {
+    "en": "Oath of Vengeance",
+    "ja": "復讐の誓い"
+  },
+  "item.spellbladenext.voidforge": {
+    "en": "Voidforge",
+    "ja": "ヴォイドフォージ"
+  },
+  "item.spellbladenext.weaverswand": {
+    "en": "Weaver's Wand",
+    "ja": "織り手の杖"
+  },
+  "item.spellbladenext.whirlwindoil": {
+    "en": "Cyclone Oil",
+    "ja": "サイクロンのオイル"
+  },
+  "itemGroup.spellbladenext.general": {
+    "en": "Spellblades and Such",
+    "ja": "スペルブレイドとその仲間たち"
+  },
+  "itemGroup.spellbladenext.spelloils": {
+    "en": "SnS Spell Oils",
+    "ja": "SnS 呪文オイル"
+  },
+  "itemGroup.spellbladenext.thesis": {
+    "en": "SnS Thesis Books",
+    "ja": "SnS 論文の書"
+  },
+  "spell.spellbladenext.amethystslash.description": {
+    "en": "{damage} Arcane DPS. Swing your weapon wildly, shooting piercing amethyst projectiles.",
+    "ja": "{damage} 秘術DPS。武器を激しく振り回し、貫通するアメジストの弾を放つ。"
+  },
+  "spell.spellbladenext.amethystslash.name": {
+    "en": "Amethyst Splash",
+    "ja": "アメジストスプラッシュ"
+  },
+  "spell.spellbladenext.arcaneflourish.description": {
+    "en": "Spin rapidly, dealing {damage_1} physical damage, plus {damage_2} arcane damage. ",
+    "ja": "高速回転し、{damage_1}の物理ダメージと{damage_2}の秘術ダメージを与える。"
+  },
+  "spell.spellbladenext.arcaneflourish.name": {
+    "en": "Arcane Flourish",
+    "ja": "アルケインフラーリッシュ"
+  },
+  "spell.spellbladenext.arcaneoverdrive.description": {
+    "en": "{damage} Arcane damage in an area around you. Activates normally and on hit.",
+    "ja": "自身の周囲に{damage}の秘術ダメージを与える。通常発動時と命中時に発動する。"
+  },
+  "spell.spellbladenext.arcaneoverdrive.name": {
+    "en": "Arcane Overdrive",
+    "ja": "アルケインオーバードライブ"
+  },
+  "spell.spellbladenext.bladestorm.description": {
+    "en": "Conjure a reverberating vortex, which homes into your target if you selected one, dealing {damage} arcane damage every half second.",
+    "ja": "反響する渦を呼び出し、対象を選択していればそれを追尾させ、0.5秒ごとに{damage}の秘術ダメージを与える。"
+  },
+  "spell.spellbladenext.bladestorm.name": {
+    "en": "Echostorm",
+    "ja": "エコーストーム"
+  },
+  "spell.spellbladenext.bolster.description": {
+    "en": "Give yourself stacking armor, one per stack, up to 10 stacks.",
+    "ja": "自身にスタック式の防御力を付与する（1スタックにつき1、最大10スタック）。"
+  },
+  "spell.spellbladenext.bolster.name": {
+    "en": "Bolster",
+    "ja": "増強"
+  },
+  "spell.spellbladenext.challenge.description": {
+    "en": "Aggravate an enemy, making them redirect their aggro every time they take damage. When killed, aggravated enemies heal and bolster their enemies while weakening their friends.",
+    "ja": "敵を挑発し、ダメージを受けるたびにヘイトを再誘導させる。挑発された敵が倒されると、その敵は味方を回復・強化しつつ敵対者を弱体化させる。"
+  },
+  "spell.spellbladenext.challenge.name": {
+    "en": "Aggravate",
+    "ja": "挑発"
+  },
+  "spell.spellbladenext.coldbuff.description": {
+    "en": "Inflict max chill as well as deathchill on nearby enemies, dealing {damage} frost damage per half second. Enemies with deathchill already on them refresh any instancess of the debuff at double the effectiveness.",
+    "ja": "近くの敵に最大冷気と死の冷気を付与し、0.5秒ごとに{damage}の氷ダメージを与える。既に死の冷気が付与されている敵は、そのデバフを2倍の効果でリフレッシュする。"
+  },
+  "spell.spellbladenext.coldbuff.name": {
+    "en": "Mass Hypothermia",
+    "ja": "マスハイポサーミア"
+  },
+  "spell.spellbladenext.combustion.description": {
+    "en": "Passive: On a cooldown, Your damage sets enemies on fire for 2 seconds and gives them Phoenix's Curse for the same duration, dealing {damage} fire spell damage 4 times over 2 seconds. Phoenix Curse counts as Burning. Active: Deal {damage} fire spell damage to nearby enemies.",
+    "ja": "パッシブ：クールダウン付きで、あなたの与えるダメージは敵を2秒間燃やし、同じ時間フェニックスの呪いを付与し、2秒かけて4回、{damage}の炎の呪文ダメージを与える。フェニックスの呪いは燃焼として扱われる。アクティブ：近くの敵に{damage}の炎の呪文ダメージを与える。"
+  },
+  "spell.spellbladenext.combustion.name": {
+    "en": "Phoenix Curse",
+    "ja": "フェニックスの呪い"
+  },
+  "spell.spellbladenext.deathchill.description": {
+    "en": "Passive: You chill faster and heat up slower. Your damage inflicts chill on enemies, while warming yourself. Active: Inflict a debilitating chill on your target, which deals {damage} frost damage every half second for 8 seconds.",
+    "ja": "パッシブ：あなたはより速く冷え、より遅く温まる。あなたの与えるダメージは敵に冷気を付与し、自身を温める。アクティブ：対象に衰弱の冷気を付与し、8秒間0.5秒ごとに{damage}の氷ダメージを与える。"
+  },
+  "spell.spellbladenext.deathchill.name": {
+    "en": "Deathchill Brand",
+    "ja": "死の冷気の刻印"
+  },
+  "spell.spellbladenext.defiance_of_destiny.description": {
+    "en": "Passive: Upon taking damage, you gain Defiance, up to 3 stacks. Defiance heals you for an amount based on your maximum health and the number of stacks before you take damage, with a half second cooldown. Active: Continuously pound your shield, dealing {damage} armor based damage to nearby enemies and giving yourself Defiance 6..",
+    "ja": "パッシブ：ダメージを受けると反抗を得る（最大3スタック）。反抗は、ダメージを受ける直前の最大体力とスタック数に応じた量を回復する（クールダウン0.5秒）。アクティブ：盾を連続して打ち鳴らし、近くの敵に防御力に応じた{damage}のダメージを与えつつ、自身に反抗6を付与する。"
+  },
+  "spell.spellbladenext.defiance_of_destiny.name": {
+    "en": "Defiant Stance",
+    "ja": "反抗の構え"
+  },
+  "spell.spellbladenext.echoes.description": {
+    "en": "Passive: You gain 1 stack of Unleash every 4 seconds. Your spells repeat an amount equal to your unleash stacks, which are spent when you cast a spell. Active: Place a stack of Collapse on an enemy, dealing {damage} damage to them after 2 seconds.",
+    "ja": "パッシブ：4秒ごとに解放を1スタック得る。あなたの呪文は解放のスタック数分だけ繰り返され、呪文を唱えるとスタックが消費される。アクティブ：敵に崩壊のスタックを1つ付与し、2秒後に{damage}のダメージを与える。"
+  },
+  "spell.spellbladenext.echoes.name": {
+    "en": "Runic Echoes/Collapse",
+    "ja": "ルーンエコー/崩壊"
+  },
+  "spell.spellbladenext.eldritchblast.description": {
+    "en": "Fire a blast in the target direction, dealing {damage} arcane damage to all enemies in a line.",
+    "ja": "対象方向に衝撃波を放ち、直線上の全ての敵に{damage}の秘術ダメージを与える。"
+  },
+  "spell.spellbladenext.eldritchblast.name": {
+    "en": "Reverberating Ray",
+    "ja": "リバーブレイティングレイ"
+  },
+  "spell.spellbladenext.eviscerate.description": {
+    "en": "Become intangible, attacking the nearest enemy five times over a second, dealing {damage_1} physical damage and {damage_2} frost damage. If this kills the enemy before the last hit, these effects continue onto another enemy. ",
+    "ja": "実体を失い、最も近い敵に1秒かけて5回攻撃し、{damage_1}の物理ダメージと{damage_2}の氷ダメージを与える。最後の一撃前に敵を倒した場合、効果は別の敵に継続される。"
+  },
+  "spell.spellbladenext.eviscerate.name": {
+    "en": "Massacre",
+    "ja": "虐殺"
+  },
+  "spell.spellbladenext.finalstrike.description": {
+    "en": "Charge up a deadly attack against all enemies in a line, teleporting behind the last one and dealing {damage_1} physical damage plus an additional {damage_2} arcane spell damage.",
+    "ja": "直線上の全ての敵に対する致命的な一撃をチャージし、最後の敵の後ろへテレポートして{damage_1}の物理ダメージに加え{damage_2}の秘術呪文ダメージを与える。"
+  },
+  "spell.spellbladenext.finalstrike.name": {
+    "en": "Sonic Strike",
+    "ja": "ソニックストライク"
+  },
+  "spell.spellbladenext.fireflourish.description": {
+    "en": "Spin rapidly, dealing {damage_1} physical damage, plus {damage_2} fire damage. ",
+    "ja": "高速回転し、{damage_1}の物理ダメージと{damage_2}の炎ダメージを与える。"
+  },
+  "spell.spellbladenext.fireflourish.name": {
+    "en": "Fire Flourish",
+    "ja": "ファイアフラーリッシュ"
+  },
+  "spell.spellbladenext.fireoverdrive.description": {
+    "en": "{damage} Fire damage in an area around you. Activates normally and on hit.",
+    "ja": "自身の周囲に{damage}の炎ダメージを与える。通常発動時と命中時に発動する。"
+  },
+  "spell.spellbladenext.fireoverdrive.name": {
+    "en": "Flame Overdrive",
+    "ja": "フレイムオーバードライブ"
+  },
+  "spell.spellbladenext.flamelance.description": {
+    "en": "Incinerate a line in front of you, dealing {damage} fire damage to each enemy.",
+    "ja": "目の前の直線を焼き尽くし、各敵に{damage}の炎ダメージを与える。"
+  },
+  "spell.spellbladenext.flamelance.name": {
+    "en": "Flame Lance",
+    "ja": "フレイムランス"
+  },
+  "spell.spellbladenext.flameslash.description": {
+    "en": "{damage} Fire DPS. Swing your weapon wildly, shooting flaming, exploding projectiles.",
+    "ja": "{damage} 炎DPS。武器を激しく振り回し、爆発する炎の弾を放つ。"
+  },
+  "spell.spellbladenext.flameslash.name": {
+    "en": "Flaming Laceration",
+    "ja": "フレイミングラセレーション"
+  },
+  "spell.spellbladenext.flicker_strike.description": {
+    "en": "Unleash a series of sixteen teleporting strikes on nearby enemies, distributed equally among them. Deals {damage_1} physical damage plus an additional {damage_2} fire damage per hit, at 4x your normal attack speed.",
+    "ja": "近くの敵に対し、均等に振り分けられた16回のテレポート攻撃を繰り出す。通常攻撃速度の4倍で、1撃ごとに{damage_1}の物理ダメージに加え{damage_2}の炎ダメージを与える。"
+  },
+  "spell.spellbladenext.flicker_strike.name": {
+    "en": "Flickering Flame",
+    "ja": "フリッカリングフレイム"
+  },
+  "spell.spellbladenext.frostblink.description": {
+    "en": "Teleport behind an enemy, dealing {damage_1} physical damage plus an additional {damage_2} arcane damage.",
+    "ja": "敵の背後へテレポートし、{damage_1}の物理ダメージに加え{damage_2}の秘術ダメージを与える。"
+  },
+  "spell.spellbladenext.frostblink.name": {
+    "en": "Arcane Flicker",
+    "ja": "アルケインフリッカー"
+  },
+  "spell.spellbladenext.frostbloom0.description": {
+    "en": "Perform a nova around you dealing {damage} damage to enemies up to six blocks away. This nova chains from enemies it hits a half second later, up to two times. Enemies can only be hit once per cast of this spell.",
+    "ja": "自分の周囲6ブロック以内の敵に{damage}のダメージを与える爆発を起こす。この爆発は0.5秒後に命中した敵から最大2回連鎖する。この呪文の1回の詠唱で各敵に命中するのは1度だけ。"
+  },
+  "spell.spellbladenext.frostbloom0.name": {
+    "en": "Frostbloom Cascade",
+    "ja": "フロストブルームカスケード"
+  },
+  "spell.spellbladenext.frostflourish.description": {
+    "en": "Spin rapidly, dealing {damage_1} physical damage, plus {damage_2} frost damage. ",
+    "ja": "高速回転し、{damage_1}の物理ダメージと{damage_2}の氷ダメージを与える。"
+  },
+  "spell.spellbladenext.frostflourish.name": {
+    "en": "Frost Flourish",
+    "ja": "フロストフラーリッシュ"
+  },
+  "spell.spellbladenext.frostgrasp.description": {
+    "en": "Chill the target area with a frozen grasp, dealing {damage} frost damage.",
+    "ja": "対象範囲を凍える手で冷やし、{damage}の氷ダメージを与える。"
+  },
+  "spell.spellbladenext.frostgrasp.name": {
+    "en": "Winter's Grasp",
+    "ja": "冬の掌握"
+  },
+  "spell.spellbladenext.frostoverdrive.description": {
+    "en": "{damage} Frost damage in an area around you. Activates normally and on hit.",
+    "ja": "自身の周囲に{damage}の氷ダメージを与える。通常発動時と命中時に発動する。"
+  },
+  "spell.spellbladenext.frostoverdrive.name": {
+    "en": "Frost Overdrive",
+    "ja": "フロストオーバードライブ"
+  },
+  "spell.spellbladenext.frostslash.description": {
+    "en": "{damage} Frost DPS. Swing your weapon wildly, shooting bouncing, ricocheting blade projectiles.",
+    "ja": "{damage} 氷DPS。武器を激しく振り回し、跳ね返る刃の弾を放つ。"
+  },
+  "spell.spellbladenext.frostslash.name": {
+    "en": "Blade Flurry",
+    "ja": "ブレードフラリー"
+  },
+  "spell.spellbladenext.frostvert.description": {
+    "en": "Perform a fiery slam, first launching yourself into the air if already airborne. Deals {damage_1} physical damage plus an additional {damage_2} fire damage in an area. You can land safely while performing this move.",
+    "ja": "既に空中にいる場合はまず自身を打ち上げ、灼熱の一撃を叩き込む。範囲に{damage_1}の物理ダメージに加え{damage_2}の炎ダメージを与える。この技の最中は安全に着地できる。"
+  },
+  "spell.spellbladenext.frostvert.name": {
+    "en": "Dragon Slam",
+    "ja": "ドラゴンスラム"
+  },
+  "spell.spellbladenext.inexorable.description": {
+    "en": "While active, your Defiant Stance passive no longer has a limit.",
+    "ja": "有効な間、反抗の構えのパッシブに上限がなくなる。"
+  },
+  "spell.spellbladenext.inexorable.name": {
+    "en": "Inexorable",
+    "ja": "アイネクソラブル"
+  },
+  "spell.spellbladenext.inferno.description": {
+    "en": "Spin continuously, dealing {damage_1} physical damage and {damage_2} fire damage per second.  ",
+    "ja": "連続で回転し、1秒ごとに{damage_1}の物理ダメージと{damage_2}の炎ダメージを与える。"
+  },
+  "spell.spellbladenext.inferno.name": {
+    "en": "Inferno",
+    "ja": "インフェルノ"
+  },
+  "spell.spellbladenext.maelstrom.description": {
+    "en": "Spin continuously, dealing {damage_1} physical damage and {damage_2} arcane damage per second.  ",
+    "ja": "連続で回転し、1秒ごとに{damage_1}の物理ダメージと{damage_2}の秘術ダメージを与える。"
+  },
+  "spell.spellbladenext.maelstrom.name": {
+    "en": "Maelstrom",
+    "ja": "メイルストロム"
+  },
+  "spell.spellbladenext.monkeyreflect.description": {
+    "en": "Spin up a gust of wind, dealing heavy knockback and {damage} physical damage per second to the target enemy.",
+    "ja": "突風を巻き起こし、対象の敵に強力なノックバックと1秒ごとに{damage}の物理ダメージを与える。"
+  },
+  "spell.spellbladenext.monkeyreflect.name": {
+    "en": "Rending Winds",
+    "ja": "レンディングウィンズ"
+  },
+  "spell.spellbladenext.monkeyslam.description": {
+    "en": "Use your staff to vault into the air, slamming at the end of the cast for {damage} physical damage in an area. You are invulnerable while vaulting.",
+    "ja": "杖を使って空中へ跳躍し、詠唱の最後に叩きつけて範囲に{damage}の物理ダメージを与える。跳躍中は無敵。"
+  },
+  "spell.spellbladenext.monkeyslam.name": {
+    "en": "Vaulting Slam",
+    "ja": "ヴォルティングスラム"
+  },
+  "spell.spellbladenext.overblaze.description": {
+    "en": "Incinerate enemies in a line, dealing {damage} spell damage.",
+    "ja": "直線上の敵を焼き尽くし、{damage}の呪文ダメージを与える。"
+  },
+  "spell.spellbladenext.overblaze.name": {
+    "en": "Incinerating Round",
+    "ja": "インシネレイティングラウンド"
+  },
+  "spell.spellbladenext.overpower.description": {
+    "en": "Charge forward, dragging nearby enemies along your path, dealing {damage_1} physical damage and {damage_2} healing damage at the end of the channel. Targets hit by the final hit are Sundered for six seconds, losing all armor stats and becoming immobile.",
+    "ja": "前方へ突進し、近くの敵を巻き込みながら移動し、詠唱の最後に{damage_1}の物理ダメージと{damage_2}の治癒ダメージを与える。最後の一撃を受けた対象は6秒間破砕状態になり、防御ステータスを全て失い動けなくなる。"
+  },
+  "spell.spellbladenext.overpower.name": {
+    "en": "Overpower",
+    "ja": "オーバーパワー"
+  },
+  "spell.spellbladenext.phoenixdive.description": {
+    "en": "Blink towards the target direction, performing a nova for {damage} fire damage upon landing and setting hit enemies on fire.",
+    "ja": "対象方向へ瞬間移動し、着地時に爆発を起こして{damage}の炎ダメージを与え、命中した敵を炎上させる。"
+  },
+  "spell.spellbladenext.phoenixdive.name": {
+    "en": "Phoenix Dive",
+    "ja": "フェニックスダイブ"
+  },
+  "spell.spellbladenext.reckoning.description": {
+    "en": "Perform a series of whirling strikes, dealing {damage} physical damage per second. ",
+    "ja": "連続した旋回攻撃を繰り出し、1秒ごとに{damage}の物理ダメージを与える。"
+  },
+  "spell.spellbladenext.reckoning.name": {
+    "en": "Monkey King's Reckoning",
+    "ja": "猴王の裁き"
+  },
+  "spell.spellbladenext.riflebarrage.description": {
+    "en": "Shoot repeatedly while channeling, dealing up to 1x ranged damage plus an additional {damage} spell damage per shot to enemies in a cone, based on proximity.",
+    "ja": "詠唱しながら連射し、近接度に応じて最大1倍の遠隔ダメージに加え1発ごとに{damage}の呪文ダメージを、円錐状の範囲内の敵に与える。"
+  },
+  "spell.spellbladenext.riflebarrage.name": {
+    "en": "Scrap Barrage",
+    "ja": "スクラップバラージ"
+  },
+  "spell.spellbladenext.shield_shatter.description": {
+    "en": "Throw a bouncing shield, dealing {damage} armor-based damage to each enemy hit. Consumes Bolster.",
+    "ja": "跳ね返る盾を投げつけ、命中した各敵に防御力に応じた{damage}のダメージを与える。増強を消費する。"
+  },
+  "spell.spellbladenext.shield_shatter.name": {
+    "en": "Shield Shatter",
+    "ja": "シールドシャッター"
+  },
+  "spell.spellbladenext.smite.description": {
+    "en": "Passive: Your hits give you Fervor for 4 seconds, which gives you 10%% of your Attack Damage gained as Healing Power, up to 3 stacks. Active: Smite enemies in front of you in an area, dealing {damage_1} physical and {damage_2} extra healing damage to each enemy hit.",
+    "ja": "パッシブ：攻撃が命中すると4秒間熱情を得る。熱情は攻撃力の10%%を治癒力として得られるようにする（最大3スタック）。アクティブ：目の前の範囲の敵に神罰を与え、命中した各敵に{damage_1}の物理ダメージと{damage_2}の追加治癒ダメージを与える。"
+  },
+  "spell.spellbladenext.smite.name": {
+    "en": "Divine Smite",
+    "ja": "神罰"
+  },
+  "spell.spellbladenext.sniper.description": {
+    "en": "Charge and shoot your rifle, dealing 2x ranged damage and an additional {damage} ranged physical damage.",
+    "ja": "ライフルをチャージして発射し、2倍の遠隔ダメージに加え{damage}の遠隔物理ダメージを与える。"
+  },
+  "spell.spellbladenext.sniper.name": {
+    "en": "Runeblaze Round",
+    "ja": "ルーンブレイズラウンド"
+  },
+  "spell.spellbladenext.snuffout.description": {
+    "en": "The flames around you blaze into an inferno, causing burning to deal {damage} fire damage in an area around them.",
+    "ja": "周囲の炎が業火となり、燃焼が周囲に{damage}の炎ダメージを与えるようになる。"
+  },
+  "spell.spellbladenext.snuffout.name": {
+    "en": "Wildfire",
+    "ja": "ワイルドファイア"
+  },
+  "spell.spellbladenext.soul_of_vengeance.description": {
+    "en": "Refresh your Fervor, setting it to 5 for 8 seconds.",
+    "ja": "熱情をリフレッシュし、8秒間5に設定する。"
+  },
+  "spell.spellbladenext.soul_of_vengeance.name": {
+    "en": "Soul of Vengeance",
+    "ja": "復讐の魂"
+  },
+  "spell.spellbladenext.spellstrike.description": {
+    "en": "Activate to gain the Spellstrike buff for 16 seconds, granting 50%% spell haste. During this duration, you deal 80%% of your highest Spell Power as magic damage of that type, on-hit.",
+    "ja": "発動すると16秒間スペルストライクのバフを得て、呪文速度が50%%上昇する。この間、命中時に最も高い呪文力の80%%分を、その属性の魔法ダメージとして与える。"
+  },
+  "spell.spellbladenext.spellstrike.name": {
+    "en": "Spellstrike",
+    "ja": "スペルストライク"
+  },
+  "spell.spellbladenext.staffstrike.description": {
+    "en": "Hit all enemies in a 6 block, 90 degree cone in front of you, dealing {damage} physical damage and teleporting in front of the closest enemy hit.",
+    "ja": "目の前の6ブロック・90度の円錐範囲内の全ての敵を攻撃し、{damage}の物理ダメージを与え、命中した最も近い敵の前へテレポートする。"
+  },
+  "spell.spellbladenext.staffstrike.name": {
+    "en": "Cudgel Strike",
+    "ja": "カッジェルストライク"
+  },
+  "spell.spellbladenext.starfall.description": {
+    "en": "Four small amethyst meteors pelt the target area, each dealing {damage} arcane damage.",
+    "ja": "4つの小さなアメジストの隕石が対象範囲に降り注ぎ、それぞれ{damage}の秘術ダメージを与える。"
+  },
+  "spell.spellbladenext.starfall.name": {
+    "en": "Starfall",
+    "ja": "スターフォール"
+  },
+  "spell.spellbladenext.tempest.description": {
+    "en": "Spin continuously, dealing {damage_1} physical damage and {damage_2} frost damage per second. ",
+    "ja": "連続で回転し、1秒ごとに{damage_1}の物理ダメージと{damage_2}の氷ダメージを与える。"
+  },
+  "spell.spellbladenext.tempest.name": {
+    "en": "Tempest",
+    "ja": "テンペスト"
+  },
+  "spell.spellbladenext.thesis.description": {
+    "en": "You have dedicated your life to the casting of one particular spell. You have 50%% more spell power and spell haste.",
+    "ja": "あなたは特定の呪文の詠唱に人生を捧げた。呪文力と呪文速度が50%%増加する。"
+  },
+  "spell.spellbladenext.thesis.name": {
+    "en": "Awakened",
+    "ja": "覚醒"
+  },
+  "spell.spellbladenext.whirlingblades.description": {
+    "en": "Aim and launch yourself as if with a riptide-enchanted trident",
+    "ja": "リップタイドのエンチャントが付いたトライデントのように狙いを定めて自身を発射する"
+  },
+  "spell.spellbladenext.whirlingblades.name": {
+    "en": "Riptide",
+    "ja": "リップタイド"
+  },
+  "spell.spellbladenext.whirlwind.description": {
+    "en": "Spin continuously, {damage} physical damage per second. ",
+    "ja": "連続で回転し、1秒ごとに{damage}の物理ダメージを与える。"
+  },
+  "spell.spellbladenext.whirlwind.name": {
+    "en": "Cyclone",
+    "ja": "サイクロン"
+  },
+  "spellbladenext.spellbladetext": {
+    "en": "Upon casting a spell with this Spellblade, you gain Strength and Haste equal to a quarter of your power relating to the spell's school, for up to however long the cooldown of the spell is.",
+    "ja": "このスペルブレイドで呪文を詠唱すると、その呪文の系統に関連する力の4分の1に相当する筋力と加速を、その呪文のクールダウン時間だけ得る。"
+  },
+  "spellblades.avatarof": {
+    "en": "Avatar of",
+    "ja": "アバター・オブ"
+  },
+  "spellblades.unidentified": {
+    "en": "Unidentified ",
+    "ja": "未鑑定の "
+  },
+  "stat.spellbladenext.hex": {
+    "en": "Hex",
+    "ja": "呪詛"
+  },
+  "stat.spellbladenext.threat": {
+    "en": "Threat",
+    "ja": "ヘイト"
+  },
+  "travelerstitles.spellbladenext.glassocean": {
+    "en": "Glass Ocean",
+    "ja": "グラスオーシャン"
+  }
+}

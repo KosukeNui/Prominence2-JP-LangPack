@@ -1,0 +1,526 @@
+{
+  "advancements.bards_rpg.equipment.entertainer_armor_set.description": {
+    "en": "Obtain the full Entertainer's Garb!",
+    "ja": "エンターテイナーの衣装一式を入手する！"
+  },
+  "advancements.bards_rpg.equipment.entertainer_armor_set.title": {
+    "en": "Master of Entertainment.",
+    "ja": "エンターテインメントの達人。"
+  },
+  "advancements.bards_rpg.path_choose_bard.description": {
+    "en": "Bard's Stories",
+    "ja": "吟遊詩人の物語"
+  },
+  "advancements.bards_rpg.path_choose_bard.title": {
+    "en": "Path of the Bard",
+    "ja": "吟遊詩人の道"
+  },
+  "advancements.bards_rpg.spell_cast_bard_book.description": {
+    "en": "Use a Skill from the Bard's Stories Book",
+    "ja": "吟遊詩人の物語の書からスキルを使用する"
+  },
+  "advancements.bards_rpg.spell_cast_bard_book.title": {
+    "en": "Songwriter",
+    "ja": "ソングライター"
+  },
+  "advancements.bards_rpg.spell_master_bard.description": {
+    "en": "Complete the Bard's Stories Book!",
+    "ja": "吟遊詩人の物語の書を完成させる！"
+  },
+  "advancements.bards_rpg.spell_master_bard.title": {
+    "en": "The Motivator",
+    "ja": "モチベーター"
+  },
+  "advancements.bards_rpg.spell_novice_bard.description": {
+    "en": "Obtain your first Bard Skill",
+    "ja": "初めての吟遊詩人スキルを入手する"
+  },
+  "advancements.bards_rpg.spell_novice_bard.title": {
+    "en": "The Troubadour!",
+    "ja": "吟遊詩人！"
+  },
+  "block.bards_rpg.music_stand": {
+    "en": "Music Note Stand",
+    "ja": "音符スタンド"
+  },
+  "effect.bards_rpg.armys_motivation": {
+    "en": "Army's Motivation",
+    "ja": "軍隊の鼓舞"
+  },
+  "effect.bards_rpg.armys_motivation.description": {
+    "en": "With each melee, arrow or spell hit you deal magic damage according to the highest attribute, scaling with the effect amplifier.",
+    "ja": "近接・矢・呪文いずれかの攻撃が命中するたびに、最も高いステータスに応じた魔法ダメージを与える。効果増幅値に応じて強化される。"
+  },
+  "effect.bards_rpg.armys_paeon": {
+    "en": "Army's Paeon",
+    "ja": "軍隊の祝歌"
+  },
+  "effect.bards_rpg.armys_paeon.description": {
+    "en": "The player buffs nearby allies if they damage enemies with melee hits, arrows or spells.",
+    "ja": "近接攻撃・矢・呪文で敵にダメージを与えると、プレイヤーが近くの味方を強化する。"
+  },
+  "effect.bards_rpg.astral_shots": {
+    "en": "Astral Shots",
+    "ja": "星幽の一矢"
+  },
+  "effect.bards_rpg.astral_shots.description": {
+    "en": "Fast ranged shot with magical extra damage.",
+    "ja": "魔法の追加ダメージを持つ高速な遠隔攻撃。"
+  },
+  "effect.bards_rpg.ballad": {
+    "en": "Ballad",
+    "ja": "バラード"
+  },
+  "effect.bards_rpg.ballad.description": {
+    "en": "Increases Attack Damage, Ranged Damage & Spell Power.",
+    "ja": "攻撃力・遠隔攻撃力・呪文力を上昇させる。"
+  },
+  "effect.bards_rpg.canticle_of_the_tides": {
+    "en": "Canticles of the Tides",
+    "ja": "潮流の聖歌"
+  },
+  "effect.bards_rpg.canticle_of_the_tides.description": {
+    "en": "Periodically heals the caster and nearby allies every 3 seconds, scales with the effect amplifier.",
+    "ja": "3秒ごとに詠唱者と近くの味方を定期的に回復する。効果増幅値に応じて強化される。"
+  },
+  "effect.bards_rpg.crescendo": {
+    "en": "Crescendo",
+    "ja": "クレッシェンド"
+  },
+  "effect.bards_rpg.crescendo.description": {
+    "en": "Stuns the target and increases damage taken.",
+    "ja": "対象をスタンさせ、被ダメージを増加させる。"
+  },
+  "effect.bards_rpg.discordant_note": {
+    "en": "Discordant Note",
+    "ja": "不協和音"
+  },
+  "effect.bards_rpg.discordant_note.description": {
+    "en": "Reduces Attack Damage, Ranged Damage & Spell Power. There is also a chance that the entity will hurt itself.",
+    "ja": "攻撃力・遠隔攻撃力・呪文力を低下させる。対象が自らを傷つけてしまう確率もある。"
+  },
+  "effect.bards_rpg.eclipse_mantle": {
+    "en": "Eclipse Mantle",
+    "ja": "エクリプスマントル"
+  },
+  "effect.bards_rpg.eclipse_mantle.description": {
+    "en": "Increases Evasion",
+    "ja": "回避率を上昇させる"
+  },
+  "effect.bards_rpg.hymn_of_the_golden_light": {
+    "en": "Golden Hymn",
+    "ja": "黄金の讃美歌"
+  },
+  "effect.bards_rpg.hymn_of_the_golden_light.description": {
+    "en": "Refreshes the absorption hearts granted by this effect every 2 seconds.",
+    "ja": "この効果によって得られる衝撃吸収ハートを2秒ごとにリフレッシュする。"
+  },
+  "effect.bards_rpg.natures_minne": {
+    "en": "Nature's Minne",
+    "ja": "自然のミンネ"
+  },
+  "effect.bards_rpg.natures_minne.description": {
+    "en": "Increases Healing taken.",
+    "ja": "受ける回復量を上昇させる。"
+  },
+  "effect.bards_rpg.song_of_celerity": {
+    "en": "Song of Celerity",
+    "ja": "迅速の歌"
+  },
+  "effect.bards_rpg.song_of_celerity.description": {
+    "en": "Increases Movement Speed.",
+    "ja": "移動速度を上昇させる。"
+  },
+  "effect.bards_rpg.song_of_the_turning_sky": {
+    "en": "Song of the Turning Sky",
+    "ja": "巡る空の歌"
+  },
+  "effect.bards_rpg.song_of_the_turning_sky.description": {
+    "en": "Reduces damage taken.",
+    "ja": "被ダメージを軽減する。"
+  },
+  "effect.bards_rpg.tale_of_the_dragonslayer": {
+    "en": "Tale of the Dragon Slayer",
+    "ja": "竜殺しの物語"
+  },
+  "effect.bards_rpg.tale_of_the_dragonslayer.description": {
+    "en": "Increases Attack Damage, Ranged Damage & Spell Power.",
+    "ja": "攻撃力・遠隔攻撃力・呪文力を上昇させる。"
+  },
+  "effect.bards_rpg.troubadours_minuet": {
+    "en": "Troubadour's Minuet",
+    "ja": "吟遊詩人のメヌエット"
+  },
+  "effect.bards_rpg.troubadours_minuet.description": {
+    "en": "Reduces damage taken.",
+    "ja": "被ダメージを軽減する。"
+  },
+  "effect.bards_rpg.vicious_mockery": {
+    "en": "Vicious Mockery",
+    "ja": "悪意ある嘲弄"
+  },
+  "effect.bards_rpg.vicious_mockery.description": {
+    "en": "Decreases Attack Damage, Ranged Damage & Spell Power.",
+    "ja": "攻撃力・遠隔攻撃力・呪文力を低下させる。"
+  },
+  "effect.bards_rpg.wanderers_minuet": {
+    "en": "Wanderer's Minuet",
+    "ja": "旅人のメヌエット"
+  },
+  "effect.bards_rpg.wanderers_minuet.description": {
+    "en": "Increases Critical Chance.",
+    "ja": "クリティカル率を上昇させる。"
+  },
+  "effect.bards_rpg.wardens_paean_beneficial": {
+    "en": "Warden's Paean",
+    "ja": "監視者の頌歌"
+  },
+  "effect.bards_rpg.wardens_paean_beneficial.description": {
+    "en": "Removes a harmful status effect when applied, if none is present, the next harmful status effect won't get applied.",
+    "ja": "付与時に有害な状態異常を1つ解除する。存在しない場合、次に付与される有害な状態異常が無効化される。"
+  },
+  "effect.bards_rpg.wardens_paean_harmful": {
+    "en": "Warden's Paean",
+    "ja": "監視者の頌歌"
+  },
+  "effect.bards_rpg.wardens_paean_harmful.description": {
+    "en": "Removes a beneficial status effect when applied, if none is present, the next beneficial status effect won't get applied.",
+    "ja": "付与時に有益な状態効果を1つ解除する。存在しない場合、次に付与される有益な状態効果が無効化される。"
+  },
+  "entity.minecraft.villager.bards_rpg.luthier": {
+    "en": "Luthier",
+    "ja": "弦楽器職人"
+  },
+  "entity.minecraft.villager.luthier": {
+    "en": "Luthier",
+    "ja": "弦楽器職人"
+  },
+  "entity.minecraft.villager:luthier": {
+    "en": "Luthier",
+    "ja": "弦楽器職人"
+  },
+  "item.bards_rpg.aeternium_lyre": {
+    "en": "Aeternium Lyre",
+    "ja": "エターニウムライアー"
+  },
+  "item.bards_rpg.aeternium_rapier": {
+    "en": "Aeternium Rapier",
+    "ja": "エターニウムレイピア"
+  },
+  "item.bards_rpg.aether_harp_crossbow": {
+    "en": "Divine Harp Crossbow",
+    "ja": "ディヴァインハープクロスボウ"
+  },
+  "item.bards_rpg.aether_lute": {
+    "en": "Angelic Lute",
+    "ja": "エンジェリックリュート"
+  },
+  "item.bards_rpg.aether_lyre": {
+    "en": "Valkyrie Lyre",
+    "ja": "ヴァルキリーライアー"
+  },
+  "item.bards_rpg.aether_rapier": {
+    "en": "Valkyrie Rapier",
+    "ja": "ヴァルキリーレイピア"
+  },
+  "item.bards_rpg.bard2_spell_book": {
+    "en": "Songs of Valor",
+    "ja": "武勇の歌"
+  },
+  "item.bards_rpg.bard_spell_book": {
+    "en": "Songs of Harmony",
+    "ja": "調和の歌"
+  },
+  "item.bards_rpg.diamond_harp_crossbow": {
+    "en": "Diamond Harp Crossbow",
+    "ja": "ダイヤモンドハープクロスボウ"
+  },
+  "item.bards_rpg.diamond_lute": {
+    "en": "Diamond Lute",
+    "ja": "ダイヤモンドリュート"
+  },
+  "item.bards_rpg.diamond_lyre": {
+    "en": "Diamond Lyre",
+    "ja": "ダイヤモンドライアー"
+  },
+  "item.bards_rpg.diamond_rapier": {
+    "en": "Diamond Rapier",
+    "ja": "ダイヤモンドレイピア"
+  },
+  "item.bards_rpg.elder_guardian_harp_crossbow": {
+    "en": "Atlantis Harp Crossbow",
+    "ja": "アトランティスハープクロスボウ"
+  },
+  "item.bards_rpg.elder_guardian_lyre": {
+    "en": "Siren's Lyre",
+    "ja": "サイレンのライアー"
+  },
+  "item.bards_rpg.elder_guardian_rapier": {
+    "en": "Coral Rapier",
+    "ja": "コーラルレイピア"
+  },
+  "item.bards_rpg.ender_dragon_lute": {
+    "en": "Dragon Lute",
+    "ja": "ドラゴンリュート"
+  },
+  "item.bards_rpg.ender_dragon_rapier": {
+    "en": "Dragon's Rapier",
+    "ja": "ドラゴンのレイピア"
+  },
+  "item.bards_rpg.entertainer_garb_chest": {
+    "en": "Entertainer Garb",
+    "ja": "エンターテイナーの衣"
+  },
+  "item.bards_rpg.entertainer_garb_feet": {
+    "en": "Entertainer Boots",
+    "ja": "エンターテイナーのブーツ"
+  },
+  "item.bards_rpg.entertainer_garb_head": {
+    "en": "Entertainer Hat",
+    "ja": "エンターテイナーの帽子"
+  },
+  "item.bards_rpg.entertainer_garb_legs": {
+    "en": "Entertainer Trousers",
+    "ja": "エンターテイナーのズボン"
+  },
+  "item.bards_rpg.glacial_rapier": {
+    "en": "Glacial Rapier",
+    "ja": "氷河のレイピア"
+  },
+  "item.bards_rpg.golden_lyre": {
+    "en": "Golden Lyre",
+    "ja": "金のライアー"
+  },
+  "item.bards_rpg.golden_rapier": {
+    "en": "Golden Rapier",
+    "ja": "金のレイピア"
+  },
+  "item.bards_rpg.harp_crossbow": {
+    "en": "Harp Crossbow",
+    "ja": "ハープクロスボウ"
+  },
+  "item.bards_rpg.harp_crossbow.tooltip": {
+    "en": "Half musical instrument and half deadly weapon, the Harp Crossbow shoots multiple arrows.",
+    "ja": "半分は楽器、半分は死をもたらす武器。ハープクロスボウは複数の矢を発射する。"
+  },
+  "item.bards_rpg.iron_rapier": {
+    "en": "Iron Rapier",
+    "ja": "鉄のレイピア"
+  },
+  "item.bards_rpg.netherite_harp_crossbow": {
+    "en": "Netherite Harp Crossbow",
+    "ja": "ネザライトハープクロスボウ"
+  },
+  "item.bards_rpg.netherite_lute": {
+    "en": "Netherite Lute",
+    "ja": "ネザライトリュート"
+  },
+  "item.bards_rpg.netherite_lyre": {
+    "en": "Netherite Lyre",
+    "ja": "ネザライトライアー"
+  },
+  "item.bards_rpg.netherite_rapier": {
+    "en": "Netherite Rapier",
+    "ja": "ネザライトレイピア"
+  },
+  "item.bards_rpg.netherite_troubadour_garb_chest": {
+    "en": "Netherite Troubadour Garb",
+    "ja": "ネザライト吟遊詩人の衣"
+  },
+  "item.bards_rpg.netherite_troubadour_garb_feet": {
+    "en": "Netherite Troubadour Boots",
+    "ja": "ネザライト吟遊詩人のブーツ"
+  },
+  "item.bards_rpg.netherite_troubadour_garb_head": {
+    "en": "Netherite Troubadour Hat",
+    "ja": "ネザライト吟遊詩人の帽子"
+  },
+  "item.bards_rpg.netherite_troubadour_garb_legs": {
+    "en": "Netherite Troubadour Trousers",
+    "ja": "ネザライト吟遊詩人のズボン"
+  },
+  "item.bards_rpg.ruby_harp_crossbow": {
+    "en": "Heavenly Harp Crossbow",
+    "ja": "天上のハープクロスボウ"
+  },
+  "item.bards_rpg.ruby_lute": {
+    "en": "Ruby Lute",
+    "ja": "ルビーのリュート"
+  },
+  "item.bards_rpg.ruby_rapier": {
+    "en": "Ruby Rapier",
+    "ja": "ルビーのレイピア"
+  },
+  "item.bards_rpg.troubadour_garb_chest": {
+    "en": "Troubadour Garb",
+    "ja": "吟遊詩人の衣"
+  },
+  "item.bards_rpg.troubadour_garb_feet": {
+    "en": "Troubadour Boots",
+    "ja": "吟遊詩人のブーツ"
+  },
+  "item.bards_rpg.troubadour_garb_head": {
+    "en": "Troubadour Hat",
+    "ja": "吟遊詩人の帽子"
+  },
+  "item.bards_rpg.troubadour_garb_legs": {
+    "en": "Troubadour Trousers",
+    "ja": "吟遊詩人のズボン"
+  },
+  "item.bards_rpg.wither_rapier": {
+    "en": "Withered Rapier",
+    "ja": "衰弱したレイピア"
+  },
+  "item.bards_rpg.wooden_lute": {
+    "en": "Wooden Lute",
+    "ja": "木のリュート"
+  },
+  "itemGroup.bards_rpg.general": {
+    "en": "Bards",
+    "ja": "Bards"
+  },
+  "spell.bards_rpg.armys_paeon.description": {
+    "en": "Buff nearby allies for {effect_duration} sec, enhance their strength if you damage enemies. The effect can be stacked {armys_paeon_cap} times.",
+    "ja": "近くの味方を{effect_duration}秒間強化し、敵にダメージを与えると力を強める。効果は{armys_paeon_cap}回までスタック可能。"
+  },
+  "spell.bards_rpg.armys_paeon.name": {
+    "en": "Army's Paeon",
+    "ja": "軍隊の祝歌"
+  },
+  "spell.bards_rpg.canticle_of_the_tides.description": {
+    "en": "Deep sea canticle that deals {damage} damage to enemies. Adds a pulsating area heal on allies for {effect_duration} that scales with their max health.",
+    "ja": "敵に{damage}のダメージを与える深海の聖歌。味方には最大体力に応じて増減する脈打つ範囲回復を{effect_duration}秒間付与する。"
+  },
+  "spell.bards_rpg.canticle_of_the_tides.name": {
+    "en": "Canticles of the Tides",
+    "ja": "潮流の聖歌"
+  },
+  "spell.bards_rpg.crescendo.description": {
+    "en": "Strikes an irresistible chord, stunning any enemy it passes thru, dealing {damage} damage. Increases incoming damage by {bonus} per stack.",
+    "ja": "抗いがたい和音を放ち、通り抜けた敵をスタンさせつつ{damage}のダメージを与える。1スタックごとに被ダメージを{bonus}増加させる。"
+  },
+  "spell.bards_rpg.crescendo.name": {
+    "en": "Crescendo",
+    "ja": "クレッシェンド"
+  },
+  "spell.bards_rpg.discordant_note.description": {
+    "en": "A Discordant Note that deals {damage} damage to enemies and reduces their offensive stats by {bonus}. Can be stacked {effect_amplifier} times.",
+    "ja": "敵に{damage}のダメージを与え、攻撃系ステータスを{bonus}低下させる不協和音。{effect_amplifier}回までスタック可能。"
+  },
+  "spell.bards_rpg.discordant_note.name": {
+    "en": "Discordant Note",
+    "ja": "不協和音"
+  },
+  "spell.bards_rpg.encore.description": {
+    "en": "Deals {damage} damage to nearby targets and slightly motivates allies by reducing active spells' cooldowns by {encore_reduction}.",
+    "ja": "近くの対象に{damage}のダメージを与え、アクティブな呪文のクールダウンを{encore_reduction}短縮して味方を軽く鼓舞する。"
+  },
+  "spell.bards_rpg.encore.name": {
+    "en": "Encore",
+    "ja": "アンコール"
+  },
+  "spell.bards_rpg.hymn_of_the_golden_light.description": {
+    "en": "Soothing song that deals {damage} damage to enemies, heals allies by {heal}. Adds {bonus} absorption hearts, that refresh every 2 seconds. Can be stacked {effect_amplifier} times.",
+    "ja": "敵に{damage}のダメージを与え、味方を{heal}回復する心地よい歌。2秒ごとにリフレッシュされる衝撃吸収ハートを{bonus}付与する。{effect_amplifier}回までスタック可能。"
+  },
+  "spell.bards_rpg.hymn_of_the_golden_light.name": {
+    "en": "Hymn of the Golden Light",
+    "ja": "黄金の讃美歌"
+  },
+  "spell.bards_rpg.magical_ballad.description": {
+    "en": "Launch magical ballads, piercing thru {pierce} targets, dealing {damage} damage and increasing offensive stats for allies by {bonus}.",
+    "ja": "{pierce}体の対象を貫通する魔法のバラードを放ち、{damage}のダメージを与え、味方の攻撃系ステータスを{bonus}上昇させる。"
+  },
+  "spell.bards_rpg.magical_ballad.name": {
+    "en": "Magical Ballad",
+    "ja": "マジカルバラード"
+  },
+  "spell.bards_rpg.natures_minne.description": {
+    "en": "Soothing song that deals {damage} damage to enemies, heals allies by {heal} and increases healing taken by {bonus}. Can be stacked {effect_amplifier} times.",
+    "ja": "敵に{damage}のダメージを与え、味方を{heal}回復し、受ける回復量を{bonus}上昇させる心地よい歌。{effect_amplifier}回までスタック可能。"
+  },
+  "spell.bards_rpg.natures_minne.name": {
+    "en": "Nature's Minne",
+    "ja": "自然のミンネ"
+  },
+  "spell.bards_rpg.natures_minne_0.description": {
+    "en": "Soothing song that deals {damage} damage to enemies, heals allies by {heal} and increases healing taken by {bonus}. Can be stacked {effect_amplifier} times.",
+    "ja": "敵に{damage}のダメージを与え、味方を{heal}回復し、受ける回復量を{bonus}上昇させる心地よい歌。{effect_amplifier}回までスタック可能。"
+  },
+  "spell.bards_rpg.natures_minne_0.name": {
+    "en": "Lesser Nature's Minne",
+    "ja": "自然の小ミンネ"
+  },
+  "spell.bards_rpg.secret_sonata.description": {
+    "en": "A secret song that performs a random impact from all the other songs. Status effects are weaker than the original song's.",
+    "ja": "他の全ての歌からランダムに効果を発動する秘密の歌。状態効果は元の歌より弱い。"
+  },
+  "spell.bards_rpg.secret_sonata.name": {
+    "en": "Secret Sonata",
+    "ja": "シークレットソナタ"
+  },
+  "spell.bards_rpg.song_of_celerity.description": {
+    "en": "Lively song that deals {damage} damage to enemies and increases movement speed by {bonus} for allies. Can be stacked {effect_amplifier} times.",
+    "ja": "敵に{damage}のダメージを与え、味方の移動速度を{bonus}上昇させる軽快な歌。{effect_amplifier}回までスタック可能。"
+  },
+  "spell.bards_rpg.song_of_celerity.name": {
+    "en": "Song of Celerity",
+    "ja": "迅速の歌"
+  },
+  "spell.bards_rpg.song_of_the_turning_sky.description": {
+    "en": "Periodic song that deals {damage} damage to enemies. Heals allies by {heal} if they're below 50%% health. Reduces damage taken by {bonus} per stack if the ally is above 50%% health.",
+    "ja": "敵に{damage}のダメージを与える周期的な歌。体力が50%%未満の味方を{heal}回復する。体力が50%%以上の味方はスタックごとに被ダメージを{bonus}軽減する。"
+  },
+  "spell.bards_rpg.song_of_the_turning_sky.name": {
+    "en": "Song of the Turning Sky",
+    "ja": "巡る空の歌"
+  },
+  "spell.bards_rpg.tale_of_the_dragonslayer.description": {
+    "en": "Tale that deals {damage} damage to enemies. Increases offensive stats for allies by {bonus}, also allies deal additional magic damage with arrows & melee hits. Can be stacked {effect_amplifier} times.",
+    "ja": "敵に{damage}のダメージを与える物語。味方の攻撃系ステータスを{bonus}上昇させ、矢や近接攻撃に追加魔法ダメージを与えるようにする。{effect_amplifier}回までスタック可能。"
+  },
+  "spell.bards_rpg.tale_of_the_dragonslayer.name": {
+    "en": "Tale of the Dragon Slayer",
+    "ja": "竜殺しの物語"
+  },
+  "spell.bards_rpg.troubadours_minuet.description": {
+    "en": "Minuet that deals {damage} damage to enemies, heals allies by {heal} and reduces incoming damage by {bonus}. Can be stacked {effect_amplifier} times.",
+    "ja": "敵に{damage}のダメージを与え、味方を{heal}回復し、被ダメージを{bonus}軽減するメヌエット。{effect_amplifier}回までスタック可能。"
+  },
+  "spell.bards_rpg.troubadours_minuet.name": {
+    "en": "Troubadour's Minuet",
+    "ja": "吟遊詩人のメヌエット"
+  },
+  "spell.bards_rpg.troubadours_minuet_0.description": {
+    "en": "Minuet that deals {damage} damage to enemies, heals allies by {heal} and reduces incoming damage by {bonus}. Can be stacked {effect_amplifier} times.",
+    "ja": "敵に{damage}のダメージを与え、味方を{heal}回復し、被ダメージを{bonus}軽減するメヌエット。{effect_amplifier}回までスタック可能。"
+  },
+  "spell.bards_rpg.troubadours_minuet_0.name": {
+    "en": "Lesser Troubadour's Minuet",
+    "ja": "吟遊詩人の小メヌエット"
+  },
+  "spell.bards_rpg.vicious_mockery.description": {
+    "en": "Throw a string of insults at a target, taunting it, damaging it by {damage} and decreasing its offensive power and increasing incoming damage by {bonus} per stack. Stacking up to {effect_amplifier} times.",
+    "ja": "対象へ罵声を浴びせて挑発し、{damage}のダメージを与え、スタックごとに攻撃力を低下させつつ被ダメージを{bonus}増加させる。{effect_amplifier}回までスタック可能。"
+  },
+  "spell.bards_rpg.vicious_mockery.name": {
+    "en": "Vicious Mockery",
+    "ja": "悪意ある嘲弄"
+  },
+  "spell.bards_rpg.wanderers_minuet.description": {
+    "en": "Minuet that deals {damage} damage to enemies and increases critical chance by {bonus} for allies. Can be stacked {effect_amplifier} times.",
+    "ja": "敵に{damage}のダメージを与え、味方のクリティカル率を{bonus}上昇させるメヌエット。{effect_amplifier}回までスタック可能。"
+  },
+  "spell.bards_rpg.wanderers_minuet.name": {
+    "en": "Wanderer's Minuet",
+    "ja": "旅人のメヌエット"
+  },
+  "spell.bards_rpg.wardens_paean.description": {
+    "en": "The next applied status effects (up to {effect_amplifier}), for {effect_duration} seconds get removed. Beneficial Effects from enemies, Harmful Effects from allies.",
+    "ja": "次に付与される状態効果（最大{effect_amplifier}個）を{effect_duration}秒間解除する。敵からの有益な効果、味方からの有害な効果が対象。"
+  },
+  "spell.bards_rpg.wardens_paean.name": {
+    "en": "Warden's Paean",
+    "ja": "監視者の頌歌"
+  }
+}

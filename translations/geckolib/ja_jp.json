@@ -1,0 +1,126 @@
+{
+  "block.geckolib.fertilizer": {
+    "en": "Fertilizer",
+    "ja": "肥料"
+  },
+  "block.geckolib.fertilizer.tooltip": {
+    "en": "Turn on rain to see the fertilizer model!",
+    "ja": "雨を降らせて肥料のモデルを見てみよう！"
+  },
+  "block.geckolib.gecko_habitat": {
+    "en": "Gecko Habitat",
+    "ja": "ヤモリの生息地"
+  },
+  "entity.geckolib.bat": {
+    "en": "Bat",
+    "ja": "コウモリ"
+  },
+  "entity.geckolib.bike": {
+    "en": "Bike",
+    "ja": "バイク"
+  },
+  "entity.geckolib.cool_kid": {
+    "en": "Cool Kid",
+    "ja": "クールな子"
+  },
+  "entity.geckolib.fake_glass": {
+    "en": "Fake Glass",
+    "ja": "偽のガラス"
+  },
+  "entity.geckolib.gremlin": {
+    "en": "Gremlin",
+    "ja": "グレムリン"
+  },
+  "entity.geckolib.mutant_zombie": {
+    "en": "Mutant Zombie",
+    "ja": "ミュータントゾンビ"
+  },
+  "entity.geckolib.mutant_zombie.equip": {
+    "en": "Gave %1$s to the entity",
+    "ja": "%1$sをエンティティに与えました"
+  },
+  "entity.geckolib.parasite": {
+    "en": "Parasite",
+    "ja": "寄生虫"
+  },
+  "entity.geckolib.race_car": {
+    "en": "Race Car",
+    "ja": "レースカー"
+  },
+  "item.geckolib.bat_spawn_egg": {
+    "en": "Bat Spawn Egg",
+    "ja": "コウモリのスポーンエッグ"
+  },
+  "item.geckolib.bike_spawn_egg": {
+    "en": "Bike Spawn Egg",
+    "ja": "バイクのスポーンエッグ"
+  },
+  "item.geckolib.cool_kid_spawn_egg": {
+    "en": "Cool Kid Spawn Egg",
+    "ja": "クールな子のスポーンエッグ"
+  },
+  "item.geckolib.fake_glass_spawn_egg": {
+    "en": "Fake Glass Spawn Egg",
+    "ja": "偽のガラスのスポーンエッグ"
+  },
+  "item.geckolib.gecko_armor_boots": {
+    "en": "Gecko Armor Boots",
+    "ja": "ヤモリの防具ブーツ"
+  },
+  "item.geckolib.gecko_armor_chestplate": {
+    "en": "Gecko Armor Chestplate",
+    "ja": "ヤモリの防具チェストプレート"
+  },
+  "item.geckolib.gecko_armor_helmet": {
+    "en": "Gecko Armor Helmet",
+    "ja": "ヤモリの防具ヘルメット"
+  },
+  "item.geckolib.gecko_armor_leggings": {
+    "en": "Gecko Armor Leggings",
+    "ja": "ヤモリの防具レギンス"
+  },
+  "item.geckolib.gremlin_spawn_egg": {
+    "en": "Gremlin Spawn Egg",
+    "ja": "グレムリンのスポーンエッグ"
+  },
+  "item.geckolib.jack_in_the_box": {
+    "en": "Jack-in-the-Box",
+    "ja": "びっくり箱"
+  },
+  "item.geckolib.jack_in_the_box.opening": {
+    "en": "Opening the Jack-in-the-Box!",
+    "ja": "びっくり箱を開けています！"
+  },
+  "item.geckolib.mutant_zombie_spawn_egg": {
+    "en": "Mutant Zombie Spawn Egg",
+    "ja": "ミュータントゾンビのスポーンエッグ"
+  },
+  "item.geckolib.parasite_spawn_egg": {
+    "en": "Parasite Spawn Egg",
+    "ja": "寄生虫のスポーンエッグ"
+  },
+  "item.geckolib.race_car_spawn_egg": {
+    "en": "Race Car Spawn Egg",
+    "ja": "レースカーのスポーンエッグ"
+  },
+  "item.geckolib.wolf_armor_boots": {
+    "en": "Wolf Armor Boots",
+    "ja": "オオカミの防具ブーツ"
+  },
+  "item.geckolib.wolf_armor_chestplate": {
+    "en": "Wolf Armor Chestplate",
+    "ja": "オオカミの防具チェストプレート"
+  },
+  "item.geckolib.wolf_armor_helmet": {
+    "en": "Wolf Armor Helmet",
+    "ja": "オオカミの防具ヘルメット"
+  },
+  "item.geckolib.wolf_armor_leggings": {
+    "en": "Wolf Armor Leggings",
+    "ja": "オオカミの防具レギンス"
+  },
+  "itemGroup.geckolib.geckolib_examples": {
+    "en": "Geckolib Examples",
+    "ja": "Geckolib サンプル"
+  }
+}

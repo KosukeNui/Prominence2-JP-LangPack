@@ -1,0 +1,32 @@
+{
+  "entity.dummmmmmy.target_dummy": {
+    "en": "Target Dummy",
+    "en_changed": false,
+    "ja": "的人形"
+  },
+  "item.dummmmmmy.target_dummy": {
+    "en": "Target Dummy",
+    "en_changed": false,
+    "ja": "ターゲットダミー"
+  },
+  "message.dummmmmmy.crit": {
+    "en": "%d (%dx)",
+    "ja": "%d (%dx)"
+  },
+  "message.dummmmmmy.double": {
+    "en": "%1$s: %2$s, %3$s",
+    "ja": "%1$s: %2$s, %3$s"
+  },
+  "message.dummmmmmy.dps": {
+    "en": "%1$s DPS",
+    "ja": "%1$s DPS"
+  },
+  "message.dummmmmmy.hps": {
+    "en": "%1$s HPS",
+    "ja": "%1$s HPS"
+  },
+  "message.dummmmmmy.single": {
+    "en": "%1$s: %2$s",
+    "ja": "%1$s: %2$s"
+  }
+}

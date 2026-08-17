@@ -1,0 +1,14 @@
+{
+  "tag.item.cynosure.disables_cape": {
+    "en": "Disables Cape",
+    "ja": "マントを無効化"
+  },
+  "tooltip.generic.cynosure.hold_shift.off": {
+    "en": "§8Hold [§7Shift§8] for Summary",
+    "ja": "§8[§7Shift§8]を押しながらで詳細を表示"
+  },
+  "tooltip.generic.cynosure.hold_shift.on": {
+    "en": "§8Hold [§fShift§8] for Summary",
+    "ja": "§8[§fShift§8]を押しながらで詳細を表示"
+  }
+}

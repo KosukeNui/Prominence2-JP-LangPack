@@ -1,0 +1,54 @@
+{
+  "screen.daytime_switcher.algorithm": {
+    "en": "Algorithm",
+    "ja": "アルゴリズム"
+  },
+  "screen.daytime_switcher.algorithm.grayscale_and_hsl": {
+    "en": "Grayscale And HSL",
+    "ja": "グレースケール & HSL"
+  },
+  "screen.daytime_switcher.algorithm.grayscale_and_hsp": {
+    "en": "Grayscale And HSP",
+    "ja": "グレースケール & HSP"
+  },
+  "screen.daytime_switcher.algorithm.grayscale_and_hsv": {
+    "en": "Grayscale And HSV",
+    "ja": "グレースケール & HSV"
+  },
+  "screen.daytime_switcher.algorithm.grayscale_and_linear": {
+    "en": "Grayscale And Linear",
+    "ja": "グレースケール & リニア"
+  },
+  "screen.daytime_switcher.algorithm.hsl": {
+    "en": "HSL",
+    "ja": "HSL"
+  },
+  "screen.daytime_switcher.algorithm.hsp": {
+    "en": "HSP",
+    "ja": "HSP"
+  },
+  "screen.daytime_switcher.algorithm.hsv": {
+    "en": "HSV",
+    "ja": "HSV"
+  },
+  "screen.daytime_switcher.algorithm.linear": {
+    "en": "Linear",
+    "ja": "リニア"
+  },
+  "screen.daytime_switcher.front_brightness": {
+    "en": "Font Brightness",
+    "ja": "文字の明るさ"
+  },
+  "screen.daytime_switcher.interface_darkness": {
+    "en": "Interface Darkness",
+    "ja": "インターフェースの暗さ"
+  },
+  "screen.debug.identifier": {
+    "en": "Screen Identifier: %s",
+    "ja": "画面識別子: %s"
+  },
+  "screen.debug.menuType": {
+    "en": "Menu Type: %s",
+    "ja": "メニュータイプ: %s"
+  }
+}

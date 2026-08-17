@@ -1,0 +1,26 @@
+{
+  "almostunified.description": {
+    "en": "Modified by Almost Unified!",
+    "ja": "Almost Unifiedにより変更されています！"
+  },
+  "almostunified.duplicate": {
+    "en": "Had Duplicates",
+    "ja": "重複あり"
+  },
+  "almostunified.no": {
+    "en": "No",
+    "ja": "いいえ"
+  },
+  "almostunified.unified": {
+    "en": "Unified",
+    "ja": "統一済み"
+  },
+  "almostunified.warning": {
+    "en": "Don't report recipe issues to the original author.",
+    "ja": "レシピの問題を元のMOD作者に報告しないでください。"
+  },
+  "almostunified.yes": {
+    "en": "Yes",
+    "ja": "はい"
+  }
+}

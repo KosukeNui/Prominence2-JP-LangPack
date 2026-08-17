@@ -1,0 +1,30 @@
+{
+  "attribute.name.ranged_weapon.damage": {
+    "en": "Ranged Damage",
+    "ja": "遠距離ダメージ"
+  },
+  "attribute.name.ranged_weapon.haste": {
+    "en": "Draw Speed",
+    "ja": "引き絞り速度"
+  },
+  "attribute.name.ranged_weapon.pull_time": {
+    "en": "sec Pull Time",
+    "ja": "秒 引き絞り時間"
+  },
+  "effect.ranged_weapon.damage": {
+    "en": "Impact",
+    "ja": "衝撃"
+  },
+  "effect.ranged_weapon.haste": {
+    "en": "Rapid Fire",
+    "ja": "連射"
+  },
+  "item.modifiers.both_hands": {
+    "en": "When Held:",
+    "ja": "使用時:"
+  },
+  "item.ranged_weapon.pull_time": {
+    "en": "%1$s sec Pull Time",
+    "ja": "引き絞り時間 %1$s秒"
+  }
+}

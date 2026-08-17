@@ -1,0 +1,70 @@
+{
+  "allthetrims.website": {
+    "en": "My Website",
+    "ja": "作者のウェブサイト"
+  },
+  "emi.category.allthetrims.smithing": {
+    "en": "Armour Trimming",
+    "ja": "防具のトリム"
+  },
+  "item.allthetrims.dummy_armour": {
+    "en": "Any Armour",
+    "ja": "任意の防具"
+  },
+  "item.allthetrims.dummy_material": {
+    "en": "Any Material",
+    "ja": "任意の素材"
+  },
+  "item.allthetrims.dummy_trim_template": {
+    "en": "Any Trim Template",
+    "ja": "任意のトリム鋳型"
+  },
+  "item.allthetrims.dummy_trimmed_armour": {
+    "en": "Any Trimmed Armour",
+    "ja": "任意のトリム済み防具"
+  },
+  "text.allthetrims.material": {
+    "en": "%s Material",
+    "ja": "%s素材"
+  },
+  "tooltip.elytratrims.missing": {
+    "en": "§cRequires Elytra Trims to render trim",
+    "ja": "§cトリムを描画するにはElytra Trimsが必要です"
+  },
+  "yacl.allthetrims.category.general": {
+    "en": "General",
+    "ja": "一般"
+  },
+  "yacl.allthetrims.description.debug1": {
+    "en": "Toggle Debug mode",
+    "ja": "デバッグモードを切り替え"
+  },
+  "yacl.allthetrims.description.debug2": {
+    "en": "When enabled, debug files will be generated in the game folder",
+    "ja": "有効にすると、ゲームフォルダにデバッグファイルが生成されます"
+  },
+  "yacl.allthetrims.description.debug3": {
+    "en": "§cRequires a restart and to join a world to generate the debug files",
+    "ja": "§c再起動してワールドに参加するとデバッグファイルが生成されます"
+  },
+  "yacl.allthetrims.description.main": {
+    "en": "Main Settings",
+    "ja": "メイン設定"
+  },
+  "yacl.allthetrims.group.main": {
+    "en": "Main",
+    "ja": "メイン"
+  },
+  "yacl.allthetrims.name.debug": {
+    "en": "Debug",
+    "ja": "デバッグ"
+  },
+  "yacl.allthetrims.title": {
+    "en": "All The Trims Config",
+    "ja": "All The Trims 設定"
+  },
+  "yacl.allthetrims.tooltip.general": {
+    "en": "General Settings",
+    "ja": "一般設定"
+  }
+}

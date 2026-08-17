@@ -1,0 +1,340 @@
+{
+  "block.decorative_blocks.acacia_beam": {
+    "en": "Acacia Beam",
+    "en_changed": false,
+    "ja": "アカシアの梁"
+  },
+  "block.decorative_blocks.acacia_palisade": {
+    "en": "Acacia Palisade",
+    "en_changed": false,
+    "ja": "アカシアの囲い"
+  },
+  "block.decorative_blocks.acacia_seat": {
+    "en": "Acacia Seat",
+    "en_changed": false,
+    "ja": "アカシアの座席"
+  },
+  "block.decorative_blocks.acacia_support": {
+    "en": "Acacia Support",
+    "en_changed": false,
+    "ja": "アカシアの支え"
+  },
+  "block.decorative_blocks.bamboo_beam": {
+    "en": "Bamboo Beam",
+    "ja": "竹の梁"
+  },
+  "block.decorative_blocks.bamboo_palisade": {
+    "en": "Bamboo Palisade",
+    "ja": "竹の柵垣"
+  },
+  "block.decorative_blocks.bamboo_seat": {
+    "en": "Bamboo Seat",
+    "ja": "竹の腰掛け"
+  },
+  "block.decorative_blocks.bamboo_support": {
+    "en": "Bamboo Support",
+    "ja": "竹の支柱"
+  },
+  "block.decorative_blocks.bar_panel": {
+    "en": "Bar Panel",
+    "en_changed": false,
+    "ja": "鉄格子の板"
+  },
+  "block.decorative_blocks.birch_beam": {
+    "en": "Birch Beam",
+    "en_changed": false,
+    "ja": "シラカバの梁"
+  },
+  "block.decorative_blocks.birch_palisade": {
+    "en": "Birch Palisade",
+    "en_changed": false,
+    "ja": "シラカバの囲い"
+  },
+  "block.decorative_blocks.birch_seat": {
+    "en": "Birch Seat",
+    "en_changed": false,
+    "ja": "シラカバの座席"
+  },
+  "block.decorative_blocks.birch_support": {
+    "en": "Birch Support",
+    "en_changed": false,
+    "ja": "シラカバの支え"
+  },
+  "block.decorative_blocks.bonfire": {
+    "en": "Bonfire",
+    "en_changed": false,
+    "ja": "篝火"
+  },
+  "block.decorative_blocks.brazier": {
+    "en": "Brazier",
+    "en_changed": false,
+    "ja": "火鉢"
+  },
+  "block.decorative_blocks.chain": {
+    "en": "Big Chain",
+    "en_changed": false,
+    "ja": "大きい鎖"
+  },
+  "block.decorative_blocks.chandelier": {
+    "en": "Chandelier",
+    "en_changed": false,
+    "ja": "シャンデリア"
+  },
+  "block.decorative_blocks.cherry_beam": {
+    "en": "Cherry Beam",
+    "ja": "桜の梁"
+  },
+  "block.decorative_blocks.cherry_palisade": {
+    "en": "Cherry Palisade",
+    "ja": "桜の柵垣"
+  },
+  "block.decorative_blocks.cherry_seat": {
+    "en": "Cherry Seat",
+    "ja": "桜の腰掛け"
+  },
+  "block.decorative_blocks.cherry_support": {
+    "en": "Cherry Support",
+    "ja": "桜の支柱"
+  },
+  "block.decorative_blocks.crimson_beam": {
+    "en": "Crimson Beam",
+    "en_changed": false,
+    "ja": "真紅の梁"
+  },
+  "block.decorative_blocks.crimson_palisade": {
+    "en": "Crimson Palisade",
+    "en_changed": false,
+    "ja": "真紅の囲い"
+  },
+  "block.decorative_blocks.crimson_seat": {
+    "en": "Crimson Seat",
+    "en_changed": false,
+    "ja": "真紅の座席"
+  },
+  "block.decorative_blocks.crimson_support": {
+    "en": "Crimson Support",
+    "en_changed": false,
+    "ja": "真紅の支え"
+  },
+  "block.decorative_blocks.dark_oak_beam": {
+    "en": "Dark Oak Beam",
+    "en_changed": false,
+    "ja": "ダークオークの梁"
+  },
+  "block.decorative_blocks.dark_oak_palisade": {
+    "en": "Dark Oak Palisade",
+    "en_changed": false,
+    "ja": "ダークオークの囲い"
+  },
+  "block.decorative_blocks.dark_oak_seat": {
+    "en": "Dark Oak Seat",
+    "en_changed": false,
+    "ja": "ダークオークの座席"
+  },
+  "block.decorative_blocks.dark_oak_support": {
+    "en": "Dark Oak Support",
+    "en_changed": false,
+    "ja": "ダークオークの支え"
+  },
+  "block.decorative_blocks.jungle_beam": {
+    "en": "Jungle Beam",
+    "en_changed": false,
+    "ja": "ジャングルの梁"
+  },
+  "block.decorative_blocks.jungle_palisade": {
+    "en": "Jungle Palisade",
+    "en_changed": false,
+    "ja": "ジャングルの囲い"
+  },
+  "block.decorative_blocks.jungle_seat": {
+    "en": "Jungle Seat",
+    "en_changed": false,
+    "ja": "ジャングルの座席"
+  },
+  "block.decorative_blocks.jungle_support": {
+    "en": "Jungle Support",
+    "en_changed": false,
+    "ja": "ジャングルの支え"
+  },
+  "block.decorative_blocks.lattice": {
+    "en": "Lattice",
+    "en_changed": false,
+    "ja": "格子の板"
+  },
+  "block.decorative_blocks.mangrove_beam": {
+    "en": "Mangrove Beam",
+    "ja": "マングローブの梁"
+  },
+  "block.decorative_blocks.mangrove_palisade": {
+    "en": "Mangrove Palisade",
+    "ja": "マングローブの柵垣"
+  },
+  "block.decorative_blocks.mangrove_seat": {
+    "en": "Mangrove Seat",
+    "ja": "マングローブの腰掛け"
+  },
+  "block.decorative_blocks.mangrove_support": {
+    "en": "Mangrove Support",
+    "ja": "マングローブの支柱"
+  },
+  "block.decorative_blocks.oak_beam": {
+    "en": "Oak Beam",
+    "en_changed": false,
+    "ja": "オークの梁"
+  },
+  "block.decorative_blocks.oak_palisade": {
+    "en": "Oak Palisade",
+    "en_changed": false,
+    "ja": "オークの囲い"
+  },
+  "block.decorative_blocks.oak_seat": {
+    "en": "Oak Seat",
+    "en_changed": false,
+    "ja": "オークの座席"
+  },
+  "block.decorative_blocks.oak_support": {
+    "en": "Oak Support",
+    "en_changed": false,
+    "ja": "オークの支え"
+  },
+  "block.decorative_blocks.rocky_dirt": {
+    "en": "Rocky Dirt",
+    "en_changed": false,
+    "ja": "岩入り土"
+  },
+  "block.decorative_blocks.soul_bonfire": {
+    "en": "Soul Bonfire",
+    "en_changed": false,
+    "ja": "魂の篝火"
+  },
+  "block.decorative_blocks.soul_brazier": {
+    "en": "Soul Brazier",
+    "en_changed": false,
+    "ja": "魂の火鉢"
+  },
+  "block.decorative_blocks.soul_chandelier": {
+    "en": "Soul Chandelier",
+    "en_changed": false,
+    "ja": "魂のシャンデリア"
+  },
+  "block.decorative_blocks.spruce_beam": {
+    "en": "Spruce Beam",
+    "en_changed": false,
+    "ja": "トウヒの梁"
+  },
+  "block.decorative_blocks.spruce_palisade": {
+    "en": "Spruce Palisade",
+    "en_changed": false,
+    "ja": "トウヒの囲い"
+  },
+  "block.decorative_blocks.spruce_seat": {
+    "en": "Spruce Seat",
+    "en_changed": false,
+    "ja": "トウヒの座席"
+  },
+  "block.decorative_blocks.spruce_support": {
+    "en": "Spruce Support",
+    "en_changed": false,
+    "ja": "トウヒの支え"
+  },
+  "block.decorative_blocks.stone_pillar": {
+    "en": "Stone Pillar",
+    "en_changed": false,
+    "ja": "石の柱"
+  },
+  "block.decorative_blocks.thatch": {
+    "en": "Thatch",
+    "en_changed": false,
+    "ja": "茅葺"
+  },
+  "block.decorative_blocks.warped_beam": {
+    "en": "Warped Beam",
+    "en_changed": false,
+    "ja": "歪んだ梁"
+  },
+  "block.decorative_blocks.warped_palisade": {
+    "en": "Warped Palisade",
+    "en_changed": false,
+    "ja": "歪んだ囲い"
+  },
+  "block.decorative_blocks.warped_seat": {
+    "en": "Warped Seat",
+    "en_changed": false,
+    "ja": "歪んだ座席"
+  },
+  "block.decorative_blocks.warped_support": {
+    "en": "Warped Support",
+    "en_changed": false,
+    "ja": "歪んだ支え"
+  },
+  "fluid.decorative_blocks.thatch": {
+    "en": "Thatch",
+    "en_changed": false,
+    "ja": "茅葺"
+  },
+  "key.decorative_blocks.switch_item_state": {
+    "en": "Switch item state",
+    "ja": "アイテムの状態を切り替え"
+  },
+  "message.decorative_blocks.invalid_bonfire_activator_config": {
+    "en": "Bonfire activator config wrong!",
+    "en_changed": false,
+    "ja": "篝火の活性剤のconfig設定が間違っています！"
+  },
+  "tab.decorative_blocks": {
+    "en": "Decorative Blocks",
+    "ja": "Decorative Blocks"
+  },
+  "wiki.decorative_blocks.copy1": {
+    "en": "§3Default usage pastes, sneak use to copy.",
+    "ja": "§3デフォルトの使用で貼り付け、しゃがみながら使用でコピー。"
+  },
+  "wiki.decorative_blocks.copy2": {
+    "en": "§3Copied: %s",
+    "ja": "§3コピーしました: %s"
+  },
+  "wiki.decorative_blocks.seat": {
+    "en": "§3Sneak use on air to switch between states.",
+    "en_changed": false,
+    "ja": "§3スニークしながら右クリックすると状態を変えることができます"
+  },
+  "wiki.decorative_blocks.shift": {
+    "en": "Press §lSHIFT§r for more info",
+    "ja": "§lSHIFT§rを押すと詳細情報を表示"
+  },
+  "wiki.decorative_blocks.support.behavior1": {
+    "en": "§3Flip block item upside down",
+    "en_changed": false,
+    "ja": "§3手持ちの支えを逆さまにできます"
+  },
+  "wiki.decorative_blocks.support.behavior2": {
+    "en": "§3Toggle a side between big and small",
+    "en_changed": false,
+    "ja": "§3支えの板の大小を切り替えられます"
+  },
+  "wiki.decorative_blocks.support.behavior3": {
+    "en": "§3Hide/unhide a side",
+    "en_changed": false,
+    "ja": "§3板の表示/非表示を切り替えられます"
+  },
+  "wiki.decorative_blocks.support.condition1": {
+    "en": "§7Sneak right-click in air:",
+    "en_changed": false,
+    "ja": "§7空中に向かってスニークしながら右クリックすると:"
+  },
+  "wiki.decorative_blocks.support.condition2": {
+    "en": "§7Right-click with an axe:",
+    "en_changed": false,
+    "ja": "§7設置したものを斧で右クリックすると:"
+  },
+  "wiki.decorative_blocks.support.condition3": {
+    "en": "§7Sneak right-click with an axe:",
+    "en_changed": false,
+    "ja": "§7設置したものをスニークしながら斧で右クリックすると:"
+  },
+  "wiki.decorative_blocks.thatch": {
+    "en": "Cut open a hay bale with shears.",
+    "en_changed": false,
+    "ja": "干草の俵をハサミで切ることで作成できます。"
+  }
+}

@@ -1,0 +1,30 @@
+# Simply Swords 専用語彙集 — レビュー待ち
+#
+# MOD内蔵ja_jp.json（766/1531キー、既存の高品質なコミュニティ翻訳、詩的な漢字表現
+# 多用: 獰猛/狂飆/冰瀑/融解する咆哮 等）をそのまま流用し、その訳語スタイルに
+# 合わせて残り765キーを追加翻訳する。
+#
+# 残り765キーの大半は各剣固有のUnique Effect（能力）の説明文（散文、tooltip1-N形式）。
+# その中核となるエフェクト（状態異常/バフ効果）名19個を先にレビューいただきたい。
+# 既存訳の例: Echo→反響, Freeze→凍結, Immolation→心中, Omen→予兆, Onslaught→獰猛,
+# Storm→狂飆, Ward→自傷, Watcher→ウォッチャー, Wildfire→大火
+
+- {en: "Astral Shift", ja: アストラルシフト, status: approved, context: "Caelestisの剣の能力。星幽界へ一時的に踏み込み無敵になる効果。"}
+- {en: "Battle Fatigue", ja: 戦闘疲労, status: approved}
+- {en: "Elemental Vortex", ja: 元素の渦, status: approved}
+- {en: "Fatal Flicker", ja: フェイタルフリッカー, status: approved}
+- {en: "Fire Vortex", ja: 炎の渦, status: approved}
+- {en: Flameseed, ja: 火種, status: approved}
+- {en: Frenzy, ja: 狂乱, status: approved}
+- {en: "Frost Vortex", ja: 氷の渦, status: approved}
+- {en: Magislam, ja: マギスラム, status: approved, context: "Magic+Slamの造語と思われる。音訳。"}
+- {en: Magistorm, ja: マギストーム, status: approved, context: "Magic+Stormの造語と思われる。音訳（Stormは別エフェクトで「狂飆」を使用済みのため訳し分け）。"}
+- {en: Pain, ja: 苦痛, status: approved}
+- {en: Resilience, ja: 強靭, status: approved}
+- {en: Ribboncleave, ja: リボンクリーヴ, status: approved, context: "造語、視覚エフェクト名と思われる。音訳。"}
+- {en: Ribbonwrath, ja: リボンラース, status: approved, context: "造語。音訳。"}
+- {en: Smouldering, ja: 燻り, status: approved, context: "既存訳のsmoulderedgesworditem(燻りし剣)と関連する効果。"}
+- {en: "Spore Swarm", ja: スポアスウォーム, status: approved}
+- {en: "Void Assault", ja: ボイドアサルト, status: approved}
+- {en: Voidcloak, ja: ボイドクローク, status: approved}
+- {en: Voidhunger, ja: ボイドハンガー, status: approved}

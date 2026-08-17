@@ -1,0 +1,294 @@
+{
+  "accessories.back.screen": {
+    "en": "To Previous Screen",
+    "ja": "前の画面へ戻る"
+  },
+  "accessories.cosmetic_slot.tooltip.plural": {
+    "en": "Cosmetic Slots: ",
+    "ja": "コスメティックスロット: "
+  },
+  "accessories.cosmetic_slot.tooltip.singular": {
+    "en": "Cosmetic Slot: ",
+    "ja": "コスメティックスロット: "
+  },
+  "accessories.display.toggle.hide": {
+    "en": "Hide Accessory",
+    "ja": "アクセサリーを隠す"
+  },
+  "accessories.display.toggle.show": {
+    "en": "Show Accessory",
+    "ja": "アクセサリーを表示"
+  },
+  "accessories.key.category.accessories": {
+    "en": "Accessories",
+    "ja": "Accessories"
+  },
+  "accessories.key.open_accessories_screen": {
+    "en": "Open Accessories Screen",
+    "ja": "アクセサリー画面を開く"
+  },
+  "accessories.lines.toggle.hide": {
+    "en": "Hide All Lines",
+    "ja": "全ての線を隠す"
+  },
+  "accessories.lines.toggle.show": {
+    "en": "Show All Lines",
+    "ja": "全ての線を表示"
+  },
+  "accessories.open.screen": {
+    "en": "Open Accessories",
+    "ja": "アクセサリーを開く"
+  },
+  "accessories.slot.anklet": {
+    "en": "Anklet",
+    "ja": "アンクレット"
+  },
+  "accessories.slot.any": {
+    "en": "Any",
+    "ja": "任意"
+  },
+  "accessories.slot.back": {
+    "en": "Back",
+    "ja": "背中"
+  },
+  "accessories.slot.belt": {
+    "en": "Belt",
+    "ja": "ベルト"
+  },
+  "accessories.slot.cape": {
+    "en": "Cape",
+    "ja": "マント"
+  },
+  "accessories.slot.charm": {
+    "en": "Charm",
+    "ja": "お守り"
+  },
+  "accessories.slot.cosmetics.toggle.hide": {
+    "en": "Hide Cosmetic Slots",
+    "ja": "コスメティックスロットを隠す"
+  },
+  "accessories.slot.cosmetics.toggle.show": {
+    "en": "Show Cosmetic Slots",
+    "ja": "コスメティックスロットを表示"
+  },
+  "accessories.slot.face": {
+    "en": "Face",
+    "ja": "顔"
+  },
+  "accessories.slot.hand": {
+    "en": "Hand",
+    "ja": "手"
+  },
+  "accessories.slot.hat": {
+    "en": "Hat",
+    "ja": "帽子"
+  },
+  "accessories.slot.necklace": {
+    "en": "Necklace",
+    "ja": "ネックレス"
+  },
+  "accessories.slot.ring": {
+    "en": "Ring",
+    "ja": "指輪"
+  },
+  "accessories.slot.shoes": {
+    "en": "Shoes",
+    "ja": "靴"
+  },
+  "accessories.slot.tooltip.plural": {
+    "en": "Slots: ",
+    "ja": "スロット: "
+  },
+  "accessories.slot.tooltip.singular": {
+    "en": "Slot: ",
+    "ja": "スロット: "
+  },
+  "accessories.slot.wrist": {
+    "en": "Wrist",
+    "ja": "手首"
+  },
+  "accessories.slot_group.arm": {
+    "en": "Arms",
+    "ja": "腕"
+  },
+  "accessories.slot_group.chest": {
+    "en": "Chest",
+    "ja": "胸"
+  },
+  "accessories.slot_group.feet": {
+    "en": "Feet",
+    "ja": "足"
+  },
+  "accessories.slot_group.head": {
+    "en": "Head",
+    "ja": "頭"
+  },
+  "accessories.slot_group.leg": {
+    "en": "Legs",
+    "ja": "脚"
+  },
+  "accessories.slot_group.misc": {
+    "en": "Misc",
+    "ja": "その他"
+  },
+  "accessories.slot_group.unsorted": {
+    "en": "Unsorted",
+    "ja": "未分類"
+  },
+  "accessories.tooltip.attributes.any": {
+    "en": "When Equipped:",
+    "ja": "装備時:"
+  },
+  "accessories.tooltip.attributes.slot": {
+    "en": "When Equipped in %s:",
+    "ja": "%sに装備時:"
+  },
+  "accessories.unique_slots.toggle.hide": {
+    "en": "Hide Unique Slots",
+    "ja": "固有スロットを隠す"
+  },
+  "accessories.unique_slots.toggle.show": {
+    "en": "Show Unique Slots",
+    "ja": "固有スロットを表示"
+  },
+  "accessories.unused_slots.toggle.hide": {
+    "en": "Hide Unused Slots",
+    "ja": "未使用スロットを隠す"
+  },
+  "accessories.unused_slots.toggle.show": {
+    "en": "Show Unused Slots",
+    "ja": "未使用スロットを表示"
+  },
+  "argument.livingEntities.nonLiving": {
+    "en": "Only living entities may be affected by this command, but the provided selector includes non living entities",
+    "ja": "このコマンドの影響を受けられるのは生物のみですが、指定されたセレクターには非生物のエンティティが含まれています"
+  },
+  "text.autoconfig.accessories.option.RenderSlotTarget": {
+    "en": "Modifier Entry",
+    "ja": "モディファイアエントリ"
+  },
+  "text.autoconfig.accessories.option.RenderSlotTarget.slotType": {
+    "en": "Slot Name",
+    "ja": "スロット名"
+  },
+  "text.autoconfig.accessories.option.RenderSlotTarget.targetType": {
+    "en": "Render Type",
+    "ja": "描画タイプ"
+  },
+  "text.autoconfig.accessories.option.SlotAmountModifier": {
+    "en": "Modifier Entry",
+    "ja": "モディファイアエントリ"
+  },
+  "text.autoconfig.accessories.option.SlotAmountModifier.amount": {
+    "en": "Offset Amount",
+    "ja": "オフセット量"
+  },
+  "text.autoconfig.accessories.option.SlotAmountModifier.slotType": {
+    "en": "Slot Name",
+    "ja": "スロット名"
+  },
+  "text.autoconfig.accessories.option.clientData": {
+    "en": "Client Options",
+    "ja": "クライアントオプション"
+  },
+  "text.autoconfig.accessories.option.clientData.allowSlotScrolling": {
+    "en": "Allow Screen Slot Scrolling",
+    "ja": "画面スロットのスクロールを許可"
+  },
+  "text.autoconfig.accessories.option.clientData.creativeInventoryButtonXOffset": {
+    "en": "Creative Inventory Button X Offset",
+    "ja": "クリエイティブインベントリボタンのXオフセット"
+  },
+  "text.autoconfig.accessories.option.clientData.creativeInventoryButtonYOffset": {
+    "en": "Creative Inventory Button Y Offset",
+    "ja": "クリエイティブインベントリボタンのYオフセット"
+  },
+  "text.autoconfig.accessories.option.clientData.disableEmptySlotScreenError": {
+    "en": "Disable Empty Accessory Screen Error",
+    "ja": "空アクセサリー画面エラーを無効化"
+  },
+  "text.autoconfig.accessories.option.clientData.disabledDefaultRenders": {
+    "en": "Disabled Default Rendering",
+    "ja": "デフォルト描画を無効化"
+  },
+  "text.autoconfig.accessories.option.clientData.equipControl": {
+    "en": "Accessory from Hand Equip Mode",
+    "ja": "手からのアクセサリー装備モード"
+  },
+  "text.autoconfig.accessories.option.clientData.forceNullRenderReplacement": {
+    "en": "Force Empty Render Replacement",
+    "ja": "空の描画置換を強制"
+  },
+  "text.autoconfig.accessories.option.clientData.hoverOptions": {
+    "en": "Hover Options",
+    "ja": "ホバーオプション"
+  },
+  "text.autoconfig.accessories.option.clientData.hoverOptions.hoveredOptions": {
+    "en": "Hovered Options",
+    "ja": "ホバー時のオプション"
+  },
+  "text.autoconfig.accessories.option.clientData.hoverOptions.hoveredOptions.brightenHovered": {
+    "en": "Brighten Hovered",
+    "ja": "ホバー時に明るくする"
+  },
+  "text.autoconfig.accessories.option.clientData.hoverOptions.hoveredOptions.clickbait": {
+    "en": "Clickbait",
+    "ja": "クリックベイト"
+  },
+  "text.autoconfig.accessories.option.clientData.hoverOptions.hoveredOptions.cycleBrightness": {
+    "en": "Cycle Brightness",
+    "ja": "明るさを循環"
+  },
+  "text.autoconfig.accessories.option.clientData.hoverOptions.hoveredOptions.line": {
+    "en": "Draw Line",
+    "ja": "線を描画"
+  },
+  "text.autoconfig.accessories.option.clientData.hoverOptions.unHoveredOptions": {
+    "en": "UnHovered Options",
+    "ja": "非ホバー時のオプション"
+  },
+  "text.autoconfig.accessories.option.clientData.hoverOptions.unHoveredOptions.darkenUnHovered": {
+    "en": "Darken UnHovered",
+    "ja": "非ホバー時に暗くする"
+  },
+  "text.autoconfig.accessories.option.clientData.hoverOptions.unHoveredOptions.darkenedBrightness": {
+    "en": "Darkened Brightness",
+    "ja": "暗くした時の明るさ"
+  },
+  "text.autoconfig.accessories.option.clientData.hoverOptions.unHoveredOptions.darkenedOpacity": {
+    "en": "Darkened Opacity",
+    "ja": "暗くした時の不透明度"
+  },
+  "text.autoconfig.accessories.option.clientData.hoverOptions.unHoveredOptions.renderUnHovered": {
+    "en": "Render UnHovered",
+    "ja": "非ホバー時に描画"
+  },
+  "text.autoconfig.accessories.option.clientData.inventoryButtonXOffset": {
+    "en": "Inventory Button X Offset",
+    "ja": "インベントリボタンのXオフセット"
+  },
+  "text.autoconfig.accessories.option.clientData.inventoryButtonYOffset": {
+    "en": "Inventory Button Y Offset",
+    "ja": "インベントリボタンのYオフセット"
+  },
+  "text.autoconfig.accessories.option.clientData.showGroupTabs": {
+    "en": "Show Group Tabs",
+    "ja": "グループタブを表示"
+  },
+  "text.autoconfig.accessories.option.clientData.showLineRendering": {
+    "en": "Show Line Rendering",
+    "ja": "線の描画を表示"
+  },
+  "text.autoconfig.accessories.option.clientData.showUniqueRendering": {
+    "en": "Show Unique Rendering",
+    "ja": "固有描画を表示"
+  },
+  "text.autoconfig.accessories.option.modifiers": {
+    "en": "Slot Amount Modifiers",
+    "ja": "スロット数モディファイア"
+  },
+  "text.autoconfig.accessories.title": {
+    "en": "Accessories Config",
+    "ja": "Accessories設定"
+  }
+}

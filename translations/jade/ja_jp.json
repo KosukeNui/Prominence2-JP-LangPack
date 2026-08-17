@@ -1,0 +1,1402 @@
+{
+  "__comment": {
+    "en": "Only for testing:",
+    "en_changed": false,
+    "ja": "テストのみ:"
+  },
+  "command.jade.dump.success": {
+    "en": "Dumped successfully",
+    "en_changed": false,
+    "ja": "保存に成功しました"
+  },
+  "config.jade.accessibility": {
+    "en": "Accessibility",
+    "en_changed": false,
+    "ja": "アクセシビリティ"
+  },
+  "config.jade.animation": {
+    "en": "Overlay Animation",
+    "en_changed": false,
+    "ja": "オーバーレイのアニメーション"
+  },
+  "config.jade.animation_desc": {
+    "en": "Animate the overlay when it appears and disappears. Morph the box when size changes.",
+    "en_changed": false,
+    "ja": "オーバーレイの表示・非表示時にアニメーションを付ける。サイズ変更時にボックスを変形させる。"
+  },
+  "config.jade.animation_extra_msg": {
+    "en": "fade",
+    "en_changed": false,
+    "ja": "フェード"
+  },
+  "config.jade.boss_bar_overlap": {
+    "en": "Boss Bar Overlap",
+    "en_changed": false,
+    "ja": "ボスバーのオーバーラップ"
+  },
+  "config.jade.boss_bar_overlap_extra_msg": {
+    "en": "bossbars,hide,push,down",
+    "en_changed": false,
+    "ja": "ボスバー,非表示,押し下げ"
+  },
+  "config.jade.boss_bar_overlap_hide_boss_bar": {
+    "en": "Hide Boss Bar",
+    "en_changed": false,
+    "ja": "ボスバーを非表示"
+  },
+  "config.jade.boss_bar_overlap_hide_tooltip": {
+    "en": "Hide Tooltip",
+    "en_changed": false,
+    "ja": "ツールチップを非表示"
+  },
+  "config.jade.boss_bar_overlap_no_operation": {
+    "en": "No Operation",
+    "en_changed": false,
+    "ja": "操作なし"
+  },
+  "config.jade.boss_bar_overlap_push_down": {
+    "en": "Push Down Tooltip",
+    "en_changed": false,
+    "ja": "情報を押し下げる"
+  },
+  "config.jade.danger_zone": {
+    "en": "Danger Zone",
+    "en_changed": false,
+    "ja": "危険地帯"
+  },
+  "config.jade.debug_mode": {
+    "en": "Debug Mode",
+    "en_changed": false,
+    "ja": "デバッグモード"
+  },
+  "config.jade.display_blocks": {
+    "en": "Display Blocks",
+    "en_changed": false,
+    "ja": "ブロックを表示"
+  },
+  "config.jade.display_bosses": {
+    "en": "Display Bosses",
+    "en_changed": false,
+    "ja": "ボスを表示"
+  },
+  "config.jade.display_entities": {
+    "en": "Display Entities",
+    "en_changed": false,
+    "ja": "エンティティを表示"
+  },
+  "config.jade.display_entities_extra_msg": {
+    "en": "entity",
+    "en_changed": false,
+    "ja": "エンティティ"
+  },
+  "config.jade.display_fluids": {
+    "en": "Display Fluids",
+    "en_changed": false,
+    "ja": "流体を表示"
+  },
+  "config.jade.display_fluids_any": {
+    "en": "Any",
+    "en_changed": false,
+    "ja": "いずれか"
+  },
+  "config.jade.display_fluids_extra_msg": {
+    "en": "liquid,source,only",
+    "en_changed": false,
+    "ja": "液体,ソース,のみ"
+  },
+  "config.jade.display_fluids_none": {
+    "en": "None",
+    "en_changed": false,
+    "ja": "なし"
+  },
+  "config.jade.display_fluids_source_only": {
+    "en": "Source Only",
+    "en_changed": false,
+    "ja": "水源のみ"
+  },
+  "config.jade.display_item": {
+    "en": "Icon Position",
+    "en_changed": false,
+    "ja": "アイコンを表示"
+  },
+  "config.jade.display_item_centered": {
+    "en": "Centered",
+    "en_changed": false,
+    "ja": "中央"
+  },
+  "config.jade.display_item_extra_msg": {
+    "en": "hide,top,centered",
+    "en_changed": false,
+    "ja": "非表示,上部,中央"
+  },
+  "config.jade.display_item_hide": {
+    "en": "Hide",
+    "en_changed": false,
+    "ja": "非表示"
+  },
+  "config.jade.display_item_top": {
+    "en": "Top",
+    "en_changed": false,
+    "ja": "上部"
+  },
+  "config.jade.display_mode": {
+    "en": "Display Mode",
+    "en_changed": false,
+    "ja": "表示モード"
+  },
+  "config.jade.display_mode_desc": {
+    "en": "The behavior of the tooltip in the usual situation and how the [Show Details] key works.",
+    "en_changed": false,
+    "ja": "通常時のツールチップの動作と、[詳細表示]キーの挙動を設定する。"
+  },
+  "config.jade.display_mode_extra_msg": {
+    "en": "toggle,hold,lite",
+    "en_changed": false,
+    "ja": "切替,長押し,簡易"
+  },
+  "config.jade.display_mode_hold_key": {
+    "en": "Hold",
+    "en_changed": false,
+    "ja": "長押し"
+  },
+  "config.jade.display_mode_hold_key_desc": {
+    "en": "Display keybind must be held.",
+    "en_changed": false,
+    "ja": "表示用キーバインドを押し続ける必要がある"
+  },
+  "config.jade.display_mode_lite": {
+    "en": "Lite",
+    "en_changed": false,
+    "ja": "ライト"
+  },
+  "config.jade.display_mode_lite_desc": {
+    "en": "Hold [Show Details] key to show further information.",
+    "en_changed": false,
+    "ja": "[詳細表示]キーを押し続けるとさらに詳しい情報が表示される"
+  },
+  "config.jade.display_mode_lite_desc.fabric": {
+    "en": "Hold Shift to show further information.",
+    "en_changed": false,
+    "ja": "Shiftキーを押し続けるとさらに詳しい情報が表示される"
+  },
+  "config.jade.display_mode_toggle": {
+    "en": "Toggle",
+    "en_changed": false,
+    "ja": "切り替え"
+  },
+  "config.jade.display_mode_toggle_desc": {
+    "en": "Display keybind will toggle it on and off.",
+    "en_changed": false,
+    "ja": "表示用キーバインドでオン・オフを切り替える"
+  },
+  "config.jade.display_tooltip": {
+    "en": "Display Tooltip",
+    "en_changed": false,
+    "ja": "ツールチップを表示"
+  },
+  "config.jade.display_tooltip_desc": {
+    "en": "Collect data and render the tooltip.",
+    "en_changed": false,
+    "ja": "データを収集してツールチップを描画する"
+  },
+  "config.jade.edit_blocklist": {
+    "en": "Edit Blocklist in Files...",
+    "en_changed": false,
+    "ja": "ファイルでブロックリストを編集..."
+  },
+  "config.jade.flip_main_hand": {
+    "en": "Flip Position with Main Hand",
+    "en_changed": false,
+    "ja": "利き手によって位置を反転"
+  },
+  "config.jade.flip_main_hand_desc": {
+    "en": "Mirror tooltip position when main hand is left.",
+    "en_changed": false,
+    "ja": "利き手が左手の場合、ツールチップの位置を反転する"
+  },
+  "config.jade.general": {
+    "en": "General",
+    "en_changed": false,
+    "ja": "全般"
+  },
+  "config.jade.hide_from_debug": {
+    "en": "Hide from Debug Screen",
+    "en_changed": false,
+    "ja": "デバッグ画面で非表示"
+  },
+  "config.jade.hide_from_debug_desc": {
+    "en": "Hide the tooltip while the debug screen is displayed.",
+    "en_changed": false,
+    "ja": "デバッグメニューが開いている間はツールチップを非表示にする"
+  },
+  "config.jade.hide_from_tab_list": {
+    "en": "Hide from Player List",
+    "en_changed": false,
+    "ja": "タブリストで非表示"
+  },
+  "config.jade.hide_from_tab_list_desc": {
+    "en": "Hide the tooltip while the player list is displayed.",
+    "en_changed": false,
+    "ja": "プレイヤーリスト表示中はツールチップを非表示にする。"
+  },
+  "config.jade.hide_from_tab_list_extra_msg": {
+    "en": "tab,playerlist",
+    "en_changed": false,
+    "ja": "タブ,プレイヤーリスト"
+  },
+  "config.jade.item_mod_name": {
+    "en": "Mod Name on Item Tooltip",
+    "en_changed": false,
+    "ja": "アイテムのMOD名"
+  },
+  "config.jade.item_mod_name_desc": {
+    "en": "Show which mod is an item from on its tooltip.",
+    "en_changed": false,
+    "ja": "ツールチップにアイテムの由来MODを表示する。"
+  },
+  "config.jade.item_mod_name_extra_msg": {
+    "en": "modid",
+    "en_changed": false,
+    "ja": "MOD ID"
+  },
+  "config.jade.key_binds": {
+    "en": "Key Binds",
+    "en_changed": false,
+    "ja": "キー割り当て"
+  },
+  "config.jade.overlay": {
+    "en": "Appearance",
+    "en_changed": false,
+    "ja": "外観"
+  },
+  "config.jade.overlay_alpha": {
+    "en": "Background Opacity",
+    "en_changed": false,
+    "ja": "不透明度"
+  },
+  "config.jade.overlay_alpha_extra_msg": {
+    "en": "transparent,alpha",
+    "en_changed": false,
+    "ja": "透明度,アルファ"
+  },
+  "config.jade.overlay_anchor_x": {
+    "en": "Horizontal Anchor",
+    "en_changed": false,
+    "ja": "水平方向のアンカー"
+  },
+  "config.jade.overlay_anchor_y": {
+    "en": "Vertical Anchor",
+    "en_changed": false,
+    "ja": "垂直方向のアンカー"
+  },
+  "config.jade.overlay_pos_x": {
+    "en": "Horizontal Position",
+    "en_changed": false,
+    "ja": "水平方向の比率"
+  },
+  "config.jade.overlay_pos_x_extra_msg": {
+    "en": "left,right,center,ratio",
+    "en_changed": false,
+    "ja": "左,右,中央,比率"
+  },
+  "config.jade.overlay_pos_y": {
+    "en": "Vertical Position",
+    "en_changed": false,
+    "ja": "垂直方向の比率"
+  },
+  "config.jade.overlay_pos_y_extra_msg": {
+    "en": "top,bottom,center,ratio",
+    "en_changed": false,
+    "ja": "上,下,中央,比率"
+  },
+  "config.jade.overlay_scale": {
+    "en": "Display Scale",
+    "en_changed": false,
+    "ja": "表示倍率"
+  },
+  "config.jade.overlay_square": {
+    "en": "Square Border",
+    "en_changed": false,
+    "ja": "正方形の枠"
+  },
+  "config.jade.overlay_theme": {
+    "en": "Theme",
+    "en_changed": false,
+    "ja": "テーマ"
+  },
+  "config.jade.plugin_debug.furnace_fuel": {
+    "en": "Test Fuel",
+    "en_changed": false,
+    "ja": "テスト燃料"
+  },
+  "config.jade.plugin_debug.furnace_fuel.float_cfg": {
+    "en": "Test Float",
+    "en_changed": false,
+    "ja": "テスト浮動小数点数"
+  },
+  "config.jade.plugin_debug.furnace_fuel.str_cfg": {
+    "en": "Test Str",
+    "en_changed": false,
+    "ja": "テスト文字列"
+  },
+  "config.jade.plugin_jade": {
+    "en": "Jade Core",
+    "en_changed": false,
+    "ja": "Jadeコア"
+  },
+  "config.jade.plugin_jade.block_face": {
+    "en": "Block Face",
+    "en_changed": false,
+    "ja": "ブロックの面"
+  },
+  "config.jade.plugin_jade.block_face_desc": {
+    "en": "Show the face of the block the player touches.",
+    "en_changed": false,
+    "ja": "プレイヤーが触れているブロックの面を表示する。"
+  },
+  "config.jade.plugin_jade.block_face_extra_msg": {
+    "en": "direction,side",
+    "en_changed": false,
+    "ja": "向き,面"
+  },
+  "config.jade.plugin_jade.coordinates": {
+    "en": "Coordinates",
+    "en_changed": false,
+    "ja": "座標"
+  },
+  "config.jade.plugin_jade.coordinates.rel": {
+    "en": "Relative Coordinates",
+    "en_changed": false,
+    "ja": "相対座標"
+  },
+  "config.jade.plugin_jade.coordinates.rel_desc": {
+    "en": "Requires holding Ctrl.",
+    "en_changed": false,
+    "ja": "Ctrlキーを押し続ける必要がある"
+  },
+  "config.jade.plugin_jade.coordinates_desc": {
+    "en": "Show the position of the target.",
+    "en_changed": false,
+    "ja": "対象の座標を表示する。"
+  },
+  "config.jade.plugin_jade.coordinates_extra_msg": {
+    "en": "location",
+    "en_changed": false,
+    "ja": "位置"
+  },
+  "config.jade.plugin_jade.distance": {
+    "en": "Distance",
+    "en_changed": false,
+    "ja": "距離"
+  },
+  "config.jade.plugin_jade.distance_desc": {
+    "en": "Show the distance between the player and the target.",
+    "en_changed": false,
+    "ja": "プレイヤーと対象の距離を表示する。"
+  },
+  "config.jade.plugin_jade.item_mod_name": {
+    "en": "Mod Name in Item Tooltip",
+    "en_changed": false,
+    "ja": "アイテム情報内にMod名"
+  },
+  "config.jade.plugin_jade.mod_name": {
+    "en": "Mod Name",
+    "en_changed": false,
+    "ja": "Mod名"
+  },
+  "config.jade.plugin_jade.mod_name_extra_msg": {
+    "en": "namespace,modid",
+    "en_changed": false,
+    "ja": "名前空間,MOD ID"
+  },
+  "config.jade.plugin_jade.registry_name": {
+    "en": "Registry Name",
+    "en_changed": false,
+    "ja": "レジストリ名"
+  },
+  "config.jade.plugin_jade.registry_name_advanced_tooltips": {
+    "en": "Advanced Tooltips",
+    "en_changed": false,
+    "ja": "高度な情報"
+  },
+  "config.jade.plugin_jade.registry_name_advanced_tooltips_desc": {
+    "en": "Follow the advanced tooltips option.",
+    "en_changed": false,
+    "ja": "詳細ツールチップの設定に従う"
+  },
+  "config.jade.plugin_jade.registry_name_extra_msg": {
+    "en": "id,advanced,tooltips",
+    "en_changed": false,
+    "ja": "ID,詳細,ツールチップ"
+  },
+  "config.jade.plugin_minecraft.animal_owner": {
+    "en": "Animal Owner",
+    "en_changed": false,
+    "ja": "動物の所有者"
+  },
+  "config.jade.plugin_minecraft.animal_owner_extra_msg": {
+    "en": "horse,pet",
+    "en_changed": false,
+    "ja": "馬,ペット"
+  },
+  "config.jade.plugin_minecraft.armor_stand": {
+    "en": "Armor Stand",
+    "en_changed": false,
+    "ja": "防具立て"
+  },
+  "config.jade.plugin_minecraft.beehive": {
+    "en": "Beehive",
+    "en_changed": false,
+    "ja": "養蜂箱"
+  },
+  "config.jade.plugin_minecraft.beehive_extra_msg": {
+    "en": "bees,honey",
+    "en_changed": false,
+    "ja": "ハチ,ハチミツ"
+  },
+  "config.jade.plugin_minecraft.block_states": {
+    "en": "Block States",
+    "en_changed": false,
+    "ja": "ブロック状態"
+  },
+  "config.jade.plugin_minecraft.breaking_progress": {
+    "en": "Breaking Progress",
+    "en_changed": false,
+    "ja": "破壊の進行度"
+  },
+  "config.jade.plugin_minecraft.brewing_stand": {
+    "en": "Brewing Stand",
+    "en_changed": false,
+    "ja": "醸造台"
+  },
+  "config.jade.plugin_minecraft.chicken_egg": {
+    "en": "Chicken Egg",
+    "en_changed": false,
+    "ja": "ニワトリの卵"
+  },
+  "config.jade.plugin_minecraft.chiseled_bookshelf": {
+    "en": "Chiseled Bookshelf",
+    "en_changed": false,
+    "ja": "模様入りの本棚"
+  },
+  "config.jade.plugin_minecraft.command_block": {
+    "en": "Command Block",
+    "en_changed": false,
+    "ja": "コマンドブロック"
+  },
+  "config.jade.plugin_minecraft.container_entity": {
+    "en": "Container Entity",
+    "en_changed": false,
+    "ja": "コンテナエンティティ"
+  },
+  "config.jade.plugin_minecraft.crop_progress": {
+    "en": "Crop Progress",
+    "en_changed": false,
+    "ja": "作物の生長度"
+  },
+  "config.jade.plugin_minecraft.enchantment_power": {
+    "en": "Enchantment Power",
+    "en_changed": false,
+    "ja": "エンチャントパワー"
+  },
+  "config.jade.plugin_minecraft.enchantment_power_desc": {
+    "en": "Show the enchantment power of the block.",
+    "en_changed": false,
+    "ja": "ブロックのエンチャント強化力を表示する。"
+  },
+  "config.jade.plugin_minecraft.energy_storage": {
+    "en": "Energy Storage",
+    "en_changed": false,
+    "ja": "エネルギーストレージ"
+  },
+  "config.jade.plugin_minecraft.energy_storage.detailed": {
+    "en": "Detailed-Only",
+    "en_changed": false,
+    "ja": "詳細のみ"
+  },
+  "config.jade.plugin_minecraft.energy_storage.detailed_desc": {
+    "en": "Only show energy info when [Show Details] key is pressed.",
+    "en_changed": false,
+    "ja": "[詳細表示]キーが押された時のみエネルギー情報を表示する。"
+  },
+  "config.jade.plugin_minecraft.entity_armor": {
+    "en": "Entity Armor",
+    "en_changed": false,
+    "ja": "エンティティの防御力"
+  },
+  "config.jade.plugin_minecraft.entity_armor.max_for_render": {
+    "en": "Max Armors for Render",
+    "en_changed": false,
+    "ja": "描画する防御力の最大数"
+  },
+  "config.jade.plugin_minecraft.entity_health": {
+    "en": "Entity Health",
+    "en_changed": false,
+    "ja": "エンティティの体力"
+  },
+  "config.jade.plugin_minecraft.entity_health.icons_per_line": {
+    "en": "Icons per Line",
+    "en_changed": false,
+    "ja": "行ごとのアイコン数"
+  },
+  "config.jade.plugin_minecraft.entity_health.max_for_render": {
+    "en": "Max Health for Render",
+    "en_changed": false,
+    "ja": "描画するハートの最大数"
+  },
+  "config.jade.plugin_minecraft.entity_health.show_fractions": {
+    "en": "Show Fractions",
+    "en_changed": false,
+    "ja": "分数の表示"
+  },
+  "config.jade.plugin_minecraft.fluid_storage": {
+    "en": "Fluid Storage",
+    "en_changed": false,
+    "ja": "液体貯蔵"
+  },
+  "config.jade.plugin_minecraft.fluid_storage.detailed": {
+    "en": "Detailed-Only",
+    "en_changed": false,
+    "ja": "詳細表示時のみ"
+  },
+  "config.jade.plugin_minecraft.fluid_storage.detailed_desc": {
+    "en": "Only show fluid info when [Show Details] key is pressed.",
+    "en_changed": false,
+    "ja": "[詳細表示]キーが押された時のみ液体情報を表示する。"
+  },
+  "config.jade.plugin_minecraft.fluid_storage_extra_msg": {
+    "en": "tank,liquid",
+    "en_changed": false,
+    "ja": "タンク,液体"
+  },
+  "config.jade.plugin_minecraft.furnace": {
+    "en": "Furnace Contents",
+    "en_changed": false,
+    "ja": "かまどの内容"
+  },
+  "config.jade.plugin_minecraft.harvest_tool": {
+    "en": "Harvest Tool",
+    "en_changed": false,
+    "ja": "収穫道具"
+  },
+  "config.jade.plugin_minecraft.harvest_tool.creative": {
+    "en": "Show in Creative Mode",
+    "en_changed": false,
+    "ja": "クリエイティブモードで表示"
+  },
+  "config.jade.plugin_minecraft.harvest_tool.creative_desc": {
+    "en": "Show harvest information in creative or spectator mode as well",
+    "en_changed": false,
+    "ja": "クリエイティブ・スペクテイターモードでも採取情報を表示する"
+  },
+  "config.jade.plugin_minecraft.harvest_tool.effective_tool": {
+    "en": "Effective Tool",
+    "en_changed": false,
+    "ja": "効果的な道具"
+  },
+  "config.jade.plugin_minecraft.harvest_tool.new_line": {
+    "en": "Start in New Line",
+    "en_changed": false,
+    "ja": "改行で始める"
+  },
+  "config.jade.plugin_minecraft.harvest_tool.show_unbreakable": {
+    "en": "Show \"Unbreakable\"",
+    "en_changed": false,
+    "ja": "壊れない道具を表示"
+  },
+  "config.jade.plugin_minecraft.horse_stats": {
+    "en": "Horse Stats",
+    "en_changed": false,
+    "ja": "馬の状態"
+  },
+  "config.jade.plugin_minecraft.item_frame": {
+    "en": "Item Frame",
+    "en_changed": false,
+    "ja": "額縁"
+  },
+  "config.jade.plugin_minecraft.item_storage": {
+    "en": "Item Storage",
+    "en_changed": false,
+    "ja": "アイテム収納"
+  },
+  "config.jade.plugin_minecraft.item_storage.detailed_amount": {
+    "en": "Detailed Amount",
+    "en_changed": false,
+    "ja": "詳細表示時の個数"
+  },
+  "config.jade.plugin_minecraft.item_storage.detailed_amount_desc": {
+    "en": "The amount of items to show when [Show Details] key is pressed.",
+    "en_changed": false,
+    "ja": "[詳細表示]キーが押された時に表示するアイテム数。"
+  },
+  "config.jade.plugin_minecraft.item_storage.items_per_line": {
+    "en": "Items per Line",
+    "en_changed": false,
+    "ja": "1行あたりのアイテム数"
+  },
+  "config.jade.plugin_minecraft.item_storage.normal_amount": {
+    "en": "Normal Amount",
+    "en_changed": false,
+    "ja": "通常時の個数"
+  },
+  "config.jade.plugin_minecraft.item_storage.normal_amount_desc": {
+    "en": "The amount of items to show when [Show Details] key is not pressed.",
+    "en_changed": false,
+    "ja": "[詳細表示]キーが押されていない時に表示するアイテム数。"
+  },
+  "config.jade.plugin_minecraft.item_storage.show_name_amount": {
+    "en": "Show Name Threshold",
+    "en_changed": false,
+    "ja": "名前表示のしきい値"
+  },
+  "config.jade.plugin_minecraft.item_storage.show_name_amount_desc": {
+    "en": "The maximum amount of items to show item names instead of just item icons.",
+    "en_changed": false,
+    "ja": "アイコンだけでなくアイテム名も表示する個数の上限。"
+  },
+  "config.jade.plugin_minecraft.item_storage_extra_msg": {
+    "en": "inventory,chest",
+    "en_changed": false,
+    "ja": "インベントリ,チェスト"
+  },
+  "config.jade.plugin_minecraft.item_tooltip": {
+    "en": "Item Description",
+    "en_changed": false,
+    "ja": "アイテムツールチップ"
+  },
+  "config.jade.plugin_minecraft.jukebox": {
+    "en": "Jukebox Record",
+    "en_changed": false,
+    "ja": "ジュークボックスのレコード"
+  },
+  "config.jade.plugin_minecraft.lectern": {
+    "en": "Lectern",
+    "en_changed": false,
+    "ja": "書見台"
+  },
+  "config.jade.plugin_minecraft.mob_breeding": {
+    "en": "Mob Breeding",
+    "en_changed": false,
+    "ja": "Mobの繁殖"
+  },
+  "config.jade.plugin_minecraft.mob_breeding_extra_msg": {
+    "en": "cooldown,cd,allay,duplication",
+    "en_changed": false,
+    "ja": "クールダウン,アレイ,複製"
+  },
+  "config.jade.plugin_minecraft.mob_growth": {
+    "en": "Mob Growth",
+    "en_changed": false,
+    "ja": "Mobの成長"
+  },
+  "config.jade.plugin_minecraft.mob_spawner": {
+    "en": "Mob Spawner Type",
+    "en_changed": false,
+    "ja": "Mobスポナーのタイプ"
+  },
+  "config.jade.plugin_minecraft.note_block": {
+    "en": "Note Block",
+    "en_changed": false,
+    "ja": "音符ブロック"
+  },
+  "config.jade.plugin_minecraft.note_block_desc": {
+    "en": "Show the note and instrument of the note block.",
+    "en_changed": false,
+    "ja": "音ブロックの音階と楽器を表示する。"
+  },
+  "config.jade.plugin_minecraft.painting": {
+    "en": "Painting",
+    "en_changed": false,
+    "ja": "絵画"
+  },
+  "config.jade.plugin_minecraft.player_head": {
+    "en": "Player Head",
+    "en_changed": false,
+    "ja": "プレイヤーの頭"
+  },
+  "config.jade.plugin_minecraft.potion_effects": {
+    "en": "Entity Effects",
+    "en_changed": false,
+    "ja": "エンティティの効果"
+  },
+  "config.jade.plugin_minecraft.potion_effects_extra_msg": {
+    "en": "potion,status",
+    "en_changed": false,
+    "ja": "ポーション,状態異常"
+  },
+  "config.jade.plugin_minecraft.profession": {
+    "en": "Villager Profession",
+    "en_changed": false,
+    "ja": "村人の職業"
+  },
+  "config.jade.plugin_minecraft.redstone": {
+    "en": "Redstone Info",
+    "en_changed": false,
+    "ja": "レッドストーンの情報"
+  },
+  "config.jade.plugin_minecraft.tnt_stability": {
+    "en": "TNT Stability",
+    "en_changed": false,
+    "ja": "TNTの安定性"
+  },
+  "config.jade.plugin_minecraft.tnt_stability_desc": {
+    "en": "Warn player of special TNT that ignites when hit.",
+    "en_changed": false,
+    "ja": "殴ると起爆する特殊なTNTを警告表示する。"
+  },
+  "config.jade.plugin_minecraft.total_enchantment_power": {
+    "en": "Total Enchantment Power",
+    "en_changed": false,
+    "ja": "合計エンチャントパワー"
+  },
+  "config.jade.plugin_minecraft.villager_profession": {
+    "en": "Villager Profession",
+    "en_changed": false,
+    "ja": "村人の職業"
+  },
+  "config.jade.plugin_minecraft.waxed": {
+    "en": "Waxed State",
+    "en_changed": false,
+    "ja": "ワックス状態"
+  },
+  "config.jade.plugin_minecraft.waxed_desc": {
+    "en": "Show the waxed state of the block, such as waxed sign.",
+    "en_changed": false,
+    "ja": "ワックスがけされた看板など、ブロックのワックス状態を表示する。"
+  },
+  "config.jade.plugin_minecraft.zombie_villager": {
+    "en": "Zombie Villager Conversion",
+    "en_changed": false,
+    "ja": "ゾンビ村人の治療"
+  },
+  "config.jade.reach_distance": {
+    "en": "Extended Reach",
+    "en_changed": false,
+    "ja": "拡張リーチ"
+  },
+  "config.jade.reach_distance_desc": {
+    "en": "Increase the distance limit to the target.",
+    "en_changed": false,
+    "ja": "対象への判定距離の上限を増加させる。"
+  },
+  "config.jade.reset_settings": {
+    "en": "Reset Settings",
+    "en_changed": false,
+    "ja": "設定のリセット"
+  },
+  "config.jade.reset_settings.confirm": {
+    "en": "Are you sure you wish to reset settings?",
+    "en_changed": false,
+    "ja": "設定をリセットしてもよろしいですか？"
+  },
+  "config.jade.tts_mode": {
+    "en": "Text to Speech Mode",
+    "en_changed": false,
+    "ja": "音声読み上げモード"
+  },
+  "config.jade.tts_mode_extra_msg": {
+    "en": "tts,narration,narrate,press,toggle",
+    "en_changed": false,
+    "ja": "読み上げ,ナレーション,切替"
+  },
+  "config.jade.tts_mode_press": {
+    "en": "Press",
+    "en_changed": false,
+    "ja": "押す"
+  },
+  "config.jade.tts_mode_toggle": {
+    "en": "Toggle",
+    "en_changed": false,
+    "ja": "切り替え"
+  },
+  "entity.minecraft.villager.nitwit": {
+    "en": "Nitwit",
+    "en_changed": false,
+    "ja": "無職"
+  },
+  "entity.minecraft.villager.none": {
+    "en": "Unemployed",
+    "en_changed": false,
+    "ja": "失業者"
+  },
+  "gui.jade.by": {
+    "en": "Made with %s by Snownee",
+    "en_changed": false,
+    "ja": "%s を使用 - 作者: Snownee"
+  },
+  "gui.jade.configuration": {
+    "en": "Jade Configuration",
+    "en_changed": false,
+    "ja": "%s の設定"
+  },
+  "gui.jade.configuration.desc1": {
+    "en": "a §fUI enhancement§r mod that",
+    "en_changed": false,
+    "ja": "§fUI強化§r MODであり、"
+  },
+  "gui.jade.configuration.desc2": {
+    "en": "§fdisplays information§r about what §fyou are looking at§r.",
+    "en_changed": false,
+    "ja": "§f注目しているものの情報を表示§r する。"
+  },
+  "gui.jade.disabled_by_mods": {
+    "en": "This option is disabled by the following mods:",
+    "en_changed": false,
+    "ja": "この設定は次のModによって無効化されています:"
+  },
+  "gui.jade.forced_plugin_config": {
+    "en": "This option is controlled by the server",
+    "en_changed": false,
+    "ja": "この設定はサーバーが制御しています"
+  },
+  "gui.jade.jade_settings": {
+    "en": "Mod Settings",
+    "en_changed": false,
+    "ja": "%s の設定"
+  },
+  "gui.jade.no_results": {
+    "en": "No results :(",
+    "en_changed": false,
+    "ja": "見つかりません :("
+  },
+  "gui.jade.plugin_settings": {
+    "en": "Plugin Settings",
+    "en_changed": false,
+    "ja": "プラグイン設定"
+  },
+  "gui.jade.preview": {
+    "en": "Preview",
+    "en_changed": false,
+    "ja": "プレビュー"
+  },
+  "gui.jade.save_and_quit": {
+    "en": "Save & Quit",
+    "en_changed": false,
+    "ja": "保存して終了"
+  },
+  "gui.jade.search": {
+    "en": "Search",
+    "en_changed": false,
+    "ja": "検索"
+  },
+  "gui.jade.search.hint": {
+    "en": "Search...",
+    "en_changed": false,
+    "ja": "検索..."
+  },
+  "gui.jade.server_feature": {
+    "en": "This feature requires the server to have Jade installed",
+    "en_changed": false,
+    "ja": "この機能を使うにはサーバー側にもJadeが導入されている必要があります"
+  },
+  "jade.beehive.bees": {
+    "en": "Bees: %s",
+    "en_changed": false,
+    "ja": "ミツバチ: %s"
+  },
+  "jade.beehive.honey": {
+    "en": "Honey: %s",
+    "en_changed": false,
+    "ja": "ハチミツ: %s"
+  },
+  "jade.blockFace": {
+    "en": " (%s)",
+    "en_changed": false,
+    "ja": "(%s)"
+  },
+  "jade.blockpos": {
+    "en": "%s %s %s",
+    "en_changed": false,
+    "ja": "%s %s %s"
+  },
+  "jade.collectingItems": {
+    "en": "Collecting items...",
+    "en_changed": false,
+    "ja": "アイテムを集計中..."
+  },
+  "jade.distance1": {
+    "en": " [%s]",
+    "en_changed": false,
+    "ja": "[%s]"
+  },
+  "jade.distance2": {
+    "en": "Distance: %s",
+    "en_changed": false,
+    "ja": "距離: %s"
+  },
+  "jade.down": {
+    "en": "Down",
+    "en_changed": false,
+    "ja": "下"
+  },
+  "jade.east": {
+    "en": "East",
+    "en_changed": false,
+    "ja": "東"
+  },
+  "jade.ench_power": {
+    "en": "Ench Power: %s",
+    "en_changed": false,
+    "ja": "エンチャパワー: %s"
+  },
+  "jade.error": {
+    "en": "<Error from %s mod, plz report>",
+    "en_changed": false,
+    "ja": "<%s MODからのエラー、報告してください>"
+  },
+  "jade.fe": {
+    "en": "%s / %s",
+    "en_changed": false,
+    "ja": "%s/%s"
+  },
+  "jade.fluid": {
+    "en": "%s %s",
+    "en_changed": false,
+    "ja": "%s %s"
+  },
+  "jade.fluid.empty": {
+    "en": "Empty",
+    "en_changed": false,
+    "ja": "空"
+  },
+  "jade.fluid2": {
+    "en": "%s %s / %s",
+    "en_changed": false,
+    "ja": "%s %s / %s"
+  },
+  "jade.fraction": {
+    "en": "%d / %d",
+    "en_changed": false,
+    "ja": "%d/%d"
+  },
+  "jade.harvest_tool.unbreakable": {
+    "en": "Unbreakable",
+    "en_changed": false,
+    "ja": "破壊不可"
+  },
+  "jade.hopper.locked": {
+    "en": "Hopper is locked",
+    "en_changed": false,
+    "ja": "ホッパーはロックされています"
+  },
+  "jade.horseStat.jump": {
+    "en": "Jump height: %s",
+    "en_changed": false,
+    "ja": "ジャンプ力：%d"
+  },
+  "jade.horseStat.speed": {
+    "en": "Speed: %s",
+    "en_changed": false,
+    "ja": "速度：%d"
+  },
+  "jade.infinity": {
+    "en": "+∞",
+    "en_changed": false,
+    "ja": "+∞"
+  },
+  "jade.input_signal": {
+    "en": "Input: %d",
+    "en_changed": false,
+    "ja": "入力: %d"
+  },
+  "jade.instrument.banjo": {
+    "en": "Banjo",
+    "en_changed": false,
+    "ja": "バンジョー"
+  },
+  "jade.instrument.basedrum": {
+    "en": "Bass Drum",
+    "en_changed": false,
+    "ja": "バスドラム (キック)"
+  },
+  "jade.instrument.bass": {
+    "en": "Bass",
+    "en_changed": false,
+    "ja": "バス (コントラバス)"
+  },
+  "jade.instrument.bell": {
+    "en": "Bells",
+    "en_changed": false,
+    "ja": "ベル (グロッケンシュピール)"
+  },
+  "jade.instrument.bit": {
+    "en": "Square Wave",
+    "en_changed": false,
+    "ja": "電子音 (矩形波)"
+  },
+  "jade.instrument.chime": {
+    "en": "Chimes",
+    "en_changed": false,
+    "ja": "チャイム"
+  },
+  "jade.instrument.cow_bell": {
+    "en": "Cow Bell",
+    "en_changed": false,
+    "ja": "カウベル"
+  },
+  "jade.instrument.creeper": {
+    "en": "Creeper",
+    "en_changed": false,
+    "ja": "クリーパーの着火音"
+  },
+  "jade.instrument.custom_head": {
+    "en": "Custom Head",
+    "en_changed": false,
+    "ja": "任意のサウンド"
+  },
+  "jade.instrument.didgeridoo": {
+    "en": "Didgeridoo",
+    "en_changed": false,
+    "ja": "ディジュリドゥ"
+  },
+  "jade.instrument.dragon": {
+    "en": "Dragon",
+    "en_changed": false,
+    "ja": "エンダードラゴンの咆哮"
+  },
+  "jade.instrument.flute": {
+    "en": "Flute",
+    "en_changed": false,
+    "ja": "フルート"
+  },
+  "jade.instrument.guitar": {
+    "en": "Guitar",
+    "en_changed": false,
+    "ja": "ギター"
+  },
+  "jade.instrument.harp": {
+    "en": "Harp",
+    "en_changed": false,
+    "ja": "ハープ/ピアノ"
+  },
+  "jade.instrument.hat": {
+    "en": "Clicks and Sticks",
+    "en_changed": false,
+    "ja": "スティック (ハイハット)"
+  },
+  "jade.instrument.iron_xylophone": {
+    "en": "Vibraphone",
+    "en_changed": false,
+    "ja": "鉄琴 (ヴィブラフォン)"
+  },
+  "jade.instrument.piglin": {
+    "en": "Piglin",
+    "en_changed": false,
+    "ja": "ピグリンの鼻を鳴らす音"
+  },
+  "jade.instrument.pling": {
+    "en": "Electric Piano",
+    "en_changed": false,
+    "ja": "「Pling」 (電子ピアノ)"
+  },
+  "jade.instrument.skeleton": {
+    "en": "Skeleton",
+    "en_changed": false,
+    "ja": "スケルトンの骨を鳴らす音"
+  },
+  "jade.instrument.snare": {
+    "en": "Snare Drum",
+    "en_changed": false,
+    "ja": "スネアドラム"
+  },
+  "jade.instrument.wither_skeleton": {
+    "en": "Wither Skeleton",
+    "en_changed": false,
+    "ja": "ウィザースケルトンの骨を鳴らす音"
+  },
+  "jade.instrument.xylophone": {
+    "en": "Xylophone",
+    "en_changed": false,
+    "ja": "木琴"
+  },
+  "jade.instrument.zombie": {
+    "en": "Zombie",
+    "en_changed": false,
+    "ja": "ゾンビの呻き声"
+  },
+  "jade.llamaStrength": {
+    "en": "Strength: %s",
+    "en_changed": false,
+    "ja": "強さ: %s"
+  },
+  "jade.locked": {
+    "en": "Inventory is locked",
+    "en_changed": false,
+    "ja": "インベントリはロックされています"
+  },
+  "jade.mobbreeding.time": {
+    "en": "Breeding CD: %s",
+    "en_changed": false,
+    "ja": "繁殖クールダウン：%d秒"
+  },
+  "jade.mobduplication.time": {
+    "en": "Duplication CD: %s",
+    "en_changed": false,
+    "ja": "複製クールダウン：%d秒"
+  },
+  "jade.mobgrowth.time": {
+    "en": "Growing time: %s",
+    "en_changed": false,
+    "ja": "成長時間：%d秒"
+  },
+  "jade.modName.cpp": {
+    "en": "Crafting++",
+    "en_changed": false,
+    "ja": "クラフト++"
+  },
+  "jade.nextEgg": {
+    "en": "Next Egg: %s",
+    "en_changed": false,
+    "ja": "次の卵：%d秒"
+  },
+  "jade.north": {
+    "en": "North",
+    "en_changed": false,
+    "ja": "北"
+  },
+  "jade.not_generated": {
+    "en": "Inventory isn't generated",
+    "en_changed": false,
+    "ja": "インベントリが生成されていません"
+  },
+  "jade.owner": {
+    "en": "Owner: %s",
+    "en_changed": false,
+    "ja": "所有者: %s"
+  },
+  "jade.potion": {
+    "en": "%s (%s)",
+    "en_changed": false,
+    "ja": "%s %s（%s）"
+  },
+  "jade.seconds": {
+    "en": "{0}s",
+    "en_changed": false,
+    "ja": "%d秒"
+  },
+  "jade.south": {
+    "en": "South",
+    "en_changed": false,
+    "ja": "南"
+  },
+  "jade.spawner": {
+    "en": "%s (%s)",
+    "en_changed": false,
+    "ja": "%s (%s)"
+  },
+  "jade.theme.jade.create": {
+    "en": "Create",
+    "en_changed": false,
+    "ja": "Create"
+  },
+  "jade.theme.jade.dark": {
+    "en": "Dark",
+    "en_changed": false,
+    "ja": "ダーク"
+  },
+  "jade.theme.jade.top": {
+    "en": "One Probe",
+    "en_changed": false,
+    "ja": "One Probe"
+  },
+  "jade.theme.jade.waila": {
+    "en": "Classic",
+    "en_changed": false,
+    "ja": "クラシック"
+  },
+  "jade.tnt.unstable": {
+    "en": "Unstable",
+    "en_changed": false,
+    "ja": "不安定"
+  },
+  "jade.up": {
+    "en": "Up",
+    "en_changed": false,
+    "ja": "上"
+  },
+  "jade.west": {
+    "en": "West",
+    "en_changed": false,
+    "ja": "西"
+  },
+  "jade.zombieConversion.time": {
+    "en": "Conversion time: %s",
+    "en_changed": false,
+    "ja": "治療までの時間: %s"
+  },
+  "key.jade.config": {
+    "en": "Open Config",
+    "en_changed": false,
+    "ja": "設定を開く"
+  },
+  "key.jade.narrate": {
+    "en": "Narrate",
+    "en_changed": false,
+    "ja": "読み上げ"
+  },
+  "key.jade.show_details": {
+    "en": "Show Details",
+    "en_changed": false,
+    "ja": "詳細を表示"
+  },
+  "key.jade.show_details_alternative": {
+    "en": "Show Details (Alternative)",
+    "en_changed": false,
+    "ja": "詳細を表示 (代替)"
+  },
+  "key.jade.show_overlay": {
+    "en": "Show Overlay",
+    "en_changed": false,
+    "ja": "オーバーレイを表示"
+  },
+  "key.jade.show_recipes": {
+    "en": "Show Recipes",
+    "en_changed": false,
+    "ja": "レシピを表示"
+  },
+  "key.jade.show_uses": {
+    "en": "Show Uses",
+    "en_changed": false,
+    "ja": "使用先を表示"
+  },
+  "key.jade.toggle_liquid": {
+    "en": "Toggle Fluid",
+    "en_changed": false,
+    "ja": "液体表示の切り替え"
+  },
+  "modmenu.descriptionTranslation.jade": {
+    "en": "Shows information about what you are looking at.",
+    "en_changed": false,
+    "ja": "注目しているものの情報を表示します。"
+  },
+  "modmenu.nameTranslation.jade": {
+    "en": "Jade",
+    "en_changed": false,
+    "ja": "Jade"
+  },
+  "mymod.fuel": {
+    "en": "Fuel: %d ticks",
+    "en_changed": false,
+    "ja": "燃料: %dティック"
+  },
+  "narration.jade.armor": {
+    "en": "Armor: %s",
+    "en_changed": false,
+    "ja": "防御力: %s"
+  },
+  "narration.jade.blockpos": {
+    "en": "X%s Y%s Z%s ",
+    "en_changed": false,
+    "ja": "X%s Y%s Z%s "
+  },
+  "narration.jade.bookName": {
+    "en": "Book Name: %s",
+    "en_changed": false,
+    "ja": "書名: %s"
+  },
+  "narration.jade.category": {
+    "en": "%s category",
+    "en_changed": false,
+    "ja": "%s カテゴリ"
+  },
+  "narration.jade.clear_content.usage": {
+    "en": "Left click to clear content",
+    "en_changed": false,
+    "ja": "左クリックで内容をクリア"
+  },
+  "narration.jade.distance": {
+    "en": "D%s",
+    "en_changed": false,
+    "ja": "距離%s"
+  },
+  "narration.jade.health": {
+    "en": "Health: %s",
+    "en_changed": false,
+    "ja": "体力: %s"
+  },
+  "narration.jade.negative": {
+    "en": "negative %s",
+    "en_changed": false,
+    "ja": "マイナス%s"
+  },
+  "toast.jade.toggle_hint.1": {
+    "en": "Jade is now closed",
+    "en_changed": false,
+    "ja": "Jadeは終了しました"
+  },
+  "toast.jade.toggle_hint.2": {
+    "en": "Press %s again to reopen",
+    "en_changed": false,
+    "ja": "再開するにはもう一度%sを押してください"
+  },
+  "toast.jade.tts_hint.1": {
+    "en": "Jade's narrator is now open",
+    "en_changed": false,
+    "ja": "Jadeのナレーターが開始されました"
+  },
+  "toast.jade.tts_hint.2": {
+    "en": "Press %s again to disable",
+    "en_changed": false,
+    "ja": "%s をもう一度押すと無効化します"
+  },
+  "tooltip.jade.crop_growth": {
+    "en": "Growth: %s",
+    "en_changed": false,
+    "ja": "生長: %s"
+  },
+  "tooltip.jade.crop_mature": {
+    "en": "Mature",
+    "en_changed": false,
+    "ja": "成熟"
+  },
+  "tooltip.jade.delay": {
+    "en": "Delay: %d",
+    "en_changed": false,
+    "ja": "遅延: %d"
+  },
+  "tooltip.jade.empty": {
+    "en": "Empty",
+    "en_changed": false,
+    "ja": "空"
+  },
+  "tooltip.jade.mode": {
+    "en": "Mode: %s",
+    "en_changed": false,
+    "ja": "モード: %s"
+  },
+  "tooltip.jade.mode_comparator": {
+    "en": "Comparator",
+    "en_changed": false,
+    "ja": "比較"
+  },
+  "tooltip.jade.mode_subtractor": {
+    "en": "Subtractor",
+    "en_changed": false,
+    "ja": "減算"
+  },
+  "tooltip.jade.power": {
+    "en": "Power: %d",
+    "en_changed": false,
+    "ja": "強度: %d"
+  },
+  "tooltip.jade.state": {
+    "en": "State: %s",
+    "en_changed": false,
+    "ja": "状態: %s"
+  },
+  "tooltip.jade.state_off": {
+    "en": "Off",
+    "en_changed": false,
+    "ja": "オフ"
+  },
+  "tooltip.jade.state_on": {
+    "en": "On",
+    "en_changed": false,
+    "ja": "オン"
+  },
+  "tooltip.jade.villager_profession": {
+    "en": "Profession: %s",
+    "en_changed": false,
+    "ja": "職業: %s"
+  }
+}

@@ -1,0 +1,726 @@
+{
+  "block.brewery.bar_counter": {
+    "en": "Bar Counter",
+    "ja": "バーカウンター"
+  },
+  "block.brewery.barley_crop": {
+    "en": "Barley Seeds",
+    "ja": "大麦の種"
+  },
+  "block.brewery.barrel_head_right": {
+    "en": "Big Barrel",
+    "ja": "大樽"
+  },
+  "block.brewery.barrel_main": {
+    "en": "Big Barrel",
+    "ja": "大樽"
+  },
+  "block.brewery.barrel_main_head": {
+    "en": "Big Barrel",
+    "ja": "大樽"
+  },
+  "block.brewery.barrel_right": {
+    "en": "Big Barrel",
+    "ja": "大樽"
+  },
+  "block.brewery.beer_barley": {
+    "en": "Barley Beer",
+    "ja": "大麦ビール"
+  },
+  "block.brewery.beer_haley": {
+    "en": "Haley Beer",
+    "ja": "ヘイリービール"
+  },
+  "block.brewery.beer_hops": {
+    "en": "Hops Beer",
+    "ja": "ホップビール"
+  },
+  "block.brewery.beer_mug": {
+    "en": "Beer Mug",
+    "ja": "ビールジョッキ"
+  },
+  "block.brewery.beer_wheat": {
+    "en": "Wheat Beer",
+    "ja": "小麦ビール"
+  },
+  "block.brewery.bench": {
+    "en": "Bench",
+    "ja": "ベンチ"
+  },
+  "block.brewery.brew_oven": {
+    "en": "Brewingstation",
+    "ja": "醸造ステーション"
+  },
+  "block.brewery.brew_timer": {
+    "en": "Brewingstation",
+    "ja": "醸造ステーション"
+  },
+  "block.brewery.brew_whistle": {
+    "en": "Brewingstation",
+    "ja": "醸造ステーション"
+  },
+  "block.brewery.cabinet": {
+    "en": "Cabinet",
+    "ja": "キャビネット"
+  },
+  "block.brewery.copper_brewingstation": {
+    "en": "Copper Brewingstation",
+    "ja": "銅の醸造ステーション"
+  },
+  "block.brewery.corn_crop": {
+    "en": "Kernels",
+    "ja": "トウモロコシの粒"
+  },
+  "block.brewery.drawer": {
+    "en": "Drawer",
+    "ja": "引き出し"
+  },
+  "block.brewery.dried_barley": {
+    "en": "Bag of dried Barley",
+    "ja": "乾燥大麦の袋"
+  },
+  "block.brewery.dried_corn": {
+    "en": "Bag of dried Corn",
+    "ja": "乾燥トウモロコシの袋"
+  },
+  "block.brewery.dried_wheat": {
+    "en": "Bag of dried Wheat",
+    "ja": "乾燥小麦の袋"
+  },
+  "block.brewery.dumplings": {
+    "en": "Dumplings",
+    "ja": "ダンプリング"
+  },
+  "block.brewery.fried_chicken": {
+    "en": "Fried Chicken",
+    "ja": "フライドチキン"
+  },
+  "block.brewery.gingerbread": {
+    "en": "Gingerbread",
+    "ja": "ジンジャーブレッド"
+  },
+  "block.brewery.half_chicken": {
+    "en": "Half Chicken à la HadariYao",
+    "ja": "半羽のチキン ア・ラ・ハダリヤオ"
+  },
+  "block.brewery.hops_crop": {
+    "en": "Hops Seeds",
+    "ja": "ホップの種"
+  },
+  "block.brewery.mashed_potatoes": {
+    "en": "Mashed Potatoes",
+    "ja": "マッシュポテト"
+  },
+  "block.brewery.netherite_brewingstation": {
+    "en": "Netherite Brewingstation",
+    "ja": "ネザライトの醸造ステーション"
+  },
+  "block.brewery.patterned_carpet": {
+    "en": "Patterned Carpet",
+    "ja": "柄付きカーペット"
+  },
+  "block.brewery.patterned_wool": {
+    "en": "Patterned Wool",
+    "ja": "柄付きの羊毛"
+  },
+  "block.brewery.pork_knuckle": {
+    "en": "Pork Knuckle",
+    "ja": "豚のすね肉"
+  },
+  "block.brewery.potato_salad": {
+    "en": "Potato Salad",
+    "ja": "ポテトサラダ"
+  },
+  "block.brewery.sideboard": {
+    "en": "Sideboard",
+    "ja": "サイドボード"
+  },
+  "block.brewery.silo_copper": {
+    "en": "Copper Silo",
+    "ja": "銅のサイロ"
+  },
+  "block.brewery.silo_wood": {
+    "en": "Wooden Silo",
+    "ja": "木のサイロ"
+  },
+  "block.brewery.table": {
+    "en": "Table",
+    "ja": "テーブル"
+  },
+  "block.brewery.wall_cabinet": {
+    "en": "Wall Cabinet",
+    "ja": "壁掛けキャビネット"
+  },
+  "block.brewery.whiskey_carrasconlabel": {
+    "en": "Bottle of Carrasconlabel Whiskey",
+    "ja": "Carrasconlabelウイスキーの瓶"
+  },
+  "block.brewery.whiskey_cristelwalker": {
+    "en": "Bottle of CristelWalker Whiskey",
+    "ja": "CristelWalkerウイスキーの瓶"
+  },
+  "block.brewery.whiskey_jojannik": {
+    "en": "Bottle of JoJannik Whiskey",
+    "ja": "JoJannikウイスキーの瓶"
+  },
+  "block.brewery.whiskey_lilitusinglemalt": {
+    "en": "Bottle of Lilitu Single Malt Whiskey",
+    "ja": "Lilituシングルモルトウイスキーの瓶"
+  },
+  "block.brewery.whiskey_maggoallan": {
+    "en": "Bottle of MaggoAllan Whiskey",
+    "ja": "MaggoAllanウイスキーの瓶"
+  },
+  "block.brewery.wild_hops": {
+    "en": "Wild Hops",
+    "ja": "野生のホップ"
+  },
+  "block.brewery.wooden_brewingstation": {
+    "en": "Wooden Brewingstation",
+    "ja": "木の醸造ステーション"
+  },
+  "brewery.advancement.beer_elemental.desc": {
+    "en": "Summon and defeat a Booze",
+    "ja": "ブーズを召喚して倒す"
+  },
+  "brewery.advancement.beer_elemental.title": {
+    "en": "Foamy Foe Defeater",
+    "ja": "泡立つ敵の討伐者"
+  },
+  "brewery.advancement.completionist": {
+    "en": "Completionist",
+    "ja": "コンプリーショニスト"
+  },
+  "brewery.advancement.completionist.desc": {
+    "en": "Craft and place a Netherite Brewingstation. Thank you for playing Brewery!",
+    "ja": "ネザライトの醸造ステーションをクラフトして設置する。Breweryをプレイしてくれてありがとう！"
+  },
+  "brewery.advancement.crop_collector": {
+    "en": "Crop Collector",
+    "ja": "作物コレクター"
+  },
+  "brewery.advancement.crop_collector.desc": {
+    "en": "Find all Brewery Crops",
+    "ja": "Breweryの全ての作物を見つける"
+  },
+  "brewery.advancement.eat_everything.desc": {
+    "en": "Delight in a mix of distinctive meals",
+    "ja": "個性的な料理の数々を楽しむ"
+  },
+  "brewery.advancement.eat_everything.title": {
+    "en": "Oktoberfest-Buffet",
+    "ja": "オクトーバーフェスト・ビュッフェ"
+  },
+  "brewery.advancement.get_beer_barley": {
+    "en": "Barley Brewing Champion",
+    "ja": "大麦醸造チャンピオン"
+  },
+  "brewery.advancement.get_beer_barley.desc": {
+    "en": "Brew a Barley Beer",
+    "ja": "大麦ビールを醸造する"
+  },
+  "brewery.advancement.get_beer_haley": {
+    "en": "Haley Connoisseur",
+    "ja": "ヘイリー通"
+  },
+  "brewery.advancement.get_beer_haley.desc": {
+    "en": " Brew a Haley Beer",
+    "ja": "ヘイリービールを醸造する"
+  },
+  "brewery.advancement.get_beer_hops": {
+    "en": "Hoppy Harvest Expert",
+    "ja": "ホップ収穫の達人"
+  },
+  "brewery.advancement.get_beer_hops.desc": {
+    "en": "Brew a Hops Beer",
+    "ja": "ホップビールを醸造する"
+  },
+  "brewery.advancement.get_beer_wheat": {
+    "en": "Wheat Brewing Master",
+    "ja": "小麦醸造マスター"
+  },
+  "brewery.advancement.get_beer_wheat.desc": {
+    "en": "Brew a Wheat Beer",
+    "ja": "小麦ビールを醸造する"
+  },
+  "brewery.advancement.get_dried_barley": {
+    "en": "Drying Barley",
+    "ja": "大麦の乾燥"
+  },
+  "brewery.advancement.get_dried_barley.desc": {
+    "en": "Dry Barley by using a Silo",
+    "ja": "サイロを使って大麦を乾燥させる"
+  },
+  "brewery.advancement.get_dried_corn": {
+    "en": "Drying Corn",
+    "ja": "トウモロコシの乾燥"
+  },
+  "brewery.advancement.get_dried_corn.desc": {
+    "en": "Dry Corn by using a Silo",
+    "ja": "サイロを使ってトウモロコシを乾燥させる"
+  },
+  "brewery.advancement.get_dried_wheat": {
+    "en": "Drying Wheat",
+    "ja": "小麦の乾燥"
+  },
+  "brewery.advancement.get_dried_wheat.desc": {
+    "en": "Dry Wheat by using a Silo",
+    "ja": "サイロを使って小麦を乾燥させる"
+  },
+  "brewery.advancement.get_saturated": {
+    "en": "Mhmmm, delicious",
+    "ja": "うーん、美味しい"
+  },
+  "brewery.advancement.get_saturated.desc": {
+    "en": "Don't ask where it comes from, just eat",
+    "ja": "出どころは聞かずに、ただ食べよう"
+  },
+  "brewery.advancement.get_whiskey_carrasconlabel": {
+    "en": "Dedicated to: EC",
+    "ja": "捧ぐ相手: EC"
+  },
+  "brewery.advancement.get_whiskey_carrasconlabel.desc": {
+    "en": "Brew a carrasconlabel Whiskey",
+    "ja": "Carrasconlabelウイスキーを醸造する"
+  },
+  "brewery.advancement.get_whiskey_cristelwalker": {
+    "en": "Dedicated to: Cristelknight",
+    "ja": "捧ぐ相手: Cristelknight"
+  },
+  "brewery.advancement.get_whiskey_cristelwalker.desc": {
+    "en": "Brew a Cristelwalker Whiskey",
+    "ja": "CristelWalkerウイスキーを醸造する"
+  },
+  "brewery.advancement.get_whiskey_jojannik": {
+    "en": "Dedicated to: BaumeisterJo",
+    "ja": "捧ぐ相手: BaumeisterJo"
+  },
+  "brewery.advancement.get_whiskey_jojannik.desc": {
+    "en": "Brew a JoJannik Whiskey",
+    "ja": "JoJannikウイスキーを醸造する"
+  },
+  "brewery.advancement.get_whiskey_lilitusinglemalt": {
+    "en": "Dedicated to: MissLilitu",
+    "ja": "捧ぐ相手: MissLilitu"
+  },
+  "brewery.advancement.get_whiskey_lilitusinglemalt.desc": {
+    "en": "Brew a Lilitu Single Malt Whiskey",
+    "ja": "Lilituシングルモルトウイスキーを醸造する"
+  },
+  "brewery.advancement.get_whiskey_maggoallan": {
+    "en": "Dedicated to: Satisfy",
+    "ja": "捧ぐ相手: Satisfy"
+  },
+  "brewery.advancement.get_whiskey_maggoallan.desc": {
+    "en": "Brew a Maggoallan Whiskey",
+    "ja": "MaggoAllanウイスキーを醸造する"
+  },
+  "brewery.advancement.place_brewingstation": {
+    "en": "Brew Pioneer",
+    "ja": "醸造の先駆者"
+  },
+  "brewery.advancement.place_brewingstation.desc": {
+    "en": "Craft and place a Wooden Brewingstation",
+    "ja": "木の醸造ステーションをクラフトして設置する"
+  },
+  "brewery.advancement.place_copper_brewingstation": {
+    "en": "Copper Brewmaster",
+    "ja": "銅の醸造マスター"
+  },
+  "brewery.advancement.place_copper_brewingstation.desc": {
+    "en": "Craft and place a Copper Brewingstation",
+    "ja": "銅の醸造ステーションをクラフトして設置する"
+  },
+  "brewery.advancement.place_netherite_brewingstation": {
+    "en": "Netherite Brewer",
+    "ja": "ネザライトの醸造家"
+  },
+  "brewery.advancement.place_netherite_brewingstation.desc": {
+    "en": "Craft and place a Netherite Brewingstation",
+    "ja": "ネザライトの醸造ステーションをクラフトして設置する"
+  },
+  "brewery.advancement.place_silo_copper": {
+    "en": "Drying Excellence",
+    "ja": "乾燥の卓越"
+  },
+  "brewery.advancement.place_silo_copper.desc": {
+    "en": "Craft and place a Copper Silo",
+    "ja": "銅のサイロをクラフトして設置する"
+  },
+  "brewery.advancement.place_silo_wood": {
+    "en": "Drying Expertise",
+    "ja": "乾燥の熟練"
+  },
+  "brewery.advancement.place_silo_wood.desc": {
+    "en": "Craft and place a Wooden Silo",
+    "ja": "木のサイロをクラフトして設置する"
+  },
+  "brewery.advancement.root": {
+    "en": "Welcome to Brewery",
+    "ja": "Breweryへようこそ"
+  },
+  "brewery.advancement.root.desc": {
+    "en": "Thank you for installing Brewery!",
+    "ja": "Breweryをインストールしてくれてありがとう！"
+  },
+  "brewery.advancement.wild_crops": {
+    "en": "Wild Crops",
+    "ja": "野生の作物"
+  },
+  "brewery.advancement.wild_crops.desc": {
+    "en": "Find a Seed or Crop introduced by Brewery",
+    "ja": "Breweryが追加した種や作物を見つける"
+  },
+  "brewery.container.cabinet": {
+    "en": "Cabinet",
+    "ja": "キャビネット"
+  },
+  "brewery.sound.beer_elemental_ambient": {
+    "en": "Booze Ambient",
+    "ja": "ブーズの環境音"
+  },
+  "brewery.sound.beer_elemental_attack": {
+    "en": "Booze Attack",
+    "ja": "ブーズの攻撃音"
+  },
+  "brewery.sound.beer_elemental_death": {
+    "en": "Booze Dying",
+    "ja": "ブーズの断末魔"
+  },
+  "brewery.sound.beer_elemental_hurt": {
+    "en": "Booze Hurt",
+    "ja": "ブーズのダメージ音"
+  },
+  "brewery.sound.breath": {
+    "en": "Breath",
+    "ja": "呼吸音"
+  },
+  "brewery.sound.brewstation_ambient": {
+    "en": "Brewstation hums",
+    "ja": "醸造ステーションのうなり音"
+  },
+  "brewery.sound.brewstation_kettle": {
+    "en": "Bubbles pop",
+    "ja": "泡がはじける音"
+  },
+  "brewery.sound.brewstation_oven": {
+    "en": "Oven crackles",
+    "ja": "オーブンのパチパチ音"
+  },
+  "brewery.sound.brewstation_timer": {
+    "en": "Timer ticking",
+    "ja": "タイマーの音"
+  },
+  "brewery.sound.brewstation_whistle": {
+    "en": "Whistle whistles",
+    "ja": "ホイッスルの音"
+  },
+  "brewery.sound.cabinet_close": {
+    "en": "Closing Cabinet",
+    "ja": "キャビネットを閉じる音"
+  },
+  "brewery.sound.cabinet_open": {
+    "en": "Opening Cabinet",
+    "ja": "キャビネットを開ける音"
+  },
+  "brewery.sound.drawer_close": {
+    "en": "Closing Drawer",
+    "ja": "引き出しを閉じる音"
+  },
+  "brewery.sound.drawer_open": {
+    "en": "Opening Drawer",
+    "ja": "引き出しを開ける音"
+  },
+  "brewery.sound.timer_ticking": {
+    "en": "Timer Ticking",
+    "ja": "タイマーの音"
+  },
+  "disclaimer.brewery.alcohol": {
+    "en": " Pixel pints are for fun,\nkeep real-world drinking in check",
+    "ja": "ピクセルのビールはあくまで楽しみのため、\n現実の飲酒は節度を守りましょう"
+  },
+  "disclaimer.brewery.disclaimer": {
+    "en": "Brewery Disclaimer",
+    "ja": "Brewery免責事項"
+  },
+  "disclaimer.brewery.drive": {
+    "en": "Brewery brews are a blast -\nbut real-life responsibilities come first",
+    "ja": "Breweryの醸造は最高に楽しい -\nでも現実の責任が最優先"
+  },
+  "disclaimer.brewery.drugs": {
+    "en": "Cheers to virtual brews!\nreal-world drinking responsibility is key",
+    "ja": "仮想のビールに乾杯！\n現実世界での責任ある飲酒を心がけよう"
+  },
+  "effect.brewery.blackout": {
+    "en": "Blackout",
+    "ja": "ブラックアウト"
+  },
+  "effect.brewery.drunk": {
+    "en": "Intoxication",
+    "ja": "酩酊"
+  },
+  "effect.brewery.haley": {
+    "en": "Amorous Glide",
+    "ja": "アモラスグライド"
+  },
+  "effect.brewery.healingtouch": {
+    "en": "Healing Touch",
+    "ja": "ヒーリングタッチ"
+  },
+  "effect.brewery.partystarter": {
+    "en": "Partystarter",
+    "ja": "パーティースターター"
+  },
+  "effect.brewery.pintcharisma": {
+    "en": "Pint Charisma",
+    "ja": "パイントカリスマ"
+  },
+  "effect.brewery.protectivetouch": {
+    "en": "Protective Touch",
+    "ja": "プロテクティブタッチ"
+  },
+  "effect.brewery.renewingtouch": {
+    "en": "Renewing Touch",
+    "ja": "リニューイングタッチ"
+  },
+  "effect.brewery.saturated": {
+    "en": "Saturated",
+    "ja": "満腹"
+  },
+  "effect.brewery.snowwhite": {
+    "en": "Snow White",
+    "ja": "スノーホワイト"
+  },
+  "effect.brewery.toxictouch": {
+    "en": "Toxic Touch",
+    "ja": "トクシックタッチ"
+  },
+  "entity.brewery.beer_elemental": {
+    "en": "Booze",
+    "ja": "ブーズ"
+  },
+  "entity.brewery.hanging_rope": {
+    "en": "Hanging Rope",
+    "ja": "垂れたロープ"
+  },
+  "entity.brewery.rope_collision": {
+    "en": "Rope",
+    "ja": "ロープ"
+  },
+  "entity.brewery.rope_knot": {
+    "en": "Rope Knot",
+    "ja": "ロープの結び目"
+  },
+  "entity.minecraft.villager.brewer": {
+    "en": "Brewmaster",
+    "ja": "醸造マスター"
+  },
+  "entity.minecraft.villager.brewery.brewer": {
+    "en": "Brewmaster",
+    "ja": "醸造マスター"
+  },
+  "item.brewery.barley": {
+    "en": "Barley",
+    "ja": "大麦"
+  },
+  "item.brewery.beer_elemental_spawn_egg": {
+    "en": "Booze Spawn Keg",
+    "ja": "ブーズのスポーン樽"
+  },
+  "item.brewery.beer_standard": {
+    "en": "Beer Standard",
+    "ja": "ビアスタンダード"
+  },
+  "item.brewery.breathalyzer": {
+    "en": "Breathalyzer",
+    "ja": "アルコール検知器"
+  },
+  "item.brewery.brewfest_blouse": {
+    "en": "Brewfest Blouse",
+    "ja": "ブリューフェストブラウス"
+  },
+  "item.brewery.brewfest_boots": {
+    "en": "Brewfest Boots",
+    "ja": "ブリューフェストブーツ"
+  },
+  "item.brewery.brewfest_dress": {
+    "en": "Brewfest Dress",
+    "ja": "ブリューフェストドレス"
+  },
+  "item.brewery.brewfest_hat": {
+    "en": "Brewfest Hat",
+    "ja": "ブリューフェスト帽子"
+  },
+  "item.brewery.brewfest_hat_red": {
+    "en": "Brewfest Hat",
+    "ja": "ブリューフェスト帽子"
+  },
+  "item.brewery.brewfest_regalia": {
+    "en": "Brewfest Regalia",
+    "ja": "ブリューフェストの正装"
+  },
+  "item.brewery.brewfest_shoes": {
+    "en": "Brewfest Shoes",
+    "ja": "ブリューフェストシューズ"
+  },
+  "item.brewery.brewfest_trousers": {
+    "en": "Brewfest Trousers",
+    "ja": "ブリューフェストズボン"
+  },
+  "item.brewery.corn": {
+    "en": "Corn",
+    "ja": "トウモロコシ"
+  },
+  "item.brewery.hops": {
+    "en": "Hops",
+    "ja": "ホップ"
+  },
+  "item.brewery.pretzel": {
+    "en": "Pretzel",
+    "ja": "プレッツェル"
+  },
+  "item.brewery.rope": {
+    "en": "Rope",
+    "ja": "ロープ"
+  },
+  "item.brewery.sausage": {
+    "en": "Sausage",
+    "ja": "ソーセージ"
+  },
+  "itemGroup.brewery.creative_tab": {
+    "en": "[Let's Do] Brewery",
+    "ja": "[Let's Do] Brewery"
+  },
+  "rei.brewery.brewing_station_category": {
+    "en": "Brewingstation",
+    "ja": "醸造ステーション"
+  },
+  "rei.brewery.silo_category": {
+    "en": "Silo",
+    "ja": "サイロ"
+  },
+  "tooltip.brewery.beer_quality": {
+    "en": "Beer Quality: %s",
+    "ja": "ビールの品質: %s"
+  },
+  "tooltip.brewery.canbeplaced": {
+    "en": "Can be placed",
+    "ja": "設置可能"
+  },
+  "tooltip.brewery.canbeplacedwalls": {
+    "en": "Can be placed on Walls",
+    "ja": "壁に設置可能"
+  },
+  "tooltip.brewery.cantbeplacedhere": {
+    "en": "This Block cannot be placed here. It requires a 2x2x2 space",
+    "ja": "このブロックはここに設置できません。2x2x2の空間が必要です"
+  },
+  "tooltip.brewery.crafting": {
+    "en": "Crafting Ingredient",
+    "ja": "クラフト素材"
+  },
+  "tooltip.brewery.expandable": {
+    "en": "Expandable",
+    "ja": "拡張可能"
+  },
+  "tooltip.brewery.flowerpot": {
+    "en": "Can be reused as a Flower Pot",
+    "ja": "植木鉢として再利用可能"
+  },
+  "tooltip.brewery.ingredient": {
+    "en": "Crafting Ingredient",
+    "ja": "クラフト素材"
+  },
+  "tooltip.brewery.rope_1": {
+    "en": "Can be attached to Fence Posts and Tripwire Hooks",
+    "ja": "フェンスやトリップワイヤーフックに取り付け可能"
+  },
+  "tooltip.brewery.rope_2": {
+    "en": "Stabilization for hops",
+    "ja": "ホップの支柱として使う"
+  },
+  "tooltip.brewery.stuffed.duration.block.brewery.dumplings": {
+    "en": "Stuffed (5:00)",
+    "ja": "満腹 (5:00)"
+  },
+  "tooltip.brewery.stuffed.duration.block.brewery.fried_chicken": {
+    "en": "Stuffed (5:00)",
+    "ja": "満腹 (5:00)"
+  },
+  "tooltip.brewery.stuffed.duration.block.brewery.half_chicken": {
+    "en": "Stuffed (3:20)",
+    "ja": "満腹 (3:20)"
+  },
+  "tooltip.brewery.stuffed.duration.block.brewery.mashed_potatoes": {
+    "en": "Stuffed (3:20)",
+    "ja": "満腹 (3:20)"
+  },
+  "tooltip.brewery.stuffed.duration.block.brewery.pork_knuckle": {
+    "en": "Stuffed (3:20)",
+    "ja": "満腹 (3:20)"
+  },
+  "tooltip.brewery.stuffed.duration.block.brewery.potato_salad": {
+    "en": "Stuffed (5:00)",
+    "ja": "満腹 (5:00)"
+  },
+  "tooltip.brewery.stuffed.duration.item.brewery.pretzel": {
+    "en": "Stuffed (1:40)",
+    "ja": "満腹 (1:40)"
+  },
+  "tooltip.brewery.stuffed.duration.item.brewery.sausage": {
+    "en": "Stuffed (5:00)",
+    "ja": "満腹 (5:00)"
+  },
+  "tooltip.brewery.thankyou_1": {
+    "en": "A reward for completing all Achievements",
+    "ja": "全ての実績達成の報酬"
+  },
+  "tooltip.brewery.thankyou_2": {
+    "en": "When placed:",
+    "ja": "設置すると:"
+  },
+  "tooltip.brewery.thankyou_3": {
+    "en": "Thank you for playing Brewery!",
+    "ja": "Breweryをプレイしてくれてありがとう！"
+  },
+  "tooltip.brewery.thankyou_4": {
+    "en": "Grants Dig Speed II in a radius of 8 blocks",
+    "ja": "半径8ブロック以内に採掘速度上昇IIを付与"
+  },
+  "tooltip.brewery.workstation": {
+    "en": "Workstation for Villagers",
+    "ja": "村人用の作業台"
+  },
+  "tooltip.brewfest.brewfest_effect": {
+    "en": "You look wonderful! You are fortified and immune to the intoxication effect",
+    "ja": "とても素敵に見える！身体が強化され、酩酊効果への耐性を得ている"
+  },
+  "tooltip.brewfest.brewfest_set": {
+    "en": "Brewfest Garb",
+    "ja": "ブリューフェストの衣装"
+  },
+  "tooltip.brewfest.brewfest_seteffect": {
+    "en": "Set Bonus:",
+    "ja": "セットボーナス:"
+  },
+  "tooltip.brewfest.brewfestboots": {
+    "en": "[Brewfest Boots]",
+    "ja": "【ブリューフェストブーツ】"
+  },
+  "tooltip.brewfest.brewfestbreastplate": {
+    "en": "[Brewfest Garment]",
+    "ja": "【ブリューフェストの衣】"
+  },
+  "tooltip.brewfest.brewfestdrop": {
+    "en": "Sold by Brewmaster Villagers",
+    "ja": "醸造マスター村人が販売"
+  },
+  "tooltip.brewfest.brewfesthelmet": {
+    "en": "[Brewfest Hat]",
+    "ja": "【ブリューフェスト帽子】"
+  },
+  "tooltip.brewfest.brewfestleggings": {
+    "en": "[Brewfest Pants]",
+    "ja": "【ブリューフェストズボン】"
+  }
+}

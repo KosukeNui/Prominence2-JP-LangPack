@@ -1,0 +1,30 @@
+{
+  "config.kleeslabs.disabledCompat": {
+    "en": "Disabled Compatibility",
+    "ja": "無効化する互換MOD"
+  },
+  "config.kleeslabs.disabledCompat.tooltip": {
+    "en": "IDs of mods whose compatibility should be disabled.",
+    "ja": "互換機能を無効化するMODのID一覧。"
+  },
+  "config.kleeslabs.dumpSlabs": {
+    "en": "Debug Dump Slabs",
+    "ja": "デバッグ用スラブ一覧出力"
+  },
+  "config.kleeslabs.dumpSlabs.tooltip": {
+    "en": "For development purposes. Set to true to have KleeSlabs dump a list of items containing the word 'slab' in their name upon world load.",
+    "ja": "開発者向け機能です。trueに設定すると、ワールド読み込み時に名前に「slab」を含むアイテムの一覧をKleeSlabsが出力します。"
+  },
+  "config.kleeslabs.mode": {
+    "en": "Mode",
+    "ja": "モード"
+  },
+  "config.kleeslabs.mode.tooltip": {
+    "en": "Control whether KleeSlabs should trigger ALWAYS, ONLY_WHEN_SNEAKING or ONLY_WHEN_NOT_SNEAKING",
+    "ja": "KleeSlabsの発動条件をALWAYS（常時）・ONLY_WHEN_SNEAKING（しゃがみ時のみ）・ONLY_WHEN_NOT_SNEAKING（しゃがんでいない時のみ）から選択します"
+  },
+  "config.kleeslabs.title": {
+    "en": "KleeSlabs",
+    "ja": "KleeSlabs"
+  }
+}

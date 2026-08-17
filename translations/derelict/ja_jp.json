@@ -1,0 +1,978 @@
+{
+  "block.derelict.acacia_cover_board": {
+    "en": "Acacia Cover Board",
+    "ja": "アカシアの羽目板"
+  },
+  "block.derelict.arachnite": {
+    "en": "Arachnite",
+    "ja": "アラクナイト"
+  },
+  "block.derelict.arachnite_button": {
+    "en": "Arachnite Button",
+    "ja": "アラクナイトのボタン"
+  },
+  "block.derelict.arachnite_pressure_plate": {
+    "en": "Arachnite Pressure Plate",
+    "ja": "アラクナイトの感圧板"
+  },
+  "block.derelict.arachnite_slab": {
+    "en": "Arachnite Slab",
+    "ja": "アラクナイトのハーフブロック"
+  },
+  "block.derelict.arachnite_stairs": {
+    "en": "Arachnite Stairs",
+    "ja": "アラクナイトの階段"
+  },
+  "block.derelict.arachnite_wall": {
+    "en": "Arachnite Wall",
+    "ja": "アラクナイトの塀"
+  },
+  "block.derelict.bamboo_cover_board": {
+    "en": "Bamboo Cover Board",
+    "ja": "竹の羽目板"
+  },
+  "block.derelict.birch_cover_board": {
+    "en": "Birch Cover Board",
+    "ja": "シラカバの羽目板"
+  },
+  "block.derelict.burned_button": {
+    "en": "Burned Button",
+    "ja": "焼けたボタン"
+  },
+  "block.derelict.burned_cover_board": {
+    "en": "Burned Cover Board",
+    "ja": "焼けた羽目板"
+  },
+  "block.derelict.burned_door": {
+    "en": "Burned Door",
+    "ja": "焼けた扉"
+  },
+  "block.derelict.burned_fence": {
+    "en": "Burned Fence",
+    "ja": "焼けたフェンス"
+  },
+  "block.derelict.burned_fence_gate": {
+    "en": "Burned Fence Gate",
+    "ja": "焼けたフェンスゲート"
+  },
+  "block.derelict.burned_grass": {
+    "en": "Burned Grass",
+    "ja": "焼けた草"
+  },
+  "block.derelict.burned_grass_block": {
+    "en": "Burned Grass Block",
+    "ja": "焼けた草ブロック"
+  },
+  "block.derelict.burned_leaves": {
+    "en": "Burned Leaves",
+    "ja": "焼けた葉"
+  },
+  "block.derelict.burned_log": {
+    "en": "Burned Log",
+    "ja": "焼けた原木"
+  },
+  "block.derelict.burned_planks": {
+    "en": "Burned Planks",
+    "ja": "焼けた板材"
+  },
+  "block.derelict.burned_pressure_plate": {
+    "en": "Burned Pressure Plate",
+    "ja": "焼けた感圧板"
+  },
+  "block.derelict.burned_sign": {
+    "en": "Burned Sign",
+    "ja": "焼けた看板"
+  },
+  "block.derelict.burned_slab": {
+    "en": "Burned Slab",
+    "ja": "焼けたハーフブロック"
+  },
+  "block.derelict.burned_stairs": {
+    "en": "Burned Stairs",
+    "ja": "焼けた階段"
+  },
+  "block.derelict.burned_trapdoor": {
+    "en": "Burned Trapdoor",
+    "ja": "焼けたトラップドア"
+  },
+  "block.derelict.burned_wall_sign": {
+    "en": "Burned Wall Sign",
+    "ja": "焼けた壁掛け看板"
+  },
+  "block.derelict.burned_wood": {
+    "en": "Burned Wood",
+    "ja": "焼けた木材"
+  },
+  "block.derelict.cherry_cover_board": {
+    "en": "Cherry Cover Board",
+    "ja": "サクラの羽目板"
+  },
+  "block.derelict.corner_cobweb": {
+    "en": "Corner Cobweb",
+    "ja": "角のクモの巣"
+  },
+  "block.derelict.crimson_cover_board": {
+    "en": "Crimson Cover Board",
+    "ja": "真紅の木の羽目板"
+  },
+  "block.derelict.crossed_acacia_cover_boards": {
+    "en": "Crossed Acacia Cover Boards",
+    "ja": "交差したアカシアの羽目板"
+  },
+  "block.derelict.crossed_bamboo_cover_boards": {
+    "en": "Crossed Bamboo Cover Boards",
+    "ja": "交差した竹の羽目板"
+  },
+  "block.derelict.crossed_birch_cover_boards": {
+    "en": "Crossed Birch Cover Boards",
+    "ja": "交差したシラカバの羽目板"
+  },
+  "block.derelict.crossed_burned_cover_boards": {
+    "en": "Crossed Burned Cover Boards",
+    "ja": "交差した焼けたの羽目板"
+  },
+  "block.derelict.crossed_cherry_cover_boards": {
+    "en": "Crossed Cherry Cover Boards",
+    "ja": "交差したサクラの羽目板"
+  },
+  "block.derelict.crossed_crimson_cover_boards": {
+    "en": "Crossed Crimson Cover Boards",
+    "ja": "交差した真紅の木の羽目板"
+  },
+  "block.derelict.crossed_dark_oak_cover_boards": {
+    "en": "Crossed Dark Oak Cover Boards",
+    "ja": "交差したダークオークの羽目板"
+  },
+  "block.derelict.crossed_jungle_cover_boards": {
+    "en": "Crossed Jungle Cover Boards",
+    "ja": "交差したジャングルの羽目板"
+  },
+  "block.derelict.crossed_mangrove_cover_boards": {
+    "en": "Crossed Mangrove Cover Boards",
+    "ja": "交差したマングローブの羽目板"
+  },
+  "block.derelict.crossed_oak_cover_boards": {
+    "en": "Crossed Oak Cover Boards",
+    "ja": "交差したオークの羽目板"
+  },
+  "block.derelict.crossed_spruce_cover_boards": {
+    "en": "Crossed Spruce Cover Boards",
+    "ja": "交差したトウヒの羽目板"
+  },
+  "block.derelict.crossed_warped_cover_boards": {
+    "en": "Crossed Warped Cover Boards",
+    "ja": "交差した歪んだ木の羽目板"
+  },
+  "block.derelict.cut_noctisteel": {
+    "en": "Cut Noctisteel",
+    "ja": "カットされたノクティスティール"
+  },
+  "block.derelict.cut_noctisteel_slab": {
+    "en": "Cut Noctisteel Slab",
+    "ja": "カットされたノクティスティールのハーフブロック"
+  },
+  "block.derelict.cut_noctisteel_stairs": {
+    "en": "Cut Noctisteel Stairs",
+    "ja": "カットされたノクティスティールの階段"
+  },
+  "block.derelict.dark_oak_cover_board": {
+    "en": "Dark Oak Cover Board",
+    "ja": "ダークオークの羽目板"
+  },
+  "block.derelict.double_acacia_cover_boards": {
+    "en": "Double Acacia Cover Boards",
+    "ja": "二重のアカシアの羽目板"
+  },
+  "block.derelict.double_bamboo_cover_boards": {
+    "en": "Double Bamboo Cover Boards",
+    "ja": "二重の竹の羽目板"
+  },
+  "block.derelict.double_birch_cover_boards": {
+    "en": "Double Birch Cover Boards",
+    "ja": "二重のシラカバの羽目板"
+  },
+  "block.derelict.double_burned_cover_boards": {
+    "en": "Double Burned Cover Boards",
+    "ja": "二重の焼けたの羽目板"
+  },
+  "block.derelict.double_cherry_cover_boards": {
+    "en": "Double Cherry Cover Boards",
+    "ja": "二重のサクラの羽目板"
+  },
+  "block.derelict.double_crimson_cover_boards": {
+    "en": "Double Crimson Cover Boards",
+    "ja": "二重の真紅の木の羽目板"
+  },
+  "block.derelict.double_dark_oak_cover_boards": {
+    "en": "Double Dark Oak Cover Boards",
+    "ja": "二重のダークオークの羽目板"
+  },
+  "block.derelict.double_jungle_cover_boards": {
+    "en": "Double Jungle Cover Boards",
+    "ja": "二重のジャングルの羽目板"
+  },
+  "block.derelict.double_mangrove_cover_boards": {
+    "en": "Double Mangrove Cover Boards",
+    "ja": "二重のマングローブの羽目板"
+  },
+  "block.derelict.double_oak_cover_boards": {
+    "en": "Double Oak Cover Boards",
+    "ja": "二重のオークの羽目板"
+  },
+  "block.derelict.double_spruce_cover_boards": {
+    "en": "Double Spruce Cover Boards",
+    "ja": "二重のトウヒの羽目板"
+  },
+  "block.derelict.double_warped_cover_boards": {
+    "en": "Double Warped Cover Boards",
+    "ja": "二重の歪んだ木の羽目板"
+  },
+  "block.derelict.dried_grass": {
+    "en": "Dried Grass",
+    "ja": "枯れた草"
+  },
+  "block.derelict.dried_grass_block": {
+    "en": "Dried Grass Block",
+    "ja": "枯れた草ブロック"
+  },
+  "block.derelict.extinguished_end_rod": {
+    "en": "Extinguished End Rod",
+    "ja": "消えたエンドロッド"
+  },
+  "block.derelict.extinguished_glowstone": {
+    "en": "Extinguished Glowstone",
+    "ja": "消えたグロウストーン"
+  },
+  "block.derelict.extinguished_lantern": {
+    "en": "Extinguished Lantern",
+    "ja": "消えたランタン"
+  },
+  "block.derelict.extinguished_ochre_froglight": {
+    "en": "Extinguished Ochre Froglight",
+    "ja": "消えたオークル色のカエルの光"
+  },
+  "block.derelict.extinguished_pearlescent_froglight": {
+    "en": "Extinguished Pearlescent Froglight",
+    "ja": "消えた真珠色のカエルの光"
+  },
+  "block.derelict.extinguished_sea_lantern": {
+    "en": "Extinguished Sea Lantern",
+    "ja": "消えたシーランタン"
+  },
+  "block.derelict.extinguished_shroomlight": {
+    "en": "Extinguished Shroomlight",
+    "ja": "消えたシュルームライト"
+  },
+  "block.derelict.extinguished_verdant_froglight": {
+    "en": "Extinguished Verdant Froglight",
+    "ja": "消えた緑色のカエルの光"
+  },
+  "block.derelict.fancy_cobweb": {
+    "en": "Fancy Cobweb",
+    "ja": "装飾クモの巣"
+  },
+  "block.derelict.fancy_cobweb.disabled_tooltip": {
+    "en": "",
+    "ja": ""
+  },
+  "block.derelict.fancy_cobweb_with_spider_nest": {
+    "en": "Fancy Cobweb With Spider Nest",
+    "ja": "クモの巣の卵袋付き装飾クモの巣"
+  },
+  "block.derelict.fancy_corner_cobweb": {
+    "en": "Fancy Corner Cobweb",
+    "ja": "角の装飾クモの巣"
+  },
+  "block.derelict.flickering_end_rod": {
+    "en": "Flickering End Rod",
+    "ja": "点滅するエンドロッド"
+  },
+  "block.derelict.flickering_glowstone": {
+    "en": "Flickering Glowstone",
+    "ja": "点滅するグロウストーン"
+  },
+  "block.derelict.flickering_jack_o_lantern": {
+    "en": "Flickering Jack o'Lantern",
+    "ja": "点滅するジャック・オ・ランタン"
+  },
+  "block.derelict.flickering_lantern": {
+    "en": "Flickering Lantern",
+    "ja": "点滅するランタン"
+  },
+  "block.derelict.flickering_ochre_froglight": {
+    "en": "Flickering Ochre Froglight",
+    "ja": "点滅するオークル色のカエルの光"
+  },
+  "block.derelict.flickering_pearlescent_froglight": {
+    "en": "Flickering Pearlescent Froglight",
+    "ja": "点滅する真珠色のカエルの光"
+  },
+  "block.derelict.flickering_redstone_lamp": {
+    "en": "Flickering Redstone Lamp",
+    "ja": "点滅するレッドストーンランプ"
+  },
+  "block.derelict.flickering_sea_lantern": {
+    "en": "Flickering Sea Lantern",
+    "ja": "点滅するシーランタン"
+  },
+  "block.derelict.flickering_shroomlight": {
+    "en": "Flickering Shroomlight",
+    "ja": "点滅するシュルームライト"
+  },
+  "block.derelict.flickering_soul_lantern": {
+    "en": "Flickering Soul Lantern",
+    "ja": "点滅するソウルランタン"
+  },
+  "block.derelict.flickering_verdant_froglight": {
+    "en": "Flickering Verdant Froglight",
+    "ja": "点滅する緑色のカエルの光"
+  },
+  "block.derelict.jungle_cover_board": {
+    "en": "Jungle Cover Board",
+    "ja": "ジャングルの羽目板"
+  },
+  "block.derelict.mangrove_cover_board": {
+    "en": "Mangrove Cover Board",
+    "ja": "マングローブの羽目板"
+  },
+  "block.derelict.noctisteel_barbed_wire": {
+    "en": "Noctisteel Barbed Wire",
+    "ja": "ノクティスティールの有刺鉄線"
+  },
+  "block.derelict.noctisteel_beam": {
+    "en": "Noctisteel Beam",
+    "ja": "ノクティスティールの梁"
+  },
+  "block.derelict.noctisteel_block": {
+    "en": "Noctisteel Block",
+    "ja": "ノクティスティールブロック"
+  },
+  "block.derelict.noctisteel_chain": {
+    "en": "Noctisteel Chain",
+    "ja": "ノクティスティールの鎖"
+  },
+  "block.derelict.noctisteel_chain_link_fence": {
+    "en": "Noctisteel Chain Link Fence",
+    "ja": "ノクティスティールのフェンス"
+  },
+  "block.derelict.noctisteel_grate": {
+    "en": "Noctisteel Grate",
+    "ja": "ノクティスティールの格子"
+  },
+  "block.derelict.noctisteel_ladder": {
+    "en": "Noctisteel Ladder",
+    "ja": "ノクティスティールのはしご"
+  },
+  "block.derelict.noctisteel_patch": {
+    "en": "Noctisteel Patch",
+    "ja": "ノクティスティールの当て板"
+  },
+  "block.derelict.noctisteel_pillar": {
+    "en": "Noctisteel Pillar",
+    "ja": "ノクティスティールの柱"
+  },
+  "block.derelict.noctisteel_sheet": {
+    "en": "Noctisteel Sheet",
+    "ja": "ノクティスティールの板"
+  },
+  "block.derelict.noctisteel_trapdoor": {
+    "en": "Noctisteel Trapdoor",
+    "ja": "ノクティスティールのトラップドア"
+  },
+  "block.derelict.oak_cover_board": {
+    "en": "Oak Cover Board",
+    "ja": "オークの羽目板"
+  },
+  "block.derelict.oxidized_cut_noctisteel": {
+    "en": "Oxidized Cut Noctisteel",
+    "ja": "カットされた酸化したノクティスティール"
+  },
+  "block.derelict.oxidized_cut_noctisteel_slab": {
+    "en": "Oxidized Cut Noctisteel Slab",
+    "ja": "カットされた酸化したノクティスティールのハーフブロック"
+  },
+  "block.derelict.oxidized_cut_noctisteel_stairs": {
+    "en": "Oxidized Cut Noctisteel Stairs",
+    "ja": "カットされた酸化したノクティスティールの階段"
+  },
+  "block.derelict.oxidized_noctisteel_barbed_wire": {
+    "en": "Oxidized Noctisteel Barbed Wire",
+    "ja": "酸化したノクティスティールの有刺鉄線"
+  },
+  "block.derelict.oxidized_noctisteel_beam": {
+    "en": "Oxidized Noctisteel Beam",
+    "ja": "酸化したノクティスティールの梁"
+  },
+  "block.derelict.oxidized_noctisteel_block": {
+    "en": "Oxidized Noctisteel Block",
+    "ja": "酸化したノクティスティールブロック"
+  },
+  "block.derelict.oxidized_noctisteel_chain": {
+    "en": "Oxidized Noctisteel Chain",
+    "ja": "酸化したノクティスティールの鎖"
+  },
+  "block.derelict.oxidized_noctisteel_chain_link_fence": {
+    "en": "Oxidized Noctisteel Chain Link Fence",
+    "ja": "酸化したノクティスティールのフェンス"
+  },
+  "block.derelict.oxidized_noctisteel_grate": {
+    "en": "Oxidized Noctisteel Grate",
+    "ja": "酸化したノクティスティールの格子"
+  },
+  "block.derelict.oxidized_noctisteel_ladder": {
+    "en": "Oxidized Noctisteel Ladder",
+    "ja": "酸化したノクティスティールのはしご"
+  },
+  "block.derelict.oxidized_noctisteel_patch": {
+    "en": "Oxidized Noctisteel Patch",
+    "ja": "酸化したノクティスティールの当て板"
+  },
+  "block.derelict.oxidized_noctisteel_pillar": {
+    "en": "Oxidized Noctisteel Pillar",
+    "ja": "酸化したノクティスティールの柱"
+  },
+  "block.derelict.oxidized_noctisteel_sheet": {
+    "en": "Oxidized Noctisteel Sheet",
+    "ja": "酸化したノクティスティールの板"
+  },
+  "block.derelict.oxidized_noctisteel_trapdoor": {
+    "en": "Oxidized Noctisteel Trapdoor",
+    "ja": "酸化したノクティスティールのトラップドア"
+  },
+  "block.derelict.smoking_embers": {
+    "en": "Smoking Embers",
+    "ja": "煙る残り火"
+  },
+  "block.derelict.smoldering_embers": {
+    "en": "Smoldering Embers",
+    "ja": "くすぶる残り火"
+  },
+  "block.derelict.smoldering_leaves": {
+    "en": "Smoldering Leaves",
+    "ja": "くすぶる葉"
+  },
+  "block.derelict.spider_egg": {
+    "en": "Spider Egg",
+    "ja": "クモの卵"
+  },
+  "block.derelict.spider_egg_block": {
+    "en": "Spider Egg Block",
+    "ja": "クモの卵ブロック"
+  },
+  "block.derelict.spider_egg_cluster": {
+    "en": "Spider Egg Cluster",
+    "ja": "クモの卵の房"
+  },
+  "block.derelict.spider_molt": {
+    "en": "Spider Molt",
+    "ja": "クモの脱皮殻"
+  },
+  "block.derelict.spider_silk": {
+    "en": "Spider Silk",
+    "ja": "クモの糸"
+  },
+  "block.derelict.spider_silk_strand": {
+    "en": "Spider Silk Strand",
+    "ja": "クモの糸の房"
+  },
+  "block.derelict.spruce_cover_board": {
+    "en": "Spruce Cover Board",
+    "ja": "トウヒの羽目板"
+  },
+  "block.derelict.stripped_burned_log": {
+    "en": "Stripped Burned Log",
+    "ja": "樹皮を剥いだ焼けた原木"
+  },
+  "block.derelict.stripped_burned_wood": {
+    "en": "Stripped Burned Wood",
+    "ja": "樹皮を剥いだ焼けた木材"
+  },
+  "block.derelict.tall_burned_grass": {
+    "en": "Tall Burned Grass",
+    "ja": "背の高い焼けた草"
+  },
+  "block.derelict.tall_dried_grass": {
+    "en": "Tall Dried Grass",
+    "ja": "背の高い枯れた草"
+  },
+  "block.derelict.wall_cobweb": {
+    "en": "Wall Cobweb",
+    "ja": "壁のクモの巣"
+  },
+  "block.derelict.warped_cover_board": {
+    "en": "Warped Cover Board",
+    "ja": "歪んだ木の羽目板"
+  },
+  "block.derelict.waxed_cut_noctisteel": {
+    "en": "Waxed Cut Noctisteel",
+    "ja": "カットされたろう引きのノクティスティール"
+  },
+  "block.derelict.waxed_cut_noctisteel_slab": {
+    "en": "Waxed Cut Noctisteel Slab",
+    "ja": "カットされたろう引きのノクティスティールのハーフブロック"
+  },
+  "block.derelict.waxed_cut_noctisteel_stairs": {
+    "en": "Waxed Cut Noctisteel Stairs",
+    "ja": "カットされたろう引きのノクティスティールの階段"
+  },
+  "block.derelict.waxed_noctisteel_barbed_wire": {
+    "en": "Waxed Noctisteel Barbed Wire",
+    "ja": "ろう引きのノクティスティールの有刺鉄線"
+  },
+  "block.derelict.waxed_noctisteel_beam": {
+    "en": "Waxed Noctisteel Beam",
+    "ja": "ろう引きのノクティスティールの梁"
+  },
+  "block.derelict.waxed_noctisteel_block": {
+    "en": "Waxed Noctisteel Block",
+    "ja": "ろう引きのノクティスティールブロック"
+  },
+  "block.derelict.waxed_noctisteel_chain": {
+    "en": "Waxed Noctisteel Chain",
+    "ja": "ろう引きのノクティスティールの鎖"
+  },
+  "block.derelict.waxed_noctisteel_chain_link_fence": {
+    "en": "Waxed Noctisteel Chain Link Fence",
+    "ja": "ろう引きのノクティスティールのフェンス"
+  },
+  "block.derelict.waxed_noctisteel_grate": {
+    "en": "Waxed Noctisteel Grate",
+    "ja": "ろう引きのノクティスティールの格子"
+  },
+  "block.derelict.waxed_noctisteel_ladder": {
+    "en": "Waxed Noctisteel Ladder",
+    "ja": "ろう引きのノクティスティールのはしご"
+  },
+  "block.derelict.waxed_noctisteel_patch": {
+    "en": "Waxed Noctisteel Patch",
+    "ja": "ろう引きのノクティスティールの当て板"
+  },
+  "block.derelict.waxed_noctisteel_pillar": {
+    "en": "Waxed Noctisteel Pillar",
+    "ja": "ろう引きのノクティスティールの柱"
+  },
+  "block.derelict.waxed_noctisteel_sheet": {
+    "en": "Waxed Noctisteel Sheet",
+    "ja": "ろう引きのノクティスティールの板"
+  },
+  "block.derelict.waxed_noctisteel_trapdoor": {
+    "en": "Waxed Noctisteel Trapdoor",
+    "ja": "ろう引きのノクティスティールのトラップドア"
+  },
+  "block.derelict.waxed_oxidized_cut_noctisteel": {
+    "en": "Waxed Oxidized Cut Noctisteel",
+    "ja": "カットされたろう引きの酸化したノクティスティール"
+  },
+  "block.derelict.waxed_oxidized_cut_noctisteel_slab": {
+    "en": "Waxed Oxidized Cut Noctisteel Slab",
+    "ja": "カットされたろう引きの酸化したノクティスティールのハーフブロック"
+  },
+  "block.derelict.waxed_oxidized_cut_noctisteel_stairs": {
+    "en": "Waxed Oxidized Cut Noctisteel Stairs",
+    "ja": "カットされたろう引きの酸化したノクティスティールの階段"
+  },
+  "block.derelict.waxed_oxidized_noctisteel_barbed_wire": {
+    "en": "Waxed Oxidized Noctisteel Barbed Wire",
+    "ja": "ろう引きの酸化したノクティスティールの有刺鉄線"
+  },
+  "block.derelict.waxed_oxidized_noctisteel_beam": {
+    "en": "Waxed Oxidized Noctisteel Beam",
+    "ja": "ろう引きの酸化したノクティスティールの梁"
+  },
+  "block.derelict.waxed_oxidized_noctisteel_block": {
+    "en": "Waxed Oxidized Noctisteel Block",
+    "ja": "ろう引きの酸化したノクティスティールブロック"
+  },
+  "block.derelict.waxed_oxidized_noctisteel_chain": {
+    "en": "Waxed Oxidized Noctisteel Chain",
+    "ja": "ろう引きの酸化したノクティスティールの鎖"
+  },
+  "block.derelict.waxed_oxidized_noctisteel_chain_link_fence": {
+    "en": "Waxed Oxidized Noctisteel Chain Link Fence",
+    "ja": "ろう引きの酸化したノクティスティールのフェンス"
+  },
+  "block.derelict.waxed_oxidized_noctisteel_grate": {
+    "en": "Waxed Oxidized Noctisteel Grate",
+    "ja": "ろう引きの酸化したノクティスティールの格子"
+  },
+  "block.derelict.waxed_oxidized_noctisteel_ladder": {
+    "en": "Waxed Oxidized Noctisteel Ladder",
+    "ja": "ろう引きの酸化したノクティスティールのはしご"
+  },
+  "block.derelict.waxed_oxidized_noctisteel_patch": {
+    "en": "Waxed Oxidized Noctisteel Patch",
+    "ja": "ろう引きの酸化したノクティスティールの当て板"
+  },
+  "block.derelict.waxed_oxidized_noctisteel_pillar": {
+    "en": "Waxed Oxidized Noctisteel Pillar",
+    "ja": "ろう引きの酸化したノクティスティールの柱"
+  },
+  "block.derelict.waxed_oxidized_noctisteel_sheet": {
+    "en": "Waxed Oxidized Noctisteel Sheet",
+    "ja": "ろう引きの酸化したノクティスティールの板"
+  },
+  "block.derelict.waxed_oxidized_noctisteel_trapdoor": {
+    "en": "Waxed Oxidized Noctisteel Trapdoor",
+    "ja": "ろう引きの酸化したノクティスティールのトラップドア"
+  },
+  "block.derelict.waxed_weathered_cut_noctisteel": {
+    "en": "Waxed Weathered Cut Noctisteel",
+    "ja": "カットされたろう引きの風化したノクティスティール"
+  },
+  "block.derelict.waxed_weathered_cut_noctisteel_slab": {
+    "en": "Waxed Weathered Cut Noctisteel Slab",
+    "ja": "カットされたろう引きの風化したノクティスティールのハーフブロック"
+  },
+  "block.derelict.waxed_weathered_cut_noctisteel_stairs": {
+    "en": "Waxed Weathered Cut Noctisteel Stairs",
+    "ja": "カットされたろう引きの風化したノクティスティールの階段"
+  },
+  "block.derelict.waxed_weathered_noctisteel_barbed_wire": {
+    "en": "Waxed Weathered Noctisteel Barbed Wire",
+    "ja": "ろう引きの風化したノクティスティールの有刺鉄線"
+  },
+  "block.derelict.waxed_weathered_noctisteel_beam": {
+    "en": "Waxed Weathered Noctisteel Beam",
+    "ja": "ろう引きの風化したノクティスティールの梁"
+  },
+  "block.derelict.waxed_weathered_noctisteel_block": {
+    "en": "Waxed Weathered Noctisteel Block",
+    "ja": "ろう引きの風化したノクティスティールブロック"
+  },
+  "block.derelict.waxed_weathered_noctisteel_chain": {
+    "en": "Waxed Weathered Noctisteel Chain",
+    "ja": "ろう引きの風化したノクティスティールの鎖"
+  },
+  "block.derelict.waxed_weathered_noctisteel_chain_link_fence": {
+    "en": "Waxed Weathered Noctisteel Chain Link Fence",
+    "ja": "ろう引きの風化したノクティスティールのフェンス"
+  },
+  "block.derelict.waxed_weathered_noctisteel_grate": {
+    "en": "Waxed Weathered Noctisteel Grate",
+    "ja": "ろう引きの風化したノクティスティールの格子"
+  },
+  "block.derelict.waxed_weathered_noctisteel_ladder": {
+    "en": "Waxed Weathered Noctisteel Ladder",
+    "ja": "ろう引きの風化したノクティスティールのはしご"
+  },
+  "block.derelict.waxed_weathered_noctisteel_patch": {
+    "en": "Waxed Weathered Noctisteel Patch",
+    "ja": "ろう引きの風化したノクティスティールの当て板"
+  },
+  "block.derelict.waxed_weathered_noctisteel_pillar": {
+    "en": "Waxed Weathered Noctisteel Pillar",
+    "ja": "ろう引きの風化したノクティスティールの柱"
+  },
+  "block.derelict.waxed_weathered_noctisteel_sheet": {
+    "en": "Waxed Weathered Noctisteel Sheet",
+    "ja": "ろう引きの風化したノクティスティールの板"
+  },
+  "block.derelict.waxed_weathered_noctisteel_trapdoor": {
+    "en": "Waxed Weathered Noctisteel Trapdoor",
+    "ja": "ろう引きの風化したノクティスティールのトラップドア"
+  },
+  "block.derelict.weathered_cut_noctisteel": {
+    "en": "Weathered Cut Noctisteel",
+    "ja": "カットされた風化したノクティスティール"
+  },
+  "block.derelict.weathered_cut_noctisteel_slab": {
+    "en": "Weathered Cut Noctisteel Slab",
+    "ja": "カットされた風化したノクティスティールのハーフブロック"
+  },
+  "block.derelict.weathered_cut_noctisteel_stairs": {
+    "en": "Weathered Cut Noctisteel Stairs",
+    "ja": "カットされた風化したノクティスティールの階段"
+  },
+  "block.derelict.weathered_noctisteel_barbed_wire": {
+    "en": "Weathered Noctisteel Barbed Wire",
+    "ja": "風化したノクティスティールの有刺鉄線"
+  },
+  "block.derelict.weathered_noctisteel_beam": {
+    "en": "Weathered Noctisteel Beam",
+    "ja": "風化したノクティスティールの梁"
+  },
+  "block.derelict.weathered_noctisteel_block": {
+    "en": "Weathered Noctisteel Block",
+    "ja": "風化したノクティスティールブロック"
+  },
+  "block.derelict.weathered_noctisteel_chain": {
+    "en": "Weathered Noctisteel Chain",
+    "ja": "風化したノクティスティールの鎖"
+  },
+  "block.derelict.weathered_noctisteel_chain_link_fence": {
+    "en": "Weathered Noctisteel Chain Link Fence",
+    "ja": "風化したノクティスティールのフェンス"
+  },
+  "block.derelict.weathered_noctisteel_grate": {
+    "en": "Weathered Noctisteel Grate",
+    "ja": "風化したノクティスティールの格子"
+  },
+  "block.derelict.weathered_noctisteel_ladder": {
+    "en": "Weathered Noctisteel Ladder",
+    "ja": "風化したノクティスティールのはしご"
+  },
+  "block.derelict.weathered_noctisteel_patch": {
+    "en": "Weathered Noctisteel Patch",
+    "ja": "風化したノクティスティールの当て板"
+  },
+  "block.derelict.weathered_noctisteel_pillar": {
+    "en": "Weathered Noctisteel Pillar",
+    "ja": "風化したノクティスティールの柱"
+  },
+  "block.derelict.weathered_noctisteel_sheet": {
+    "en": "Weathered Noctisteel Sheet",
+    "ja": "風化したノクティスティールの板"
+  },
+  "block.derelict.weathered_noctisteel_trapdoor": {
+    "en": "Weathered Noctisteel Trapdoor",
+    "ja": "風化したノクティスティールのトラップドア"
+  },
+  "category.derelict.aging": {
+    "en": "Aging",
+    "ja": "経年変化"
+  },
+  "effect.derelict.cobwebbed": {
+    "en": "Cobwebbed",
+    "ja": "クモの巣まみれ"
+  },
+  "entity.derelict.arachne": {
+    "en": "Arachne",
+    "ja": "アラクネ"
+  },
+  "entity.derelict.arachne_egg": {
+    "en": "Arachne Egg",
+    "ja": "アラクネの卵"
+  },
+  "entity.derelict.charming_spider": {
+    "en": "Charming Spider",
+    "ja": "チャーミングスパイダー"
+  },
+  "entity.derelict.daddy_long_legs": {
+    "en": "Daddy Long Legs",
+    "ja": "アシナガグモ"
+  },
+  "entity.derelict.jumping_spider": {
+    "en": "Jumping Spider",
+    "ja": "ハエトリグモ"
+  },
+  "entity.derelict.spiderling": {
+    "en": "Spiderling",
+    "ja": "小グモ"
+  },
+  "entity.derelict.spiny_spider": {
+    "en": "Spiny Spider",
+    "ja": "トゲグモ"
+  },
+  "entity.derelict.web_caster": {
+    "en": "Web Caster",
+    "ja": "ウェブキャスター"
+  },
+  "item.derelict.aging_staff": {
+    "en": "Aging Staff",
+    "ja": "経年変化の杖"
+  },
+  "item.derelict.arachnicannon": {
+    "en": "Arachnicannon",
+    "ja": "アラクニキャノン"
+  },
+  "item.derelict.arachnicannon.tooltip.eggs": {
+    "en": "Loaded Spider Eggs: %1$s/%2$s",
+    "ja": "装填済みクモの卵: %1$s/%2$s"
+  },
+  "item.derelict.arachnicannon.tooltip.no_eggs": {
+    "en": "Use on a Spider Egg to load it",
+    "ja": "クモの卵に使用して装填する"
+  },
+  "item.derelict.charming_spider_spawn_egg": {
+    "en": "Charming Spider Spawn Egg",
+    "ja": "チャーミングスパイダーのスポーンエッグ"
+  },
+  "item.derelict.daddy_long_legs_spawn_egg": {
+    "en": "Daddy Long Legs Spawn Egg",
+    "ja": "アシナガグモのスポーンエッグ"
+  },
+  "item.derelict.jumping_spider_spawn_egg": {
+    "en": "Jumping Spider Spawn Egg",
+    "ja": "ハエトリグモのスポーンエッグ"
+  },
+  "item.derelict.netwalkers": {
+    "en": "Netwalkers",
+    "ja": "ネットウォーカー"
+  },
+  "item.derelict.spider_caves_boss_arena_map": {
+    "en": "Spider Mother's Lair Map",
+    "ja": "クモの母の巣窟の地図"
+  },
+  "item.derelict.spider_pheromone_gland": {
+    "en": "Spider Pheromone Gland",
+    "ja": "クモのフェロモン腺"
+  },
+  "item.derelict.spider_silk_bola": {
+    "en": "Spider Silk Bola",
+    "ja": "クモの糸のボーラ"
+  },
+  "item.derelict.spider_silk_gland": {
+    "en": "Spider Silk Gland",
+    "ja": "クモの糸腺"
+  },
+  "item.derelict.spiderling_in_a_bucket": {
+    "en": "Spiderling in a Bucket",
+    "ja": "バケツ入り小グモ"
+  },
+  "item.derelict.spiny_spider_spawn_egg": {
+    "en": "Spiny Spider Spawn Egg",
+    "ja": "トゲグモのスポーンエッグ"
+  },
+  "item.derelict.waxing_staff": {
+    "en": "Waxing Staff",
+    "ja": "ろう引きの杖"
+  },
+  "item.derelict.web_caster_spawn_egg": {
+    "en": "Web Caster Spawn Egg",
+    "ja": "ウェブキャスターのスポーンエッグ"
+  },
+  "itemGroup.derelict.derelict": {
+    "en": [
+      {
+        "color": "#F2A6FF",
+        "text": "Derelict"
+      }
+    ],
+    "ja": [
+      {
+        "color": "#F2A6FF",
+        "text": "Derelict"
+      }
+    ]
+  },
+  "itemGroup.derelict.derelict.tab.general": {
+    "en": [
+      {
+        "color": "#F2A6FF",
+        "text": "General Items & Blocks"
+      }
+    ],
+    "ja": [
+      {
+        "color": "#F2A6FF",
+        "text": "一般アイテム＆ブロック"
+      }
+    ]
+  },
+  "tag.block.derelict.burned_logs": {
+    "en": "Burned Logs",
+    "ja": "焼けた原木"
+  },
+  "tag.block.derelict.cobwebs": {
+    "en": "Cobwebs",
+    "ja": "クモの巣"
+  },
+  "tag.block.derelict.cover_boards": {
+    "en": "Cover Boards",
+    "ja": "羽目板"
+  },
+  "tag.block.derelict.metal_sheets": {
+    "en": "Metal Sheets",
+    "ja": "金属板"
+  },
+  "tag.entity_type.derelict.spawns_spiderlings_on_death": {
+    "en": "Spawns Spiderlings On Death",
+    "ja": "死亡時に小グモをスポーンする"
+  },
+  "tag.item.derelict.burned_logs": {
+    "en": "Burned Logs",
+    "ja": "焼けた原木"
+  },
+  "tag.item.derelict.general_tab": {
+    "en": "General Derelict Items",
+    "ja": "一般Derelictアイテム"
+  },
+  "tag.item.derelict.unburned_cover_boards": {
+    "en": "Unburned Cover Boards",
+    "ja": "焼けていない羽目板"
+  },
+  "tag.item.derelict.unburned_crossed_cover_boards": {
+    "en": "Unburned Crossed Cover Boards",
+    "ja": "焼けていない交差した羽目板"
+  },
+  "tag.item.derelict.unburned_double_cover_boards": {
+    "en": "Unburned Double Cover Boards",
+    "ja": "焼けていない二重の羽目板"
+  },
+  "tag.item.derelict.unburned_leaves": {
+    "en": "Unburned Leaves",
+    "ja": "焼けていない葉"
+  },
+  "tag.item.derelict.unburned_logs": {
+    "en": "Unburned Logs",
+    "ja": "焼けていない原木"
+  },
+  "tag.item.derelict.unburned_planks": {
+    "en": "Unburned Planks",
+    "ja": "焼けていない板材"
+  },
+  "tag.item.derelict.unburned_stripped_logs": {
+    "en": "Unburned Stripped Logs",
+    "ja": "焼けていない樹皮を剥いだ原木"
+  },
+  "tag.item.derelict.unburned_stripped_wood": {
+    "en": "Unburned Stripped Wood",
+    "ja": "焼けていない樹皮を剥いだ木材"
+  },
+  "tag.item.derelict.unburned_wood": {
+    "en": "Unburned Wood",
+    "ja": "焼けていない木材"
+  },
+  "tag.item.derelict.unburned_wooden_buttons": {
+    "en": "Unburned Wooden Buttons",
+    "ja": "焼けていない木製のボタン"
+  },
+  "tag.item.derelict.unburned_wooden_doors": {
+    "en": "Unburned Wooden Doors",
+    "ja": "焼けていない木製の扉"
+  },
+  "tag.item.derelict.unburned_wooden_fence_gates": {
+    "en": "Unburned Wooden Fence Gates",
+    "ja": "焼けていない木製のフェンスゲート"
+  },
+  "tag.item.derelict.unburned_wooden_fences": {
+    "en": "Unburned Wooden Fences",
+    "ja": "焼けていない木製のフェンス"
+  },
+  "tag.item.derelict.unburned_wooden_pressure_plates": {
+    "en": "Unburned Wooden Pressure Plates",
+    "ja": "焼けていない木製の感圧板"
+  },
+  "tag.item.derelict.unburned_wooden_signs": {
+    "en": "Unburned Wooden Signs",
+    "ja": "焼けていない木製の看板"
+  },
+  "tag.item.derelict.unburned_wooden_slabs": {
+    "en": "Unburned Wooden Slabs",
+    "ja": "焼けていない木製のハーフブロック"
+  },
+  "tag.item.derelict.unburned_wooden_stairs": {
+    "en": "Unburned Wooden Stairs",
+    "ja": "焼けていない木製の階段"
+  },
+  "tag.item.derelict.unburned_wooden_trapdoors": {
+    "en": "Unburned Wooden Trapdoors",
+    "ja": "焼けていない木製のトラップドア"
+  },
+  "tag.item.derelict.unwaxed_metals": {
+    "en": "Unwaxed Metals",
+    "ja": "ろう引きされていない金属"
+  },
+  "tag.item.derelict.waxed": {
+    "en": "Waxed",
+    "ja": "ろう引き"
+  },
+  "tag.item.derelict.waxed_metals": {
+    "en": "Waxed Metals",
+    "ja": "ろう引きされた金属"
+  },
+  "text.derelict.spider_egg_required_advancement": {
+    "en": "You are too weak to break this egg. %1$s",
+    "ja": "この卵を割るにはあなたは弱すぎます。%1$s"
+  }
+}

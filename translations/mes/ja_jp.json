@@ -1,0 +1,30 @@
+{
+  "mes.curseforge": {
+    "en": "CurseForge",
+    "ja": "CurseForge"
+  },
+  "mes.kofi": {
+    "en": "Ko-fi",
+    "ja": "Ko-fi"
+  },
+  "mes.modrinth": {
+    "en": "Modrinth",
+    "ja": "Modrinth"
+  },
+  "mes.releases": {
+    "en": "GitHub Releases",
+    "ja": "GitHub Releases"
+  },
+  "modmenu.descriptionTranslation.mes": {
+    "en": "Moog's End Structures breathes new life into the End dimension by introducing a range of new structures that blend perfectly with the existing landscape. Each structure is crafted with care using vanilla blocks and entities to keep that classic Minecraft feel. As you explore the End, you'll come across unique challenges, tough enemies, and valuable loot. This mod works with any modpack and can be installed alongside Moog's Voyager Structures (MVS) for an even richer gameplay experience. Dive into the End with Moog's End Structures and discover the hidden treasures that await!",
+    "ja": "Moog's End StructuresはエンドディメンションにMOD独自の新しい建造物を追加し、既存の景観に自然に溶け込む新たな命を吹き込みます。各建造物はクラシックなMinecraftの雰囲気を保つため、バニラのブロックとエンティティのみを丁寧に使って作られています。エンドを探索すると、独自のチャレンジ、手強い敵、貴重なお宝に出会うでしょう。このMODはどんなMODパックでも動作し、Moog's Voyager Structures (MVS)と併用することでさらに豊かなゲームプレイ体験が得られます。Moog's End Structuresでエンドに飛び込み、隠された宝物を発見しましょう！"
+  },
+  "modmenu.nameTranslation.mes": {
+    "en": "MES - Moog's End Structures",
+    "ja": "MES - Moog's End Structures"
+  },
+  "modmenu.summaryTranslation.mes": {
+    "en": "Lots of Vanilla styled structures to fill up the end dimension with life!",
+    "ja": "エンドディメンションを彩るバニラスタイルの建造物が満載！"
+  }
+}

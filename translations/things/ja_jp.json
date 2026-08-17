@@ -1,0 +1,764 @@
+{
+  "advancement.things.agglomerate.description": {
+    "en": "Combine two trinkets for fun and profit",
+    "ja": "2つのトリンケットを楽しく合体させて得をする"
+  },
+  "advancement.things.agglomerate.title": {
+    "en": "Twice the Trinkets, Twice the Fun",
+    "ja": "トリンケット倍増、楽しさ倍増"
+  },
+  "advancement.things.agglomerate_apple.description": {
+    "en": "A strange yet innovative idea",
+    "ja": "奇妙だが革新的なアイデア"
+  },
+  "advancement.things.agglomerate_apple.title": {
+    "en": "Nourishing",
+    "ja": "栄養満点"
+  },
+  "advancement.things.arm_extender.description": {
+    "en": "Craft an Arm Extender",
+    "ja": "アームエクステンダーをクラフトする"
+  },
+  "advancement.things.arm_extender.title": {
+    "en": "Hard to Reach No More",
+    "ja": "もう手が届かないなんて言わせない"
+  },
+  "advancement.things.bater_wucket.description": {
+    "en": "But was it worth it?",
+    "ja": "でもそれだけの価値はあった？"
+  },
+  "advancement.things.bater_wucket.title": {
+    "en": "Infinite Water",
+    "ja": "無限の水"
+  },
+  "advancement.things.broken_watch.description": {
+    "en": "Craft a Broken Watch",
+    "ja": "壊れた時計をクラフトする"
+  },
+  "advancement.things.broken_watch.title": {
+    "en": "Right Twice a Day",
+    "ja": "1日2回は正しい"
+  },
+  "advancement.things.displacement_tome.description": {
+    "en": "Craft a Displacement Tome",
+    "ja": "転移の書をクラフトする"
+  },
+  "advancement.things.displacement_tome.title": {
+    "en": "Quantum Entanglement",
+    "ja": "量子もつれ"
+  },
+  "advancement.things.eat_agglomerated_apple.description": {
+    "en": "It nourishes you once. And now it's broken",
+    "ja": "一度だけ栄養を与えてくれる。そしてもう壊れた"
+  },
+  "advancement.things.eat_agglomerated_apple.title": {
+    "en": "Once",
+    "ja": "一度だけ"
+  },
+  "advancement.things.empty_agglomeration.description": {
+    "en": "Craft an Empty Agglomeration",
+    "ja": "空の複合体をクラフトする"
+  },
+  "advancement.things.empty_agglomeration.title": {
+    "en": "Balance? Who Cares About Balance?",
+    "ja": "バランス？そんなの知ったことか"
+  },
+  "advancement.things.enchanted_wax_gland.description": {
+    "en": "Craft an Enchanted Wax Gland",
+    "ja": "エンチャントされた蝋腺をクラフトする"
+  },
+  "advancement.things.enchanted_wax_gland.title": {
+    "en": "Like a Duck, But Faster",
+    "ja": "アヒルのようだが、もっと速い"
+  },
+  "advancement.things.ender_pouch.description": {
+    "en": "Craft an Ender Pouch",
+    "ja": "エンダーポーチをクラフトする"
+  },
+  "advancement.things.ender_pouch.title": {
+    "en": "Even Portabler Storage ",
+    "ja": "もっと持ち運びやすい収納"
+  },
+  "advancement.things.gleaming_compound.description": {
+    "en": "Craft some Gleaming Compound",
+    "ja": "きらめく化合物をクラフトする"
+  },
+  "advancement.things.gleaming_compound.title": {
+    "en": "Quite the Mix",
+    "ja": "なかなかの調合"
+  },
+  "advancement.things.gleaming_powder.description": {
+    "en": "Obtain Gleaming Powder",
+    "ja": "きらめく粉末を入手する"
+  },
+  "advancement.things.gleaming_powder.title": {
+    "en": "Like Diamonds, But Less Shiny",
+    "ja": "ダイヤモンドみたいだけど、輝きは劣る"
+  },
+  "advancement.things.hades_crystal.description": {
+    "en": "Craft a Hades Crystal",
+    "ja": "ハデスクリスタルをクラフトする"
+  },
+  "advancement.things.hades_crystal.title": {
+    "en": "Vibin' with the heatwaves",
+    "ja": "熱波とノリノリ"
+  },
+  "advancement.things.infernal_scepter.description": {
+    "en": "Wear your Infernal Scepter with pride",
+    "ja": "インフェルナルセプターを誇らしげに装備する"
+  },
+  "advancement.things.infernal_scepter.title": {
+    "en": "Ghast, Ghastly, Infernal",
+    "ja": "ガスト、ガストリー、インフェルナル"
+  },
+  "advancement.things.item_magnet.description": {
+    "en": "Craft an Item Magnet",
+    "ja": "アイテムマグネットをクラフトする"
+  },
+  "advancement.things.item_magnet.title": {
+    "en": "You're Quite Attractive",
+    "ja": "なかなか魅力的だね"
+  },
+  "advancement.things.mining_gloves.description": {
+    "en": "Got our pickaxe swinging from side to side",
+    "ja": "ツルハシを左右に振り回す"
+  },
+  "advancement.things.mining_gloves.title": {
+    "en": "So We Back In The Mine",
+    "ja": "また鉱山へ戻ってきた"
+  },
+  "advancement.things.monocle.description": {
+    "en": "Craft a Monocle",
+    "ja": "モノクルをクラフトする"
+  },
+  "advancement.things.monocle.title": {
+    "en": "Bright-o-Vision",
+    "ja": "ブライト・オー・ビジョン"
+  },
+  "advancement.things.moss_necklace.description": {
+    "en": "Quite disgusting",
+    "ja": "かなり気持ち悪い"
+  },
+  "advancement.things.moss_necklace.title": {
+    "en": "It Grows Over Your Wounds",
+    "ja": "傷口を覆って育つ"
+  },
+  "advancement.things.placebo.description": {
+    "en": "Craft a Placebo",
+    "ja": "プラシーボをクラフトする"
+  },
+  "advancement.things.placebo.title": {
+    "en": "Clinical Trials",
+    "ja": "臨床試験"
+  },
+  "advancement.things.rabbit_foot_charm.description": {
+    "en": "Craft a Rabbit Foot Charm",
+    "ja": "ウサギの足のお守りをクラフトする"
+  },
+  "advancement.things.rabbit_foot_charm.title": {
+    "en": "Who Doesn't Like B-Hopping?",
+    "ja": "Bホップが嫌いな人はいない"
+  },
+  "advancement.things.recall_potion.description": {
+    "en": "Craft a Recall Potion",
+    "ja": "リコールポーションをクラフトする"
+  },
+  "advancement.things.recall_potion.title": {
+    "en": "Mom, I'm homesick",
+    "ja": "ママ、ホームシックだよ"
+  },
+  "advancement.things.riot_gauntlet.description": {
+    "en": "missingno",
+    "ja": "missingno"
+  },
+  "advancement.things.riot_gauntlet.title": {
+    "en": "missingno",
+    "ja": "missingno"
+  },
+  "advancement.things.root.description": {
+    "en": "Probably useful ones at that",
+    "ja": "おそらく役に立つものたち"
+  },
+  "advancement.things.root.title": {
+    "en": "Things",
+    "ja": "Things"
+  },
+  "advancement.things.shock_absorber.description": {
+    "en": "Craft a Shock Absorber",
+    "ja": "ショックアブソーバーをクラフトする"
+  },
+  "advancement.things.shock_absorber.title": {
+    "en": "Budget Cat Reflexes",
+    "ja": "格安版ネコの反射神経"
+  },
+  "block.things.deepslate_gleaming_ore": {
+    "en": "Deepslate Gleaming Ore",
+    "ja": "深層岩きらめき鉱石"
+  },
+  "block.things.deepslate_glowstone_fixture": {
+    "en": "Deepslate Glowstone Fixture",
+    "ja": "深層岩のグロウストーン照明"
+  },
+  "block.things.diamond_pressure_plate": {
+    "en": "Diamond Pressure Plate",
+    "ja": "ダイヤモンドの感圧板"
+  },
+  "block.things.gleaming_ore": {
+    "en": "Gleaming Ore",
+    "ja": "きらめき鉱石"
+  },
+  "block.things.quartz_glowstone_fixture": {
+    "en": "Quartz Glowstone Fixture",
+    "ja": "クォーツのグロウストーン照明"
+  },
+  "block.things.stone_glowstone_fixture": {
+    "en": "Stone Glowstone Fixture",
+    "ja": "石のグロウストーン照明"
+  },
+  "category.things.broken_watch": {
+    "en": "Broken Watch",
+    "ja": "壊れた時計"
+  },
+  "category.things.things": {
+    "en": "Things",
+    "ja": "Things"
+  },
+  "container.enderpouch": {
+    "en": "Ender Pouch",
+    "ja": "エンダーポーチ"
+  },
+  "effect.things.momentum": {
+    "en": "Momentum",
+    "ja": "モーメンタム"
+  },
+  "enchantment.things.retribution": {
+    "en": "Retribution",
+    "ja": "報復"
+  },
+  "enchantment.things.retribution.desc": {
+    "en": "Rewards the user with strength upon blocking an attack with their enchanted shield",
+    "ja": "エンチャントされた盾で攻撃をブロックすると力を得る"
+  },
+  "gui.things.displacement_tome.charges": {
+    "en": [
+      {
+        "color": "gray",
+        "text": "Charges: "
+      },
+      {
+        "color": "white",
+        "index": 0
+      }
+    ],
+    "ja": [
+      {
+        "color": "gray",
+        "text": "チャージ数: "
+      },
+      {
+        "color": "white",
+        "index": 0
+      }
+    ]
+  },
+  "gui.things.displacement_tome.create": {
+    "en": "Create",
+    "ja": "作成"
+  },
+  "gui.things.displacement_tome.delete": {
+    "en": "Delete",
+    "ja": "削除"
+  },
+  "gui.things.displacement_tome.edit_hint": {
+    "en": "✎",
+    "ja": "✎"
+  },
+  "gui.things.displacement_tome.no_pages": {
+    "en": [
+      "",
+      {
+        "bold": true,
+        "color": "yellow",
+        "text": "! "
+      },
+      {
+        "color": "gray",
+        "text": "No Displacement Pages"
+      }
+    ],
+    "ja": [
+      "",
+      {
+        "bold": true,
+        "color": "yellow",
+        "text": "! "
+      },
+      {
+        "color": "gray",
+        "text": "転移ページがありません"
+      }
+    ]
+  },
+  "gui.things.displacement_tome.rename": {
+    "en": "Rename",
+    "ja": "名前を変更"
+  },
+  "item.things.agglomeration": {
+    "en": "Agglomeration",
+    "ja": "複合体"
+  },
+  "item.things.arm_extender": {
+    "en": "Arm Extender",
+    "ja": "アームエクステンダー"
+  },
+  "item.things.arm_extender.tooltip": {
+    "en": "Extends your reach by 2 blocks",
+    "ja": "リーチが2ブロック伸びる"
+  },
+  "item.things.bater_wucket": {
+    "en": "Bater Wucket",
+    "ja": "ベイター・ウケット"
+  },
+  "item.things.broken_watch": {
+    "en": "Broken Watch",
+    "ja": "壊れた時計"
+  },
+  "item.things.broken_watch.tooltip": {
+    "en": "Increases status effect duration by 50%%",
+    "ja": "状態効果の持続時間が50%%増加する"
+  },
+  "item.things.consolation_cake": {
+    "en": [
+      {
+        "italic": false,
+        "text": ""
+      },
+      {
+        "color": "#EB1D36",
+        "text": "❤"
+      },
+      {
+        "text": " Consolation Cake "
+      },
+      {
+        "color": "#EB1D36",
+        "text": "❤"
+      }
+    ],
+    "ja": [
+      {
+        "italic": false,
+        "text": ""
+      },
+      {
+        "color": "#EB1D36",
+        "text": "❤"
+      },
+      {
+        "text": " 慰めのケーキ "
+      },
+      {
+        "color": "#EB1D36",
+        "text": "❤"
+      }
+    ]
+  },
+  "item.things.consolation_cake.hint": {
+    "en": "You may exchange this for a consolation cake",
+    "ja": "これを慰めのケーキと交換できるかもしれません"
+  },
+  "item.things.container_key": {
+    "en": "Container Key",
+    "ja": "コンテナキー"
+  },
+  "item.things.container_key.tooltip": {
+    "en": "Used to lock containers, sneak-click to lock/unlock. Required to open a locked container",
+    "ja": "コンテナに鍵をかけるために使う。スニーク+クリックで施錠/解錠。ロックされたコンテナを開くにはこれが必要"
+  },
+  "item.things.displacement_page": {
+    "en": "Displacement Page",
+    "ja": "転移のページ"
+  },
+  "item.things.displacement_tome": {
+    "en": "Displacement Tome",
+    "ja": "転移の書"
+  },
+  "item.things.displacement_tome.tooltip": {
+    "en": "A fancy tool used for teleportation. Right click onto Ender Pearls to charge",
+    "ja": "テレポートに使うしゃれた道具。エンダーパールに右クリックでチャージできる"
+  },
+  "item.things.displacement_tome.tooltip.charges": {
+    "en": [
+      {
+        "color": "gray",
+        "text": "Charges: "
+      },
+      {
+        "color": "#5800FF",
+        "index": 0
+      }
+    ],
+    "ja": [
+      {
+        "color": "gray",
+        "text": "チャージ数: "
+      },
+      {
+        "color": "#5800FF",
+        "index": 0
+      }
+    ]
+  },
+  "item.things.empty_agglomeration": {
+    "en": "Empty Agglomeration",
+    "ja": "空の複合体"
+  },
+  "item.things.empty_agglomeration.tooltip": {
+    "en": "Combine with two trinkets which share at least one slot to agglomerate them",
+    "ja": "少なくとも1つのスロットを共有する2つのトリンケットと合成して合体させる"
+  },
+  "item.things.enchanted_wax_gland": {
+    "en": "Enchanted Wax Gland",
+    "ja": "エンチャントされた蝋腺"
+  },
+  "item.things.enchanted_wax_gland.tooltip": {
+    "en": "Makes you float in water. And apparently also really fast",
+    "ja": "水中で浮くようになる。しかもどうやらかなり速く泳げるらしい"
+  },
+  "item.things.ender_pouch": {
+    "en": "Ender Pouch",
+    "ja": "エンダーポーチ"
+  },
+  "item.things.ender_pouch.tooltip": {
+    "en": [
+      {
+        "color": "gray",
+        "text": "Press "
+      },
+      {
+        "color": "white",
+        "index": 0
+      },
+      " to open ender Chest inventory"
+    ],
+    "ja": [
+      {
+        "color": "gray",
+        "text": "「"
+      },
+      {
+        "color": "white",
+        "index": 0
+      },
+      "」を押してエンダーチェストのインベントリを開く"
+    ]
+  },
+  "item.things.gleaming_compound": {
+    "en": "Gleaming Compound",
+    "ja": "きらめく化合物"
+  },
+  "item.things.gleaming_powder": {
+    "en": "Gleaming Powder",
+    "ja": "きらめく粉末"
+  },
+  "item.things.hades_crystal": {
+    "en": "Hades Crystal",
+    "ja": "ハデスクリスタル"
+  },
+  "item.things.hades_crystal.tooltip": {
+    "en": "Grants permanent Fire Resistance. Wear together with a §fWax Gland §7for extra awesomeness",
+    "ja": "永続的な火炎耐性を付与する。§f蝋腺§7と一緒に装備すると更に素晴らしい"
+  },
+  "item.things.hardening_catalyst": {
+    "en": "Hardening Catalyst",
+    "ja": "硬化触媒"
+  },
+  "item.things.hardening_catalyst.tooltip": {
+    "en": "Apply in an anvil to make any item unbreakable",
+    "ja": "金床で使用すると、あらゆるアイテムを壊れなくする"
+  },
+  "item.things.infernal_scepter": {
+    "en": "Infernal Scepter",
+    "ja": "インフェルナルセプター"
+  },
+  "item.things.infernal_scepter.tooltip": {
+    "en": "Shoots fireballs, uses Fire Charges as ammunition",
+    "ja": "ファイアーボールを発射する。火炎弾を弾薬として使用する"
+  },
+  "item.things.item_magnet": {
+    "en": "Item Magnet",
+    "ja": "アイテムマグネット"
+  },
+  "item.things.item_magnet.tooltip": {
+    "en": [
+      {
+        "color": "#8000ff",
+        "text": "⚡ "
+      },
+      {
+        "color": "gray",
+        "text": "Charge: "
+      },
+      {
+        "color": "dark_gray",
+        "index": 0
+      }
+    ],
+    "ja": [
+      {
+        "color": "#8000ff",
+        "text": "⚡ "
+      },
+      {
+        "color": "gray",
+        "text": "チャージ: "
+      },
+      {
+        "color": "dark_gray",
+        "index": 0
+      }
+    ]
+  },
+  "item.things.luck_of_the_irish": {
+    "en": "Luck of the Irish",
+    "ja": "アイリッシュの幸運"
+  },
+  "item.things.luck_of_the_irish.tooltip": {
+    "en": "Kinda turns Poisonous Potatoes into Golden Apples",
+    "ja": "毒のジャガイモを金のリンゴっぽいものに変えてしまう"
+  },
+  "item.things.mining_gloves": {
+    "en": "Mining Glove",
+    "ja": "採掘グローブ"
+  },
+  "item.things.mining_gloves.tooltip": {
+    "en": "Grants permanent Haste II",
+    "ja": "永続的なヘイストIIを付与する"
+  },
+  "item.things.monocle": {
+    "en": "Monocle",
+    "ja": "モノクル"
+  },
+  "item.things.monocle.tooltip": {
+    "en": "Grants permanent Night Vision",
+    "ja": "永続的な暗視を付与する"
+  },
+  "item.things.moss_necklace": {
+    "en": "Mossy Necklace",
+    "ja": "苔むしたネックレス"
+  },
+  "item.things.moss_necklace.tooltip": {
+    "en": "Grants Regeneration II when in light",
+    "ja": "明るい場所にいる時、再生IIを付与する"
+  },
+  "item.things.placebo": {
+    "en": "Placebo",
+    "ja": "プラシーボ"
+  },
+  "item.things.placebo.tooltip": {
+    "en": "Grants a 25%% chance to not consume a potion when equipped",
+    "ja": "装備している間、25%%の確率でポーションを消費しなくなる"
+  },
+  "item.things.rabbit_foot_charm": {
+    "en": "Rabbit Foot Charm",
+    "ja": "ウサギの足のお守り"
+  },
+  "item.things.rabbit_foot_charm.tooltip": {
+    "en": "Grants permanent Jump Boost II",
+    "ja": "永続的な跳躍力上昇IIを付与する"
+  },
+  "item.things.recall_potion": {
+    "en": "Recall Potion",
+    "ja": "リコールポーション"
+  },
+  "item.things.riot_gauntlet": {
+    "en": "Riot Gauntlet",
+    "ja": "リオットガントレット"
+  },
+  "item.things.riot_gauntlet.tooltip": {
+    "en": "Grants permanent Strength",
+    "ja": "永続的な筋力を付与する"
+  },
+  "item.things.shock_absorber": {
+    "en": "Shock Absorber",
+    "ja": "ショックアブソーバー"
+  },
+  "item.things.shock_absorber.tooltip": {
+    "en": "Decreases fall damage by 20%% up to 8 hearts and kinetic damage by 75%%",
+    "ja": "落下ダメージを最大ハート8個分まで20%%軽減し、衝撃ダメージを75%%軽減する"
+  },
+  "item.things.socks": {
+    "en": "Socks",
+    "ja": "靴下"
+  },
+  "item.things.socks.jumpy": {
+    "en": "Jumpy",
+    "ja": "ジャンピー"
+  },
+  "item.things.socks.speed_0": {
+    "en": "Average",
+    "ja": "平均"
+  },
+  "item.things.socks.speed_1": {
+    "en": "Speedy",
+    "ja": "スピーディー"
+  },
+  "item.things.socks.speed_2": {
+    "en": "Usain Bolt",
+    "ja": "ウサイン・ボルト"
+  },
+  "item.things.socks.speed_illegal": {
+    "en": "Naughty",
+    "ja": "反則級"
+  },
+  "item.things.socks.tooltip": {
+    "en": [
+      "Provides increased walking speed and optionally Jump Boost including step-assist. Press ",
+      {
+        "color": "white",
+        "index": 0
+      },
+      " to toggle Jump Boost"
+    ],
+    "ja": [
+      "移動速度を上昇させ、任意で段差自動昇降を含む跳躍力上昇を付与する。「",
+      {
+        "color": "white",
+        "index": 0
+      },
+      "」を押して跳躍力上昇のオン・オフを切り替える"
+    ]
+  },
+  "item.things.things_almanac": {
+    "en": "Things Almanac",
+    "ja": "Things大全"
+  },
+  "itemGroup.things.things": {
+    "en": "Things",
+    "ja": "Things"
+  },
+  "key.mouse.4": {
+    "en": "Mouse 4",
+    "ja": "マウス4"
+  },
+  "key.mouse.5": {
+    "en": "Mouse 5",
+    "ja": "マウス5"
+  },
+  "key.things.openenderchest": {
+    "en": "Open Ender Pouch",
+    "ja": "エンダーポーチを開く"
+  },
+  "key.things.place_item": {
+    "en": "Place Item in World",
+    "ja": "アイテムをワールドに設置"
+  },
+  "key.things.toggle_socks_jump_boost": {
+    "en": "Toggle Socks Jump Boost",
+    "ja": "靴下の跳躍力上昇を切り替え"
+  },
+  "text.config.things.category.effectLevels": {
+    "en": "Trinket Status Effects",
+    "ja": "トリンケットの状態効果"
+  },
+  "text.config.things.option.appleTrinket": {
+    "en": "Apple Trinket enabled",
+    "ja": "アップルトリンケットを有効化"
+  },
+  "text.config.things.option.displacementTomeFuelConsumption": {
+    "en": "Displacement Tome Fuel Consumption",
+    "ja": "転移の書の燃料消費量"
+  },
+  "text.config.things.option.effectLevels.miningGloveMomentum": {
+    "en": "Mining Glove Momentum Level",
+    "ja": "採掘グローブのモーメンタムレベル"
+  },
+  "text.config.things.option.effectLevels.mossNecklaceRegen": {
+    "en": "Mossy Necklace Regeneration Level",
+    "ja": "苔むしたネックレスの再生レベル"
+  },
+  "text.config.things.option.effectLevels.riotGauntletStrength": {
+    "en": "Riot Gauntlet Strength Level",
+    "ja": "リオットガントレットの筋力レベル"
+  },
+  "text.config.things.option.enableAgglomeration": {
+    "en": "Enable Agglomeration",
+    "ja": "合体を有効化"
+  },
+  "text.config.things.option.enableAgglomerationInvScrollSelection": {
+    "en": "Toggle Inventory Scrolling On Agglomeration",
+    "ja": "合体時のインベントリスクロール切り替え"
+  },
+  "text.config.things.option.generateGleamingOre": {
+    "en": "Gleaming Ore Generation",
+    "ja": "きらめき鉱石の生成"
+  },
+  "text.config.things.option.infernalScepterDurability": {
+    "en": "Infernal Scepter Durability",
+    "ja": "インフェルナルセプターの耐久度"
+  },
+  "text.config.things.option.makeLockedContainersUnbreakable": {
+    "en": "Unbreakable Locked Containers",
+    "ja": "ロックされたコンテナを破壊不能にする"
+  },
+  "text.config.things.option.nerfBeaconsWithMomentum": {
+    "en": "Nerf Beacons",
+    "ja": "ビーコンをナーフ"
+  },
+  "text.config.things.option.renderAgglomerationTrinket": {
+    "en": "Render Agglomeration Trinket",
+    "ja": "合体トリンケットを描画"
+  },
+  "text.config.things.option.renderAppleTrinket": {
+    "en": "Render Apple Trinket",
+    "ja": "アップルトリンケットを描画"
+  },
+  "text.config.things.option.renderTrinkets": {
+    "en": "Render Trinkets",
+    "ja": "トリンケットを描画"
+  },
+  "text.config.things.option.sockPerLevelSpeedAmplifier": {
+    "en": "Socks speed amplifier",
+    "ja": "靴下のレベルごとの速度増幅値"
+  },
+  "text.config.things.option.waxGlandMultiplier": {
+    "en": "Wax Gland Speed Multiplier",
+    "ja": "蝋腺の速度倍率"
+  },
+  "text.config.things.title": {
+    "en": "Things Configuration",
+    "ja": "Things 設定"
+  },
+  "text.things.crafting_component": {
+    "en": "Crafting component",
+    "ja": "クラフト素材"
+  },
+  "text.things.tooltip_hint": {
+    "en": [
+      {
+        "color": "gray",
+        "text": "Hold "
+      },
+      {
+        "color": "gold",
+        "text": "SHIFT"
+      },
+      " for more info"
+    ],
+    "ja": [
+      {
+        "color": "gray",
+        "text": "「"
+      },
+      {
+        "color": "gold",
+        "text": "シフト"
+      },
+      "」を長押しで詳細情報を表示"
+    ]
+  },
+  "trinkets.slot.feet.charm": {
+    "en": "Charm",
+    "ja": "お守り"
+  }
+}

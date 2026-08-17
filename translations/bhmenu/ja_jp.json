@@ -1,0 +1,287 @@
+{
+  "config.pack_edit_mode": {
+    "en": "Pack Edit Mode",
+    "en_changed": false,
+    "ja": "パック編集モード"
+  },
+  "config.pack_id": {
+    "en": "Pack ID",
+    "en_changed": false,
+    "ja": "パックID"
+  },
+  "config.partner_id": {
+    "en": "Partner ID",
+    "en_changed": false,
+    "ja": "パートナーID"
+  },
+  "configs.boolean.false": {
+    "en": "False",
+    "en_changed": false,
+    "ja": "いいえ"
+  },
+  "configs.boolean.true": {
+    "en": "True",
+    "en_changed": false,
+    "ja": "はい"
+  },
+  "modules.public_server_list.config.button_width": {
+    "en": "Button Width",
+    "en_changed": false,
+    "ja": "ボタンの幅"
+  },
+  "modules.public_server_list.config.button_x": {
+    "en": "Left Button Position",
+    "en_changed": false,
+    "ja": "ボタンの左位置"
+  },
+  "modules.public_server_list.config.button_y": {
+    "en": "Top Button Position",
+    "en_changed": false,
+    "ja": "ボタンの上位置"
+  },
+  "modules.public_server_list.config.vanilla_button": {
+    "en": "Vanilla Button",
+    "en_changed": false,
+    "ja": "バニラボタン"
+  },
+  "modules.public_server_list.filter.name": {
+    "en": "Filter by Name",
+    "en_changed": false,
+    "ja": "名前でフィルター"
+  },
+  "modules.public_server_list.first_server": {
+    "en": "Be the first one to add a server!",
+    "en_changed": false,
+    "ja": "最初にサーバーを追加しましょう！"
+  },
+  "modules.public_server_list.how_to": {
+    "en": "Add Your Server",
+    "en_changed": false,
+    "ja": "サーバーを追加"
+  },
+  "modules.public_server_list.last_played_label": {
+    "en": "Last Played",
+    "en_changed": false,
+    "ja": "最後にプレイ"
+  },
+  "modules.public_server_list.loading.failed": {
+    "en": "Failed to load public servers",
+    "en_changed": false,
+    "ja": "公開サーバーの読み込みに失敗しました"
+  },
+  "modules.public_server_list.loading.loading": {
+    "en": "Loading public servers",
+    "en_changed": false,
+    "ja": "公開サーバーを読み込み中"
+  },
+  "modules.public_server_list.loading.title": {
+    "en": "Public Server Loading Screen",
+    "en_changed": false,
+    "ja": "公開サーバー読み込み画面"
+  },
+  "modules.public_server_list.no_servers": {
+    "en": "There are no public servers listed.",
+    "en_changed": false,
+    "ja": "表示されている公開サーバーはありません。"
+  },
+  "modules.public_server_list.open_screen.text": {
+    "en": "Public Servers",
+    "en_changed": false,
+    "ja": "公開サーバー"
+  },
+  "modules.public_server_list.open_screen.tooltip": {
+    "en": "View public servers",
+    "en_changed": false,
+    "ja": "公開サーバーを表示"
+  },
+  "modules.public_server_list.public_servers_label": {
+    "en": "Public Servers",
+    "en_changed": false,
+    "ja": "公開サーバー"
+  },
+  "modules.public_server_list.sort.ping": {
+    "en": "Sort by Ping",
+    "en_changed": false,
+    "ja": "Pingで並べ替え"
+  },
+  "modules.public_server_list.sort.player_count": {
+    "en": "Sort by Player Count",
+    "en_changed": false,
+    "ja": "プレイヤー数で並べ替え"
+  },
+  "modules.public_server_list.title": {
+    "en": "Public Servers",
+    "en_changed": false,
+    "ja": "公開サーバー"
+  },
+  "modules.server_creator_banner.config.description": {
+    "en": "Description",
+    "en_changed": false,
+    "ja": "説明"
+  },
+  "modules.server_creator_banner.config.display_banner": {
+    "en": "Display Banner",
+    "en_changed": false,
+    "ja": "バナーを表示"
+  },
+  "modules.server_creator_banner.config.title": {
+    "en": "Title",
+    "en_changed": false,
+    "ja": "タイトル"
+  },
+  "modules.server_creator_banner.config.use_language_files": {
+    "en": "Use Language Files",
+    "en_changed": false,
+    "ja": "言語ファイルを使用"
+  },
+  "screen.config.close": {
+    "en": "Close",
+    "en_changed": false,
+    "ja": "閉じる"
+  },
+  "screen.config.discard": {
+    "en": "Discard",
+    "en_changed": false,
+    "ja": "破棄"
+  },
+  "screen.config.features": {
+    "en": "Features",
+    "en_changed": false,
+    "ja": "機能"
+  },
+  "screen.config.mod": {
+    "en": "BisectHosting Server Integration Menu",
+    "en_changed": false,
+    "ja": "BisectHostingサーバー統合メニュー"
+  },
+  "screen.config.modules.public_server_list.name": {
+    "en": "Public Server List",
+    "en_changed": false,
+    "ja": "公開サーバーリスト"
+  },
+  "screen.config.modules.server_creator_banner.name": {
+    "en": "Server List Banner",
+    "en_changed": false,
+    "ja": "サーバーリストバナー"
+  },
+  "screen.config.pack.title": {
+    "en": "Modpack Config Screen",
+    "en_changed": false,
+    "ja": "MODパック設定画面"
+  },
+  "screen.config.save": {
+    "en": "Save",
+    "en_changed": false,
+    "ja": "保存"
+  },
+  "screen.config.user.title": {
+    "en": "User Config Screen",
+    "en_changed": false,
+    "ja": "ユーザー設定画面"
+  },
+  "step.base.back": {
+    "en": "Back",
+    "en_changed": false,
+    "ja": "戻る"
+  },
+  "step.base.create_your_server": {
+    "en": "Let's create your Minecraft Server.",
+    "en_changed": false,
+    "ja": "Minecraftサーバーを作成しましょう。"
+  },
+  "step.loading_plans.failed": {
+    "en": "Failed to load plans",
+    "en_changed": false,
+    "ja": "プランの読み込みに失敗しました"
+  },
+  "step.loading_plans.loading": {
+    "en": "Loading plans",
+    "en_changed": false,
+    "ja": "プランを読み込み中"
+  },
+  "step.player_count.next": {
+    "en": "Next",
+    "en_changed": false,
+    "ja": "次へ"
+  },
+  "step.player_count.question": {
+    "en": "How many players do you expect to be on the server at once?",
+    "en_changed": false,
+    "ja": "サーバーに同時接続するプレイヤー数はどのくらいを想定していますか？"
+  },
+  "step.recommended_jar.change": {
+    "en": "Change",
+    "en_changed": false,
+    "ja": "変更"
+  },
+  "step.recommended_jar.choice": {
+    "en": "Press 'Select' to use this pack, or press 'Change' to select a different pack.",
+    "en_changed": false,
+    "ja": "このパックを使用するには「選択」を、別のパックを選ぶには「変更」を押してください。"
+  },
+  "step.recommended_jar.detected": {
+    "en": "We detected you are running:",
+    "en_changed": false,
+    "ja": "現在実行中のものを検出しました:"
+  },
+  "step.recommended_jar.select": {
+    "en": "Select",
+    "en_changed": false,
+    "ja": "選択"
+  },
+  "step.select_jar.name_filter": {
+    "en": "Filter by name",
+    "en_changed": false,
+    "ja": "名前でフィルター"
+  },
+  "step.select_jar.platform_filter": {
+    "en": "Filter by platform",
+    "en_changed": false,
+    "ja": "プラットフォームでフィルター"
+  },
+  "step.select_jar.select": {
+    "en": "Select",
+    "en_changed": false,
+    "ja": "選択"
+  },
+  "step.select_jar.select_pack": {
+    "en": "Select the pack",
+    "en_changed": false,
+    "ja": "パックを選択"
+  },
+  "step.select_package.order_plan": {
+    "en": "Order Plan",
+    "en_changed": false,
+    "ja": "プランを注文"
+  },
+  "step.select_package.plan": {
+    "en": "We've selected the perfect plan for you!",
+    "en_changed": false,
+    "ja": "最適なプランを選びました！"
+  },
+  "step.select_package.price": {
+    "en": "$%s/Month",
+    "en_changed": false,
+    "ja": "$%s/月"
+  },
+  "step.select_package.slider": {
+    "en": "Move the slider to choose a different plan",
+    "en_changed": false,
+    "ja": "スライダーを動かして別のプランを選択"
+  },
+  "step.select_plan.choose_budget": {
+    "en": "Choose Budget",
+    "en_changed": false,
+    "ja": "バジェットを選択"
+  },
+  "step.select_plan.choose_plan": {
+    "en": "Choose plan type",
+    "en_changed": false,
+    "ja": "プランタイプを選択"
+  },
+  "step.select_plan.choose_premium": {
+    "en": "Choose Premium",
+    "en_changed": false,
+    "ja": "プレミアムを選択"
+  }
+}

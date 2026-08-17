@@ -1,0 +1,122 @@
+{
+  "emi.category.bakery.caking": {
+    "en": "Baking Station",
+    "ja": "ベーキングステーション"
+  },
+  "emi.category.bakery.doughing": {
+    "en": "Crafting Bowl",
+    "ja": "生地ボウル"
+  },
+  "emi.category.bakery.pot_cooking": {
+    "en": "Pot Cooking",
+    "ja": "鍋料理"
+  },
+  "emi.category.bakery.stove": {
+    "en": "Stove",
+    "ja": "コンロ"
+  },
+  "emi.category.beachparty.mini_fridge_mixing": {
+    "en": "Mini Fridge Mixing",
+    "ja": "ミニ冷蔵庫でのミキシング"
+  },
+  "emi.category.beachparty.tiki_bar_mixing": {
+    "en": "Tiki Bar Mixing",
+    "ja": "ティキバーでのミキシング"
+  },
+  "emi.category.brewery.brewing": {
+    "en": "Brewing",
+    "ja": "醸造"
+  },
+  "emi.category.brewery.drying": {
+    "en": "Drying",
+    "ja": "乾燥"
+  },
+  "emi.category.candlelight.pan_cooking": {
+    "en": "Pan Cooking",
+    "ja": "フライパン料理"
+  },
+  "emi.category.candlelight.pot_cooking": {
+    "en": "Pot Cooking",
+    "ja": "鍋料理"
+  },
+  "emi.category.emi_letsdo_compat.cake_cut": {
+    "en": "Cutting Cake",
+    "ja": "ケーキをカット"
+  },
+  "emi.category.emi_letsdo_compat.fondue_fill": {
+    "en": "Fill Fondue with Cheese",
+    "ja": "フォンデュにチーズを満たす"
+  },
+  "emi.category.emi_letsdo_compat.fondue_use": {
+    "en": "Filled Fondue Use",
+    "ja": "満たされたフォンデュの使用"
+  },
+  "emi.category.emi_letsdo_compat.grape_mashing": {
+    "en": "Grape Mashing",
+    "ja": "ブドウの圧搾"
+  },
+  "emi.category.farm_and_charm.crafting_bowl": {
+    "en": "Crafting Bowl",
+    "ja": "クラフトボウル"
+  },
+  "emi.category.farm_and_charm.drying": {
+    "en": "Drying",
+    "ja": "乾燥"
+  },
+  "emi.category.farm_and_charm.mincer": {
+    "en": "Mincer",
+    "ja": "ミンサー"
+  },
+  "emi.category.farm_and_charm.pot_cooking": {
+    "en": "Pot Cooking",
+    "ja": "鍋料理"
+  },
+  "emi.category.farm_and_charm.roaster": {
+    "en": "Roaster",
+    "ja": "ロースター"
+  },
+  "emi.category.farm_and_charm.stove": {
+    "en": "Stove",
+    "ja": "コンロ"
+  },
+  "emi.category.herbalbrews.cauldron_brewing": {
+    "en": "Cauldron Brewing",
+    "ja": "大釜での醸造"
+  },
+  "emi.category.herbalbrews.cooking": {
+    "en": "Kettle Brewing",
+    "ja": "ケトルでの醸造"
+  },
+  "emi.category.meadow.cheese": {
+    "en": "Cheese Forming",
+    "ja": "チーズ成形"
+  },
+  "emi.category.meadow.cooking": {
+    "en": "Cooking Cauldron",
+    "ja": "料理用大釜"
+  },
+  "emi.category.meadow.fondue": {
+    "en": "Fondue",
+    "ja": "フォンデュ"
+  },
+  "emi.category.meadow.woodcutting": {
+    "en": "Woodcutting",
+    "ja": "木材切り"
+  },
+  "emi.category.vinery.apple_fermenting": {
+    "en": "Apple Press Fermenting",
+    "ja": "リンゴ搾り機での発酵"
+  },
+  "emi.category.vinery.apple_mashing": {
+    "en": "Apple Press Mashing",
+    "ja": "リンゴ搾り機での圧搾"
+  },
+  "emi.category.vinery.wine_fermentation": {
+    "en": "Barrel Fermentation",
+    "ja": "樽での発酵"
+  },
+  "emi_letsdo_compat.jump_on_pot": {
+    "en": "§e§l[RIGHT CLICK]§r§r the pot while holding §5§ngrapes§r§r in your hand .\n\n §e§l[JUMP]§r§r on the pot to crush the §5§ngrapes§r§r.\n §e§l[USE]§r§r a bottle to grab the §5§njuice§r§r.",
+    "ja": "§e§l【右クリック】§r§rで§5§nブドウ§r§rを手に持った状態で大釜を右クリック。\n\n §e§l【ジャンプ】§r§rで大釜の上で跳ねて§5§nブドウ§r§rを潰す。\n §e§l【使用】§r§rでボトルを使い§5§n果汁§r§rを採取する。"
+  }
+}

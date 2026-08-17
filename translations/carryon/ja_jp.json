@@ -1,0 +1,50 @@
+{
+  "carryon.category.blacklist": {
+    "en": "Blacklist",
+    "ja": "ブラックリスト"
+  },
+  "carryon.category.custompickupconditions": {
+    "en": "Custom Pickup Conditions (Advanced)",
+    "ja": "カスタム持ち上げ条件（上級者向け）"
+  },
+  "carryon.category.custompickupconditions.custompickupconditionsblocks": {
+    "en": "Custom Block Pickup Conditions",
+    "ja": "カスタムブロック持ち上げ条件"
+  },
+  "carryon.category.custompickupconditions.custompickupconditionsentities": {
+    "en": "Custom Entity Pickup Conditions",
+    "ja": "カスタムエンティティ持ち上げ条件"
+  },
+  "carryon.category.modeloverrides": {
+    "en": "Model Overrides (Advanced)",
+    "ja": "モデルオーバーライド（上級者向け）"
+  },
+  "carryon.category.settings": {
+    "en": "Settings",
+    "ja": "設定"
+  },
+  "carryon.category.whitelist": {
+    "en": "Whitelist",
+    "ja": "ホワイトリスト"
+  },
+  "carryon.general.blacklist.forbiddenentities": {
+    "en": "Entities that the Player cannot pick up",
+    "ja": "プレイヤーが持ち上げられないエンティティ"
+  },
+  "carryon.general.blacklist.forbiddentiles": {
+    "en": "Blocks that the Player cannot pick up",
+    "ja": "プレイヤーが持ち上げられないブロック"
+  },
+  "carryon.general.modeloverrides.modeloverrides": {
+    "en": "Model Overrides",
+    "ja": "モデルオーバーライド"
+  },
+  "key.carry.category": {
+    "en": "Carry On",
+    "ja": "Carry On"
+  },
+  "key.carry.desc": {
+    "en": "Carry",
+    "ja": "持ち上げる"
+  }
+}

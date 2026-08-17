@@ -1,0 +1,5057 @@
+{
+  "advancements.betterend.aeternium_anvil.description": {
+    "en": "Craft an Aeternium Anvil",
+    "en_changed": false,
+    "ja": "エテルニウムの金床をクラフトする"
+  },
+  "advancements.betterend.aeternium_anvil.title": {
+    "en": "The End of all Smithing",
+    "en_changed": false,
+    "ja": "鍛冶の終着点"
+  },
+  "advancements.betterend.aeternium_armor.description": {
+    "en": "Get hold of any Aeternium Armor Piece",
+    "en_changed": false,
+    "ja": "エテルニウム防具のいずれかを入手する"
+  },
+  "advancements.betterend.aeternium_armor.title": {
+    "en": "Tough as can be",
+    "en_changed": false,
+    "ja": "この上なく頑丈"
+  },
+  "advancements.betterend.aeternium_hammer.description": {
+    "en": "Assemble an Aeternium Hammer",
+    "en_changed": false,
+    "ja": "エテルニウムハンマーを組み立てる"
+  },
+  "advancements.betterend.aeternium_hammer.title": {
+    "en": "A Good Hammer",
+    "en_changed": false,
+    "ja": "良きハンマー"
+  },
+  "advancements.betterend.aeternium_hammer_head.description": {
+    "en": "Craft an Aeternium Hammer Head",
+    "en_changed": false,
+    "ja": "エテルニウムハンマーヘッドをクラフトする"
+  },
+  "advancements.betterend.aeternium_hammer_head.title": {
+    "en": "Top of all Hammers",
+    "en_changed": false,
+    "ja": "全ハンマーの頂点"
+  },
+  "advancements.betterend.aeternium_plate.description": {
+    "en": "Forge an Aeternium Plate",
+    "en_changed": false,
+    "ja": "エテルニウムプレートを鍛造する"
+  },
+  "advancements.betterend.aeternium_plate.title": {
+    "en": "Tough Plating",
+    "en_changed": false,
+    "ja": "頑丈な装甲"
+  },
+  "advancements.betterend.aeternium_tool.description": {
+    "en": "Assemble a Aeternium Tool or Sword",
+    "en_changed": false,
+    "ja": "エテルニウムの道具または剣を組み立てる"
+  },
+  "advancements.betterend.aeternium_tool.title": {
+    "en": "Aeternium Assemble",
+    "en_changed": false,
+    "ja": "エテルニウム、集結"
+  },
+  "advancements.betterend.aeternium_tool_head.description": {
+    "en": "Find or Craft a Aeternium Tool Head",
+    "en_changed": false,
+    "ja": "エテルニウムの道具の穂先を見つけるかクラフトする"
+  },
+  "advancements.betterend.aeternium_tool_head.title": {
+    "en": "Top of all Tools",
+    "en_changed": false,
+    "ja": "全道具の頂点"
+  },
+  "advancements.betterend.all_elytras.description": {
+    "en": "Own all Elytra variants",
+    "en_changed": false,
+    "ja": "全種類のエリトラを所持する"
+  },
+  "advancements.betterend.all_elytras.title": {
+    "en": "Airshow",
+    "en_changed": false,
+    "ja": "エアショー"
+  },
+  "advancements.betterend.all_the_biomes.description": {
+    "en": "Visit all BetterEnd Biomes",
+    "en_changed": false,
+    "ja": "全てのBetterEndバイオームを訪れる"
+  },
+  "advancements.betterend.all_the_biomes.title": {
+    "en": "A New Ending",
+    "en_changed": false,
+    "ja": "新たなる終焉"
+  },
+  "advancements.betterend.all_the_templates.description": {
+    "en": "Find all Smithing Templates",
+    "en_changed": false,
+    "ja": "全てのスミスングテンプレートを見つける"
+  },
+  "advancements.betterend.all_the_templates.title": {
+    "en": "End Smith",
+    "en_changed": false,
+    "ja": "エンドの鍛冶師"
+  },
+  "advancements.betterend.enter_end.description": {
+    "en": "Discover the BetterEnd",
+    "en_changed": false,
+    "ja": "BetterEndを発見する"
+  },
+  "advancements.betterend.enter_end.title": {
+    "en": "Face the Void",
+    "en_changed": false,
+    "ja": "虚無との対峙"
+  },
+  "advancements.betterend.hammer.description": {
+    "en": "Get a Hammer, any Hammer",
+    "en_changed": false,
+    "ja": "ハンマーを、何でもいいから入手する"
+  },
+  "advancements.betterend.hammer.title": {
+    "en": "Hammered",
+    "en_changed": false,
+    "ja": "打ち固められて"
+  },
+  "advancements.betterend.infusion.description": {
+    "en": "Obtain an Infusion Pedestal",
+    "en_changed": false,
+    "ja": "注入のペデスタルを入手する"
+  },
+  "advancements.betterend.infusion.title": {
+    "en": "Old Rituals",
+    "en_changed": false,
+    "ja": "古の儀式"
+  },
+  "advancements.betterend.infusion_finished.description": {
+    "en": "Be close to an Infusion Ritual when it is finished",
+    "en_changed": false,
+    "ja": "注入の儀式が完了する瞬間、その近くにいる"
+  },
+  "advancements.betterend.infusion_finished.title": {
+    "en": "Neverending Magic",
+    "en_changed": false,
+    "ja": "終わりなき魔法"
+  },
+  "advancements.betterend.portal.description": {
+    "en": "Discover a portal lost for eternity",
+    "en_changed": false,
+    "ja": "永遠に失われたポータルを発見する"
+  },
+  "advancements.betterend.portal.title": {
+    "en": "On Eternal Paths",
+    "en_changed": false,
+    "ja": "永遠なる道の上で"
+  },
+  "advancements.betterend.portal_on.description": {
+    "en": "Light an eternal Portal",
+    "en_changed": false,
+    "ja": "永遠のポータルに火を灯す"
+  },
+  "advancements.betterend.portal_on.title": {
+    "en": "Eternal Light",
+    "en_changed": false,
+    "ja": "永遠の光"
+  },
+  "advancements.betterend.portal_travel.description": {
+    "en": "Travel on ancient paths and use an eternal portal",
+    "en_changed": false,
+    "ja": "古の道を旅し、永遠のポータルを使用する"
+  },
+  "advancements.betterend.portal_travel.title": {
+    "en": "Eternal Ways",
+    "en_changed": false,
+    "ja": "永遠なる道"
+  },
+  "advancements.betterend.root.description": {
+    "en": "Enter a world that has a better End",
+    "en_changed": false,
+    "ja": "より良きエンドを持つ世界に入る"
+  },
+  "advancements.betterend.root.title": {
+    "en": "BetterEnd",
+    "en_changed": false,
+    "ja": "BetterEnd"
+  },
+  "advancements.betterend.terminite_anvil.description": {
+    "en": "Craft a Terminite Anvil",
+    "en_changed": false,
+    "ja": "ターミナイトの金床をクラフトする"
+  },
+  "advancements.betterend.terminite_anvil.title": {
+    "en": "Terminite Smithing",
+    "en_changed": false,
+    "ja": "ターミナイト鍛冶"
+  },
+  "advancements.betterend.terminite_armor.description": {
+    "en": "Get hold of any Terminite Armor Piece",
+    "en_changed": false,
+    "ja": "ターミナイト防具のいずれかを入手する"
+  },
+  "advancements.betterend.terminite_armor.title": {
+    "en": "Shining with Terminite",
+    "en_changed": false,
+    "ja": "ターミナイトの輝き"
+  },
+  "advancements.betterend.terminite_plate.description": {
+    "en": "Forge a Terminite Plate on an anvil",
+    "en_changed": false,
+    "ja": "金床でターミナイトプレートを鍛造する"
+  },
+  "advancements.betterend.terminite_plate.title": {
+    "en": "Plated Terminite",
+    "en_changed": false,
+    "ja": "装甲されしターミナイト"
+  },
+  "advancements.betterend.terminite_tool.description": {
+    "en": "Assemble a Terminite Tool or Sword",
+    "en_changed": false,
+    "ja": "ターミナイトの道具または剣を組み立てる"
+  },
+  "advancements.betterend.terminite_tool.title": {
+    "en": "Terminite Tooling",
+    "en_changed": false,
+    "ja": "ターミナイト道具作り"
+  },
+  "advancements.betterend.terminite_tool_head.description": {
+    "en": "Find or Craft a Terminite Tool Head",
+    "en_changed": false,
+    "ja": "ターミナイトの道具の穂先を見つけるかクラフトする"
+  },
+  "advancements.betterend.terminite_tool_head.title": {
+    "en": "Head over Terminite",
+    "en_changed": false,
+    "ja": "ターミナイトに首ったけ"
+  },
+  "advancements.betterend.thallasium_anvil.description": {
+    "en": "Craft a Thallasium Anvil",
+    "en_changed": false,
+    "ja": "サラシウムの金床をクラフトする"
+  },
+  "advancements.betterend.thallasium_anvil.title": {
+    "en": "Thallasium Smithing",
+    "en_changed": false,
+    "ja": "サラシウム鍛冶"
+  },
+  "advancements.betterend.thallasium_armor.description": {
+    "en": "Get hold of any Thallasium Armor Piece",
+    "en_changed": false,
+    "ja": "サラシウム防具のいずれかを入手する"
+  },
+  "advancements.betterend.thallasium_armor.title": {
+    "en": "Dressed in Thallasium",
+    "en_changed": false,
+    "ja": "サラシウムを身にまとって"
+  },
+  "advancements.betterend.thallasium_plate.description": {
+    "en": "Forge a Thallasium Plate on an anvil",
+    "en_changed": false,
+    "ja": "金床でサラシウムプレートを鍛造する"
+  },
+  "advancements.betterend.thallasium_plate.title": {
+    "en": "Plated Thallasium",
+    "en_changed": false,
+    "ja": "装甲されしサラシウム"
+  },
+  "advancements.betterend.thallasium_tool.description": {
+    "en": "Assemble a Thallasium Tool or Sword",
+    "en_changed": false,
+    "ja": "サラシウムの道具または剣を組み立てる"
+  },
+  "advancements.betterend.thallasium_tool.title": {
+    "en": "Thallasium Tooling",
+    "en_changed": false,
+    "ja": "サラシウム道具作り"
+  },
+  "advancements.betterend.thallasium_tool_head.description": {
+    "en": "Find or Craft a Thallasium Tool Head",
+    "en_changed": false,
+    "ja": "サラシウムの道具の穂先を見つけるかクラフトする"
+  },
+  "advancements.betterend.thallasium_tool_head.title": {
+    "en": "Heading to Thallasium",
+    "en_changed": false,
+    "ja": "サラシウムへの道"
+  },
+  "advancements.betterend.village.description": {
+    "en": "Enter a village in the End",
+    "en_changed": false,
+    "ja": "エンドの村に入る"
+  },
+  "advancements.betterend.village.title": {
+    "en": "Countryside",
+    "en_changed": false,
+    "ja": "田園地帯"
+  },
+  "attribute.name.generic.blindness_resistance": {
+    "en": "Blindness Resistance",
+    "en_changed": false,
+    "ja": "盲目耐性"
+  },
+  "betterend.infusion.east": {
+    "en": "Eastern Pedestal",
+    "en_changed": false,
+    "ja": "東のペデスタル"
+  },
+  "betterend.infusion.north": {
+    "en": "Northern Pedestal",
+    "en_changed": false,
+    "ja": "北のペデスタル"
+  },
+  "betterend.infusion.north_east": {
+    "en": "North-East Pedestal",
+    "en_changed": false,
+    "ja": "北東のペデスタル"
+  },
+  "betterend.infusion.north_west": {
+    "en": "North-West Pedestal",
+    "en_changed": false,
+    "ja": "北西のペデスタル"
+  },
+  "betterend.infusion.south": {
+    "en": "Southern Pedestal",
+    "en_changed": false,
+    "ja": "南のペデスタル"
+  },
+  "betterend.infusion.south_east": {
+    "en": "South-East Pedestal",
+    "en_changed": false,
+    "ja": "南東のペデスタル"
+  },
+  "betterend.infusion.south_west": {
+    "en": "South-West Pedestal",
+    "en_changed": false,
+    "ja": "南西のペデスタル"
+  },
+  "betterend.infusion.west": {
+    "en": "Western Pedestal",
+    "en_changed": false,
+    "ja": "西のペデスタル"
+  },
+  "biome.betterend.amber_land": {
+    "en": "Amber Land",
+    "en_changed": false,
+    "ja": "琥珀の大地"
+  },
+  "biome.betterend.blossoming_spires": {
+    "en": "Blossoming Spires",
+    "en_changed": false,
+    "ja": "花咲く尖塔"
+  },
+  "biome.betterend.chorus_forest": {
+    "en": "Chorus Forest",
+    "en_changed": false,
+    "ja": "コーラスの森"
+  },
+  "biome.betterend.crystal_mountains": {
+    "en": "Crystal Mountains",
+    "en_changed": false,
+    "ja": "クリスタルの山脈"
+  },
+  "biome.betterend.dragon_graveyards": {
+    "en": "Dragon Graveyards",
+    "en_changed": false,
+    "ja": "ドラゴンの墓場"
+  },
+  "biome.betterend.dry_shrubland": {
+    "en": "Dry Shrubland",
+    "en_changed": false,
+    "ja": "乾いた低木地"
+  },
+  "biome.betterend.dust_wastelands": {
+    "en": "Dust Wastelands",
+    "en_changed": false,
+    "ja": "塵の荒野"
+  },
+  "biome.betterend.empty_aurora_cave": {
+    "en": "Empty Aurora Cave",
+    "en_changed": false,
+    "ja": "空のオーロラの洞窟"
+  },
+  "biome.betterend.empty_end_cave": {
+    "en": "Empty End Cave",
+    "en_changed": false,
+    "ja": "空のエンドの洞窟"
+  },
+  "biome.betterend.empty_smaragdant_cave": {
+    "en": "Empty Smaragdant Cave",
+    "en_changed": false,
+    "ja": "空のスマラグダントの洞窟"
+  },
+  "biome.betterend.eterial_grove": {
+    "en": "Eterial Grove",
+    "en_changed": false,
+    "ja": "エセリアルの木立"
+  },
+  "biome.betterend.foggy_mushroomland": {
+    "en": "Foggy Mushroomland",
+    "en_changed": false,
+    "ja": "霧のキノコ地帯"
+  },
+  "biome.betterend.glowing_grasslands": {
+    "en": "Glowing Grasslands",
+    "en_changed": false,
+    "ja": "光る草原"
+  },
+  "biome.betterend.ice_starfield": {
+    "en": "Ice Starfield",
+    "en_changed": false,
+    "ja": "氷の星野"
+  },
+  "biome.betterend.jade_cave": {
+    "en": "Jade Cave",
+    "en_changed": false,
+    "ja": "翡翠の洞窟"
+  },
+  "biome.betterend.lantern_woods": {
+    "en": "Lantern Woods",
+    "en_changed": false,
+    "ja": "ランタンの森"
+  },
+  "biome.betterend.lush_aurora_cave": {
+    "en": "Lush Aurora Cave",
+    "en_changed": false,
+    "ja": "豊かなオーロラの洞窟"
+  },
+  "biome.betterend.lush_smaragdant_cave": {
+    "en": "Lush Smaragdant Cave",
+    "en_changed": false,
+    "ja": "豊かなスマラグダントの洞窟"
+  },
+  "biome.betterend.megalake": {
+    "en": "Megalake",
+    "en_changed": false,
+    "ja": "大湖"
+  },
+  "biome.betterend.megalake_grove": {
+    "en": "Megalake Grove",
+    "en_changed": false,
+    "ja": "大湖の木立"
+  },
+  "biome.betterend.neon_oasis": {
+    "en": "Neon Oasis",
+    "en_changed": false,
+    "ja": "ネオンオアシス"
+  },
+  "biome.betterend.nightshade_redwoods": {
+    "en": "Nightshade Redwoods",
+    "en_changed": false,
+    "ja": "ナイトシェードのレッドウッド"
+  },
+  "biome.betterend.old_bulbis_gardens": {
+    "en": "Old Bulbis Gardens",
+    "en_changed": false,
+    "ja": "古のブルビスの庭園"
+  },
+  "biome.betterend.painted_mountains": {
+    "en": "Painted Mountains",
+    "en_changed": false,
+    "ja": "彩られた山脈"
+  },
+  "biome.betterend.shadow_forest": {
+    "en": "Shadow Forest",
+    "en_changed": false,
+    "ja": "影の森"
+  },
+  "biome.betterend.sulphur_springs": {
+    "en": "Sulfur Springs",
+    "en_changed": false,
+    "ja": "硫黄泉"
+  },
+  "biome.betterend.umbra_valley": {
+    "en": "Umbra Valley",
+    "en_changed": false,
+    "ja": "アンブラの谷"
+  },
+  "biome.betterend.umbrella_jungle": {
+    "en": "Umbrella Jungle",
+    "en_changed": false,
+    "ja": "アンブレラジャングル"
+  },
+  "block.betterend.aeridium": {
+    "en": "Aeridium",
+    "en_changed": false,
+    "ja": "アエリディウム"
+  },
+  "block.betterend.aeternium_anvil": {
+    "en": "Aeternium Anvil",
+    "en_changed": false,
+    "ja": "エテルニウム金床"
+  },
+  "block.betterend.aeternium_block": {
+    "en": "Aeternium Block",
+    "en_changed": false,
+    "ja": "エテルニウムブロック"
+  },
+  "block.betterend.amaranita_cap": {
+    "en": "Amaranita Cap",
+    "en_changed": false,
+    "ja": "アマラニタ傘"
+  },
+  "block.betterend.amaranita_fur": {
+    "en": "Amaranita Fur",
+    "en_changed": false,
+    "ja": "アマラニタ毛"
+  },
+  "block.betterend.amaranita_hymenophore": {
+    "en": "Amaranita Hymenophore",
+    "en_changed": false,
+    "ja": "アマラニタヒメノフォア"
+  },
+  "block.betterend.amaranita_hyphae": {
+    "en": "Amaranita Hyphae",
+    "en_changed": false,
+    "ja": "アマラニタ菌糸"
+  },
+  "block.betterend.amaranita_lantern": {
+    "en": "Amaranita Lantern",
+    "en_changed": false,
+    "ja": "アマラニタランタン"
+  },
+  "block.betterend.amaranita_stem": {
+    "en": "Amaranita Stem",
+    "en_changed": false,
+    "ja": "アマラニタ幹"
+  },
+  "block.betterend.amber_block": {
+    "en": "Amber Block",
+    "en_changed": false,
+    "ja": "琥珀ブロック"
+  },
+  "block.betterend.amber_grass": {
+    "en": "Amber Grass",
+    "en_changed": false,
+    "ja": "琥珀草"
+  },
+  "block.betterend.amber_grass_path": {
+    "en": "Amber Grass Path",
+    "en_changed": false,
+    "ja": "琥珀芝生の道"
+  },
+  "block.betterend.amber_moss": {
+    "en": "Amber Moss",
+    "en_changed": false,
+    "ja": "琥珀苔"
+  },
+  "block.betterend.amber_moss_path": {
+    "en": "Amber Moss Path",
+    "en_changed": false,
+    "ja": "琥珀苔の道"
+  },
+  "block.betterend.amber_ore": {
+    "en": "Amber Ore",
+    "en_changed": false,
+    "ja": "琥珀鉱石"
+  },
+  "block.betterend.amber_root_seed": {
+    "en": "Amber Root Seed",
+    "en_changed": false,
+    "ja": "アンバールート種"
+  },
+  "block.betterend.ancient_emerald_ice": {
+    "en": "Ancient Emerald Ice",
+    "en_changed": false,
+    "ja": "古代のエメラルドアイス"
+  },
+  "block.betterend.andesite_lantern": {
+    "en": "Andesite Lantern",
+    "en_changed": false,
+    "ja": "安山岩ランタン"
+  },
+  "block.betterend.andesite_pedestal": {
+    "en": "Andesite Pedestal",
+    "en_changed": false,
+    "ja": "安山岩ペデスタル"
+  },
+  "block.betterend.aurant_polypore": {
+    "en": "Aurant Polypore",
+    "en_changed": false,
+    "ja": "アウラントポリポア"
+  },
+  "block.betterend.aurora_crystal": {
+    "en": "Aurora Crystal",
+    "en_changed": false,
+    "ja": "オーロラクリスタル"
+  },
+  "block.betterend.azure_jadestone": {
+    "en": "Azure Jadestone",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石"
+  },
+  "block.betterend.azure_jadestone_bricks": {
+    "en": "Azure Jadestone Bricks",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石レンガ"
+  },
+  "block.betterend.azure_jadestone_bricks_slab": {
+    "en": "Azure Jadestone Brick Slab",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石レンガハーフブロック"
+  },
+  "block.betterend.azure_jadestone_bricks_stairs": {
+    "en": "Azure Jadestone Brick Stairs",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石レンガ階段"
+  },
+  "block.betterend.azure_jadestone_bricks_wall": {
+    "en": "Azure Jadestone Brick Wall",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石レンガ塀"
+  },
+  "block.betterend.azure_jadestone_button": {
+    "en": "Azure Jadestone Button",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石ボタン"
+  },
+  "block.betterend.azure_jadestone_flower_pot": {
+    "en": "Azure Jadestone Flower Pot",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石植木鉢"
+  },
+  "block.betterend.azure_jadestone_furnace": {
+    "en": "Azure Jadestone Furnace",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石かまど"
+  },
+  "block.betterend.azure_jadestone_lantern": {
+    "en": "Azure Jadestone Lantern",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石ランタン"
+  },
+  "block.betterend.azure_jadestone_pedestal": {
+    "en": "Azure Jadestone Pedestal",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石ペデスタル"
+  },
+  "block.betterend.azure_jadestone_pillar": {
+    "en": "Azure Jadestone Pillar",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石柱"
+  },
+  "block.betterend.azure_jadestone_plate": {
+    "en": "Azure Jadestone Pressure Plate",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石感圧板"
+  },
+  "block.betterend.azure_jadestone_polished": {
+    "en": "Azure Jadestone Polished",
+    "en_changed": false,
+    "ja": "磨かれた紺碧の翡翠石"
+  },
+  "block.betterend.azure_jadestone_slab": {
+    "en": "Azure Jadestone Slab",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石ハーフブロック"
+  },
+  "block.betterend.azure_jadestone_stairs": {
+    "en": "Azure Jadestone Stairs",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石階段"
+  },
+  "block.betterend.azure_jadestone_tiles": {
+    "en": "Azure Jadestone Tiles",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石タイル"
+  },
+  "block.betterend.azure_jadestone_wall": {
+    "en": "Azure Jadestone Wall",
+    "en_changed": false,
+    "ja": "紺碧の翡翠石塀"
+  },
+  "block.betterend.blackstone_lantern": {
+    "en": "Blackstone Lantern",
+    "en_changed": false,
+    "ja": "ブラックストーンランタン"
+  },
+  "block.betterend.blooming_cooksonia": {
+    "en": "Blooming Cooksonia",
+    "en_changed": false,
+    "ja": "咲き誇るクックソニア"
+  },
+  "block.betterend.blossom_berry_seed": {
+    "en": "Blossom Berry Seed",
+    "en_changed": false,
+    "ja": "ブロッサムベリー種"
+  },
+  "block.betterend.blue_vine": {
+    "en": "Blue Vine",
+    "en_changed": false,
+    "ja": "ブルーバイン"
+  },
+  "block.betterend.blue_vine_fur": {
+    "en": "Blue Vine Fur",
+    "en_changed": false,
+    "ja": "ブルーバイン毛"
+  },
+  "block.betterend.blue_vine_lantern": {
+    "en": "Blue Vine Lantern",
+    "en_changed": false,
+    "ja": "ブルーバインランタン"
+  },
+  "block.betterend.blue_vine_seed": {
+    "en": "Blue Vine Seed",
+    "en_changed": false,
+    "ja": "ブルーバイン種"
+  },
+  "block.betterend.bolux_mushroom": {
+    "en": "Bolux Mushroom",
+    "en_changed": false,
+    "ja": "ボルクスキノコ"
+  },
+  "block.betterend.brimstone": {
+    "en": "Brimstone",
+    "en_changed": false,
+    "ja": "硫黄岩"
+  },
+  "block.betterend.bubble_coral": {
+    "en": "Bubble Coral",
+    "en_changed": false,
+    "ja": "泡サンゴ"
+  },
+  "block.betterend.budding_smaragdant_crystal": {
+    "en": "Budding Smaragdant Crystal",
+    "en_changed": false,
+    "ja": "芽生えたスマラグダントクリスタル"
+  },
+  "block.betterend.bulb_moss": {
+    "en": "Bulb Moss",
+    "en_changed": false,
+    "ja": "球根苔"
+  },
+  "block.betterend.bulb_vine": {
+    "en": "Bulb Vine",
+    "en_changed": false,
+    "ja": "バルブバイン"
+  },
+  "block.betterend.bulb_vine_seed": {
+    "en": "Bulb Vine Seed",
+    "en_changed": false,
+    "ja": "バルブバイン種"
+  },
+  "block.betterend.bushy_grass": {
+    "en": "Bushy Grass",
+    "en_changed": false,
+    "ja": "茂った草"
+  },
+  "block.betterend.cave_bush": {
+    "en": "Cave Bush",
+    "en_changed": false,
+    "ja": "洞窟の茂み"
+  },
+  "block.betterend.cave_grass": {
+    "en": "Cave Grass",
+    "en_changed": false,
+    "ja": "洞窟の草"
+  },
+  "block.betterend.cave_moss": {
+    "en": "Cave Moss",
+    "en_changed": false,
+    "ja": "洞窟の苔"
+  },
+  "block.betterend.cave_moss_path": {
+    "en": "Cave Moss Path",
+    "en_changed": false,
+    "ja": "洞窟の苔の道"
+  },
+  "block.betterend.cave_pumpkin": {
+    "en": "Cave Pumpkin",
+    "en_changed": false,
+    "ja": "洞窟カボチャ"
+  },
+  "block.betterend.cave_pumpkin_seed": {
+    "en": "Cave Pumpkin Seed",
+    "en_changed": false,
+    "ja": "洞窟カボチャ種"
+  },
+  "block.betterend.charcoal_block": {
+    "en": "Charcoal Block",
+    "en_changed": false,
+    "ja": "木炭ブロック"
+  },
+  "block.betterend.charnia_cyan": {
+    "en": "Cyan Charnia",
+    "en_changed": false,
+    "ja": "シアンカルニア"
+  },
+  "block.betterend.charnia_green": {
+    "en": "Green Charnia",
+    "en_changed": false,
+    "ja": "緑カルニア"
+  },
+  "block.betterend.charnia_light_blue": {
+    "en": "Light Blue Charnia",
+    "en_changed": false,
+    "ja": "ライト青カルニア"
+  },
+  "block.betterend.charnia_orange": {
+    "en": "Orange Charnia",
+    "en_changed": false,
+    "ja": "オレンジカルニア"
+  },
+  "block.betterend.charnia_purple": {
+    "en": "Purple Charnia",
+    "en_changed": false,
+    "ja": "紫カルニア"
+  },
+  "block.betterend.charnia_red": {
+    "en": "Red Charnia",
+    "en_changed": false,
+    "ja": "赤カルニア"
+  },
+  "block.betterend.chorus_grass": {
+    "en": "Chorus Grass",
+    "en_changed": false,
+    "ja": "コーラスグラス"
+  },
+  "block.betterend.chorus_mushroom_seed": {
+    "en": "Chorus Mushroom Seed",
+    "en_changed": false,
+    "ja": "コーラスキノコ種"
+  },
+  "block.betterend.chorus_nylium": {
+    "en": "Chorus Nylium",
+    "en_changed": false,
+    "ja": "コーラスナイリウム"
+  },
+  "block.betterend.chorus_nylium_path": {
+    "en": "Chorus Nylium Path",
+    "en_changed": false,
+    "ja": "コーラスナイリウムの道"
+  },
+  "block.betterend.clawfern": {
+    "en": "Clawfern",
+    "en_changed": false,
+    "ja": "クロウファーン"
+  },
+  "block.betterend.creeping_moss": {
+    "en": "Creeping Moss",
+    "en_changed": false,
+    "ja": "這う苔"
+  },
+  "block.betterend.crystal_grass": {
+    "en": "Crystal Grass",
+    "en_changed": false,
+    "ja": "クリスタル草"
+  },
+  "block.betterend.crystal_moss": {
+    "en": "Crystal Moss",
+    "en_changed": false,
+    "ja": "クリスタル苔"
+  },
+  "block.betterend.crystal_moss_cover": {
+    "en": "Crystal Moss Cover",
+    "en_changed": false,
+    "ja": "クリスタル苔カバー"
+  },
+  "block.betterend.crystal_moss_path": {
+    "en": "Crystal Moss Path",
+    "en_changed": false,
+    "ja": "クリスタル苔の道"
+  },
+  "block.betterend.cyan_moss": {
+    "en": "Cyan Moss",
+    "en_changed": false,
+    "ja": "シアン苔"
+  },
+  "block.betterend.dense_emerald_ice": {
+    "en": "Dense Emerald Ice",
+    "en_changed": false,
+    "ja": "高密度のエメラルドアイス"
+  },
+  "block.betterend.dense_snow": {
+    "en": "Dense Snow",
+    "en_changed": false,
+    "ja": "高密度の雪"
+  },
+  "block.betterend.dense_vine": {
+    "en": "Dense Vine",
+    "en_changed": false,
+    "ja": "高密度のツタ"
+  },
+  "block.betterend.diorite_lantern": {
+    "en": "Diorite Lantern",
+    "en_changed": false,
+    "ja": "閃緑岩ランタン"
+  },
+  "block.betterend.diorite_pedestal": {
+    "en": "Diorite Pedestal",
+    "en_changed": false,
+    "ja": "閃緑岩ペデスタル"
+  },
+  "block.betterend.dragon_bone_block": {
+    "en": "Dragon Bone Block",
+    "en_changed": false,
+    "ja": "ドラゴン骨ブロック"
+  },
+  "block.betterend.dragon_bone_slab": {
+    "en": "Dragon Bone Slab",
+    "en_changed": false,
+    "ja": "ドラゴン骨ハーフブロック"
+  },
+  "block.betterend.dragon_bone_stairs": {
+    "en": "Dragon Bone Stairs",
+    "en_changed": false,
+    "ja": "ドラゴン骨階段"
+  },
+  "block.betterend.dragon_tree_bar_stool": {
+    "en": "Dragon Tree Bar Stool",
+    "en_changed": false,
+    "ja": "ドラゴンツリー棒スツール"
+  },
+  "block.betterend.dragon_tree_bark": {
+    "en": "Dragon Tree Wood",
+    "en_changed": false,
+    "ja": "ドラゴンツリー木材"
+  },
+  "block.betterend.dragon_tree_barrel": {
+    "en": "Dragon Tree Barrel",
+    "en_changed": false,
+    "ja": "ドラゴンツリー樽"
+  },
+  "block.betterend.dragon_tree_bookshelf": {
+    "en": "Dragon Tree Bookshelf",
+    "en_changed": false,
+    "ja": "ドラゴンツリー本棚"
+  },
+  "block.betterend.dragon_tree_button": {
+    "en": "Dragon Tree Button",
+    "en_changed": false,
+    "ja": "ドラゴンツリーボタン"
+  },
+  "block.betterend.dragon_tree_chair": {
+    "en": "Dragon Tree Chair",
+    "en_changed": false,
+    "ja": "ドラゴンツリー椅子"
+  },
+  "block.betterend.dragon_tree_chest": {
+    "en": "Dragon Tree Chest",
+    "en_changed": false,
+    "ja": "ドラゴンツリーチェスト"
+  },
+  "block.betterend.dragon_tree_composter": {
+    "en": "Dragon Tree Composter",
+    "en_changed": false,
+    "ja": "ドラゴンツリーコンポスター"
+  },
+  "block.betterend.dragon_tree_crafting_table": {
+    "en": "Dragon Tree Crafting Table",
+    "en_changed": false,
+    "ja": "ドラゴンツリー作業台"
+  },
+  "block.betterend.dragon_tree_door": {
+    "en": "Dragon Tree Door",
+    "en_changed": false,
+    "ja": "ドラゴンツリードア"
+  },
+  "block.betterend.dragon_tree_fence": {
+    "en": "Dragon Tree Fence",
+    "en_changed": false,
+    "ja": "ドラゴンツリーフェンス"
+  },
+  "block.betterend.dragon_tree_gate": {
+    "en": "Dragon Tree Gate",
+    "en_changed": false,
+    "ja": "ドラゴンツリー門"
+  },
+  "block.betterend.dragon_tree_hanging_sign": {
+    "en": "Hanging Dragon Tree Sign",
+    "en_changed": false,
+    "ja": "吊り下げドラゴンツリー看板"
+  },
+  "block.betterend.dragon_tree_ladder": {
+    "en": "Dragon Tree Ladder",
+    "en_changed": false,
+    "ja": "ドラゴンツリーはしご"
+  },
+  "block.betterend.dragon_tree_leaves": {
+    "en": "Dragon Tree Leaves",
+    "en_changed": false,
+    "ja": "ドラゴンツリー葉"
+  },
+  "block.betterend.dragon_tree_log": {
+    "en": "Dragon Tree Log",
+    "en_changed": false,
+    "ja": "ドラゴンツリー原木"
+  },
+  "block.betterend.dragon_tree_planks": {
+    "en": "Dragon Tree Planks",
+    "en_changed": false,
+    "ja": "ドラゴンツリー板材"
+  },
+  "block.betterend.dragon_tree_plate": {
+    "en": "Dragon Tree Pressure Plate",
+    "en_changed": false,
+    "ja": "ドラゴンツリー感圧板"
+  },
+  "block.betterend.dragon_tree_sapling": {
+    "en": "Dragon Tree Sapling",
+    "en_changed": false,
+    "ja": "ドラゴンツリー苗木"
+  },
+  "block.betterend.dragon_tree_sign": {
+    "en": "Dragon Tree Sign",
+    "en_changed": false,
+    "ja": "ドラゴンツリー看板"
+  },
+  "block.betterend.dragon_tree_slab": {
+    "en": "Dragon Tree Slab",
+    "en_changed": false,
+    "ja": "ドラゴンツリーハーフブロック"
+  },
+  "block.betterend.dragon_tree_stairs": {
+    "en": "Dragon Tree Stairs",
+    "en_changed": false,
+    "ja": "ドラゴンツリー階段"
+  },
+  "block.betterend.dragon_tree_stripped_bark": {
+    "en": "Stripped Dragon Tree Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだドラゴンツリー木材"
+  },
+  "block.betterend.dragon_tree_stripped_log": {
+    "en": "Stripped Dragon Tree Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだドラゴンツリー原木"
+  },
+  "block.betterend.dragon_tree_taburet": {
+    "en": "Dragon Tree Stool",
+    "en_changed": false,
+    "ja": "ドラゴンツリースツール"
+  },
+  "block.betterend.dragon_tree_trapdoor": {
+    "en": "Dragon Tree Trapdoor",
+    "en_changed": false,
+    "ja": "ドラゴンツリートラップドア"
+  },
+  "block.betterend.dragon_tree_wall": {
+    "en": "Dragon Tree Wall",
+    "en_changed": false,
+    "ja": "ドラゴンツリー塀"
+  },
+  "block.betterend.emerald_ice": {
+    "en": "Emerald Ice",
+    "en_changed": false,
+    "ja": "エメラルドアイス"
+  },
+  "block.betterend.end_lily": {
+    "en": "End Lily",
+    "en_changed": false,
+    "ja": "エンドユリ"
+  },
+  "block.betterend.end_lily_seed": {
+    "en": "End Lily Seed",
+    "en_changed": false,
+    "ja": "エンドユリ種"
+  },
+  "block.betterend.end_lotus_bar_stool": {
+    "en": "End Lotus Bar Stool",
+    "en_changed": false,
+    "ja": "エンドロータス棒スツール"
+  },
+  "block.betterend.end_lotus_bark": {
+    "en": "Endlotus Wood",
+    "en_changed": false,
+    "ja": "エンドロータス木材"
+  },
+  "block.betterend.end_lotus_barrel": {
+    "en": "Endlotus Barrel",
+    "en_changed": false,
+    "ja": "エンドロータス樽"
+  },
+  "block.betterend.end_lotus_bookshelf": {
+    "en": "Endlotus Bookshelf",
+    "en_changed": false,
+    "ja": "エンドロータス本棚"
+  },
+  "block.betterend.end_lotus_button": {
+    "en": "Endlotus Button",
+    "en_changed": false,
+    "ja": "エンドロータスボタン"
+  },
+  "block.betterend.end_lotus_chair": {
+    "en": "End Lotus Chair",
+    "en_changed": false,
+    "ja": "エンドロータス椅子"
+  },
+  "block.betterend.end_lotus_chest": {
+    "en": "Endlotus Chest",
+    "en_changed": false,
+    "ja": "エンドロータスチェスト"
+  },
+  "block.betterend.end_lotus_composter": {
+    "en": "Endlotus Composter",
+    "en_changed": false,
+    "ja": "エンドロータスコンポスター"
+  },
+  "block.betterend.end_lotus_crafting_table": {
+    "en": "Endlotus Crafting Table",
+    "en_changed": false,
+    "ja": "エンドロータス作業台"
+  },
+  "block.betterend.end_lotus_door": {
+    "en": "Endlotus Door",
+    "en_changed": false,
+    "ja": "エンドロータスドア"
+  },
+  "block.betterend.end_lotus_fence": {
+    "en": "Endlotus Fence",
+    "en_changed": false,
+    "ja": "エンドロータスフェンス"
+  },
+  "block.betterend.end_lotus_flower": {
+    "en": "Endlotus Flower",
+    "en_changed": false,
+    "ja": "エンドロータス花"
+  },
+  "block.betterend.end_lotus_gate": {
+    "en": "Endlotus Gate",
+    "en_changed": false,
+    "ja": "エンドロータス門"
+  },
+  "block.betterend.end_lotus_hanging_sign": {
+    "en": "Hanging End Lotus Sign",
+    "en_changed": false,
+    "ja": "吊り下げエンドロータス看板"
+  },
+  "block.betterend.end_lotus_ladder": {
+    "en": "Endlotus Ladder",
+    "en_changed": false,
+    "ja": "エンドロータスはしご"
+  },
+  "block.betterend.end_lotus_leaf": {
+    "en": "Endlotus Leaf",
+    "en_changed": false,
+    "ja": "エンドロータス葉"
+  },
+  "block.betterend.end_lotus_log": {
+    "en": "Endlotus Log",
+    "en_changed": false,
+    "ja": "エンドロータス原木"
+  },
+  "block.betterend.end_lotus_planks": {
+    "en": "Endlotus Planks",
+    "en_changed": false,
+    "ja": "エンドロータス板材"
+  },
+  "block.betterend.end_lotus_plate": {
+    "en": "Endlotus Pressure Plate",
+    "en_changed": false,
+    "ja": "エンドロータス感圧板"
+  },
+  "block.betterend.end_lotus_seed": {
+    "en": "Endlotus Seed",
+    "en_changed": false,
+    "ja": "エンドロータス種"
+  },
+  "block.betterend.end_lotus_sign": {
+    "en": "Endlotus Sign",
+    "en_changed": false,
+    "ja": "エンドロータス看板"
+  },
+  "block.betterend.end_lotus_slab": {
+    "en": "Endlotus Slab",
+    "en_changed": false,
+    "ja": "エンドロータスハーフブロック"
+  },
+  "block.betterend.end_lotus_stairs": {
+    "en": "Endlotus Stairs",
+    "en_changed": false,
+    "ja": "エンドロータス階段"
+  },
+  "block.betterend.end_lotus_stem": {
+    "en": "Endlotus Stem",
+    "en_changed": false,
+    "ja": "エンドロータス幹"
+  },
+  "block.betterend.end_lotus_stripped_bark": {
+    "en": "Stripped Endlotus Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだエンドロータス木材"
+  },
+  "block.betterend.end_lotus_stripped_log": {
+    "en": "Stripped Endlotus Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだエンドロータス原木"
+  },
+  "block.betterend.end_lotus_taburet": {
+    "en": "End Lotus Stool",
+    "en_changed": false,
+    "ja": "エンドロータススツール"
+  },
+  "block.betterend.end_lotus_trapdoor": {
+    "en": "Endlotus Trapdoor",
+    "en_changed": false,
+    "ja": "エンドロータストラップドア"
+  },
+  "block.betterend.end_lotus_wall": {
+    "en": "End Lotus Wall",
+    "en_changed": false,
+    "ja": "エンドロータス塀"
+  },
+  "block.betterend.end_moss": {
+    "en": "End Moss",
+    "en_changed": false,
+    "ja": "エンド苔"
+  },
+  "block.betterend.end_moss_path": {
+    "en": "End Moss Path",
+    "en_changed": false,
+    "ja": "エンド苔の道"
+  },
+  "block.betterend.end_mycelium": {
+    "en": "End Mycelium",
+    "en_changed": false,
+    "ja": "エンド菌糸類"
+  },
+  "block.betterend.end_mycelium_path": {
+    "en": "End Mycelium Path",
+    "en_changed": false,
+    "ja": "エンド菌糸類の道"
+  },
+  "block.betterend.end_portal_block": {
+    "en": "End Portal",
+    "en_changed": false,
+    "ja": "エンドポータル"
+  },
+  "block.betterend.end_stone_furnace": {
+    "en": "End Stone Furnace",
+    "en_changed": false,
+    "ja": "エンドストーンかまど"
+  },
+  "block.betterend.end_stone_lantern": {
+    "en": "End Stone Lantern",
+    "en_changed": false,
+    "ja": "エンドストーンランタン"
+  },
+  "block.betterend.end_stone_smelter": {
+    "en": "End Stone Smelter",
+    "en_changed": false,
+    "ja": "エンドストーン精錬炉"
+  },
+  "block.betterend.end_stone_stalactite": {
+    "en": "End Stone Stalactite",
+    "en_changed": false,
+    "ja": "エンドストーン鍾乳石"
+  },
+  "block.betterend.end_stone_stalactite_cavemoss": {
+    "en": "Cave Moss Endstone Stalactite",
+    "en_changed": false,
+    "ja": "洞窟の苔エンドストーン鍾乳石"
+  },
+  "block.betterend.ender_block": {
+    "en": "Ender Block",
+    "en_changed": false,
+    "ja": "エンダーブロック"
+  },
+  "block.betterend.ender_ore": {
+    "en": "Ender Ore",
+    "en_changed": false,
+    "ja": "エンダー鉱石"
+  },
+  "block.betterend.endstone_dust": {
+    "en": "End Stone Dust",
+    "en_changed": false,
+    "ja": "エンドストーン粉"
+  },
+  "block.betterend.endstone_flower_pot": {
+    "en": "Endstone Flower Pot",
+    "en_changed": false,
+    "ja": "エンドストーン植木鉢"
+  },
+  "block.betterend.eternal_pedestal": {
+    "en": "Eternal Pedestal",
+    "en_changed": false,
+    "ja": "永遠のペデスタル"
+  },
+  "block.betterend.filalux": {
+    "en": "Filalux",
+    "en_changed": false,
+    "ja": "フィラルクス"
+  },
+  "block.betterend.filalux_lantern": {
+    "en": "Filalux Lantern",
+    "en_changed": false,
+    "ja": "フィラルクスランタン"
+  },
+  "block.betterend.filalux_wings": {
+    "en": "Filalux Wings",
+    "en_changed": false,
+    "ja": "フィラルクス翼"
+  },
+  "block.betterend.flamaea": {
+    "en": "Flamaea",
+    "en_changed": false,
+    "ja": "フラマエア"
+  },
+  "block.betterend.flammalix": {
+    "en": "Flammalix",
+    "en_changed": false,
+    "ja": "フラマリックス"
+  },
+  "block.betterend.flavolite": {
+    "en": "Flavolite",
+    "en_changed": false,
+    "ja": "フラボライト"
+  },
+  "block.betterend.flavolite_bricks": {
+    "en": "Flavolite Bricks",
+    "en_changed": false,
+    "ja": "フラボライトレンガ"
+  },
+  "block.betterend.flavolite_bricks_slab": {
+    "en": "Flavolite Brick Slab",
+    "en_changed": false,
+    "ja": "フラボライトレンガハーフブロック"
+  },
+  "block.betterend.flavolite_bricks_stairs": {
+    "en": "Flavolite Brick Stairs",
+    "en_changed": false,
+    "ja": "フラボライトレンガ階段"
+  },
+  "block.betterend.flavolite_bricks_wall": {
+    "en": "Flavolite Brick Wall",
+    "en_changed": false,
+    "ja": "フラボライトレンガ塀"
+  },
+  "block.betterend.flavolite_button": {
+    "en": "Flavolite Button",
+    "en_changed": false,
+    "ja": "フラボライトボタン"
+  },
+  "block.betterend.flavolite_flower_pot": {
+    "en": "Flavolite Flower Pot",
+    "en_changed": false,
+    "ja": "フラボライト植木鉢"
+  },
+  "block.betterend.flavolite_furnace": {
+    "en": "Flavolite Furnace",
+    "en_changed": false,
+    "ja": "フラボライトかまど"
+  },
+  "block.betterend.flavolite_lantern": {
+    "en": "Flavolite Lantern",
+    "en_changed": false,
+    "ja": "フラボライトランタン"
+  },
+  "block.betterend.flavolite_pedestal": {
+    "en": "Flavolite Pedestal",
+    "en_changed": false,
+    "ja": "フラボライトペデスタル"
+  },
+  "block.betterend.flavolite_pillar": {
+    "en": "Flavolite Pillar",
+    "en_changed": false,
+    "ja": "フラボライト柱"
+  },
+  "block.betterend.flavolite_plate": {
+    "en": "Flavolite Pressure Plate",
+    "en_changed": false,
+    "ja": "フラボライト感圧板"
+  },
+  "block.betterend.flavolite_polished": {
+    "en": "Polished Flavolite",
+    "en_changed": false,
+    "ja": "磨かれたフラボライト"
+  },
+  "block.betterend.flavolite_runed": {
+    "en": "Runed Flavolite",
+    "en_changed": false,
+    "ja": "ルーンの刻まれたフラボライト"
+  },
+  "block.betterend.flavolite_runed_eternal": {
+    "en": "Eternal Runed Flavolite",
+    "en_changed": false,
+    "ja": "永遠のルーンの刻まれたフラボライト"
+  },
+  "block.betterend.flavolite_slab": {
+    "en": "Flavolite Slab",
+    "en_changed": false,
+    "ja": "フラボライトハーフブロック"
+  },
+  "block.betterend.flavolite_stairs": {
+    "en": "Flavolite Stairs",
+    "en_changed": false,
+    "ja": "フラボライト階段"
+  },
+  "block.betterend.flavolite_tiles": {
+    "en": "Flavolite Tiles",
+    "en_changed": false,
+    "ja": "フラボライトタイル"
+  },
+  "block.betterend.flavolite_wall": {
+    "en": "Flavolite Wall",
+    "en_changed": false,
+    "ja": "フラボライト塀"
+  },
+  "block.betterend.fracturn": {
+    "en": "Fracturn",
+    "en_changed": false,
+    "ja": "フラクターン"
+  },
+  "block.betterend.globulagus": {
+    "en": "Globulagus",
+    "en_changed": false,
+    "ja": "グロブラガス"
+  },
+  "block.betterend.glowing_pillar_leaves": {
+    "en": "Glowing Pillar Leaves",
+    "en_changed": false,
+    "ja": "光る柱葉"
+  },
+  "block.betterend.glowing_pillar_luminophor": {
+    "en": "Glowing Pillar Luminophor",
+    "en_changed": false,
+    "ja": "光る柱ルミノフォー"
+  },
+  "block.betterend.glowing_pillar_roots": {
+    "en": "Glowing Pillar Roots",
+    "en_changed": false,
+    "ja": "光る柱根"
+  },
+  "block.betterend.glowing_pillar_seed": {
+    "en": "Glowing Pillar Seed",
+    "en_changed": false,
+    "ja": "光る柱種"
+  },
+  "block.betterend.gold_chandelier": {
+    "en": "Gold Chandelier",
+    "en_changed": false,
+    "ja": "金シャンデリア"
+  },
+  "block.betterend.granite_lantern": {
+    "en": "Granite Lantern",
+    "en_changed": false,
+    "ja": "花崗岩ランタン"
+  },
+  "block.betterend.granite_pedestal": {
+    "en": "Granite Pedestal",
+    "en_changed": false,
+    "ja": "花崗岩ペデスタル"
+  },
+  "block.betterend.helix_tree_bar_stool": {
+    "en": "Helix Tree Bar Stool",
+    "en_changed": false,
+    "ja": "ヘリックスツリー棒スツール"
+  },
+  "block.betterend.helix_tree_bark": {
+    "en": "Helix Tree Wood",
+    "en_changed": false,
+    "ja": "ヘリックスツリー木材"
+  },
+  "block.betterend.helix_tree_barrel": {
+    "en": "Helix Tree Barrel",
+    "en_changed": false,
+    "ja": "ヘリックスツリー樽"
+  },
+  "block.betterend.helix_tree_bookshelf": {
+    "en": "Helix Tree Bookshelf",
+    "en_changed": false,
+    "ja": "ヘリックスツリー本棚"
+  },
+  "block.betterend.helix_tree_button": {
+    "en": "Helix Tree Button",
+    "en_changed": false,
+    "ja": "ヘリックスツリーボタン"
+  },
+  "block.betterend.helix_tree_chair": {
+    "en": "Helix Tree Chair",
+    "en_changed": false,
+    "ja": "ヘリックスツリー椅子"
+  },
+  "block.betterend.helix_tree_chest": {
+    "en": "Helix Tree Chest",
+    "en_changed": false,
+    "ja": "ヘリックスツリーチェスト"
+  },
+  "block.betterend.helix_tree_composter": {
+    "en": "Helix Tree Composter",
+    "en_changed": false,
+    "ja": "ヘリックスツリーコンポスター"
+  },
+  "block.betterend.helix_tree_crafting_table": {
+    "en": "Helix Tree Crafting Table",
+    "en_changed": false,
+    "ja": "ヘリックスツリー作業台"
+  },
+  "block.betterend.helix_tree_door": {
+    "en": "Helix Tree Door",
+    "en_changed": false,
+    "ja": "ヘリックスツリードア"
+  },
+  "block.betterend.helix_tree_fence": {
+    "en": "Helix Tree Fence",
+    "en_changed": false,
+    "ja": "ヘリックスツリーフェンス"
+  },
+  "block.betterend.helix_tree_gate": {
+    "en": "Helix Tree Gate",
+    "en_changed": false,
+    "ja": "ヘリックスツリー門"
+  },
+  "block.betterend.helix_tree_hanging_sign": {
+    "en": "Hanging Helix Tree Sign",
+    "en_changed": false,
+    "ja": "吊り下げヘリックスツリー看板"
+  },
+  "block.betterend.helix_tree_ladder": {
+    "en": "Helix Tree Ladder",
+    "en_changed": false,
+    "ja": "ヘリックスツリーはしご"
+  },
+  "block.betterend.helix_tree_leaves": {
+    "en": "Helix Tree Leaves",
+    "en_changed": false,
+    "ja": "ヘリックスツリー葉"
+  },
+  "block.betterend.helix_tree_log": {
+    "en": "Helix Tree Log",
+    "en_changed": false,
+    "ja": "ヘリックスツリー原木"
+  },
+  "block.betterend.helix_tree_luminophor": {
+    "en": "Helix Tree Luminophor",
+    "en_changed": false,
+    "ja": "ヘリックスツリールミノフォー"
+  },
+  "block.betterend.helix_tree_planks": {
+    "en": "Helix Tree Planks",
+    "en_changed": false,
+    "ja": "ヘリックスツリー板材"
+  },
+  "block.betterend.helix_tree_plate": {
+    "en": "Helix Tree Pressure Plate",
+    "en_changed": false,
+    "ja": "ヘリックスツリー感圧板"
+  },
+  "block.betterend.helix_tree_sapling": {
+    "en": "Helix Tree Sapling",
+    "en_changed": false,
+    "ja": "ヘリックスツリー苗木"
+  },
+  "block.betterend.helix_tree_sign": {
+    "en": "Helix Tree Sign",
+    "en_changed": false,
+    "ja": "ヘリックスツリー看板"
+  },
+  "block.betterend.helix_tree_slab": {
+    "en": "Helix Tree Slab",
+    "en_changed": false,
+    "ja": "ヘリックスツリーハーフブロック"
+  },
+  "block.betterend.helix_tree_stairs": {
+    "en": "Helix Tree Stairs",
+    "en_changed": false,
+    "ja": "ヘリックスツリー階段"
+  },
+  "block.betterend.helix_tree_stripped_bark": {
+    "en": "Stripped Helix Tree Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだヘリックスツリー木材"
+  },
+  "block.betterend.helix_tree_stripped_log": {
+    "en": "Stripped Helix Tree Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだヘリックスツリー原木"
+  },
+  "block.betterend.helix_tree_taburet": {
+    "en": "Helix Tree Stool",
+    "en_changed": false,
+    "ja": "ヘリックスツリースツール"
+  },
+  "block.betterend.helix_tree_trapdoor": {
+    "en": "Helix Tree Trapdoor",
+    "en_changed": false,
+    "ja": "ヘリックスツリートラップドア"
+  },
+  "block.betterend.helix_tree_wall": {
+    "en": "Helix Tree Wall",
+    "en_changed": false,
+    "ja": "ヘリックスツリー塀"
+  },
+  "block.betterend.hydralux": {
+    "en": "Hydralux",
+    "en_changed": false,
+    "ja": "ヒドラルクス"
+  },
+  "block.betterend.hydralux_petal_block": {
+    "en": "Hydralux Petal Block",
+    "en_changed": false,
+    "ja": "ヒドラルクス花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_amber": {
+    "en": "Amber Petal Block",
+    "en_changed": false,
+    "ja": "琥珀花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_beige": {
+    "en": "Beige Petal Block",
+    "en_changed": false,
+    "ja": "ベージュ花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_black": {
+    "en": "Black Petal Block",
+    "en_changed": false,
+    "ja": "黒花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_blue": {
+    "en": "Blue Petal Block",
+    "en_changed": false,
+    "ja": "青花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_brown": {
+    "en": "Brown Petal Block",
+    "en_changed": false,
+    "ja": "茶花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_cream": {
+    "en": "Cream Petal Block",
+    "en_changed": false,
+    "ja": "クリーム色花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_cyan": {
+    "en": "Cyan Petal Block",
+    "en_changed": false,
+    "ja": "シアン花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_dark_green": {
+    "en": "Dark Green Petal Block",
+    "en_changed": false,
+    "ja": "ダーク緑花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_forest_green": {
+    "en": "Forest Green Petal Block",
+    "en_changed": false,
+    "ja": "森緑花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_gray": {
+    "en": "Gray Petal Block",
+    "en_changed": false,
+    "ja": "灰色花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_green": {
+    "en": "Green Petal Block",
+    "en_changed": false,
+    "ja": "緑花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_hot_pink": {
+    "en": "Hot Pink Petal Block",
+    "en_changed": false,
+    "ja": "熱いピンク花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_indigo": {
+    "en": "Indigo Petal Block",
+    "en_changed": false,
+    "ja": "藍色花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_light_blue": {
+    "en": "Light Blue Petal Block",
+    "en_changed": false,
+    "ja": "ライト青花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_light_gray": {
+    "en": "Light Gray Petal Block",
+    "en_changed": false,
+    "ja": "ライト灰色花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_lime": {
+    "en": "Lime Petal Block",
+    "en_changed": false,
+    "ja": "黄緑花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_magenta": {
+    "en": "Magenta Petal Block",
+    "en_changed": false,
+    "ja": "マゼンタ花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_maroon": {
+    "en": "Maroon Petal Block",
+    "en_changed": false,
+    "ja": "栗色花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_navy": {
+    "en": "Navy Petal Block",
+    "en_changed": false,
+    "ja": "濃紺花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_olive": {
+    "en": "Olive Petal Block",
+    "en_changed": false,
+    "ja": "オリーブ花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_orange": {
+    "en": "Orange Petal Block",
+    "en_changed": false,
+    "ja": "オレンジ花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_pale_green": {
+    "en": "Pale Green Petal Block",
+    "en_changed": false,
+    "ja": "淡い緑花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_pale_pink": {
+    "en": "Pale Pink Petal Block",
+    "en_changed": false,
+    "ja": "淡いピンク花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_pale_yellow": {
+    "en": "Pale Yellow Petal Block",
+    "en_changed": false,
+    "ja": "淡い黄色花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_pink": {
+    "en": "Pink Petal Block",
+    "en_changed": false,
+    "ja": "ピンク花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_purple": {
+    "en": "Purple Petal Block",
+    "en_changed": false,
+    "ja": "紫花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_red": {
+    "en": "Red Petal Block",
+    "en_changed": false,
+    "ja": "赤花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_sky_blue": {
+    "en": "Sky Blue Petal Block",
+    "en_changed": false,
+    "ja": "空色青花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_slate_gray": {
+    "en": "Slate Gray Petal Block",
+    "en_changed": false,
+    "ja": "スレート灰色花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_violet": {
+    "en": "Violet Petal Block",
+    "en_changed": false,
+    "ja": "菫色花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_white": {
+    "en": "White Petal Block",
+    "en_changed": false,
+    "ja": "白花弁ブロック"
+  },
+  "block.betterend.hydralux_petal_block_yellow": {
+    "en": "Yellow Petal Block",
+    "en_changed": false,
+    "ja": "黄色花弁ブロック"
+  },
+  "block.betterend.hydralux_sapling": {
+    "en": "Hydralux Sapling",
+    "en_changed": false,
+    "ja": "ヒドラルクス苗木"
+  },
+  "block.betterend.hydrothermal_vent": {
+    "en": "Hydrothermal Vent",
+    "en_changed": false,
+    "ja": "熱水の噴出孔"
+  },
+  "block.betterend.inflexia": {
+    "en": "Inflexia",
+    "en_changed": false,
+    "ja": "インフレクシア"
+  },
+  "block.betterend.infusion_pedestal": {
+    "en": "Infusion Pedestal",
+    "en_changed": false,
+    "ja": "注入ペデスタル"
+  },
+  "block.betterend.iron_bulb_lantern": {
+    "en": "Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_black": {
+    "en": "Black Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "黒鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_blue": {
+    "en": "Blue Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "青鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_brown": {
+    "en": "Brown Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "茶鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_cyan": {
+    "en": "Cyan Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "シアン鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_gray": {
+    "en": "Gray Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "灰色鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_green": {
+    "en": "Green Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "緑鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_light_blue": {
+    "en": "Light Blue Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "ライト青鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_light_gray": {
+    "en": "Light Gray Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "ライト灰色鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_lime": {
+    "en": "Lime Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "黄緑鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_magenta": {
+    "en": "Magenta Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "マゼンタ鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_orange": {
+    "en": "Orange Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "オレンジ鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_pink": {
+    "en": "Pink Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "ピンク鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_purple": {
+    "en": "Purple Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "紫鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_red": {
+    "en": "Red Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "赤鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_white": {
+    "en": "White Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "白鉄球根ランタン"
+  },
+  "block.betterend.iron_bulb_lantern_yellow": {
+    "en": "Yellow Iron Bulb Lantern",
+    "en_changed": false,
+    "ja": "黄色鉄球根ランタン"
+  },
+  "block.betterend.iron_chandelier": {
+    "en": "Iron Chandelier",
+    "en_changed": false,
+    "ja": "鉄シャンデリア"
+  },
+  "block.betterend.ivis_moss": {
+    "en": "Ivis Moss",
+    "en_changed": false,
+    "ja": "イヴィス苔"
+  },
+  "block.betterend.ivis_vine": {
+    "en": "Ivis Vine",
+    "en_changed": false,
+    "ja": "イヴィスツタ"
+  },
+  "block.betterend.jellyshroom_bar_stool": {
+    "en": "Jellyshroom Bar Stool",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム棒スツール"
+  },
+  "block.betterend.jellyshroom_bark": {
+    "en": "Jellyshroom Wood",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム木材"
+  },
+  "block.betterend.jellyshroom_barrel": {
+    "en": "Jellyshroom Barrel",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム樽"
+  },
+  "block.betterend.jellyshroom_bookshelf": {
+    "en": "Jellyshroom Bookshelf",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム本棚"
+  },
+  "block.betterend.jellyshroom_button": {
+    "en": "Jellyshroom Button",
+    "en_changed": false,
+    "ja": "ジェリーシュルームボタン"
+  },
+  "block.betterend.jellyshroom_cap_purple": {
+    "en": "Purple Jellyshroom Cap",
+    "en_changed": false,
+    "ja": "紫ジェリーシュルーム傘"
+  },
+  "block.betterend.jellyshroom_chair": {
+    "en": "Jellyshroom Chair",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム椅子"
+  },
+  "block.betterend.jellyshroom_chest": {
+    "en": "Jellyshroom Chest",
+    "en_changed": false,
+    "ja": "ジェリーシュルームチェスト"
+  },
+  "block.betterend.jellyshroom_composter": {
+    "en": "Jellyshroom Composter",
+    "en_changed": false,
+    "ja": "ジェリーシュルームコンポスター"
+  },
+  "block.betterend.jellyshroom_crafting_table": {
+    "en": "Jellyshroom Crafting Table",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム作業台"
+  },
+  "block.betterend.jellyshroom_door": {
+    "en": "Jellyshroom Door",
+    "en_changed": false,
+    "ja": "ジェリーシュルームドア"
+  },
+  "block.betterend.jellyshroom_fence": {
+    "en": "Jellyshroom Fence",
+    "en_changed": false,
+    "ja": "ジェリーシュルームフェンス"
+  },
+  "block.betterend.jellyshroom_gate": {
+    "en": "Jellyshroom Gate",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム門"
+  },
+  "block.betterend.jellyshroom_hanging_sign": {
+    "en": "Hanging Jellyshroom Sign",
+    "en_changed": false,
+    "ja": "吊り下げジェリーシュルーム看板"
+  },
+  "block.betterend.jellyshroom_ladder": {
+    "en": "Jellyshroom Ladder",
+    "en_changed": false,
+    "ja": "ジェリーシュルームはしご"
+  },
+  "block.betterend.jellyshroom_log": {
+    "en": "Jellyshroom Log",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム原木"
+  },
+  "block.betterend.jellyshroom_planks": {
+    "en": "Jellyshroom Planks",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム板材"
+  },
+  "block.betterend.jellyshroom_plate": {
+    "en": "Jellyshroom Pressure Plate",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム感圧板"
+  },
+  "block.betterend.jellyshroom_sign": {
+    "en": "Jellyshroom Sign",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム看板"
+  },
+  "block.betterend.jellyshroom_slab": {
+    "en": "Jellyshroom Slab",
+    "en_changed": false,
+    "ja": "ジェリーシュルームハーフブロック"
+  },
+  "block.betterend.jellyshroom_stairs": {
+    "en": "Jellyshroom Stairs",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム階段"
+  },
+  "block.betterend.jellyshroom_stripped_bark": {
+    "en": "Stripped Jellyshroom Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだジェリーシュルーム木材"
+  },
+  "block.betterend.jellyshroom_stripped_log": {
+    "en": "Stripped Jellyshroom Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだジェリーシュルーム原木"
+  },
+  "block.betterend.jellyshroom_taburet": {
+    "en": "Jellyshroom Stool",
+    "en_changed": false,
+    "ja": "ジェリーシュルームスツール"
+  },
+  "block.betterend.jellyshroom_trapdoor": {
+    "en": "Jellyshroom Trapdoor",
+    "en_changed": false,
+    "ja": "ジェリーシュルームトラップドア"
+  },
+  "block.betterend.jellyshroom_wall": {
+    "en": "Jellyshroom Wall",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム塀"
+  },
+  "block.betterend.jungle_fern": {
+    "en": "Jungle Fern",
+    "en_changed": false,
+    "ja": "ジャングルシダ"
+  },
+  "block.betterend.jungle_grass": {
+    "en": "Jungle Grass",
+    "en_changed": false,
+    "ja": "ジャングル草"
+  },
+  "block.betterend.jungle_moss": {
+    "en": "Jungle Moss",
+    "en_changed": false,
+    "ja": "ジャングル苔"
+  },
+  "block.betterend.jungle_moss_path": {
+    "en": "Jungle Moss Path",
+    "en_changed": false,
+    "ja": "ジャングル苔の道"
+  },
+  "block.betterend.jungle_vine": {
+    "en": "Jungle Vine",
+    "en_changed": false,
+    "ja": "ジャングルツタ"
+  },
+  "block.betterend.lacugrove_bar_stool": {
+    "en": "Lacugrove Bar Stool",
+    "en_changed": false,
+    "ja": "ラクグローブ棒スツール"
+  },
+  "block.betterend.lacugrove_bark": {
+    "en": "Lacugrove Wood",
+    "en_changed": false,
+    "ja": "ラクグローブ木材"
+  },
+  "block.betterend.lacugrove_barrel": {
+    "en": "Lacugrove Barrel",
+    "en_changed": false,
+    "ja": "ラクグローブ樽"
+  },
+  "block.betterend.lacugrove_bookshelf": {
+    "en": "Lacugrove Bookshelf",
+    "en_changed": false,
+    "ja": "ラクグローブ本棚"
+  },
+  "block.betterend.lacugrove_button": {
+    "en": "Lacugrove Button",
+    "en_changed": false,
+    "ja": "ラクグローブボタン"
+  },
+  "block.betterend.lacugrove_chair": {
+    "en": "Lacugrove Chair",
+    "en_changed": false,
+    "ja": "ラクグローブ椅子"
+  },
+  "block.betterend.lacugrove_chest": {
+    "en": "Lacugrove Chest",
+    "en_changed": false,
+    "ja": "ラクグローブチェスト"
+  },
+  "block.betterend.lacugrove_composter": {
+    "en": "Lacugrove Composter",
+    "en_changed": false,
+    "ja": "ラクグローブコンポスター"
+  },
+  "block.betterend.lacugrove_crafting_table": {
+    "en": "Lacugrove Crafting Table",
+    "en_changed": false,
+    "ja": "ラクグローブ作業台"
+  },
+  "block.betterend.lacugrove_door": {
+    "en": "Lacugrove Door",
+    "en_changed": false,
+    "ja": "ラクグローブドア"
+  },
+  "block.betterend.lacugrove_fence": {
+    "en": "Lacugrove Fence",
+    "en_changed": false,
+    "ja": "ラクグローブフェンス"
+  },
+  "block.betterend.lacugrove_gate": {
+    "en": "Lacugrove Gate",
+    "en_changed": false,
+    "ja": "ラクグローブ門"
+  },
+  "block.betterend.lacugrove_hanging_sign": {
+    "en": "Hanging Lacugrove Sign",
+    "en_changed": false,
+    "ja": "吊り下げラクグローブ看板"
+  },
+  "block.betterend.lacugrove_ladder": {
+    "en": "Lacugrove Ladder",
+    "en_changed": false,
+    "ja": "ラクグローブはしご"
+  },
+  "block.betterend.lacugrove_leaves": {
+    "en": "Lacugrove Leaves",
+    "en_changed": false,
+    "ja": "ラクグローブ葉"
+  },
+  "block.betterend.lacugrove_log": {
+    "en": "Lacugrove Log",
+    "en_changed": false,
+    "ja": "ラクグローブ原木"
+  },
+  "block.betterend.lacugrove_planks": {
+    "en": "Lacugrove Planks",
+    "en_changed": false,
+    "ja": "ラクグローブ板材"
+  },
+  "block.betterend.lacugrove_plate": {
+    "en": "Lacugrove Pressure Plate",
+    "en_changed": false,
+    "ja": "ラクグローブ感圧板"
+  },
+  "block.betterend.lacugrove_sapling": {
+    "en": "Lacugrove Sapling",
+    "en_changed": false,
+    "ja": "ラクグローブ苗木"
+  },
+  "block.betterend.lacugrove_sign": {
+    "en": "Lacugrove Sign",
+    "en_changed": false,
+    "ja": "ラクグローブ看板"
+  },
+  "block.betterend.lacugrove_slab": {
+    "en": "Lacugrove Slab",
+    "en_changed": false,
+    "ja": "ラクグローブハーフブロック"
+  },
+  "block.betterend.lacugrove_stairs": {
+    "en": "Lacugrove Stairs",
+    "en_changed": false,
+    "ja": "ラクグローブ階段"
+  },
+  "block.betterend.lacugrove_stripped_bark": {
+    "en": "Stripped Lacugrove Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだラクグローブ木材"
+  },
+  "block.betterend.lacugrove_stripped_log": {
+    "en": "Stripped Lacugrove Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだラクグローブ原木"
+  },
+  "block.betterend.lacugrove_taburet": {
+    "en": "Lacugrove Stool",
+    "en_changed": false,
+    "ja": "ラクグローブスツール"
+  },
+  "block.betterend.lacugrove_trapdoor": {
+    "en": "Lacugrove Trapdoor",
+    "en_changed": false,
+    "ja": "ラクグローブトラップドア"
+  },
+  "block.betterend.lacugrove_wall": {
+    "en": "Lacugrove Wall",
+    "en_changed": false,
+    "ja": "ラクグローブ塀"
+  },
+  "block.betterend.lamellarium": {
+    "en": "Lamellarium",
+    "en_changed": false,
+    "ja": "ラメラリウム"
+  },
+  "block.betterend.lanceleaf": {
+    "en": "Lanceleaf",
+    "en_changed": false,
+    "ja": "ランスリーフ"
+  },
+  "block.betterend.lanceleaf_seed": {
+    "en": "Lanceleaf Seed",
+    "en_changed": false,
+    "ja": "ランスリーフ種"
+  },
+  "block.betterend.large_amaranita_mushroom": {
+    "en": "Large Amaranita Mushroom",
+    "en_changed": false,
+    "ja": "大きなアマラニタキノコ"
+  },
+  "block.betterend.lucernia_bar_stool": {
+    "en": "Lucernia Bar Stool",
+    "en_changed": false,
+    "ja": "ルセルニア棒スツール"
+  },
+  "block.betterend.lucernia_bark": {
+    "en": "Lucernia Wood",
+    "en_changed": false,
+    "ja": "ルセルニア木材"
+  },
+  "block.betterend.lucernia_barrel": {
+    "en": "Lucernia Barrel",
+    "en_changed": false,
+    "ja": "ルセルニア樽"
+  },
+  "block.betterend.lucernia_bookshelf": {
+    "en": "Lucernia Bookshelf",
+    "en_changed": false,
+    "ja": "ルセルニア本棚"
+  },
+  "block.betterend.lucernia_button": {
+    "en": "Lucernia Button",
+    "en_changed": false,
+    "ja": "ルセルニアボタン"
+  },
+  "block.betterend.lucernia_chair": {
+    "en": "Lucernia Chair",
+    "en_changed": false,
+    "ja": "ルセルニア椅子"
+  },
+  "block.betterend.lucernia_chest": {
+    "en": "Lucernia Chest",
+    "en_changed": false,
+    "ja": "ルセルニアチェスト"
+  },
+  "block.betterend.lucernia_composter": {
+    "en": "Lucernia Composter",
+    "en_changed": false,
+    "ja": "ルセルニアコンポスター"
+  },
+  "block.betterend.lucernia_crafting_table": {
+    "en": "Lucernia Crafting Table",
+    "en_changed": false,
+    "ja": "ルセルニア作業台"
+  },
+  "block.betterend.lucernia_door": {
+    "en": "Lucernia Door",
+    "en_changed": false,
+    "ja": "ルセルニアドア"
+  },
+  "block.betterend.lucernia_fence": {
+    "en": "Lucernia Fence",
+    "en_changed": false,
+    "ja": "ルセルニアフェンス"
+  },
+  "block.betterend.lucernia_gate": {
+    "en": "Lucernia Gate",
+    "en_changed": false,
+    "ja": "ルセルニア門"
+  },
+  "block.betterend.lucernia_hanging_sign": {
+    "en": "Hanging Lucernia Sign",
+    "en_changed": false,
+    "ja": "吊り下げルセルニア看板"
+  },
+  "block.betterend.lucernia_jellyshroom_bar_stool": {
+    "en": "Jelly Lucernia Bar Stool",
+    "en_changed": false,
+    "ja": "ゼリールセルニア棒スツール"
+  },
+  "block.betterend.lucernia_jellyshroom_chair": {
+    "en": "Jelly Lucernia Chair",
+    "en_changed": false,
+    "ja": "ゼリールセルニア椅子"
+  },
+  "block.betterend.lucernia_jellyshroom_hanging_sign": {
+    "en": "Hanging Jelly-Lucernia Sign",
+    "en_changed": false,
+    "ja": "吊り下げゼリールセルニア看板"
+  },
+  "block.betterend.lucernia_jellyshroom_taburet": {
+    "en": "Jelly Lucernia Stool",
+    "en_changed": false,
+    "ja": "ゼリールセルニアスツール"
+  },
+  "block.betterend.lucernia_jellyshroom_wall": {
+    "en": "Jelly Lucernia Wall",
+    "en_changed": false,
+    "ja": "ゼリールセルニア塀"
+  },
+  "block.betterend.lucernia_ladder": {
+    "en": "Lucernia Ladder",
+    "en_changed": false,
+    "ja": "ルセルニアはしご"
+  },
+  "block.betterend.lucernia_leaves": {
+    "en": "Lucernia Leaves",
+    "en_changed": false,
+    "ja": "ルセルニア葉"
+  },
+  "block.betterend.lucernia_log": {
+    "en": "Lucernia Log",
+    "en_changed": false,
+    "ja": "ルセルニア原木"
+  },
+  "block.betterend.lucernia_outer_leaves": {
+    "en": "Lucernia Outer Leaves",
+    "en_changed": false,
+    "ja": "ルセルニア外側の葉"
+  },
+  "block.betterend.lucernia_planks": {
+    "en": "Lucernia Planks",
+    "en_changed": false,
+    "ja": "ルセルニア板材"
+  },
+  "block.betterend.lucernia_plate": {
+    "en": "Lucernia Pressure Plate",
+    "en_changed": false,
+    "ja": "ルセルニア感圧板"
+  },
+  "block.betterend.lucernia_sapling": {
+    "en": "Lucernia Sapling",
+    "en_changed": false,
+    "ja": "ルセルニア苗木"
+  },
+  "block.betterend.lucernia_sign": {
+    "en": "Lucernia Sign",
+    "en_changed": false,
+    "ja": "ルセルニア看板"
+  },
+  "block.betterend.lucernia_slab": {
+    "en": "Lucernia Slab",
+    "en_changed": false,
+    "ja": "ルセルニアハーフブロック"
+  },
+  "block.betterend.lucernia_stairs": {
+    "en": "Lucernia Stairs",
+    "en_changed": false,
+    "ja": "ルセルニア階段"
+  },
+  "block.betterend.lucernia_stripped_bark": {
+    "en": "Stripped Lucernia Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだルセルニア木材"
+  },
+  "block.betterend.lucernia_stripped_log": {
+    "en": "Stripped Lucernia Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだルセルニア原木"
+  },
+  "block.betterend.lucernia_taburet": {
+    "en": "Lucernia Stool",
+    "en_changed": false,
+    "ja": "ルセルニアスツール"
+  },
+  "block.betterend.lucernia_trapdoor": {
+    "en": "Lucernia Trapdoor",
+    "en_changed": false,
+    "ja": "ルセルニアトラップドア"
+  },
+  "block.betterend.lucernia_wall": {
+    "en": "Lucernia Wall",
+    "en_changed": false,
+    "ja": "ルセルニア塀"
+  },
+  "block.betterend.lumecorn": {
+    "en": "Lumecorn",
+    "en_changed": false,
+    "ja": "ルーメコーン"
+  },
+  "block.betterend.lumecorn_seed": {
+    "en": "Lumecorn Seed",
+    "en_changed": false,
+    "ja": "ルーメコーン種"
+  },
+  "block.betterend.lutebus": {
+    "en": "Lutebus",
+    "en_changed": false,
+    "ja": "ルテブス"
+  },
+  "block.betterend.magnula": {
+    "en": "Magnula",
+    "en_changed": false,
+    "ja": "マグヌラ"
+  },
+  "block.betterend.menger_sponge": {
+    "en": "Menger Sponge",
+    "en_changed": false,
+    "ja": "メンガースポンジ"
+  },
+  "block.betterend.menger_sponge_wet": {
+    "en": "Wet Menger Sponge",
+    "en_changed": false,
+    "ja": "濡れたメンガースポンジ"
+  },
+  "block.betterend.missing_tile": {
+    "en": "Missing Tile",
+    "en_changed": false,
+    "ja": "見つからないタイル"
+  },
+  "block.betterend.mossy_bone": {
+    "en": "Mossy Bone",
+    "en_changed": false,
+    "ja": "苔むした骨"
+  },
+  "block.betterend.mossy_dragon_bone": {
+    "en": "Mossy Dragon Bone",
+    "en_changed": false,
+    "ja": "苔むしたドラゴン骨"
+  },
+  "block.betterend.mossy_glowshroom_bar_stool": {
+    "en": "Mossy Glowshroom Bar Stool",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム棒スツール"
+  },
+  "block.betterend.mossy_glowshroom_bark": {
+    "en": "Mossy Glowshroom Wood",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム木材"
+  },
+  "block.betterend.mossy_glowshroom_barrel": {
+    "en": "Mossy Glowshroom Barrel",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム樽"
+  },
+  "block.betterend.mossy_glowshroom_bookshelf": {
+    "en": "Mossy Glowshroom Bookshelf",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム本棚"
+  },
+  "block.betterend.mossy_glowshroom_button": {
+    "en": "Mossy Glowshroom Button",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルームボタン"
+  },
+  "block.betterend.mossy_glowshroom_cap": {
+    "en": "Mossy Glowshroom Cap",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム傘"
+  },
+  "block.betterend.mossy_glowshroom_chair": {
+    "en": "Mossy Glowshroom Chair",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム椅子"
+  },
+  "block.betterend.mossy_glowshroom_chest": {
+    "en": "Mossy Glowshroom Chest",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルームチェスト"
+  },
+  "block.betterend.mossy_glowshroom_composter": {
+    "en": "Mossy Glowshroom Composter",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルームコンポスター"
+  },
+  "block.betterend.mossy_glowshroom_crafting_table": {
+    "en": "Mossy Glowshroom Crafting Table",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム作業台"
+  },
+  "block.betterend.mossy_glowshroom_door": {
+    "en": "Mossy Glowshroom Door",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルームドア"
+  },
+  "block.betterend.mossy_glowshroom_fence": {
+    "en": "Mossy Glowshroom Fence",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルームフェンス"
+  },
+  "block.betterend.mossy_glowshroom_fur": {
+    "en": "Mossy Glowshroom Fur",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム毛"
+  },
+  "block.betterend.mossy_glowshroom_gate": {
+    "en": "Mossy Glowshroom Gate",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム門"
+  },
+  "block.betterend.mossy_glowshroom_hanging_sign": {
+    "en": "Hanging Mossy Glowshroom Sign",
+    "en_changed": false,
+    "ja": "吊り下げ苔むしたグロウシュルーム看板"
+  },
+  "block.betterend.mossy_glowshroom_hymenophore": {
+    "en": "Mossy Glowshroom Hymenophore",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルームヒメノフォア"
+  },
+  "block.betterend.mossy_glowshroom_ladder": {
+    "en": "Mossy Glowshroom Ladder",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルームはしご"
+  },
+  "block.betterend.mossy_glowshroom_log": {
+    "en": "Mossy Glowshroom Log",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム原木"
+  },
+  "block.betterend.mossy_glowshroom_planks": {
+    "en": "Mossy Glowshroom Planks",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム板材"
+  },
+  "block.betterend.mossy_glowshroom_plate": {
+    "en": "Mossy Glowshroom Pressure Plate",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム感圧板"
+  },
+  "block.betterend.mossy_glowshroom_sapling": {
+    "en": "Mossy Glowshroom Sapling",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム苗木"
+  },
+  "block.betterend.mossy_glowshroom_sign": {
+    "en": "Mossy Glowshroom Sign",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム看板"
+  },
+  "block.betterend.mossy_glowshroom_slab": {
+    "en": "Mossy Glowshroom Slab",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルームハーフブロック"
+  },
+  "block.betterend.mossy_glowshroom_stairs": {
+    "en": "Mossy Glowshroom Stairs",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム階段"
+  },
+  "block.betterend.mossy_glowshroom_stripped_bark": {
+    "en": "Stripped Mossy Glowshroom Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだ苔むしたグロウシュルーム木材"
+  },
+  "block.betterend.mossy_glowshroom_stripped_log": {
+    "en": "Stripped Mossy Glowshroom Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだ苔むしたグロウシュルーム原木"
+  },
+  "block.betterend.mossy_glowshroom_taburet": {
+    "en": "Mossy Glowshroom Stool",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルームスツール"
+  },
+  "block.betterend.mossy_glowshroom_trapdoor": {
+    "en": "Mossy Glowshroom Trapdoor",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルームトラップドア"
+  },
+  "block.betterend.mossy_glowshroom_wall": {
+    "en": "Mossy Glowshroom Wall",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム塀"
+  },
+  "block.betterend.mossy_obsidian": {
+    "en": "Mossy Obsidian",
+    "en_changed": false,
+    "ja": "苔むした黒曜石"
+  },
+  "block.betterend.murkweed": {
+    "en": "Murkweed",
+    "en_changed": false,
+    "ja": "マークウィード"
+  },
+  "block.betterend.needlegrass": {
+    "en": "Needlegrass",
+    "en_changed": false,
+    "ja": "ニードルグラス"
+  },
+  "block.betterend.neon_cactus": {
+    "en": "Neon Cactus",
+    "en_changed": false,
+    "ja": "ネオンサボテン"
+  },
+  "block.betterend.neon_cactus_block": {
+    "en": "Neon Cactus Block",
+    "en_changed": false,
+    "ja": "ネオンサボテンブロック"
+  },
+  "block.betterend.neon_cactus_slab": {
+    "en": "Neon Cactus Slab",
+    "en_changed": false,
+    "ja": "ネオンサボテンハーフブロック"
+  },
+  "block.betterend.neon_cactus_stairs": {
+    "en": "Neon Cactus Stairs",
+    "en_changed": false,
+    "ja": "ネオンサボテン階段"
+  },
+  "block.betterend.nightshade_moss": {
+    "en": "Nightshade Moss",
+    "en_changed": false,
+    "ja": "ナイトシェード苔"
+  },
+  "block.betterend.orango": {
+    "en": "Orango",
+    "en_changed": false,
+    "ja": "オランゴ"
+  },
+  "block.betterend.pallidium_full": {
+    "en": "Pallidium (Full Cover)",
+    "en_changed": false,
+    "ja": "パリディウム（全面被覆）"
+  },
+  "block.betterend.pallidium_heavy": {
+    "en": "Pallidium (Heavy Cover)",
+    "en_changed": false,
+    "ja": "パリディウム（重被覆）"
+  },
+  "block.betterend.pallidium_thin": {
+    "en": "Pallidium (Thin Cover)",
+    "en_changed": false,
+    "ja": "パリディウム（薄被覆）"
+  },
+  "block.betterend.pallidium_tiny": {
+    "en": "Pallidium (Tiny Cover)",
+    "en_changed": false,
+    "ja": "パリディウム（微被覆）"
+  },
+  "block.betterend.pearlberry_seed": {
+    "en": "Pearlberry Seed",
+    "en_changed": false,
+    "ja": "パールベリー種"
+  },
+  "block.betterend.pink_moss": {
+    "en": "Pink Moss",
+    "en_changed": false,
+    "ja": "ピンク苔"
+  },
+  "block.betterend.pink_moss_path": {
+    "en": "Pink Moss Path",
+    "en_changed": false,
+    "ja": "ピンク苔の道"
+  },
+  "block.betterend.pond_anemone": {
+    "en": "Pond Anemone",
+    "en_changed": false,
+    "ja": "池イソギンチャク"
+  },
+  "block.betterend.purple_polypore": {
+    "en": "Purple Polypore",
+    "en_changed": false,
+    "ja": "紫ポリポア"
+  },
+  "block.betterend.purpur_lantern": {
+    "en": "Purpur Lantern",
+    "en_changed": false,
+    "ja": "プルプァランタン"
+  },
+  "block.betterend.purpur_pedestal": {
+    "en": "Purpur Pedestal",
+    "en_changed": false,
+    "ja": "プルプァペデスタル"
+  },
+  "block.betterend.pythadendron_bar_stool": {
+    "en": "Pythadendron Bar Stool",
+    "en_changed": false,
+    "ja": "ピサデンドロン棒スツール"
+  },
+  "block.betterend.pythadendron_bark": {
+    "en": "Pythadendron Wood",
+    "en_changed": false,
+    "ja": "ピサデンドロン木材"
+  },
+  "block.betterend.pythadendron_barrel": {
+    "en": "Pythadendron Barrel",
+    "en_changed": false,
+    "ja": "ピサデンドロン樽"
+  },
+  "block.betterend.pythadendron_bookshelf": {
+    "en": "Pythadendron Bookshelf",
+    "en_changed": false,
+    "ja": "ピサデンドロン本棚"
+  },
+  "block.betterend.pythadendron_button": {
+    "en": "Pythadendron Button",
+    "en_changed": false,
+    "ja": "ピサデンドロンボタン"
+  },
+  "block.betterend.pythadendron_chair": {
+    "en": "Pythadendron Chair",
+    "en_changed": false,
+    "ja": "ピサデンドロン椅子"
+  },
+  "block.betterend.pythadendron_chest": {
+    "en": "Pythadendron Chest",
+    "en_changed": false,
+    "ja": "ピサデンドロンチェスト"
+  },
+  "block.betterend.pythadendron_composter": {
+    "en": "Pythadendron Composter",
+    "en_changed": false,
+    "ja": "ピサデンドロンコンポスター"
+  },
+  "block.betterend.pythadendron_crafting_table": {
+    "en": "Pythadendron Crafting Table",
+    "en_changed": false,
+    "ja": "ピサデンドロン作業台"
+  },
+  "block.betterend.pythadendron_door": {
+    "en": "Pythadendron Door",
+    "en_changed": false,
+    "ja": "ピサデンドロンドア"
+  },
+  "block.betterend.pythadendron_fence": {
+    "en": "Pythadendron Fence",
+    "en_changed": false,
+    "ja": "ピサデンドロンフェンス"
+  },
+  "block.betterend.pythadendron_gate": {
+    "en": "Pythadendron Gate",
+    "en_changed": false,
+    "ja": "ピサデンドロン門"
+  },
+  "block.betterend.pythadendron_hanging_sign": {
+    "en": "Hanging Pythadendron Sign",
+    "en_changed": false,
+    "ja": "吊り下げピサデンドロン看板"
+  },
+  "block.betterend.pythadendron_ladder": {
+    "en": "Pythadendron Ladder",
+    "en_changed": false,
+    "ja": "ピサデンドロンはしご"
+  },
+  "block.betterend.pythadendron_leaves": {
+    "en": "Pythadendron Leaves",
+    "en_changed": false,
+    "ja": "ピサデンドロン葉"
+  },
+  "block.betterend.pythadendron_log": {
+    "en": "Pythadendron Log",
+    "en_changed": false,
+    "ja": "ピサデンドロン原木"
+  },
+  "block.betterend.pythadendron_planks": {
+    "en": "Pythadendron Planks",
+    "en_changed": false,
+    "ja": "ピサデンドロン板材"
+  },
+  "block.betterend.pythadendron_plate": {
+    "en": "Pythadendron Pressure Plate",
+    "en_changed": false,
+    "ja": "ピサデンドロン感圧板"
+  },
+  "block.betterend.pythadendron_sapling": {
+    "en": "Pythadendron Sapling",
+    "en_changed": false,
+    "ja": "ピサデンドロン苗木"
+  },
+  "block.betterend.pythadendron_sign": {
+    "en": "Pythadendron Sign",
+    "en_changed": false,
+    "ja": "ピサデンドロン看板"
+  },
+  "block.betterend.pythadendron_slab": {
+    "en": "Pythadendron Slab",
+    "en_changed": false,
+    "ja": "ピサデンドロンハーフブロック"
+  },
+  "block.betterend.pythadendron_stairs": {
+    "en": "Pythadendron Stairs",
+    "en_changed": false,
+    "ja": "ピサデンドロン階段"
+  },
+  "block.betterend.pythadendron_stripped_bark": {
+    "en": "Stripped Pythadendron Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだピサデンドロン木材"
+  },
+  "block.betterend.pythadendron_stripped_log": {
+    "en": "Stripped Pythadendron Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだピサデンドロン原木"
+  },
+  "block.betterend.pythadendron_taburet": {
+    "en": "Pythadendron Stool",
+    "en_changed": false,
+    "ja": "ピサデンドロンスツール"
+  },
+  "block.betterend.pythadendron_trapdoor": {
+    "en": "Pythadendron Trapdoor",
+    "en_changed": false,
+    "ja": "ピサデンドロントラップドア"
+  },
+  "block.betterend.pythadendron_wall": {
+    "en": "Pythadendron Wall",
+    "en_changed": false,
+    "ja": "ピサデンドロン塀"
+  },
+  "block.betterend.quartz_lantern": {
+    "en": "Quartz Lantern",
+    "en_changed": false,
+    "ja": "クォーツランタン"
+  },
+  "block.betterend.quartz_pedestal": {
+    "en": "Quartz Pedestal",
+    "en_changed": false,
+    "ja": "クォーツペデスタル"
+  },
+  "block.betterend.respawn_obelisk": {
+    "en": "Respawn Obelisk",
+    "en_changed": false,
+    "ja": "リスポーンオベリスク"
+  },
+  "block.betterend.rubinea": {
+    "en": "Rubinea",
+    "en_changed": false,
+    "ja": "ルビネア"
+  },
+  "block.betterend.ruscus": {
+    "en": "Ruscus",
+    "en_changed": false,
+    "ja": "ルスカス"
+  },
+  "block.betterend.rutiscus": {
+    "en": "Rutiscus",
+    "en_changed": false,
+    "ja": "ルチスカス"
+  },
+  "block.betterend.rutiscus_path": {
+    "en": "Rutiscus Path",
+    "en_changed": false,
+    "ja": "ルチスカスの道"
+  },
+  "block.betterend.salteago": {
+    "en": "Salteago",
+    "en_changed": false,
+    "ja": "サルティアゴ"
+  },
+  "block.betterend.sandy_jadestone": {
+    "en": "Sandy Jadestone",
+    "en_changed": false,
+    "ja": "砂の翡翠石"
+  },
+  "block.betterend.sandy_jadestone_bricks": {
+    "en": "Sandy Jadestone Bricks",
+    "en_changed": false,
+    "ja": "砂の翡翠石レンガ"
+  },
+  "block.betterend.sandy_jadestone_bricks_slab": {
+    "en": "Sandy Jadestone Brick Slab",
+    "en_changed": false,
+    "ja": "砂の翡翠石レンガハーフブロック"
+  },
+  "block.betterend.sandy_jadestone_bricks_stairs": {
+    "en": "Sandy Jadestone Brick Stairs",
+    "en_changed": false,
+    "ja": "砂の翡翠石レンガ階段"
+  },
+  "block.betterend.sandy_jadestone_bricks_wall": {
+    "en": "Sandy Jadestone Brick Wall",
+    "en_changed": false,
+    "ja": "砂の翡翠石レンガ塀"
+  },
+  "block.betterend.sandy_jadestone_button": {
+    "en": "Sandy Jadestone Button",
+    "en_changed": false,
+    "ja": "砂の翡翠石ボタン"
+  },
+  "block.betterend.sandy_jadestone_flower_pot": {
+    "en": "Sandy Jadestone Flower Pot",
+    "en_changed": false,
+    "ja": "砂の翡翠石植木鉢"
+  },
+  "block.betterend.sandy_jadestone_furnace": {
+    "en": "Sandy Jadestone Furnace",
+    "en_changed": false,
+    "ja": "砂の翡翠石かまど"
+  },
+  "block.betterend.sandy_jadestone_lantern": {
+    "en": "Sandy Jadestone Lantern",
+    "en_changed": false,
+    "ja": "砂の翡翠石ランタン"
+  },
+  "block.betterend.sandy_jadestone_pedestal": {
+    "en": "Sandy Jadestone Pedestal",
+    "en_changed": false,
+    "ja": "砂の翡翠石ペデスタル"
+  },
+  "block.betterend.sandy_jadestone_pillar": {
+    "en": "Sandy Jadestone Pillar",
+    "en_changed": false,
+    "ja": "砂の翡翠石柱"
+  },
+  "block.betterend.sandy_jadestone_plate": {
+    "en": "Sandy Jadestone Pressure Plate",
+    "en_changed": false,
+    "ja": "砂の翡翠石感圧板"
+  },
+  "block.betterend.sandy_jadestone_polished": {
+    "en": "Sandy Jadestone Polished",
+    "en_changed": false,
+    "ja": "磨かれた砂の翡翠石"
+  },
+  "block.betterend.sandy_jadestone_slab": {
+    "en": "Sandy Jadestone Slab",
+    "en_changed": false,
+    "ja": "砂の翡翠石ハーフブロック"
+  },
+  "block.betterend.sandy_jadestone_stairs": {
+    "en": "Sandy Jadestone Stairs",
+    "en_changed": false,
+    "ja": "砂の翡翠石階段"
+  },
+  "block.betterend.sandy_jadestone_tiles": {
+    "en": "Sandy Jadestone Tiles",
+    "en_changed": false,
+    "ja": "砂の翡翠石タイル"
+  },
+  "block.betterend.sandy_jadestone_wall": {
+    "en": "Sandy Jadestone Wall",
+    "en_changed": false,
+    "ja": "砂の翡翠石塀"
+  },
+  "block.betterend.sangnum": {
+    "en": "Sangnum",
+    "en_changed": false,
+    "ja": "サングナム"
+  },
+  "block.betterend.sangnum_path": {
+    "en": "Sangnum Path",
+    "en_changed": false,
+    "ja": "サングナムの道"
+  },
+  "block.betterend.shadow_berry": {
+    "en": "Shadow Berry Seeds",
+    "en_changed": false,
+    "ja": "影ベリー種"
+  },
+  "block.betterend.shadow_grass": {
+    "en": "Shadow Grass",
+    "en_changed": false,
+    "ja": "影草"
+  },
+  "block.betterend.shadow_grass_path": {
+    "en": "Shadow Grass Path",
+    "en_changed": false,
+    "ja": "影芝生の道"
+  },
+  "block.betterend.shadow_plant": {
+    "en": "Shadow Plant",
+    "en_changed": false,
+    "ja": "影植物"
+  },
+  "block.betterend.silk_moth_hive": {
+    "en": "Silk Moth Hive",
+    "en_changed": false,
+    "ja": "絹の蛾巣"
+  },
+  "block.betterend.silk_moth_nest": {
+    "en": "Silk Moth Nest",
+    "en_changed": false,
+    "ja": "絹の蛾巣"
+  },
+  "block.betterend.small_amaranita_mushroom": {
+    "en": "Small Amaranita Mushroom",
+    "en_changed": false,
+    "ja": "小さなアマラニタキノコ"
+  },
+  "block.betterend.small_jellyshroom": {
+    "en": "Small Jellyshroom",
+    "en_changed": false,
+    "ja": "小さなジェリーシュルーム"
+  },
+  "block.betterend.smaragdant_crystal": {
+    "en": "Smaragdant Crystal",
+    "en_changed": false,
+    "ja": "スマラグダントクリスタル"
+  },
+  "block.betterend.smaragdant_crystal_bricks": {
+    "en": "Smaragdant Bricks",
+    "en_changed": false,
+    "ja": "スマラグダントレンガ"
+  },
+  "block.betterend.smaragdant_crystal_bricks_slab": {
+    "en": "Smaragdant Brick Slab",
+    "en_changed": false,
+    "ja": "スマラグダントレンガハーフブロック"
+  },
+  "block.betterend.smaragdant_crystal_bricks_stairs": {
+    "en": "Smaragdant Brick Stairs",
+    "en_changed": false,
+    "ja": "スマラグダントレンガ階段"
+  },
+  "block.betterend.smaragdant_crystal_bricks_wall": {
+    "en": "Smaragdant Brick Wall",
+    "en_changed": false,
+    "ja": "スマラグダントレンガ塀"
+  },
+  "block.betterend.smaragdant_crystal_pedestal": {
+    "en": "Smaragdant Pedestal",
+    "en_changed": false,
+    "ja": "スマラグダントペデスタル"
+  },
+  "block.betterend.smaragdant_crystal_pillar": {
+    "en": "Smaragdant Pillar",
+    "en_changed": false,
+    "ja": "スマラグダント柱"
+  },
+  "block.betterend.smaragdant_crystal_polished": {
+    "en": "Polished Smaragdant",
+    "en_changed": false,
+    "ja": "磨かれたスマラグダント"
+  },
+  "block.betterend.smaragdant_crystal_shard": {
+    "en": "Smaragdant Crystal Shard",
+    "en_changed": false,
+    "ja": "スマラグダントクリスタル欠片"
+  },
+  "block.betterend.smaragdant_crystal_slab": {
+    "en": "Smaragdant Slab",
+    "en_changed": false,
+    "ja": "スマラグダントハーフブロック"
+  },
+  "block.betterend.smaragdant_crystal_stairs": {
+    "en": "Smaragdant Stairs",
+    "en_changed": false,
+    "ja": "スマラグダント階段"
+  },
+  "block.betterend.smaragdant_crystal_tiles": {
+    "en": "Smaragdant Tiles",
+    "en_changed": false,
+    "ja": "スマラグダントタイル"
+  },
+  "block.betterend.smaragdant_crystal_wall": {
+    "en": "Smaragdant Wall",
+    "en_changed": false,
+    "ja": "スマラグダント塀"
+  },
+  "block.betterend.sulphur_crystal": {
+    "en": "Sulfur Crystal",
+    "en_changed": false,
+    "ja": "硫黄クリスタル"
+  },
+  "block.betterend.sulphuric_rock": {
+    "en": "Sulphuric Rock",
+    "en_changed": false,
+    "ja": "硫化岩"
+  },
+  "block.betterend.sulphuric_rock_bricks": {
+    "en": "Sulphuric Rock Bricks",
+    "en_changed": false,
+    "ja": "硫化岩レンガ"
+  },
+  "block.betterend.sulphuric_rock_bricks_slab": {
+    "en": "Sulphuric Rock Brick Slab",
+    "en_changed": false,
+    "ja": "硫化岩レンガハーフブロック"
+  },
+  "block.betterend.sulphuric_rock_bricks_stairs": {
+    "en": "Sulphuric Rock Brick Stairs",
+    "en_changed": false,
+    "ja": "硫化岩レンガ階段"
+  },
+  "block.betterend.sulphuric_rock_bricks_wall": {
+    "en": "Sulphuric Rock Brick Wall",
+    "en_changed": false,
+    "ja": "硫化岩レンガ塀"
+  },
+  "block.betterend.sulphuric_rock_button": {
+    "en": "Sulphuric Rock Button",
+    "en_changed": false,
+    "ja": "硫化岩ボタン"
+  },
+  "block.betterend.sulphuric_rock_flower_pot": {
+    "en": "Sulphuric Rock Flower Pot",
+    "en_changed": false,
+    "ja": "硫化岩植木鉢"
+  },
+  "block.betterend.sulphuric_rock_furnace": {
+    "en": "Sulphuric Rock Furnace",
+    "en_changed": false,
+    "ja": "硫化岩かまど"
+  },
+  "block.betterend.sulphuric_rock_lantern": {
+    "en": "Sulphuric Rock Lantern",
+    "en_changed": false,
+    "ja": "硫化岩ランタン"
+  },
+  "block.betterend.sulphuric_rock_pedestal": {
+    "en": "Sulphuric Rock Pedestal",
+    "en_changed": false,
+    "ja": "硫化岩ペデスタル"
+  },
+  "block.betterend.sulphuric_rock_pillar": {
+    "en": "Sulphuric Rock Pillar",
+    "en_changed": false,
+    "ja": "硫化岩柱"
+  },
+  "block.betterend.sulphuric_rock_plate": {
+    "en": "Sulphuric Rock Pressure Plate",
+    "en_changed": false,
+    "ja": "硫化岩感圧板"
+  },
+  "block.betterend.sulphuric_rock_polished": {
+    "en": "Sulphuric Rock Polished",
+    "en_changed": false,
+    "ja": "磨かれた硫化岩"
+  },
+  "block.betterend.sulphuric_rock_slab": {
+    "en": "Sulphuric Rock Slab",
+    "en_changed": false,
+    "ja": "硫化岩ハーフブロック"
+  },
+  "block.betterend.sulphuric_rock_stairs": {
+    "en": "Sulphuric Rock Stairs",
+    "en_changed": false,
+    "ja": "硫化岩階段"
+  },
+  "block.betterend.sulphuric_rock_tiles": {
+    "en": "Sulphuric Rock Tiles",
+    "en_changed": false,
+    "ja": "硫化岩タイル"
+  },
+  "block.betterend.sulphuric_rock_wall": {
+    "en": "Sulphuric Rock Wall",
+    "en_changed": false,
+    "ja": "硫化岩塀"
+  },
+  "block.betterend.tail_moss": {
+    "en": "Tail Moss",
+    "en_changed": false,
+    "ja": "尾苔"
+  },
+  "block.betterend.tenanea_bar_stool": {
+    "en": "Tenanea Bar Stool",
+    "en_changed": false,
+    "ja": "テナネア棒スツール"
+  },
+  "block.betterend.tenanea_bark": {
+    "en": "Tenanea Wood",
+    "en_changed": false,
+    "ja": "テナネア木材"
+  },
+  "block.betterend.tenanea_barrel": {
+    "en": "Tenanea Barrel",
+    "en_changed": false,
+    "ja": "テナネア樽"
+  },
+  "block.betterend.tenanea_bookshelf": {
+    "en": "Tenanea Bookshelf",
+    "en_changed": false,
+    "ja": "テナネア本棚"
+  },
+  "block.betterend.tenanea_button": {
+    "en": "Tenanea Button",
+    "en_changed": false,
+    "ja": "テナネアボタン"
+  },
+  "block.betterend.tenanea_chair": {
+    "en": "Tenanea Chair",
+    "en_changed": false,
+    "ja": "テナネア椅子"
+  },
+  "block.betterend.tenanea_chest": {
+    "en": "Tenanea Chest",
+    "en_changed": false,
+    "ja": "テナネアチェスト"
+  },
+  "block.betterend.tenanea_composter": {
+    "en": "Tenanea Composter",
+    "en_changed": false,
+    "ja": "テナネアコンポスター"
+  },
+  "block.betterend.tenanea_crafting_table": {
+    "en": "Tenanea Crafting Table",
+    "en_changed": false,
+    "ja": "テナネア作業台"
+  },
+  "block.betterend.tenanea_door": {
+    "en": "Tenanea Door",
+    "en_changed": false,
+    "ja": "テナネアドア"
+  },
+  "block.betterend.tenanea_fence": {
+    "en": "Tenanea Fence",
+    "en_changed": false,
+    "ja": "テナネアフェンス"
+  },
+  "block.betterend.tenanea_flowers": {
+    "en": "Tenanea Flowers",
+    "en_changed": false,
+    "ja": "テナネア花"
+  },
+  "block.betterend.tenanea_gate": {
+    "en": "Tenanea Gate",
+    "en_changed": false,
+    "ja": "テナネア門"
+  },
+  "block.betterend.tenanea_hanging_sign": {
+    "en": "Hanging Tenanea Sign",
+    "en_changed": false,
+    "ja": "吊り下げテナネア看板"
+  },
+  "block.betterend.tenanea_ladder": {
+    "en": "Tenanea Ladder",
+    "en_changed": false,
+    "ja": "テナネアはしご"
+  },
+  "block.betterend.tenanea_leaves": {
+    "en": "Tenanea Leaves",
+    "en_changed": false,
+    "ja": "テナネア葉"
+  },
+  "block.betterend.tenanea_log": {
+    "en": "Tenanea Log",
+    "en_changed": false,
+    "ja": "テナネア原木"
+  },
+  "block.betterend.tenanea_outer_leaves": {
+    "en": "Tenanea Outer Leaves",
+    "en_changed": false,
+    "ja": "テナネア外側の葉"
+  },
+  "block.betterend.tenanea_planks": {
+    "en": "Tenanea Planks",
+    "en_changed": false,
+    "ja": "テナネア板材"
+  },
+  "block.betterend.tenanea_plate": {
+    "en": "Tenanea Pressure Plate",
+    "en_changed": false,
+    "ja": "テナネア感圧板"
+  },
+  "block.betterend.tenanea_sapling": {
+    "en": "Tenanea Sapling",
+    "en_changed": false,
+    "ja": "テナネア苗木"
+  },
+  "block.betterend.tenanea_sign": {
+    "en": "Tenanea Sign",
+    "en_changed": false,
+    "ja": "テナネア看板"
+  },
+  "block.betterend.tenanea_slab": {
+    "en": "Tenanea Slab",
+    "en_changed": false,
+    "ja": "テナネアハーフブロック"
+  },
+  "block.betterend.tenanea_stairs": {
+    "en": "Tenanea Stairs",
+    "en_changed": false,
+    "ja": "テナネア階段"
+  },
+  "block.betterend.tenanea_stripped_bark": {
+    "en": "Stripped Tenanea Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだテナネア木材"
+  },
+  "block.betterend.tenanea_stripped_log": {
+    "en": "Stripped Tenanea Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだテナネア原木"
+  },
+  "block.betterend.tenanea_taburet": {
+    "en": "Tenanea Stool",
+    "en_changed": false,
+    "ja": "テナネアスツール"
+  },
+  "block.betterend.tenanea_trapdoor": {
+    "en": "Tenanea Trapdoor",
+    "en_changed": false,
+    "ja": "テナネアトラップドア"
+  },
+  "block.betterend.tenanea_wall": {
+    "en": "Tenanea Wall",
+    "en_changed": false,
+    "ja": "テナネア塀"
+  },
+  "block.betterend.terminite_anvil": {
+    "en": "Terminite Anvil",
+    "en_changed": false,
+    "ja": "ターミナイト金床"
+  },
+  "block.betterend.terminite_bars": {
+    "en": "Terminite Bars",
+    "en_changed": false,
+    "ja": "ターミナイト格子"
+  },
+  "block.betterend.terminite_block": {
+    "en": "Terminite Block",
+    "en_changed": false,
+    "ja": "ターミナイトブロック"
+  },
+  "block.betterend.terminite_bulb_lantern": {
+    "en": "Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "ターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_black": {
+    "en": "Black Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "黒ターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_blue": {
+    "en": "Blue Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "青ターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_brown": {
+    "en": "Brown Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "茶ターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_cyan": {
+    "en": "Cyan Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "シアンターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_gray": {
+    "en": "Gray Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "灰色ターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_green": {
+    "en": "Green Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "緑ターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_light_blue": {
+    "en": "Light Blue Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "ライト青ターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_light_gray": {
+    "en": "Light Gray Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "ライト灰色ターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_lime": {
+    "en": "Lime Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "黄緑ターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_magenta": {
+    "en": "Magenta Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "マゼンタターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_orange": {
+    "en": "Orange Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "オレンジターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_pink": {
+    "en": "Pink Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "ピンクターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_purple": {
+    "en": "Purple Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "紫ターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_red": {
+    "en": "Red Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "赤ターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_white": {
+    "en": "White Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "白ターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_bulb_lantern_yellow": {
+    "en": "Yellow Terminite Bulb Lantern",
+    "en_changed": false,
+    "ja": "黄色ターミナイト球根ランタン"
+  },
+  "block.betterend.terminite_chain": {
+    "en": "Terminite Chain",
+    "en_changed": false,
+    "ja": "ターミナイト鎖"
+  },
+  "block.betterend.terminite_chandelier": {
+    "en": "Terminite Chandelier",
+    "en_changed": false,
+    "ja": "ターミナイトシャンデリア"
+  },
+  "block.betterend.terminite_door": {
+    "en": "Terminite Door",
+    "en_changed": false,
+    "ja": "ターミナイトドア"
+  },
+  "block.betterend.terminite_plate": {
+    "en": "Terminite Pressure Plate",
+    "en_changed": false,
+    "ja": "ターミナイト感圧板"
+  },
+  "block.betterend.terminite_slab": {
+    "en": "Terminite Slab",
+    "en_changed": false,
+    "ja": "ターミナイトハーフブロック"
+  },
+  "block.betterend.terminite_stairs": {
+    "en": "Terminite Stairs",
+    "en_changed": false,
+    "ja": "ターミナイト階段"
+  },
+  "block.betterend.terminite_tile": {
+    "en": "Terminite Tile",
+    "en_changed": false,
+    "ja": "ターミナイトタイル"
+  },
+  "block.betterend.terminite_trapdoor": {
+    "en": "Terminite Trapdoor",
+    "en_changed": false,
+    "ja": "ターミナイトトラップドア"
+  },
+  "block.betterend.thallasium_anvil": {
+    "en": "Thallasium Anvil",
+    "en_changed": false,
+    "ja": "サラシウム金床"
+  },
+  "block.betterend.thallasium_bars": {
+    "en": "Thallasium Bars",
+    "en_changed": false,
+    "ja": "サラシウム格子"
+  },
+  "block.betterend.thallasium_block": {
+    "en": "Thallasium Block",
+    "en_changed": false,
+    "ja": "サラシウムブロック"
+  },
+  "block.betterend.thallasium_bulb_lantern": {
+    "en": "Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "サラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_black": {
+    "en": "Black Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "黒サラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_blue": {
+    "en": "Blue Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "青サラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_brown": {
+    "en": "Brown Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "茶サラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_cyan": {
+    "en": "Cyan Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "シアンサラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_gray": {
+    "en": "Gray Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "灰色サラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_green": {
+    "en": "Green Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "緑サラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_light_blue": {
+    "en": "Light Blue Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "ライト青サラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_light_gray": {
+    "en": "Light Gray Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "ライト灰色サラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_lime": {
+    "en": "Lime Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "黄緑サラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_magenta": {
+    "en": "Magenta Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "マゼンタサラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_orange": {
+    "en": "Orange Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "オレンジサラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_pink": {
+    "en": "Pink Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "ピンクサラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_purple": {
+    "en": "Purple Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "紫サラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_red": {
+    "en": "Red Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "赤サラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_white": {
+    "en": "White Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "白サラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_bulb_lantern_yellow": {
+    "en": "Yellow Thallasium Bulb Lantern",
+    "en_changed": false,
+    "ja": "黄色サラシウム球根ランタン"
+  },
+  "block.betterend.thallasium_chain": {
+    "en": "Thallasium Chain",
+    "en_changed": false,
+    "ja": "サラシウム鎖"
+  },
+  "block.betterend.thallasium_chandelier": {
+    "en": "Thallasium Chandelier",
+    "en_changed": false,
+    "ja": "サラシウムシャンデリア"
+  },
+  "block.betterend.thallasium_door": {
+    "en": "Thallasium Door",
+    "en_changed": false,
+    "ja": "サラシウムドア"
+  },
+  "block.betterend.thallasium_ore": {
+    "en": "Thallasium Ore",
+    "en_changed": false,
+    "ja": "サラシウム鉱石"
+  },
+  "block.betterend.thallasium_plate": {
+    "en": "Thallasium Pressure Plate",
+    "en_changed": false,
+    "ja": "サラシウム感圧板"
+  },
+  "block.betterend.thallasium_slab": {
+    "en": "Thallasium Slab",
+    "en_changed": false,
+    "ja": "サラシウムハーフブロック"
+  },
+  "block.betterend.thallasium_stairs": {
+    "en": "Thallasium Stairs",
+    "en_changed": false,
+    "ja": "サラシウム階段"
+  },
+  "block.betterend.thallasium_tile": {
+    "en": "Thallasium Tile",
+    "en_changed": false,
+    "ja": "サラシウムタイル"
+  },
+  "block.betterend.thallasium_trapdoor": {
+    "en": "Thallasium Trapdoor",
+    "en_changed": false,
+    "ja": "サラシウムトラップドア"
+  },
+  "block.betterend.tube_worm": {
+    "en": "Tube Worm",
+    "en_changed": false,
+    "ja": "管幼虫"
+  },
+  "block.betterend.twisted_moss": {
+    "en": "Twisted Moss",
+    "en_changed": false,
+    "ja": "ねじれた苔"
+  },
+  "block.betterend.twisted_umbrella_moss": {
+    "en": "Twisted Umbrella Moss",
+    "en_changed": false,
+    "ja": "ねじれたアンブレラ苔"
+  },
+  "block.betterend.twisted_umbrella_moss_tall": {
+    "en": "Twisted Umbrella Moss Tall",
+    "en_changed": false,
+    "ja": "ねじれたアンブレラ苔背の高い"
+  },
+  "block.betterend.twisted_vine": {
+    "en": "Twisted Vine",
+    "en_changed": false,
+    "ja": "ねじれたツタ"
+  },
+  "block.betterend.umbralith": {
+    "en": "Umbralith",
+    "en_changed": false,
+    "ja": "アンブラリス"
+  },
+  "block.betterend.umbralith_bricks": {
+    "en": "Umbralith Bricks",
+    "en_changed": false,
+    "ja": "アンブラリスレンガ"
+  },
+  "block.betterend.umbralith_bricks_slab": {
+    "en": "Umbralith Bricks Slab",
+    "en_changed": false,
+    "ja": "アンブラリスレンガハーフブロック"
+  },
+  "block.betterend.umbralith_bricks_stairs": {
+    "en": "Umbralith Bricks Stairs",
+    "en_changed": false,
+    "ja": "アンブラリスレンガ階段"
+  },
+  "block.betterend.umbralith_bricks_wall": {
+    "en": "Umbralith Bricks Wall",
+    "en_changed": false,
+    "ja": "アンブラリスレンガ塀"
+  },
+  "block.betterend.umbralith_button": {
+    "en": "Umbralith Button",
+    "en_changed": false,
+    "ja": "アンブラリスボタン"
+  },
+  "block.betterend.umbralith_flower_pot": {
+    "en": "Umbralith Flower Pot",
+    "en_changed": false,
+    "ja": "アンブラリス植木鉢"
+  },
+  "block.betterend.umbralith_furnace": {
+    "en": "Umbralith Furnace",
+    "en_changed": false,
+    "ja": "アンブラリスかまど"
+  },
+  "block.betterend.umbralith_lantern": {
+    "en": "Umbralith Lantern",
+    "en_changed": false,
+    "ja": "アンブラリスランタン"
+  },
+  "block.betterend.umbralith_pedestal": {
+    "en": "Umbralith Pedestal",
+    "en_changed": false,
+    "ja": "アンブラリスペデスタル"
+  },
+  "block.betterend.umbralith_pillar": {
+    "en": "Umbralith Pillar",
+    "en_changed": false,
+    "ja": "アンブラリス柱"
+  },
+  "block.betterend.umbralith_plate": {
+    "en": "Umbralith Pressure Plate",
+    "en_changed": false,
+    "ja": "アンブラリス感圧板"
+  },
+  "block.betterend.umbralith_polished": {
+    "en": "Umbralith Polished",
+    "en_changed": false,
+    "ja": "磨かれたアンブラリス"
+  },
+  "block.betterend.umbralith_slab": {
+    "en": "Umbralith Slab",
+    "en_changed": false,
+    "ja": "アンブラリスハーフブロック"
+  },
+  "block.betterend.umbralith_stairs": {
+    "en": "Umbralith Stairs",
+    "en_changed": false,
+    "ja": "アンブラリス階段"
+  },
+  "block.betterend.umbralith_tiles": {
+    "en": "Umbralith Tiles",
+    "en_changed": false,
+    "ja": "アンブラリスタイル"
+  },
+  "block.betterend.umbralith_wall": {
+    "en": "Umbralith Wall",
+    "en_changed": false,
+    "ja": "アンブラリス塀"
+  },
+  "block.betterend.umbrella_moss": {
+    "en": "Umbrella Moss",
+    "en_changed": false,
+    "ja": "アンブレラ苔"
+  },
+  "block.betterend.umbrella_moss_tall": {
+    "en": "Tall Umbrella Moss",
+    "en_changed": false,
+    "ja": "背の高いアンブレラ苔"
+  },
+  "block.betterend.umbrella_tree_bar_stool": {
+    "en": "Umbrella Tree Bar Stool",
+    "en_changed": false,
+    "ja": "アンブレラツリー棒スツール"
+  },
+  "block.betterend.umbrella_tree_bark": {
+    "en": "Umbrella Tree Wood",
+    "en_changed": false,
+    "ja": "アンブレラツリー木材"
+  },
+  "block.betterend.umbrella_tree_barrel": {
+    "en": "Umbrella Tree Barrel",
+    "en_changed": false,
+    "ja": "アンブレラツリー樽"
+  },
+  "block.betterend.umbrella_tree_bookshelf": {
+    "en": "Umbrella Tree Bookshelf",
+    "en_changed": false,
+    "ja": "アンブレラツリー本棚"
+  },
+  "block.betterend.umbrella_tree_button": {
+    "en": "Umbrella Tree Button",
+    "en_changed": false,
+    "ja": "アンブレラツリーボタン"
+  },
+  "block.betterend.umbrella_tree_chair": {
+    "en": "Umbrella Tree Chair",
+    "en_changed": false,
+    "ja": "アンブレラツリー椅子"
+  },
+  "block.betterend.umbrella_tree_chest": {
+    "en": "Umbrella Tree Chest",
+    "en_changed": false,
+    "ja": "アンブレラツリーチェスト"
+  },
+  "block.betterend.umbrella_tree_cluster": {
+    "en": "Umbrella Tree Cluster",
+    "en_changed": false,
+    "ja": "アンブレラツリークラスター"
+  },
+  "block.betterend.umbrella_tree_cluster_empty": {
+    "en": "Empty Umbrella Tree Cluster",
+    "en_changed": false,
+    "ja": "空のアンブレラツリークラスター"
+  },
+  "block.betterend.umbrella_tree_composter": {
+    "en": "Umbrella Tree Composter",
+    "en_changed": false,
+    "ja": "アンブレラツリーコンポスター"
+  },
+  "block.betterend.umbrella_tree_crafting_table": {
+    "en": "Umbrella Tree Crafting Table",
+    "en_changed": false,
+    "ja": "アンブレラツリー作業台"
+  },
+  "block.betterend.umbrella_tree_door": {
+    "en": "Umbrella Tree Door",
+    "en_changed": false,
+    "ja": "アンブレラツリードア"
+  },
+  "block.betterend.umbrella_tree_fence": {
+    "en": "Umbrella Tree Fence",
+    "en_changed": false,
+    "ja": "アンブレラツリーフェンス"
+  },
+  "block.betterend.umbrella_tree_gate": {
+    "en": "Umbrella Tree Gate",
+    "en_changed": false,
+    "ja": "アンブレラツリー門"
+  },
+  "block.betterend.umbrella_tree_hanging_sign": {
+    "en": "Hanging Umbrella Tree Sign",
+    "en_changed": false,
+    "ja": "吊り下げアンブレラツリー看板"
+  },
+  "block.betterend.umbrella_tree_ladder": {
+    "en": "Umbrella Tree Ladder",
+    "en_changed": false,
+    "ja": "アンブレラツリーはしご"
+  },
+  "block.betterend.umbrella_tree_log": {
+    "en": "Umbrella Tree Log",
+    "en_changed": false,
+    "ja": "アンブレラツリー原木"
+  },
+  "block.betterend.umbrella_tree_membrane": {
+    "en": "Umbrella Tree Membrane",
+    "en_changed": false,
+    "ja": "アンブレラツリー膜"
+  },
+  "block.betterend.umbrella_tree_planks": {
+    "en": "Umbrella Tree Planks",
+    "en_changed": false,
+    "ja": "アンブレラツリー板材"
+  },
+  "block.betterend.umbrella_tree_plate": {
+    "en": "Umbrella Tree Pressure Plate",
+    "en_changed": false,
+    "ja": "アンブレラツリー感圧板"
+  },
+  "block.betterend.umbrella_tree_sapling": {
+    "en": "Umbrella Tree Sapling",
+    "en_changed": false,
+    "ja": "アンブレラツリー苗木"
+  },
+  "block.betterend.umbrella_tree_sign": {
+    "en": "Umbrella Tree Sign",
+    "en_changed": false,
+    "ja": "アンブレラツリー看板"
+  },
+  "block.betterend.umbrella_tree_slab": {
+    "en": "Umbrella Tree Slab",
+    "en_changed": false,
+    "ja": "アンブレラツリーハーフブロック"
+  },
+  "block.betterend.umbrella_tree_stairs": {
+    "en": "Umbrella Tree Stairs",
+    "en_changed": false,
+    "ja": "アンブレラツリー階段"
+  },
+  "block.betterend.umbrella_tree_stripped_bark": {
+    "en": "Stripped Umbrella Tree Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだアンブレラツリー木材"
+  },
+  "block.betterend.umbrella_tree_stripped_log": {
+    "en": "Stripped Umbrella Tree Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだアンブレラツリー原木"
+  },
+  "block.betterend.umbrella_tree_taburet": {
+    "en": "Umbrella Tree Stool",
+    "en_changed": false,
+    "ja": "アンブレラツリースツール"
+  },
+  "block.betterend.umbrella_tree_trapdoor": {
+    "en": "Umbrella Tree Trapdoor",
+    "en_changed": false,
+    "ja": "アンブレラツリートラップドア"
+  },
+  "block.betterend.umbrella_tree_wall": {
+    "en": "Umbrella Tree Wall",
+    "en_changed": false,
+    "ja": "アンブレラツリー塀"
+  },
+  "block.betterend.vaiolush_fern": {
+    "en": "Vaiolush Fern",
+    "en_changed": false,
+    "ja": "ヴァイオラッシュシダ"
+  },
+  "block.betterend.vent_bubble_column": {
+    "en": "Vent Bubble Column",
+    "en_changed": false,
+    "ja": "噴出孔泡円柱"
+  },
+  "block.betterend.violecite": {
+    "en": "Violecite",
+    "en_changed": false,
+    "ja": "ヴァイオレサイト"
+  },
+  "block.betterend.violecite_bricks": {
+    "en": "Violecite Bricks",
+    "en_changed": false,
+    "ja": "ヴァイオレサイトレンガ"
+  },
+  "block.betterend.violecite_bricks_slab": {
+    "en": "Violecite Brick Slab",
+    "en_changed": false,
+    "ja": "ヴァイオレサイトレンガハーフブロック"
+  },
+  "block.betterend.violecite_bricks_stairs": {
+    "en": "Violecite Brick Stairs",
+    "en_changed": false,
+    "ja": "ヴァイオレサイトレンガ階段"
+  },
+  "block.betterend.violecite_bricks_wall": {
+    "en": "Violecite Brick Wall",
+    "en_changed": false,
+    "ja": "ヴァイオレサイトレンガ塀"
+  },
+  "block.betterend.violecite_button": {
+    "en": "Violecite Button",
+    "en_changed": false,
+    "ja": "ヴァイオレサイトボタン"
+  },
+  "block.betterend.violecite_flower_pot": {
+    "en": "Violecite Flower Pot",
+    "en_changed": false,
+    "ja": "ヴァイオレサイト植木鉢"
+  },
+  "block.betterend.violecite_furnace": {
+    "en": "Violecite Furnace",
+    "en_changed": false,
+    "ja": "ヴァイオレサイトかまど"
+  },
+  "block.betterend.violecite_lantern": {
+    "en": "Violecite Lantern",
+    "en_changed": false,
+    "ja": "ヴァイオレサイトランタン"
+  },
+  "block.betterend.violecite_pedestal": {
+    "en": "Violecite Pedestal",
+    "en_changed": false,
+    "ja": "ヴァイオレサイトペデスタル"
+  },
+  "block.betterend.violecite_pillar": {
+    "en": "Violecite Pillar",
+    "en_changed": false,
+    "ja": "ヴァイオレサイト柱"
+  },
+  "block.betterend.violecite_plate": {
+    "en": "Violecite Pressure Plate",
+    "en_changed": false,
+    "ja": "ヴァイオレサイト感圧板"
+  },
+  "block.betterend.violecite_polished": {
+    "en": "Polished Violecite",
+    "en_changed": false,
+    "ja": "磨かれたヴァイオレサイト"
+  },
+  "block.betterend.violecite_slab": {
+    "en": "Violecite Slab",
+    "en_changed": false,
+    "ja": "ヴァイオレサイトハーフブロック"
+  },
+  "block.betterend.violecite_stairs": {
+    "en": "Violecite Stairs",
+    "en_changed": false,
+    "ja": "ヴァイオレサイト階段"
+  },
+  "block.betterend.violecite_tiles": {
+    "en": "Violecite Tiles",
+    "en_changed": false,
+    "ja": "ヴァイオレサイトタイル"
+  },
+  "block.betterend.violecite_wall": {
+    "en": "Violecite Wall",
+    "en_changed": false,
+    "ja": "ヴァイオレサイト塀"
+  },
+  "block.betterend.virid_jadestone": {
+    "en": "Virid Jadestone",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石"
+  },
+  "block.betterend.virid_jadestone_bricks": {
+    "en": "Virid Jadestone Bricks",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石レンガ"
+  },
+  "block.betterend.virid_jadestone_bricks_slab": {
+    "en": "Virid Jadestone Brick Slab",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石レンガハーフブロック"
+  },
+  "block.betterend.virid_jadestone_bricks_stairs": {
+    "en": "Virid Jadestone Brick Stairs",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石レンガ階段"
+  },
+  "block.betterend.virid_jadestone_bricks_wall": {
+    "en": "Virid Jadestone Brick Wall",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石レンガ塀"
+  },
+  "block.betterend.virid_jadestone_button": {
+    "en": "Virid Jadestone Button",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石ボタン"
+  },
+  "block.betterend.virid_jadestone_flower_pot": {
+    "en": "Virid Jadestone Flower Pot",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石植木鉢"
+  },
+  "block.betterend.virid_jadestone_furnace": {
+    "en": "Virid Jadestone Furnace",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石かまど"
+  },
+  "block.betterend.virid_jadestone_lantern": {
+    "en": "Virid Jadestone Lantern",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石ランタン"
+  },
+  "block.betterend.virid_jadestone_pedestal": {
+    "en": "Virid Jadestone Pedestal",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石ペデスタル"
+  },
+  "block.betterend.virid_jadestone_pillar": {
+    "en": "Virid Jadestone Pillar",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石柱"
+  },
+  "block.betterend.virid_jadestone_plate": {
+    "en": "Virid Jadestone Pressure Plate",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石感圧板"
+  },
+  "block.betterend.virid_jadestone_polished": {
+    "en": "Virid Jadestone Polished",
+    "en_changed": false,
+    "ja": "磨かれた翠緑の翡翠石"
+  },
+  "block.betterend.virid_jadestone_slab": {
+    "en": "Virid Jadestone Slab",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石ハーフブロック"
+  },
+  "block.betterend.virid_jadestone_stairs": {
+    "en": "Virid Jadestone Stairs",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石階段"
+  },
+  "block.betterend.virid_jadestone_tiles": {
+    "en": "Virid Jadestone Tiles",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石タイル"
+  },
+  "block.betterend.virid_jadestone_wall": {
+    "en": "Virid Jadestone Wall",
+    "en_changed": false,
+    "ja": "翠緑の翡翠石塀"
+  },
+  "book.betterend.landing": {
+    "en": "A short guide about surviving in the extreme conditions of The End.",
+    "en_changed": false,
+    "ja": "エンドの過酷な環境を生き延びるための、簡潔なガイド。"
+  },
+  "book.betterend.subtitle": {
+    "en": "Survive in The End",
+    "en_changed": false,
+    "ja": "エンドで生き延びろ"
+  },
+  "category.rei.damage.amount&dmg": {
+    "en": "Tool damage: %s",
+    "en_changed": false,
+    "ja": "道具のダメージ: %s"
+  },
+  "category.rei.infusion.time&val": {
+    "en": "Time: %s",
+    "en_changed": false,
+    "ja": "時間: %s"
+  },
+  "effect.betterend.end_veil": {
+    "en": "End Veil",
+    "en_changed": false,
+    "ja": "エンドヴェール"
+  },
+  "emi.category.betterend.infusion": {
+    "en": "Infusion Ritual",
+    "en_changed": false,
+    "ja": "注入の儀式"
+  },
+  "enchantment.betterend.end_veil": {
+    "en": "End Veil",
+    "en_changed": false,
+    "ja": "エンドヴェール"
+  },
+  "enchantment.betterend.end_veil.desc": {
+    "en": "Allows the user to look at Enderman without angering them.",
+    "en_changed": false,
+    "ja": "エンダーマンを怒らせずに見つめられるようになる。"
+  },
+  "entity.betterend.cubozoa": {
+    "en": "Cubozoa",
+    "en_changed": false,
+    "ja": "キュボゾア"
+  },
+  "entity.betterend.dragonfly": {
+    "en": "Dragonfly",
+    "en_changed": false,
+    "ja": "トンボ"
+  },
+  "entity.betterend.end_fish": {
+    "en": "End Fish",
+    "en_changed": false,
+    "ja": "エンド魚"
+  },
+  "entity.betterend.end_slime": {
+    "en": "End Slime",
+    "en_changed": false,
+    "ja": "エンドスライム"
+  },
+  "entity.betterend.shadow_walker": {
+    "en": "Shadow Walker",
+    "en_changed": false,
+    "ja": "シャドウウォーカー"
+  },
+  "entity.betterend.silk_moth": {
+    "en": "Silk Moth",
+    "en_changed": false,
+    "ja": "絹蛾"
+  },
+  "item.betterend.aeternium_axe": {
+    "en": "Aeternium Axe",
+    "en_changed": false,
+    "ja": "エテルニウム斧"
+  },
+  "item.betterend.aeternium_axe_head": {
+    "en": "Aeternium Axe Head",
+    "en_changed": false,
+    "ja": "エテルニウム斧頭"
+  },
+  "item.betterend.aeternium_boots": {
+    "en": "Aeternium Boots",
+    "en_changed": false,
+    "ja": "エテルニウムブーツ"
+  },
+  "item.betterend.aeternium_chestplate": {
+    "en": "Aeternium Chestplate",
+    "en_changed": false,
+    "ja": "エテルニウムチェストプレート"
+  },
+  "item.betterend.aeternium_forged_plate": {
+    "en": "Aeternium Forged Plate",
+    "en_changed": false,
+    "ja": "エテルニウム鍛造されたプレート"
+  },
+  "item.betterend.aeternium_hammer": {
+    "en": "Aeternium Smith Hammer",
+    "en_changed": false,
+    "ja": "エテルニウム鍛冶ハンマー"
+  },
+  "item.betterend.aeternium_hammer_head": {
+    "en": "Aeternium Hammer Head",
+    "en_changed": false,
+    "ja": "エテルニウムハンマーヘッド"
+  },
+  "item.betterend.aeternium_helmet": {
+    "en": "Aeternium Helmet",
+    "en_changed": false,
+    "ja": "エテルニウムヘルメット"
+  },
+  "item.betterend.aeternium_hoe": {
+    "en": "Aeternium Hoe",
+    "en_changed": false,
+    "ja": "エテルニウムクワ"
+  },
+  "item.betterend.aeternium_hoe_head": {
+    "en": "Aeternium Hoe Head",
+    "en_changed": false,
+    "ja": "エテルニウムクワ頭"
+  },
+  "item.betterend.aeternium_ingot": {
+    "en": "Aeternium Ingot",
+    "en_changed": false,
+    "ja": "エテルニウムインゴット"
+  },
+  "item.betterend.aeternium_leggings": {
+    "en": "Aeternium Leggings",
+    "en_changed": false,
+    "ja": "エテルニウムレギンス"
+  },
+  "item.betterend.aeternium_pickaxe": {
+    "en": "Aeternium Pickaxe",
+    "en_changed": false,
+    "ja": "エテルニウムツルハシ"
+  },
+  "item.betterend.aeternium_pickaxe_head": {
+    "en": "Aeternium Pickaxe Head",
+    "en_changed": false,
+    "ja": "エテルニウムツルハシ頭"
+  },
+  "item.betterend.aeternium_shovel": {
+    "en": "Aeternium Shovel",
+    "en_changed": false,
+    "ja": "エテルニウムシャベル"
+  },
+  "item.betterend.aeternium_shovel_head": {
+    "en": "Aeternium Shovel Head",
+    "en_changed": false,
+    "ja": "エテルニウムシャベル頭"
+  },
+  "item.betterend.aeternium_sword": {
+    "en": "Aeternium Sword",
+    "en_changed": false,
+    "ja": "エテルニウム剣"
+  },
+  "item.betterend.aeternium_sword_blade": {
+    "en": "Aeternium Sword Blade",
+    "en_changed": false,
+    "ja": "エテルニウム剣刃"
+  },
+  "item.betterend.aeternium_sword_handle": {
+    "en": "Aeternium Sword Handle",
+    "en_changed": false,
+    "ja": "エテルニウム剣柄"
+  },
+  "item.betterend.amber_gem": {
+    "en": "Amber Gem",
+    "en_changed": false,
+    "ja": "琥珀宝石"
+  },
+  "item.betterend.amber_root_raw": {
+    "en": "Raw Amber Root",
+    "en_changed": false,
+    "ja": "生のアンバールート"
+  },
+  "item.betterend.blossom_berry": {
+    "en": "Blossom Berry",
+    "en_changed": false,
+    "ja": "ブロッサムベリー"
+  },
+  "item.betterend.blossom_berry_jelly": {
+    "en": "Blossom Berry Jelly",
+    "en_changed": false,
+    "ja": "ブロッサムベリーゼリー"
+  },
+  "item.betterend.bolux_mushroom_cooked": {
+    "en": "Cooked Bolux Mushroom",
+    "en_changed": false,
+    "ja": "焼いたボルクスキノコ"
+  },
+  "item.betterend.bucket_cubozoa": {
+    "en": "Bucket of Cubozoa",
+    "en_changed": false,
+    "ja": "バケツのキュボゾア"
+  },
+  "item.betterend.bucket_end_fish": {
+    "en": "Bucket of End Fish",
+    "en_changed": false,
+    "ja": "バケツのエンド魚"
+  },
+  "item.betterend.cave_pumpkin_pie": {
+    "en": "Cave Pumpkin Pie",
+    "en_changed": false,
+    "ja": "洞窟カボチャパイ"
+  },
+  "item.betterend.chorus_mushroom_cooked": {
+    "en": "Cooked Chorus Mushroom",
+    "en_changed": false,
+    "ja": "焼いたコーラスキノコ"
+  },
+  "item.betterend.chorus_mushroom_raw": {
+    "en": "Raw Chorus Mushroom",
+    "en_changed": false,
+    "ja": "生のコーラスキノコ"
+  },
+  "item.betterend.crystal_shards": {
+    "en": "Aurora Crystal Shards",
+    "en_changed": false,
+    "ja": "オーロラクリスタル欠片"
+  },
+  "item.betterend.crystalite_boots": {
+    "en": "Crystalite Boots",
+    "en_changed": false,
+    "ja": "クリスタライトブーツ"
+  },
+  "item.betterend.crystalite_chestplate": {
+    "en": "Crystalite Chestplate",
+    "en_changed": false,
+    "ja": "クリスタライトチェストプレート"
+  },
+  "item.betterend.crystalite_helmet": {
+    "en": "Crystalite Helmet",
+    "en_changed": false,
+    "ja": "クリスタライトヘルメット"
+  },
+  "item.betterend.crystalite_leggings": {
+    "en": "Crystalite Leggings",
+    "en_changed": false,
+    "ja": "クリスタライトレギンス"
+  },
+  "item.betterend.crystalline_sulphur": {
+    "en": "Sulfur",
+    "en_changed": false,
+    "ja": "硫黄"
+  },
+  "item.betterend.debug.biome_loot": {
+    "en": "Biome Loot [dev]",
+    "en_changed": false,
+    "ja": "バイオーム戦利品[dev]"
+  },
+  "item.betterend.debug.fill_air": {
+    "en": "Replace Air in Structure Block Bounds [dev]",
+    "en_changed": false,
+    "ja": "置換空気内の構造物ブロック範囲[dev]"
+  },
+  "item.betterend.debug.fill_base_void": {
+    "en": "Replace EndStone in Structure Block Bounds [dev]",
+    "en_changed": false,
+    "ja": "置換エンドストーン内の構造物ブロック範囲[dev]"
+  },
+  "item.betterend.debug.jigsaw_big_deco": {
+    "en": "Large Decoration [dev]",
+    "en_changed": false,
+    "ja": "大きな装飾[dev]"
+  },
+  "item.betterend.debug.jigsaw_deco": {
+    "en": "Small Decoration [dev]",
+    "en_changed": false,
+    "ja": "小さな装飾[dev]"
+  },
+  "item.betterend.debug.jigsaw_entrance": {
+    "en": "Entrance [dev]",
+    "en_changed": false,
+    "ja": "入口[dev]"
+  },
+  "item.betterend.debug.jigsaw_street": {
+    "en": "Street [dev]",
+    "en_changed": false,
+    "ja": "通り[dev]"
+  },
+  "item.betterend.debug.jigsaw_street_big_deco": {
+    "en": "Placeholder - large Decoration [dev]",
+    "en_changed": false,
+    "ja": "プレースホルダー-大きな装飾[dev]"
+  },
+  "item.betterend.debug.jigsaw_street_deco": {
+    "en": "Placeholder - small Decoration [dev]",
+    "en_changed": false,
+    "ja": "プレースホルダー-小さな装飾[dev]"
+  },
+  "item.betterend.debug.jigsaw_street_entrance": {
+    "en": "Placeholder - Entrance [dev]",
+    "en_changed": false,
+    "ja": "プレースホルダー-入口[dev]"
+  },
+  "item.betterend.debug.village_bonus": {
+    "en": "Bonus VIllage Loot [dev]",
+    "en_changed": false,
+    "ja": "ボーナス村戦利品[dev]"
+  },
+  "item.betterend.debug.village_loot": {
+    "en": "Village Loot [dev]",
+    "en_changed": false,
+    "ja": "村戦利品[dev]"
+  },
+  "item.betterend.debug.village_template": {
+    "en": "Village Template Loot [dev]",
+    "en_changed": false,
+    "ja": "村テンプレート戦利品[dev]"
+  },
+  "item.betterend.diamond_hammer": {
+    "en": "Diamond Smith Hammer",
+    "en_changed": false,
+    "ja": "ダイヤモンド鍛冶ハンマー"
+  },
+  "item.betterend.elytra_armored": {
+    "en": "Armored Elytra",
+    "en_changed": false,
+    "ja": "鎧われたエリトラ"
+  },
+  "item.betterend.elytra_crystalite": {
+    "en": "Crystalite Elytra",
+    "en_changed": false,
+    "ja": "クリスタライトエリトラ"
+  },
+  "item.betterend.enchanted_membrane": {
+    "en": "Enchanted Membrane",
+    "en_changed": false,
+    "ja": "エンチャントの膜"
+  },
+  "item.betterend.enchanted_petal": {
+    "en": "Enchanted Petal",
+    "en_changed": false,
+    "ja": "エンチャントの花弁"
+  },
+  "item.betterend.end_fish_cooked": {
+    "en": "Cooked End Fish",
+    "en_changed": false,
+    "ja": "焼いたエンド魚"
+  },
+  "item.betterend.end_fish_raw": {
+    "en": "End Fish",
+    "en_changed": false,
+    "ja": "エンド魚"
+  },
+  "item.betterend.end_lily_leaf": {
+    "en": "End Lily Leaf",
+    "en_changed": false,
+    "ja": "エンドユリ葉"
+  },
+  "item.betterend.end_lily_leaf_dried": {
+    "en": "End Lily Leaf Dried",
+    "en_changed": false,
+    "ja": "エンドユリ葉乾燥した"
+  },
+  "item.betterend.ender_dust": {
+    "en": "Ender Dust",
+    "en_changed": false,
+    "ja": "エンダー粉"
+  },
+  "item.betterend.ender_shard": {
+    "en": "Ender Shard",
+    "en_changed": false,
+    "ja": "エンダー欠片"
+  },
+  "item.betterend.eternal_crystal": {
+    "en": "Eternal Crystal",
+    "en_changed": false,
+    "ja": "永遠のクリスタル"
+  },
+  "item.betterend.gelatine": {
+    "en": "Gelatine",
+    "en_changed": false,
+    "ja": "ゼラチン"
+  },
+  "item.betterend.glowing_bulb": {
+    "en": "Glowing Bulb",
+    "en_changed": false,
+    "ja": "光る球根"
+  },
+  "item.betterend.golden_hammer": {
+    "en": "Golden Smith Hammer",
+    "en_changed": false,
+    "ja": "黄金の鍛冶ハンマー"
+  },
+  "item.betterend.guidebook": {
+    "en": "The End for Dummies",
+    "en_changed": false,
+    "ja": "そのエンドのためのダミー"
+  },
+  "item.betterend.hydralux_petal": {
+    "en": "Hydralux Petal",
+    "en_changed": false,
+    "ja": "ヒドラルクス花弁"
+  },
+  "item.betterend.iron_hammer": {
+    "en": "Iron Smith Hammer",
+    "en_changed": false,
+    "ja": "鉄鍛冶ハンマー"
+  },
+  "item.betterend.leather_stripe": {
+    "en": "Leather Stripe",
+    "en_changed": false,
+    "ja": "革縞"
+  },
+  "item.betterend.leather_wrapped_stick": {
+    "en": "Leather Wrapped Stick",
+    "en_changed": false,
+    "ja": "革包まれた棒"
+  },
+  "item.betterend.lumecorn_rod": {
+    "en": "Lumecorn Rod",
+    "en_changed": false,
+    "ja": "ルーメコーン棒"
+  },
+  "item.betterend.music_disc_endseeker": {
+    "en": "§bMusic Disc§r",
+    "en_changed": false,
+    "ja": "§b音楽ディスク§r"
+  },
+  "item.betterend.music_disc_endseeker.desc": {
+    "en": "§5Firel§r - §fEndseeker§r",
+    "en_changed": false,
+    "ja": "§5Firel§r - §fEndseeker§r"
+  },
+  "item.betterend.music_disc_eo_dracona": {
+    "en": "§bMusic Disc§r",
+    "en_changed": false,
+    "ja": "§b音楽ディスク§r"
+  },
+  "item.betterend.music_disc_eo_dracona.desc": {
+    "en": "§5Firel§r - §fEo Dracona§r",
+    "en_changed": false,
+    "ja": "§5Firel§r - §fEo Dracona§r"
+  },
+  "item.betterend.music_disc_grasping_at_stars": {
+    "en": "§bMusic Disc§r",
+    "en_changed": false,
+    "ja": "§b音楽ディスク§r"
+  },
+  "item.betterend.music_disc_grasping_at_stars.desc": {
+    "en": "§5Firel§r - §fGrasping At Stars§r",
+    "en_changed": false,
+    "ja": "§5Firel§r - §fGrasping At Stars§r"
+  },
+  "item.betterend.music_disc_strange_and_alien": {
+    "en": "§bMusic Disc§r",
+    "en_changed": false,
+    "ja": "§b音楽ディスク§r"
+  },
+  "item.betterend.music_disc_strange_and_alien.desc": {
+    "en": "§5Firel§r - §fStrange And Alien§r",
+    "en_changed": false,
+    "ja": "§5Firel§r - §fStrange And Alien§r"
+  },
+  "item.betterend.netherite_hammer": {
+    "en": "Netherite Smith Hammer",
+    "en_changed": false,
+    "ja": "ネザライト鍛冶ハンマー"
+  },
+  "item.betterend.raw_amber": {
+    "en": "Raw Amber",
+    "en_changed": false,
+    "ja": "生の琥珀"
+  },
+  "item.betterend.shadow_berry_cooked": {
+    "en": "Shadow Berry Cooked",
+    "en_changed": false,
+    "ja": "影ベリー焼いた"
+  },
+  "item.betterend.shadow_berry_jelly": {
+    "en": "Shadow Berry Jelly",
+    "en_changed": false,
+    "ja": "影ベリーゼリー"
+  },
+  "item.betterend.shadow_berry_raw": {
+    "en": "Shadow Berry",
+    "en_changed": false,
+    "ja": "影ベリー"
+  },
+  "item.betterend.silk_fiber": {
+    "en": "Silk Fiber",
+    "en_changed": false,
+    "ja": "絹の繊維"
+  },
+  "item.betterend.silk_moth_matrix": {
+    "en": "Silk Moth Matrix",
+    "en_changed": false,
+    "ja": "絹の蛾マトリックス"
+  },
+  "item.betterend.smithing_template.aeternium_upgrade.additions_slot_description": {
+    "en": "Add Aeternium Ingot",
+    "en_changed": false,
+    "ja": "追加エテルニウムインゴット"
+  },
+  "item.betterend.smithing_template.aeternium_upgrade.applies_to": {
+    "en": "Elytra or Terminite Anvils",
+    "en_changed": false,
+    "ja": "エリトラまたはターミナイト金床"
+  },
+  "item.betterend.smithing_template.aeternium_upgrade.base_slot_description": {
+    "en": "Add Elytra or Terminite Anvil",
+    "en_changed": false,
+    "ja": "追加エリトラまたはターミナイト金床"
+  },
+  "item.betterend.smithing_template.aeternium_upgrade.ingredients": {
+    "en": "Aeternium Ingots",
+    "en_changed": false,
+    "ja": "エテルニウムインゴット"
+  },
+  "item.betterend.smithing_template.handle_attachment.additions_slot_description": {
+    "en": "Add a Stick",
+    "en_changed": false,
+    "ja": "追加棒"
+  },
+  "item.betterend.smithing_template.handle_attachment.applies_to": {
+    "en": "Thallasium or Terminite Tool Heads",
+    "en_changed": false,
+    "ja": "サラシウムまたはターミナイト道具の穂先"
+  },
+  "item.betterend.smithing_template.handle_attachment.base_slot_description": {
+    "en": "Add Thallasium or Terminite Tool Heads",
+    "en_changed": false,
+    "ja": "追加サラシウムまたはターミナイト道具の穂先"
+  },
+  "item.betterend.smithing_template.handle_attachment.ingredients": {
+    "en": "Sticks",
+    "en_changed": false,
+    "ja": "棒"
+  },
+  "item.betterend.smithing_template.leather_handle_attachment.additions_slot_description": {
+    "en": "Add a Leather Wrapped Stick",
+    "en_changed": false,
+    "ja": "追加革包まれた棒"
+  },
+  "item.betterend.smithing_template.leather_handle_attachment.applies_to": {
+    "en": "Aeternium Tool Heads",
+    "en_changed": false,
+    "ja": "エテルニウム道具の穂先"
+  },
+  "item.betterend.smithing_template.leather_handle_attachment.base_slot_description": {
+    "en": "Add a Aeternium Tool Head",
+    "en_changed": false,
+    "ja": "追加エテルニウム道具の穂先"
+  },
+  "item.betterend.smithing_template.leather_handle_attachment.ingredients": {
+    "en": "Leather Wrapped Sticks",
+    "en_changed": false,
+    "ja": "革包まれた棒"
+  },
+  "item.betterend.smithing_template.netherite_upgrade.additions_slot_description": {
+    "en": "Add a Netherite Ingot",
+    "en_changed": false,
+    "ja": "追加ネザライトインゴット"
+  },
+  "item.betterend.smithing_template.netherite_upgrade.applies_to": {
+    "en": "Diamond Hammer",
+    "en_changed": false,
+    "ja": "ダイヤモンドハンマー"
+  },
+  "item.betterend.smithing_template.netherite_upgrade.base_slot_description": {
+    "en": "Add a Diamond Hammer",
+    "en_changed": false,
+    "ja": "追加ダイヤモンドハンマー"
+  },
+  "item.betterend.smithing_template.netherite_upgrade.ingredients": {
+    "en": "Netherite Ingots",
+    "en_changed": false,
+    "ja": "ネザライトインゴット"
+  },
+  "item.betterend.smithing_template.plate_upgrade.additions_slot_description": {
+    "en": "Add a forged Aeternium Plate",
+    "en_changed": false,
+    "ja": "追加鍛造されたエテルニウムプレート"
+  },
+  "item.betterend.smithing_template.plate_upgrade.applies_to": {
+    "en": "Terminite Armor",
+    "en_changed": false,
+    "ja": "ターミナイト防具"
+  },
+  "item.betterend.smithing_template.plate_upgrade.base_slot_description": {
+    "en": "Add a Terminite Piece",
+    "en_changed": false,
+    "ja": "追加ターミナイト破片"
+  },
+  "item.betterend.smithing_template.plate_upgrade.ingredients": {
+    "en": "Forged Aeternium Plates",
+    "en_changed": false,
+    "ja": "鍛造されたエテルニウムプレート"
+  },
+  "item.betterend.smithing_template.terminite_upgrade.additions_slot_description": {
+    "en": "Add a Terminite Ingot",
+    "en_changed": false,
+    "ja": "追加ターミナイトインゴット"
+  },
+  "item.betterend.smithing_template.terminite_upgrade.applies_to": {
+    "en": "Stick or Thallasium Anvil",
+    "en_changed": false,
+    "ja": "棒またはサラシウム金床"
+  },
+  "item.betterend.smithing_template.terminite_upgrade.base_slot_description": {
+    "en": "Add a Stick or a Thallasium Anvil ",
+    "en_changed": false,
+    "ja": "追加棒またはサラシウム金床"
+  },
+  "item.betterend.smithing_template.terminite_upgrade.ingredients": {
+    "en": "Terminite Ingots",
+    "en_changed": false,
+    "ja": "ターミナイトインゴット"
+  },
+  "item.betterend.smithing_template.thallasium_upgrade.additions_slot_description": {
+    "en": "Add a Thallasium Ingot",
+    "en_changed": false,
+    "ja": "追加サラシウムインゴット"
+  },
+  "item.betterend.smithing_template.thallasium_upgrade.applies_to": {
+    "en": "Stick",
+    "en_changed": false,
+    "ja": "棒"
+  },
+  "item.betterend.smithing_template.thallasium_upgrade.base_slot_description": {
+    "en": "Add a Stick",
+    "en_changed": false,
+    "ja": "追加棒"
+  },
+  "item.betterend.smithing_template.thallasium_upgrade.ingredients": {
+    "en": "Thallasium Ingots",
+    "en_changed": false,
+    "ja": "サラシウムインゴット"
+  },
+  "item.betterend.smithing_template.tool_assembly.additions_slot_description": {
+    "en": "Add a Sword Handle",
+    "en_changed": false,
+    "ja": "追加剣柄"
+  },
+  "item.betterend.smithing_template.tool_assembly.applies_to": {
+    "en": "Sword Blades",
+    "en_changed": false,
+    "ja": "剣刃"
+  },
+  "item.betterend.smithing_template.tool_assembly.base_slot_description": {
+    "en": "Add a Sword Blade",
+    "en_changed": false,
+    "ja": "追加剣刃"
+  },
+  "item.betterend.smithing_template.tool_assembly.ingredients": {
+    "en": "Sword Handles",
+    "en_changed": false,
+    "ja": "剣柄"
+  },
+  "item.betterend.spawn_egg_cubozoa": {
+    "en": "Cubozoa Spawn Egg",
+    "en_changed": false,
+    "ja": "キュボゾアスポーン・エッグ"
+  },
+  "item.betterend.spawn_egg_dragonfly": {
+    "en": "Dragonfly Spawn Egg",
+    "en_changed": false,
+    "ja": "トンボスポーン・エッグ"
+  },
+  "item.betterend.spawn_egg_end_fish": {
+    "en": "End Fish Spawn Egg",
+    "en_changed": false,
+    "ja": "エンド魚スポーン・エッグ"
+  },
+  "item.betterend.spawn_egg_end_slime": {
+    "en": "End Slime Spawn Egg",
+    "en_changed": false,
+    "ja": "エンドスライムスポーン・エッグ"
+  },
+  "item.betterend.spawn_egg_shadow_walker": {
+    "en": "Shadow Walker Spawn Egg",
+    "en_changed": false,
+    "ja": "影ウォーカースポーン・エッグ"
+  },
+  "item.betterend.spawn_egg_silk_moth": {
+    "en": "Silk Moth Spawn Egg",
+    "en_changed": false,
+    "ja": "絹の蛾スポーン・エッグ"
+  },
+  "item.betterend.sweet_berry_jelly": {
+    "en": "Sweet Berry Jelly",
+    "en_changed": false,
+    "ja": "甘いベリーゼリー"
+  },
+  "item.betterend.terminite_axe": {
+    "en": "Terminite Axe",
+    "en_changed": false,
+    "ja": "ターミナイト斧"
+  },
+  "item.betterend.terminite_axe_head": {
+    "en": "Terminite Axe Head",
+    "en_changed": false,
+    "ja": "ターミナイト斧頭"
+  },
+  "item.betterend.terminite_boots": {
+    "en": "Terminite Boots",
+    "en_changed": false,
+    "ja": "ターミナイトブーツ"
+  },
+  "item.betterend.terminite_chestplate": {
+    "en": "Terminite Chestplate",
+    "en_changed": false,
+    "ja": "ターミナイトチェストプレート"
+  },
+  "item.betterend.terminite_forged_plate": {
+    "en": "Terminite Forged Plate",
+    "en_changed": false,
+    "ja": "ターミナイト鍛造されたプレート"
+  },
+  "item.betterend.terminite_hammer": {
+    "en": "Terminite Smith Hammer",
+    "en_changed": false,
+    "ja": "ターミナイト鍛冶ハンマー"
+  },
+  "item.betterend.terminite_helmet": {
+    "en": "Terminite Helmet",
+    "en_changed": false,
+    "ja": "ターミナイトヘルメット"
+  },
+  "item.betterend.terminite_hoe": {
+    "en": "Terminite Hoe",
+    "en_changed": false,
+    "ja": "ターミナイトクワ"
+  },
+  "item.betterend.terminite_hoe_head": {
+    "en": "Terminite Hoe Head",
+    "en_changed": false,
+    "ja": "ターミナイトクワ頭"
+  },
+  "item.betterend.terminite_ingot": {
+    "en": "Terminite Ingot",
+    "en_changed": false,
+    "ja": "ターミナイトインゴット"
+  },
+  "item.betterend.terminite_leggings": {
+    "en": "Terminite Leggings",
+    "en_changed": false,
+    "ja": "ターミナイトレギンス"
+  },
+  "item.betterend.terminite_nugget": {
+    "en": "Terminite Nugget",
+    "en_changed": false,
+    "ja": "ターミナイトナゲット"
+  },
+  "item.betterend.terminite_pickaxe": {
+    "en": "Terminite Pickaxe",
+    "en_changed": false,
+    "ja": "ターミナイトツルハシ"
+  },
+  "item.betterend.terminite_pickaxe_head": {
+    "en": "Terminite Pickaxe Head",
+    "en_changed": false,
+    "ja": "ターミナイトツルハシ頭"
+  },
+  "item.betterend.terminite_shovel": {
+    "en": "Terminite Shovel",
+    "en_changed": false,
+    "ja": "ターミナイトシャベル"
+  },
+  "item.betterend.terminite_shovel_head": {
+    "en": "Terminite Shovel Head",
+    "en_changed": false,
+    "ja": "ターミナイトシャベル頭"
+  },
+  "item.betterend.terminite_sword": {
+    "en": "Terminite Sword",
+    "en_changed": false,
+    "ja": "ターミナイト剣"
+  },
+  "item.betterend.terminite_sword_blade": {
+    "en": "Terminite Sword Blade",
+    "en_changed": false,
+    "ja": "ターミナイト剣刃"
+  },
+  "item.betterend.terminite_sword_handle": {
+    "en": "Terminite Sword Handle",
+    "en_changed": false,
+    "ja": "ターミナイト剣柄"
+  },
+  "item.betterend.thallasium_axe": {
+    "en": "Thallasium Axe",
+    "en_changed": false,
+    "ja": "サラシウム斧"
+  },
+  "item.betterend.thallasium_axe_head": {
+    "en": "Thallasium Axe Head",
+    "en_changed": false,
+    "ja": "サラシウム斧頭"
+  },
+  "item.betterend.thallasium_boots": {
+    "en": "Thallasium Boots",
+    "en_changed": false,
+    "ja": "サラシウムブーツ"
+  },
+  "item.betterend.thallasium_chestplate": {
+    "en": "Thallasium Chestplate",
+    "en_changed": false,
+    "ja": "サラシウムチェストプレート"
+  },
+  "item.betterend.thallasium_forged_plate": {
+    "en": "Thallasium Forged Plate",
+    "en_changed": false,
+    "ja": "サラシウム鍛造されたプレート"
+  },
+  "item.betterend.thallasium_hammer": {
+    "en": "Thallasium Hammer",
+    "en_changed": false,
+    "ja": "サラシウムハンマー"
+  },
+  "item.betterend.thallasium_helmet": {
+    "en": "Thallasium Helmet",
+    "en_changed": false,
+    "ja": "サラシウムヘルメット"
+  },
+  "item.betterend.thallasium_hoe": {
+    "en": "Thallasium Hoe",
+    "en_changed": false,
+    "ja": "サラシウムクワ"
+  },
+  "item.betterend.thallasium_hoe_head": {
+    "en": "Thallasium Hoe Head",
+    "en_changed": false,
+    "ja": "サラシウムクワ頭"
+  },
+  "item.betterend.thallasium_ingot": {
+    "en": "Thallasium Ingot",
+    "en_changed": false,
+    "ja": "サラシウムインゴット"
+  },
+  "item.betterend.thallasium_leggings": {
+    "en": "Thallasium Leggings",
+    "en_changed": false,
+    "ja": "サラシウムレギンス"
+  },
+  "item.betterend.thallasium_nugget": {
+    "en": "Thallasium Nugget",
+    "en_changed": false,
+    "ja": "サラシウムナゲット"
+  },
+  "item.betterend.thallasium_pickaxe": {
+    "en": "Thallasium Pickaxe",
+    "en_changed": false,
+    "ja": "サラシウムツルハシ"
+  },
+  "item.betterend.thallasium_pickaxe_head": {
+    "en": "Thallasium Pickaxe Head",
+    "en_changed": false,
+    "ja": "サラシウムツルハシ頭"
+  },
+  "item.betterend.thallasium_raw": {
+    "en": "Raw Thallasium",
+    "en_changed": false,
+    "ja": "生のサラシウム"
+  },
+  "item.betterend.thallasium_shovel": {
+    "en": "Thallasium Shovel",
+    "en_changed": false,
+    "ja": "サラシウムシャベル"
+  },
+  "item.betterend.thallasium_shovel_head": {
+    "en": "Thallasium Shovel Head",
+    "en_changed": false,
+    "ja": "サラシウムシャベル頭"
+  },
+  "item.betterend.thallasium_sword": {
+    "en": "Thallasium Sword",
+    "en_changed": false,
+    "ja": "サラシウム剣"
+  },
+  "item.betterend.thallasium_sword_blade": {
+    "en": "Thallasium Sword Blade",
+    "en_changed": false,
+    "ja": "サラシウム剣刃"
+  },
+  "item.betterend.thallasium_sword_handle": {
+    "en": "Thallasium Sword Handle",
+    "en_changed": false,
+    "ja": "サラシウム剣柄"
+  },
+  "item.betterend.umbrella_cluster_juice": {
+    "en": "Umbrella Cluster Juice",
+    "en_changed": false,
+    "ja": "アンブレラクラスタージュース"
+  },
+  "item.minecraft.lingering_potion.effect.end_veil": {
+    "en": "Lingering Potion Of End Veil",
+    "en_changed": false,
+    "ja": "エンドヴェールの残留ポーション"
+  },
+  "item.minecraft.lingering_potion.effect.long_end_veil": {
+    "en": "Lingering Potion Of End Veil",
+    "en_changed": false,
+    "ja": "エンドヴェールの残留ポーション"
+  },
+  "item.minecraft.potion.effect.end_veil": {
+    "en": "Potion Of End Veil",
+    "en_changed": false,
+    "ja": "エンドヴェールのポーション"
+  },
+  "item.minecraft.potion.effect.long_end_veil": {
+    "en": "Potion Of End Veil",
+    "en_changed": false,
+    "ja": "エンドヴェールのポーション"
+  },
+  "item.minecraft.splash_potion.effect.end_veil": {
+    "en": "Splash Potion Of End Veil",
+    "en_changed": false,
+    "ja": "エンドヴェールのスプラッシュ・ポーション"
+  },
+  "item.minecraft.splash_potion.effect.long_end_veil": {
+    "en": "Splash Potion Of End Veil",
+    "en_changed": false,
+    "ja": "エンドヴェールのスプラッシュ・ポーション"
+  },
+  "item.minecraft.tipped_arrow.effect.end_veil": {
+    "en": "Arrow Of End Veil",
+    "en_changed": false,
+    "ja": "矢のエンドヴェール"
+  },
+  "item.minecraft.tipped_arrow.effect.long_end_veil": {
+    "en": "Arrow Of End Veil",
+    "en_changed": false,
+    "ja": "矢のエンドヴェール"
+  },
+  "itemGroup.betterend.blocks": {
+    "en": "BetterEnd: Blocks",
+    "en_changed": false,
+    "ja": "BetterEnd: ブロック"
+  },
+  "itemGroup.betterend.items": {
+    "en": "BetterEnd: Items",
+    "en_changed": false,
+    "ja": "BetterEnd: アイテム"
+  },
+  "itemGroup.betterend.nature": {
+    "en": "BetterEnd: Plants",
+    "en_changed": false,
+    "ja": "BetterEnd: 植物"
+  },
+  "message.betterend.anvil_damage": {
+    "en": "§cDamage",
+    "en_changed": false,
+    "ja": "§cダメージ"
+  },
+  "message.betterend.fail_spawn": {
+    "en": "§c§lYou need to hold 6 Amber Gems to set your spawn point",
+    "en_changed": false,
+    "ja": "§c§lスポーン地点を設定するには琥珀の宝石を6個持っている必要があります"
+  },
+  "message.betterend.set_spawn": {
+    "en": "§b§lYour spawn point is set here",
+    "en_changed": false,
+    "ja": "§b§lここにスポーン地点が設定されました"
+  },
+  "tag.betterend.alloying_copper": {
+    "en": "Copper Ores",
+    "en_changed": false,
+    "ja": "銅鉱石"
+  },
+  "tag.betterend.alloying_gold": {
+    "en": "Gold Ores",
+    "en_changed": false,
+    "ja": "金鉱石"
+  },
+  "tag.betterend.alloying_iron": {
+    "en": "Iron Ores",
+    "en_changed": false,
+    "ja": "鉄鉱石"
+  },
+  "tag.betterend.dragon_tree_logs": {
+    "en": "Dragon Tree Logs",
+    "en_changed": false,
+    "ja": "ドラゴンツリー原木"
+  },
+  "tag.betterend.end_lotus_logs": {
+    "en": "End Lotus Logs",
+    "en_changed": false,
+    "ja": "エンドロータス原木"
+  },
+  "tag.betterend.helix_tree_logs": {
+    "en": "Helix Tree Logs",
+    "en_changed": false,
+    "ja": "ヘリックスツリー原木"
+  },
+  "tag.betterend.jellyshroom_logs": {
+    "en": "Jellyshroom Logs",
+    "en_changed": false,
+    "ja": "ジェリーシュルーム原木"
+  },
+  "tag.betterend.lacugrove_logs": {
+    "en": "Lacugrove Logs",
+    "en_changed": false,
+    "ja": "ラクグローブ原木"
+  },
+  "tag.betterend.lucernia_logs": {
+    "en": "Lucernia Logs",
+    "en_changed": false,
+    "ja": "ルセルニア原木"
+  },
+  "tag.betterend.mossy_glowshroom_logs": {
+    "en": "Mossy Glowshroom Logs",
+    "en_changed": false,
+    "ja": "苔むしたグロウシュルーム原木"
+  },
+  "tag.betterend.pythadendron_logs": {
+    "en": "Pythadendron Logs",
+    "en_changed": false,
+    "ja": "ピサデンドロン原木"
+  },
+  "tag.betterend.tenanea_logs": {
+    "en": "Tenanea Logs",
+    "en_changed": false,
+    "ja": "テナネア原木"
+  },
+  "tag.betterend.thallasium_alloying": {
+    "en": "Thallasium Ores",
+    "en_changed": false,
+    "ja": "サラシウム鉱石"
+  },
+  "tag.betterend.umbrella_tree_logs": {
+    "en": "Umbrella Logs",
+    "en_changed": false,
+    "ja": "アンブレラツリー原木"
+  },
+  "tooltip.armor.crystalite_boots": {
+    "en": "Effect: Swiftness I",
+    "en_changed": false,
+    "ja": "効果: 速さI"
+  },
+  "tooltip.armor.crystalite_chest": {
+    "en": "Effect: Dig Speed I",
+    "en_changed": false,
+    "ja": "効果: 採掘速度上昇I"
+  },
+  "tooltip.armor.crystalite_set": {
+    "en": "Set bonus: Regeneration I",
+    "en_changed": false,
+    "ja": "セットボーナス: 再生I"
+  },
+  "upgrade.betterend.aeternium_upgrade": {
+    "en": "Aeternium Upgrade",
+    "en_changed": false,
+    "ja": "エテルニウムアップグレード"
+  },
+  "upgrade.betterend.handle_attachment": {
+    "en": "Combine with Handle",
+    "en_changed": false,
+    "ja": "柄と組み合わせる"
+  },
+  "upgrade.betterend.leather_handle_attachment": {
+    "en": "Combine with Leather Handle",
+    "en_changed": false,
+    "ja": "革の柄と組み合わせる"
+  },
+  "upgrade.betterend.netherite_upgrade": {
+    "en": "Netherite Hammer Upgrade",
+    "en_changed": false,
+    "ja": "ネザライトハンマーアップグレード"
+  },
+  "upgrade.betterend.plate_upgrade": {
+    "en": "Aeternium Plating",
+    "en_changed": false,
+    "ja": "エテルニウム装甲"
+  },
+  "upgrade.betterend.terminite_upgrade": {
+    "en": "Terminite Upgrade",
+    "en_changed": false,
+    "ja": "ターミナイトアップグレード"
+  },
+  "upgrade.betterend.thallasium_upgrade": {
+    "en": "Thallasium Sword Handle",
+    "en_changed": false,
+    "ja": "サラシウム剣の柄"
+  },
+  "upgrade.betterend.tool_assembly": {
+    "en": "Assemble Sword",
+    "en_changed": false,
+    "ja": "剣を組み立てる"
+  }
+}

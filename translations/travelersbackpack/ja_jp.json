@@ -1,0 +1,1846 @@
+{
+  "ability.travelersbackpack.bee": {
+    "en": "Attacking creatures stings them causing poisoning, which lasts 4 seconds",
+    "en_changed": false,
+    "ja": "クリーチャーを攻撃すると、真っ当な敵なら４秒間毒が続く"
+  },
+  "ability.travelersbackpack.blaze": {
+    "en": "Immunity to fall damage and small fireballs sent by Blaze",
+    "en_changed": false,
+    "ja": "落下ダメージ耐性付与。 ブレイズが放つ小さな炎程度ならなんのその。"
+  },
+  "ability.travelersbackpack.block": {
+    "en": "§6Ability available for: §eBlock",
+    "en_changed": false,
+    "ja": "アビリティ適用可能： §eブロック"
+  },
+  "ability.travelersbackpack.bookshelf": {
+    "en": "Holds mighty knowledge, place around enchanting table just like the bookshelf to get higher-level enchantments!",
+    "en_changed": false,
+    "ja": "生き字引、エンチャントテーブルの周りにおくと、より高度なエンチャントが行なえます。"
+  },
+  "ability.travelersbackpack.cactus": {
+    "en": "Acts like real-life cacti, If it's raining and above backpack is clear sky, the backpack will fill empty tanks with water over time. If you want some more water, dip yourself! The backpack can fill with water while being a block too",
+    "en_changed": false,
+    "ja": "雨水を次第にタンクに入れてくれます。水へ浸せば更にGET。 \nバックがブロックの状態でも水を満たすことができます。"
+  },
+  "ability.travelersbackpack.cake": {
+    "en": "Feeds you with delicious pieces of cake until you're full and grants Regeneration for 10 seconds",
+    "en_changed": false,
+    "ja": "お腹が減ったらおいしいケーキをちょろっとつまみ食い。"
+  },
+  "ability.travelersbackpack.chicken": {
+    "en": "Have you ever wanted to be a chicken? No? Well, now you are! You'll lay eggs!",
+    "en_changed": false,
+    "ja": "ニワトリになりたいと思ったことは？ ない？ そう。 \n今ならなれるよ！ ささ、卵を産むんだ！"
+  },
+  "ability.travelersbackpack.cow": {
+    "en": "Cleanses all negative effects",
+    "en_changed": false,
+    "ja": "グサッグサッ！グォーーン！など、すべての状態異常を解除"
+  },
+  "ability.travelersbackpack.creeper": {
+    "en": "If player is going to die, creates explosion which damages every creature around, granting player absorption, regeneration and fire protection effects. Ability is available every few minutes",
+    "en_changed": false,
+    "ja": "プレイヤーが死にそうになると、爆発を起こし、\n周囲の生物にダメージを与え、\nプレイヤーに吸収、再生、火属性防御の効果を与える。\n数分おきに使用可能。"
+  },
+  "ability.travelersbackpack.enderman": {
+    "en": "Extends range distance by 1 block",
+    "en_changed": false,
+    "ja": "射程距離を１ブロック分延長"
+  },
+  "ability.travelersbackpack.ghast": {
+    "en": "Ghasts see you as an ally, unless you attack them",
+    "en_changed": false,
+    "ja": "ガストが味方と思ってくれる。\nこちらから仕掛けない限りは。"
+  },
+  "ability.travelersbackpack.hay": {
+    "en": "40% chance to multiply crop drops and a 15% chance to obtain an edible crop from grass",
+    "ja": "40%の確率で作物のドロップ量が倍になり、15%の確率で草から食べられる作物を入手する"
+  },
+  "ability.travelersbackpack.hold_shift": {
+    "en": "Hold <Shift> for Special Ability Description",
+    "en_changed": false,
+    "ja": "Shiftキー長押しでスペシャルアビリティの説明文表示"
+  },
+  "ability.travelersbackpack.item": {
+    "en": "§6Ability available for: §eEquipped Backpack",
+    "en_changed": false,
+    "ja": "アビリティ適用可能： §eアイテム"
+  },
+  "ability.travelersbackpack.item_and_block": {
+    "en": "§6Ability available for: §eBlock & Equipped Backpack",
+    "en_changed": false,
+    "ja": "アビリティ適用可能： §eブロック & アイテム"
+  },
+  "ability.travelersbackpack.lapis": {
+    "en": "15% chance to double the amount of incoming experience",
+    "en_changed": false,
+    "ja": "確率によりプレイヤーが受け取る経験値が倍増する……かも"
+  },
+  "ability.travelersbackpack.melon": {
+    "en": "Can drop up to 3 melon slices when harvested",
+    "en_changed": false,
+    "ja": "スイカを収穫時に最大３枚まで増やす"
+  },
+  "ability.travelersbackpack.ocelot": {
+    "en": "If nearby hostile mob, grants Speed effect",
+    "en_changed": false,
+    "ja": "敵性モブが近くにいた場合、移動速度上昇を付与"
+  },
+  "ability.travelersbackpack.pumpkin": {
+    "en": "Staring at the Enderman no longer makes him angry",
+    "en_changed": false,
+    "ja": "エンダーマンを怒らせず見つめあえるんだ"
+  },
+  "ability.travelersbackpack.redstone": {
+    "en": "Redstone block in a form of a backpack. Provides strong Redstone signal",
+    "en_changed": false,
+    "ja": "レッドストーンブロックがバックパックに。 レッドストーンシグナルを強化"
+  },
+  "ability.travelersbackpack.spider": {
+    "en": "Have you ever tried climbing walls?",
+    "en_changed": false,
+    "ja": "壁を登りたいって思ったことある？"
+  },
+  "ability.travelersbackpack.sponge": {
+    "en": "Works like sponge block and stores water in backpack tanks. It is required to have empty or not fully water filled tanks for ability to work",
+    "en_changed": false,
+    "ja": "スポンジブロックのように作用し、\n水をバックパックタンクに貯蔵できます。 \nタンクがカラか、満タンではない必要があります。"
+  },
+  "ability.travelersbackpack.warden": {
+    "en": "Slowness II effect on hit for 2 seconds",
+    "ja": "命中時、2秒間の鈍化IIを付与"
+  },
+  "ability.travelersbackpack.when_equipped": {
+    "en": "When Equipped:",
+    "ja": "装備時："
+  },
+  "ability.travelersbackpack.wither": {
+    "en": "Gain the power of the Wither! Grants immunity to the Wither effect and applies Wither II on hit for 3 seconds",
+    "en_changed": false,
+    "ja": "衰弱耐性"
+  },
+  "action.travelersbackpack.deploy_sleeping_bag": {
+    "en": "Can't deploy the sleeping bag! Check the surrounding area.",
+    "en_changed": false,
+    "ja": "寝袋を展開できません。 周囲を確認してください。"
+  },
+  "action.travelersbackpack.equip_otherbackpack": {
+    "en": "Other backpack is already worn.",
+    "en_changed": false,
+    "ja": "他のバックパックをもうすでに身につけているようです。"
+  },
+  "action.travelersbackpack.unequip_nospace": {
+    "en": "Can't add the backpack to the inventory, because there's no space for it.",
+    "en_changed": false,
+    "ja": "バックパックをインベントリに追加できません。 十分な空きがないようです。"
+  },
+  "advancements.travelersbackpack.backpack_tank.description": {
+    "en": "You can optionally use tanks while crafting basic backpack to get Fluid Tanks Upgrade. It can be applied later too",
+    "ja": "基本のバックパックをクラフトする際、タンクを追加で使用すると流体タンクアップグレードを入手できます。後から適用することも可能です"
+  },
+  "advancements.travelersbackpack.backpack_tank.title": {
+    "en": "(Optional) Fluid Tanks Upgrade",
+    "ja": "（任意）流体タンクアップグレード"
+  },
+  "advancements.travelersbackpack.blank_upgrade.description": {
+    "en": "Craft Blank Upgrade",
+    "ja": "ブランクアップグレードをクラフトする"
+  },
+  "advancements.travelersbackpack.blank_upgrade.title": {
+    "en": "Base for upgrades",
+    "ja": "アップグレードの土台"
+  },
+  "advancements.travelersbackpack.change_sleeping_bag.description": {
+    "en": "Place backpack on the ground and Shift + Right-click it with different sleeping bag to swap it",
+    "ja": "バックパックを地面に置き、異なる色の寝袋を持ってシフト+右クリックすると交換できます"
+  },
+  "advancements.travelersbackpack.change_sleeping_bag.title": {
+    "en": "Change Sleeping Bag Color",
+    "ja": "寝袋の色を変更する"
+  },
+  "advancements.travelersbackpack.custom_backpack.description": {
+    "en": "Craft any custom backpack",
+    "ja": "任意のカスタムバックパックをクラフトする"
+  },
+  "advancements.travelersbackpack.custom_backpack.title": {
+    "en": "Custom Backpacks",
+    "ja": "カスタムバックパック"
+  },
+  "advancements.travelersbackpack.diamond_upgrade.description": {
+    "en": "Combine Leather, Diamond Tier Upgrade, and Gold Tier Backpack in Smithing Table to upgrade",
+    "ja": "レザー、ダイヤモンドティアアップグレード、ゴールドティアバックパックを金床台で組み合わせてアップグレードする"
+  },
+  "advancements.travelersbackpack.diamond_upgrade.title": {
+    "en": "Diamond Tier Upgrade",
+    "ja": "ダイヤモンドティアアップグレード"
+  },
+  "advancements.travelersbackpack.dye_backpack.description": {
+    "en": "Combine Standard Backpack with any dye(s) in crafting table",
+    "ja": "クラフト台でスタンダードバックパックと任意の染料を組み合わせる"
+  },
+  "advancements.travelersbackpack.dye_backpack.title": {
+    "en": "Dye your backpack!",
+    "ja": "バックパックを染めよう！"
+  },
+  "advancements.travelersbackpack.functionality_upgrade.description": {
+    "en": "Craft a functionality upgrade and place it in the slot on the right side of the backpack to apply it",
+    "ja": "機能アップグレードをクラフトし、バックパックの右側のスロットに入れて適用する"
+  },
+  "advancements.travelersbackpack.functionality_upgrade.title": {
+    "en": "Expand functionality",
+    "ja": "機能を拡張する"
+  },
+  "advancements.travelersbackpack.gold_upgrade.description": {
+    "en": "Combine Leather, Gold Tier Upgrade, and Iron Tier Backpack in Smithing Table to upgrade",
+    "ja": "レザー、ゴールドティアアップグレード、アイアンティアバックパックを金床台で組み合わせてアップグレードする"
+  },
+  "advancements.travelersbackpack.gold_upgrade.title": {
+    "en": "Gold Tier Upgrade",
+    "ja": "ゴールドティアアップグレード"
+  },
+  "advancements.travelersbackpack.hose.description": {
+    "en": "Equip backpack to use the hose. Hold Z (default) while holding the hose to switch modes and attached tanks",
+    "ja": "ホースを使用するにはバックパックを装備してください。ホースを持ちながらZキー（デフォルト）を押し続けるとモードと接続タンクを切り替えられます"
+  },
+  "advancements.travelersbackpack.hose.title": {
+    "en": "Craft and use the Hose",
+    "ja": "ホースをクラフトして使う"
+  },
+  "advancements.travelersbackpack.hose_drink.description": {
+    "en": "Drink water or lava",
+    "ja": "水または溶岩を飲む"
+  },
+  "advancements.travelersbackpack.hose_drink.title": {
+    "en": "Drink Mode",
+    "ja": "飲むモード"
+  },
+  "advancements.travelersbackpack.hose_drink_potion.description": {
+    "en": "Drink potion",
+    "ja": "ポーションを飲む"
+  },
+  "advancements.travelersbackpack.hose_drink_potion.title": {
+    "en": "Drink Potions",
+    "ja": "ポーションを飲む"
+  },
+  "advancements.travelersbackpack.hose_spill.description": {
+    "en": "Spill some fluid into the world",
+    "ja": "ワールドに流体を撒く"
+  },
+  "advancements.travelersbackpack.hose_spill.title": {
+    "en": "Spill Mode",
+    "ja": "撒くモード"
+  },
+  "advancements.travelersbackpack.hose_spill_potion.description": {
+    "en": "Fill backpack tanks with lingering or splash potions and throw them into the world using hose",
+    "ja": "バックパックのタンクに残留ポーションかスプラッシュポーションを満たし、ホースを使ってワールドに投げる"
+  },
+  "advancements.travelersbackpack.hose_spill_potion.title": {
+    "en": "Spill Potions",
+    "ja": "ポーションを撒く"
+  },
+  "advancements.travelersbackpack.hose_suck.description": {
+    "en": "Draw fluid from the world",
+    "ja": "ワールドから流体を吸い込む"
+  },
+  "advancements.travelersbackpack.hose_suck.title": {
+    "en": "Suck Mode",
+    "ja": "吸い込むモード"
+  },
+  "advancements.travelersbackpack.iron_upgrade.description": {
+    "en": "Combine Leather, Iron Tier Upgrade, and Leather Tier Backpack in Smithing Table to upgrade",
+    "ja": "レザー、アイアンティアアップグレード、レザーティアバックパックを金床台で組み合わせてアップグレードする"
+  },
+  "advancements.travelersbackpack.iron_upgrade.title": {
+    "en": "Iron Tier Upgrade",
+    "ja": "アイアンティアアップグレード"
+  },
+  "advancements.travelersbackpack.netherite_upgrade.description": {
+    "en": "Combine Leather, Netherite Tier Upgrade, and Diamond Tier Backpack in Smithing Table to upgrade",
+    "ja": "レザー、ネザライトティアアップグレード、ダイヤモンドティアバックパックを金床台で組み合わせてアップグレードする"
+  },
+  "advancements.travelersbackpack.netherite_upgrade.title": {
+    "en": "Netherite Tier Upgrade",
+    "ja": "ネザライトティアアップグレード"
+  },
+  "advancements.travelersbackpack.revert_custom_backpack.description": {
+    "en": "Place the custom backpack on the ground and Shift + Right-click it with shears to revert it to a Standard Backpack",
+    "ja": "カスタムバックパックを地面に置き、ハサミを持ってシフト+右クリックするとスタンダードバックパックに戻せます"
+  },
+  "advancements.travelersbackpack.revert_custom_backpack.title": {
+    "en": "I've found the better one!",
+    "ja": "もっといいのを見つけた！"
+  },
+  "advancements.travelersbackpack.root.description": {
+    "en": "Explore some lesser-known features that Traveler's Backpack has to offer",
+    "ja": "Traveler's Backpackが持つあまり知られていない機能を探索しよう"
+  },
+  "advancements.travelersbackpack.root.title": {
+    "en": "Traveler's Backpack Guide",
+    "ja": "Traveler's Backpackガイド"
+  },
+  "advancements.travelersbackpack.sleeping_bag.description": {
+    "en": "Craft your first sleeping bag that is required for basic backpack recipe",
+    "ja": "基本のバックパックのレシピに必要な、初めての寝袋をクラフトする"
+  },
+  "advancements.travelersbackpack.sleeping_bag.title": {
+    "en": "Getting Started",
+    "ja": "はじめの一歩"
+  },
+  "advancements.travelersbackpack.standard.description": {
+    "en": "Obtain Standard Traveler's Backpack. Equip it in the back slot (if you are using the mod that adds one), or by clicking the Equip button in the backpack's inventory",
+    "ja": "スタンダードTraveler's Backpackを入手する。背中スロットに装備するか（それを追加するMODを使用している場合）、バックパックのインベントリの「装備」ボタンをクリックして装備できます"
+  },
+  "advancements.travelersbackpack.standard.title": {
+    "en": "Craft basic backpack",
+    "ja": "基本のバックパックをクラフトする"
+  },
+  "advancements.travelersbackpack.swap_tools.description": {
+    "en": "Put some tools in the tool slots, then hold Z (default) to swap them with the tool in your main hand",
+    "ja": "道具スロットに道具を入れ、Zキー（デフォルト）を押し続けるとメインハンドの道具と交換できます"
+  },
+  "advancements.travelersbackpack.swap_tools.title": {
+    "en": "Swap Tools",
+    "ja": "道具を交換する"
+  },
+  "advancements.travelersbackpack.undye_backpack.description": {
+    "en": "Right-click with backpack in hand on Cauldron with water to clear the dye",
+    "ja": "バックパックを手に持ち、水入りの大釜に右クリックすると染料を落とせます"
+  },
+  "advancements.travelersbackpack.undye_backpack.title": {
+    "en": "Don't like the color?",
+    "ja": "その色は気に入らない？"
+  },
+  "advancements.travelersbackpack.use_sleeping_bag.description": {
+    "en": "Use sleeping bag by clicking button in equipped backpack screen (Click 3 Dots button if you don't see it)",
+    "ja": "装備したバックパックの画面でボタンをクリックして寝袋を使用する（見当たらない場合は3つの点のボタンをクリック）"
+  },
+  "advancements.travelersbackpack.use_sleeping_bag.title": {
+    "en": "Time to sleep",
+    "ja": "寝る時間だ"
+  },
+  "block.travelersbackpack.bat": {
+    "en": "Bat Traveler's Backpack",
+    "en_changed": false,
+    "ja": "コウモリ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.bee": {
+    "en": "Bee Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ミツバチ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.black_sleeping_bag": {
+    "en": "Black Sleeping bag",
+    "en_changed": false,
+    "ja": "黒の寝袋"
+  },
+  "block.travelersbackpack.blaze": {
+    "en": "Blaze Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ブレイズ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.blue_sleeping_bag": {
+    "en": "Blue Sleeping bag",
+    "en_changed": false,
+    "ja": "青の寝袋"
+  },
+  "block.travelersbackpack.bookshelf": {
+    "en": "Bookshelf Traveler's Backpack",
+    "en_changed": false,
+    "ja": "本棚 トラベラーズバックパック"
+  },
+  "block.travelersbackpack.brown_sleeping_bag": {
+    "en": "Brown Sleeping bag",
+    "en_changed": false,
+    "ja": "茶の寝袋"
+  },
+  "block.travelersbackpack.cactus": {
+    "en": "Cactus Traveler's Backpack",
+    "en_changed": false,
+    "ja": "サボテン トラベラーズバックパック"
+  },
+  "block.travelersbackpack.cake": {
+    "en": "Cake Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ケーキ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.chicken": {
+    "en": "Chicken Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ニワトリ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.coal": {
+    "en": "Coal Traveler's Backpack",
+    "en_changed": false,
+    "ja": "石炭 トラベラーズバックパック"
+  },
+  "block.travelersbackpack.cow": {
+    "en": "Cow Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ウシ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.creeper": {
+    "en": "Creeper Traveler's Backpack",
+    "en_changed": false,
+    "ja": "クリーパー トラベラーズバックパック"
+  },
+  "block.travelersbackpack.cyan_sleeping_bag": {
+    "en": "Cyan Sleeping bag",
+    "en_changed": false,
+    "ja": "シアンの寝袋"
+  },
+  "block.travelersbackpack.diamond": {
+    "en": "Diamond Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ダイヤモンド トラベラーズバックパック"
+  },
+  "block.travelersbackpack.dragon": {
+    "en": "Dragon Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ドラゴン トラベラーズバックパック"
+  },
+  "block.travelersbackpack.emerald": {
+    "en": "Emerald Traveler's Backpack",
+    "en_changed": false,
+    "ja": "エメラルド トラベラーズバックパック"
+  },
+  "block.travelersbackpack.end": {
+    "en": "End Traveler's Backpack",
+    "en_changed": false,
+    "ja": "エンド トラベラーズバックパック"
+  },
+  "block.travelersbackpack.enderman": {
+    "en": "Enderman Traveler's Backpack",
+    "en_changed": false,
+    "ja": "エンダーマン トラベラーズバックパック"
+  },
+  "block.travelersbackpack.fox": {
+    "en": "Fox Traveler's Backpack",
+    "en_changed": false,
+    "ja": "キツネ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.ghast": {
+    "en": "Ghast Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ガスト トラベラーズバックパック"
+  },
+  "block.travelersbackpack.gold": {
+    "en": "Gold Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ゴールド トラベラーズバックパック"
+  },
+  "block.travelersbackpack.gray_sleeping_bag": {
+    "en": "Gray Sleeping bag",
+    "en_changed": false,
+    "ja": "グレーの寝袋"
+  },
+  "block.travelersbackpack.green_sleeping_bag": {
+    "en": "Green Sleeping bag",
+    "en_changed": false,
+    "ja": "緑の寝袋"
+  },
+  "block.travelersbackpack.hay": {
+    "en": "Hay Traveler's Backpack",
+    "en_changed": false,
+    "ja": "干草の俵 トラベラーズバックパック"
+  },
+  "block.travelersbackpack.horse": {
+    "en": "Horse Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ウマ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.iron": {
+    "en": "Iron Traveler's Backpack",
+    "en_changed": false,
+    "ja": "鉄 トラベラーズバックパック"
+  },
+  "block.travelersbackpack.iron_golem": {
+    "en": "Iron Golem Traveler's Backpack",
+    "en_changed": false,
+    "ja": "アイアンゴーレム トラベラーズバックパック"
+  },
+  "block.travelersbackpack.lapis": {
+    "en": "Lapis Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ラピスラズリ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.light_blue_sleeping_bag": {
+    "en": "Light Blue Sleeping bag",
+    "en_changed": false,
+    "ja": "ライトブルーの寝袋"
+  },
+  "block.travelersbackpack.light_gray_sleeping_bag": {
+    "en": "Light Gray Sleeping bag",
+    "en_changed": false,
+    "ja": "ライトグレーの寝袋"
+  },
+  "block.travelersbackpack.lime_sleeping_bag": {
+    "en": "Lime Sleeping bag",
+    "en_changed": false,
+    "ja": "ライムの寝袋"
+  },
+  "block.travelersbackpack.magenta_sleeping_bag": {
+    "en": "Magenta Sleeping bag",
+    "en_changed": false,
+    "ja": "マゼンタの寝袋"
+  },
+  "block.travelersbackpack.magma_cube": {
+    "en": "Magma Cube Traveler's Backpack",
+    "en_changed": false,
+    "ja": "マグマキューブ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.melon": {
+    "en": "Melon Traveler's Backpack",
+    "en_changed": false,
+    "ja": "スイカ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.nether": {
+    "en": "Nether Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ネザー トラベラーズバックパック"
+  },
+  "block.travelersbackpack.netherite": {
+    "en": "Netherite Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ネザライト トラベラーズバックパック"
+  },
+  "block.travelersbackpack.ocelot": {
+    "en": "Ocelot Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ヤマネコ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.orange_sleeping_bag": {
+    "en": "Orange Sleeping bag",
+    "en_changed": false,
+    "ja": "オレンジの寝袋"
+  },
+  "block.travelersbackpack.pig": {
+    "en": "Pig Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ブタ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.pink_sleeping_bag": {
+    "en": "Pink Sleeping bag",
+    "en_changed": false,
+    "ja": "ピンクの寝袋"
+  },
+  "block.travelersbackpack.pumpkin": {
+    "en": "Pumpkin Traveler's Backpack",
+    "en_changed": false,
+    "ja": "カボチャ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.purple_sleeping_bag": {
+    "en": "Purple Sleeping bag",
+    "en_changed": false,
+    "ja": "紫の寝袋"
+  },
+  "block.travelersbackpack.quartz": {
+    "en": "Quartz Traveler's Backpack",
+    "en_changed": false,
+    "ja": "クオーツ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.red_sleeping_bag": {
+    "en": "Red Sleeping bag",
+    "en_changed": false,
+    "ja": "赤の寝袋"
+  },
+  "block.travelersbackpack.redstone": {
+    "en": "Redstone Traveler's Backpack",
+    "en_changed": false,
+    "ja": "レッドストーン トラベラーズバックパック"
+  },
+  "block.travelersbackpack.sandstone": {
+    "en": "Sandstone Traveler's Backpack",
+    "en_changed": false,
+    "ja": "砂岩 トラベラーズバックパック"
+  },
+  "block.travelersbackpack.sheep": {
+    "en": "Sheep Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ヒツジ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.skeleton": {
+    "en": "Skeleton Traveler's Backpack",
+    "en_changed": false,
+    "ja": "スケルトン トラベラーズバックパック"
+  },
+  "block.travelersbackpack.snow": {
+    "en": "Snow Traveler's Backpack",
+    "en_changed": false,
+    "ja": "雪 トラベラーズバックパック"
+  },
+  "block.travelersbackpack.spider": {
+    "en": "Spider Traveler's Backpack",
+    "en_changed": false,
+    "ja": "クモ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.sponge": {
+    "en": "Sponge Traveler's Backpack",
+    "en_changed": false,
+    "ja": "スポンジ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.squid": {
+    "en": "Squid Traveler's Backpack",
+    "en_changed": false,
+    "ja": "イカ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.standard": {
+    "en": "Standard Traveler's Backpack",
+    "en_changed": false,
+    "ja": "いつもの"
+  },
+  "block.travelersbackpack.travelers_backpack": {
+    "en": "Traveler's Backpack",
+    "en_changed": false,
+    "ja": "トラベラーズバックパック"
+  },
+  "block.travelersbackpack.villager": {
+    "en": "Villager Traveler's Backpack",
+    "en_changed": false,
+    "ja": "村人 トラベラーズバックパック"
+  },
+  "block.travelersbackpack.warden": {
+    "en": "Warden Traveler's Backpack",
+    "ja": "ウォーデンTraveler's Backpack"
+  },
+  "block.travelersbackpack.white_sleeping_bag": {
+    "en": "White Sleeping bag",
+    "en_changed": false,
+    "ja": "白の寝袋"
+  },
+  "block.travelersbackpack.wither": {
+    "en": "Wither Traveler's Backpack",
+    "en_changed": false,
+    "ja": "ウィザー トラベラーズバックパック"
+  },
+  "block.travelersbackpack.wolf": {
+    "en": "Wolf Traveler's Backpack",
+    "en_changed": false,
+    "ja": "オオカミ トラベラーズバックパック"
+  },
+  "block.travelersbackpack.yellow_sleeping_bag": {
+    "en": "Yellow Sleeping bag",
+    "en_changed": false,
+    "ja": "黄の寝袋"
+  },
+  "fluid_type.travelersbackpack.potion": {
+    "en": "Potion",
+    "ja": "ポーション"
+  },
+  "information.travelersbackpack.backpack_coords": {
+    "en": "Your backpack has been placed at X: %s Y: %s Z: %s",
+    "en_changed": false,
+    "ja": "バックパックは X: %s Y: %s Z: %s にあります。"
+  },
+  "information.travelersbackpack.backpack_drop": {
+    "en": "There's no space for backpack. Dropping backpack item at X: %s Y: %s Z: %s",
+    "en_changed": false,
+    "ja": "バックパックに空きがありません。 \nバックパックのアイテムを X: %s Y: %s Z: %s にドロップしました。"
+  },
+  "item.travelersbackpack.backpack_tank": {
+    "en": "Backpack Tank",
+    "en_changed": false,
+    "ja": "バックパックタンク"
+  },
+  "item.travelersbackpack.blank_upgrade": {
+    "en": "Blank Upgrade",
+    "en_changed": false,
+    "ja": "カラのアップグレード"
+  },
+  "item.travelersbackpack.blank_upgrade_tooltip": {
+    "en": "Shift click on a placed backpack to reset it to the leather tier – all items and upgrades will be dropped around it",
+    "en_changed": false,
+    "ja": "Shift click on placed backpack to reset to default settings - removes excessive fluids in tank and scatters items and upgrades around backpack"
+  },
+  "item.travelersbackpack.blast_furnace_upgrade": {
+    "en": "Blast Furnace Upgrade",
+    "ja": "溶鉱炉アップグレード"
+  },
+  "item.travelersbackpack.blast_furnace_upgrade_tooltip": {
+    "en": "Adds a blast furnace to the backpack",
+    "ja": "バックパックに溶鉱炉を追加する"
+  },
+  "item.travelersbackpack.crafting_upgrade": {
+    "en": "Crafting Upgrade",
+    "en_changed": false,
+    "ja": "クラフトアップグレード"
+  },
+  "item.travelersbackpack.crafting_upgrade_tooltip": {
+    "en": "Provides a crafting grid for the backpack",
+    "en_changed": false,
+    "ja": "Provides Crafting Grid for backpack. Use Leather as template and combine with Traveler's Backpack in Smithing Table to apply upgrade"
+  },
+  "item.travelersbackpack.diamond_tier_upgrade": {
+    "en": "§bDiamond Tier Upgrade",
+    "en_changed": false,
+    "ja": "§bダイヤモンドティアアップグレード"
+  },
+  "item.travelersbackpack.feeding_upgrade": {
+    "en": "Feeding Upgrade",
+    "ja": "給餌アップグレード"
+  },
+  "item.travelersbackpack.feeding_upgrade_tooltip": {
+    "en": "Feeds the player with food from the backpack",
+    "ja": "バックパックの食料でプレイヤーに給餌する"
+  },
+  "item.travelersbackpack.furnace_upgrade": {
+    "en": "Furnace Upgrade",
+    "ja": "かまどアップグレード"
+  },
+  "item.travelersbackpack.furnace_upgrade_tooltip": {
+    "en": "Adds a furnace to the backpack",
+    "ja": "バックパックにかまどを追加する"
+  },
+  "item.travelersbackpack.gold_tier_upgrade": {
+    "en": "§6Gold Tier Upgrade",
+    "en_changed": false,
+    "ja": "§6ゴールドティアアップグレード"
+  },
+  "item.travelersbackpack.hose": {
+    "en": "Hose",
+    "en_changed": false,
+    "ja": "ホース"
+  },
+  "item.travelersbackpack.hose.drink": {
+    "en": "Drink Mode",
+    "en_changed": false,
+    "ja": "ゴクゴクモード"
+  },
+  "item.travelersbackpack.hose.spill": {
+    "en": "Spill Mode",
+    "en_changed": false,
+    "ja": "ハキダシモード"
+  },
+  "item.travelersbackpack.hose.suck": {
+    "en": "Suck Mode",
+    "en_changed": false,
+    "ja": "スイコミモード"
+  },
+  "item.travelersbackpack.hose.tank_left": {
+    "en": "Selected Left Tank",
+    "ja": "左タンクを選択中"
+  },
+  "item.travelersbackpack.hose.tank_right": {
+    "en": "Selected Right Tank",
+    "ja": "右タンクを選択中"
+  },
+  "item.travelersbackpack.hose_nozzle": {
+    "en": "Hose Nozzle",
+    "en_changed": false,
+    "ja": "ホースノズル"
+  },
+  "item.travelersbackpack.inventory_tooltip": {
+    "en": "Press <Ctrl> to View Inventory",
+    "en_changed": false,
+    "ja": "<Ctrl>を押してインベントリを開ける"
+  },
+  "item.travelersbackpack.iron_tier_upgrade": {
+    "en": "§7Iron Tier Upgrade",
+    "en_changed": false,
+    "ja": "§7アイアンティアアップグレード"
+  },
+  "item.travelersbackpack.jukebox_upgrade": {
+    "en": "Jukebox Upgrade",
+    "ja": "ジュークボックスアップグレード"
+  },
+  "item.travelersbackpack.jukebox_upgrade_tooltip": {
+    "en": "Allows listening to music",
+    "ja": "音楽を聴けるようにする"
+  },
+  "item.travelersbackpack.lantern_upgrade": {
+    "en": "Lantern Upgrade",
+    "ja": "ランタンアップグレード"
+  },
+  "item.travelersbackpack.lantern_upgrade_active": {
+    "en": "§2Dynamic Lighting Active",
+    "ja": "§2ダイナミックライティング：有効"
+  },
+  "item.travelersbackpack.lantern_upgrade_missing": {
+    "en": "§4Dynamic Lighting Inactive - LambDynamicLights mod is required",
+    "ja": "§4ダイナミックライティング：無効 - LambDynamicLights MODが必要です"
+  },
+  "item.travelersbackpack.lantern_upgrade_tooltip": {
+    "en": "Provides light source for the backpack",
+    "ja": "バックパックに光源を提供します"
+  },
+  "item.travelersbackpack.magnet_upgrade": {
+    "en": "Magnet Upgrade",
+    "ja": "マグネットアップグレード"
+  },
+  "item.travelersbackpack.magnet_upgrade_tooltip": {
+    "en": "Pulls items within %s block radius to the player",
+    "ja": "半径%sブロック以内のアイテムをプレイヤーに引き寄せる"
+  },
+  "item.travelersbackpack.netherite_tier_upgrade": {
+    "en": "§8Netherite Tier Upgrade",
+    "en_changed": false,
+    "ja": "§8ネザライトティアアップグレード"
+  },
+  "item.travelersbackpack.pickup_upgrade": {
+    "en": "Pickup Upgrade",
+    "ja": "ピックアップアップグレード"
+  },
+  "item.travelersbackpack.pickup_upgrade_tooltip": {
+    "en": "Allows items to be picked up from the ground and stored directly in the backpack",
+    "ja": "地面のアイテムを拾ってバックパックに直接収納できるようにする"
+  },
+  "item.travelersbackpack.refill_upgrade": {
+    "en": "Refill Upgrade",
+    "ja": "補充アップグレード"
+  },
+  "item.travelersbackpack.refill_upgrade_tooltip": {
+    "en": "Refills selected items from the backpack into the player's inventory",
+    "ja": "選択したアイテムをバックパックからプレイヤーのインベントリへ補充します"
+  },
+  "item.travelersbackpack.sleeping_bag_attach": {
+    "en": "§8Shift + Right-Click on a placed backpack to attach or swap the sleeping bag",
+    "ja": "§8設置されたバックパックにシフト+右クリックすると寝袋を取り付け・交換できます"
+  },
+  "item.travelersbackpack.smoker_upgrade": {
+    "en": "Smoker Upgrade",
+    "ja": "燻製器アップグレード"
+  },
+  "item.travelersbackpack.smoker_upgrade_tooltip": {
+    "en": "Adds a smoker to the backpack",
+    "ja": "バックパックに燻製器を追加する"
+  },
+  "item.travelersbackpack.tanks_upgrade": {
+    "en": "Tanks Upgrade",
+    "ja": "タンクアップグレード"
+  },
+  "item.travelersbackpack.tanks_upgrade_tooltip": {
+    "en": "Enhances the backpack with 2 fluid tanks",
+    "ja": "バックパックに2つの流体タンクを追加して強化する"
+  },
+  "item.travelersbackpack.tier_upgrade_tooltip": {
+    "en": "Use Leather as template and combine with %s tier Traveler's Backpack in Smithing Table to apply upgrade",
+    "en_changed": false,
+    "ja": "レザーをテンプレートとして使用し、金床台で%sティアのTraveler's Backpackと組み合わせてアップグレードを適用する"
+  },
+  "item.travelersbackpack.upgrade_apply_tooltip": {
+    "en": "§8The upgrade can be applied by placing it in a slot on the right side of the backpack inventory",
+    "ja": "§8バックパックのインベントリ右側のスロットに入れることでアップグレードを適用できます"
+  },
+  "item.travelersbackpack.upgrade_disabled": {
+    "en": "§4Upgrade is disabled by config option",
+    "en_changed": false,
+    "ja": "§4設定によりアップグレードが無効化されています"
+  },
+  "item.travelersbackpack.void_upgrade": {
+    "en": "Void Upgrade",
+    "ja": "ヴォイドアップグレード"
+  },
+  "item.travelersbackpack.void_upgrade_tooltip": {
+    "en": "Provides a trash bin for manual item deletion and filters to automatically void items when they enter the backpack via the Pickup Upgrade or hoppers",
+    "ja": "Provides a trash slot for manual item deletion and filters to automatically void items when they enter the backpack via the Pickup Upgrade or hoppers"
+  },
+  "itemGroup.travelersbackpack": {
+    "en": "Traveler's Backpack",
+    "en_changed": false,
+    "ja": "トラベラーズバックパック"
+  },
+  "key.travelersbackpack.ability": {
+    "en": "Enable/Disable Special Ability",
+    "ja": "特殊能力の有効/無効化"
+  },
+  "key.travelersbackpack.category": {
+    "en": "Traveler's Backpack",
+    "en_changed": false,
+    "ja": "トラベラーズバックパック"
+  },
+  "key.travelersbackpack.cycle_tool": {
+    "en": "Swap Tool/Change Hose Mode",
+    "en_changed": false,
+    "ja": "ツール入れ替え、ホースモード変更"
+  },
+  "key.travelersbackpack.inventory": {
+    "en": "Open Backpack",
+    "en_changed": false,
+    "ja": "バックパックインベントリ"
+  },
+  "key.travelersbackpack.sort": {
+    "en": "Sort Backpack",
+    "ja": "バックパックを並び替え"
+  },
+  "key.travelersbackpack.toggle_upgrade_0": {
+    "en": "Toggle Upgrade in the 1st slot",
+    "ja": "1番目のスロットのアップグレードを切替"
+  },
+  "key.travelersbackpack.toggle_upgrade_1": {
+    "en": "Toggle Upgrade in the 2nd slot",
+    "ja": "2番目のスロットのアップグレードを切替"
+  },
+  "key.travelersbackpack.toggle_upgrade_2": {
+    "en": "Toggle Upgrade in the 3rd slot",
+    "ja": "3番目のスロットのアップグレードを切替"
+  },
+  "key.travelersbackpack.toggle_upgrade_3": {
+    "en": "Toggle Upgrade in the 4th slot",
+    "ja": "4番目のスロットのアップグレードを切替"
+  },
+  "obtain.travelersbackpack.bat": {
+    "en": "Backpack obtainable in Mine shafts and Dungeons",
+    "en_changed": false,
+    "ja": "坑道やダンジョンで入手可能"
+  },
+  "obtain.travelersbackpack.iron_golem": {
+    "en": "Backpack obtainable in Armorer villager's chests",
+    "en_changed": false,
+    "ja": "防具鍛冶村人のチェストから入手可能"
+  },
+  "obtain.travelersbackpack.villager": {
+    "en": "Can only be acquired by buying it from a Librarian villager",
+    "en_changed": false,
+    "ja": "司書村人から購入する場合にのみ入手可能"
+  },
+  "screen.travelersbackpack.ability_cooldown": {
+    "en": "Cooldown: %s",
+    "ja": "クールダウン: %s"
+  },
+  "screen.travelersbackpack.ability_disabled": {
+    "en": "Ability Disabled",
+    "en_changed": false,
+    "ja": "アビリティ無効"
+  },
+  "screen.travelersbackpack.ability_disabled_config": {
+    "en": "Ability disabled by config option",
+    "en_changed": false,
+    "ja": "設定により、アビリティが無効になっています。"
+  },
+  "screen.travelersbackpack.ability_enabled": {
+    "en": "Ability Enabled",
+    "en_changed": false,
+    "ja": "アビリティ有効"
+  },
+  "screen.travelersbackpack.ability_ready": {
+    "en": "Ability Ready",
+    "en_changed": false,
+    "ja": "アビリティ準備完了"
+  },
+  "screen.travelersbackpack.add": {
+    "en": "Add",
+    "ja": "追加"
+  },
+  "screen.travelersbackpack.add_to_backpack": {
+    "en": "Right Click To Add",
+    "ja": "右クリックで追加"
+  },
+  "screen.travelersbackpack.blast_furnace_upgrade": {
+    "en": "Blast Furnace",
+    "ja": "溶鉱炉"
+  },
+  "screen.travelersbackpack.cant_apply_upgrade": {
+    "en": "§cThis upgrade cannot be applied!",
+    "ja": "§cこのアップグレードは適用できません！"
+  },
+  "screen.travelersbackpack.crafting_to_backpack": {
+    "en": "Shift Click Result Into Backpack",
+    "en_changed": false,
+    "ja": "シフトクリックでバックパックに結果を入れる"
+  },
+  "screen.travelersbackpack.crafting_to_player": {
+    "en": "Shift Click Result Into Player's Inventory",
+    "en_changed": false,
+    "ja": "シフトクリックでプレイヤーのインベントリに結果を入れる"
+  },
+  "screen.travelersbackpack.crafting_upgrade": {
+    "en": "Crafting",
+    "ja": "クラフト"
+  },
+  "screen.travelersbackpack.detach_sleeping_bag": {
+    "en": "§7Hold <Shift>: Detach Sleeping Bag",
+    "ja": "§7<Shift>を押し続ける: 寝袋を取り外す"
+  },
+  "screen.travelersbackpack.empty": {
+    "en": "Empty",
+    "en_changed": false,
+    "ja": "カラ"
+  },
+  "screen.travelersbackpack.equip": {
+    "en": "Equip Backpack",
+    "ja": "バックパックを装備"
+  },
+  "screen.travelersbackpack.equip_integration": {
+    "en": "Integration enabled - put backpack in back slot",
+    "en_changed": false,
+    "ja": "一体化可能 ― バックパックを背負う"
+  },
+  "screen.travelersbackpack.equip_to_use": {
+    "en": "§8Equip the backpack to use the upgrade",
+    "ja": "§8アップグレードを使用するにはバックパックを装備してください"
+  },
+  "screen.travelersbackpack.feeding_upgrade": {
+    "en": "Feeding Settings",
+    "ja": "給餌設定"
+  },
+  "screen.travelersbackpack.filter_allow": {
+    "en": "Allow",
+    "ja": "許可"
+  },
+  "screen.travelersbackpack.filter_allow_bad_effects": {
+    "en": "Allow foods with harmful effects",
+    "ja": "有害な効果のある食料を許可"
+  },
+  "screen.travelersbackpack.filter_allow_voiding": {
+    "en": "Allow Voiding",
+    "ja": "破棄を許可"
+  },
+  "screen.travelersbackpack.filter_always_eat": {
+    "en": "Eat when player is hungry, no matter how much food's nutrition can be restored",
+    "ja": "回復できる満腹度の量に関わらず、プレイヤーが空腹のとき食べる"
+  },
+  "screen.travelersbackpack.filter_block": {
+    "en": "Block",
+    "ja": "ブロック"
+  },
+  "screen.travelersbackpack.filter_block_bad_effects": {
+    "en": "Block foods with harmful effects",
+    "ja": "有害な効果のある食料をブロック"
+  },
+  "screen.travelersbackpack.filter_block_voiding": {
+    "en": "Block Voiding",
+    "ja": "破棄をブロック"
+  },
+  "screen.travelersbackpack.filter_full_nutrition": {
+    "en": "Eat only when player can restore full food's nutrition",
+    "ja": "満腹度を全回復できるときのみ食べる"
+  },
+  "screen.travelersbackpack.filter_half_nutrition": {
+    "en": "Eat only when player can restore at least half of food's nutrition",
+    "ja": "満腹度を半分以上回復できるときのみ食べる"
+  },
+  "screen.travelersbackpack.filter_ignore_components": {
+    "en": "Ignore Item Components",
+    "ja": "アイテムコンポーネントを無視"
+  },
+  "screen.travelersbackpack.filter_item": {
+    "en": "Match Item",
+    "ja": "アイテムに一致"
+  },
+  "screen.travelersbackpack.filter_match_components": {
+    "en": "Match Item Components",
+    "ja": "アイテムコンポーネントに一致"
+  },
+  "screen.travelersbackpack.filter_match_contents": {
+    "en": "Match Contents",
+    "ja": "中身に一致"
+  },
+  "screen.travelersbackpack.filter_match_contents_voiding": {
+    "en": "Allow Voiding if Contents Match",
+    "ja": "中身が一致する場合は破棄を許可"
+  },
+  "screen.travelersbackpack.filter_modid": {
+    "en": "Match Mod ID",
+    "ja": "MOD IDに一致"
+  },
+  "screen.travelersbackpack.filter_tag": {
+    "en": "Match Item Tag",
+    "ja": "アイテムタグに一致"
+  },
+  "screen.travelersbackpack.filter_tag_add": {
+    "en": "Click to add selected Tag",
+    "ja": "クリックして選択中のタグを追加"
+  },
+  "screen.travelersbackpack.filter_tag_empty": {
+    "en": "Put an item in the slot to start adding tags",
+    "ja": "タグの追加を始めるにはスロットにアイテムを入れてください"
+  },
+  "screen.travelersbackpack.filter_tag_remove": {
+    "en": "Click to remove selected Tag",
+    "ja": "クリックして選択中のタグを削除"
+  },
+  "screen.travelersbackpack.furnace_upgrade": {
+    "en": "Furnace",
+    "ja": "かまど"
+  },
+  "screen.travelersbackpack.hidden_icon_info": {
+    "en": "Backpack Icon Hidden, Write \"/tb_client show\" in chat to show it again or edit client config",
+    "ja": "バックパックアイコンが非表示です。チャットで「/tb_client show」と入力するか、クライアント設定を編集すると再表示できます"
+  },
+  "screen.travelersbackpack.hide_backpack": {
+    "en": "Hide Backpack",
+    "ja": "バックパックを隠す"
+  },
+  "screen.travelersbackpack.hide_icon": {
+    "en": "Press Shift + Right-Click to hide the icon",
+    "ja": "シフト+右クリックでアイコンを非表示にする"
+  },
+  "screen.travelersbackpack.hide_icon_info": {
+    "en": "Write \"/tb_client hide\" in chat to hide the backpack icon in inventory",
+    "ja": "チャットで「/tb_client hide」と入力するとインベントリのバックパックアイコンを非表示にできます"
+  },
+  "screen.travelersbackpack.hide_tool_slots": {
+    "en": "Hide Tool Slots",
+    "ja": "道具スロットを隠す"
+  },
+  "screen.travelersbackpack.inventory": {
+    "en": "Inventory",
+    "ja": "インベントリ"
+  },
+  "screen.travelersbackpack.jukebox_upgrade": {
+    "en": "Jukebox",
+    "ja": "ジュークボックス"
+  },
+  "screen.travelersbackpack.lantern_upgrade": {
+    "en": "Lantern",
+    "ja": "ランタン"
+  },
+  "screen.travelersbackpack.magnet_upgrade": {
+    "en": "Magnet Settings",
+    "ja": "マグネット設定"
+  },
+  "screen.travelersbackpack.memory": {
+    "en": "Enter select mode\n§7Choose slot with item to reserve place for this item\n§7Left click to select slot\n§7Right click to unselect slot",
+    "en_changed": false,
+    "ja": "選択モードに入る\n§7このアイテムの保管場所を予約するスロットを選択してください\n§7左クリックでスロットを選択\n§7右クリックでスロットを選択解除"
+  },
+  "screen.travelersbackpack.none": {
+    "en": "None",
+    "en_changed": false,
+    "ja": "なし"
+  },
+  "screen.travelersbackpack.open_in_hand": {
+    "en": "Open in main hand to equip backpack",
+    "ja": "メインハンドで開いてバックパックを装備"
+  },
+  "screen.travelersbackpack.open_inventory": {
+    "en": "Press %s or Click to Open Inventory",
+    "ja": "%sを押すかクリックしてインベントリを開く"
+  },
+  "screen.travelersbackpack.pickup_upgrade": {
+    "en": "Pickup Settings",
+    "ja": "ピックアップ設定"
+  },
+  "screen.travelersbackpack.quick_stack": {
+    "en": "Quick stack items",
+    "en_changed": false,
+    "ja": "クイックスタック"
+  },
+  "screen.travelersbackpack.quick_stack_shift": {
+    "en": "§7Hold <Shift>: Quick stacks items from hotbar too",
+    "en_changed": false,
+    "ja": "シフトをホールド：ホットバーからもクイックスタック可能"
+  },
+  "screen.travelersbackpack.refill_upgrade": {
+    "en": "Refill Selection",
+    "ja": "補充選択"
+  },
+  "screen.travelersbackpack.remove_all": {
+    "en": "§7Remove All",
+    "en_changed": false,
+    "ja": "すべて解除"
+  },
+  "screen.travelersbackpack.retrieve_backpack": {
+    "en": "§9Back slot integration has been enabled – click the icon to retrieve your backpack and §6equip it in the back slot!",
+    "ja": "§9背中スロット連携が有効になりました – アイコンをクリックしてバックパックを取り出し、§6背中スロットに装備しましょう！"
+  },
+  "screen.travelersbackpack.select_all": {
+    "en": "§7Select All",
+    "en_changed": false,
+    "ja": "すべて選択"
+  },
+  "screen.travelersbackpack.settings": {
+    "en": "Backpack Settings",
+    "en_changed": false,
+    "ja": "バックパック設定"
+  },
+  "screen.travelersbackpack.settings_back": {
+    "en": "Back",
+    "en_changed": false,
+    "ja": "もどる"
+  },
+  "screen.travelersbackpack.settings_other_player": {
+    "en": "Other player is currently changing settings...",
+    "ja": "他のプレイヤーが現在設定を変更中です..."
+  },
+  "screen.travelersbackpack.settings_owner": {
+    "en": "Only the owner can change the settings",
+    "ja": "設定を変更できるのは所有者のみです"
+  },
+  "screen.travelersbackpack.show_backpack": {
+    "en": "Show Backpack",
+    "ja": "バックパックを表示"
+  },
+  "screen.travelersbackpack.show_more_buttons": {
+    "en": "Show More Buttons",
+    "ja": "ボタンをもっと表示"
+  },
+  "screen.travelersbackpack.show_tool_slots": {
+    "en": "Show Tool Slots",
+    "ja": "道具スロットを表示"
+  },
+  "screen.travelersbackpack.smoker_upgrade": {
+    "en": "Smoker",
+    "ja": "燻製器"
+  },
+  "screen.travelersbackpack.sort": {
+    "en": "Sort items",
+    "en_changed": false,
+    "ja": "アイテム並び替え"
+  },
+  "screen.travelersbackpack.sort_category": {
+    "en": "§7Sorting by: §9Category",
+    "ja": "§7並び替え: §9カテゴリ"
+  },
+  "screen.travelersbackpack.sort_count": {
+    "en": "§7Sorting by: §9Count",
+    "ja": "§7並び替え: §9個数"
+  },
+  "screen.travelersbackpack.sort_name": {
+    "en": "§7Sorting by: §9Item Name",
+    "ja": "§7並び替え: §9アイテム名"
+  },
+  "screen.travelersbackpack.sort_shift": {
+    "en": "§7Hold <Shift>: Change sorting method",
+    "ja": "§7<Shift>を押し続ける: 並び替え方法を変更"
+  },
+  "screen.travelersbackpack.swap": {
+    "en": "Swap",
+    "ja": "交換"
+  },
+  "screen.travelersbackpack.take": {
+    "en": "Take",
+    "ja": "取り出す"
+  },
+  "screen.travelersbackpack.tanks_upgrade": {
+    "en": "Tanks",
+    "ja": "タンク"
+  },
+  "screen.travelersbackpack.title": {
+    "en": "Backpack",
+    "ja": "バックパック"
+  },
+  "screen.travelersbackpack.toggle_supporter_badge_visibility": {
+    "en": "Toggle Supporter Badge Visibility",
+    "ja": "サポーターバッジの表示を切替"
+  },
+  "screen.travelersbackpack.toggle_visibility": {
+    "en": "Toggle Backpack Visibility",
+    "ja": "バックパックの表示を切替"
+  },
+  "screen.travelersbackpack.too_much_fluid": {
+    "en": "§9There is too much fluid in the upgrade to fit in the backpack",
+    "ja": "§9アップグレード内の流体が多すぎてバックパックに収まりません"
+  },
+  "screen.travelersbackpack.tools": {
+    "en": "Tools",
+    "ja": "道具"
+  },
+  "screen.travelersbackpack.transfer_to_backpack": {
+    "en": "Transfer items to backpack",
+    "en_changed": false,
+    "ja": "バックパックへ移す"
+  },
+  "screen.travelersbackpack.transfer_to_backpack_shift": {
+    "en": "§7Hold <Shift>: Moves items from hotbar too",
+    "en_changed": false,
+    "ja": "シフトをホールド：ホットバーからもアイテム移動可能"
+  },
+  "screen.travelersbackpack.transfer_to_player": {
+    "en": "Transfer items to player inventory",
+    "en_changed": false,
+    "ja": "プレイヤーのインベントリに移す"
+  },
+  "screen.travelersbackpack.unequip": {
+    "en": "Unequip Backpack",
+    "ja": "バックパックを外す"
+  },
+  "screen.travelersbackpack.unequip_integration": {
+    "en": "Integration enabled - take backpack from back slot",
+    "en_changed": false,
+    "ja": "一体化可能 ― 背中からバックパックを取る"
+  },
+  "screen.travelersbackpack.unequip_tip": {
+    "en": "§4Unequip §fby clicking the button next to \"Inventory\" text in Backpack GUI",
+    "ja": "バックパック画面の「インベントリ」の隣のボタンをクリックすると§4装備解除§fできます"
+  },
+  "screen.travelersbackpack.unsortable": {
+    "en": "Enter select mode\n§7Choose which slots won't be affected by sorting\n§7Left click to select slot\n§7Right click to unselect slot",
+    "en_changed": false,
+    "ja": "選択モードに入る\n§7並び替えの対象外にするスロットを選択してください\n§7左クリックでスロットを選択\n§7右クリックでスロットを選択解除"
+  },
+  "screen.travelersbackpack.upgrade_disabled": {
+    "en": "%s Disabled",
+    "ja": "%s 無効"
+  },
+  "screen.travelersbackpack.upgrade_enabled": {
+    "en": "%s Enabled",
+    "ja": "%s 有効"
+  },
+  "screen.travelersbackpack.upgrades": {
+    "en": "Upgrades",
+    "ja": "アップグレード"
+  },
+  "screen.travelersbackpack.use_sleeping_bag": {
+    "en": "Use Sleeping Bag",
+    "ja": "寝袋を使う"
+  },
+  "screen.travelersbackpack.void_upgrade": {
+    "en": "Voiding Settings",
+    "ja": "破棄設定"
+  },
+  "screen.travelersbackpack.void_upgrade_trash_bin": {
+    "en": "Enter selection mode\n§cChoose slots to delete\n§cChoose tanks to drain\n§7Left click to select\n§7Right click to unselect",
+    "ja": "選択モードに入る\n§c削除するスロットを選択\n§c排出するタンクを選択\n§7左クリックで選択\n§7右クリックで選択解除"
+  },
+  "screen.travelersbackpack.void_upgrade_trash_bin_drop": {
+    "en": "Drop trash bin to delete or click ESC to cancel",
+    "ja": "ゴミ箱をドロップして削除、またはESCでキャンセル"
+  },
+  "text.autoconfig.travelersbackpack.category.client": {
+    "en": "Client",
+    "en_changed": false,
+    "ja": "クライアント"
+  },
+  "text.autoconfig.travelersbackpack.category.common": {
+    "en": "Common",
+    "en_changed": false,
+    "ja": "共通"
+  },
+  "text.autoconfig.travelersbackpack.category.server": {
+    "en": "Server",
+    "ja": "サーバー"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackAbilities": {
+    "en": "Backpack Abilities",
+    "en_changed": false,
+    "ja": "バックパックの特殊能力"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackAbilities.allowedAbilities": {
+    "en": "Allowed Abilities",
+    "en_changed": false,
+    "ja": "許可する特殊能力"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackAbilities.backpackEffects": {
+    "en": "Backpack Effects",
+    "ja": "バックパック効果"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackAbilities.cooldowns": {
+    "en": "Cooldowns",
+    "ja": "クールダウン"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackAbilities.enableBackpackAbilities": {
+    "en": "Enable Backpack Abilities",
+    "en_changed": false,
+    "ja": "バックパックの特殊能力を有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackAbilities.forceAbilityEnabled": {
+    "en": "Force Ability Enabled",
+    "en_changed": false,
+    "ja": "特殊能力を強制的に有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings": {
+    "en": "Backpack Settings",
+    "en_changed": false,
+    "ja": "バックパック設定"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.allowOnlyEquippedBackpack": {
+    "en": "Allow Only Equipped Backpack",
+    "ja": "装備中のバックパックのみ許可"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.allowOpeningFromSlot": {
+    "en": "Allow Opening From Slot",
+    "ja": "スロットからの開放を許可"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.allowShulkerBoxes": {
+    "en": "Allow Shulker Boxes",
+    "en_changed": false,
+    "ja": "シュルカーボックスを許可"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.allowToolSwapping": {
+    "en": "Allow Tool Swapping",
+    "ja": "道具の交換を許可"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.backpackDeathPlace": {
+    "en": "Backpack Death Place",
+    "en_changed": false,
+    "ja": "死亡時にバックパックを設置"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.backpackForceDeathPlace": {
+    "en": "Backpack Force Death Place",
+    "en_changed": false,
+    "ja": "死亡時にバックパックを強制設置"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.blacklistedItems": {
+    "en": "Blacklisted Items",
+    "en_changed": false,
+    "ja": "禁止アイテム"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.diamond": {
+    "en": "Diamond Tier",
+    "en_changed": false,
+    "ja": "ダイヤモンドティア"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.diamond.inventorySlotCount": {
+    "en": "Inventory Slot Count",
+    "en_changed": false,
+    "ja": "インベントリスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.diamond.tankCapacityPerRow": {
+    "en": "Tank Capacity",
+    "ja": "タンク容量"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.diamond.toolSlotCount": {
+    "en": "Tool Slot Count",
+    "en_changed": false,
+    "ja": "道具スロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.diamond.upgradeSlotCount": {
+    "en": "Upgrade Slot Count",
+    "ja": "アップグレードスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.enableSleepingBagSpawnPoint": {
+    "en": "Enable Sleeping Bag Spawn Point",
+    "en_changed": false,
+    "ja": "寝袋のスポーン地点設定を有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.gold": {
+    "en": "Gold Tier",
+    "en_changed": false,
+    "ja": "ゴールドティア"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.gold.inventorySlotCount": {
+    "en": "Inventory Slot Count",
+    "en_changed": false,
+    "ja": "インベントリスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.gold.tankCapacityPerRow": {
+    "en": "Tank Capacity",
+    "ja": "タンク容量"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.gold.toolSlotCount": {
+    "en": "Tool Slot Count",
+    "en_changed": false,
+    "ja": "道具スロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.gold.upgradeSlotCount": {
+    "en": "Upgrade Slot Count",
+    "ja": "アップグレードスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.invulnerableBackpack": {
+    "en": "Invulnerable Backpack",
+    "en_changed": false,
+    "ja": "バックパックを無敵化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.iron": {
+    "en": "Iron Tier",
+    "en_changed": false,
+    "ja": "アイアンティア"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.iron.inventorySlotCount": {
+    "en": "Inventory Slot Count",
+    "en_changed": false,
+    "ja": "インベントリスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.iron.tankCapacityPerRow": {
+    "en": "Tank Capacity",
+    "ja": "タンク容量"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.iron.toolSlotCount": {
+    "en": "Tool Slot Count",
+    "en_changed": false,
+    "ja": "道具スロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.iron.upgradeSlotCount": {
+    "en": "Upgrade Slot Count",
+    "ja": "アップグレードスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.leather": {
+    "en": "Leather Tier",
+    "en_changed": false,
+    "ja": "レザーティア"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.leather.inventorySlotCount": {
+    "en": "Inventory Slot Count",
+    "en_changed": false,
+    "ja": "インベントリスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.leather.tankCapacityPerRow": {
+    "en": "Tank Capacity",
+    "ja": "タンク容量"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.leather.toolSlotCount": {
+    "en": "Tool Slot Count",
+    "en_changed": false,
+    "ja": "道具スロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.leather.upgradeSlotCount": {
+    "en": "Upgrade Slot Count",
+    "ja": "アップグレードスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.netherite": {
+    "en": "Netherite Tier",
+    "en_changed": false,
+    "ja": "ネザライトティア"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.netherite.inventorySlotCount": {
+    "en": "Inventory Slot Count",
+    "en_changed": false,
+    "ja": "インベントリスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.netherite.tankCapacityPerRow": {
+    "en": "Tank Capacity",
+    "ja": "タンク容量"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.netherite.toolSlotCount": {
+    "en": "Tool Slot Count",
+    "en_changed": false,
+    "ja": "道具スロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.netherite.upgradeSlotCount": {
+    "en": "Upgrade Slot Count",
+    "ja": "アップグレードスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.preventMultiplePlayersAccess": {
+    "en": "Prevent Multiple Players Access",
+    "ja": "複数プレイヤーの同時アクセスを禁止"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.quickSleepingBag": {
+    "en": "Quick Sleeping Bag",
+    "ja": "クイック寝袋"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.rightClickEquip": {
+    "en": "Right-Click Equip",
+    "ja": "右クリックで装備"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.rightClickUnequip": {
+    "en": "Right-Click Unequip",
+    "ja": "右クリックで解除"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.toolSlotsAcceptEverything": {
+    "en": "Tool Slots Accept Everything",
+    "en_changed": false,
+    "ja": "道具スロットに何でも入れられるようにする"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.toolSlotsAcceptableItems": {
+    "en": "Tool Slots Acceptable Items",
+    "en_changed": false,
+    "ja": "道具スロットに入れられるアイテム"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.trinketsIntegration": {
+    "en": "Back Slot Integration",
+    "en_changed": false,
+    "ja": "Trinkets連携"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackSettings.voidProtection": {
+    "en": "Void Protection",
+    "en_changed": false,
+    "ja": "ヴォイド保護"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades": {
+    "en": "Backpack Upgrades Settings",
+    "ja": "バックパックアップグレード設定"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.enableBlastFurnaceUpgrade": {
+    "en": "Enable Blast Furnace Upgrade",
+    "ja": "溶鉱炉アップグレードを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.enableCraftingUpgrade": {
+    "en": "Enable Crafting Upgrade",
+    "ja": "クラフトアップグレードを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.enableFurnaceUpgrade": {
+    "en": "Enable Furnace Upgrade",
+    "ja": "かまどアップグレードを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.enableJukeboxUpgrade": {
+    "en": "Enable Jukebox Upgrade",
+    "ja": "ジュークボックスアップグレードを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.enableLanternUpgrade": {
+    "en": "Enable Lantern Upgrade",
+    "ja": "ランタンアップグレードを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.enableSleepingBag": {
+    "en": "Enable Sleeping Bag",
+    "ja": "寝袋を有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.enableSmokerUpgrade": {
+    "en": "Enable Smoker Upgrade",
+    "ja": "燻製器アップグレードを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.enableTanksUpgrade": {
+    "en": "Enable Tanks Upgrade",
+    "ja": "タンクアップグレードを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.feedingUpgradeSettings": {
+    "en": "Feeding Upgrade Settings",
+    "ja": "給餌アップグレード設定"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.feedingUpgradeSettings.enableUpgrade": {
+    "en": "Enable Feeding Upgrade",
+    "ja": "給餌アップグレードを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.feedingUpgradeSettings.filterSlotCount": {
+    "en": "Filter Slot Count",
+    "ja": "フィルタースロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.feedingUpgradeSettings.slotsInRow": {
+    "en": "Slots In Row",
+    "ja": "1行あたりのスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.feedingUpgradeSettings.tickRate": {
+    "en": "Tick Rate",
+    "ja": "ティック間隔"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.magnetUpgradeSettings": {
+    "en": "Magnet Upgrade Settings",
+    "ja": "マグネットアップグレード設定"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.magnetUpgradeSettings.enableUpgrade": {
+    "en": "Enable Magnet Upgrade",
+    "ja": "マグネットアップグレードを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.magnetUpgradeSettings.filterSlotCount": {
+    "en": "Filter Slot Count",
+    "ja": "フィルタースロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.magnetUpgradeSettings.pullRange": {
+    "en": "Magnet Pull Range",
+    "ja": "マグネットの吸引範囲"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.magnetUpgradeSettings.slotsInRow": {
+    "en": "Slots In Row",
+    "ja": "1行あたりのスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.magnetUpgradeSettings.tickRate": {
+    "en": "Tick Rate",
+    "ja": "ティック間隔"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.pickupUpgradeSettings": {
+    "en": "Pickup Upgrade Settings",
+    "ja": "ピックアップアップグレード設定"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.pickupUpgradeSettings.enableUpgrade": {
+    "en": "Enable Pickup Upgrade",
+    "ja": "ピックアップアップグレードを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.pickupUpgradeSettings.filterSlotCount": {
+    "en": "Filter Slot Count",
+    "ja": "フィルタースロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.pickupUpgradeSettings.slotsInRow": {
+    "en": "Slots In Row",
+    "ja": "1行あたりのスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.refillUpgradeSettings": {
+    "en": "Refill Upgrade Settings",
+    "ja": "補充アップグレード設定"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.refillUpgradeSettings.enableUpgrade": {
+    "en": "Enable Refill Upgrade",
+    "ja": "補充アップグレードを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.refillUpgradeSettings.filterSlotCount": {
+    "en": "Filter Slot Count",
+    "ja": "フィルタースロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.refillUpgradeSettings.slotsInRow": {
+    "en": "Slots In Row",
+    "ja": "1行あたりのスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.refillUpgradeSettings.tickRate": {
+    "en": "Tick Rate",
+    "ja": "ティック間隔"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.voidUpgradeSettings": {
+    "en": "Void Upgrade Settings",
+    "ja": "ヴォイドアップグレード設定"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.voidUpgradeSettings.enableUpgrade": {
+    "en": "Enable Void Upgrade",
+    "ja": "ヴォイドアップグレードを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.voidUpgradeSettings.filterSlotCount": {
+    "en": "Filter Slot Count",
+    "ja": "フィルタースロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.backpackUpgrades.voidUpgradeSettings.slotsInRow": {
+    "en": "Slots In Row",
+    "ja": "1行あたりのスロット数"
+  },
+  "text.autoconfig.travelersbackpack.option.client": {
+    "en": "Client",
+    "en_changed": false,
+    "ja": "クライアント"
+  },
+  "text.autoconfig.travelersbackpack.option.client.disableScrollWheel": {
+    "en": "Disable Scroll Wheel",
+    "en_changed": false,
+    "ja": "スクロールホイールを無効化"
+  },
+  "text.autoconfig.travelersbackpack.option.client.enableToolCycling": {
+    "en": "Enable Tool Cycling",
+    "en_changed": false,
+    "ja": "道具の切り替えを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.client.obtainTips": {
+    "en": "Obtain Tips",
+    "en_changed": false,
+    "ja": "入手時のヒント"
+  },
+  "text.autoconfig.travelersbackpack.option.client.overlay": {
+    "en": "Overlay",
+    "en_changed": false,
+    "ja": "オーバーレイ"
+  },
+  "text.autoconfig.travelersbackpack.option.client.overlay.enableOverlay": {
+    "en": "Enable Overlay",
+    "en_changed": false,
+    "ja": "オーバーレイを有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.client.overlay.offsetX": {
+    "en": "Offset X",
+    "en_changed": false,
+    "ja": "X方向オフセット"
+  },
+  "text.autoconfig.travelersbackpack.option.client.overlay.offsetY": {
+    "en": "Offset Y",
+    "en_changed": false,
+    "ja": "Y方向オフセット"
+  },
+  "text.autoconfig.travelersbackpack.option.client.renderTools": {
+    "en": "Render Tools",
+    "en_changed": false,
+    "ja": "道具を描画"
+  },
+  "text.autoconfig.travelersbackpack.option.client.sendBackpackCoordinatesMessage": {
+    "en": "Send Backpack Coordinates Message",
+    "ja": "バックパック座標メッセージを送信"
+  },
+  "text.autoconfig.travelersbackpack.option.client.showBackpackIconInInventory": {
+    "en": "Show Backpack Icon In Inventory",
+    "ja": "インベントリにバックパックアイコンを表示"
+  },
+  "text.autoconfig.travelersbackpack.option.client.showSupporterBadge": {
+    "en": "Show Supporter Badge",
+    "ja": "サポーターバッジを表示"
+  },
+  "text.autoconfig.travelersbackpack.option.client.toolsOverlay": {
+    "en": "Tools Overlay",
+    "ja": "道具オーバーレイ"
+  },
+  "text.autoconfig.travelersbackpack.option.client.toolsOverlay.offsetX": {
+    "en": "Offset X",
+    "ja": "X方向オフセット"
+  },
+  "text.autoconfig.travelersbackpack.option.client.toolsOverlay.offsetY": {
+    "en": "Offset Y",
+    "ja": "Y方向オフセット"
+  },
+  "text.autoconfig.travelersbackpack.option.client.toolsOverlay.opacity": {
+    "en": "Opacity",
+    "ja": "不透明度"
+  },
+  "text.autoconfig.travelersbackpack.option.client.toolsOverlay.renderBackpackIconInCenter": {
+    "en": "Render Backpack Icon In Center",
+    "ja": "バックパックアイコンを中央に描画"
+  },
+  "text.autoconfig.travelersbackpack.option.client.toolsOverlay.showTooltip": {
+    "en": "Show Tooltip",
+    "ja": "ツールチップを表示"
+  },
+  "text.autoconfig.travelersbackpack.option.client.toolsOverlay.swapOnClose": {
+    "en": "Swap on Close",
+    "ja": "閉じたときに交換"
+  },
+  "text.autoconfig.travelersbackpack.option.slownessDebuff": {
+    "en": "Slowness Debuff",
+    "en_changed": false,
+    "ja": "鈍化デバフ"
+  },
+  "text.autoconfig.travelersbackpack.option.slownessDebuff.maxNumberOfBackpacks": {
+    "en": "Max Number Of Backpacks",
+    "en_changed": false,
+    "ja": "バックパックの最大所持数"
+  },
+  "text.autoconfig.travelersbackpack.option.slownessDebuff.slownessPerExcessedBackpack": {
+    "en": "Slowness Per Excessed Backpack",
+    "en_changed": false,
+    "ja": "超過バックパック1個あたりの鈍化"
+  },
+  "text.autoconfig.travelersbackpack.option.slownessDebuff.tooManyBackpacksSlowness": {
+    "en": "Too Many Backpacks Slowness",
+    "en_changed": false,
+    "ja": "バックパック超過時の鈍化"
+  },
+  "text.autoconfig.travelersbackpack.option.world": {
+    "en": "World",
+    "en_changed": false,
+    "ja": "ワールド"
+  },
+  "text.autoconfig.travelersbackpack.option.world.chance": {
+    "en": "Chance",
+    "ja": "確率"
+  },
+  "text.autoconfig.travelersbackpack.option.world.enableLoot": {
+    "en": "Enable Loot",
+    "en_changed": false,
+    "ja": "お宝としての出現を有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.world.enableVillagerTrade": {
+    "en": "Enable Villager Trade",
+    "en_changed": false,
+    "ja": "村人取引を有効化"
+  },
+  "text.autoconfig.travelersbackpack.option.world.netherBackpacks": {
+    "en": "Nether Backpacks",
+    "en_changed": false,
+    "ja": "ネザーのバックパック"
+  },
+  "text.autoconfig.travelersbackpack.option.world.overworldBackpacks": {
+    "en": "Overworld Backpacks",
+    "en_changed": false,
+    "ja": "オーバーワールドのバックパック"
+  },
+  "text.autoconfig.travelersbackpack.option.world.possibleNetherEntityTypes": {
+    "en": "Possible Nether Entity Types",
+    "en_changed": false,
+    "ja": "ネザーで出現しうるエンティティタイプ"
+  },
+  "text.autoconfig.travelersbackpack.option.world.possibleOverworldEntityTypes": {
+    "en": "Possible Overworld Entity Types",
+    "en_changed": false,
+    "ja": "オーバーワールドで出現しうるエンティティタイプ"
+  },
+  "text.autoconfig.travelersbackpack.option.world.spawnEntitiesWithBackpack": {
+    "en": "Spawn Entities With Backpack",
+    "en_changed": false,
+    "ja": "エンティティがバックパックを持ってスポーンする"
+  },
+  "text.autoconfig.travelersbackpack.title": {
+    "en": "Traveler's Backpack",
+    "en_changed": false,
+    "ja": "トラベラーズバックパック"
+  },
+  "tier.travelersbackpack.backpack": {
+    "en": "§6Backpack Tier: ",
+    "ja": "§6バックパックティア: "
+  },
+  "tier.travelersbackpack.diamond": {
+    "en": "§bDiamond",
+    "en_changed": false,
+    "ja": "§6バックパックティア: §bダイヤモンド"
+  },
+  "tier.travelersbackpack.gold": {
+    "en": "§6Gold",
+    "en_changed": false,
+    "ja": "§6バックパックティア: §6ゴールド"
+  },
+  "tier.travelersbackpack.iron": {
+    "en": "§7Iron",
+    "en_changed": false,
+    "ja": "§6バックパックティア: §7アイアン"
+  },
+  "tier.travelersbackpack.leather": {
+    "en": "§4Leather",
+    "en_changed": false,
+    "ja": "§6バックパックティア: §4レザー"
+  },
+  "tier.travelersbackpack.netherite": {
+    "en": "§8Netherite",
+    "en_changed": false,
+    "ja": "§6バックパックティア: §8ネザライト"
+  }
+}

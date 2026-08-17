@@ -1,0 +1,14 @@
+{
+  "distraction_free_recipes.configuration.Enable Distraction-Free Mode": {
+    "en": "Enable Distraction-Free Mode",
+    "ja": "集中モードを有効化"
+  },
+  "distraction_free_recipes.configuration.Lower Opacity ?": {
+    "en": "Lower Opacity ?",
+    "ja": "不透明度を下げる？"
+  },
+  "distraction_free_recipes.configuration.client": {
+    "en": "client",
+    "ja": "クライアント"
+  }
+}

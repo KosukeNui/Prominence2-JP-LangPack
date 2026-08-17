@@ -1,0 +1,176 @@
+{
+  "attribute.puffish_attributes.armor_shred": {
+    "en": "Armor Shred",
+    "ja": "防具破壊"
+  },
+  "attribute.puffish_attributes.axe_damage": {
+    "en": "Axe Damage",
+    "ja": "斧ダメージ"
+  },
+  "attribute.puffish_attributes.axe_speed": {
+    "en": "Axe Speed",
+    "ja": "斧の速度"
+  },
+  "attribute.puffish_attributes.bow_projectile_speed": {
+    "en": "Bow Projectile Speed",
+    "ja": "弓の弾速"
+  },
+  "attribute.puffish_attributes.breaking_speed": {
+    "en": "Breaking Speed",
+    "ja": "採掘速度"
+  },
+  "attribute.puffish_attributes.consuming_speed": {
+    "en": "Consuming Speed",
+    "ja": "飲食速度"
+  },
+  "attribute.puffish_attributes.crossbow_projectile_speed": {
+    "en": "Crossbow Projectile Speed",
+    "ja": "クロスボウの弾速"
+  },
+  "attribute.puffish_attributes.damage_reflection": {
+    "en": "Damage Reflection",
+    "ja": "ダメージ反射"
+  },
+  "attribute.puffish_attributes.experience": {
+    "en": "Experience",
+    "ja": "経験値"
+  },
+  "attribute.puffish_attributes.fall_reduction": {
+    "en": "Fall Reduction",
+    "ja": "落下ダメージ軽減"
+  },
+  "attribute.puffish_attributes.fortune": {
+    "en": "Fortune",
+    "en_changed": false,
+    "ja": "幸運"
+  },
+  "attribute.puffish_attributes.healing": {
+    "en": "Healing",
+    "en_changed": false,
+    "ja": "治癒"
+  },
+  "attribute.puffish_attributes.jump": {
+    "en": "Jump",
+    "en_changed": false,
+    "ja": "ジャンプ"
+  },
+  "attribute.puffish_attributes.knockback": {
+    "en": "Knockback",
+    "en_changed": false,
+    "ja": "ノックバック"
+  },
+  "attribute.puffish_attributes.life_steal": {
+    "en": "Life Steal",
+    "ja": "ライフスティール"
+  },
+  "attribute.puffish_attributes.magic_damage": {
+    "en": "Magic Damage",
+    "ja": "魔法ダメージ"
+  },
+  "attribute.puffish_attributes.magic_resistance": {
+    "en": "Magic Resistance",
+    "ja": "魔法耐性"
+  },
+  "attribute.puffish_attributes.magic_resistance_shred": {
+    "en": "Magic Resistance Shred",
+    "ja": "魔法耐性破壊"
+  },
+  "attribute.puffish_attributes.melee_damage": {
+    "en": "Melee Damage",
+    "en_changed": false,
+    "ja": "近接攻撃ダメージ"
+  },
+  "attribute.puffish_attributes.melee_resistance": {
+    "en": "Melee Resistance",
+    "ja": "近接耐性"
+  },
+  "attribute.puffish_attributes.melee_resistance_shred": {
+    "en": "Melee Resistance Shred",
+    "ja": "近接耐性破壊"
+  },
+  "attribute.puffish_attributes.mining_speed": {
+    "en": "Mining Speed",
+    "en_changed": false,
+    "ja": "採掘速度"
+  },
+  "attribute.puffish_attributes.mount_speed": {
+    "en": "Mount Speed",
+    "ja": "騎乗速度"
+  },
+  "attribute.puffish_attributes.natural_regeneration": {
+    "en": "Natural Regeneration",
+    "ja": "自然回復"
+  },
+  "attribute.puffish_attributes.pickaxe_speed": {
+    "en": "Pickaxe Speed",
+    "ja": "つるはしの速度"
+  },
+  "attribute.puffish_attributes.protection_shred": {
+    "en": "Protection Shred",
+    "ja": "防御力破壊"
+  },
+  "attribute.puffish_attributes.ranged_damage": {
+    "en": "Ranged Damage",
+    "en_changed": false,
+    "ja": "範囲ダメージ"
+  },
+  "attribute.puffish_attributes.ranged_resistance": {
+    "en": "Ranged Resistance",
+    "ja": "遠距離耐性"
+  },
+  "attribute.puffish_attributes.ranged_resistance_shred": {
+    "en": "Ranged Resistance Shred",
+    "ja": "遠距離耐性破壊"
+  },
+  "attribute.puffish_attributes.repair_cost": {
+    "en": "Repair Cost",
+    "ja": "修理コスト"
+  },
+  "attribute.puffish_attributes.resistance": {
+    "en": "Resistance",
+    "en_changed": false,
+    "ja": "耐性"
+  },
+  "attribute.puffish_attributes.resistance_shred": {
+    "en": "Resistance Shred",
+    "ja": "耐性破壊"
+  },
+  "attribute.puffish_attributes.shovel_speed": {
+    "en": "Shovel Speed",
+    "ja": "シャベルの速度"
+  },
+  "attribute.puffish_attributes.sprinting_speed": {
+    "en": "Sprinting Speed",
+    "en_changed": false,
+    "ja": "ダッシュ速度"
+  },
+  "attribute.puffish_attributes.stamina": {
+    "en": "Stamina",
+    "en_changed": false,
+    "ja": "体力"
+  },
+  "attribute.puffish_attributes.stealth": {
+    "en": "Stealth",
+    "ja": "ステルス"
+  },
+  "attribute.puffish_attributes.sword_damage": {
+    "en": "Sword Damage",
+    "ja": "剣ダメージ"
+  },
+  "attribute.puffish_attributes.tamed_damage": {
+    "en": "Tamed Damage",
+    "ja": "テイム済みダメージ"
+  },
+  "attribute.puffish_attributes.tamed_resistance": {
+    "en": "Tamed Resistance",
+    "ja": "テイム済み耐性"
+  },
+  "attribute.puffish_attributes.toughness_shred": {
+    "en": "Toughness Shred",
+    "ja": "靭性破壊"
+  },
+  "attribute.puffish_attributes.trident_damage": {
+    "en": "Trident Damage",
+    "ja": "トライデントダメージ"
+  }
+}

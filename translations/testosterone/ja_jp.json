@@ -1,0 +1,714 @@
+{
+  "advancement.testosterone.beer_mug.description": {
+    "en": "Brew a mug of beer.",
+    "ja": "ビールジョッキを醸造する。"
+  },
+  "advancement.testosterone.beer_mug.title": {
+    "en": "Rock And Stone!",
+    "ja": "ロック・アンド・ストーン！"
+  },
+  "advancement.testosterone.cheese_block.description": {
+    "en": "Make a cheese block.",
+    "ja": "チーズブロックを作る。"
+  },
+  "advancement.testosterone.cheese_block.title": {
+    "en": "The Big Cheese",
+    "ja": "ザ・ビッグチーズ"
+  },
+  "advancement.testosterone.cholesterol.description": {
+    "en": "Collect a bucket of Cholesterol.",
+    "ja": "コレステロール入りバケツを入手する。"
+  },
+  "advancement.testosterone.cholesterol.title": {
+    "en": "Heart Stopper",
+    "ja": "ハートストッパー"
+  },
+  "advancement.testosterone.damage.description": {
+    "en": "Negate 100 damage with the Man Power effect",
+    "ja": "マンパワー効果で100ダメージを無効化する"
+  },
+  "advancement.testosterone.damage.title": {
+    "en": "Dumb Ways To... Live?",
+    "ja": "アホな生き延び方？"
+  },
+  "advancement.testosterone.inebriate.description": {
+    "en": "Get poisoned from drinking too much beer.",
+    "ja": "ビールを飲みすぎて毒状態になる。"
+  },
+  "advancement.testosterone.inebriate.title": {
+    "en": "Why Would You Do That",
+    "ja": "何でそんなことしたの"
+  },
+  "advancement.testosterone.ride.description": {
+    "en": "Ride a Stupid Rat.",
+    "ja": "スチューピッドラットに乗る。"
+  },
+  "advancement.testosterone.ride.title": {
+    "en": "The Gustavo & Brick Hour",
+    "ja": "グスタボ＆ブリックアワー"
+  },
+  "advancement.testosterone.roadkill.description": {
+    "en": "Run over an enemy with roid rage.",
+    "ja": "ロイドレイジで敵を轢く。"
+  },
+  "advancement.testosterone.roadkill.title": {
+    "en": "Can't stop the A-Train, baby!",
+    "ja": "Aトレインは止まらない、ベイビー！"
+  },
+  "advancement.testosterone.testosterone.description": {
+    "en": "An addon for the Estrogen create addon that adds testosterone items.",
+    "ja": "Estrogen Createアドオン向けに、テストステロン関連アイテムを追加するアドオン。"
+  },
+  "advancement.testosterone.testosterone.title": {
+    "en": "Create: Testosterone",
+    "ja": "Create: Testosterone"
+  },
+  "advancement.testosterone.testosterone_liquid.description": {
+    "en": "Collect a bucket of Testosterone.",
+    "ja": "テストステロン入りバケツを入手する。"
+  },
+  "advancement.testosterone.testosterone_liquid.title": {
+    "en": "Bro Juice",
+    "ja": "ブロジュース"
+  },
+  "advancement.testosterone.testosterone_pill.description": {
+    "en": "Make a Testosterone Pill.",
+    "ja": "テストステロンピルを作る。"
+  },
+  "advancement.testosterone.testosterone_pill.title": {
+    "en": "I'm- [TITLE CARD]",
+    "ja": "俺は－【タイトルカード】"
+  },
+  "advancement.testosterone.testosterone_protein_bar.description": {
+    "en": "Eat a bar with high protein (and testosterone) content.",
+    "ja": "高タンパク（かつ高テストステロン）のバーを食べる。"
+  },
+  "advancement.testosterone.testosterone_protein_bar.title": {
+    "en": "Nutritious Steroids",
+    "ja": "栄養満点ステロイド"
+  },
+  "advancement.testosterone.tie.description": {
+    "en": "Craft a stylish Tie.",
+    "ja": "おしゃれなネクタイをクラフトする。"
+  },
+  "advancement.testosterone.tie.title": {
+    "en": "Nanomachines, son!",
+    "ja": "ナノマシン、息子よ！"
+  },
+  "advancement.testosterone.trenbolone_liquid.description": {
+    "en": "Collect a bucket of Trenbolone.",
+    "ja": "トレンボロン入りバケツを入手する。"
+  },
+  "advancement.testosterone.trenbolone_liquid.title": {
+    "en": "Not a Gear that spins...",
+    "ja": "回転しないギア…"
+  },
+  "block.testosterone.aequalis": {
+    "en": "Aequalis",
+    "ja": "アエクアリス"
+  },
+  "block.testosterone.aequalis_pillar": {
+    "en": "Aequalis Pillar",
+    "ja": "アエクアリスの柱"
+  },
+  "block.testosterone.beer_fluid": {
+    "en": "Beer",
+    "ja": "ビール"
+  },
+  "block.testosterone.big_aequalis_bricks": {
+    "en": "Big Aequalis Bricks",
+    "ja": "大アエクアリスレンガ"
+  },
+  "block.testosterone.cheese_block": {
+    "en": "Cheese Block",
+    "ja": "チーズブロック"
+  },
+  "block.testosterone.cheese_fluid": {
+    "en": "Cheese",
+    "ja": "チーズ"
+  },
+  "block.testosterone.cholesterol_fluid": {
+    "en": "Cholesterol",
+    "ja": "コレステロール"
+  },
+  "block.testosterone.cracked_pillar": {
+    "en": "Cracked Pillar",
+    "ja": "ひび割れた柱"
+  },
+  "block.testosterone.cut_aequalis": {
+    "en": "Cut Aequalis",
+    "ja": "カットされたアエクアリス"
+  },
+  "block.testosterone.cut_aequalis_brick_slab": {
+    "en": "Cut Aequalis Brick Slab",
+    "ja": "カットされたアエクアリスレンガのハーフブロック"
+  },
+  "block.testosterone.cut_aequalis_brick_stairs": {
+    "en": "Cut Aequalis Brick Stairs",
+    "ja": "カットされたアエクアリスレンガの階段"
+  },
+  "block.testosterone.cut_aequalis_brick_wall": {
+    "en": "Cut Aequalis Brick Wall",
+    "ja": "カットされたアエクアリスレンガの塀"
+  },
+  "block.testosterone.cut_aequalis_bricks": {
+    "en": "Cut Aequalis Bricks",
+    "ja": "カットされたアエクアリスレンガ"
+  },
+  "block.testosterone.cut_aequalis_slab": {
+    "en": "Cut Aequalis Slab",
+    "ja": "カットされたアエクアリスのハーフブロック"
+  },
+  "block.testosterone.cut_aequalis_stairs": {
+    "en": "Cut Aequalis Stairs",
+    "ja": "カットされたアエクアリスの階段"
+  },
+  "block.testosterone.cut_aequalis_wall": {
+    "en": "Cut Aequalis Wall",
+    "ja": "カットされたアエクアリスの塀"
+  },
+  "block.testosterone.decanter_centrifuge": {
+    "en": "Decanter Centrifuge",
+    "ja": "デカンタ遠心分離機"
+  },
+  "block.testosterone.diluted_zinc_fluid": {
+    "en": "Diluted Zinc",
+    "ja": "希釈亜鉛"
+  },
+  "block.testosterone.estrone_fluid": {
+    "en": "Estrone",
+    "ja": "エストロン"
+  },
+  "block.testosterone.fragile_copycat_base": {
+    "en": "Fragile Copycat Base",
+    "ja": "壊れやすいコピーキャットの土台"
+  },
+  "block.testosterone.fragile_copycat_block": {
+    "en": "Fragile Copycat Block",
+    "ja": "壊れやすいコピーキャットブロック"
+  },
+  "block.testosterone.john_rock": {
+    "en": "John Rock",
+    "ja": "ジョンロック"
+  },
+  "block.testosterone.layered_aequalis": {
+    "en": "Layered Aequalis",
+    "ja": "層状のアエクアリス"
+  },
+  "block.testosterone.polished_cut_aequalis": {
+    "en": "Polished Cut Aequalis",
+    "ja": "磨かれたカットアエクアリス"
+  },
+  "block.testosterone.polished_cut_aequalis_slab": {
+    "en": "Polished Cut Aequalis Slab",
+    "ja": "磨かれたカットアエクアリスのハーフブロック"
+  },
+  "block.testosterone.polished_cut_aequalis_stairs": {
+    "en": "Polished Cut Aequalis Stairs",
+    "ja": "磨かれたカットアエクアリスの階段"
+  },
+  "block.testosterone.polished_cut_aequalis_wall": {
+    "en": "Polished Cut Aequalis Wall",
+    "ja": "磨かれたカットアエクアリスの塀"
+  },
+  "block.testosterone.small_aequalis_brick_slab": {
+    "en": "Small Aequalis Brick Slab",
+    "ja": "小アエクアリスレンガのハーフブロック"
+  },
+  "block.testosterone.small_aequalis_brick_stairs": {
+    "en": "Small Aequalis Brick Stairs",
+    "ja": "小アエクアリスレンガの階段"
+  },
+  "block.testosterone.small_aequalis_brick_wall": {
+    "en": "Small Aequalis Brick Wall",
+    "ja": "小アエクアリスレンガの塀"
+  },
+  "block.testosterone.small_aequalis_bricks": {
+    "en": "Small Aequalis Bricks",
+    "ja": "小アエクアリスレンガ"
+  },
+  "block.testosterone.smooth_aequalis": {
+    "en": "Smooth Aequalis",
+    "ja": "滑らかなアエクアリス"
+  },
+  "block.testosterone.smooth_dark_diamond_aequalis": {
+    "en": "Smooth Dark Diamond Aequalis",
+    "ja": "滑らかな暗色ダイヤモンド模様のアエクアリス"
+  },
+  "block.testosterone.smooth_diamond_aequalis": {
+    "en": "Smooth Diamond Aequalis",
+    "ja": "滑らかなダイヤモンド模様のアエクアリス"
+  },
+  "block.testosterone.testosterone_fluid": {
+    "en": "Testosterone",
+    "ja": "テストステロン"
+  },
+  "block.testosterone.testosterone_pill_box": {
+    "en": "Testosterone Pill Box",
+    "ja": "テストステロンピルボックス"
+  },
+  "block.testosterone.trenbolone_fluid": {
+    "en": "Trenbolone",
+    "ja": "トレンボロン"
+  },
+  "block.testosterone.trenbolone_vial": {
+    "en": "Trenbolone Vial",
+    "ja": "トレンボロンバイアル"
+  },
+  "block.testosterone.whey_fluid": {
+    "en": "Whey",
+    "ja": "ホエイ"
+  },
+  "category.testosterone.decantation": {
+    "en": "Decantation",
+    "ja": "デカンテーション"
+  },
+  "effect.testosterone.afterlife": {
+    "en": "Afterlife",
+    "ja": "来世"
+  },
+  "effect.testosterone.man_power": {
+    "en": "Man Power",
+    "ja": "マンパワー"
+  },
+  "effect.testosterone.roid_rage": {
+    "en": "Roid Rage",
+    "ja": "ロイドレイジ"
+  },
+  "emi.category.testosterone.decantation": {
+    "en": "Decantation",
+    "ja": "デカンテーション"
+  },
+  "entity.testosterone.rat": {
+    "en": "Stupid Rat",
+    "ja": "スチューピッドラット"
+  },
+  "fluid.testosterone.beer_fluid": {
+    "en": "Beer",
+    "ja": "ビール"
+  },
+  "fluid.testosterone.cheese_fluid": {
+    "en": "Cheese",
+    "ja": "チーズ"
+  },
+  "fluid.testosterone.cholesterol_fluid": {
+    "en": "Cholesterol",
+    "ja": "コレステロール"
+  },
+  "fluid.testosterone.diluted_zinc_fluid": {
+    "en": "Diluted Zinc",
+    "ja": "希釈亜鉛"
+  },
+  "fluid.testosterone.estrone_fluid": {
+    "en": "Estrone",
+    "ja": "エストロン"
+  },
+  "fluid.testosterone.testosterone_fluid": {
+    "en": "Testosterone",
+    "ja": "テストステロン"
+  },
+  "fluid.testosterone.trenbolone_fluid": {
+    "en": "Trenbolone",
+    "ja": "トレンボロン"
+  },
+  "fluid.testosterone.whey_fluid": {
+    "en": "Whey",
+    "ja": "ホエイ"
+  },
+  "item.minecraft.lingering_potion.effect.man_power_potion": {
+    "en": "Lingering Potion of Man Power",
+    "ja": "マンパワーの残留ポーション"
+  },
+  "item.minecraft.lingering_potion.effect.roid_rage_potion": {
+    "en": "Lingering Potion of Roid Rage",
+    "ja": "ロイドレイジの残留ポーション"
+  },
+  "item.minecraft.potion.effect.man_power_potion": {
+    "en": "Potion of Man Power",
+    "ja": "マンパワーのポーション"
+  },
+  "item.minecraft.potion.effect.roid_rage_potion": {
+    "en": "Potion of Roid Rage",
+    "ja": "ロイドレイジのポーション"
+  },
+  "item.minecraft.splash_potion.effect.man_power_potion": {
+    "en": "Splash Potion of Man Power",
+    "ja": "マンパワーのスプラッシュポーション"
+  },
+  "item.minecraft.splash_potion.effect.roid_rage_potion": {
+    "en": "Splash Potion of Roid Rage",
+    "ja": "ロイドレイジのスプラッシュポーション"
+  },
+  "item.minecraft.tipped_arrow.effect.man_power_potion": {
+    "en": "Arrow of Man Power",
+    "ja": "マンパワーの矢"
+  },
+  "item.minecraft.tipped_arrow.effect.roid_rage_potion": {
+    "en": "Arrow of Roid Rage",
+    "ja": "ロイドレイジの矢"
+  },
+  "item.testosterone.aequalis.tooltip.summary": {
+    "en": "A _strange stone_ formed when §kestrone§r and §ktestosterone§r touch.",
+    "ja": "§kエストロン§rと§kテストステロン§rが触れ合うと生まれる_不思議な石_。"
+  },
+  "item.testosterone.beer_fluid_bucket": {
+    "en": "Beer Bucket",
+    "ja": "ビールバケツ"
+  },
+  "item.testosterone.beer_mug": {
+    "en": "Beer Mug",
+    "ja": "ビールジョッキ"
+  },
+  "item.testosterone.beer_mug.tooltip.summary": {
+    "en": "The perfect drink to share with the lads - _Don't_ drink _Too_ much Though",
+    "ja": "仲間と分かち合うのに最高の飲み物 - でも_飲みすぎ_は_禁物_"
+  },
+  "item.testosterone.better_trenbolone_shot": {
+    "en": "Better Trenbolone Shot",
+    "ja": "ベターな トレンボロンショット"
+  },
+  "item.testosterone.better_trenbolone_shot.tooltip.summary": {
+    "en": "Temporary Source Of _Roid Rage_ II. Run on _Water_, hit enemies to _Damage_ them, release shift for a _Super Jump_, shift in air to _Ground Slam_",
+    "ja": "一時的な_ロイドレイジ_IIの源。_水上_を走り、敵を殴って_ダメージ_を与え、シフトを離すと_スーパージャンプ_、空中でシフトすると_グラウンドスラム_"
+  },
+  "item.testosterone.cheese_curds": {
+    "en": "Cheese Curds",
+    "ja": "チーズカード"
+  },
+  "item.testosterone.cheese_fluid_bucket": {
+    "en": "Cheese Bucket",
+    "ja": "チーズバケツ"
+  },
+  "item.testosterone.cheese_on_a_stick": {
+    "en": "Cheese on a Stick",
+    "ja": "棒付きチーズ"
+  },
+  "item.testosterone.cholesterol_fluid_bucket": {
+    "en": "Cholesterol Bucket",
+    "ja": "コレステロールバケツ"
+  },
+  "item.testosterone.diluted_zinc_fluid_bucket": {
+    "en": "Diluted Zinc Bucket",
+    "ja": "希釈亜鉛バケツ"
+  },
+  "item.testosterone.estrone_fluid_bucket": {
+    "en": "Estrone Bucket",
+    "ja": "エストロンバケツ"
+  },
+  "item.testosterone.estrone_fluid_bucket.tooltip.summary": {
+    "en": "W.I.P.",
+    "ja": "開発中"
+  },
+  "item.testosterone.fragile_copycat_block.tooltip.summary": {
+    "en": "Only true Italians can _Run Through_ these",
+    "ja": "真のイタリア人だけが_駆け抜けられる_"
+  },
+  "item.testosterone.incomplete_andesite_alloy": {
+    "en": "Incomplete Andesite Alloy",
+    "ja": "不完全な安山岩合金"
+  },
+  "item.testosterone.rat_fur": {
+    "en": "Rat Fur",
+    "ja": "ラットの毛皮"
+  },
+  "item.testosterone.stupid_rat_spawn_egg": {
+    "en": "Stupid Rat Spawn Egg",
+    "ja": "スチューピッドラットのスポーンエッグ"
+  },
+  "item.testosterone.testosterone_cardboard_package": {
+    "en": "Testosterone Pill Package",
+    "ja": "テストステロンピルの箱"
+  },
+  "item.testosterone.testosterone_fluid_bucket": {
+    "en": "Testosterone Bucket",
+    "ja": "テストステロンバケツ"
+  },
+  "item.testosterone.testosterone_pill": {
+    "en": "Testosterone Pill",
+    "ja": "テストステロンピル"
+  },
+  "item.testosterone.testosterone_pill.tooltip.summary": {
+    "en": "Temporary Source Of _Man Power_.",
+    "ja": "一時的な_マンパワー_の源。"
+  },
+  "item.testosterone.testosterone_protein_bar": {
+    "en": "Testosterone Protein Bar",
+    "ja": "テストステロンプロテインバー"
+  },
+  "item.testosterone.testosterone_shot": {
+    "en": "Testosterone Shot",
+    "ja": "テストステロンショット"
+  },
+  "item.testosterone.testosterone_shot.tooltip.summary": {
+    "en": "Temporary Source Of _Man Power_ II.",
+    "ja": "一時的な_マンパワー_IIの源。"
+  },
+  "item.testosterone.tie": {
+    "en": "Tie",
+    "ja": "ネクタイ"
+  },
+  "item.testosterone.tie.tooltip.summary": {
+    "en": "A Tie that gives you _Knockback Resistance_. Useful with the _Man Power_ effect.",
+    "ja": "_ノックバック耐性_を与えるネクタイ。_マンパワー_効果と組み合わせると便利。"
+  },
+  "item.testosterone.totem_of_afterlife": {
+    "en": "Totem of Afterlife",
+    "ja": "来世のトーテム"
+  },
+  "item.testosterone.totem_of_afterlife.tooltip.summary": {
+    "en": "WORK IN PROGRESS NOT INTENDED FOR USE",
+    "ja": "開発中・使用非推奨"
+  },
+  "item.testosterone.trenbolone_cardboard_package": {
+    "en": "Trenbolone Package",
+    "ja": "トレンボロンの箱"
+  },
+  "item.testosterone.trenbolone_fluid_bucket": {
+    "en": "Trenbolone Bucket",
+    "ja": "トレンボロンバケツ"
+  },
+  "item.testosterone.trenbolone_shot": {
+    "en": "Trenbolone Shot",
+    "ja": "トレンボロンショット"
+  },
+  "item.testosterone.trenbolone_shot.tooltip.summary": {
+    "en": "Temporary Source Of _Roid Rage_. Run on _Water_, hit enemies to _Damage_ them, release shift for a _Super Jump_, shift in air to _Ground Slam_",
+    "ja": "一時的な_ロイドレイジ_の源。_水上_を走り、敵を殴って_ダメージ_を与え、シフトを離すと_スーパージャンプ_、空中でシフトすると_グラウンドスラム_"
+  },
+  "item.testosterone.whey_fluid_bucket": {
+    "en": "Whey Bucket",
+    "ja": "ホエイバケツ"
+  },
+  "item.testosterone.whey_protein": {
+    "en": "Whey Protein",
+    "ja": "ホエイプロテイン"
+  },
+  "item.testosterone.whey_protein.tooltip.summary": {
+    "en": "Blaze burner _Fuel_.",
+    "ja": "ブレイズバーナーの_燃料_。"
+  },
+  "pack.testosterone.programmer_art.description": {
+    "en": "Programmer Art for the Testosterone mod.",
+    "ja": "Testosterone MOD用プログラマーアート。"
+  },
+  "pack.testosterone.programmer_art.title": {
+    "en": "Testosterone Programmer Art",
+    "ja": "Testosterone プログラマーアート"
+  },
+  "sounds.testosterone.enemy_hit_sfx": {
+    "en": "Run hit",
+    "ja": "走行中のヒット音"
+  },
+  "sounds.testosterone.ground_slam_sfx": {
+    "en": "Ground pound",
+    "ja": "地面への叩きつけ音"
+  },
+  "sounds.testosterone.john_rock_activation": {
+    "en": "John Rock Activated",
+    "ja": "ジョンロック起動音"
+  },
+  "sounds.testosterone.john_rock_deactivation": {
+    "en": "John Rock Deactivated",
+    "ja": "ジョンロック停止音"
+  },
+  "sounds.testosterone.mach_1_sfx": {
+    "en": "Mach I Run",
+    "ja": "マッハI走行音"
+  },
+  "sounds.testosterone.mach_2_sfx": {
+    "en": "Mach II Run",
+    "ja": "マッハII走行音"
+  },
+  "sounds.testosterone.rat_hurts": {
+    "en": "Rat hurts",
+    "ja": "ラットのダメージ音"
+  },
+  "sounds.testosterone.rat_run": {
+    "en": "Ratty spins",
+    "ja": "ラットの回転音"
+  },
+  "sounds.testosterone.rat_sounds": {
+    "en": "Rat sounds",
+    "ja": "ラットの鳴き声"
+  },
+  "testosterone.ponder.bell_conversion.header": {
+    "en": "Bell Conversion",
+    "ja": "ベルによる変換"
+  },
+  "testosterone.ponder.bell_conversion.text_1": {
+    "en": "When a Peculiar Bell is rung...",
+    "ja": "奇妙なベルが鳴らされると…"
+  },
+  "testosterone.ponder.bell_conversion.text_2": {
+    "en": "...any cracked pillar block in an 7x1x7 area of the bell...",
+    "ja": "…ベル周囲7x1x7の範囲にあるひび割れた柱ブロックが…"
+  },
+  "testosterone.ponder.bell_conversion.text_3": {
+    "en": "...has a chance to turn into John Rock",
+    "ja": "…一定確率でジョンロックに変化する"
+  },
+  "testosterone.ponder.bell_conversion.text_4": {
+    "en": "This process can be automated with redstone/deployers and drills",
+    "ja": "レッドストーン/デプロイヤーとドリルでこの工程を自動化できる"
+  },
+  "testosterone.ponder.decanter_main.header": {
+    "en": "Converting Fluids in The Decanter Centrifuge",
+    "ja": "デカンタ遠心分離機での液体変換"
+  },
+  "testosterone.ponder.decanter_main.text_1": {
+    "en": "The Decanter Centrifuge converts fluids into other fluids between Tanks",
+    "ja": "デカンタ遠心分離機はタンク間で液体を別の液体に変換する"
+  },
+  "testosterone.ponder.decanter_main.text_2": {
+    "en": "The centrifuge requires at least 100 RPM to work, connected at either the top or the bottom...",
+    "ja": "遠心分離機は動作に最低100RPMが必要で、上面または下面のどちらかに接続する…"
+  },
+  "testosterone.ponder.decanter_main.text_3": {
+    "en": "...with the sides used for fluid conversion.",
+    "ja": "…側面は液体変換に使用される。"
+  },
+  "testosterone.ponder.decanter_main.text_4": {
+    "en": "Centrifuges can be stacked on top of each other.",
+    "ja": "遠心分離機は上下に積み重ねることができる。"
+  },
+  "testosterone.ponder.john_rock.header": {
+    "en": "John Rock",
+    "ja": "ジョンロック"
+  },
+  "testosterone.ponder.john_rock.text_1": {
+    "en": "John Rocks change state when given a redstone signal",
+    "ja": "ジョンロックはレッドストーン信号を受けると状態が変化する"
+  },
+  "testosterone.ponder.john_rock.text_2": {
+    "en": "Multiple John Rocks can be placed next to each other",
+    "ja": "複数のジョンロックを隣接して設置できる"
+  },
+  "testosterone.ponder.john_rock.text_3": {
+    "en": "While in the inactive state, any entity can go through the block",
+    "ja": "非アクティブ状態の間、あらゆるエンティティがそのブロックをすり抜けられる"
+  },
+  "text.autoconfig.testosterone.option.client": {
+    "en": "Client Settings",
+    "ja": "クライアント設定"
+  },
+  "text.autoconfig.testosterone.option.client.Beard_Mustache": {
+    "en": "Render Beard & Mustache",
+    "ja": "ひげ・口ひげを描画"
+  },
+  "text.autoconfig.testosterone.option.client.Blue_Of_Cooldown": {
+    "en": "Blue of Cooldown",
+    "ja": "クールダウン時の青色成分"
+  },
+  "text.autoconfig.testosterone.option.client.Blue_Of_Invincible": {
+    "en": "Blue of Invincible",
+    "ja": "無敵時の青色成分"
+  },
+  "text.autoconfig.testosterone.option.client.Display_Speed": {
+    "en": "Display Speed",
+    "ja": "速度を表示"
+  },
+  "text.autoconfig.testosterone.option.client.Green_Of_Cooldown": {
+    "en": "Green of Cooldown",
+    "ja": "クールダウン時の緑色成分"
+  },
+  "text.autoconfig.testosterone.option.client.Green_Of_Invincible": {
+    "en": "Green of Invincible",
+    "ja": "無敵時の緑色成分"
+  },
+  "text.autoconfig.testosterone.option.client.Minimum_Render_Distance": {
+    "en": "Minimum Render Distance",
+    "ja": "最小描画距離"
+  },
+  "text.autoconfig.testosterone.option.client.Red_Of_Cooldown": {
+    "en": "Red of Cooldown",
+    "ja": "クールダウン時の赤色成分"
+  },
+  "text.autoconfig.testosterone.option.client.Red_Of_Invincible": {
+    "en": "Red of Invincible",
+    "ja": "無敵時の赤色成分"
+  },
+  "text.autoconfig.testosterone.option.client.Render_Trail": {
+    "en": "Render Trail",
+    "ja": "軌跡を描画"
+  },
+  "text.autoconfig.testosterone.option.client.Render_While_Invincible": {
+    "en": "Render While Invincible",
+    "ja": "無敵時に描画"
+  },
+  "text.autoconfig.testosterone.option.client.Render_While_On_Cooldown": {
+    "en": "Render While On Cooldown",
+    "ja": "クールダウン中に描画"
+  },
+  "text.autoconfig.testosterone.option.client.Trail_Offset": {
+    "en": "Trail Offset",
+    "ja": "軌跡のオフセット"
+  },
+  "text.autoconfig.testosterone.option.server": {
+    "en": "Server Settings",
+    "ja": "サーバー設定"
+  },
+  "text.autoconfig.testosterone.option.server.Ability_Speed": {
+    "en": "Ability Speed",
+    "ja": "アビリティ速度"
+  },
+  "text.autoconfig.testosterone.option.server.Allow_Elytra": {
+    "en": "Allow Elytra",
+    "ja": "エリトラを許可"
+  },
+  "text.autoconfig.testosterone.option.server.Conversion_Range": {
+    "en": "Conversion Range",
+    "ja": "変換範囲"
+  },
+  "text.autoconfig.testosterone.option.server.Damage_Limit": {
+    "en": "Damage Limit",
+    "ja": "ダメージ上限"
+  },
+  "text.autoconfig.testosterone.option.server.Duration": {
+    "en": "Man Power Duration",
+    "ja": "マンパワー持続時間"
+  },
+  "text.autoconfig.testosterone.option.server.Ground_Slam_Radius": {
+    "en": "Ground Slam Radius",
+    "ja": "グラウンドスラムの範囲"
+  },
+  "text.autoconfig.testosterone.option.server.In_Air_Multiplier": {
+    "en": "In Air Multiplier",
+    "ja": "空中時の倍率"
+  },
+  "text.autoconfig.testosterone.option.server.Jump_Height": {
+    "en": "Jump Height",
+    "ja": "ジャンプの高さ"
+  },
+  "text.autoconfig.testosterone.option.server.Max_Speed": {
+    "en": "Max Speed",
+    "ja": "最大速度"
+  },
+  "text.autoconfig.testosterone.option.server.Multiplier": {
+    "en": "Man Power Multiplier",
+    "ja": "マンパワーの倍率"
+  },
+  "text.autoconfig.testosterone.option.server.Powered_Amount": {
+    "en": "Powered Amount",
+    "ja": "動力供給量"
+  },
+  "text.autoconfig.testosterone.option.server.Rat_Boost_Multiplier": {
+    "en": "Rat Boost Multiplier",
+    "ja": "ラットブーストの倍率"
+  },
+  "text.autoconfig.testosterone.option.server.Speed_Multiplier": {
+    "en": "Speed Multiplier",
+    "ja": "速度倍率"
+  },
+  "text.autoconfig.testosterone.option.server.Trail_Duration": {
+    "en": "Trail Duration",
+    "ja": "軌跡の持続時間"
+  },
+  "text.autoconfig.testosterone.option.server.Vertical": {
+    "en": "Vertical",
+    "ja": "垂直方向"
+  },
+  "text.autoconfig.testosterone.title": {
+    "en": "Testosterone Config",
+    "ja": "Testosterone 設定"
+  }
+}

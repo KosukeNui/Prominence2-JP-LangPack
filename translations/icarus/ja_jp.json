@@ -1,0 +1,406 @@
+{
+  "config.icarus.armor_slows": {
+    "en": "Does armor slow the player down?",
+    "ja": "防具でプレイヤーの速度が低下するか"
+  },
+  "config.icarus.can_loop_de_loop_client": {
+    "en": "Can you do loop-de-loops?",
+    "ja": "宙返りできるか"
+  },
+  "config.icarus.can_loop_de_loop_server": {
+    "en": "Can players do loop-de-loops?",
+    "ja": "プレイヤーが宙返りできるか"
+  },
+  "config.icarus.can_slow_fall": {
+    "en": "Can the player slow-fall by Sneaking while flying?",
+    "ja": "飛行中にスニークでゆっくり降下できるか"
+  },
+  "config.icarus.exhaustion_amount": {
+    "en": "Exhaustion cost for flying.",
+    "ja": "飛行にかかる消耗度コスト。"
+  },
+  "config.icarus.flying_target_radius": {
+    "en": "How much the targeting hitbox of a flying player is increased by",
+    "ja": "飛行中プレイヤーの狙われ判定がどれだけ拡大されるか"
+  },
+  "config.icarus.max_height_above_world": {
+    "en": "Maximum height above the world build limit that players can fly to",
+    "ja": "プレイヤーが飛行できるワールド構築限界より上の最大高度"
+  },
+  "config.icarus.max_height_enabled": {
+    "en": "Whether or not to prevent flight above the maximum height allowed",
+    "ja": "許容最大高度を超える飛行を防止するかどうか"
+  },
+  "config.icarus.max_slowed_multiplier": {
+    "en": "Maximum multiplier armor can slow you by.",
+    "ja": "防具による速度低下の最大倍率。"
+  },
+  "config.icarus.required_food_amount": {
+    "en": "How much many (half) hunger bars are required to fly.",
+    "ja": "飛行に必要な満腹度バー（半分単位）の数。"
+  },
+  "config.icarus.wings_durability": {
+    "en": "How much durability all the wings have.",
+    "ja": "全ての翼が持つ耐久度。"
+  },
+  "config.icarus.wings_speed": {
+    "en": "How fast the wings can fly.",
+    "ja": "翼で飛べる速さ。"
+  },
+  "config_category.icarus.client": {
+    "en": "Client Settings",
+    "ja": "クライアント設定"
+  },
+  "effect.icarus.flightless": {
+    "en": "Flightless",
+    "ja": "飛行不能"
+  },
+  "item.icarus.black_dragon_wings": {
+    "en": "Black Dragon Wings",
+    "ja": "黒のドラゴンウィング"
+  },
+  "item.icarus.black_feathered_wings": {
+    "en": "Black Feathered Wings",
+    "ja": "黒の羽根の翼"
+  },
+  "item.icarus.black_light_wings": {
+    "en": "Black Light Wings",
+    "ja": "黒のライトウィング"
+  },
+  "item.icarus.black_mechanical_feathered_wings": {
+    "en": "Black Mechanical Feathered Wings",
+    "ja": "黒の機械式羽根の翼"
+  },
+  "item.icarus.black_mechanical_leather_wings": {
+    "en": "Black Mechanical Leather Wings",
+    "ja": "黒の機械式レザーウィング"
+  },
+  "item.icarus.blue_dragon_wings": {
+    "en": "Blue Dragon Wings",
+    "ja": "青のドラゴンウィング"
+  },
+  "item.icarus.blue_feathered_wings": {
+    "en": "Blue Feathered Wings",
+    "ja": "青の羽根の翼"
+  },
+  "item.icarus.blue_light_wings": {
+    "en": "Blue Light Wings",
+    "ja": "青のライトウィング"
+  },
+  "item.icarus.blue_mechanical_feathered_wings": {
+    "en": "Blue Mechanical Feathered Wings",
+    "ja": "青の機械式羽根の翼"
+  },
+  "item.icarus.blue_mechanical_leather_wings": {
+    "en": "Blue Mechanical Leather Wings",
+    "ja": "青の機械式レザーウィング"
+  },
+  "item.icarus.brown_dragon_wings": {
+    "en": "Brown Dragon Wings",
+    "ja": "茶のドラゴンウィング"
+  },
+  "item.icarus.brown_feathered_wings": {
+    "en": "Brown Feathered Wings",
+    "ja": "茶の羽根の翼"
+  },
+  "item.icarus.brown_light_wings": {
+    "en": "Brown Light Wings",
+    "ja": "茶のライトウィング"
+  },
+  "item.icarus.brown_mechanical_feathered_wings": {
+    "en": "Brown Mechanical Feathered Wings",
+    "ja": "茶の機械式羽根の翼"
+  },
+  "item.icarus.brown_mechanical_leather_wings": {
+    "en": "Brown Mechanical Leather Wings",
+    "ja": "茶の機械式レザーウィング"
+  },
+  "item.icarus.cyan_dragon_wings": {
+    "en": "Cyan Dragon Wings",
+    "ja": "シアンのドラゴンウィング"
+  },
+  "item.icarus.cyan_feathered_wings": {
+    "en": "Cyan Feathered Wings",
+    "ja": "シアンの羽根の翼"
+  },
+  "item.icarus.cyan_light_wings": {
+    "en": "Cyan Light Wings",
+    "ja": "シアンのライトウィング"
+  },
+  "item.icarus.cyan_mechanical_feathered_wings": {
+    "en": "Cyan Mechanical Feathered Wings",
+    "ja": "シアンの機械式羽根の翼"
+  },
+  "item.icarus.cyan_mechanical_leather_wings": {
+    "en": "Cyan Mechanical Leather Wings",
+    "ja": "シアンの機械式レザーウィング"
+  },
+  "item.icarus.discords_wings": {
+    "en": "Discord's Wings",
+    "ja": "ディスコードの翼"
+  },
+  "item.icarus.flandres_wings": {
+    "en": "Flandre's Wings",
+    "ja": "フランドールの翼"
+  },
+  "item.icarus.gray_dragon_wings": {
+    "en": "Gray Dragon Wings",
+    "ja": "灰のドラゴンウィング"
+  },
+  "item.icarus.gray_feathered_wings": {
+    "en": "Gray Feathered Wings",
+    "ja": "灰の羽根の翼"
+  },
+  "item.icarus.gray_light_wings": {
+    "en": "Gray Light Wings",
+    "ja": "灰のライトウィング"
+  },
+  "item.icarus.gray_mechanical_feathered_wings": {
+    "en": "Gray Mechanical Feathered Wings",
+    "ja": "灰の機械式羽根の翼"
+  },
+  "item.icarus.gray_mechanical_leather_wings": {
+    "en": "Gray Mechanical Leather Wings",
+    "ja": "灰の機械式レザーウィング"
+  },
+  "item.icarus.green_dragon_wings": {
+    "en": "Green Dragon Wings",
+    "ja": "緑のドラゴンウィング"
+  },
+  "item.icarus.green_feathered_wings": {
+    "en": "Green Feathered Wings",
+    "ja": "緑の羽根の翼"
+  },
+  "item.icarus.green_light_wings": {
+    "en": "Green Light Wings",
+    "ja": "緑のライトウィング"
+  },
+  "item.icarus.green_mechanical_feathered_wings": {
+    "en": "Green Mechanical Feathered Wings",
+    "ja": "緑の機械式羽根の翼"
+  },
+  "item.icarus.green_mechanical_leather_wings": {
+    "en": "Green Mechanical Leather Wings",
+    "ja": "緑の機械式レザーウィング"
+  },
+  "item.icarus.light_blue_dragon_wings": {
+    "en": "Light Blue Dragon Wings",
+    "ja": "水色のドラゴンウィング"
+  },
+  "item.icarus.light_blue_feathered_wings": {
+    "en": "Light Blue Feathered Wings",
+    "ja": "水色の羽根の翼"
+  },
+  "item.icarus.light_blue_light_wings": {
+    "en": "Light Blue Light Wings",
+    "ja": "水色のライトウィング"
+  },
+  "item.icarus.light_blue_mechanical_feathered_wings": {
+    "en": "Light Blue Mechanical Feathered Wings",
+    "ja": "水色の機械式羽根の翼"
+  },
+  "item.icarus.light_blue_mechanical_leather_wings": {
+    "en": "Light Blue Mechanical Leather Wings",
+    "ja": "水色の機械式レザーウィング"
+  },
+  "item.icarus.light_gray_dragon_wings": {
+    "en": "Light Gray Dragon Wings",
+    "ja": "明るい灰のドラゴンウィング"
+  },
+  "item.icarus.light_gray_feathered_wings": {
+    "en": "Light Gray Feathered Wings",
+    "ja": "明るい灰の羽根の翼"
+  },
+  "item.icarus.light_gray_light_wings": {
+    "en": "Light Gray Light Wings",
+    "ja": "明るい灰のライトウィング"
+  },
+  "item.icarus.light_gray_mechanical_feathered_wings": {
+    "en": "Light Gray Mechanical Feathered Wings",
+    "ja": "明るい灰の機械式羽根の翼"
+  },
+  "item.icarus.light_gray_mechanical_leather_wings": {
+    "en": "Light Gray Mechanical Leather Wings",
+    "ja": "明るい灰の機械式レザーウィング"
+  },
+  "item.icarus.lime_dragon_wings": {
+    "en": "Lime Dragon Wings",
+    "ja": "黄緑のドラゴンウィング"
+  },
+  "item.icarus.lime_feathered_wings": {
+    "en": "Lime Feathered Wings",
+    "ja": "黄緑の羽根の翼"
+  },
+  "item.icarus.lime_light_wings": {
+    "en": "Lime Light Wings",
+    "ja": "黄緑のライトウィング"
+  },
+  "item.icarus.lime_mechanical_feathered_wings": {
+    "en": "Lime Mechanical Feathered Wings",
+    "ja": "黄緑の機械式羽根の翼"
+  },
+  "item.icarus.lime_mechanical_leather_wings": {
+    "en": "Lime Mechanical Leather Wings",
+    "ja": "黄緑の機械式レザーウィング"
+  },
+  "item.icarus.magenta_dragon_wings": {
+    "en": "Magenta Dragon Wings",
+    "ja": "マゼンタのドラゴンウィング"
+  },
+  "item.icarus.magenta_feathered_wings": {
+    "en": "Magenta Feathered Wings",
+    "ja": "マゼンタの羽根の翼"
+  },
+  "item.icarus.magenta_light_wings": {
+    "en": "Magenta Light Wings",
+    "ja": "マゼンタのライトウィング"
+  },
+  "item.icarus.magenta_mechanical_feathered_wings": {
+    "en": "Magenta Mechanical Feathered Wings",
+    "ja": "マゼンタの機械式羽根の翼"
+  },
+  "item.icarus.magenta_mechanical_leather_wings": {
+    "en": "Magenta Mechanical Leather Wings",
+    "ja": "マゼンタの機械式レザーウィング"
+  },
+  "item.icarus.orange_dragon_wings": {
+    "en": "Orange Dragon Wings",
+    "ja": "オレンジのドラゴンウィング"
+  },
+  "item.icarus.orange_feathered_wings": {
+    "en": "Orange Feathered Wings",
+    "ja": "オレンジの羽根の翼"
+  },
+  "item.icarus.orange_light_wings": {
+    "en": "Orange Light Wings",
+    "ja": "オレンジのライトウィング"
+  },
+  "item.icarus.orange_mechanical_feathered_wings": {
+    "en": "Orange Mechanical Feathered Wings",
+    "ja": "オレンジの機械式羽根の翼"
+  },
+  "item.icarus.orange_mechanical_leather_wings": {
+    "en": "Orange Mechanical Leather Wings",
+    "ja": "オレンジの機械式レザーウィング"
+  },
+  "item.icarus.pink_dragon_wings": {
+    "en": "Pink Dragon Wings",
+    "ja": "ピンクのドラゴンウィング"
+  },
+  "item.icarus.pink_feathered_wings": {
+    "en": "Pink Feathered Wings",
+    "ja": "ピンクの羽根の翼"
+  },
+  "item.icarus.pink_light_wings": {
+    "en": "Pink Light Wings",
+    "ja": "ピンクのライトウィング"
+  },
+  "item.icarus.pink_mechanical_feathered_wings": {
+    "en": "Pink Mechanical Feathered Wings",
+    "ja": "ピンクの機械式羽根の翼"
+  },
+  "item.icarus.pink_mechanical_leather_wings": {
+    "en": "Pink Mechanical Leather Wings",
+    "ja": "ピンクの機械式レザーウィング"
+  },
+  "item.icarus.purple_dragon_wings": {
+    "en": "Purple Dragon Wings",
+    "ja": "紫のドラゴンウィング"
+  },
+  "item.icarus.purple_feathered_wings": {
+    "en": "Purple Feathered Wings",
+    "ja": "紫の羽根の翼"
+  },
+  "item.icarus.purple_light_wings": {
+    "en": "Purple Light Wings",
+    "ja": "紫のライトウィング"
+  },
+  "item.icarus.purple_mechanical_feathered_wings": {
+    "en": "Purple Mechanical Feathered Wings",
+    "ja": "紫の機械式羽根の翼"
+  },
+  "item.icarus.purple_mechanical_leather_wings": {
+    "en": "Purple Mechanical Leather Wings",
+    "ja": "紫の機械式レザーウィング"
+  },
+  "item.icarus.red_dragon_wings": {
+    "en": "Red Dragon Wings",
+    "ja": "赤のドラゴンウィング"
+  },
+  "item.icarus.red_feathered_wings": {
+    "en": "Red Feathered Wings",
+    "ja": "赤の羽根の翼"
+  },
+  "item.icarus.red_light_wings": {
+    "en": "Red Light Wings",
+    "ja": "赤のライトウィング"
+  },
+  "item.icarus.red_mechanical_feathered_wings": {
+    "en": "Red Mechanical Feathered Wings",
+    "ja": "赤の機械式羽根の翼"
+  },
+  "item.icarus.red_mechanical_leather_wings": {
+    "en": "Red Mechanical Leather Wings",
+    "ja": "赤の機械式レザーウィング"
+  },
+  "item.icarus.white_dragon_wings": {
+    "en": "White Dragon Wings",
+    "ja": "白のドラゴンウィング"
+  },
+  "item.icarus.white_feathered_wings": {
+    "en": "White Feathered Wings",
+    "ja": "白の羽根の翼"
+  },
+  "item.icarus.white_light_wings": {
+    "en": "White Light Wings",
+    "ja": "白のライトウィング"
+  },
+  "item.icarus.white_mechanical_feathered_wings": {
+    "en": "White Mechanical Feathered Wings",
+    "ja": "白の機械式羽根の翼"
+  },
+  "item.icarus.white_mechanical_leather_wings": {
+    "en": "White Mechanical Leather Wings",
+    "ja": "白の機械式レザーウィング"
+  },
+  "item.icarus.yellow_dragon_wings": {
+    "en": "Yellow Dragon Wings",
+    "ja": "黄のドラゴンウィング"
+  },
+  "item.icarus.yellow_feathered_wings": {
+    "en": "Yellow Feathered Wings",
+    "ja": "黄の羽根の翼"
+  },
+  "item.icarus.yellow_light_wings": {
+    "en": "Yellow Light Wings",
+    "ja": "黄のライトウィング"
+  },
+  "item.icarus.yellow_mechanical_feathered_wings": {
+    "en": "Yellow Mechanical Feathered Wings",
+    "ja": "黄の機械式羽根の翼"
+  },
+  "item.icarus.yellow_mechanical_leather_wings": {
+    "en": "Yellow Mechanical Leather Wings",
+    "ja": "黄の機械式レザーウィング"
+  },
+  "item.icarus.zanzas_wings": {
+    "en": "Zanza's Wings",
+    "ja": "ザンザの翼"
+  },
+  "itemGroup.icarus": {
+    "en": "Icarus",
+    "ja": "Icarus"
+  },
+  "message.icarus.status.no_fly.dimension": {
+    "en": "Flying is not allowed in this dimension!",
+    "ja": "このディメンションでは飛行が許可されていません！"
+  },
+  "message.icarus.status.no_fly.hunger": {
+    "en": "You cannot fly with an empty stomach!",
+    "ja": "満腹度が空では飛行できません！"
+  },
+  "message.icarus.status.no_fly.status_effect": {
+    "en": "You cannot fly right now!",
+    "ja": "今は飛行できません！"
+  }
+}

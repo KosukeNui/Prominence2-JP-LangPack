@@ -1,0 +1,174 @@
+{
+  "attribute.name.extraspellattributes.convertfromarcane": {
+    "en": "Arcane Power Attribute gained as Attack Damage",
+    "ja": "秘術力を攻撃力として得る"
+  },
+  "attribute.name.extraspellattributes.convertfromfire": {
+    "en": "Fire Power Attribute gained as Attack Damage",
+    "ja": "炎の力を攻撃力として得る"
+  },
+  "attribute.name.extraspellattributes.convertfromfrost": {
+    "en": "Frost Power Attribute gained as Attack Damage",
+    "ja": "氷の力を攻撃力として得る"
+  },
+  "attribute.name.extraspellattributes.converttoarcane": {
+    "en": "Attack Damage gained as Arcane Power ",
+    "ja": "攻撃力を秘術力として得る "
+  },
+  "attribute.name.extraspellattributes.converttofire": {
+    "en": "Attack Damage gained as Fire Power ",
+    "ja": "攻撃力を炎の力として得る "
+  },
+  "attribute.name.extraspellattributes.converttofrost": {
+    "en": "Attack Damage gained as Frost Power ",
+    "ja": "攻撃力を氷の力として得る "
+  },
+  "attribute.name.extraspellattributes.converttoheal": {
+    "en": "Attack Damage gained as Healing Power ",
+    "ja": "攻撃力を治癒力として得る "
+  },
+  "attribute.name.extraspellattributes.defi": {
+    "en": "Damage Ignored (with Diminishing Returns)",
+    "ja": "無視するダメージ（逓減あり）"
+  },
+  "attribute.name.extraspellattributes.determination": {
+    "en": "Damage to Health Recovered as Health Over the Next 4 Seconds",
+    "ja": "次の4秒間で体力として回復するダメージの割合"
+  },
+  "attribute.name.extraspellattributes.endu": {
+    "en": "Endurance",
+    "ja": "忍耐"
+  },
+  "attribute.name.extraspellattributes.glancingblow": {
+    "en": "Chance for Damage Received to be Mitigated by 35%",
+    "ja": "受けるダメージが35%%軽減される確率"
+  },
+  "attribute.name.extraspellattributes.reabsorption": {
+    "en": "Reabsorption",
+    "ja": "再吸収"
+  },
+  "attribute.name.extraspellattributes.serenity": {
+    "en": "Chance for Halved Received Spells to Instead Deal No Damage (Max 75%)",
+    "ja": "軽減済みの呪文が代わりに無効化される確率（最大75%%）"
+  },
+  "attribute.name.extraspellattributes.spellsuppression": {
+    "en": "Chance for Spells Received to Deal 50% Less Damage",
+    "ja": "受ける呪文ダメージが50%%減少する確率"
+  },
+  "desc.extraspellattributes.acro": {
+    "en": "Your % Spellbreak is the chance that a suppressed spell instead deals no damage. Spellbreak caps at 75%.",
+    "ja": "「スペルブレイク」の%%は、軽減済みの呪文が代わりに無効化される確率です。スペルブレイクは75%%が上限です。"
+  },
+  "desc.extraspellattributes.defi": {
+    "en": "Your Defiance subtracts its total from the total damage you take. Defiance has diminishing returns.",
+    "ja": "「不屈」はその合計値を受けるダメージの合計から差し引きます。不屈には逓減効果があります。"
+  },
+  "desc.extraspellattributes.determination": {
+    "en": "Your % Determination is the proportion of health lost that regenerates back over the next four seconds.",
+    "ja": "「決意」の%%は、失った体力のうち次の4秒間で回復する割合です。"
+  },
+  "desc.extraspellattributes.glance": {
+    "en": "A Glancing Blow deals only 65% damage. You cannot receive Glancing Blows from damage that doesn't come from an entity (Such as Fire and Poison).",
+    "ja": "「かすり傷」は65%%のダメージしか与えません。炎や毒等、エンティティ由来でないダメージからは「かすり傷」を受けません。"
+  },
+  "desc.extraspellattributes.reabsorption": {
+    "en": "You regenerate Absorption (Yellow Hearts) up to your maximum Reabsorption gradually after not being hit for 4 seconds.",
+    "ja": "4秒間攻撃を受けないと、最大再吸収量まで徐々に衝撃吸収（黄色いハート）を再生します。"
+  },
+  "desc.extraspellattributes.supp": {
+    "en": "A Suppressed Spell deals only 50% damage.",
+    "ja": "軽減済みの呪文は50%%のダメージしか与えません。"
+  },
+  "enchantment.extraspellattributes.battlerouse": {
+    "en": "Battle Rouse",
+    "ja": "戦闘の高揚"
+  },
+  "enchantment.extraspellattributes.battlerouse.desc": {
+    "en": "+4% damage to your life is regenerated over the next four seconds per level.",
+    "ja": "レベルごとに、受けたダメージの+4%%が次の4秒間で体力として回復する。"
+  },
+  "enchantment.extraspellattributes.defiance": {
+    "en": "Defiance",
+    "ja": "不屈"
+  },
+  "enchantment.extraspellattributes.defiance.desc": {
+    "en": "+0.25 damage taken ignored per level. Has diminishing returns.",
+    "ja": "レベルごとに受けるダメージを+0.25無視する。逓減効果がある。"
+  },
+  "enchantment.extraspellattributes.glancingblow": {
+    "en": "Evasion",
+    "ja": "回避"
+  },
+  "enchantment.extraspellattributes.glancingblow.desc": {
+    "en": "Increases your chance to receive a glancing blow by 4% per level. A glancing blow deals 35% less damage.",
+    "ja": "レベルごとに「かすり傷」を受ける確率を4%%上昇させる。かすり傷は35%%ダメージが少ない。"
+  },
+  "enchantment.extraspellattributes.spellbreak": {
+    "en": "Spellbreaking",
+    "ja": "スペルブレイキング"
+  },
+  "enchantment.extraspellattributes.spellbreak.desc": {
+    "en": "Increases your chance to ignore suppressed spell damage by 4% per level. Maximum of 75%.",
+    "ja": "レベルごとに軽減済み呪文ダメージを無視する確率を4%%上昇させる。最大75%%。"
+  },
+  "enchantment.extraspellattributes.suppression": {
+    "en": "Suppressing",
+    "ja": "サプレッシング"
+  },
+  "enchantment.extraspellattributes.suppression.desc": {
+    "en": "Increases your chance to suppress spell damage by 4% per level. Suppressed spells deal 50% less damage.",
+    "ja": "レベルごとに呪文ダメージを軽減する確率を4%%上昇させる。軽減された呪文は50%%ダメージが少ない。"
+  },
+  "enchantment.extraspellattributes.warding": {
+    "en": "Warding",
+    "ja": "護り"
+  },
+  "enchantment.extraspellattributes.warding.desc": {
+    "en": "+1 Reabsorption per level",
+    "ja": "レベルごとに再吸収+1"
+  },
+  "item.extraspellattributes.arcanebracer": {
+    "en": "Amethyst Bracer",
+    "ja": "アメジストの腕輪"
+  },
+  "item.extraspellattributes.defiancering": {
+    "en": "Ring of Undying",
+    "ja": "不死の指輪"
+  },
+  "item.extraspellattributes.goldquartzamulet": {
+    "en": "Gold Quartz Amulet",
+    "ja": "金クォーツのアミュレット"
+  },
+  "item.extraspellattributes.goldquartzring": {
+    "en": "Gold Quartz Ring",
+    "ja": "金クォーツの指輪"
+  },
+  "item.extraspellattributes.martialbracer": {
+    "en": "Turtle Bracer",
+    "ja": "カメの腕輪"
+  },
+  "item.extraspellattributes.netheritediamondamulet": {
+    "en": "Netherite Diamond Amulet",
+    "ja": "ネザライトダイヤモンドのアミュレット"
+  },
+  "item.extraspellattributes.netheritediamondring": {
+    "en": "Netherite Diamond Ring",
+    "ja": "ネザライトダイヤモンドの指輪"
+  },
+  "item.extraspellattributes.nonbelieversamulet": {
+    "en": "Nonbeliever's Amulet",
+    "ja": "不信者のアミュレット"
+  },
+  "item.extraspellattributes.turtlegirdle": {
+    "en": "Turtle Girdle",
+    "ja": "カメの帯"
+  },
+  "item.extraspellattributes.undyingsoul": {
+    "en": "Banner of Undying",
+    "ja": "不死の旗"
+  },
+  "itemGroup.extraspellattributes.general": {
+    "en": "Extra RPG Attributes Trinkets",
+    "ja": "Extra RPG Attributes Trinkets"
+  }
+}

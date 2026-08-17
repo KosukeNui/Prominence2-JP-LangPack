@@ -1,0 +1,246 @@
+{
+  "button.modpack-update-checker.changelog-button": {
+    "en": "Changelog",
+    "en_changed": false,
+    "ja": "変更履歴"
+  },
+  "button.modpack-update-checker.changelog-button.info": {
+    "en": "Modpack Info",
+    "en_changed": false,
+    "ja": "Modpack 情報"
+  },
+  "button.modpack-update-checker.changelog-button.update-available": {
+    "en": "Update Available",
+    "en_changed": false,
+    "ja": "更新あり"
+  },
+  "command.mpuc.error.hotfix-already-queued": {
+    "en": "%s is already queued",
+    "en_changed": false,
+    "ja": "%s は既にキューに入っています"
+  },
+  "command.mpuc.error.invalid-hotfix": {
+    "en": "%s is not valid",
+    "en_changed": false,
+    "ja": "%s は無効です"
+  },
+  "fancymenu.modpack-update-checker.helper.ui.dynamicvariabletextfield.categories.modpack-update-checker": {
+    "en": "Modpack Update Checker",
+    "ja": "Modpack Update Checker"
+  },
+  "fancymenu.modpack-update-checker.placeholder.current-modpack-version": {
+    "en": "Current Modpack Version",
+    "ja": "現在のMODパックバージョン"
+  },
+  "fancymenu.modpack-update-checker.placeholder.current-modpack-version.description": {
+    "en": "The currently installed version of the modpack.",
+    "ja": "現在インストールされているMODパックのバージョン。"
+  },
+  "fancymenu.modpack-update-checker.placeholder.latest-modpack-version": {
+    "en": "Latest Modpack Version",
+    "ja": "最新のMODパックバージョン"
+  },
+  "fancymenu.modpack-update-checker.placeholder.latest-modpack-version.description": {
+    "en": "The latest available version of the modpack.",
+    "ja": "現在利用可能な最新のMODパックバージョン。"
+  },
+  "modpack-update-checker.markdown.renderer.builtin.basic.description": {
+    "en": "Basic renderer that supports URLs and Markdown Links",
+    "ja": "URLとMarkdownリンクに対応した基本レンダラー"
+  },
+  "modpack-update-checker.markdown.renderer.builtin.basic.title": {
+    "en": "Basic",
+    "ja": "ベーシック"
+  },
+  "modpack-update-checker.markdown.renderer.builtin.mpuc_lavendermd.description": {
+    "en": "Lavender markdown renderer that supports images, headers, etc.",
+    "ja": "画像・見出し等に対応したLavender Markdownレンダラー"
+  },
+  "modpack-update-checker.markdown.renderer.builtin.mpuc_lavendermd.title": {
+    "en": "Lavender",
+    "ja": "Lavender"
+  },
+  "screen.modpack-update-checker.changelog.date-time-format": {
+    "en": "ISO_LOCAL_DATE",
+    "ja": "ISO_LOCAL_DATE"
+  },
+  "screen.modpack-update-checker.changelog.modpackAuthors": {
+    "en": "By %s",
+    "ja": "作者: %s"
+  },
+  "screen.modpack-update-checker.changelog.modpackInfo": {
+    "en": "Modpack Info",
+    "ja": "MODパック情報"
+  },
+  "screen.modpack-update-checker.changelog.releasedAt": {
+    "en": "Released On: %s",
+    "en_changed": false,
+    "ja": "発売日：%s"
+  },
+  "screen.modpack-update-checker.changelog.releasingOn": {
+    "en": "Releasing On: %s",
+    "en_changed": false,
+    "ja": "発売日：%s"
+  },
+  "screen.modpack-update-checker.changelog.to-be-announced": {
+    "en": "Release Date: TBA",
+    "en_changed": false,
+    "ja": "発売日：TBA"
+  },
+  "screen.modpack-update-checker.editor.add-modpack-mods": {
+    "en": "Add Modpack Mods",
+    "en_changed": false,
+    "ja": "ModpackからMODを追加する"
+  },
+  "screen.modpack-update-checker.editor.add-modpack-mods.info": {
+    "en": "WIP: Gives all mods currently loaded the [Modpack] badge in Mod Menu. (Fabric/Quilt) only.",
+    "en_changed": false,
+    "ja": "WIP: 現在ロードされているすべての MOD には、Mod Menuに「Modpack」バッジが表示されます。 (Fabric/Quilt)のみ。"
+  },
+  "screen.modpack-update-checker.editor.debug": {
+    "en": "Debug Info",
+    "en_changed": false,
+    "ja": "デバッグ情報"
+  },
+  "screen.modpack-update-checker.editor.migrate-config": {
+    "en": "Migrate Config",
+    "en_changed": false,
+    "ja": "設定を移行する"
+  },
+  "screen.modpack-update-checker.editor.reload": {
+    "en": "Reload Config",
+    "en_changed": false,
+    "ja": "設定を再読み込み"
+  },
+  "screen.modpack-update-checker.editor.reload-hotfixes": {
+    "en": "Reload Hotfixes",
+    "en_changed": false,
+    "ja": "ホットフィックスのリロード"
+  },
+  "screen.modpack-update-checker.editor.reload.info": {
+    "en": "Reloads the config and re-fetches online info and hotfixes.",
+    "ja": "設定を再読み込みし、オンライン情報とホットフィックスを再取得します。"
+  },
+  "screen.modpack-update-checker.editor.title": {
+    "en": "Editor",
+    "en_changed": false,
+    "ja": "エディタ"
+  },
+  "screen.modpack-update-checker.hotfix.apply-hotfix": {
+    "en": "Apply Hotfix",
+    "en_changed": false,
+    "ja": "ホットフィックスを適用"
+  },
+  "screen.modpack-update-checker.hotfix.deselect-all": {
+    "en": "Deselect All",
+    "en_changed": false,
+    "ja": "すべて選択解除"
+  },
+  "screen.modpack-update-checker.hotfix.downloading-text": {
+    "en": "Downloading %s/%s %s %s%% Completed",
+    "en_changed": false,
+    "ja": "ダウンロード中 %s/%s %s %s%% 完了しました"
+  },
+  "screen.modpack-update-checker.hotfix.estimated-time": {
+    "en": "Estimated time remaining: %s:%s:%s",
+    "en_changed": false,
+    "ja": "予想残り時間: %s:%s:%s"
+  },
+  "screen.modpack-update-checker.hotfix.hotfix-applied": {
+    "en": "Hotfix Applied",
+    "en_changed": false,
+    "ja": "ホットフィックスを適用しました"
+  },
+  "screen.modpack-update-checker.hotfix.hotfix-applied.description": {
+    "en": "You may need to restart the game.",
+    "en_changed": false,
+    "ja": "ゲームを再起動する必要がある場合があります。"
+  },
+  "screen.modpack-update-checker.hotfix.no-leaving": {
+    "en": "You may not leave this screen until the hotfix is applied.",
+    "en_changed": false,
+    "ja": "ホットフィックスが適用されるまで、この画面から出ることはできません。"
+  },
+  "screen.modpack-update-checker.hotfix.select-all": {
+    "en": "Select All",
+    "en_changed": false,
+    "ja": "すべて選択"
+  },
+  "screen.modpack-update-checker.hotfix.title": {
+    "en": "Hotfixes",
+    "en_changed": false,
+    "ja": "ホットフィックス"
+  },
+  "screen.modpack-update-checker.info.title": {
+    "en": "Info",
+    "en_changed": false,
+    "ja": "情報"
+  },
+  "screen.modpack-update-checker.missing-mods.auto-download": {
+    "en": "Auto Download",
+    "ja": "自動ダウンロード"
+  },
+  "screen.modpack-update-checker.missing-mods.downloaded.automatic": {
+    "en": "Auto-downloaded",
+    "ja": "自動ダウンロード済み"
+  },
+  "screen.modpack-update-checker.missing-mods.downloaded.client-launch": {
+    "en": "Auto-downloaded",
+    "ja": "自動ダウンロード済み"
+  },
+  "screen.modpack-update-checker.missing-mods.downloaded.manual": {
+    "en": "Found!",
+    "ja": "見つかりました！"
+  },
+  "screen.modpack-update-checker.missing-mods.title": {
+    "en": "Missing Mods!",
+    "ja": "MODが不足しています！"
+  },
+  "screen.modpack-update-checker.modpack-update.title": {
+    "en": "Changelog",
+    "en_changed": false,
+    "ja": "変更履歴"
+  },
+  "screen.modpack-update-checker.scrollable-flow.title": {
+    "en": "Scrollable Flow",
+    "ja": "スクロール可能フロー"
+  },
+  "screen.modpack-update-checker.select-world.incompatible-modpack-version": {
+    "en": "This world is not compatible with the current modpack.",
+    "ja": "このワールドは現在のMODパックと互換性がありません。"
+  },
+  "screen.modpack-update-checker.select-world.modpack-backup": {
+    "en": "This world was last played in %s %s; you are on %s %s. Please make a backup in case you experience world corruptions!",
+    "en_changed": false,
+    "ja": "このワールドが最後にプレイされたのは「%s」%sです。現在のmodpack「%s」%sでプレイするとデータが破損する恐れがあるため、バックアップを作成することをお勧めします。"
+  },
+  "screen.modpack-update-checker.select-world.modpack-backup.incompatible": {
+    "en": "This world was last played in %s %s, which is not compatible with the current version, %s %s.",
+    "en_changed": false,
+    "ja": "このワールドは最後に「%s」%sでプレイされため、「%s」%sとは互換性がありません。"
+  },
+  "title.modpack-update-checker": {
+    "en": "Modpack Update Checker",
+    "en_changed": false,
+    "ja": "Modpackアップデートチェッカー"
+  },
+  "toast.modpack-update-checker.hotfix-available": {
+    "en": "Modpack Hotfix Available",
+    "en_changed": false,
+    "ja": "Modpack のホットフィックスがあります"
+  },
+  "toast.modpack-update-checker.hotfix-available.description": {
+    "en": "Install in the modpack menu.",
+    "en_changed": false,
+    "ja": "Modpack メニューでインストールしてください。"
+  },
+  "toast.modpack-update-checker.modpack-update-available": {
+    "en": "Modpack Update Available",
+    "en_changed": false,
+    "ja": "Modpack の更新があります"
+  },
+  "toast.modpack-update-checker.modpack-update-available.description": {
+    "en": "%s -> %s",
+    "ja": "%s → %s"
+  }
+}

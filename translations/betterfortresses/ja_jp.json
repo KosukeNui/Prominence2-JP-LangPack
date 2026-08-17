@@ -1,0 +1,18 @@
+{
+  "Use /locate structure betterfortresses:fortress instead!": {
+    "en": "Use /locate structure betterfortresses:fortress instead!",
+    "ja": "代わりに /locate structure betterfortresses:fortress を使用してください！"
+  },
+  "text.autoconfig.betterfortresses-fabric-1_20.option.general.disableVanillaFortresses": {
+    "en": "Disable Vanilla Nether Fortresses",
+    "ja": "バニラのネザー要塞を無効化"
+  },
+  "text.autoconfig.betterfortresses-fabric-1_20.option.general.disableVanillaFortresses.@Tooltip": {
+    "en": "Whether vanilla Nether Fortresses should be disabled.",
+    "ja": "バニラのネザー要塞を無効化するかどうか。"
+  },
+  "text.autoconfig.betterfortresses-fabric-1_20.title": {
+    "en": "YUNG's Better Nether Fortresses",
+    "ja": "YUNG's Better Nether Fortresses"
+  }
+}

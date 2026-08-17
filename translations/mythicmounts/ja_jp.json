@@ -1,0 +1,462 @@
+{
+  "block.mythicmounts.firebird_feather": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "block.mythicmounts.firebird_feather.tooltip": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "block.mythicmounts.firebird_feather2": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "block.mythicmounts.firebird_feather2.tooltip": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "block.mythicmounts.firebird_feather3": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "block.mythicmounts.firebird_feather3.tooltip": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "block.mythicmounts.firebird_feather4": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "block.mythicmounts.firebird_feather4.tooltip": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "entity.mythicmounts.acencia": {
+    "en": "Acencia",
+    "ja": "アセンシア"
+  },
+  "entity.mythicmounts.archelon": {
+    "en": "Archelon",
+    "ja": "アーケロン"
+  },
+  "entity.mythicmounts.colelytra": {
+    "en": "Colelytra",
+    "ja": "コレリトラ"
+  },
+  "entity.mythicmounts.courierbird": {
+    "en": "Courierbird",
+    "ja": "伝令鳥"
+  },
+  "entity.mythicmounts.direwolf": {
+    "en": "Dire Wolf",
+    "ja": "ダイアウルフ"
+  },
+  "entity.mythicmounts.dragon": {
+    "en": "Dragon",
+    "ja": "ドラゴン"
+  },
+  "entity.mythicmounts.firebird": {
+    "en": "Żar-ptak",
+    "ja": "ジャル・プタク"
+  },
+  "entity.mythicmounts.geckotoalizard": {
+    "en": "Giant Geckotoa",
+    "ja": "巨大ゲッコートア"
+  },
+  "entity.mythicmounts.griffon": {
+    "en": "Griffon",
+    "ja": "グリフォン"
+  },
+  "entity.mythicmounts.moth": {
+    "en": "Giant Moth",
+    "ja": "巨大な蛾"
+  },
+  "entity.mythicmounts.netherbat": {
+    "en": "Nether Bat",
+    "ja": "ネザーコウモリ"
+  },
+  "entity.mythicmounts.nightmare": {
+    "en": "Nightmare",
+    "ja": "ナイトメア"
+  },
+  "entity.mythicmounts.nudibranch": {
+    "en": "Giant Nudibranch",
+    "ja": "巨大なウミウシ"
+  },
+  "entity.mythicmounts.ridinglizard": {
+    "en": "Riding Lizard",
+    "ja": "乗用トカゲ"
+  },
+  "item.mythicmounts.acencia_spawn_egg": {
+    "en": "Acencia Spawn Egg",
+    "ja": "アセンシアのスポーンエッグ"
+  },
+  "item.mythicmounts.archelon_spawn_egg": {
+    "en": "Archelon Spawn Egg",
+    "ja": "アーケロンのスポーンエッグ"
+  },
+  "item.mythicmounts.colelytra_spawn_egg": {
+    "en": "Colelytra Spawn Egg",
+    "ja": "コレリトラのスポーンエッグ"
+  },
+  "item.mythicmounts.courierbird_spawn_egg": {
+    "en": "Courierbird Spawn Egg",
+    "ja": "伝令鳥のスポーンエッグ"
+  },
+  "item.mythicmounts.direwolf_spawn_egg": {
+    "en": "Dire Wolf Spawn Egg",
+    "ja": "ダイアウルフのスポーンエッグ"
+  },
+  "item.mythicmounts.dragon_spawn_egg": {
+    "en": "Dragon Spawn Egg",
+    "ja": "ドラゴンのスポーンエッグ"
+  },
+  "item.mythicmounts.firebird_feather": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "item.mythicmounts.firebird_feather.tooltip": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "item.mythicmounts.firebird_feather2": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "item.mythicmounts.firebird_feather2.tooltip": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "item.mythicmounts.firebird_feather3": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "item.mythicmounts.firebird_feather3.tooltip": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "item.mythicmounts.firebird_feather4": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "item.mythicmounts.firebird_feather4.tooltip": {
+    "en": "Gleaming Feather",
+    "ja": "輝く羽根"
+  },
+  "item.mythicmounts.firebird_spawn_egg": {
+    "en": "Żar-ptak Spawn Egg",
+    "ja": "ジャル・プタクのスポーンエッグ"
+  },
+  "item.mythicmounts.geckotoalizard_spawn_egg": {
+    "en": "Giant Geckotoa Spawn Egg",
+    "ja": "巨大ゲッコートアのスポーンエッグ"
+  },
+  "item.mythicmounts.griffon_spawn_egg": {
+    "en": "Griffon Spawn Egg",
+    "ja": "グリフォンのスポーンエッグ"
+  },
+  "item.mythicmounts.moth_spawn_egg": {
+    "en": "Moth Spawn Egg",
+    "ja": "蛾のスポーンエッグ"
+  },
+  "item.mythicmounts.netherbat_spawn_egg": {
+    "en": "Nether Bat Spawn Egg",
+    "ja": "ネザーコウモリのスポーンエッグ"
+  },
+  "item.mythicmounts.nightmare_spawn_egg": {
+    "en": "Nightmare Spawn Egg",
+    "ja": "ナイトメアのスポーンエッグ"
+  },
+  "item.mythicmounts.nudibranch_spawn_egg": {
+    "en": "Nudibranch Spawn Egg",
+    "ja": "ウミウシのスポーンエッグ"
+  },
+  "item.mythicmounts.ridinglizard_spawn_egg": {
+    "en": "Riding Lizard Spawn Egg",
+    "ja": "乗用トカゲのスポーンエッグ"
+  },
+  "item.mythicmounts.summoning_staff": {
+    "en": "Summoning Staff",
+    "ja": "召喚の杖"
+  },
+  "item.mythicmounts.summoning_staff.tooltip": {
+    "en": "Summoning Staff",
+    "ja": "召喚の杖"
+  },
+  "message.mythicmounts.follow": {
+    "en": "Following",
+    "ja": "追従中"
+  },
+  "message.mythicmounts.sit": {
+    "en": "Sitting",
+    "ja": "座っている"
+  },
+  "message.mythicmounts.wander": {
+    "en": "Wandering",
+    "ja": "徘徊中"
+  },
+  "subtitles.mythicmounts.acencia_ambient": {
+    "en": "Acencia purrs",
+    "ja": "アセンシアがゴロゴロ鳴く"
+  },
+  "subtitles.mythicmounts.acencia_angry": {
+    "en": "Acencia hisses",
+    "ja": "アセンシアがシャーと威嚇する"
+  },
+  "subtitles.mythicmounts.acencia_death": {
+    "en": "Acencia dies",
+    "ja": "アセンシアが死ぬ"
+  },
+  "subtitles.mythicmounts.acencia_hurt": {
+    "en": "Acencia hurts",
+    "ja": "アセンシアがダメージを受ける"
+  },
+  "subtitles.mythicmounts.archelon_ambient": {
+    "en": "Archelon chirps",
+    "ja": "アーケロンが鳴く"
+  },
+  "subtitles.mythicmounts.archelon_angry": {
+    "en": "Archelon chirps angrily",
+    "ja": "アーケロンが怒って鳴く"
+  },
+  "subtitles.mythicmounts.archelon_death": {
+    "en": "Archelon dies",
+    "ja": "アーケロンが死ぬ"
+  },
+  "subtitles.mythicmounts.archelon_hurt": {
+    "en": "Archelon hurts",
+    "ja": "アーケロンがダメージを受ける"
+  },
+  "subtitles.mythicmounts.book_created": {
+    "en": "Book created",
+    "ja": "本が作成される"
+  },
+  "subtitles.mythicmounts.chest_equips": {
+    "en": "Chest equips",
+    "ja": "チェストを装備する"
+  },
+  "subtitles.mythicmounts.colelytra_ambient": {
+    "en": "Colelytra chatters",
+    "ja": "コレリトラがカタカタ鳴る"
+  },
+  "subtitles.mythicmounts.colelytra_angry": {
+    "en": "Colelytra chatters angrily",
+    "ja": "コレリトラが怒ってカタカタ鳴る"
+  },
+  "subtitles.mythicmounts.colelytra_death": {
+    "en": "Colelytra dies",
+    "ja": "コレリトラが死ぬ"
+  },
+  "subtitles.mythicmounts.colelytra_hurt": {
+    "en": "Colelytra hurts",
+    "ja": "コレリトラがダメージを受ける"
+  },
+  "subtitles.mythicmounts.courierbird_ambient": {
+    "en": "Courierbird squawks",
+    "ja": "伝令鳥が鳴く"
+  },
+  "subtitles.mythicmounts.courierbird_angry": {
+    "en": "Courierbird squawks angrily",
+    "ja": "伝令鳥が怒って鳴く"
+  },
+  "subtitles.mythicmounts.courierbird_death": {
+    "en": "Courierbird dies",
+    "ja": "伝令鳥が死ぬ"
+  },
+  "subtitles.mythicmounts.courierbird_hurt": {
+    "en": "Courierbird hurts",
+    "ja": "伝令鳥がダメージを受ける"
+  },
+  "subtitles.mythicmounts.direwolf_ambient": {
+    "en": "Direwolf pants",
+    "ja": "ダイアウルフが息を切らす"
+  },
+  "subtitles.mythicmounts.direwolf_angry": {
+    "en": "Direwolf growls angrily",
+    "ja": "ダイアウルフが怒って唸る"
+  },
+  "subtitles.mythicmounts.direwolf_death": {
+    "en": "Direwolf dies",
+    "ja": "ダイアウルフが死ぬ"
+  },
+  "subtitles.mythicmounts.direwolf_hurt": {
+    "en": "Direwolf hurts",
+    "ja": "ダイアウルフがダメージを受ける"
+  },
+  "subtitles.mythicmounts.dragon_ambient": {
+    "en": "Dragon snorts",
+    "ja": "ドラゴンが鼻を鳴らす"
+  },
+  "subtitles.mythicmounts.dragon_angry": {
+    "en": "Dragon growls angrily",
+    "ja": "ドラゴンが怒って唸る"
+  },
+  "subtitles.mythicmounts.dragon_death": {
+    "en": "Dragon dies",
+    "ja": "ドラゴンが死ぬ"
+  },
+  "subtitles.mythicmounts.dragon_hurt": {
+    "en": "Dragon hurts",
+    "ja": "ドラゴンがダメージを受ける"
+  },
+  "subtitles.mythicmounts.feather_drops": {
+    "en": "Feather drops",
+    "ja": "羽根が落ちる"
+  },
+  "subtitles.mythicmounts.fire": {
+    "en": "Fire crackles",
+    "ja": "炎がパチパチ鳴る"
+  },
+  "subtitles.mythicmounts.firebird_ambient": {
+    "en": "Firebird squawks",
+    "ja": "ジャル・プタクが鳴く"
+  },
+  "subtitles.mythicmounts.firebird_angry": {
+    "en": "Firebird squawks angrily",
+    "ja": "ジャル・プタクが怒って鳴く"
+  },
+  "subtitles.mythicmounts.firebird_death": {
+    "en": "Firebird dies",
+    "ja": "ジャル・プタクが死ぬ"
+  },
+  "subtitles.mythicmounts.firebird_hurt": {
+    "en": "Firebird hurts",
+    "ja": "ジャル・プタクがダメージを受ける"
+  },
+  "subtitles.mythicmounts.griffon_ambient": {
+    "en": "Griffon cries",
+    "ja": "グリフォンが鳴く"
+  },
+  "subtitles.mythicmounts.griffon_angry": {
+    "en": "Griffon cries angrily",
+    "ja": "グリフォンが怒って鳴く"
+  },
+  "subtitles.mythicmounts.griffon_death": {
+    "en": "Griffon dies",
+    "ja": "グリフォンが死ぬ"
+  },
+  "subtitles.mythicmounts.griffon_hurt": {
+    "en": "Griffon hurts",
+    "ja": "グリフォンがダメージを受ける"
+  },
+  "subtitles.mythicmounts.groundlizard_ambient": {
+    "en": "Geckotoa lizard grunts",
+    "ja": "ゲッコートアがうなる"
+  },
+  "subtitles.mythicmounts.groundlizard_angry": {
+    "en": "Geckotoa lizard bellows angrily",
+    "ja": "ゲッコートアが怒って吠える"
+  },
+  "subtitles.mythicmounts.groundlizard_death": {
+    "en": "Geckotoa lizard dies",
+    "ja": "ゲッコートアが死ぬ"
+  },
+  "subtitles.mythicmounts.groundlizard_hurt": {
+    "en": "Geckotoa lizard hurts",
+    "ja": "ゲッコートアがダメージを受ける"
+  },
+  "subtitles.mythicmounts.jump": {
+    "en": "Footsteps",
+    "ja": "足音"
+  },
+  "subtitles.mythicmounts.moth_ambient": {
+    "en": "Moth squeaks",
+    "ja": "蛾が鳴く"
+  },
+  "subtitles.mythicmounts.moth_angry": {
+    "en": "Moth squeaks angrily",
+    "ja": "蛾が怒って鳴く"
+  },
+  "subtitles.mythicmounts.moth_death": {
+    "en": "Moth dies",
+    "ja": "蛾が死ぬ"
+  },
+  "subtitles.mythicmounts.moth_hurt": {
+    "en": "Moth hurts",
+    "ja": "蛾がダメージを受ける"
+  },
+  "subtitles.mythicmounts.netherbat_ambient": {
+    "en": "Bat squeaks",
+    "ja": "コウモリが鳴く"
+  },
+  "subtitles.mythicmounts.netherbat_angry": {
+    "en": "Bat squeaks angrily",
+    "ja": "コウモリが怒って鳴く"
+  },
+  "subtitles.mythicmounts.netherbat_death": {
+    "en": "Nether bat dies",
+    "ja": "ネザーコウモリが死ぬ"
+  },
+  "subtitles.mythicmounts.netherbat_hurt": {
+    "en": "Bat hurts",
+    "ja": "コウモリがダメージを受ける"
+  },
+  "subtitles.mythicmounts.nightmare_ambient": {
+    "en": "Nightmare whinnies",
+    "ja": "ナイトメアがいななく"
+  },
+  "subtitles.mythicmounts.nightmare_angry": {
+    "en": "Nightmare whinnies angrily",
+    "ja": "ナイトメアが怒っていななく"
+  },
+  "subtitles.mythicmounts.nightmare_death": {
+    "en": "Nightmare dies",
+    "ja": "ナイトメアが死ぬ"
+  },
+  "subtitles.mythicmounts.nightmare_hurt": {
+    "en": "Nightmare hurts",
+    "ja": "ナイトメアがダメージを受ける"
+  },
+  "subtitles.mythicmounts.nudibranch_ambient": {
+    "en": "Nudibranch burbles",
+    "ja": "ウミウシがぶくぶく鳴る"
+  },
+  "subtitles.mythicmounts.nudibranch_angry": {
+    "en": "Nudibranch burbles angrily",
+    "ja": "ウミウシが怒ってぶくぶく鳴る"
+  },
+  "subtitles.mythicmounts.nudibranch_death": {
+    "en": "Nudibranch dies",
+    "ja": "ウミウシが死ぬ"
+  },
+  "subtitles.mythicmounts.nudibranch_hurt": {
+    "en": "Nudibranch hurts",
+    "ja": "ウミウシがダメージを受ける"
+  },
+  "subtitles.mythicmounts.ridinglizard_ambient": {
+    "en": "Riding Lizard cries",
+    "ja": "乗用トカゲが鳴く"
+  },
+  "subtitles.mythicmounts.ridinglizard_angry": {
+    "en": "Riding Lizard cries angrily",
+    "ja": "乗用トカゲが怒って鳴く"
+  },
+  "subtitles.mythicmounts.ridinglizard_death": {
+    "en": "Riding Lizard dies",
+    "ja": "乗用トカゲが死ぬ"
+  },
+  "subtitles.mythicmounts.ridinglizard_hurt": {
+    "en": "Riding Lizard hurts",
+    "ja": "乗用トカゲがダメージを受ける"
+  },
+  "subtitles.mythicmounts.summoning_staff_fails": {
+    "en": "Summoning staff fails",
+    "ja": "召喚の杖が失敗する"
+  },
+  "subtitles.mythicmounts.summoning_staff_links": {
+    "en": "Summoning staff links",
+    "ja": "召喚の杖が紐づく"
+  },
+  "subtitles.mythicmounts.summoning_staff_teleports": {
+    "en": "Summoning staff teleports",
+    "ja": "召喚の杖がテレポートする"
+  },
+  "subtitles.mythicmounts.wing_flap": {
+    "en": "Wing flaps",
+    "ja": "羽ばたき"
+  },
+  "subtitles.mythicmounts.wing_whir": {
+    "en": "Wing whirs",
+    "ja": "羽音"
+  }
+}

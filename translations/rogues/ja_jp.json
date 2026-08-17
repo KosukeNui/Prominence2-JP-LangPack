@@ -1,0 +1,398 @@
+{
+  "advancements.rpg_series.path_choose_rogue.description": {
+    "en": "Create a Rogue Handbook",
+    "ja": "ローグの手引書を作成する"
+  },
+  "advancements.rpg_series.path_choose_rogue.title": {
+    "en": "Path of Tricks",
+    "ja": "策略の道"
+  },
+  "advancements.rpg_series.path_choose_warrior.description": {
+    "en": "Create a Warrior's Codex",
+    "ja": "戦士の規範書を作成する"
+  },
+  "advancements.rpg_series.path_choose_warrior.title": {
+    "en": "Path of Strength",
+    "ja": "力の道"
+  },
+  "advancements.rpg_series.spell_master_rogue.description": {
+    "en": "Obtain all Rogue skills",
+    "ja": "ローグのスキルを全て習得する"
+  },
+  "advancements.rpg_series.spell_master_rogue.title": {
+    "en": "Master of Deception",
+    "ja": "欺瞞の達人"
+  },
+  "advancements.rpg_series.spell_master_warrior.description": {
+    "en": "Obtain all Warrior skills",
+    "ja": "戦士のスキルを全て習得する"
+  },
+  "advancements.rpg_series.spell_master_warrior.title": {
+    "en": "Rampage!",
+    "ja": "大暴れ！"
+  },
+  "advancements.rpg_series.spell_novice_rogue.description": {
+    "en": "Obtain your first Rogue skill",
+    "ja": "初めてのローグのスキルを習得する"
+  },
+  "advancements.rpg_series.spell_novice_rogue.title": {
+    "en": "Sinister Intentions",
+    "ja": "邪悪な企み"
+  },
+  "advancements.rpg_series.spell_novice_warrior.description": {
+    "en": "Obtain your first Warrior skill",
+    "ja": "初めての戦士のスキルを習得する"
+  },
+  "advancements.rpg_series.spell_novice_warrior.title": {
+    "en": "Taste for Blood",
+    "ja": "血への渇望"
+  },
+  "block.rogues.arms_workbench": {
+    "en": "Arms Station",
+    "ja": "武器ステーション"
+  },
+  "block.rogues.arms_workbench.hint": {
+    "en": "Workbench for Arms Merchant Villagers.",
+    "ja": "武器商人村人用の作業台。"
+  },
+  "effect.rogues.charge": {
+    "en": "Charge",
+    "ja": "突撃"
+  },
+  "effect.rogues.charge.description": {
+    "en": "Increases movement speed",
+    "ja": "移動速度を上昇させる"
+  },
+  "effect.rogues.demoralize": {
+    "en": "Demoralized",
+    "ja": "士気低下"
+  },
+  "effect.rogues.demoralize.description": {
+    "en": "Reduces attack damage",
+    "ja": "攻撃力を低下させる"
+  },
+  "effect.rogues.shadow_step": {
+    "en": "Shadowstep",
+    "ja": "シャドウステップ"
+  },
+  "effect.rogues.shadow_step.description": {
+    "en": "Untraceable",
+    "ja": "追跡不可能"
+  },
+  "effect.rogues.shatter": {
+    "en": "Shattered Armor",
+    "ja": "防具破砕"
+  },
+  "effect.rogues.shatter.description": {
+    "en": "Reduces armor",
+    "ja": "防御力を低下させる"
+  },
+  "effect.rogues.shock": {
+    "en": "Stunned",
+    "ja": "スタン"
+  },
+  "effect.rogues.shock.description": {
+    "en": "Prevents movement and actions",
+    "ja": "移動と行動を封じる"
+  },
+  "effect.rogues.slice_and_dice": {
+    "en": "Slice & Dice",
+    "ja": "スライス＆ダイス"
+  },
+  "effect.rogues.slice_and_dice.description": {
+    "en": "Increases attack damage",
+    "ja": "攻撃力を上昇させる"
+  },
+  "effect.rogues.stealth": {
+    "en": "Stealth",
+    "ja": "ステルス"
+  },
+  "effect.rogues.stealth.description": {
+    "en": "Invisible to enemies",
+    "ja": "敵から見えなくなる"
+  },
+  "entity.minecraft.villager.arms_merchant": {
+    "en": "Arms Dealer",
+    "ja": "武器商人"
+  },
+  "entity.minecraft.villager.rogues:arms_merchant": {
+    "en": "Arms Dealer",
+    "ja": "武器商人"
+  },
+  "item.rogues.aeternium_dagger": {
+    "en": "Aeternium Dagger",
+    "ja": "エターニウムダガー"
+  },
+  "item.rogues.aeternium_double_axe": {
+    "en": "Aeternium Double Axe",
+    "ja": "エターニウム双斧"
+  },
+  "item.rogues.aeternium_glaive": {
+    "en": "Aeternium Glaive",
+    "ja": "エターニウムグレイブ"
+  },
+  "item.rogues.aeternium_sickle": {
+    "en": "Aeternium Sickle",
+    "ja": "エターニウムシックル"
+  },
+  "item.rogues.assassin_armor_chest": {
+    "en": "Assassin Tunic",
+    "ja": "アサシンのチュニック"
+  },
+  "item.rogues.assassin_armor_feet": {
+    "en": "Assassin Boots",
+    "ja": "アサシンのブーツ"
+  },
+  "item.rogues.assassin_armor_head": {
+    "en": "Assassin Mask",
+    "ja": "アサシンのマスク"
+  },
+  "item.rogues.assassin_armor_legs": {
+    "en": "Assassin Pants",
+    "ja": "アサシンのパンツ"
+  },
+  "item.rogues.berserker_armor_chest": {
+    "en": "Berserker Chestplate",
+    "ja": "バーサーカーのチェストプレート"
+  },
+  "item.rogues.berserker_armor_feet": {
+    "en": "Berserker Boots",
+    "ja": "バーサーカーのブーツ"
+  },
+  "item.rogues.berserker_armor_head": {
+    "en": "Berserker Helmet",
+    "ja": "バーサーカーのヘルメット"
+  },
+  "item.rogues.berserker_armor_legs": {
+    "en": "Berserker Leggings",
+    "ja": "バーサーカーのレギンス"
+  },
+  "item.rogues.diamond_dagger": {
+    "en": "Diamond Dagger",
+    "ja": "ダイヤモンドダガー"
+  },
+  "item.rogues.diamond_double_axe": {
+    "en": "Diamond Double Axe",
+    "ja": "ダイヤモンド双斧"
+  },
+  "item.rogues.diamond_glaive": {
+    "en": "Diamond Glaive",
+    "ja": "ダイヤモンドグレイブ"
+  },
+  "item.rogues.diamond_sickle": {
+    "en": "Diamond Sickle",
+    "ja": "ダイヤモンドシックル"
+  },
+  "item.rogues.flint_dagger": {
+    "en": "Flint Dagger",
+    "ja": "フリントダガー"
+  },
+  "item.rogues.golden_dagger": {
+    "en": "Golden Dagger",
+    "ja": "金のダガー"
+  },
+  "item.rogues.golden_double_axe": {
+    "en": "Golden Double Axe",
+    "ja": "金の双斧"
+  },
+  "item.rogues.golden_glaive": {
+    "en": "Golden Glaive",
+    "ja": "金のグレイブ"
+  },
+  "item.rogues.golden_sickle": {
+    "en": "Golden Sickle",
+    "ja": "金のシックル"
+  },
+  "item.rogues.iron_dagger": {
+    "en": "Iron Dagger",
+    "ja": "鉄のダガー"
+  },
+  "item.rogues.iron_double_axe": {
+    "en": "Iron Double Axe",
+    "ja": "鉄の双斧"
+  },
+  "item.rogues.iron_glaive": {
+    "en": "Iron Glaive",
+    "ja": "鉄のグレイブ"
+  },
+  "item.rogues.iron_sickle": {
+    "en": "Iron Sickle",
+    "ja": "鉄のシックル"
+  },
+  "item.rogues.netherite_assassin_armor_chest": {
+    "en": "Netherite Assassin Tunic",
+    "ja": "ネザライトアサシンのチュニック"
+  },
+  "item.rogues.netherite_assassin_armor_feet": {
+    "en": "Netherite Assassin Boots",
+    "ja": "ネザライトアサシンのブーツ"
+  },
+  "item.rogues.netherite_assassin_armor_head": {
+    "en": "Netherite Assassin Mask",
+    "ja": "ネザライトアサシンのマスク"
+  },
+  "item.rogues.netherite_assassin_armor_legs": {
+    "en": "Netherite Assassin Pants",
+    "ja": "ネザライトアサシンのパンツ"
+  },
+  "item.rogues.netherite_berserker_armor_chest": {
+    "en": "Netherite Berserker Chestplate",
+    "ja": "ネザライトバーサーカーのチェストプレート"
+  },
+  "item.rogues.netherite_berserker_armor_feet": {
+    "en": "Netherite Berserker Boots",
+    "ja": "ネザライトバーサーカーのブーツ"
+  },
+  "item.rogues.netherite_berserker_armor_head": {
+    "en": "Netherite Berserker Helmet",
+    "ja": "ネザライトバーサーカーのヘルメット"
+  },
+  "item.rogues.netherite_berserker_armor_legs": {
+    "en": "Netherite Berserker Leggings",
+    "ja": "ネザライトバーサーカーのレギンス"
+  },
+  "item.rogues.netherite_dagger": {
+    "en": "Netherite Dagger",
+    "ja": "ネザライトダガー"
+  },
+  "item.rogues.netherite_double_axe": {
+    "en": "Netherite Double Axe",
+    "ja": "ネザライト双斧"
+  },
+  "item.rogues.netherite_glaive": {
+    "en": "Netherite Glaive",
+    "ja": "ネザライトグレイブ"
+  },
+  "item.rogues.netherite_sickle": {
+    "en": "Netherite Sickle",
+    "ja": "ネザライトシックル"
+  },
+  "item.rogues.rogue_armor_chest": {
+    "en": "Rogue Tunic",
+    "ja": "ローグのチュニック"
+  },
+  "item.rogues.rogue_armor_feet": {
+    "en": "Rogue Boots",
+    "ja": "ローグのブーツ"
+  },
+  "item.rogues.rogue_armor_head": {
+    "en": "Rogue Mask",
+    "ja": "ローグのマスク"
+  },
+  "item.rogues.rogue_armor_legs": {
+    "en": "Rogue Pants",
+    "ja": "ローグのパンツ"
+  },
+  "item.rogues.rogue_spell_book": {
+    "en": "Rogue Handbook",
+    "ja": "ローグの手引書"
+  },
+  "item.rogues.ruby_dagger": {
+    "en": "Ruby Dagger",
+    "ja": "ルビーのダガー"
+  },
+  "item.rogues.ruby_double_axe": {
+    "en": "Ruby Double Axe",
+    "ja": "ルビーの双斧"
+  },
+  "item.rogues.ruby_glaive": {
+    "en": "Ruby Glaive",
+    "ja": "ルビーのグレイブ"
+  },
+  "item.rogues.ruby_sickle": {
+    "en": "Ruby Sickle",
+    "ja": "ルビーのシックル"
+  },
+  "item.rogues.stone_double_axe": {
+    "en": "Stone Double Axe",
+    "ja": "石の双斧"
+  },
+  "item.rogues.warrior_armor_chest": {
+    "en": "Warrior Chestplate",
+    "ja": "戦士のチェストプレート"
+  },
+  "item.rogues.warrior_armor_feet": {
+    "en": "Warrior Boots",
+    "ja": "戦士のブーツ"
+  },
+  "item.rogues.warrior_armor_head": {
+    "en": "Warrior Helmet",
+    "ja": "戦士のヘルメット"
+  },
+  "item.rogues.warrior_armor_legs": {
+    "en": "Warrior Leggings",
+    "ja": "戦士のレギンス"
+  },
+  "item.rogues.warrior_spell_book": {
+    "en": "Warriors' Codex",
+    "ja": "戦士の規範書"
+  },
+  "itemGroup.rogues.general": {
+    "en": "Rogues & Warriors",
+    "ja": "Rogues & Warriors"
+  },
+  "spell.rogues.charge.description": {
+    "en": "Increases movement speed and knockback resistance, frees you from movement impairing effects, lasts for {effect_duration} sec.",
+    "ja": "移動速度とノックバック耐性を上昇させ、移動阻害効果から解放する。{effect_duration}秒間持続。"
+  },
+  "spell.rogues.charge.name": {
+    "en": "Charge",
+    "ja": "突撃"
+  },
+  "spell.rogues.shadow_step.description": {
+    "en": "Step through the shadows to appear behind your target.",
+    "ja": "影を通り抜け、対象の背後に現れる。"
+  },
+  "spell.rogues.shadow_step.name": {
+    "en": "Shadowstep",
+    "ja": "シャドウステップ"
+  },
+  "spell.rogues.shock_powder.description": {
+    "en": "Stuns nearby enemies for {effect_duration} sec.",
+    "ja": "近くの敵を{effect_duration}秒間スタンさせる。"
+  },
+  "spell.rogues.shock_powder.name": {
+    "en": "Shock Powder",
+    "ja": "ショックパウダー"
+  },
+  "spell.rogues.shout.description": {
+    "en": "Shout at nearby enemies, reducing their attack damage by {damage_reduction} for {effect_duration} sec, and dealing a small amount of damage.",
+    "ja": "近くの敵に向かって叫び、{effect_duration}秒間攻撃力を{damage_reduction}減少させ、少量のダメージを与える。"
+  },
+  "spell.rogues.shout.name": {
+    "en": "Demoralizing Shout",
+    "ja": "士気を下げる叫び"
+  },
+  "spell.rogues.slice_and_dice.description": {
+    "en": "Enter a battle trance, during which your attacks will each grant extra power, stacking up to {max_stack} times. Expires after {effect_duration} sec.",
+    "ja": "戦いの恍惚状態に入り、攻撃するたびに追加の力を得る（最大{max_stack}スタック）。{effect_duration}秒後に効果が切れる。"
+  },
+  "spell.rogues.slice_and_dice.name": {
+    "en": "Slice & Dice",
+    "ja": "スライス＆ダイス"
+  },
+  "spell.rogues.throw.description": {
+    "en": "Throw your weapon at the target, dealing {damage} damage and reducing their armor by {armor_reduction} for {effect_duration} sec.",
+    "ja": "対象に武器を投げつけ、{damage}のダメージを与えつつ{effect_duration}秒間防御力を{armor_reduction}減少させる。"
+  },
+  "spell.rogues.throw.name": {
+    "en": "Shattering Throw",
+    "ja": "シャタリングスロー"
+  },
+  "spell.rogues.vanish.description": {
+    "en": "Vanish from sight, entering stealth for {effect_duration} sec. Performing any action or taking damage will break the effect.",
+    "ja": "姿を消し、{effect_duration}秒間ステルス状態に入る。何らかの行動をするかダメージを受けると効果が解除される。"
+  },
+  "spell.rogues.vanish.name": {
+    "en": "Vanish",
+    "ja": "ヴァニッシュ"
+  },
+  "spell.rogues.whirlwind.description": {
+    "en": "Hold to spin around, dealing {damage} damage per second, to nearby enemies.",
+    "ja": "長押しで回転し、近くの敵に毎秒{damage}のダメージを与える。"
+  },
+  "spell.rogues.whirlwind.name": {
+    "en": "Whirlwind",
+    "ja": "ワールウィンド"
+  }
+}

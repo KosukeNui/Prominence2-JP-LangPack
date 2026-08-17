@@ -1,0 +1,1722 @@
+{
+  "emi.category.emi_loot.archaeology_drops": {
+    "en": "Archaeology Loot",
+    "ja": "考古学ドロップ"
+  },
+  "emi.category.emi_loot.block_drops": {
+    "en": "Block Drops",
+    "ja": "ブロックドロップ"
+  },
+  "emi.category.emi_loot.chest_loot": {
+    "en": "Chest Loot",
+    "ja": "チェストのお宝"
+  },
+  "emi.category.emi_loot.gameplay_drops": {
+    "en": "Gameplay Drops",
+    "ja": "ゲームプレイドロップ"
+  },
+  "emi.category.emi_loot.mob_drops": {
+    "en": "Mob Drops",
+    "ja": "Mobドロップ"
+  },
+  "emi.category.emi_loot.trial_chamber": {
+    "en": "Trial Chamber Loot",
+    "ja": "トライアルチェンバーのお宝"
+  },
+  "emi_loot.and": {
+    "en": " & ",
+    "ja": " と "
+  },
+  "emi_loot.archaeology.minecraft:archaeology/desert_pyramid": {
+    "en": "Desert Pyramid",
+    "ja": "砂漠のピラミッド"
+  },
+  "emi_loot.archaeology.minecraft:archaeology/desert_well": {
+    "en": "Desert Well",
+    "ja": "砂漠の井戸"
+  },
+  "emi_loot.archaeology.minecraft:archaeology/ocean_ruin_cold": {
+    "en": "Cold Ocean Ruins",
+    "ja": "寒い海の遺跡"
+  },
+  "emi_loot.archaeology.minecraft:archaeology/ocean_ruin_warm": {
+    "en": "Warm Ocean Ruins",
+    "ja": "暖かい海の遺跡"
+  },
+  "emi_loot.archaeology.minecraft:archaeology/trail_ruins_common": {
+    "en": "Common Trail Ruins",
+    "ja": "痕跡の遺跡（一般）"
+  },
+  "emi_loot.archaeology.minecraft:archaeology/trail_ruins_rare": {
+    "en": "Rare Trail Ruins",
+    "ja": "痕跡の遺跡（レア）"
+  },
+  "emi_loot.archaeology.unknown": {
+    "en": "Unknown",
+    "ja": "不明"
+  },
+  "emi_loot.archaeology.unknown_archaeology": {
+    "en": "%s Archaeology Findings",
+    "ja": "%s 考古学的発見物"
+  },
+  "emi_loot.axe.diamond": {
+    "en": "Needs or prefers a diamond+ axe",
+    "ja": "ダイヤモンド以上の斧が必要、または優先"
+  },
+  "emi_loot.axe.iron": {
+    "en": "Needs or prefers a iron+ axe",
+    "ja": "鉄以上の斧が必要、または優先"
+  },
+  "emi_loot.axe.netherite": {
+    "en": "Needs or prefers a netherite+ axe",
+    "ja": "ネザライト以上の斧が必要、または優先"
+  },
+  "emi_loot.axe.stone": {
+    "en": "Needs or prefers a stone+ axe",
+    "ja": "石以上の斧が必要、または優先"
+  },
+  "emi_loot.axe.wood": {
+    "en": "Needs or prefers any axe",
+    "ja": "任意の斧が必要、または優先"
+  },
+  "emi_loot.block_predicate.base": {
+    "en": "a block %s",
+    "ja": "ブロック %s"
+  },
+  "emi_loot.block_predicate.list_1": {
+    "en": "that is %s",
+    "ja": "%s であるもの"
+  },
+  "emi_loot.block_predicate.nbt": {
+    "en": "with nbt matching %s",
+    "ja": "%s に一致するNBTを持つもの"
+  },
+  "emi_loot.block_predicate.tag": {
+    "en": "in tag %s",
+    "ja": "タグ %s に含まれるもの"
+  },
+  "emi_loot.chest.minecraft:chests/abandoned_mineshaft": {
+    "en": "Abandoned Mineshaft Chest",
+    "ja": "廃坑のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/ancient_city": {
+    "en": "Ancient City Chest",
+    "ja": "古代都市のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/ancient_city_ice_box": {
+    "en": "Ancient City Icebox Chest",
+    "ja": "古代都市の氷室チェスト"
+  },
+  "emi_loot.chest.minecraft:chests/bastion_bridge": {
+    "en": "Bastion Bridge Unit Chest",
+    "ja": "砦の遺跡・橋のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/bastion_hoglin_stable": {
+    "en": "Bastion Hoglin Stable Chest",
+    "ja": "砦の遺跡・ホグリン厩舎のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/bastion_other": {
+    "en": "Bastion Misc. Chest",
+    "ja": "砦の遺跡・その他のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/bastion_treasure": {
+    "en": "Bastion Treasure Chest",
+    "ja": "砦の遺跡・宝物庫のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/buried_treasure": {
+    "en": "Buried Treasure",
+    "ja": "埋められた宝"
+  },
+  "emi_loot.chest.minecraft:chests/desert_pyramid": {
+    "en": "Desert Temple Chest",
+    "ja": "砂漠の寺院のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/end_city_treasure": {
+    "en": "End City Treasure",
+    "ja": "エンドシティの財宝"
+  },
+  "emi_loot.chest.minecraft:chests/igloo_chest": {
+    "en": "Igloo Chest",
+    "ja": "イグルーのチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/jungle_temple": {
+    "en": "Jungle Temple Chest",
+    "ja": "ジャングルの寺院のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/jungle_temple_dispenser": {
+    "en": "Jungle Temple Dispenser",
+    "ja": "ジャングルの寺院のディスペンサー"
+  },
+  "emi_loot.chest.minecraft:chests/nether_bridge": {
+    "en": "Nether Fortress Chest",
+    "ja": "ネザー要塞のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/pillager_outpost": {
+    "en": "Pillager Outpost Chest",
+    "ja": "略奪者の前哨基地のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/ruined_portal": {
+    "en": "Ruined Portal Chest",
+    "ja": "廃れたポータルのチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/shipwreck_map": {
+    "en": "Shipwreck Map Chest",
+    "ja": "難破船の地図チェスト"
+  },
+  "emi_loot.chest.minecraft:chests/shipwreck_supply": {
+    "en": "Shipwreck Supplies Chest",
+    "ja": "難破船の物資チェスト"
+  },
+  "emi_loot.chest.minecraft:chests/shipwreck_treasure": {
+    "en": "Shipwreck Treasure Chest",
+    "ja": "難破船の財宝チェスト"
+  },
+  "emi_loot.chest.minecraft:chests/simple_dungeon": {
+    "en": "Dungeon Chest",
+    "ja": "ダンジョンのチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/spawn_bonus_chest": {
+    "en": "Spawn Bonus Chest",
+    "ja": "スポーンボーナスチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/stronghold_corridor": {
+    "en": "Stronghold Corridor Chest",
+    "ja": "要塞の回廊のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/stronghold_crossing": {
+    "en": "Stronghold Crossings Chest",
+    "ja": "要塞の交差路のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/stronghold_library": {
+    "en": "Stronghold Library Chest",
+    "ja": "要塞の図書館のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/underwater_ruin_big": {
+    "en": "Large Underwater Ruins Chest",
+    "ja": "大きな水中遺跡のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/underwater_ruin_small": {
+    "en": "Small Underwater Ruins Chest",
+    "ja": "小さな水中遺跡のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_armorer": {
+    "en": "Armorer's Chest",
+    "ja": "防具鍛冶のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_butcher": {
+    "en": "Butcher's Chest",
+    "ja": "肉屋のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_cartographer": {
+    "en": "Cartographer's Chest",
+    "ja": "地図職人のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_desert_house": {
+    "en": "Desert House Chest",
+    "ja": "砂漠の家のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_fisher": {
+    "en": "Fisherman's Chest",
+    "ja": "漁師のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_fletcher": {
+    "en": "Fletcher's Chest",
+    "ja": "矢師のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_mason": {
+    "en": "Mason's Chest",
+    "ja": "石工のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_plains_house": {
+    "en": "Plains House Chest",
+    "ja": "平原の家のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_savanna_house": {
+    "en": "Savanna House Chest",
+    "ja": "サバンナの家のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_shepherd": {
+    "en": "Shepherd's Chest",
+    "ja": "羊飼いのチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_snowy_house": {
+    "en": "Snowy House Chest",
+    "ja": "雪原の家のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_taiga_house": {
+    "en": "Taiga House Chest",
+    "ja": "針葉樹林の家のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_tannery": {
+    "en": "Leatherworker's Chest",
+    "ja": "革細工師のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_temple": {
+    "en": "Cleric's Chest",
+    "ja": "聖職者のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_toolsmith": {
+    "en": "Toolsmith's Chest",
+    "ja": "道具鍛冶のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/village/village_weaponsmith": {
+    "en": "Weaponsmith's Chest",
+    "ja": "武器鍛冶のチェスト"
+  },
+  "emi_loot.chest.minecraft:chests/woodland_mansion": {
+    "en": "Woodland Mansion Chest",
+    "ja": "森の洋館のチェスト"
+  },
+  "emi_loot.chest.unknown": {
+    "en": "Unknown",
+    "ja": "不明"
+  },
+  "emi_loot.chest.unknown_chest": {
+    "en": "%s Loot Chest",
+    "ja": "%s のお宝チェスト"
+  },
+  "emi_loot.color_name": {
+    "en": "%1$s %2$s",
+    "ja": "%1$s %2$s"
+  },
+  "emi_loot.condition.all_of": {
+    "en": "%s",
+    "ja": "%s"
+  },
+  "emi_loot.condition.all_of_2": {
+    "en": "%1$s and %2$s",
+    "ja": "%1$s かつ %2$s"
+  },
+  "emi_loot.condition.all_of_3": {
+    "en": "%s, ",
+    "ja": "%s、"
+  },
+  "emi_loot.condition.all_of_3a": {
+    "en": "%s, and ",
+    "ja": "%s、かつ"
+  },
+  "emi_loot.condition.any_of": {
+    "en": "%s",
+    "ja": "%s"
+  },
+  "emi_loot.condition.any_of_2": {
+    "en": "%1$s or %2$s",
+    "ja": "%1$s または %2$s"
+  },
+  "emi_loot.condition.any_of_3": {
+    "en": "%s, ",
+    "ja": "%s、"
+  },
+  "emi_loot.condition.any_of_3a": {
+    "en": "%s, or ",
+    "ja": "%s、または"
+  },
+  "emi_loot.condition.blockstate": {
+    "en": "Needs a block %s",
+    "ja": "ブロック %s が必要"
+  },
+  "emi_loot.condition.blockstate.block": {
+    "en": "that is %s",
+    "ja": "%s であるもの"
+  },
+  "emi_loot.condition.chance": {
+    "en": "Drops %s%% of the time",
+    "ja": "%s%%の確率でドロップ"
+  },
+  "emi_loot.condition.chance_looting": {
+    "en": "%1$s%% + %2$s%% per lvl of looting",
+    "ja": "%1$s%% + 幸運Lvごとに%2$s%%"
+  },
+  "emi_loot.condition.creeper": {
+    "en": "Drops when this mob is blown up by a charged creeper",
+    "ja": "帯電したクリーパーに爆破された場合にドロップ"
+  },
+  "emi_loot.condition.damage_source": {
+    "en": "Killed by %s",
+    "ja": "%s に倒された場合"
+  },
+  "emi_loot.condition.direct_drop": {
+    "en": "Directly dropped without using a loot table",
+    "ja": "ルートテーブルを使わずに直接ドロップ"
+  },
+  "emi_loot.condition.entity_props": {
+    "en": "Drops when %s",
+    "ja": "%s の場合にドロップ"
+  },
+  "emi_loot.condition.entity_scores": {
+    "en": "drops if an entity has a certain scoreboard score",
+    "ja": "エンティティが特定のスコアボードスコアを持つ場合にドロップ"
+  },
+  "emi_loot.condition.invert": {
+    "en": "NOT: %s",
+    "ja": "NOT: %s"
+  },
+  "emi_loot.condition.killed_player": {
+    "en": "Drops when killed by a player",
+    "ja": "プレイヤーに倒された場合にドロップ"
+  },
+  "emi_loot.condition.location": {
+    "en": "Drops in certain locations/multiblocks %s",
+    "ja": "特定の場所/マルチブロック %s でドロップ"
+  },
+  "emi_loot.condition.match_tool": {
+    "en": "Needs item %s",
+    "ja": "アイテム %s が必要"
+  },
+  "emi_loot.condition.raining_false": {
+    "en": "Drops when it is not raining",
+    "ja": "雨が降っていないときにドロップ"
+  },
+  "emi_loot.condition.raining_true": {
+    "en": "Drops when it is raining",
+    "ja": "雨が降っているときにドロップ"
+  },
+  "emi_loot.condition.reference": {
+    "en": "Dropped if custom un-parsable predicate %s is met",
+    "ja": "解析不能なカスタム条件 %s を満たす場合にドロップ"
+  },
+  "emi_loot.condition.spawns_with": {
+    "en": "Drops if it was spawned naturally with the mob",
+    "ja": "そのMobと自然に一緒にスポーンした場合にドロップ"
+  },
+  "emi_loot.condition.survives_explosion": {
+    "en": "Must survive explosion",
+    "ja": "爆発に耐える必要あり"
+  },
+  "emi_loot.condition.table_bonus": {
+    "en": "Drops increased with %s",
+    "ja": "%s によりドロップ量が増加"
+  },
+  "emi_loot.condition.thundering_false": {
+    "en": "Drops when it is not thundering",
+    "ja": "雷が鳴っていないときにドロップ"
+  },
+  "emi_loot.condition.thundering_true": {
+    "en": "Drops when it is thundering",
+    "ja": "雷が鳴っているときにドロップ"
+  },
+  "emi_loot.condition.time_check": {
+    "en": "Dropped if the time is %s",
+    "ja": "時刻が %s の場合にドロップ"
+  },
+  "emi_loot.condition.time_check_period": {
+    "en": "Dropped if the time in a %1$s tick period is %2$s",
+    "ja": "%1$s ティック周期中の時刻が %2$s の場合にドロップ"
+  },
+  "emi_loot.condition.value_check": {
+    "en": "Dropped if %1$s is %2$s",
+    "ja": "%1$s が %2$s の場合にドロップ"
+  },
+  "emi_loot.condition.weather_check": {
+    "en": "Only dropped if it is %s",
+    "ja": "%s の場合のみドロップ"
+  },
+  "emi_loot.condition.weather_check.raining_false": {
+    "en": "not raining",
+    "ja": "雨が降っていない"
+  },
+  "emi_loot.condition.weather_check.raining_true": {
+    "en": "raining",
+    "ja": "雨が降っている"
+  },
+  "emi_loot.condition.weather_check.thundering_false": {
+    "en": "not thundering",
+    "ja": "雷が鳴っていない"
+  },
+  "emi_loot.condition.weather_check.thundering_true": {
+    "en": "thundering",
+    "ja": "雷が鳴っている"
+  },
+  "emi_loot.condition.wither_kill": {
+    "en": "Mobs killed by the Wither drop this",
+    "ja": "ウィザーに倒されたMobがこれをドロップ"
+  },
+  "emi_loot.damage_predicate.bypass_armor_false": {
+    "en": "non-armor-piercing damage",
+    "ja": "防具貫通ではないダメージ"
+  },
+  "emi_loot.damage_predicate.bypass_armor_true": {
+    "en": "armor-piercing damage",
+    "ja": "防具貫通ダメージ"
+  },
+  "emi_loot.damage_predicate.explosion_false": {
+    "en": "a non-explosion",
+    "ja": "爆発ではないもの"
+  },
+  "emi_loot.damage_predicate.explosion_true": {
+    "en": "an explosion",
+    "ja": "爆発"
+  },
+  "emi_loot.damage_predicate.fire_false": {
+    "en": "non-fire damage",
+    "ja": "火属性でないダメージ"
+  },
+  "emi_loot.damage_predicate.fire_true": {
+    "en": "fire damage",
+    "ja": "火属性ダメージ"
+  },
+  "emi_loot.damage_predicate.lightning_false": {
+    "en": "non-lightning damage",
+    "ja": "雷属性でないダメージ"
+  },
+  "emi_loot.damage_predicate.lightning_true": {
+    "en": "lightning damage",
+    "ja": "雷属性ダメージ"
+  },
+  "emi_loot.damage_predicate.magic_false": {
+    "en": "non-magic damage",
+    "ja": "魔法属性でないダメージ"
+  },
+  "emi_loot.damage_predicate.magic_true": {
+    "en": "magic damage",
+    "ja": "魔法属性ダメージ"
+  },
+  "emi_loot.damage_predicate.no_invulnerable_false": {
+    "en": "damage that doesn't bypass invulnerability",
+    "ja": "無敵状態を貫通しないダメージ"
+  },
+  "emi_loot.damage_predicate.no_invulnerable_true": {
+    "en": "damage that bypasses invulnerability",
+    "ja": "無敵状態を貫通するダメージ"
+  },
+  "emi_loot.damage_predicate.projectile_false": {
+    "en": "a non-projectile",
+    "ja": "飛び道具ではないもの"
+  },
+  "emi_loot.damage_predicate.projectile_true": {
+    "en": "a projectile",
+    "ja": "飛び道具"
+  },
+  "emi_loot.damage_predicate.unblockable_false": {
+    "en": "blockable damage",
+    "ja": "ブロック可能なダメージ"
+  },
+  "emi_loot.damage_predicate.unblockable_true": {
+    "en": "unblockable damage",
+    "ja": "ブロック不可能なダメージ"
+  },
+  "emi_loot.emi_loot_config": {
+    "en": "EMI Loot Config",
+    "ja": "EMI Loot 設定"
+  },
+  "emi_loot.emi_loot_config.chanceDecimalPlaces": {
+    "en": "Chance Decimal Places",
+    "ja": "確率の小数桁数"
+  },
+  "emi_loot.emi_loot_config.chanceDecimalPlaces.desc": {
+    "en": "How many decimal places show on chances or weights (5.123%, 5.1%, 5%, etc.)",
+    "ja": "確率・重みの表示桁数（5.123%、5.1%、5%など）"
+  },
+  "emi_loot.emi_loot_config.chestLootAlwaysStackSame": {
+    "en": "Stack Chest Pools",
+    "ja": "チェストのプールをまとめる"
+  },
+  "emi_loot.emi_loot_config.chestLootAlwaysStackSame.desc": {
+    "en": "If true, chest and archaeology pages will always condense stacks that are equivalent in drop chance. If false, stacks will be spread out if there are fewer than 48 of them.",
+    "ja": "trueの場合、チェスト・考古学のページはドロップ確率が同じスタックを常にまとめます。falseの場合、48個未満であればスタックが個別に展開されます。"
+  },
+  "emi_loot.emi_loot_config.compactLoot": {
+    "en": "Compact Loot Options",
+    "ja": "ドロップ表示のコンパクト化設定"
+  },
+  "emi_loot.emi_loot_config.compactLoot.archaeology": {
+    "en": "Archaeology Loot",
+    "ja": "考古学ドロップ"
+  },
+  "emi_loot.emi_loot_config.compactLoot.archaeology.desc": {
+    "en": "If true, the recipe will arrange stack closer together.",
+    "ja": "trueの場合、レシピ内のスタックがより近くに配置されます。"
+  },
+  "emi_loot.emi_loot_config.compactLoot.block": {
+    "en": "Block Loot",
+    "ja": "ブロックドロップ"
+  },
+  "emi_loot.emi_loot_config.compactLoot.block.desc": {
+    "en": "If true, the recipe will try to collect like pools into 'lists'. If false, every stack will be displayed separately if feasible.",
+    "ja": "trueの場合、レシピは似たプールを「リスト」にまとめようとします。falseの場合、可能であれば各スタックが個別に表示されます。"
+  },
+  "emi_loot.emi_loot_config.compactLoot.chest": {
+    "en": "Chest Loot",
+    "ja": "チェストのお宝"
+  },
+  "emi_loot.emi_loot_config.compactLoot.chest.desc": {
+    "en": "If true, the recipe will arrange stack closer together.",
+    "ja": "trueの場合、レシピ内のスタックがより近くに配置されます。"
+  },
+  "emi_loot.emi_loot_config.compactLoot.desc": {
+    "en": "Options for whether individual loot recipe categories are 'compacted' or not. Compaction will push stacks closer, and lump like loot pools into 'lists' where possible",
+    "ja": "各ドロップレシピカテゴリを「コンパクト化」するかどうかの設定です。コンパクト化すると、スタックがより近くに配置され、可能な場合は似たドロッププールが「リスト」にまとめられます"
+  },
+  "emi_loot.emi_loot_config.compactLoot.gameplay": {
+    "en": "Gameplay Loot",
+    "ja": "ゲームプレイドロップ"
+  },
+  "emi_loot.emi_loot_config.compactLoot.gameplay.desc": {
+    "en": "If true, the recipe will try to collect like pools into 'lists'. If false, every stack will be displayed separately if feasible.",
+    "ja": "trueの場合、レシピは似たプールを「リスト」にまとめようとします。falseの場合、可能であれば各スタックが個別に表示されます。"
+  },
+  "emi_loot.emi_loot_config.compactLoot.mob": {
+    "en": "Mob Loot",
+    "ja": "Mobドロップ"
+  },
+  "emi_loot.emi_loot_config.compactLoot.mob.desc": {
+    "en": "If true, the recipe will try to collect like pools into 'lists'. If false, every stack will be displayed separately if feasible.",
+    "ja": "trueの場合、レシピは似たプールを「リスト」にまとめようとします。falseの場合、可能であれば各スタックが個別に表示されます。"
+  },
+  "emi_loot.emi_loot_config.conditionStyle": {
+    "en": "Condition Style",
+    "ja": "条件の表示スタイル"
+  },
+  "emi_loot.emi_loot_config.conditionStyle.default": {
+    "en": "Default",
+    "ja": "デフォルト"
+  },
+  "emi_loot.emi_loot_config.conditionStyle.default.sns": {
+    "en": "Default",
+    "ja": "デフォルト"
+  },
+  "emi_loot.emi_loot_config.conditionStyle.desc": {
+    "en": "How loot conditions are visually presented in the recipe viewer",
+    "ja": "レシピビューアーでドロップ条件をどのように視覚的に表示するか"
+  },
+  "emi_loot.emi_loot_config.conditionStyle.desc.default": {
+    "en": "Will show loot conditions next to the loot pool in a grid, with hovered tooltips for each condition",
+    "ja": "ドロッププールの隣にグリッド状で条件を表示し、各条件にホバーツールチップを表示します"
+  },
+  "emi_loot.emi_loot_config.conditionStyle.desc.default.sns": {
+    "en": "Will show loot conditions next to the loot pool in a grid, with hovered tooltips for each condition",
+    "ja": "ドロッププールの隣にグリッド状で条件を表示し、各条件にホバーツールチップを表示します"
+  },
+  "emi_loot.emi_loot_config.conditionStyle.desc.plain": {
+    "en": "Stacks will be closely spaced like chest loot, but condition descriptions will not be visible in the recipe nor the tooltip",
+    "ja": "スタックはチェストのお宝のように隙間なく並びますが、条件の説明はレシピにもツールチップにも表示されません"
+  },
+  "emi_loot.emi_loot_config.conditionStyle.desc.plain.sns": {
+    "en": "Stacks will be closely spaced like chest loot, but condition descriptions will not be visible in the recipe nor the tooltip",
+    "ja": "スタックはチェストのお宝のように隙間なく並びますが、条件の説明はレシピにもツールチップにも表示されません"
+  },
+  "emi_loot.emi_loot_config.conditionStyle.desc.tooltip": {
+    "en": "Stacks will be closely spaced like chest loot, and conditions will be added to the stack tooltips",
+    "ja": "スタックはチェストのお宝のように隙間なく並び、条件がスタックのツールチップに追加されます"
+  },
+  "emi_loot.emi_loot_config.conditionStyle.desc.tooltip.sns": {
+    "en": "§4Tooltip mode requires 'Symbols 'n' Stuff', which is not currently installed!§r",
+    "ja": "§4ツールチップモードには「Symbols 'n' Stuff」が必要ですが、現在インストールされていません！§r"
+  },
+  "emi_loot.emi_loot_config.conditionStyle.plain": {
+    "en": "Plain",
+    "ja": "プレーン"
+  },
+  "emi_loot.emi_loot_config.conditionStyle.plain.sns": {
+    "en": "Plain",
+    "ja": "プレーン"
+  },
+  "emi_loot.emi_loot_config.conditionStyle.tooltip": {
+    "en": "Tooltip",
+    "ja": "ツールチップ"
+  },
+  "emi_loot.emi_loot_config.conditionStyle.tooltip.sns": {
+    "en": "§4§mTooltip§r",
+    "ja": "§4§mツールチップ§r"
+  },
+  "emi_loot.emi_loot_config.debugMode": {
+    "en": "Debug Mode",
+    "ja": "デバッグモード"
+  },
+  "emi_loot.emi_loot_config.debugMode.desc": {
+    "en": "Enables Debug Mode. When enabled, there will be a lot of debug information added to the game log (a LOT). The author of EMI Loot may ask you to enable this to help debug an issue.",
+    "ja": "デバッグモードを有効にします。有効にすると、ゲームログに大量のデバッグ情報が追加されます（本当に大量です）。EMI Lootの作者が問題解決のためにこれを有効にするよう依頼することがあります。"
+  },
+  "emi_loot.emi_loot_config.debugModes": {
+    "en": "Debug Modes",
+    "ja": "デバッグモード（個別）"
+  },
+  "emi_loot.emi_loot_config.debugModes.archaeology": {
+    "en": "Archaeology Loot",
+    "ja": "考古学ドロップ"
+  },
+  "emi_loot.emi_loot_config.debugModes.block": {
+    "en": "Block Loot",
+    "ja": "ブロックドロップ"
+  },
+  "emi_loot.emi_loot_config.debugModes.chest": {
+    "en": "Chest Loot",
+    "ja": "チェストのお宝"
+  },
+  "emi_loot.emi_loot_config.debugModes.desc": {
+    "en": "Options for whether individual loot recipe categories have Debug Mode enabled or not.",
+    "ja": "各ドロップレシピカテゴリでデバッグモードを有効にするかどうかの設定です。"
+  },
+  "emi_loot.emi_loot_config.debugModes.gameplay": {
+    "en": "Gameplay Loot",
+    "ja": "ゲームプレイドロップ"
+  },
+  "emi_loot.emi_loot_config.debugModes.mob": {
+    "en": "Mob Loot",
+    "ja": "Mobドロップ"
+  },
+  "emi_loot.emi_loot_config.directDrops.archaeologyLoot": {
+    "en": "Include Archaeology Direct Drops",
+    "ja": "考古学の直接ドロップを含める"
+  },
+  "emi_loot.emi_loot_config.directDrops.archaeologyLoot.desc": {
+    "en": "Whether archaeology loot tables include manually added 'direct drops'",
+    "ja": "考古学のルートテーブルに手動追加された「直接ドロップ」を含めるかどうか"
+  },
+  "emi_loot.emi_loot_config.directDrops.blockLoot": {
+    "en": "Include Block Direct Drops",
+    "ja": "ブロックの直接ドロップを含める"
+  },
+  "emi_loot.emi_loot_config.directDrops.blockLoot.desc": {
+    "en": "Whether block loot tables include manually added 'direct drops'",
+    "ja": "ブロックのルートテーブルに手動追加された「直接ドロップ」を含めるかどうか"
+  },
+  "emi_loot.emi_loot_config.directDrops.chestLoot": {
+    "en": "Include Chest Direct Drops",
+    "ja": "チェストの直接ドロップを含める"
+  },
+  "emi_loot.emi_loot_config.directDrops.chestLoot.desc": {
+    "en": "Whether chest loot tables include manually added 'direct drops'",
+    "ja": "チェストのルートテーブルに手動追加された「直接ドロップ」を含めるかどうか"
+  },
+  "emi_loot.emi_loot_config.directDrops.gameplayLoot": {
+    "en": "Include Gaemplay Direct Drops",
+    "ja": "ゲームプレイの直接ドロップを含める"
+  },
+  "emi_loot.emi_loot_config.directDrops.gameplayLoot.desc": {
+    "en": "Whether gameplay loot tables include manually added 'direct drops'",
+    "ja": "ゲームプレイのルートテーブルに手動追加された「直接ドロップ」を含めるかどうか"
+  },
+  "emi_loot.emi_loot_config.directDrops.mobLoot": {
+    "en": "Include Mob Direct Drops",
+    "ja": "Mobの直接ドロップを含める"
+  },
+  "emi_loot.emi_loot_config.directDrops.mobLoot.desc": {
+    "en": "Whether mob loot tables include manually added 'direct drops', such as equipment drops",
+    "ja": "Mobのルートテーブルに手動追加された「直接ドロップ」（装備品ドロップなど）を含めるかどうか"
+  },
+  "emi_loot.emi_loot_config.linkFormatting": {
+    "en": "Link Formatting",
+    "ja": "リンク書式"
+  },
+  "emi_loot.emi_loot_config.linkFormatting.desc": {
+    "en": "Formatting used for loot tables that show a 'link' title",
+    "ja": "「リンク」タイトルを表示するルートテーブルに使用される書式"
+  },
+  "emi_loot.emi_loot_config.logUntranslatedTables": {
+    "en": "Untranslated Loot Table Logging",
+    "ja": "未翻訳ルートテーブルのログ出力"
+  },
+  "emi_loot.emi_loot_config.logUntranslatedTables.archaeology": {
+    "en": "Archaeology Loot",
+    "ja": "考古学ドロップ"
+  },
+  "emi_loot.emi_loot_config.logUntranslatedTables.chest": {
+    "en": "Chest Loot",
+    "ja": "チェストのお宝"
+  },
+  "emi_loot.emi_loot_config.logUntranslatedTables.desc": {
+    "en": "Options for whether individual loot recipe categories should log untranslated loot tables as warnings. This may be useful for modpack authors. Note that Block Loot and Mob Loot recipes do not use translation keys.",
+    "ja": "各ドロップレシピカテゴリで未翻訳のルートテーブルを警告としてログ出力するかどうかの設定です。モッドパック作者に便利です。ブロックドロップとMobドロップのレシピは翻訳キーを使用しない点に注意してください。"
+  },
+  "emi_loot.emi_loot_config.logUntranslatedTables.gameplay": {
+    "en": "Gameplay Loot",
+    "ja": "ゲームプレイドロップ"
+  },
+  "emi_loot.emi_loot_config.parseArchaeologyLoot": {
+    "en": "Enable Archaeology Loot",
+    "ja": "考古学ドロップを有効化"
+  },
+  "emi_loot.emi_loot_config.parseArchaeologyLoot.desc": {
+    "en": "Whether the Archaeology EMI category is enabled",
+    "ja": "考古学のEMIカテゴリを有効にするかどうか"
+  },
+  "emi_loot.emi_loot_config.parseBlockLoot": {
+    "en": "Enable Block Loot",
+    "ja": "ブロックドロップを有効化"
+  },
+  "emi_loot.emi_loot_config.parseBlockLoot.desc": {
+    "en": "Whether the Block EMI category is enabled",
+    "ja": "ブロックのEMIカテゴリを有効にするかどうか"
+  },
+  "emi_loot.emi_loot_config.parseChestLoot": {
+    "en": "Enable Chest Loot",
+    "ja": "チェストのお宝を有効化"
+  },
+  "emi_loot.emi_loot_config.parseChestLoot.desc": {
+    "en": "Whether the Chest EMI category is enabled",
+    "ja": "チェストのEMIカテゴリを有効にするかどうか"
+  },
+  "emi_loot.emi_loot_config.parseGameplayLoot": {
+    "en": "Enable Gameplay Loot",
+    "ja": "ゲームプレイドロップを有効化"
+  },
+  "emi_loot.emi_loot_config.parseGameplayLoot.desc": {
+    "en": "Whether the Gameplay EMI category (fishing, bartering, etc) is enabled",
+    "ja": "ゲームプレイのEMIカテゴリ（釣り、物々交換など）を有効にするかどうか"
+  },
+  "emi_loot.emi_loot_config.parseMobLoot": {
+    "en": "Enable Mob Loot",
+    "ja": "Mobドロップを有効化"
+  },
+  "emi_loot.emi_loot_config.parseMobLoot.desc": {
+    "en": "Whether the Mob EMI category is enabled",
+    "ja": "MobのEMIカテゴリを有効にするかどうか"
+  },
+  "emi_loot.emi_loot_config.skippedKeys": {
+    "en": "Skipped Condition Keys",
+    "ja": "スキップする条件キー"
+  },
+  "emi_loot.emi_loot_config.skippedKeys.desc": {
+    "en": "Condition keys in this set will not be synced, and thus will not appear in recipes.\nThis is a server setting, affecting all connected clients.\nThe key will still modify affected items as needed, just the visual indicators will be absent",
+    "ja": "このセットに含まれる条件キーは同期されず、レシピにも表示されなくなります。\nこれはサーバー設定であり、接続している全クライアントに影響します。\nこのキーは対象アイテムに必要に応じて影響を与え続けますが、視覚的な表示だけが表示されなくなります"
+  },
+  "emi_loot.emi_loot_config.splitChestLootByTrial": {
+    "en": "Split Out Trial Loot",
+    "ja": "トライアルのお宝を分離"
+  },
+  "emi_loot.emi_loot_config.splitChestLootByTrial.desc": {
+    "en": "When true, chest loot tables with 'trial_chamber' in their id will be split into a separate trial chamber category",
+    "ja": "trueの場合、IDに「trial_chamber」を含むチェストのルートテーブルは、別のトライアルチェンバーカテゴリに分離されます"
+  },
+  "emi_loot.entity_predicate.baby_false": {
+    "en": "isn't a baby",
+    "ja": "子供ではない"
+  },
+  "emi_loot.entity_predicate.baby_true": {
+    "en": "is a baby",
+    "ja": "子供である"
+  },
+  "emi_loot.entity_predicate.base": {
+    "en": "an entity %1$s",
+    "ja": "エンティティ %1$s"
+  },
+  "emi_loot.entity_predicate.distance_abs": {
+    "en": "between %1$s & %2$s blocks away",
+    "ja": "%1$s〜%2$sブロック離れている"
+  },
+  "emi_loot.entity_predicate.distance_any": {
+    "en": "any distance away",
+    "ja": "任意の距離"
+  },
+  "emi_loot.entity_predicate.distance_hor": {
+    "en": "between %1$s & %2$s blocks away horizontally",
+    "ja": "水平に%1$s〜%2$sブロック離れている"
+  },
+  "emi_loot.entity_predicate.distance_x": {
+    "en": "between %1$s & %2$s blocks away in the X axis",
+    "ja": "X軸方向に%1$s〜%2$sブロック離れている"
+  },
+  "emi_loot.entity_predicate.distance_y": {
+    "en": "between %1$s & %2$s blocks away in the Y axis",
+    "ja": "Y軸方向に%1$s〜%2$sブロック離れている"
+  },
+  "emi_loot.entity_predicate.distance_z": {
+    "en": "between %1$s & %2$s blocks away in the Z axis",
+    "ja": "Z軸方向に%1$s〜%2$sブロック離れている"
+  },
+  "emi_loot.entity_predicate.effect.ambient_false": {
+    "en": "%s; which isn't ambient",
+    "ja": "%s；アンビエントではない"
+  },
+  "emi_loot.entity_predicate.effect.ambient_true": {
+    "en": "%s; which is ambient",
+    "ja": "%s；アンビエントである"
+  },
+  "emi_loot.entity_predicate.effect.amplifier": {
+    "en": "%1$s (level %2$s)",
+    "ja": "%1$s（レベル%2$s）"
+  },
+  "emi_loot.entity_predicate.effect.amplifier_2": {
+    "en": "%1$s (between levels %2$s & %3$s)",
+    "ja": "%1$s（レベル%2$s〜%3$s）"
+  },
+  "emi_loot.entity_predicate.effect.amplifier_3": {
+    "en": "%1$s; which is a specific level",
+    "ja": "%1$s；特定のレベルである"
+  },
+  "emi_loot.entity_predicate.effect.duration": {
+    "en": "%1$s (%2$s ticks left)",
+    "ja": "%1$s（残り%2$sティック）"
+  },
+  "emi_loot.entity_predicate.effect.duration_2": {
+    "en": "%1$s (between %2$s & %3$s ticks left)",
+    "ja": "%1$s（残り%2$s〜%3$sティック）"
+  },
+  "emi_loot.entity_predicate.effect.duration_3": {
+    "en": "%1$s; which has a specific duration remaining",
+    "ja": "%1$s；特定の残り時間である"
+  },
+  "emi_loot.entity_predicate.effect.fallback": {
+    "en": "%s",
+    "ja": "%s"
+  },
+  "emi_loot.entity_predicate.effect.visible_false": {
+    "en": "%s; which isn't visible",
+    "ja": "%s；表示されていない"
+  },
+  "emi_loot.entity_predicate.effect.visible_true": {
+    "en": "%s; which is visible",
+    "ja": "%s；表示されている"
+  },
+  "emi_loot.entity_predicate.effect_1": {
+    "en": "affected by %s",
+    "ja": "%s の効果を受けている"
+  },
+  "emi_loot.entity_predicate.entity_killer": {
+    "en": "killed by %s",
+    "ja": "%s に倒された"
+  },
+  "emi_loot.entity_predicate.entity_this": {
+    "en": "this is %s",
+    "ja": "これは %s である"
+  },
+  "emi_loot.entity_predicate.equipment": {
+    "en": "with equipment in their %1$s that is %2$s",
+    "ja": "%1$s の装備が %2$s である"
+  },
+  "emi_loot.entity_predicate.fire_false": {
+    "en": "isn't on fire",
+    "ja": "燃えていない"
+  },
+  "emi_loot.entity_predicate.fire_true": {
+    "en": "is on fire",
+    "ja": "燃えている"
+  },
+  "emi_loot.entity_predicate.flag": {
+    "en": "that %s",
+    "ja": "%s である"
+  },
+  "emi_loot.entity_predicate.nbt": {
+    "en": "with nbt matching %s",
+    "ja": "%s に一致するNBTを持つ"
+  },
+  "emi_loot.entity_predicate.passenger": {
+    "en": "with a passenger that is %s",
+    "ja": "%s である搭乗者がいる"
+  },
+  "emi_loot.entity_predicate.sneak_false": {
+    "en": "isn't sneaking",
+    "ja": "スニークしていない"
+  },
+  "emi_loot.entity_predicate.sneak_true": {
+    "en": "is sneaking",
+    "ja": "スニークしている"
+  },
+  "emi_loot.entity_predicate.sprint_false": {
+    "en": "isn't sprinting",
+    "ja": "ダッシュしていない"
+  },
+  "emi_loot.entity_predicate.sprint_true": {
+    "en": "is sprinting",
+    "ja": "ダッシュしている"
+  },
+  "emi_loot.entity_predicate.stepping_on": {
+    "en": "standing on a block %s",
+    "ja": "ブロック %s の上に立っている"
+  },
+  "emi_loot.entity_predicate.swim_false": {
+    "en": "isn't swimming",
+    "ja": "泳いでいない"
+  },
+  "emi_loot.entity_predicate.swim_true": {
+    "en": "is swimming",
+    "ja": "泳いでいる"
+  },
+  "emi_loot.entity_predicate.target": {
+    "en": "targeting %s",
+    "ja": "%s をターゲットしている"
+  },
+  "emi_loot.entity_predicate.team": {
+    "en": "on %s team",
+    "ja": "%s チームに所属している"
+  },
+  "emi_loot.entity_predicate.type_any": {
+    "en": "that is any type",
+    "ja": "任意の種類である"
+  },
+  "emi_loot.entity_predicate.type_single": {
+    "en": "that is a %s",
+    "ja": "%s である"
+  },
+  "emi_loot.entity_predicate.type_specific.cat": {
+    "en": "that is a %s cat",
+    "ja": "%s のネコである"
+  },
+  "emi_loot.entity_predicate.type_specific.cat.minecraft:all_black": {
+    "en": "all-black",
+    "ja": "全身黒"
+  },
+  "emi_loot.entity_predicate.type_specific.cat.minecraft:black": {
+    "en": "black",
+    "ja": "黒猫"
+  },
+  "emi_loot.entity_predicate.type_specific.cat.minecraft:british": {
+    "en": "british",
+    "ja": "ブリティッシュショートヘア"
+  },
+  "emi_loot.entity_predicate.type_specific.cat.minecraft:calico": {
+    "en": "calico",
+    "ja": "三毛猫"
+  },
+  "emi_loot.entity_predicate.type_specific.cat.minecraft:jellie": {
+    "en": "jellie",
+    "ja": "ジェリー"
+  },
+  "emi_loot.entity_predicate.type_specific.cat.minecraft:persian": {
+    "en": "persian",
+    "ja": "ペルシャ猫"
+  },
+  "emi_loot.entity_predicate.type_specific.cat.minecraft:ragdoll": {
+    "en": "ragdoll",
+    "ja": "ラグドール"
+  },
+  "emi_loot.entity_predicate.type_specific.cat.minecraft:red": {
+    "en": "red",
+    "ja": "赤猫"
+  },
+  "emi_loot.entity_predicate.type_specific.cat.minecraft:siamese": {
+    "en": "siamese",
+    "ja": "シャム猫"
+  },
+  "emi_loot.entity_predicate.type_specific.cat.minecraft:tabby": {
+    "en": "tabby",
+    "ja": "サバトラ"
+  },
+  "emi_loot.entity_predicate.type_specific.cat.minecraft:white": {
+    "en": "white",
+    "ja": "白猫"
+  },
+  "emi_loot.entity_predicate.type_specific.fishing_hook_false": {
+    "en": "that wasn't in open water",
+    "ja": "開けた水面にいなかった"
+  },
+  "emi_loot.entity_predicate.type_specific.fishing_hook_true": {
+    "en": "that was in open water",
+    "ja": "開けた水面にいた"
+  },
+  "emi_loot.entity_predicate.type_specific.frog": {
+    "en": "that is a %s frog",
+    "ja": "%s のカエルである"
+  },
+  "emi_loot.entity_predicate.type_specific.frog.minecraft:cold": {
+    "en": "cold",
+    "ja": "寒帯"
+  },
+  "emi_loot.entity_predicate.type_specific.frog.minecraft:temperate": {
+    "en": "temperate",
+    "ja": "温帯"
+  },
+  "emi_loot.entity_predicate.type_specific.frog.minecraft:warm": {
+    "en": "warm",
+    "ja": "熱帯"
+  },
+  "emi_loot.entity_predicate.type_specific.lightning": {
+    "en": "that is lightning that %s",
+    "ja": "%s の雷である"
+  },
+  "emi_loot.entity_predicate.type_specific.lightning.blocks": {
+    "en": "set %s blocks on fire",
+    "ja": "%s 個のブロックを発火させた"
+  },
+  "emi_loot.entity_predicate.type_specific.lightning.blocks_2": {
+    "en": "set %1$s to %2$s blocks on fire",
+    "ja": "%1$s〜%2$s 個のブロックを発火させた"
+  },
+  "emi_loot.entity_predicate.type_specific.lightning.blocks_3": {
+    "en": "set at least %1$s blocks on fire",
+    "ja": "少なくとも %1$s 個のブロックを発火させた"
+  },
+  "emi_loot.entity_predicate.type_specific.lightning.blocks_4": {
+    "en": "set at most %1$s blocks on fire",
+    "ja": "最大でも %1$s 個のブロックを発火させた"
+  },
+  "emi_loot.entity_predicate.type_specific.lightning.struck": {
+    "en": "that struck %s",
+    "ja": "%s を直撃した"
+  },
+  "emi_loot.entity_predicate.type_specific.player": {
+    "en": "that is a player that %s",
+    "ja": "%s であるプレイヤー"
+  },
+  "emi_loot.entity_predicate.type_specific.player.adv.crit_base": {
+    "en": "%1$s in the %2$s advancement",
+    "ja": "進捗 %2$s の %1$s"
+  },
+  "emi_loot.entity_predicate.type_specific.player.adv.crit_false": {
+    "en": "hasn't finished %1$s task",
+    "ja": "%1$s タスクを完了していない"
+  },
+  "emi_loot.entity_predicate.type_specific.player.adv.crit_true": {
+    "en": "has finished %1$s task",
+    "ja": "%1$s タスクを完了している"
+  },
+  "emi_loot.entity_predicate.type_specific.player.adv.id_false": {
+    "en": "hasn't completed the %s advancement",
+    "ja": "進捗 %s を達成していない"
+  },
+  "emi_loot.entity_predicate.type_specific.player.adv.id_true": {
+    "en": "has completed the %s advancement",
+    "ja": "進捗 %s を達成している"
+  },
+  "emi_loot.entity_predicate.type_specific.player.gamemode": {
+    "en": "is in %s mode",
+    "ja": "%s モードである"
+  },
+  "emi_loot.entity_predicate.type_specific.player.level": {
+    "en": "has %s xp levels",
+    "ja": "経験値レベルが %s である"
+  },
+  "emi_loot.entity_predicate.type_specific.player.level_2": {
+    "en": "has between %1$s and %2$s xp levels",
+    "ja": "経験値レベルが %1$s〜%2$s である"
+  },
+  "emi_loot.entity_predicate.type_specific.player.level_3": {
+    "en": "has at least %1$s xp levels",
+    "ja": "経験値レベルが少なくとも %1$s である"
+  },
+  "emi_loot.entity_predicate.type_specific.player.level_4": {
+    "en": "has at most %1$s xp levels",
+    "ja": "経験値レベルが最大でも %1$s である"
+  },
+  "emi_loot.entity_predicate.type_specific.player.looking": {
+    "en": "is looking at %s",
+    "ja": "%s を見ている"
+  },
+  "emi_loot.entity_predicate.type_specific.player.recipe_false": {
+    "en": "doesn't know %s recipe",
+    "ja": "%s のレシピを知らない"
+  },
+  "emi_loot.entity_predicate.type_specific.player.recipe_true": {
+    "en": "knows %s recipe",
+    "ja": "%s のレシピを知っている"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.at_least": {
+    "en": "at least %1$s times",
+    "ja": "少なくとも %1$s 回"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.at_most": {
+    "en": "at most %1$s times",
+    "ja": "最大でも %1$s 回"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.between": {
+    "en": "between %1$s & %2$s times",
+    "ja": "%1$s〜%2$s 回"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.exact": {
+    "en": "%s times",
+    "ja": "%s 回"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.fallback": {
+    "en": "any number of times",
+    "ja": "任意の回数"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.type.minecraft:broken": {
+    "en": "has broken %1$s %2$s",
+    "ja": "%2$s を %1$s 回壊した"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.type.minecraft:crafted": {
+    "en": "has crafted %1$s %2$s",
+    "ja": "%2$s を %1$s 回クラフトした"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.type.minecraft:custom": {
+    "en": "has custom stat %1$s with %2$s",
+    "ja": "カスタム統計 %1$s が %2$s である"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.type.minecraft:dropped": {
+    "en": "has dropped %1$s %2$s",
+    "ja": "%2$s を %1$s 回ドロップした"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.type.minecraft:killed": {
+    "en": "has killed %1$s %2$s",
+    "ja": "%2$s を %1$s 回倒した"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.type.minecraft:killed_by": {
+    "en": "has ben killed by %1$s %2$s",
+    "ja": "%2$s に %1$s 回倒された"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.type.minecraft:mined": {
+    "en": "has mined %1$s %2$s",
+    "ja": "%2$s を %1$s 回採掘した"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.type.minecraft:picked_up": {
+    "en": "has picked up %1$s %2$s",
+    "ja": "%2$s を %1$s 回拾った"
+  },
+  "emi_loot.entity_predicate.type_specific.player.stats.type.minecraft:used": {
+    "en": "has used %1$s %2$s",
+    "ja": "%2$s を %1$s 回使用した"
+  },
+  "emi_loot.entity_predicate.type_specific.slime": {
+    "en": "that is a slime of size %s",
+    "ja": "サイズ %s のスライムである"
+  },
+  "emi_loot.entity_predicate.type_specific.slime_2": {
+    "en": "that is a slime between size %1$s & %2$s",
+    "ja": "サイズ %1$s〜%2$s のスライムである"
+  },
+  "emi_loot.entity_predicate.type_specific.slime_3": {
+    "en": "that is a slime of at least size %1$s",
+    "ja": "少なくともサイズ %1$s のスライムである"
+  },
+  "emi_loot.entity_predicate.type_specific.slime_4": {
+    "en": "that is a slime of at most size %1$s",
+    "ja": "最大でもサイズ %1$s のスライムである"
+  },
+  "emi_loot.entity_predicate.type_tag": {
+    "en": "that is in tag %s",
+    "ja": "タグ %s に含まれる"
+  },
+  "emi_loot.entity_predicate.vehicle": {
+    "en": "riding %s",
+    "ja": "%s に乗っている"
+  },
+  "emi_loot.fluid_predicate.base": {
+    "en": "a fluid %s",
+    "ja": "流体 %s"
+  },
+  "emi_loot.fluid_predicate.fluid": {
+    "en": "that is %s",
+    "ja": "%s であるもの"
+  },
+  "emi_loot.fluid_predicate.tag": {
+    "en": "in tag %s",
+    "ja": "タグ %s に含まれるもの"
+  },
+  "emi_loot.function.banner": {
+    "en": "Applies a unique banner pattern",
+    "ja": "固有の旗模様を適用"
+  },
+  "emi_loot.function.bonus": {
+    "en": "Bonus drops with %s",
+    "ja": "%s によりボーナスドロップ"
+  },
+  "emi_loot.function.copy_name": {
+    "en": "Item copies its name from %s",
+    "ja": "%s から名前をコピー"
+  },
+  "emi_loot.function.copy_name.block_entity": {
+    "en": "this blocks block entity",
+    "ja": "このブロックのブロックエンティティ"
+  },
+  "emi_loot.function.copy_name.killer": {
+    "en": "this mobs killer",
+    "ja": "このMobを倒した相手"
+  },
+  "emi_loot.function.copy_name.killer_direct": {
+    "en": "this mobs direct killer",
+    "ja": "このMobを直接倒した相手"
+  },
+  "emi_loot.function.copy_name.this": {
+    "en": "this",
+    "ja": "これ自身"
+  },
+  "emi_loot.function.copy_nbt": {
+    "en": "Custom NBT data is copied onto this item",
+    "ja": "このアイテムにカスタムNBTデータがコピーされる"
+  },
+  "emi_loot.function.copy_state": {
+    "en": "Block properties copied to the drop",
+    "ja": "ブロックのプロパティがドロップにコピーされる"
+  },
+  "emi_loot.function.damage": {
+    "en": "Items damaged to approximately %s%%",
+    "ja": "アイテムが約%s%%までダメージを受ける"
+  },
+  "emi_loot.function.decay": {
+    "en": "Must survive explosion",
+    "ja": "爆発に耐える必要あり"
+  },
+  "emi_loot.function.fill_player_head": {
+    "en": "Fills this player head in with identifying info",
+    "ja": "識別情報でこのプレイヤーヘッドを埋める"
+  },
+  "emi_loot.function.limit_count": {
+    "en": "Stack count is limited to %s",
+    "ja": "スタック数が %s に制限される"
+  },
+  "emi_loot.function.looting": {
+    "en": "Drops extra with looting",
+    "ja": "幸運効果で追加ドロップ"
+  },
+  "emi_loot.function.lore": {
+    "en": "Unique lore is added to this item",
+    "ja": "このアイテムに固有の説明文が追加される"
+  },
+  "emi_loot.function.map": {
+    "en": "Creates a %s exploration map",
+    "ja": "%s の探検地図を作成"
+  },
+  "emi_loot.function.ominous_banner": {
+    "en": "Dropped by an illager raid captain",
+    "ja": "イラガーの襲撃隊長からドロップ"
+  },
+  "emi_loot.function.potion": {
+    "en": "Sets potion to %s",
+    "ja": "ポーションを %s に設定"
+  },
+  "emi_loot.function.randomly_enchanted_book": {
+    "en": "Drops a random enchanted book",
+    "ja": "ランダムなエンチャント本をドロップ"
+  },
+  "emi_loot.function.randomly_enchanted_item": {
+    "en": "Drops item with random enchants",
+    "ja": "ランダムなエンチャント付きアイテムをドロップ"
+  },
+  "emi_loot.function.reference": {
+    "en": "Custom un-parsable modifier %s is applied",
+    "ja": "解析不能なカスタム修飾子 %s が適用される"
+  },
+  "emi_loot.function.set_any_damage": {
+    "en": "Items damaged to any durability value",
+    "ja": "アイテムが任意の耐久値までダメージを受ける"
+  },
+  "emi_loot.function.set_attributes": {
+    "en": "Performs the following entity attribute operations: %s",
+    "ja": "以下のエンティティ属性操作を実行: %s"
+  },
+  "emi_loot.function.set_attributes.add": {
+    "en": "[adds %1$s to the %2$s attribute]",
+    "ja": "[属性 %2$s に %1$s を加算]"
+  },
+  "emi_loot.function.set_attributes.multiply": {
+    "en": "[multiplies the value of %2$s by %1$s]",
+    "ja": "[%2$s の値を %1$s 倍]"
+  },
+  "emi_loot.function.set_attributes.multiply_base": {
+    "en": "[multiplies the base value of %2$s by %1$s and adds it to the current amount]",
+    "ja": "[%2$s の基礎値を %1$s 倍して現在値に加算]"
+  },
+  "emi_loot.function.set_contents": {
+    "en": "Keeps block contents when broken",
+    "ja": "破壊時にブロックの中身を保持"
+  },
+  "emi_loot.function.set_count_add": {
+    "en": "Drops extra items",
+    "ja": "追加アイテムをドロップ"
+  },
+  "emi_loot.function.set_count_set": {
+    "en": "Sets item count",
+    "ja": "アイテム個数を設定"
+  },
+  "emi_loot.function.set_enchant_book": {
+    "en": "Drops book with specific enchants",
+    "ja": "特定のエンチャント付きの本をドロップ"
+  },
+  "emi_loot.function.set_enchant_item": {
+    "en": "Drops item with specific enchants",
+    "ja": "特定のエンチャント付きのアイテムをドロップ"
+  },
+  "emi_loot.function.set_loot_table": {
+    "en": "This item's loot table is set to %s",
+    "ja": "このアイテムのルートテーブルが %s に設定される"
+  },
+  "emi_loot.function.set_nbt": {
+    "en": "This items NBT is set with custom data",
+    "ja": "このアイテムのNBTがカスタムデータで設定される"
+  },
+  "emi_loot.function.set_stew": {
+    "en": "Suspicious stew randomly given a status effect from among %s",
+    "ja": "怪しいシチューに %s の中からランダムなステータス効果が付与される"
+  },
+  "emi_loot.function.set_stew_unknown": {
+    "en": "an unknown list of effects...",
+    "ja": "不明な効果のリスト..."
+  },
+  "emi_loot.function.smelt": {
+    "en": "Drops smelted when on fire",
+    "ja": "燃えているときは製錬済みでドロップ"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/cat_morning_gift": {
+    "en": "Cat Morning Gifts",
+    "ja": "ネコの朝の贈り物"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/fishing/fish": {
+    "en": "Fishing Fish Drops",
+    "ja": "釣り：魚のドロップ"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/fishing/junk": {
+    "en": "Fishing Junk Drops",
+    "ja": "釣り：がらくたのドロップ"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/fishing/treasure": {
+    "en": "Fishing Treasure Drops",
+    "ja": "釣り：お宝のドロップ"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/hero_of_the_village/armorer_gift": {
+    "en": "Armorer Hero Gifts",
+    "ja": "防具鍛冶の英雄ギフト"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/hero_of_the_village/butcher_gift": {
+    "en": "Butcher Hero Gifts",
+    "ja": "肉屋の英雄ギフト"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/hero_of_the_village/cartographer_gift": {
+    "en": "Cartographer Hero Gifts",
+    "ja": "地図職人の英雄ギフト"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/hero_of_the_village/cleric_gift": {
+    "en": "Cleric Hero Gifts",
+    "ja": "聖職者の英雄ギフト"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/hero_of_the_village/farmer_gift": {
+    "en": "Farmer Hero Gifts",
+    "ja": "農民の英雄ギフト"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/hero_of_the_village/fisherman_gift": {
+    "en": "Fisherman Hero Gifts",
+    "ja": "漁師の英雄ギフト"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/hero_of_the_village/fletcher_gift": {
+    "en": "Fletcher Hero Gifts",
+    "ja": "矢師の英雄ギフト"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/hero_of_the_village/leatherworker_gift": {
+    "en": "Leatherworker Hero Gifts",
+    "ja": "革細工師の英雄ギフト"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/hero_of_the_village/librarian_gift": {
+    "en": "Librarian Hero Gifts",
+    "ja": "司書の英雄ギフト"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/hero_of_the_village/mason_gift": {
+    "en": "Mason Hero Gifts",
+    "ja": "石工の英雄ギフト"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/hero_of_the_village/shepherd_gift": {
+    "en": "Shepherd Hero Gifts",
+    "ja": "羊飼いの英雄ギフト"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/hero_of_the_village/toolsmith_gift": {
+    "en": "Toolsmith Hero Gifts",
+    "ja": "道具鍛冶の英雄ギフト"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/hero_of_the_village/weaponsmith_gift": {
+    "en": "Weaponsmith Hero Gifts",
+    "ja": "武器鍛冶の英雄ギフト"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/piglin_bartering": {
+    "en": "Piglin Bartering Drops",
+    "ja": "ピグリンとの物々交換ドロップ"
+  },
+  "emi_loot.gameplay.minecraft:gameplay/sniffer_digging": {
+    "en": "Sniffer Digging Drops",
+    "ja": "スニッファーの発掘ドロップ"
+  },
+  "emi_loot.gameplay.netherdepthsupgrade:gameplay/failed_fishing/junk": {
+    "en": "Failed Fishing Junk Drops",
+    "ja": "釣り失敗：がらくたのドロップ"
+  },
+  "emi_loot.gameplay.netherdepthsupgrade:gameplay/lava_fishing/fish": {
+    "en": "Lava Fishing Fish Drops",
+    "ja": "溶岩釣り：魚のドロップ"
+  },
+  "emi_loot.gameplay.netherdepthsupgrade:gameplay/lava_fishing/junk": {
+    "en": "Lava Fishing Junk Drops",
+    "ja": "溶岩釣り：がらくたのドロップ"
+  },
+  "emi_loot.gameplay.netherdepthsupgrade:gameplay/lava_fishing/treasure": {
+    "en": "Lava Fishing Treasure Drops",
+    "ja": "溶岩釣り：お宝のドロップ"
+  },
+  "emi_loot.gameplay.netherdepthsupgrade:gameplay/nether_fishing/fish": {
+    "en": "Lava Fishing Fish Drops",
+    "ja": "ネザー釣り：魚のドロップ"
+  },
+  "emi_loot.gameplay.netherdepthsupgrade:gameplay/nether_fishing/junk": {
+    "en": "Lava Fishing Junk Drops",
+    "ja": "ネザー釣り：がらくたのドロップ"
+  },
+  "emi_loot.gameplay.netherdepthsupgrade:gameplay/nether_fishing/treasure": {
+    "en": "Lava Fishing Treasure Drops",
+    "ja": "ネザー釣り：お宝のドロップ"
+  },
+  "emi_loot.gameplay.unknown": {
+    "en": "Unknown",
+    "ja": "不明"
+  },
+  "emi_loot.gameplay.unknown_gameplay": {
+    "en": "%s Gameplay Drops",
+    "ja": "%s ゲームプレイドロップ"
+  },
+  "emi_loot.hoe.diamond": {
+    "en": "Needs or prefers a diamond+ hoe",
+    "ja": "ダイヤモンド以上のクワが必要、または優先"
+  },
+  "emi_loot.hoe.iron": {
+    "en": "Needs or prefers a iron+ hoe",
+    "ja": "鉄以上のクワが必要、または優先"
+  },
+  "emi_loot.hoe.netherite": {
+    "en": "Needs or prefers a netherite+ hoe",
+    "ja": "ネザライト以上のクワが必要、または優先"
+  },
+  "emi_loot.hoe.stone": {
+    "en": "Needs or prefers a stone+ hoe",
+    "ja": "石以上のクワが必要、または優先"
+  },
+  "emi_loot.hoe.wood": {
+    "en": "Needs or prefers any hoe",
+    "ja": "任意のクワが必要、または優先"
+  },
+  "emi_loot.item_predicate.count": {
+    "en": "with a certain count between %1$s and %2$s",
+    "ja": "個数が %1$s〜%2$s であるもの"
+  },
+  "emi_loot.item_predicate.durability": {
+    "en": "with a certain durability between %1$s and %2$s",
+    "ja": "耐久値が %1$s〜%2$s であるもの"
+  },
+  "emi_loot.item_predicate.enchant": {
+    "en": "with %s",
+    "ja": "%s を持つもの"
+  },
+  "emi_loot.item_predicate.items": {
+    "en": "that is %s",
+    "ja": "%s であるもの"
+  },
+  "emi_loot.item_predicate.tag": {
+    "en": "in tag %s",
+    "ja": "タグ %s に含まれるもの"
+  },
+  "emi_loot.location_predicate.base": {
+    "en": "located %s",
+    "ja": "%s に位置する"
+  },
+  "emi_loot.location_predicate.biome": {
+    "en": "in %s biome",
+    "ja": "バイオーム %s にある"
+  },
+  "emi_loot.location_predicate.block": {
+    "en": "in %s",
+    "ja": "%s にある"
+  },
+  "emi_loot.location_predicate.dim": {
+    "en": "in the %s dimension",
+    "ja": "ディメンション %s にある"
+  },
+  "emi_loot.location_predicate.fluid": {
+    "en": "in %s",
+    "ja": "%s にある"
+  },
+  "emi_loot.location_predicate.light": {
+    "en": "in light level %s",
+    "ja": "明るさレベル %s である"
+  },
+  "emi_loot.location_predicate.light_2": {
+    "en": "in light between levels %1$s & %2$s",
+    "ja": "明るさレベル %1$s〜%2$s である"
+  },
+  "emi_loot.location_predicate.smoke_false": {
+    "en": "that isn't smoky",
+    "ja": "煙が出ていない"
+  },
+  "emi_loot.location_predicate.smoke_true": {
+    "en": "that is smoky",
+    "ja": "煙が出ている"
+  },
+  "emi_loot.location_predicate.structure": {
+    "en": "inside %s structure",
+    "ja": "構造物 %s の内部"
+  },
+  "emi_loot.location_predicate.x": {
+    "en": "between %1$s and %2$s on the X axis",
+    "ja": "X軸 %1$s〜%2$s の間"
+  },
+  "emi_loot.location_predicate.y": {
+    "en": "between %1$s and %2$s on the Y axis",
+    "ja": "Y軸 %1$s〜%2$s の間"
+  },
+  "emi_loot.location_predicate.z": {
+    "en": "between %1$s and %2$s on the Z axis",
+    "ja": "Z軸 %1$s〜%2$s の間"
+  },
+  "emi_loot.map.dolphin_located": {
+    "en": "Dolphin-Located",
+    "ja": "イルカで発見"
+  },
+  "emi_loot.map.eye_of_ender_located": {
+    "en": "Stronghold",
+    "ja": "要塞"
+  },
+  "emi_loot.map.mineshaft": {
+    "en": "Mineshaft",
+    "ja": "廃坑"
+  },
+  "emi_loot.map.ocean_ruin": {
+    "en": "Ocean Ruin",
+    "ja": "海底遺跡"
+  },
+  "emi_loot.map.on_ocean_explorer_maps": {
+    "en": "Ocean",
+    "ja": "海洋探検地図"
+  },
+  "emi_loot.map.on_treasure_maps": {
+    "en": "Buried Treasure",
+    "ja": "埋められた宝"
+  },
+  "emi_loot.map.on_woodland_explorer_maps": {
+    "en": "Woodland",
+    "ja": "森林探検地図"
+  },
+  "emi_loot.map.ruined_portal": {
+    "en": "Ruined Portal",
+    "ja": "廃れたポータル"
+  },
+  "emi_loot.map.shipwreck": {
+    "en": "Shipwreck",
+    "ja": "難破船"
+  },
+  "emi_loot.map.unknown": {
+    "en": "Unknown",
+    "ja": "不明"
+  },
+  "emi_loot.map.village": {
+    "en": "Village",
+    "ja": "村"
+  },
+  "emi_loot.missing_entity": {
+    "en": "Unknown Entity",
+    "ja": "不明なエンティティ"
+  },
+  "emi_loot.missing_key": {
+    "en": "Missing or malformed function/condition",
+    "ja": "関数/条件が見つからないか不正です"
+  },
+  "emi_loot.no_conditions": {
+    "en": "No conditions",
+    "ja": "条件なし"
+  },
+  "emi_loot.number_provider.binomial": {
+    "en": "the result of %1$s tests of a binomial distribution of period $2%s (average %3$s)",
+    "ja": "周期%2$sの二項分布を%1$s回試行した結果（平均%3$s）"
+  },
+  "emi_loot.number_provider.constant": {
+    "en": "exactly %s",
+    "ja": "ちょうど %s"
+  },
+  "emi_loot.number_provider.score": {
+    "en": "the %1$s score of an entity, scaled by %3$s times",
+    "ja": "エンティティのスコア %1$s を %3$s 倍したもの"
+  },
+  "emi_loot.number_provider.uniform": {
+    "en": "between %1$s & %2$s (average %3$s)",
+    "ja": "%1$s〜%2$sの間（平均%3$s）"
+  },
+  "emi_loot.number_provider.unknown": {
+    "en": "an unknown value",
+    "ja": "不明な値"
+  },
+  "emi_loot.operator.any": {
+    "en": "greater than or equal to: %s",
+    "ja": "以上: %s"
+  },
+  "emi_loot.operator.between": {
+    "en": "between: A:[%1$s] & B:[%2$s]",
+    "ja": "範囲: A:[%1$s] & B:[%2$s]"
+  },
+  "emi_loot.operator.max": {
+    "en": "less than or equal to: %s",
+    "ja": "以下: %s"
+  },
+  "emi_loot.operator.min": {
+    "en": "greater than or equal to: %s",
+    "ja": "以上: %s"
+  },
+  "emi_loot.percent_chance": {
+    "en": "%s%% Chance",
+    "ja": "%s%% の確率"
+  },
+  "emi_loot.percentage": {
+    "en": "%s%%",
+    "ja": "%s%%"
+  },
+  "emi_loot.pickaxe.diamond": {
+    "en": "Needs or prefers a diamond+ pickaxe",
+    "ja": "ダイヤモンド以上のツルハシが必要、または優先"
+  },
+  "emi_loot.pickaxe.iron": {
+    "en": "Needs or prefers a iron+ pickaxe",
+    "ja": "鉄以上のツルハシが必要、または優先"
+  },
+  "emi_loot.pickaxe.netherite": {
+    "en": "Needs or prefers a netherite+ pickaxe",
+    "ja": "ネザライト以上のツルハシが必要、または優先"
+  },
+  "emi_loot.pickaxe.stone": {
+    "en": "Needs or prefers a stone+ pickaxe",
+    "ja": "石以上のツルハシが必要、または優先"
+  },
+  "emi_loot.pickaxe.wood": {
+    "en": "Needs or prefers any pickaxe",
+    "ja": "任意のツルハシが必要、または優先"
+  },
+  "emi_loot.predicate.and_2": {
+    "en": "%1$s & %2$s",
+    "ja": "%1$s & %2$s"
+  },
+  "emi_loot.predicate.and_3": {
+    "en": "%1$s, %2$s",
+    "ja": "%1$s、%2$s"
+  },
+  "emi_loot.predicate.invalid": {
+    "en": "INVALID",
+    "ja": "無効"
+  },
+  "emi_loot.predicate.or_2": {
+    "en": "%1$s or %2$s",
+    "ja": "%1$s または %2$s"
+  },
+  "emi_loot.predicate.or_3": {
+    "en": "%1$s, %2$s",
+    "ja": "%1$s、%2$s"
+  },
+  "emi_loot.rolls": {
+    "en": "%s rolls",
+    "ja": "%s 回抽選"
+  },
+  "emi_loot.rolls_visible": {
+    "en": "%s r",
+    "ja": "%s 回"
+  },
+  "emi_loot.shovel.diamond": {
+    "en": "Needs or prefers a diamond+ shovel",
+    "ja": "ダイヤモンド以上のシャベルが必要、または優先"
+  },
+  "emi_loot.shovel.iron": {
+    "en": "Needs or prefers a iron+ shovel",
+    "ja": "鉄以上のシャベルが必要、または優先"
+  },
+  "emi_loot.shovel.netherite": {
+    "en": "Needs or prefers a netherite+ shovel",
+    "ja": "ネザライト以上のシャベルが必要、または優先"
+  },
+  "emi_loot.shovel.stone": {
+    "en": "Needs or prefers a stone+ shovel",
+    "ja": "石以上のシャベルが必要、または優先"
+  },
+  "emi_loot.shovel.wood": {
+    "en": "Needs or prefers any shovel",
+    "ja": "任意のシャベルが必要、または優先"
+  },
+  "emi_loot.state_predicate.base": {
+    "en": "with state %s",
+    "ja": "状態 %s を持つ"
+  },
+  "emi_loot.state_predicate.state_between": {
+    "en": "%1$s: between %2$s & %3$s",
+    "ja": "%1$s: %2$s〜%3$s"
+  },
+  "emi_loot.state_predicate.state_exact": {
+    "en": "%1$s: %2$s",
+    "ja": "%1$s: %2$s"
+  },
+  "enchantment.emi_loot.random": {
+    "en": "Randomly Enchanted",
+    "ja": "ランダムエンチャント"
+  },
+  "enchantment.emi_loot.random.desc": {
+    "en": "Random enchantments applied are applied to this drop from the available list.",
+    "ja": "利用可能なリストからランダムなエンチャントがこのドロップに適用されます。"
+  }
+}

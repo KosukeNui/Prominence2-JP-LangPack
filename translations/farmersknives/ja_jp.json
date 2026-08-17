@@ -1,0 +1,250 @@
+{
+  "item.farmersknives.adamantite_knife": {
+    "en": "Adamantite Knife",
+    "ja": "アダマンタイトのナイフ"
+  },
+  "item.farmersknives.adamantium_knife": {
+    "en": "Adamantium Knife",
+    "ja": "アダマンティウムのナイフ"
+  },
+  "item.farmersknives.aeternium_knife": {
+    "en": "Aeternium Knife",
+    "ja": "エターニウムのナイフ"
+  },
+  "item.farmersknives.amethyst_knife": {
+    "en": "Amethyst Knife",
+    "ja": "アメジストのナイフ"
+  },
+  "item.farmersknives.aquarium_knife": {
+    "en": "Aquarium Knife",
+    "ja": "アクアリウムのナイフ"
+  },
+  "item.farmersknives.banglum_knife": {
+    "en": "Banglum Knife",
+    "ja": "バングラムのナイフ"
+  },
+  "item.farmersknives.bronze_knife": {
+    "en": "Bronze Knife",
+    "ja": "青銅のナイフ"
+  },
+  "item.farmersknives.carmot_knife": {
+    "en": "Carmot Knife",
+    "ja": "カルモットのナイフ"
+  },
+  "item.farmersknives.celestium_knife": {
+    "en": "Celestium Knife",
+    "ja": "セレスティウムのナイフ"
+  },
+  "item.farmersknives.chitin_knife": {
+    "en": "Chitin Knife",
+    "ja": "キチン質のナイフ"
+  },
+  "item.farmersknives.cincinnasite_knife": {
+    "en": "Cincinnasite Knife",
+    "ja": "シンシナサイトのナイフ"
+  },
+  "item.farmersknives.cincinnasite_knife_diamond": {
+    "en": "Cincinnasite-Diamond Knife",
+    "ja": "シンシナサイト・ダイヤモンドのナイフ"
+  },
+  "item.farmersknives.copper_knife_et": {
+    "en": "Copper Knife",
+    "ja": "銅のナイフ"
+  },
+  "item.farmersknives.copper_knife_mm": {
+    "en": "Copper Knife",
+    "ja": "銅のナイフ"
+  },
+  "item.farmersknives.cryomarble_knife": {
+    "en": "Cryomarble Knife",
+    "ja": "クライオマーブルのナイフ"
+  },
+  "item.farmersknives.dragon_knife": {
+    "en": "Dragon Knife",
+    "ja": "ドラゴンのナイフ"
+  },
+  "item.farmersknives.durasteel_knife": {
+    "en": "Durasteel Knife",
+    "ja": "デュラスチールのナイフ"
+  },
+  "item.farmersknives.elementium_knife": {
+    "en": "Elementium Knife",
+    "ja": "エレメンティウムのナイフ"
+  },
+  "item.farmersknives.emerald_knife": {
+    "en": "Emerald Knife",
+    "ja": "エメラルドのナイフ"
+  },
+  "item.farmersknives.end_gobber_knife": {
+    "en": "End Knife",
+    "ja": "エンドのナイフ"
+  },
+  "item.farmersknives.enderite_knife": {
+    "en": "Enderite Knife",
+    "ja": "エンダーライトのナイフ"
+  },
+  "item.farmersknives.fiery_knife": {
+    "en": "Fiery Knife",
+    "ja": "炎ののナイフ"
+  },
+  "item.farmersknives.gilded_netherite_knife": {
+    "en": "Gilded Netherite Knife",
+    "ja": "金箔ネザライトのナイフ"
+  },
+  "item.farmersknives.gobber_knife": {
+    "en": "Gobber Knife",
+    "ja": "ゴバーのナイフ"
+  },
+  "item.farmersknives.hallowed_knife": {
+    "en": "Hallowed Knife",
+    "ja": "神聖なのナイフ"
+  },
+  "item.farmersknives.ironwood_knife": {
+    "en": "Ironwood Knife",
+    "ja": "アイアンウッドのナイフ"
+  },
+  "item.farmersknives.knightmetal_knife": {
+    "en": "Knightmetal Knife",
+    "ja": "ナイトメタルのナイフ"
+  },
+  "item.farmersknives.kyber_knife": {
+    "en": "Kyber Knife",
+    "ja": "カイバーのナイフ"
+  },
+  "item.farmersknives.legendary_banglum_knife": {
+    "en": "Legendary Banglum Knife",
+    "ja": "伝説のバングラムのナイフ"
+  },
+  "item.farmersknives.manasteel_knife": {
+    "en": "Manasteel Knife",
+    "ja": "マナスチールのナイフ"
+  },
+  "item.farmersknives.metallurgium_knife": {
+    "en": "Metallurgium Knife",
+    "ja": "メタラジウムのナイフ"
+  },
+  "item.farmersknives.mythril_knife": {
+    "en": "Mythril Knife",
+    "ja": "ミスリルのナイフ"
+  },
+  "item.farmersknives.nether_brick_knife": {
+    "en": "Nether Brick Knife",
+    "ja": "ネザーレンガのナイフ"
+  },
+  "item.farmersknives.nether_gobber_knife": {
+    "en": "Nether Knife",
+    "ja": "ネザーのナイフ"
+  },
+  "item.farmersknives.nether_ruby_knife": {
+    "en": "Nether Ruby Knife",
+    "ja": "ネザールビーのナイフ"
+  },
+  "item.farmersknives.netherite_diamond_knife": {
+    "en": "Netherite-Diamond Knife",
+    "ja": "ネザライト・ダイヤモンドのナイフ"
+  },
+  "item.farmersknives.netherite_emerald_knife": {
+    "en": "Netherite-Emerald Knife",
+    "ja": "ネザライト・エメラルドのナイフ"
+  },
+  "item.farmersknives.netherite_gold_knife": {
+    "en": "Netherite-Gold Knife",
+    "ja": "ネザライト・金のナイフ"
+  },
+  "item.farmersknives.netherite_iron_knife": {
+    "en": "Netherite-Iron Knife",
+    "ja": "ネザライト・鉄のナイフ"
+  },
+  "item.farmersknives.obsidian_knife": {
+    "en": "Obsidian Knife",
+    "ja": "黒曜石のナイフ"
+  },
+  "item.farmersknives.oneshotium_knife": {
+    "en": "Oneshotium Knife",
+    "ja": "ワンショティウムのナイフ"
+  },
+  "item.farmersknives.orichalcum_knife": {
+    "en": "Orichalcum Knife",
+    "ja": "オリハルコンのナイフ"
+  },
+  "item.farmersknives.osmium_knife": {
+    "en": "Osmium Knife",
+    "ja": "オスミウムのナイフ"
+  },
+  "item.farmersknives.palladium_knife": {
+    "en": "Palladium Knife",
+    "ja": "パラジウムのナイフ"
+  },
+  "item.farmersknives.pendorite_knife": {
+    "en": "Pendorite Knife",
+    "ja": "ペンドライトのナイフ"
+  },
+  "item.farmersknives.prometheum_knife": {
+    "en": "Prometheum Knife",
+    "ja": "プロメテウムのナイフ"
+  },
+  "item.farmersknives.quadrillum_knife": {
+    "en": "Quadrillum Knife",
+    "ja": "クアドリラムのナイフ"
+  },
+  "item.farmersknives.rose_gold_knife": {
+    "en": "Rose Gold Knife",
+    "ja": "ローズゴールドのナイフ"
+  },
+  "item.farmersknives.ruby_knife": {
+    "en": "Ruby Knife",
+    "ja": "ルビーのナイフ"
+  },
+  "item.farmersknives.runite_knife": {
+    "en": "Runite Knife",
+    "ja": "ルーンアイトのナイフ"
+  },
+  "item.farmersknives.soul_alloy_knife": {
+    "en": "Soul Alloy Knife",
+    "ja": "ソウルアロイのナイフ"
+  },
+  "item.farmersknives.star_platinum_knife": {
+    "en": "Star Platinum Knife",
+    "ja": "スタープラチナのナイフ"
+  },
+  "item.farmersknives.steel_knife_et": {
+    "en": "Steel Knife",
+    "ja": "鋼鉄のナイフ"
+  },
+  "item.farmersknives.steel_knife_mm": {
+    "en": "Steel Knife",
+    "ja": "鋼鉄のナイフ"
+  },
+  "item.farmersknives.steeleaf_knife": {
+    "en": "Steeleaf Knife",
+    "ja": "スチールリーフのナイフ"
+  },
+  "item.farmersknives.stormyx_knife": {
+    "en": "Stormyx Knife",
+    "ja": "ストーミクスのナイフ"
+  },
+  "item.farmersknives.terminite_knife": {
+    "en": "Terminite Knife",
+    "ja": "ターマイナイトのナイフ"
+  },
+  "item.farmersknives.terra_knife": {
+    "en": "Terra Knife",
+    "ja": "テラのナイフ"
+  },
+  "item.farmersknives.thallasium_knife": {
+    "en": "Thallasium Knife",
+    "ja": "サラシウムのナイフ"
+  },
+  "item.farmersknives.vibranium_knife": {
+    "en": "Vibranium Knife",
+    "ja": "ヴィブラニウムのナイフ"
+  },
+  "item.farmersknives.warden_knife": {
+    "en": "Warden Knife",
+    "ja": "ウォーデンのナイフ"
+  },
+  "itemGroup.farmersknives.group": {
+    "en": "Farmers Knives",
+    "ja": "Farmers Knives"
+  }
+}

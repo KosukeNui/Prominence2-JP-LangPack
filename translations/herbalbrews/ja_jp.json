@@ -1,0 +1,498 @@
+{
+  "advancements.herbalbrews.all_effects": {
+    "en": "A Sip of Infinity",
+    "ja": "無限の一口"
+  },
+  "advancements.herbalbrews.all_effects.desc": {
+    "en": "Experience the potent effects of all brews at once.",
+    "ja": "全ての茶の強力な効果を一度に体験する。"
+  },
+  "block.herbalbrews.black_tea_block": {
+    "en": "Black Tea",
+    "ja": "紅茶"
+  },
+  "block.herbalbrews.black_tea_leaf_block": {
+    "en": "Black Tea Leaf Block",
+    "ja": "紅茶葉ブロック"
+  },
+  "block.herbalbrews.cauldron": {
+    "en": "Brewing Cauldron",
+    "ja": "醸造大釜"
+  },
+  "block.herbalbrews.coffee_block": {
+    "en": "Coffee",
+    "ja": "コーヒー"
+  },
+  "block.herbalbrews.coffee_plant": {
+    "en": "Coffee Beans",
+    "ja": "コーヒー豆"
+  },
+  "block.herbalbrews.copper_tea_kettle": {
+    "en": "Copper Tea Kettle",
+    "ja": "銅のティーケトル"
+  },
+  "block.herbalbrews.dried_green_tea_leaf_block": {
+    "en": "Dried Green Tea Leaf Block",
+    "ja": "乾燥した緑茶葉ブロック"
+  },
+  "block.herbalbrews.dried_out_green_tea_leaf_block": {
+    "en": "Dried Green Tea Leaf Block",
+    "ja": "乾燥した緑茶葉ブロック"
+  },
+  "block.herbalbrews.green_tea_block": {
+    "en": "Green Tea",
+    "ja": "緑茶"
+  },
+  "block.herbalbrews.green_tea_leaf_block": {
+    "en": "Green Tea Leaf Block",
+    "ja": "緑茶葉ブロック"
+  },
+  "block.herbalbrews.herbalbrews_banner": {
+    "en": "Completionist Banner: §aHerbal Brews",
+    "ja": "コンプリート記念バナー: §aHerbal Brews"
+  },
+  "block.herbalbrews.hibiscus": {
+    "en": "Hibiscus",
+    "ja": "ハイビスカス"
+  },
+  "block.herbalbrews.hibiscus_tea_block": {
+    "en": "Hibiscus Tea",
+    "ja": "ハイビスカスティー"
+  },
+  "block.herbalbrews.jug": {
+    "en": "Jug",
+    "ja": "水差し"
+  },
+  "block.herbalbrews.lavender": {
+    "en": "Lavender",
+    "ja": "ラベンダー"
+  },
+  "block.herbalbrews.lavender_tea_block": {
+    "en": "Lavender Tea",
+    "ja": "ラベンダーティー"
+  },
+  "block.herbalbrews.milk_coffee_block": {
+    "en": "Milk Coffee",
+    "ja": "ミルクコーヒー"
+  },
+  "block.herbalbrews.mixed_tea_leaf_block": {
+    "en": "Mixed Tea Leaf Block",
+    "ja": "ブレンド茶葉ブロック"
+  },
+  "block.herbalbrews.oolong_tea_block": {
+    "en": "Oolong Tea",
+    "ja": "ウーロン茶"
+  },
+  "block.herbalbrews.oolong_tea_leaf_block": {
+    "en": "Oolong Tea Leaf Block",
+    "ja": "ウーロン茶葉ブロック"
+  },
+  "block.herbalbrews.potted_hibiscus": {
+    "en": "Potted Hibiscus",
+    "ja": "鉢植えのハイビスカス"
+  },
+  "block.herbalbrews.potted_lavender": {
+    "en": "Potted Lavender",
+    "ja": "鉢植えのラベンダー"
+  },
+  "block.herbalbrews.potted_wild_coffee": {
+    "en": "Potted Wild Coffee",
+    "ja": "鉢植えの野生コーヒー"
+  },
+  "block.herbalbrews.potted_wild_rooibos": {
+    "en": "Potted Wild Rooibos",
+    "ja": "鉢植えの野生ルイボス"
+  },
+  "block.herbalbrews.potted_wild_yerba_mate": {
+    "en": "Potted Wild Yerba Mate",
+    "ja": "鉢植えの野生マテ"
+  },
+  "block.herbalbrews.rooibos_plant": {
+    "en": "Rooibos Leaf",
+    "ja": "ルイボスの葉"
+  },
+  "block.herbalbrews.rooibos_tea_block": {
+    "en": "Rooibos Tea",
+    "ja": "ルイボスティー"
+  },
+  "block.herbalbrews.stove": {
+    "en": "Stove",
+    "ja": "コンロ"
+  },
+  "block.herbalbrews.tea_kettle": {
+    "en": "Tea Kettle",
+    "ja": "ティーケトル"
+  },
+  "block.herbalbrews.tea_leaf_crate": {
+    "en": "Bag of Tea Leaves",
+    "ja": "茶葉の袋"
+  },
+  "block.herbalbrews.tea_plant": {
+    "en": "Tea Blossom",
+    "ja": "茶の花"
+  },
+  "block.herbalbrews.wild_coffee_plant": {
+    "en": "Wild Coffee",
+    "ja": "野生コーヒー"
+  },
+  "block.herbalbrews.wild_rooibos_plant": {
+    "en": "Wild Rooibos",
+    "ja": "野生ルイボス"
+  },
+  "block.herbalbrews.wild_yerba_mate_plant": {
+    "en": "Wild Yerba Mate",
+    "ja": "野生マテ"
+  },
+  "block.herbalbrews.yerba_mate_plant": {
+    "en": "Yerba Mate Leaf",
+    "ja": "マテの葉"
+  },
+  "block.herbalbrews.yerba_mate_tea_block": {
+    "en": "Yerba Mate Tea",
+    "ja": "マテ茶"
+  },
+  "creative_tab.herbalbrews": {
+    "en": "[Let's Do] HerbalBrews",
+    "ja": "[Let's Do] HerbalBrews"
+  },
+  "effect.herbalbrews.balanced": {
+    "en": "Balanced",
+    "ja": "均衡"
+  },
+  "effect.herbalbrews.balanced.description": {
+    "en": "Grants absorption for nearby players.",
+    "ja": "近くのプレイヤーに衝撃吸収を付与する。"
+  },
+  "effect.herbalbrews.bonding": {
+    "en": "Bonding",
+    "ja": "絆"
+  },
+  "effect.herbalbrews.bonding.description": {
+    "en": "Boosts absorption and regeneration for nearby players.",
+    "ja": "近くのプレイヤーの衝撃吸収と再生を強化する。"
+  },
+  "effect.herbalbrews.deeprush": {
+    "en": "Deeprush",
+    "ja": "ディープラッシュ"
+  },
+  "effect.herbalbrews.deeprush.description": {
+    "en": "Speeds up mining based on depth for nearby players.",
+    "ja": "近くのプレイヤーの採掘速度を深さに応じて上昇させる。"
+  },
+  "effect.herbalbrews.feral": {
+    "en": "Feral",
+    "ja": "野性"
+  },
+  "effect.herbalbrews.feral.description": {
+    "en": "Increases attack damage and armor for nearby players.",
+    "ja": "近くのプレイヤーの攻撃力と防御力を上昇させる。"
+  },
+  "effect.herbalbrews.fortune": {
+    "en": "Fortune",
+    "ja": "幸運"
+  },
+  "effect.herbalbrews.fortune.description": {
+    "en": "Improves luck for better loot for nearby players.",
+    "ja": "近くのプレイヤーの運を高め、より良い戦利品を得やすくする。"
+  },
+  "effect.herbalbrews.lifeleech": {
+    "en": "Lifeleech",
+    "ja": "ライフリーチ"
+  },
+  "effect.herbalbrews.lifeleech.description": {
+    "en": "Transfers health from enemies to the player.",
+    "ja": "敵からプレイヤーへ体力を移す。"
+  },
+  "effect.herbalbrews.tough": {
+    "en": "Tough",
+    "ja": "頑強"
+  },
+  "effect.herbalbrews.tough.description": {
+    "en": "Provides resistance and regeneration at low health for nearby players.",
+    "ja": "近くのプレイヤーが低体力時に耐性と再生を付与する。"
+  },
+  "herbalbrews.advancement.cauldron": {
+    "en": "A Sip of Serenity",
+    "ja": "安らぎの一口"
+  },
+  "herbalbrews.advancement.cauldron.desc": {
+    "en": "Begin your journey as a master brewer by crafting a magical Brewing Cauldron.",
+    "ja": "魔法の醸造大釜をクラフトし、マスター醸造家としての旅を始める。"
+  },
+  "herbalbrews.advancement.coffee": {
+    "en": "Espresso Yourself",
+    "ja": "エスプレッソ・ユアセルフ"
+  },
+  "herbalbrews.advancement.coffee.desc": {
+    "en": "Enjoy a warm cup of freshly brewed coffee.",
+    "ja": "淹れたての温かいコーヒーを楽しむ。"
+  },
+  "herbalbrews.advancement.craft_everything": {
+    "en": "A Hug in a Cup",
+    "ja": "カップの中のハグ"
+  },
+  "herbalbrews.advancement.craft_everything.desc": {
+    "en": "Savor the joy of brewing by crafting every tea and coffee blend—become the ultimate brewer!",
+    "ja": "全てのお茶とコーヒーのブレンドをクラフトし、醸造の喜びを味わおう―究極の醸造家になれ！"
+  },
+  "herbalbrews.advancement.drink_milk_coffee": {
+    "en": "Mocha Moment",
+    "ja": "モカの瞬間"
+  },
+  "herbalbrews.advancement.drink_milk_coffee.desc": {
+    "en": "Combine a cup of coffee with a milk bucket to brew the perfect drink.",
+    "ja": "コーヒーと牛乳バケツを組み合わせて完璧な飲み物を醸造する。"
+  },
+  "herbalbrews.advancement.dry": {
+    "en": "The Art of Drying",
+    "ja": "乾燥の技術"
+  },
+  "herbalbrews.advancement.dry.desc": {
+    "en": "Discover the secrets of green tea by drying leaves under the sun.",
+    "ja": "太陽の下で葉を乾燥させ、緑茶の秘密を発見する。"
+  },
+  "herbalbrews.advancement.dry_2": {
+    "en": "A Black Tea Affair",
+    "ja": "紅茶の情事"
+  },
+  "herbalbrews.advancement.dry_2.desc": {
+    "en": "Dark and bold—experience the next level of tea craftsmanship.",
+    "ja": "濃厚で大胆―茶の職人技の次なる段階を体験する。"
+  },
+  "herbalbrews.advancement.dry_3": {
+    "en": "Blended Perfection",
+    "ja": "ブレンドの完成"
+  },
+  "herbalbrews.advancement.dry_3.desc": {
+    "en": "When opposites meet: a harmonious blend of green and black tea.",
+    "ja": "対極が出会う時：緑茶と紅茶の調和したブレンド。"
+  },
+  "herbalbrews.advancement.find_lavender": {
+    "en": "Lavender Discovery",
+    "ja": "ラベンダーの発見"
+  },
+  "herbalbrews.advancement.find_lavender.desc": {
+    "en": "Seek out the soothing scent of lavender in the cool embrace of the mountains.",
+    "ja": "涼しい山の抱擁の中で、ラベンダーの癒しの香りを探し求める。"
+  },
+  "herbalbrews.advancement.find_tea_blossom": {
+    "en": "Blossoming Discoveries",
+    "ja": "開花の発見"
+  },
+  "herbalbrews.advancement.find_tea_blossom.desc": {
+    "en": "Find Tea Blossoms by carefully breaking flowers with shears.",
+    "ja": "ハサミで花を丁寧に切り取り、茶の花を見つける。"
+  },
+  "herbalbrews.advancement.flask": {
+    "en": "Potion Perfected",
+    "ja": "完成されたポーション"
+  },
+  "herbalbrews.advancement.flask.desc": {
+    "en": "Unleash the essence of herbs in your first brewed Flask.",
+    "ja": "初めて醸造したフラスコでハーブの真髄を解き放つ。"
+  },
+  "herbalbrews.advancement.jug": {
+    "en": "Pour Decisions",
+    "ja": "注ぐ決断"
+  },
+  "herbalbrews.advancement.jug.desc": {
+    "en": "Craft a Jug and start filling it with your finest brews.",
+    "ja": "水差しをクラフトし、最高の醸造で満たし始める。"
+  },
+  "herbalbrews.advancement.root": {
+    "en": "Welcome to HerbalBrews!",
+    "ja": "HerbalBrewsへようこそ！"
+  },
+  "herbalbrews.advancement.root.desc": {
+    "en": "Thank you for downloading HerbalBrews",
+    "ja": "HerbalBrewsをダウンロードしてくれてありがとう"
+  },
+  "herbalbrews.advancement.stove": {
+    "en": "A Warm Start",
+    "ja": "温かなスタート"
+  },
+  "herbalbrews.advancement.stove.desc": {
+    "en": "Prepare the perfect heat for your brewing adventures with a Stove.",
+    "ja": "コンロで醸造の冒険にぴったりの熱を用意する。"
+  },
+  "herbalbrews.advancement.tea_kettle": {
+    "en": "Tea Time",
+    "ja": "ティータイム"
+  },
+  "herbalbrews.advancement.tea_kettle.desc": {
+    "en": "Set the stage for the perfect brew with a Tea Kettle.",
+    "ja": "ティーケトルで完璧な醸造の舞台を整える。"
+  },
+  "herbalbrews.advancement.witching_time": {
+    "en": "Witching Time",
+    "ja": "魔女の時間"
+  },
+  "herbalbrews.advancement.witching_time.desc": {
+    "en": "Channel your inner witch by finding or crafting a Witch Hat.",
+    "ja": "魔女の帽子を見つけるかクラフトして、内なる魔女を呼び覚ます。"
+  },
+  "item.herbalbrews.dried_black_tea": {
+    "en": "Dried Black Tea",
+    "ja": "乾燥した紅茶"
+  },
+  "item.herbalbrews.dried_green_tea": {
+    "en": "Dried Green Tea",
+    "ja": "乾燥した緑茶"
+  },
+  "item.herbalbrews.dried_oolong_tea": {
+    "en": "Dried Oolong Tea",
+    "ja": "乾燥したウーロン茶"
+  },
+  "item.herbalbrews.flask": {
+    "en": "Flask",
+    "ja": "フラスコ"
+  },
+  "item.herbalbrews.green_tea_leaf": {
+    "en": "Green Tea Leaf",
+    "ja": "緑茶の葉"
+  },
+  "item.herbalbrews.herbal_infusion": {
+    "en": "Herbal Infusion",
+    "ja": "ハーブの浸出液"
+  },
+  "item.herbalbrews.lavender_blossom": {
+    "en": "Lavender Blossom",
+    "ja": "ラベンダーの花"
+  },
+  "item.herbalbrews.top_hat": {
+    "en": "Top Hat",
+    "ja": "シルクハット"
+  },
+  "item.herbalbrews.witch_hat": {
+    "en": "Witch Hat",
+    "ja": "魔女の帽子"
+  },
+  "text.autoconfig.herbalbrews.option.blocks": {
+    "en": "Blocks",
+    "ja": "ブロック"
+  },
+  "text.autoconfig.herbalbrews.option.blocks.brewingDuration": {
+    "en": "Brewing Duration in Ticks:",
+    "ja": "醸造時間（tick）:"
+  },
+  "text.autoconfig.herbalbrews.option.blocks.brewingDuration.@PrefixText": {
+    "en": "Note: Only affects Cauldron brewing. Tea Kettle Recipe Duration must be adjusted in the Recipe .json file.",
+    "ja": "注: 大釜での醸造のみに影響します。ティーケトルのレシピ時間はレシピの.json5ファイルで調整する必要があります。"
+  },
+  "text.autoconfig.herbalbrews.option.blocks.dryingDuration": {
+    "en": "Drying Duration in Ticks:",
+    "ja": "乾燥時間（tick）:"
+  },
+  "text.autoconfig.herbalbrews.option.blocks.jugEffectDuration": {
+    "en": "Jug Effect Duration:",
+    "ja": "水差しの効果持続時間:"
+  },
+  "text.autoconfig.herbalbrews.option.items": {
+    "en": "Items",
+    "ja": "アイテム"
+  },
+  "text.autoconfig.herbalbrews.option.items.banner": {
+    "en": "Completionist Banner Settings",
+    "ja": "コンプリート記念バナー設定"
+  },
+  "text.autoconfig.herbalbrews.option.items.banner.giveEffect": {
+    "en": "Apply Effect When Placed:",
+    "ja": "設置時に効果を付与:"
+  },
+  "text.autoconfig.herbalbrews.option.items.banner.showTooltip": {
+    "en": "Show Tooltip:",
+    "ja": "ツールチップを表示:"
+  },
+  "text.autoconfig.herbalbrews.option.items.hat": {
+    "en": "Hat Settings",
+    "ja": "帽子の設定"
+  },
+  "text.autoconfig.herbalbrews.option.items.hat.damageReductionAmount": {
+    "en": "Damage Reduction Amount:",
+    "ja": "ダメージ軽減量:"
+  },
+  "text.autoconfig.herbalbrews.option.items.hat.damageReductionEnabled": {
+    "en": "Damage Reduction Enabled:",
+    "ja": "ダメージ軽減を有効化:"
+  },
+  "text.autoconfig.herbalbrews.title": {
+    "en": "HerbalBrews",
+    "ja": "HerbalBrews"
+  },
+  "tooltip.herbalbrews.banner.thankyou_1": {
+    "en": "A reward for crafting all Tea Variants",
+    "ja": "全てのお茶のバリエーションをクラフトした報酬"
+  },
+  "tooltip.herbalbrews.banner.thankyou_2": {
+    "en": "When placed:",
+    "ja": "設置すると:"
+  },
+  "tooltip.herbalbrews.banner.thankyou_3": {
+    "en": "Thank you for playing Herbal Brews!",
+    "ja": "Herbal Brewsをプレイしてくれてありがとう！"
+  },
+  "tooltip.herbalbrews.banner.thankyou_4": {
+    "en": "Grants Absorption in a radius of 8 blocks",
+    "ja": "半径8ブロック以内に衝撃吸収を付与"
+  },
+  "tooltip.herbalbrews.canbeplaced": {
+    "en": "Can be placed",
+    "ja": "設置可能"
+  },
+  "tooltip.herbalbrews.cauldron.input_slot": {
+    "en": "Add §e[Herbal Infusion]§r as Catalyst.",
+    "ja": "触媒として§e【ハーブの浸出液】§rを追加。"
+  },
+  "tooltip.herbalbrews.cauldron.remaining_time": {
+    "en": "Remaining Time: %s",
+    "ja": "残り時間: %s"
+  },
+  "tooltip.herbalbrews.damage_reduction": {
+    "en": "When worn: Reduces %s by %s",
+    "ja": "装備時: %sを%s軽減"
+  },
+  "tooltip.herbalbrews.description.jug_1": {
+    "en": "You can fill the jug with up to three different §6[Teas]§r.",
+    "ja": "水差しには最大3種類の異なる§6【お茶】§rを入れられます。"
+  },
+  "tooltip.herbalbrews.description.jug_2": {
+    "en": "§e[Right-Click]§r to drink from the jug. You will gain all §6[Effects]§r of the infused §6[Teas]§r.",
+    "ja": "§e【右クリック】§rで水差しから飲みます。注入された§6【お茶】§rの全ての§6【効果】§rを得られます。"
+  },
+  "tooltip.herbalbrews.description.title": {
+    "en": "Usage:",
+    "ja": "使い方:"
+  },
+  "tooltip.herbalbrews.hat.damagereduction": {
+    "en": "When worn: Reduces %s by 40%",
+    "ja": "装備時: %sを40%軽減"
+  },
+  "tooltip.herbalbrews.hat.damagetype": {
+    "en": "[Magical Damage]",
+    "ja": "【魔法ダメージ】"
+  },
+  "tooltip.herbalbrews.magic_damage": {
+    "en": "[Magical Damage]",
+    "ja": "【魔法ダメージ】"
+  },
+  "tooltip.herbalbrews.tea_kettle.heat_increase": {
+    "en": "Add §e[Blaze Powder]§r to raise Heat levels",
+    "ja": "§e【ブレイズパウダー】§rを追加して熱レベルを上げる"
+  },
+  "tooltip.herbalbrews.tea_kettle.heat_level": {
+    "en": "Heat Level: %d%%",
+    "ja": "熱レベル: %d%%"
+  },
+  "tooltip.herbalbrews.tea_kettle.remaining_time": {
+    "en": "Remaining Time: %s",
+    "ja": "残り時間: %s"
+  },
+  "tooltip.herbalbrews.tea_kettle.water_level": {
+    "en": "Water Level: %d%%",
+    "ja": "水位: %d%%"
+  },
+  "tooltip.herbalbrews.tea_kettle.water_slot": {
+    "en": "Add §e[Water]§r to raise Water levels",
+    "ja": "§e【水】§rを追加して水位を上げる"
+  }
+}

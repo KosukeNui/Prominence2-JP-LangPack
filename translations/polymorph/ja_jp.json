@@ -1,0 +1,10 @@
+{
+  "commands.polymorph.conflicts.starting": {
+    "en": "Searching for recipe conflicts...",
+    "ja": "レシピの競合を検索中..."
+  },
+  "commands.polymorph.conflicts.success": {
+    "en": "Found %d potential conflicts. Check logs/conflicts.log for more details.",
+    "ja": "%d件の競合の可能性を検出しました。詳細はlogs/conflicts.logを確認してください。"
+  }
+}

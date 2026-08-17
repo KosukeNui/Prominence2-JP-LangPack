@@ -1,0 +1,860 @@
+{
+  "advancement.estrogen.balls.description": {
+    "en": "What happens when you split the Slime and the Balls?",
+    "ja": "スライムとボールを分裂させたらどうなる？"
+  },
+  "advancement.estrogen.balls.title": {
+    "en": "Hehe",
+    "ja": "へへっ"
+  },
+  "advancement.estrogen.cookie_jar.description": {
+    "en": "This mod requires cookies to work properly. Please insert them into the jar",
+    "ja": "このMODが正常に動作するにはクッキーが必要です。ジャーに入れてください"
+  },
+  "advancement.estrogen.cookie_jar.title": {
+    "en": "Accept & Continue",
+    "ja": "同意して続ける"
+  },
+  "advancement.estrogen.estrogen_dealer.description": {
+    "en": "I am the one who knocks",
+    "ja": "ノックをするのは俺の方だ"
+  },
+  "advancement.estrogen.estrogen_dealer.title": {
+    "en": "Estrogen Dealer",
+    "ja": "エストロゲンの売人"
+  },
+  "advancement.estrogen.estrogen_patches.description": {
+    "en": "Craft the Estrogen Patches and enjoy your long lasting femininity.",
+    "ja": "エストロゲンパッチをクラフトして、長続きする女性らしさを楽しもう。"
+  },
+  "advancement.estrogen.estrogen_patches.title": {
+    "en": "(Almost) Permanent!",
+    "ja": "（ほぼ）永続！"
+  },
+  "advancement.estrogen.estrogen_pill.description": {
+    "en": "Craft the elusive Estrogen Pill.",
+    "ja": "入手困難なエストロゲンピルをクラフトする。"
+  },
+  "advancement.estrogen.estrogen_pill.title": {
+    "en": "Pill up, gals!",
+    "ja": "服用開始だ、みんな！"
+  },
+  "advancement.estrogen.hard_to_catch.description": {
+    "en": "Wow. It's fast!",
+    "ja": "うわっ、速い！"
+  },
+  "advancement.estrogen.hard_to_catch.title": {
+    "en": "Fact: Birds are hard to catch",
+    "ja": "事実：鳥は捕まえにくい"
+  },
+  "advancement.estrogen.horse_urine.description": {
+    "en": "Collect Horse Urine by \"milking\" a horse with a bottle.",
+    "ja": "瓶で馬を「搾乳」して馬の尿を集める。"
+  },
+  "advancement.estrogen.horse_urine.title": {
+    "en": "Ewww!",
+    "ja": "うへぇ！"
+  },
+  "advancement.estrogen.liquid_estrogen.description": {
+    "en": "Collect a Bucket of Liquid Estrogen.",
+    "ja": "液体エストロゲンのバケツを入手する。"
+  },
+  "advancement.estrogen.liquid_estrogen.title": {
+    "en": "The Source of (Girl) Power",
+    "ja": "（ガール）パワーの源"
+  },
+  "advancement.estrogen.root.description": {
+    "en": "A Mod Based around expressing yourself, fluid handling and discovery!",
+    "ja": "自己表現・液体の取り扱い・発見を軸にしたMOD！"
+  },
+  "advancement.estrogen.root.title": {
+    "en": "Estrogen",
+    "ja": "Estrogen"
+  },
+  "advancement.estrogen.uwu.description": {
+    "en": ":3333333333",
+    "ja": ":3333333333"
+  },
+  "advancement.estrogen.uwu.title": {
+    "en": ":3",
+    "ja": ":3"
+  },
+  "advancement.estrogen.wet_sponge.description": {
+    "en": "Use a filter or a Sponge to remove the impurities from the Horse Urine you collected.",
+    "ja": "フィルターかスポンジを使って、集めた馬の尿から不純物を取り除く。"
+  },
+  "advancement.estrogen.wet_sponge.title": {
+    "en": "First Step in Processing",
+    "ja": "処理の第一歩"
+  },
+  "attribute.name.estrogen.boob_growing_start_time": {
+    "en": "Upper Body Start Time",
+    "ja": "上半身変化開始時間"
+  },
+  "attribute.name.estrogen.boob_initial_size": {
+    "en": "Upper Body initial size",
+    "ja": "上半身初期サイズ"
+  },
+  "attribute.name.estrogen.dash_level": {
+    "en": "Dash Level",
+    "ja": "ダッシュレベル"
+  },
+  "attribute.name.estrogen.fall_damage_resistance": {
+    "en": "Fall Damage Resistance",
+    "ja": "落下ダメージ耐性"
+  },
+  "block.estrogen.colon_three": {
+    "en": "Block of :3",
+    "ja": ":3のブロック"
+  },
+  "block.estrogen.colon_three.tooltip": {
+    "en": "_Why?_",
+    "ja": "_なぜ？_"
+  },
+  "block.estrogen.cookie_jar": {
+    "en": "Cookie Jar",
+    "ja": "クッキージャー"
+  },
+  "block.estrogen.cookie_jar.tooltip": {
+    "en": "A jar to _store_ all your _Cookies_!",
+    "ja": "全ての_クッキー_を_保管する_ジャー！"
+  },
+  "block.estrogen.dormant_dream_block.tooltip": {
+    "en": "A block with some _very_ powerful properties...",
+    "ja": "_非常に_強力な性質を持つブロック…"
+  },
+  "block.estrogen.dream_block": {
+    "en": "Dream Block",
+    "ja": "ドリームブロック"
+  },
+  "block.estrogen.dreamcatcher": {
+    "en": "Dreamcatcher",
+    "ja": "ドリームキャッチャー"
+  },
+  "block.estrogen.dreamcatcher.tooltip": {
+    "en": "Place to guard off all the _bad_ dreams away!",
+    "ja": "設置すると全ての_悪い_夢を寄せ付けない！"
+  },
+  "block.estrogen.estrogen_pill_block": {
+    "en": "Estrogen Pill Box",
+    "ja": "エストロゲンピルボックス"
+  },
+  "block.estrogen.filtrated_horse_urine": {
+    "en": "Filtrated Horse Urine",
+    "ja": "濾過された馬の尿"
+  },
+  "block.estrogen.filtrated_horse_urine_cauldron": {
+    "en": "Filtrated Horse Urine Cauldron",
+    "ja": "濾過された馬の尿入り大釜"
+  },
+  "block.estrogen.gender_fluid": {
+    "en": "Gender Fluid",
+    "ja": "ジェンダーフルイド"
+  },
+  "block.estrogen.horse_urine": {
+    "en": "Horse Urine",
+    "ja": "馬の尿"
+  },
+  "block.estrogen.horse_urine_cauldron": {
+    "en": "Horse Urine Cauldron Cauldron",
+    "ja": "馬の尿入り大釜"
+  },
+  "block.estrogen.liquid_estrogen": {
+    "en": "Liquid Estrogen",
+    "ja": "液体エストロゲン"
+  },
+  "block.estrogen.liquid_estrogen_cauldron": {
+    "en": "Liquid Estrogen Cauldron",
+    "ja": "液体エストロゲン入り大釜"
+  },
+  "block.estrogen.memorial": {
+    "en": "Memorial",
+    "ja": "記念碑"
+  },
+  "block.estrogen.memorial.line1": {
+    "en": "-- Estrogen Mod --",
+    "ja": "-- Estrogen Mod --"
+  },
+  "block.estrogen.memorial.line2": {
+    "en": "This memorial dedicated to those",
+    "ja": "この記念碑は、この道の途中で"
+  },
+  "block.estrogen.memorial.line3": {
+    "en": "Who perished on the climb",
+    "ja": "力尽きた者たちに捧げる"
+  },
+  "block.estrogen.molten_amethyst": {
+    "en": "Molten Amethyst",
+    "ja": "溶融アメジスト"
+  },
+  "block.estrogen.molten_slime": {
+    "en": "Molten Slime",
+    "ja": "溶融スライム"
+  },
+  "block.estrogen.moth_bed": {
+    "en": "Rosy Maple Bed",
+    "ja": "ローズィメイプルモスのベッド"
+  },
+  "block.estrogen.moth_wool": {
+    "en": "Rosy Maple Wool",
+    "ja": "ローズィメイプルモスの羊毛"
+  },
+  "block.estrogen.moth_wool_carpet": {
+    "en": "Rosy Maple Wool Carpet",
+    "ja": "ローズィメイプルモスの羊毛カーペット"
+  },
+  "block.estrogen.quilted_moth_bed": {
+    "en": "Quilted Rosy Maple Bed",
+    "ja": "キルティングされたローズィメイプルモスのベッド"
+  },
+  "block.estrogen.quilted_moth_wool": {
+    "en": "Quilted Rosy Maple Wool",
+    "ja": "キルティングされたローズィメイプルモスの羊毛"
+  },
+  "block.estrogen.quilted_moth_wool_carpet": {
+    "en": "Quilted Rosy Maple Wool Carpet",
+    "ja": "キルティングされたローズィメイプルモスの羊毛カーペット"
+  },
+  "block.estrogen.testosterone_mixture": {
+    "en": "Testosterone Mixture",
+    "ja": "テストステロン混合液"
+  },
+  "category.estrogen": {
+    "en": "Estrogen",
+    "ja": "Estrogen"
+  },
+  "curios.identifier.thighs": {
+    "en": "Thighs",
+    "ja": "太もも"
+  },
+  "curios.modifiers.thighs": {
+    "en": "Thigh High Modifiers",
+    "ja": "太もも用修飾子"
+  },
+  "datapack.estrogen.vanillamode": {
+    "en": "§lExtra§r Unbalanced Recipes for Estrogen mod",
+    "ja": "§lExtra§r Estrogen MOD用のバランス崩壊レシピ"
+  },
+  "datapacks.estrogen.vanillamode": {
+    "en": "§eVanilla§7: §3Estrogen",
+    "ja": "§eVanilla§7: §3Estrogen"
+  },
+  "death.attack.girlpower": {
+    "en": "%s Girlbossed too hard",
+    "ja": "%sはガールボスをやりすぎた"
+  },
+  "death.attack.girlpower.player": {
+    "en": "%s Girlbossed too hard",
+    "ja": "%sはガールボスをやりすぎた"
+  },
+  "effect.estrogen.dreaming": {
+    "en": "Dreaming",
+    "ja": "夢見"
+  },
+  "effect.estrogen.dreaming.description": {
+    "en": "Triggers when near Dream Blocks without a Dreamcatcher near",
+    "ja": "ドリームキャッチャーが近くにない状態でドリームブロックに近づくと発動する"
+  },
+  "effect.estrogen.estrogen": {
+    "en": "Girl Power",
+    "ja": "ガールパワー"
+  },
+  "effect.estrogen.estrogen.description": {
+    "en": "Allows the player to dash and gives them some additional \"features\"",
+    "ja": "ダッシュを可能にし、いくつかの追加「特徴」を与える"
+  },
+  "emi.category.estrogen.cauldron_interaction": {
+    "en": "Cauldron Interaction",
+    "ja": "大釜との反応"
+  },
+  "emi.category.estrogen.entity_interaction": {
+    "en": "Entity Interaction",
+    "ja": "エンティティとの反応"
+  },
+  "emi.category.estrogen.liquid_estrogen_cauldron": {
+    "en": "Cauldron Shaking",
+    "ja": "大釜を揺らす"
+  },
+  "emi.category.estrogen.sponging": {
+    "en": "Sponging",
+    "ja": "スポンジがけ"
+  },
+  "enchantment.estrogen.uwufy_curse": {
+    "en": "Curse of Uwufying",
+    "ja": "ウウフィケーションの呪い"
+  },
+  "enchantment.estrogen.uwufy_curse.desc": {
+    "en": "UwUfies your chat messages >///<",
+    "ja": "チャットメッセージをウウ化する >///<"
+  },
+  "entity.estrogen.moth": {
+    "en": "Rosy Maple Moth",
+    "ja": "ローズィメイプルモス"
+  },
+  "estrogen.button.close": {
+    "en": "Close",
+    "ja": "閉じる"
+  },
+  "estrogen.button.config": {
+    "en": "Config",
+    "ja": "設定"
+  },
+  "estrogen.button.cosmetics": {
+    "en": "Cosmetics",
+    "ja": "コスメティック"
+  },
+  "estrogen.button.memorial": {
+    "en": "Memorial",
+    "ja": "記念碑"
+  },
+  "estrogen.button.memorial.desc": {
+    "en": "Unlock the memorial by finding it in-game.",
+    "ja": "ゲーム内で記念碑を見つけると解放される。"
+  },
+  "estrogen.button.module_configs": {
+    "en": "Modules",
+    "ja": "モジュール"
+  },
+  "estrogen.credits": {
+    "en": "Credits & Contributors",
+    "ja": "クレジット＆貢献者"
+  },
+  "estrogen.display_source.entity_name": {
+    "en": "Entity Name",
+    "ja": "エンティティ名"
+  },
+  "estrogen.generic.coming_soon": {
+    "en": "Coming Soon",
+    "ja": "近日公開"
+  },
+  "estrogen.item.dyeable": {
+    "en": "Dyeable",
+    "ja": "染色可能"
+  },
+  "estrogen.item.transfer_dummy": {
+    "en": "Create: Estrogen item",
+    "ja": "Create: Estrogenアイテム"
+  },
+  "estrogen.ponder.basic.header": {
+    "en": "How to use the Centrifuge",
+    "ja": "遠心分離機の使い方"
+  },
+  "estrogen.ponder.basic.text_1": {
+    "en": "The Centrifuge doesn't have any inventory, you will need to place fluid containers around it to make it work!",
+    "ja": "遠心分離機にはインベントリがありません。動作させるには周囲に液体容器を置く必要があります！"
+  },
+  "estrogen.ponder.basic.text_2": {
+    "en": "You can input fluids from the bottom",
+    "ja": "下から液体を入力できます"
+  },
+  "estrogen.ponder.basic.text_3": {
+    "en": "And output fluids from the top",
+    "ja": "上から液体を出力します"
+  },
+  "estrogen.ponder.intro.header": {
+    "en": "The Centrifuge Requirements",
+    "ja": "遠心分離機の稼働条件"
+  },
+  "estrogen.ponder.intro.text_1": {
+    "en": "The Centrifuge needs the maximum speed (256 RPM) to work!",
+    "ja": "遠心分離機は動作に最大速度（256RPM）が必要です！"
+  },
+  "estrogen.recipe.cauldron_interaction": {
+    "en": "Cauldron Interaction",
+    "ja": "大釜との反応"
+  },
+  "estrogen.recipe.centrifuging": {
+    "en": "Centrifuging",
+    "ja": "遠心分離"
+  },
+  "estrogen.recipe.common.disabled": {
+    "en": "A Module disables this Recipe",
+    "ja": "モジュールによってこのレシピは無効化されています"
+  },
+  "estrogen.recipe.entity_interaction": {
+    "en": "Entity Interaction",
+    "ja": "エンティティとの反応"
+  },
+  "estrogen.recipe.liquid_estrogen_cauldron": {
+    "en": "Cauldron Shaking",
+    "ja": "大釜を揺らす"
+  },
+  "estrogen.recipe.liquid_estrogen_cauldron.tooltip": {
+    "en": "Repeat",
+    "ja": "繰り返す"
+  },
+  "estrogen.screen.menu.title": {
+    "en": "Estrogen Menu",
+    "ja": "Estrogenメニュー"
+  },
+  "fluid.estrogen.filtrated_horse_urine": {
+    "en": "Filtrated Horse Urine",
+    "ja": "濾過された馬の尿"
+  },
+  "fluid.estrogen.gender_fluid": {
+    "en": "Gender Fluid",
+    "ja": "ジェンダーフルイド"
+  },
+  "fluid.estrogen.horse_urine": {
+    "en": "Horse Urine",
+    "ja": "馬の尿"
+  },
+  "fluid.estrogen.liquid_estrogen": {
+    "en": "Liquid Estrogen",
+    "ja": "液体エストロゲン"
+  },
+  "fluid.estrogen.molten_amethyst": {
+    "en": "Molten Amethyst",
+    "en_changed": false,
+    "ja": "シマーな化合物"
+  },
+  "fluid.estrogen.molten_slime": {
+    "en": "Molten Slime",
+    "ja": "溶融スライム"
+  },
+  "fluid.estrogen.testosterone_mixture": {
+    "en": "Testosterone Mixture",
+    "ja": "テストステロン混合液"
+  },
+  "fluid_type.estrogen.filtrated_horse_urine": {
+    "en": "Filtrated Horse Urine",
+    "ja": "濾過された馬の尿"
+  },
+  "fluid_type.estrogen.gender_fluid": {
+    "en": "Gender Fluid",
+    "ja": "ジェンダーフルイド"
+  },
+  "fluid_type.estrogen.horse_urine": {
+    "en": "Horse Urine",
+    "ja": "馬の尿"
+  },
+  "fluid_type.estrogen.liquid_estrogen": {
+    "en": "Liquid Estrogen",
+    "ja": "液体エストロゲン"
+  },
+  "fluid_type.estrogen.molten_amethyst": {
+    "en": "Molten Amethyst",
+    "ja": "溶融アメジスト"
+  },
+  "fluid_type.estrogen.molten_slime": {
+    "en": "Molten Slime",
+    "ja": "溶融スライム"
+  },
+  "fluid_type.estrogen.testosterone_mixture": {
+    "en": "Testosterone Mixture",
+    "ja": "テストステロン混合液"
+  },
+  "gui.estrogen.cosmetics.back": {
+    "en": "Go Back",
+    "ja": "戻る"
+  },
+  "gui.estrogen.cosmetics.claim": {
+    "en": "Claim Reward",
+    "ja": "報酬を受け取る"
+  },
+  "gui.estrogen.cosmetics.claim.button": {
+    "en": "Claim",
+    "ja": "受け取る"
+  },
+  "gui.estrogen.cosmetics.claim.description": {
+    "en": "Welcome to Estrogen Cosmetics Reward Claim!\n\nEnter the code you received,\ninto the text box below, to claim your cosmetic.\n",
+    "ja": "Estrogenコスメティック報酬受け取りへようこそ！\n\n受け取ったコードを、\n下のテキストボックスに入力して、\nコスメティックを受け取ってください。\n"
+  },
+  "gui.estrogen.cosmetics.claim.failed": {
+    "en": "Unknown error occurred while claiming.",
+    "ja": "受け取り中に不明なエラーが発生しました。"
+  },
+  "gui.estrogen.cosmetics.claim.forbidden": {
+    "en": "Failed, code was already claimed.",
+    "ja": "失敗しました。このコードは既に使用済みです。"
+  },
+  "gui.estrogen.cosmetics.claim.init": {
+    "en": "Claiming...",
+    "ja": "受け取り中..."
+  },
+  "gui.estrogen.cosmetics.claim.not_found": {
+    "en": "Failed, code is invalid.",
+    "ja": "失敗しました。コードが無効です。"
+  },
+  "gui.estrogen.cosmetics.close": {
+    "en": "Close",
+    "ja": "閉じる"
+  },
+  "gui.estrogen.cosmetics.failed": {
+    "en": "Unknown error occurred while getting cosmetics.",
+    "ja": "コスメティックの取得中に不明なエラーが発生しました。"
+  },
+  "gui.estrogen.cosmetics.init": {
+    "en": "Getting Cosmetics...",
+    "ja": "コスメティックを取得中..."
+  },
+  "gui.estrogen.cosmetics.login": {
+    "en": "Login",
+    "ja": "ログイン"
+  },
+  "gui.estrogen.cosmetics.login.button": {
+    "en": "Login",
+    "ja": "ログイン"
+  },
+  "gui.estrogen.cosmetics.login.description": {
+    "en": "Welcome to Estrogen Cosmetics!\n\nTo get started, please log in to your account.\n",
+    "ja": "Estrogenコスメティックへようこそ！\n\n開始するには、アカウントにログインしてください。\n"
+  },
+  "gui.estrogen.cosmetics.login.failed": {
+    "en": "Unknown error occurred while logging in.",
+    "ja": "ログイン中に不明なエラーが発生しました。"
+  },
+  "gui.estrogen.cosmetics.login.init": {
+    "en": "Logging in...",
+    "ja": "ログイン中..."
+  },
+  "gui.estrogen.cosmetics.login.server_error": {
+    "en": "Error occurred on server side while logging in.",
+    "ja": "ログイン中にサーバー側でエラーが発生しました。"
+  },
+  "gui.estrogen.cosmetics.login.unauthorized": {
+    "en": "Failed to login, check if you are logged in to Minecraft.",
+    "ja": "ログインに失敗しました。Minecraftにログインしているか確認してください。"
+  },
+  "gui.estrogen.cosmetics.no_cosmetics": {
+    "en": "No Cosmetics Available",
+    "ja": "利用可能なコスメティックはありません"
+  },
+  "gui.estrogen.cosmetics.no_preview": {
+    "en": "Cosmetics Preview only in-game",
+    "ja": "コスメティックのプレビューはゲーム内でのみ表示されます"
+  },
+  "gui.estrogen.cosmetics.none": {
+    "en": "None",
+    "ja": "なし"
+  },
+  "gui.estrogen.cosmetics.patreon_ad": {
+    "en": "Get Cosmetics on Patreon",
+    "ja": "Patreonでコスメティックを入手"
+  },
+  "gui.estrogen.cosmetics.server_error": {
+    "en": "Error occurred on server side while getting cosmetics.",
+    "ja": "コスメティック取得中にサーバー側でエラーが発生しました。"
+  },
+  "gui.estrogen.cosmetics.title": {
+    "en": "Estrogen Cosmetics",
+    "ja": "Estrogenコスメティック"
+  },
+  "gui.estrogen.cosmetics.unauthorized": {
+    "en": "Failed to get cosmetics, try again later.",
+    "ja": "コスメティックの取得に失敗しました。後でもう一度試してください。"
+  },
+  "item.estrogen.balls": {
+    "en": "Balls",
+    "ja": "ボール"
+  },
+  "item.estrogen.crystal_estrogen_pill": {
+    "en": "Crystal Estrogen Pill",
+    "ja": "クリスタルエストロゲンピル"
+  },
+  "item.estrogen.crystal_estrogen_pill.tooltip": {
+    "en": "Temporary Source of _Girl Power_.",
+    "ja": "一時的な_ガールパワー_の源。"
+  },
+  "item.estrogen.dream_bottle": {
+    "en": "Bottle of Dreams",
+    "ja": "夢の瓶"
+  },
+  "item.estrogen.estrogen_chip_cookie": {
+    "en": "Estrogen Chip Cookie",
+    "ja": "エストロゲンチップクッキー"
+  },
+  "item.estrogen.estrogen_chip_cookie.desc": {
+    "en": "erora - G03C",
+    "ja": "erora - G03C"
+  },
+  "item.estrogen.estrogen_patches": {
+    "en": "Estrogen Patch",
+    "ja": "エストロゲンパッチ"
+  },
+  "item.estrogen.estrogen_patches.tooltip": {
+    "en": "A refillable source of _Girl Power_.",
+    "ja": "補充可能な_ガールパワー_の源。"
+  },
+  "item.estrogen.estrogen_patches.tooltip.behaviour1": {
+    "en": "Gives the _Girl Power Effect_ for as long as it's worn and is filled with _Liquid Estrogen_.",
+    "ja": "装備している間、_液体エストロゲン_で満たされていれば_ガールパワー効果_を与え続ける。"
+  },
+  "item.estrogen.estrogen_patches.tooltip.condition1": {
+    "en": "When worn in the Thighs slot",
+    "ja": "太ももスロットに装備している時"
+  },
+  "item.estrogen.estrogen_pill": {
+    "en": "Estrogen Pill",
+    "ja": "エストロゲンピル"
+  },
+  "item.estrogen.estrogen_pill.tooltip": {
+    "en": "Temporary Source of _Girl Power_.",
+    "ja": "一時的な_ガールパワー_の源。"
+  },
+  "item.estrogen.filtrated_horse_urine_bucket": {
+    "en": "Bucket of Filtrated Horse Urine",
+    "ja": "濾過された馬の尿入りバケツ"
+  },
+  "item.estrogen.gender_change_potion": {
+    "en": "Gender Change Potion",
+    "ja": "性転換のポーション"
+  },
+  "item.estrogen.gender_fluid_bucket": {
+    "en": "Bucket of Gender Fluid",
+    "ja": "ジェンダーフルイド入りバケツ"
+  },
+  "item.estrogen.horse_urine_bottle": {
+    "en": "Horse Urine Bottle",
+    "ja": "馬の尿の瓶"
+  },
+  "item.estrogen.horse_urine_bucket": {
+    "en": "Bucket of Horse Urine",
+    "ja": "馬の尿入りバケツ"
+  },
+  "item.estrogen.liquid_estrogen_bucket": {
+    "en": "Bucket of Liquid Estrogen",
+    "ja": "液体エストロゲン入りバケツ"
+  },
+  "item.estrogen.molten_amethyst_bucket": {
+    "en": "Bucket of Molten Amethyst",
+    "en_changed": false,
+    "ja": "シマーな化合物バケツ"
+  },
+  "item.estrogen.molten_slime_bucket": {
+    "en": "Bucket of Molten Slime",
+    "ja": "溶融スライム入りバケツ"
+  },
+  "item.estrogen.moth_elytra": {
+    "en": "Rosy Maple Elytra",
+    "ja": "ローズィメイプルモスのエリトラ"
+  },
+  "item.estrogen.moth_fuzz": {
+    "en": "Moth Fuzz",
+    "ja": "モスの綿毛"
+  },
+  "item.estrogen.moth_spawn_egg": {
+    "en": "Rosy Maple Moth Spawn Egg",
+    "ja": "ローズィメイプルモスのスポーンエッグ"
+  },
+  "item.estrogen.testosterone_chunk": {
+    "en": "Testosterone Chunk",
+    "ja": "テストステロンの塊"
+  },
+  "item.estrogen.testosterone_mixture_bucket": {
+    "en": "Bucket of Testosterone Mixture",
+    "ja": "テストステロン混合液入りバケツ"
+  },
+  "item.estrogen.testosterone_powder": {
+    "en": "Testosterone Powder",
+    "ja": "テストステロンパウダー"
+  },
+  "item.estrogen.thigh_highs": {
+    "en": "Thigh Highs",
+    "ja": "ニーハイソックス"
+  },
+  "item.estrogen.thigh_highs.tooltip": {
+    "en": "A pair of Thigh Highs that give you _Fall Damage Resistance_. Non-special ones can be _dyed_ with 2 dyes on each side in a _crafting table_.",
+    "ja": "装備すると_落下ダメージ耐性_を与えるニーハイソックス。特殊なものでない限り、_クラフトテーブル_で片側2色ずつ_染色_できる。"
+  },
+  "item.estrogen.uwu": {
+    "en": ":3",
+    "ja": ":3"
+  },
+  "item.estrogen.uwu.tooltip": {
+    "en": "§r§dUwU",
+    "ja": "§r§dUwU"
+  },
+  "item.minecraft.lingering_potion.effect.estrogen": {
+    "en": "Lingering Potion of Girl Power",
+    "ja": "ガールパワーの残留ポーション"
+  },
+  "item.minecraft.potion.effect.estrogen": {
+    "en": "Potion of Girl Power",
+    "ja": "ガールパワーのポーション"
+  },
+  "item.minecraft.splash_potion.effect.estrogen": {
+    "en": "Splash Potion of Girl Power",
+    "ja": "ガールパワーのスプラッシュポーション"
+  },
+  "item.minecraft.tipped_arrow.effect.estrogen": {
+    "en": "Arrow of Girl Power",
+    "ja": "ガールパワーの矢"
+  },
+  "itemGroup.estrogen.estrogen": {
+    "en": "Estrogen",
+    "ja": "Estrogen"
+  },
+  "key.estrogen.dash": {
+    "en": "Activate Dash",
+    "ja": "ダッシュを発動"
+  },
+  "subtitles.estrogen.block.cookie_jar.full": {
+    "en": "Cookie Jar is full",
+    "ja": "クッキージャーが満杯"
+  },
+  "subtitles.estrogen.block.cookie_jar.insert": {
+    "en": "Cookie Jar gets inserted into",
+    "ja": "クッキージャーに投入される"
+  },
+  "subtitles.estrogen.dash": {
+    "en": "Girl Power Dash",
+    "ja": "ガールパワーダッシュ"
+  },
+  "subtitles.estrogen.dream_block.enter": {
+    "en": "Dream Block entered",
+    "ja": "ドリームブロックに入る"
+  },
+  "subtitles.estrogen.dream_block.exit": {
+    "en": "Dream Block exited",
+    "ja": "ドリームブロックから出る"
+  },
+  "subtitles.estrogen.entity.moth.death": {
+    "en": "Rosy Maple Moth dies",
+    "ja": "ローズィメイプルモスが死ぬ"
+  },
+  "subtitles.estrogen.entity.moth.fuzz_up": {
+    "en": "Rosy Maple Moth fuzzes up",
+    "ja": "ローズィメイプルモスが綿毛を逆立てる"
+  },
+  "subtitles.estrogen.entity.moth.hurt": {
+    "en": "Rosy Maple Moth hurts",
+    "ja": "ローズィメイプルモスがダメージを受ける"
+  },
+  "subtitles.estrogen.entity.moth.loop": {
+    "en": "Rosy Maple Moth buzzes",
+    "ja": "ローズィメイプルモスが羽音を立てる"
+  },
+  "subtitles.estrogen.music.amphitrite": {
+    "en": "erora - Amphitrite",
+    "ja": "erora - Amphitrite"
+  },
+  "subtitles.estrogen.music.aurum_berry": {
+    "en": "erora - Aurum Berry",
+    "ja": "erora - Aurum Berry"
+  },
+  "subtitles.estrogen.music.g03c": {
+    "en": "erora - G03C",
+    "ja": "erora - G03C"
+  },
+  "subtitles.estrogen.music.inferred_dreams": {
+    "en": "erora - Inferred Dreams",
+    "ja": "erora - Inferred Dreams"
+  },
+  "subtitles.estrogen.music.inner_self_realization": {
+    "en": "erora - Inner Self-realization",
+    "ja": "erora - Inner Self-realization"
+  },
+  "subtitles.estrogen.music.sleeping_dreams": {
+    "en": "erora - Sleeping Dreams",
+    "ja": "erora - Sleeping Dreams"
+  },
+  "subtitles.estrogen.music.trust_yourself": {
+    "en": "erora - Trust Yourself",
+    "ja": "erora - Trust Yourself"
+  },
+  "tag.fluid.estrogen.sponge_ignoring": {
+    "en": "Sponge Ignoring",
+    "ja": "スポンジ無視"
+  },
+  "tag.fluid.estrogen.urine": {
+    "en": "Urine",
+    "ja": "尿"
+  },
+  "tag.item.c.cookies": {
+    "en": "Cookies",
+    "ja": "クッキー"
+  },
+  "tag.item.c.leather_items": {
+    "en": "Leather Items",
+    "ja": "レザーアイテム"
+  },
+  "tag.item.c.light_emitters": {
+    "en": "Light Emitters",
+    "ja": "発光アイテム"
+  },
+  "tag.item.curios.thighs": {
+    "en": "Thighs",
+    "ja": "太もも"
+  },
+  "tag.item.estrogen.chest_armor_ignore": {
+    "en": "Chest Armor Ignore",
+    "ja": "チェスト防具無視"
+  },
+  "tag.item.estrogen.uwufying": {
+    "en": "Uwufying",
+    "ja": "ウウ化対象"
+  },
+  "tag.item.trinkets.legs.thighs": {
+    "en": "Thighs",
+    "ja": "太もも"
+  },
+  "tooltip.thigh_highs.estrogen.agender": {
+    "en": "§8A§7g§fe§an§fd§7e§8r",
+    "ja": "§8エ§7イ§fジェ§aン§fダ§7ー"
+  },
+  "tooltip.thigh_highs.estrogen.aromantic": {
+    "en": "§aAro§fman§8tic",
+    "ja": "§aアロ§fマン§8ティック"
+  },
+  "tooltip.thigh_highs.estrogen.asexual": {
+    "en": "§5As§fex§8ual",
+    "ja": "§5アセ§fクシャ§8ル"
+  },
+  "tooltip.thigh_highs.estrogen.bisexual": {
+    "en": "§dBis§5ex§1ual",
+    "ja": "§dバイ§5セクシャ§1ル"
+  },
+  "tooltip.thigh_highs.estrogen.demisexual": {
+    "en": "De§8mi§fse§5xu§fal",
+    "ja": "デ§8ミ§fセ§5ク§fシャル"
+  },
+  "tooltip.thigh_highs.estrogen.genderfluid": {
+    "en": "§dGe§fnd§5er§8fl§9uid",
+    "ja": "§dジェン§fダー§5フル§8イ§9ド"
+  },
+  "tooltip.thigh_highs.estrogen.genderqueer": {
+    "en": "§aGen§fder§5queer",
+    "ja": "§aジェンダー§fクィ§5ア"
+  },
+  "tooltip.thigh_highs.estrogen.intersex": {
+    "en": "§eInt§5er§esex",
+    "ja": "§eイン§5ターセッ§eクス"
+  },
+  "tooltip.thigh_highs.estrogen.lesbian": {
+    "en": "§cL§6es§fb§dia§5n",
+    "ja": "§cレ§6ズ§fビ§dア§5ン"
+  },
+  "tooltip.thigh_highs.estrogen.non_binary": {
+    "en": "§eNon§f-Bi§5na§8ry",
+    "ja": "§eノン§fバイ§5ナ§8リー"
+  },
+  "tooltip.thigh_highs.estrogen.pansexual": {
+    "en": "§dPan§esex§bual",
+    "ja": "§dパン§eセクシャ§bル"
+  },
+  "tooltip.thigh_highs.estrogen.polyamorous": {
+    "en": "§bPoly§fam§coro§8us",
+    "ja": "§bポリ§fアモ§cリ§8ー"
+  },
+  "tooltip.thigh_highs.estrogen.polysexual": {
+    "en": "§dPoly§asex§bual",
+    "ja": "§dポリ§aセクシャ§bル"
+  },
+  "tooltip.thigh_highs.estrogen.pride": {
+    "en": "§cP§6r§ei§ad§5e",
+    "ja": "§cプ§6ラ§eイ§aド§5！"
+  },
+  "tooltip.thigh_highs.estrogen.trans": {
+    "en": "§bTr§dan§fsge§dnd§ber",
+    "ja": "§bト§dラ§fン§dス§b！"
+  },
+  "tooltip.thigh_highs.estrogen.vincian": {
+    "en": "§3Vi§an§fc§bia§9n",
+    "ja": "§3ヴィ§aン§fシ§bア§9ン"
+  },
+  "trinkets.slot.legs.thighs": {
+    "en": "Thighs",
+    "ja": "太もも"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "block.magnumtorch.amethyst_magnum_torch": {
+    "en": "Amethyst Magnum Torch",
+    "ja": "アメジストのマグナムトーチ"
+  },
+  "block.magnumtorch.diamond_magnum_torch": {
+    "en": "Diamond Magnum Torch",
+    "ja": "ダイヤモンドのマグナムトーチ"
+  },
+  "block.magnumtorch.emerald_magnum_torch": {
+    "en": "Emerald Magnum Torch",
+    "ja": "エメラルドのマグナムトーチ"
+  },
+  "block.magnumtorch.magnum_torch.info": {
+    "en": "Prevents mob spawns in a huge area.",
+    "ja": "広範囲でモブの湧きを阻止します。"
+  },
+  "block.magnumtorch.magnum_torch.info.blacklist": {
+    "en": "Blacklist: %s",
+    "ja": "ブラックリスト: %s"
+  },
+  "block.magnumtorch.magnum_torch.info.horizontal_range": {
+    "en": "Horizontal Range: %s",
+    "ja": "水平範囲: %s"
+  },
+  "block.magnumtorch.magnum_torch.info.mob_types": {
+    "en": "Mob Type(s): %s",
+    "ja": "対象モブ: %s"
+  },
+  "block.magnumtorch.magnum_torch.info.more": {
+    "en": "Hold %s for more information",
+    "ja": "%sを押しながらで詳細情報を表示"
+  },
+  "block.magnumtorch.magnum_torch.info.shape_type": {
+    "en": "Shape Type: %s",
+    "ja": "形状タイプ: %s"
+  },
+  "block.magnumtorch.magnum_torch.info.shift": {
+    "en": "Shift",
+    "ja": "Shift"
+  },
+  "block.magnumtorch.magnum_torch.info.vertical_range": {
+    "en": "Vertical Range: %s",
+    "ja": "垂直範囲: %s"
+  },
+  "block.magnumtorch.magnum_torch.info.whitelist": {
+    "en": "Whitelist: %s",
+    "ja": "ホワイトリスト: %s"
+  },
+  "itemGroup.magnumtorch.main": {
+    "en": "Magnum Torch",
+    "ja": "Magnum Torch"
+  }
+}

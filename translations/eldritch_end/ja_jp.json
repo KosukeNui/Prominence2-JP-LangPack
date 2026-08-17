@@ -1,0 +1,598 @@
+{
+  "biome.eldritch_end.hasturian_wastes": {
+    "en": "Hasturian Wastes",
+    "ja": "ハスターの荒野"
+  },
+  "biome.eldritch_end.primordial_abyss": {
+    "en": "Primordial Abyss",
+    "ja": "原初の深淵"
+  },
+  "block.eldritch_end.abysmal_fronds": {
+    "en": "Abysmal Fronds",
+    "ja": "深淵の葉状体"
+  },
+  "block.eldritch_end.abysmal_pedestal": {
+    "en": "Abysmal Pedestal",
+    "ja": "深淵の祭壇台"
+  },
+  "block.eldritch_end.abysmal_roots": {
+    "en": "Abysmal Roots",
+    "ja": "深淵の根"
+  },
+  "block.eldritch_end.abysmal_tendrils": {
+    "en": "Abysmal Tendrils",
+    "ja": "深淵の触手"
+  },
+  "block.eldritch_end.chiseled_polished_spire_stone": {
+    "en": "Chiseled Polished Spire Stone",
+    "ja": "模様入り磨かれた尖塔石"
+  },
+  "block.eldritch_end.corrupted_etyr_bars": {
+    "en": "Corrupted Etyr Bars",
+    "ja": "腐敗したエティアの鉄格子"
+  },
+  "block.eldritch_end.corrupted_etyr_block": {
+    "en": "Corrupted Etyr Block",
+    "ja": "腐敗したエティアブロック"
+  },
+  "block.eldritch_end.corrupted_etyr_door": {
+    "en": "Corrupted Etyr Door",
+    "ja": "腐敗したエティアの扉"
+  },
+  "block.eldritch_end.corrupted_etyr_pillar": {
+    "en": "Corrupted Etyr Pillar",
+    "ja": "腐敗したエティアの柱"
+  },
+  "block.eldritch_end.corrupted_etyr_slab": {
+    "en": "Corrupted Etyr Slab",
+    "ja": "腐敗したエティアのハーフブロック"
+  },
+  "block.eldritch_end.corrupted_etyr_stairs": {
+    "en": "Corrupted Etyr Stairs",
+    "ja": "腐敗したエティアの階段"
+  },
+  "block.eldritch_end.corrupted_etyr_tiles": {
+    "en": "Corrupted Etyr Tiles",
+    "ja": "腐敗したエティアタイル"
+  },
+  "block.eldritch_end.corrupted_etyr_trapdoor": {
+    "en": "Corrupted Etyr Trapdoor",
+    "ja": "腐敗したエティアのトラップドア"
+  },
+  "block.eldritch_end.cracked_polished_spire_stone_bricks": {
+    "en": "Cracked Polished Spire Stone Bricks",
+    "ja": "ひび割れた磨かれた尖塔石レンガ"
+  },
+  "block.eldritch_end.cracked_polished_spire_stone_pillar": {
+    "en": "Cracked Polished Spire Stone Pillar",
+    "ja": "ひび割れた磨かれた尖塔石の柱"
+  },
+  "block.eldritch_end.cracked_polished_spire_stone_tiles": {
+    "en": "Cracked Polished Spire Stone Tiles",
+    "ja": "ひび割れた磨かれた尖塔石タイル"
+  },
+  "block.eldritch_end.decadent_etyr_bars": {
+    "en": "Decadent Etyr Bars",
+    "ja": "退廃したエティアの鉄格子"
+  },
+  "block.eldritch_end.decadent_etyr_block": {
+    "en": "Decadent Etyr Block",
+    "ja": "退廃したエティアブロック"
+  },
+  "block.eldritch_end.decadent_etyr_door": {
+    "en": "Decadent Etyr Door",
+    "ja": "退廃したエティアの扉"
+  },
+  "block.eldritch_end.decadent_etyr_pillar": {
+    "en": "Decadent Etyr Pillar",
+    "ja": "退廃したエティアの柱"
+  },
+  "block.eldritch_end.decadent_etyr_slab": {
+    "en": "Decadent Etyr Slab",
+    "ja": "退廃したエティアのハーフブロック"
+  },
+  "block.eldritch_end.decadent_etyr_stairs": {
+    "en": "Decadent Etyr Stairs",
+    "ja": "退廃したエティアの階段"
+  },
+  "block.eldritch_end.decadent_etyr_tiles": {
+    "en": "Decadent Etyr Tiles",
+    "ja": "退廃したエティアタイル"
+  },
+  "block.eldritch_end.decadent_etyr_trapdoor": {
+    "en": "Decadent Etyr Trapdoor",
+    "ja": "退廃したエティアのトラップドア"
+  },
+  "block.eldritch_end.eldritch_pedestal": {
+    "en": "Eldritch Pedestal",
+    "ja": "禍々しき祭壇台"
+  },
+  "block.eldritch_end.eldritch_pedestal.type": {
+    "en": "Summoning Altar",
+    "ja": "召喚祭壇"
+  },
+  "block.eldritch_end.etyr_bars": {
+    "en": "Etyr Bars",
+    "ja": "エティアの鉄格子"
+  },
+  "block.eldritch_end.etyr_block": {
+    "en": "Etyr Block",
+    "ja": "エティアブロック"
+  },
+  "block.eldritch_end.etyr_door": {
+    "en": "Etyr Door",
+    "ja": "エティアの扉"
+  },
+  "block.eldritch_end.etyr_ore": {
+    "en": "Etyr Ore",
+    "ja": "エティア鉱石"
+  },
+  "block.eldritch_end.etyr_pillar": {
+    "en": "Etyr Pillar",
+    "ja": "エティアの柱"
+  },
+  "block.eldritch_end.etyr_slab": {
+    "en": "Etyr Slab",
+    "ja": "エティアのハーフブロック"
+  },
+  "block.eldritch_end.etyr_stairs": {
+    "en": "Etyr Stairs",
+    "ja": "エティアの階段"
+  },
+  "block.eldritch_end.etyr_tiles": {
+    "en": "Etyr Tiles",
+    "ja": "エティアタイル"
+  },
+  "block.eldritch_end.etyr_trapdoor": {
+    "en": "Etyr Trapdoor",
+    "ja": "エティアのトラップドア"
+  },
+  "block.eldritch_end.hasturian_dune_sand": {
+    "en": "Hasturian Dune Sand",
+    "ja": "ハスターの砂丘の砂"
+  },
+  "block.eldritch_end.hasturian_grass": {
+    "en": "Hasturian Grass",
+    "ja": "ハスターの草"
+  },
+  "block.eldritch_end.hasturian_moss": {
+    "en": "Hasturian Moss",
+    "ja": "ハスターの苔"
+  },
+  "block.eldritch_end.hasturian_sand": {
+    "en": "Hasturian Sand",
+    "ja": "ハスターの砂"
+  },
+  "block.eldritch_end.perturbed_etyr_bars": {
+    "en": "Perturbed Etyr Bars",
+    "ja": "動揺したエティアの鉄格子"
+  },
+  "block.eldritch_end.perturbed_etyr_block": {
+    "en": "Perturbed Etyr Block",
+    "ja": "動揺したエティアブロック"
+  },
+  "block.eldritch_end.perturbed_etyr_door": {
+    "en": "Perturbed Etyr Door",
+    "ja": "動揺したエティアの扉"
+  },
+  "block.eldritch_end.perturbed_etyr_pillar": {
+    "en": "Perturbed Etyr Pillar",
+    "ja": "動揺したエティアの柱"
+  },
+  "block.eldritch_end.perturbed_etyr_slab": {
+    "en": "Perturbed Etyr Slab",
+    "ja": "動揺したエティアのハーフブロック"
+  },
+  "block.eldritch_end.perturbed_etyr_stairs": {
+    "en": "Perturbed Etyr Stairs",
+    "ja": "動揺したエティアの階段"
+  },
+  "block.eldritch_end.perturbed_etyr_tiles": {
+    "en": "Perturbed Etyr Tiles",
+    "ja": "動揺したエティアタイル"
+  },
+  "block.eldritch_end.perturbed_etyr_trapdoor": {
+    "en": "Perturbed Etyr Trapdoor",
+    "ja": "動揺したエティアのトラップドア"
+  },
+  "block.eldritch_end.polished_spire_stone": {
+    "en": "Polished Spire Stone",
+    "ja": "磨かれた尖塔石"
+  },
+  "block.eldritch_end.polished_spire_stone_brick_slab": {
+    "en": "Polished Spire Stone Brick Slab",
+    "ja": "磨かれた尖塔石レンガのハーフブロック"
+  },
+  "block.eldritch_end.polished_spire_stone_brick_stairs": {
+    "en": "Polished Spire Stone Brick Stairs",
+    "ja": "磨かれた尖塔石レンガの階段"
+  },
+  "block.eldritch_end.polished_spire_stone_bricks": {
+    "en": "Polished Spire Stone Bricks",
+    "ja": "磨かれた尖塔石レンガ"
+  },
+  "block.eldritch_end.polished_spire_stone_pillar": {
+    "en": "Polished Spire Stone Pillar",
+    "ja": "磨かれた尖塔石の柱"
+  },
+  "block.eldritch_end.polished_spire_stone_slab": {
+    "en": "Polished Spire Stone Slab",
+    "ja": "磨かれた尖塔石のハーフブロック"
+  },
+  "block.eldritch_end.polished_spire_stone_stairs": {
+    "en": "Polished Spire Stone Stairs",
+    "ja": "磨かれた尖塔石の階段"
+  },
+  "block.eldritch_end.polished_spire_stone_tile_slab": {
+    "en": "Polished Spire Stone Tile Slab",
+    "ja": "磨かれた尖塔石タイルのハーフブロック"
+  },
+  "block.eldritch_end.polished_spire_stone_tile_stairs": {
+    "en": "Polished Spire Stone Tile Stairs",
+    "ja": "磨かれた尖塔石タイルの階段"
+  },
+  "block.eldritch_end.polished_spire_stone_tiles": {
+    "en": "Polished Spire Stone Tiles",
+    "ja": "磨かれた尖塔石タイル"
+  },
+  "block.eldritch_end.primordial_button": {
+    "en": "Primordial Button",
+    "ja": "原初の木のボタン"
+  },
+  "block.eldritch_end.primordial_door": {
+    "en": "Primordial Door",
+    "ja": "原初の木の扉"
+  },
+  "block.eldritch_end.primordial_fence": {
+    "en": "Primordial Fence",
+    "ja": "原初の木のフェンス"
+  },
+  "block.eldritch_end.primordial_fence_gate": {
+    "en": "Primordial Fence Gate",
+    "ja": "原初の木のフェンスゲート"
+  },
+  "block.eldritch_end.primordial_ladder": {
+    "en": "Primordial Ladder",
+    "ja": "原初の木のはしご"
+  },
+  "block.eldritch_end.primordial_leaves": {
+    "en": "Primordial Leaves",
+    "ja": "原初の木の葉"
+  },
+  "block.eldritch_end.primordial_log": {
+    "en": "Primordial Log",
+    "ja": "原初の木の原木"
+  },
+  "block.eldritch_end.primordial_planks": {
+    "en": "Primordial Planks",
+    "ja": "原初の木の板材"
+  },
+  "block.eldritch_end.primordial_pressure_plate": {
+    "en": "Primordial Pressure Plate",
+    "ja": "原初の木の感圧板"
+  },
+  "block.eldritch_end.primordial_sign": {
+    "en": "Primordial Sign",
+    "ja": "原初の木の看板"
+  },
+  "block.eldritch_end.primordial_slab": {
+    "en": "Primordial Slab",
+    "ja": "原初の木のハーフブロック"
+  },
+  "block.eldritch_end.primordial_stairs": {
+    "en": "Primordial Stairs",
+    "ja": "原初の木の階段"
+  },
+  "block.eldritch_end.primordial_trapdoor": {
+    "en": "Primordial Trapdoor",
+    "ja": "原初の木のトラップドア"
+  },
+  "block.eldritch_end.primordial_wall_sign": {
+    "en": "Primordial Wall Sign",
+    "ja": "原初の木の壁掛け看板"
+  },
+  "block.eldritch_end.primordial_wood": {
+    "en": "Primordial Wood",
+    "ja": "原初の木の木材"
+  },
+  "block.eldritch_end.spire_stone": {
+    "en": "Spire Stone",
+    "ja": "尖塔石"
+  },
+  "block.eldritch_end.spire_stone_slab": {
+    "en": "Spire Stone Slab",
+    "ja": "尖塔石のハーフブロック"
+  },
+  "block.eldritch_end.spire_stone_stairs": {
+    "en": "Spire Stone Stairs",
+    "ja": "尖塔石の階段"
+  },
+  "block.eldritch_end.stripped_primordial_log": {
+    "en": "Stripped Primordial Log",
+    "ja": "樹皮を剥いだ原初の木の原木"
+  },
+  "block.eldritch_end.stripped_primordial_wood": {
+    "en": "Stripped Primordial Wood",
+    "ja": "樹皮を剥いだ原初の木の木材"
+  },
+  "block.eldritch_end.suspicious_fronds": {
+    "en": "Suspicious Fronds",
+    "ja": "怪しい葉状体"
+  },
+  "death.attack.corruption": {
+    "en": "%1$s fell victim to corruption.",
+    "ja": "%1$sは腐敗に飲み込まれた。"
+  },
+  "death.attack.corruption.player": {
+    "en": "%1$s fell victim to corruption.",
+    "ja": "%1$sは腐敗に飲み込まれた。"
+  },
+  "effect.eldritch_end.corruption": {
+    "en": "Corruption",
+    "ja": "腐敗"
+  },
+  "effect.eldritch_end.hastur_presence": {
+    "en": "Hastur's Presence",
+    "ja": "ハスターの気配"
+  },
+  "eldritch_end.corruption": {
+    "en": "§fꦙ§r Corruption",
+    "ja": "§fꦙ§r 腐敗"
+  },
+  "eldritch_end.corruption.desc": {
+    "en": "The amount of corruption a player has.",
+    "ja": "プレイヤーが持つ腐敗の量。"
+  },
+  "eldritch_end.corruption.gui.desc.1": {
+    "en": "Empower your corruption based abilities,",
+    "ja": "腐敗に基づく能力を強化するが、"
+  },
+  "eldritch_end.corruption.gui.desc.2": {
+    "en": "but descend into madness in the process.",
+    "ja": "その過程で狂気へと堕ちていく。"
+  },
+  "eldritch_end.corruption.gui.effect.description.1": {
+    "en": "%COST%: You take %TAKEN_DAMAGE% extra damage from all sources except corruption.",
+    "ja": "%COST%: 腐敗以外の全ての攻撃から%TAKEN_DAMAGE%多くダメージを受ける。"
+  },
+  "eldritch_end.corruption.gui.effect.description.2": {
+    "en": "%COST%: While in combat, tentacles can appear from the ground with a %TENTACLE_CHANCE% chance every %TENTACLE_UPDATE_RATE% seconds.",
+    "ja": "%COST%: 戦闘中、%TENTACLE_UPDATE_RATE%秒ごとに%TENTACLE_CHANCE%の確率で地面から触手が現れる。"
+  },
+  "eldritch_end.corruption.gui.effect.description.3": {
+    "en": "%COST%: Corruption starts affecting your vision, you start seeing everything with a slight purple tint that increases with your corruption.",
+    "ja": "%COST%: 腐敗が視界に影響を及ぼし始め、腐敗の進行につれて増していくわずかな紫色の色合いで全てが見えるようになる。"
+  },
+  "eldritch_end.corruption.gui.effect.description.4": {
+    "en": "%COST%: You do %DAMAGE_REDUCTION% less damage from all sources except corruption.",
+    "ja": "%COST%: 腐敗以外の全ての攻撃で与えるダメージが%DAMAGE_REDUCTION%減少する。"
+  },
+  "eldritch_end.corruption.gui.effect.description.5": {
+    "en": "%COST%: Every %EYES_TENTACLE_RATE% seconds, Ominous Eyes will have a %EYES_CHANCE% chance to haunt you while in combat.",
+    "ja": "%COST%: %EYES_TENTACLE_RATE%秒ごとに、戦闘中の場合%EYES_CHANCE%の確率で不吉な目に付きまとわれる。"
+  },
+  "eldritch_end.corruption.gui.effect.description.6": {
+    "en": "%COST%: Madness starts consuming you, making you take %MADNESS_DAMAGE% of your max health as true damage every second.",
+    "ja": "%COST%: 狂気があなたを蝕み始め、毎秒最大体力の%MADNESS_DAMAGE%を確定ダメージとして受けるようになる。"
+  },
+  "eldritch_end.corruption.gui.effect.name.1": {
+    "en": "%COST%: Awakening",
+    "ja": "%COST%: 覚醒"
+  },
+  "eldritch_end.corruption.gui.effect.name.2": {
+    "en": "%COST%: Whispers From Below",
+    "ja": "%COST%: 深淵からの囁き"
+  },
+  "eldritch_end.corruption.gui.effect.name.3": {
+    "en": "%COST%: Madness Within",
+    "ja": "%COST%: 内なる狂気"
+  },
+  "eldritch_end.corruption.gui.effect.name.4": {
+    "en": "%COST%: Void's Embrace",
+    "ja": "%COST%: 虚無の抱擁"
+  },
+  "eldritch_end.corruption.gui.effect.name.5": {
+    "en": "%COST%: All-Seeing Eyes",
+    "ja": "%COST%: 全てを見通す目"
+  },
+  "eldritch_end.corruption.gui.effect.name.6": {
+    "en": "%COST%: Fall Into Madness",
+    "ja": "%COST%: 狂気への転落"
+  },
+  "eldritch_end.corruption.gui.player": {
+    "en": "Player Corruption",
+    "ja": "プレイヤーの腐敗"
+  },
+  "eldritch_end.corruption.gui.shift": {
+    "en": "Press SHIFT for more info",
+    "ja": "シフトを押すと詳細情報を表示"
+  },
+  "eldritch_end.corruption_resistance": {
+    "en": "§fꬁ§r Corruption Resistance",
+    "ja": "§fꬁ§r 腐敗耐性"
+  },
+  "eldritch_end.corruption_resistance.desc": {
+    "en": "The amount of corruption resistance a player has.",
+    "ja": "プレイヤーが持つ腐敗耐性の量。"
+  },
+  "entity.eldritch_end.aberration": {
+    "en": "Aberration",
+    "ja": "アバレーション"
+  },
+  "entity.eldritch_end.crystal": {
+    "en": "Resonating Crystal",
+    "ja": "共鳴するクリスタル"
+  },
+  "entity.eldritch_end.dendler": {
+    "en": "Dendler",
+    "ja": "デンドラー"
+  },
+  "entity.eldritch_end.eye": {
+    "en": "The Eldritch Eye",
+    "ja": "エルドリッチ・アイ"
+  },
+  "entity.eldritch_end.hastur": {
+    "en": "Hastur's Image",
+    "ja": "ハスターの幻影"
+  },
+  "entity.eldritch_end.ominous_eye": {
+    "en": "Ominous Eye",
+    "ja": "不吉な目"
+  },
+  "entity.eldritch_end.tentacle": {
+    "en": "Tentacle",
+    "ja": "触手"
+  },
+  "entity.eldritch_end.the_faceless": {
+    "en": "The Faceless",
+    "ja": "ザ・フェイスレス"
+  },
+  "entity.eldritch_end.undead_tentacle": {
+    "en": "Undead Tentacle",
+    "ja": "アンデッドの触手"
+  },
+  "infusion.eldritch_end.aberration_heart": {
+    "en": "Corruption Infusion II",
+    "ja": "腐敗の付与 II"
+  },
+  "infusion.eldritch_end.aberration_limb": {
+    "en": "Corruption Infusion I",
+    "ja": "腐敗の付与 I"
+  },
+  "infusion.eldritch_end.applies_to_all": {
+    "en": "Weapons or Armor Pieces",
+    "ja": "武器または防具"
+  },
+  "infusion.eldritch_end.applies_to_armor": {
+    "en": "Armor Pieces",
+    "ja": "防具"
+  },
+  "infusion.eldritch_end.applies_to_none": {
+    "en": "None",
+    "ja": "なし"
+  },
+  "infusion.eldritch_end.applies_to_weapons": {
+    "en": "Weapons",
+    "ja": "武器"
+  },
+  "infusion.eldritch_end.etyr_ingot": {
+    "en": "Etyr Infusion I",
+    "ja": "エティアの付与 I"
+  },
+  "infusion.eldritch_end.infusable": {
+    "en": "Infusable in ",
+    "ja": "付与可能な対象: "
+  },
+  "infusion.eldritch_end.xal": {
+    "en": "Corruption Infusion III",
+    "ja": "腐敗の付与 III"
+  },
+  "item.eldritch_end.aberration_heart": {
+    "en": "Aberration's Heart",
+    "ja": "アバレーションの心臓"
+  },
+  "item.eldritch_end.aberration_limb": {
+    "en": "Aberration's Limb",
+    "ja": "アバレーションの肢体"
+  },
+  "item.eldritch_end.aberration_spawn_egg": {
+    "en": "Aberration Spawn Egg",
+    "ja": "アバレーションのスポーンエッグ"
+  },
+  "item.eldritch_end.chorb_spawn_egg": {
+    "en": "Chorb Spawn Egg",
+    "ja": "コーブのスポーンエッグ"
+  },
+  "item.eldritch_end.corrupted_item.type": {
+    "en": "Corrupted Relic",
+    "ja": "腐敗した遺物"
+  },
+  "item.eldritch_end.dendler_spawn_egg": {
+    "en": "Dendler Spawn Egg",
+    "ja": "デンドラーのスポーンエッグ"
+  },
+  "item.eldritch_end.etyr_ingot": {
+    "en": "Etyr Ingot",
+    "ja": "エティアインゴット"
+  },
+  "item.eldritch_end.etyrite_boots": {
+    "en": "Etyrite Boots",
+    "ja": "エティライトのブーツ"
+  },
+  "item.eldritch_end.etyrite_chestplate": {
+    "en": "Etyrite Chestplate",
+    "ja": "エティライトのチェストプレート"
+  },
+  "item.eldritch_end.etyrite_helmet": {
+    "en": "Etyrite Helmet",
+    "ja": "エティライトのヘルメット"
+  },
+  "item.eldritch_end.etyrite_leggings": {
+    "en": "Etyrite Leggings",
+    "ja": "エティライトのレギンス"
+  },
+  "item.eldritch_end.eye_spawn_egg": {
+    "en": "The Eldritch Eye Spawn Egg",
+    "ja": "エルドリッチ・アイのスポーンエッグ"
+  },
+  "item.eldritch_end.hastur_crown": {
+    "en": "Hastur's Lost Crown",
+    "ja": "ハスターの失われた王冠"
+  },
+  "item.eldritch_end.necronomicon": {
+    "en": "Necronomicon",
+    "ja": "ネクロノミコン"
+  },
+  "item.eldritch_end.necronomicon.type": {
+    "en": "Eldritch Artifact",
+    "ja": "禍々しき秘宝"
+  },
+  "item.eldritch_end.ominous_eye": {
+    "en": "Ominous Eye",
+    "ja": "不吉な目"
+  },
+  "item.eldritch_end.primordial_boat": {
+    "en": "Primordial Boat",
+    "ja": "原初の木のボート"
+  },
+  "item.eldritch_end.primordial_chest_boat": {
+    "en": "Primordial Chest Boat",
+    "ja": "チェスト付き原初の木のボート"
+  },
+  "item.eldritch_end.raw_etyr": {
+    "en": "Raw Etyr",
+    "ja": "エティアの原石"
+  },
+  "item.eldritch_end.silver_key": {
+    "en": "Silver Key",
+    "ja": "銀の鍵"
+  },
+  "item.eldritch_end.tentacle_spawn_egg": {
+    "en": "Tentacle Spawn Egg",
+    "ja": "触手のスポーンエッグ"
+  },
+  "item.eldritch_end.undead_tentacle_spawn_egg": {
+    "en": "Undead Tentacle Spawn Egg",
+    "ja": "アンデッドの触手のスポーンエッグ"
+  },
+  "item.eldritch_end.xal": {
+    "en": "X'al, The Faceless Eye",
+    "ja": "X'al、ザ・フェイスレス・アイ"
+  },
+  "item.eldritch_end.xal.shadowburst.1": {
+    "en": "Summons the void's energy, striking 3 times and dealing",
+    "ja": "虚無のエネルギーを召喚し、3回打撃を与え"
+  },
+  "item.eldritch_end.xal.shadowburst.2": {
+    "en": "damage to all enemies in a large area.",
+    "ja": "広範囲の敵全てにダメージを与える。"
+  },
+  "item.eldritch_end.xal.type": {
+    "en": "Corruption Relic",
+    "ja": "腐敗の秘宝"
+  },
+  "itemGroup.eldritch_end": {
+    "en": "Eldritch End",
+    "ja": "Eldritch End"
+  }
+}

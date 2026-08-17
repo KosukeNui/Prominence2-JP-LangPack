@@ -1,0 +1,3767 @@
+{
+  "advancements.betternether.all_the_biomes.description": {
+    "en": "Visit all BetterNether Biomes",
+    "en_changed": false,
+    "ja": "全てのBetterNetherバイオームを訪れる"
+  },
+  "advancements.betternether.all_the_biomes.title": {
+    "en": "All The Best",
+    "en_changed": false,
+    "ja": "全部が最高"
+  },
+  "advancements.betternether.blue_obsidian.description": {
+    "en": "Obtain blue Obsidian by converting Lava above Soulsand or Soulstone to Obsidian",
+    "en_changed": false,
+    "ja": "ソウルサンドまたはソウルストーンの上の溶岩を黒曜石に変化させ、青い黒曜石を入手する"
+  },
+  "advancements.betternether.blue_obsidian.title": {
+    "en": "Something Blue",
+    "en_changed": false,
+    "ja": "何か青いもの"
+  },
+  "advancements.betternether.cincinnasite_diamond.description": {
+    "en": "Find a Smithing Template for your Cincinnasite Tools in a Loot Chest in the Nether",
+    "en_changed": false,
+    "ja": "ネザーの戦利品チェストで、シンシナサイト道具用のスミスングテンプレートを見つける"
+  },
+  "advancements.betternether.cincinnasite_diamond.title": {
+    "en": "Diamond Level",
+    "en_changed": false,
+    "ja": "ダイヤモンドレベル"
+  },
+  "advancements.betternether.cincinnasite_diamond_tools.description": {
+    "en": "Cover all your cincinnasite tools in Diamonds",
+    "en_changed": false,
+    "ja": "全てのシンシナサイト道具をダイヤモンドで覆う"
+  },
+  "advancements.betternether.cincinnasite_diamond_tools.title": {
+    "en": "Bling",
+    "en_changed": false,
+    "ja": "キラキラ"
+  },
+  "advancements.betternether.cincinnasite_forge.description": {
+    "en": "Use a forge to smelt something",
+    "en_changed": false,
+    "ja": "フォージを使って何かを精錬する"
+  },
+  "advancements.betternether.cincinnasite_forge.title": {
+    "en": "Forgified",
+    "en_changed": false,
+    "ja": "フォージ済み"
+  },
+  "advancements.betternether.cincinnasite_gear.description": {
+    "en": "Dress up in Cincinnasite Gear",
+    "en_changed": false,
+    "ja": "シンシナサイト装備で着飾る"
+  },
+  "advancements.betternether.cincinnasite_gear.title": {
+    "en": "All That Glitters",
+    "en_changed": false,
+    "ja": "光り輝くもの全て"
+  },
+  "advancements.betternether.cincinnasite_ore.description": {
+    "en": "Obtain a Cincinnasite Ingot",
+    "en_changed": false,
+    "ja": "シンシナサイトインゴットを入手する"
+  },
+  "advancements.betternether.cincinnasite_ore.title": {
+    "en": "Cincinnasite Ore",
+    "en_changed": false,
+    "ja": "シンシナサイト鉱石"
+  },
+  "advancements.betternether.cincinnasite_tools.description": {
+    "en": "Get some shiny cincinnasite tools",
+    "en_changed": false,
+    "ja": "輝くシンシナサイト道具を入手する"
+  },
+  "advancements.betternether.cincinnasite_tools.title": {
+    "en": "Harder Than Gold",
+    "en_changed": false,
+    "ja": "金より硬い"
+  },
+  "advancements.betternether.city.description": {
+    "en": "Find a long abandoned Nether City",
+    "en_changed": false,
+    "ja": "長らく放棄されたネザーシティを見つける"
+  },
+  "advancements.betternether.city.title": {
+    "en": "A glorious Past",
+    "en_changed": false,
+    "ja": "栄光の過去"
+  },
+  "advancements.betternether.enter_nether.description": {
+    "en": "Discover the BetterNether",
+    "en_changed": false,
+    "ja": "BetterNetherを発見する"
+  },
+  "advancements.betternether.enter_nether.title": {
+    "en": "Time for a Sweat",
+    "en_changed": false,
+    "ja": "汗をかく時間"
+  },
+  "advancements.betternether.flaming_armor.description": {
+    "en": "Cover yourself in flaming red ruby gear",
+    "en_changed": false,
+    "ja": "燃え盛る赤いルビー装備で身を包む"
+  },
+  "advancements.betternether.flaming_armor.title": {
+    "en": "Covered in Flames",
+    "en_changed": false,
+    "ja": "炎に包まれて"
+  },
+  "advancements.betternether.flaming_ruby.description": {
+    "en": "Find a Smithing Template for your Ruby Tools in a Loot Chest in the Nether",
+    "en_changed": false,
+    "ja": "ネザーの戦利品チェストで、ルビー道具用のスミスングテンプレートを見つける"
+  },
+  "advancements.betternether.flaming_ruby.title": {
+    "en": "Embers of the Nether",
+    "en_changed": false,
+    "ja": "ネザーの残り火"
+  },
+  "advancements.betternether.flaming_tools.description": {
+    "en": "Create a full set of Fireruby Tools",
+    "en_changed": false,
+    "ja": "ファイアルビー道具のフルセットを作成する"
+  },
+  "advancements.betternether.flaming_tools.title": {
+    "en": "Obsidian Melter",
+    "en_changed": false,
+    "ja": "黒曜石を溶かす者"
+  },
+  "advancements.betternether.make_crying.description": {
+    "en": "Use a Lightning-Rod to create all types of crying and weeping obsidian.",
+    "en_changed": false,
+    "ja": "避雷針を使い、全種類の「叫ぶ黒曜石」と「泣く黒曜石」を作る。"
+  },
+  "advancements.betternether.make_crying.title": {
+    "en": "Make 'em Cry",
+    "en_changed": false,
+    "ja": "泣かせてやれ"
+  },
+  "advancements.betternether.nether_wood.description": {
+    "en": "Gather all Nether Wood Types",
+    "en_changed": false,
+    "ja": "全種類のネザーの木材を集める"
+  },
+  "advancements.betternether.nether_wood.title": {
+    "en": "Into the Woods",
+    "en_changed": false,
+    "ja": "森の中へ"
+  },
+  "advancements.betternether.obsidian_blocks.description": {
+    "en": "Manufacture all Obsidian Variants",
+    "en_changed": false,
+    "ja": "全種類の黒曜石バリエーションを作る"
+  },
+  "advancements.betternether.obsidian_blocks.title": {
+    "en": "Obsidian Masterbuilder",
+    "en_changed": false,
+    "ja": "黒曜石の匠"
+  },
+  "advancements.betternether.root.description": {
+    "en": "Enter a world that has a better Nether",
+    "en_changed": false,
+    "ja": "より良きネザーを持つ世界に入る"
+  },
+  "advancements.betternether.root.title": {
+    "en": "BetterNether",
+    "en_changed": false,
+    "ja": "BetterNether"
+  },
+  "advancements.betternether.ruby_gear.description": {
+    "en": "Cover yourself in ruby gear",
+    "en_changed": false,
+    "ja": "ルビー装備で身を包む"
+  },
+  "advancements.betternether.ruby_gear.title": {
+    "en": "Harder than Diamond",
+    "en_changed": false,
+    "ja": "ダイヤモンドより硬い"
+  },
+  "advancements.betternether.ruby_ore.description": {
+    "en": "Obtain Ruby Ore in the Nether",
+    "en_changed": false,
+    "ja": "ネザーでルビー鉱石を入手する"
+  },
+  "advancements.betternether.ruby_ore.title": {
+    "en": "Ruby Ore",
+    "en_changed": false,
+    "ja": "ルビー鉱石"
+  },
+  "advancements.betternether.ruby_tools.description": {
+    "en": "Obtain some ruby tools from the depth of the Nether",
+    "en_changed": false,
+    "ja": "ネザーの深部からルビー道具を入手する"
+  },
+  "advancements.betternether.ruby_tools.title": {
+    "en": "Red Nether",
+    "en_changed": false,
+    "ja": "赤いネザー"
+  },
+  "betternether.flat_nether": {
+    "en": "Flat Nether",
+    "en_changed": false,
+    "ja": "フラットネザー"
+  },
+  "betternether.survive.nethergound": {
+    "en": "Nether Ground",
+    "en_changed": false,
+    "ja": "ネザーの大地"
+  },
+  "biome.betternether.bone_reef": {
+    "en": "Bone Reef",
+    "en_changed": false,
+    "ja": "骨の礁"
+  },
+  "biome.betternether.crimson_glowing_woods": {
+    "en": "Crimson Glowing Woods",
+    "en_changed": false,
+    "ja": "真紅の光る森"
+  },
+  "biome.betternether.crimson_pinewood": {
+    "en": "Crimson Pinewood",
+    "en_changed": false,
+    "ja": "真紅の松林"
+  },
+  "biome.betternether.flooded_deltas": {
+    "en": "Flooded Deltas",
+    "en_changed": false,
+    "ja": "水没した三角州"
+  },
+  "biome.betternether.gravel_desert": {
+    "en": "Gravel Desert",
+    "en_changed": false,
+    "ja": "砂利の砂漠"
+  },
+  "biome.betternether.magma_land": {
+    "en": "Magma Land",
+    "en_changed": false,
+    "ja": "マグマの大地"
+  },
+  "biome.betternether.nether_grasslands": {
+    "en": "Nether Grasslands",
+    "en_changed": false,
+    "ja": "ネザーの草原"
+  },
+  "biome.betternether.nether_jungle": {
+    "en": "Nether Jungle",
+    "en_changed": false,
+    "ja": "ネザーのジャングル"
+  },
+  "biome.betternether.nether_mushroom_forest": {
+    "en": "Nether Mushroom Forest",
+    "en_changed": false,
+    "ja": "ネザーのキノコの森"
+  },
+  "biome.betternether.nether_mushroom_forest_edge": {
+    "en": "Nether Mushroom Forest Edge",
+    "en_changed": false,
+    "ja": "ネザーのキノコの森の縁"
+  },
+  "biome.betternether.nether_swampland": {
+    "en": "Nether Swampland",
+    "en_changed": false,
+    "ja": "ネザーの沼地"
+  },
+  "biome.betternether.nether_swampland_terraces": {
+    "en": "Nether Swampland Terraces",
+    "en_changed": false,
+    "ja": "ネザーの沼地の段丘"
+  },
+  "biome.betternether.old_fungiwoods": {
+    "en": "Old Fungiwoods",
+    "en_changed": false,
+    "ja": "古のキノコの森"
+  },
+  "biome.betternether.old_swampland": {
+    "en": "Old Swampland",
+    "en_changed": false,
+    "ja": "古の沼地"
+  },
+  "biome.betternether.old_warped_woods": {
+    "en": "Old Warped Woods",
+    "en_changed": false,
+    "ja": "古の歪んだ森"
+  },
+  "biome.betternether.poor_grasslands": {
+    "en": "Poor Grasslands",
+    "en_changed": false,
+    "ja": "痩せた草原"
+  },
+  "biome.betternether.poor_nether_grasslands": {
+    "en": "Poor Nether Grasslands",
+    "en_changed": false,
+    "ja": "痩せたネザーの草原"
+  },
+  "biome.betternether.soul_plain": {
+    "en": "Soul Plain",
+    "en_changed": false,
+    "ja": "ソウルの平原"
+  },
+  "biome.betternether.sulfuric_bone_reef": {
+    "en": "Sulfuric Bone Reef",
+    "en_changed": false,
+    "ja": "硫黄の骨の礁"
+  },
+  "biome.betternether.upside_down_forest": {
+    "en": "Upside Down Forest",
+    "en_changed": false,
+    "ja": "逆さまの森"
+  },
+  "biome.betternether.upside_down_forest_cleared": {
+    "en": "Dead Upside Down Forest",
+    "en_changed": false,
+    "ja": "枯れた逆さまの森"
+  },
+  "biome.betternether.wart_forest": {
+    "en": "Wart Forest",
+    "en_changed": false,
+    "ja": "ウォートの森"
+  },
+  "biome.betternether.wart_forest_edge": {
+    "en": "Wart Forest Edge",
+    "en_changed": false,
+    "ja": "ウォートの森の縁"
+  },
+  "block.betternether.acacia_bar_stool": {
+    "en": "Acacia Bar Stool",
+    "en_changed": false,
+    "ja": "アカシアバースツール"
+  },
+  "block.betternether.acacia_chair": {
+    "en": "Acacia Chair",
+    "en_changed": false,
+    "ja": "アカシア椅子"
+  },
+  "block.betternether.acacia_taburet": {
+    "en": "Acacia Stool",
+    "en_changed": false,
+    "ja": "アカシアスツール"
+  },
+  "block.betternether.agave": {
+    "en": "Agave Seed",
+    "en_changed": false,
+    "ja": "アガベ種"
+  },
+  "block.betternether.anchor_tree_bar_stool": {
+    "en": "Anchor Tree Bar Stool",
+    "en_changed": false,
+    "ja": "アンカーツリーバースツール"
+  },
+  "block.betternether.anchor_tree_bark": {
+    "en": "Anchor Tree Bark",
+    "en_changed": false,
+    "ja": "アンカーツリー木材"
+  },
+  "block.betternether.anchor_tree_barrel": {
+    "en": "Anchor Tree Barrel",
+    "en_changed": false,
+    "ja": "アンカーツリー樽"
+  },
+  "block.betternether.anchor_tree_bookshelf": {
+    "en": "Anchor Tree Bookshelf",
+    "en_changed": false,
+    "ja": "アンカーツリー本棚"
+  },
+  "block.betternether.anchor_tree_button": {
+    "en": "Anchor Tree Button",
+    "en_changed": false,
+    "ja": "アンカーツリーボタン"
+  },
+  "block.betternether.anchor_tree_chair": {
+    "en": "Anchor Tree Chair",
+    "en_changed": false,
+    "ja": "アンカーツリー椅子"
+  },
+  "block.betternether.anchor_tree_chest": {
+    "en": "Anchor Tree Chest",
+    "en_changed": false,
+    "ja": "アンカーツリーチェスト"
+  },
+  "block.betternether.anchor_tree_composter": {
+    "en": "Anchor Tree Composter",
+    "en_changed": false,
+    "ja": "アンカーツリーコンポスター"
+  },
+  "block.betternether.anchor_tree_crafting_table": {
+    "en": "Anchor Tree Crafting Table",
+    "en_changed": false,
+    "ja": "アンカーツリー作業台"
+  },
+  "block.betternether.anchor_tree_door": {
+    "en": "Anchor Tree Door",
+    "en_changed": false,
+    "ja": "アンカーツリードア"
+  },
+  "block.betternether.anchor_tree_fence": {
+    "en": "Anchor Tree Fence",
+    "en_changed": false,
+    "ja": "アンカーツリーフェンス"
+  },
+  "block.betternether.anchor_tree_gate": {
+    "en": "Anchor Tree Gate",
+    "en_changed": false,
+    "ja": "アンカーツリー門"
+  },
+  "block.betternether.anchor_tree_hanging_sign": {
+    "en": "Anchor Tree Hanging Sign",
+    "en_changed": false,
+    "ja": "アンカーツリー吊り下げ看板"
+  },
+  "block.betternether.anchor_tree_ladder": {
+    "en": "Anchor Tree Ladder",
+    "en_changed": false,
+    "ja": "アンカーツリーはしご"
+  },
+  "block.betternether.anchor_tree_leaves": {
+    "en": "Anchor Tree Leaves",
+    "en_changed": false,
+    "ja": "アンカーツリー葉"
+  },
+  "block.betternether.anchor_tree_log": {
+    "en": "Anchor Tree Log",
+    "en_changed": false,
+    "ja": "アンカーツリー原木"
+  },
+  "block.betternether.anchor_tree_planks": {
+    "en": "Anchor Tree Planks",
+    "en_changed": false,
+    "ja": "アンカーツリー板材"
+  },
+  "block.betternether.anchor_tree_plate": {
+    "en": "Anchor Tree Pressure Plate",
+    "en_changed": false,
+    "ja": "アンカーツリー感圧板"
+  },
+  "block.betternether.anchor_tree_sapling": {
+    "en": "Anchor Tree Sapling",
+    "en_changed": false,
+    "ja": "アンカーツリー苗木"
+  },
+  "block.betternether.anchor_tree_sign": {
+    "en": "Anchor Tree Sign",
+    "en_changed": false,
+    "ja": "アンカーツリー看板"
+  },
+  "block.betternether.anchor_tree_slab": {
+    "en": "Anchor Tree Slab",
+    "en_changed": false,
+    "ja": "アンカーツリーハーフブロック"
+  },
+  "block.betternether.anchor_tree_stairs": {
+    "en": "Anchor Tree Stairs",
+    "en_changed": false,
+    "ja": "アンカーツリー階段"
+  },
+  "block.betternether.anchor_tree_stripped_bark": {
+    "en": "Stripped Anchor Tree Bark",
+    "en_changed": false,
+    "ja": "樹皮を剥いだアンカーツリー木材"
+  },
+  "block.betternether.anchor_tree_stripped_log": {
+    "en": "Stripped Anchor Tree Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだアンカーツリー原木"
+  },
+  "block.betternether.anchor_tree_taburet": {
+    "en": "Anchor Tree Stool",
+    "en_changed": false,
+    "ja": "アンカーツリースツール"
+  },
+  "block.betternether.anchor_tree_trapdoor": {
+    "en": "Anchor Tree Trapdoor",
+    "en_changed": false,
+    "ja": "アンカーツリートラップドア"
+  },
+  "block.betternether.anchor_tree_vine": {
+    "en": "Anchor Tree Vine",
+    "en_changed": false,
+    "ja": "アンカーツリーツタ"
+  },
+  "block.betternether.anchor_tree_wall": {
+    "en": "Anchor Tree Wall",
+    "en_changed": false,
+    "ja": "アンカーツリー塀"
+  },
+  "block.betternether.bamboo_bar_stool": {
+    "en": "Bamboo Bar Stool",
+    "en_changed": false,
+    "ja": "竹バースツール"
+  },
+  "block.betternether.bamboo_chair": {
+    "en": "Bamboo Chair",
+    "en_changed": false,
+    "ja": "竹椅子"
+  },
+  "block.betternether.bamboo_taburet": {
+    "en": "Bamboo Stool",
+    "en_changed": false,
+    "ja": "竹スツール"
+  },
+  "block.betternether.bar_stool_cincinnasite": {
+    "en": "Cincinnasite Bar Stool",
+    "en_changed": false,
+    "ja": "シンシナサイトバースツール"
+  },
+  "block.betternether.barrel_cactus": {
+    "en": "Barrel Cactus",
+    "en_changed": false,
+    "ja": "樽サボテン"
+  },
+  "block.betternether.basalt_bricks": {
+    "en": "Basalt Bricks",
+    "en_changed": false,
+    "ja": "玄武岩レンガ"
+  },
+  "block.betternether.basalt_bricks_slab": {
+    "en": "Basalt Brick Slab",
+    "en_changed": false,
+    "ja": "玄武岩レンガハーフブロック"
+  },
+  "block.betternether.basalt_bricks_stairs": {
+    "en": "Basalt Brick Stairs",
+    "en_changed": false,
+    "ja": "玄武岩レンガ階段"
+  },
+  "block.betternether.basalt_bricks_wall": {
+    "en": "Basalt Brick Wall",
+    "en_changed": false,
+    "ja": "玄武岩レンガ塀"
+  },
+  "block.betternether.basalt_furnace": {
+    "en": "Basalt Furnace",
+    "en_changed": false,
+    "ja": "玄武岩かまど"
+  },
+  "block.betternether.basalt_slab": {
+    "en": "Basalt Slab",
+    "en_changed": false,
+    "ja": "玄武岩ハーフブロック"
+  },
+  "block.betternether.basalt_stalactite": {
+    "en": "Basalt Stalactite",
+    "en_changed": false,
+    "ja": "玄武岩鍾乳石"
+  },
+  "block.betternether.birch_bar_stool": {
+    "en": "Birch Bar Stool",
+    "en_changed": false,
+    "ja": "シラカババースツール"
+  },
+  "block.betternether.birch_chair": {
+    "en": "Birch Chair",
+    "en_changed": false,
+    "ja": "シラカバ椅子"
+  },
+  "block.betternether.birch_taburet": {
+    "en": "Birch Stool",
+    "en_changed": false,
+    "ja": "シラカバスツール"
+  },
+  "block.betternether.black_apple": {
+    "en": "Black Apple Bush",
+    "en_changed": false,
+    "ja": "黒リンゴ茂み"
+  },
+  "block.betternether.black_apple_seed": {
+    "en": "Black Apple Seed",
+    "en_changed": false,
+    "ja": "黒リンゴ種"
+  },
+  "block.betternether.black_bush": {
+    "en": "Black Bush",
+    "en_changed": false,
+    "ja": "黒茂み"
+  },
+  "block.betternether.black_vine": {
+    "en": "Black Vine",
+    "en_changed": false,
+    "ja": "黒ツタ"
+  },
+  "block.betternether.blackstone_furnace": {
+    "en": "Blackstone Furnace",
+    "en_changed": false,
+    "ja": "ブラックストーンかまど"
+  },
+  "block.betternether.blackstone_stalactite": {
+    "en": "Blackstone Stalactite",
+    "en_changed": false,
+    "ja": "ブラックストーン鍾乳石"
+  },
+  "block.betternether.blooming_vine": {
+    "en": "Blooming Vine",
+    "en_changed": false,
+    "ja": "咲き誇るツタ"
+  },
+  "block.betternether.blue_crying_obsidian": {
+    "en": "Blue Crying Obsidian",
+    "en_changed": false,
+    "ja": "青叫ぶ黒曜石"
+  },
+  "block.betternether.blue_obsidian": {
+    "en": "Blue Obsidian",
+    "en_changed": false,
+    "ja": "青黒曜石"
+  },
+  "block.betternether.blue_obsidian_bricks": {
+    "en": "Blue Obsidian Bricks",
+    "en_changed": false,
+    "ja": "青黒曜石レンガ"
+  },
+  "block.betternether.blue_obsidian_bricks_slab": {
+    "en": "Blue Obsidian Brick Slab",
+    "en_changed": false,
+    "ja": "青黒曜石レンガハーフブロック"
+  },
+  "block.betternether.blue_obsidian_bricks_stairs": {
+    "en": "Blue Obsidian Brick Stairs",
+    "en_changed": false,
+    "ja": "青黒曜石レンガ階段"
+  },
+  "block.betternether.blue_obsidian_glass": {
+    "en": "Blue Obsidian Glass",
+    "en_changed": false,
+    "ja": "青黒曜石ガラス"
+  },
+  "block.betternether.blue_obsidian_glass_pane": {
+    "en": "Blue Obsidian Glass Pane",
+    "en_changed": false,
+    "ja": "青黒曜石板ガラス"
+  },
+  "block.betternether.blue_obsidian_rod_tiles": {
+    "en": "Thin Blue Obsidian Tile",
+    "en_changed": false,
+    "ja": "薄い青黒曜石タイル"
+  },
+  "block.betternether.blue_obsidian_tile": {
+    "en": "Blue Obsidian Tile",
+    "en_changed": false,
+    "ja": "青黒曜石タイル"
+  },
+  "block.betternether.blue_obsidian_tile_slab": {
+    "en": "Blue Obsidian Tile Slab",
+    "en_changed": false,
+    "ja": "青黒曜石タイルハーフブロック"
+  },
+  "block.betternether.blue_obsidian_tile_small": {
+    "en": "Small Blue Obsidian Tile",
+    "en_changed": false,
+    "ja": "小さな青黒曜石タイル"
+  },
+  "block.betternether.blue_obsidian_tile_stairs": {
+    "en": "Blue Obsidian Tile Stairs",
+    "en_changed": false,
+    "ja": "青黒曜石タイル階段"
+  },
+  "block.betternether.blue_weeping_obsidian": {
+    "en": "Blue Weeping Obsidian",
+    "en_changed": false,
+    "ja": "青泣く黒曜石"
+  },
+  "block.betternether.bone_block": {
+    "en": "Full Bone Block",
+    "en_changed": false,
+    "ja": "完全な骨ブロック"
+  },
+  "block.betternether.bone_button": {
+    "en": "Bone Button",
+    "en_changed": false,
+    "ja": "骨ボタン"
+  },
+  "block.betternether.bone_cincinnasite_door": {
+    "en": "Bone-Cincinnasite Door",
+    "en_changed": false,
+    "ja": "骨シンシナサイトドア"
+  },
+  "block.betternether.bone_grass": {
+    "en": "Bone Grass",
+    "en_changed": false,
+    "ja": "骨草"
+  },
+  "block.betternether.bone_mushroom": {
+    "en": "Bone Mushroom Spores",
+    "en_changed": false,
+    "ja": "骨キノコ胞子"
+  },
+  "block.betternether.bone_plate": {
+    "en": "Bone Pressure Plate",
+    "en_changed": false,
+    "ja": "骨感圧板"
+  },
+  "block.betternether.bone_reed_door": {
+    "en": "Bone-Reed Door",
+    "en_changed": false,
+    "ja": "骨アシドア"
+  },
+  "block.betternether.bone_slab": {
+    "en": "Bone Slab",
+    "en_changed": false,
+    "ja": "骨ハーフブロック"
+  },
+  "block.betternether.bone_stairs": {
+    "en": "Bone Stairs",
+    "en_changed": false,
+    "ja": "骨階段"
+  },
+  "block.betternether.bone_stalactite": {
+    "en": "Bone Stalactite",
+    "en_changed": false,
+    "ja": "骨鍾乳石"
+  },
+  "block.betternether.bone_tile": {
+    "en": "Bone Tile",
+    "en_changed": false,
+    "ja": "骨タイル"
+  },
+  "block.betternether.bone_wall": {
+    "en": "Bone Wall",
+    "en_changed": false,
+    "ja": "骨塀"
+  },
+  "block.betternether.brick_pot": {
+    "en": "Nether Brick Pot",
+    "en_changed": false,
+    "ja": "ネザーレンガ植木鉢"
+  },
+  "block.betternether.bricks_fire_bowl": {
+    "en": "Nether Brick Fire Bowl",
+    "en_changed": false,
+    "ja": "ネザーレンガ炎ボウル"
+  },
+  "block.betternether.bricks_fire_bowl_soul": {
+    "en": "Nether Brick Soul Fire Bowl",
+    "en_changed": false,
+    "ja": "ネザーレンガ魂の炎ボウル"
+  },
+  "block.betternether.brown_large_mushroom": {
+    "en": "Large Brown Mushroom",
+    "en_changed": false,
+    "ja": "大きな茶キノコ"
+  },
+  "block.betternether.ceiling_mushrooms": {
+    "en": "Ceiling Mushrooms",
+    "en_changed": false,
+    "ja": "天井キノコ"
+  },
+  "block.betternether.chair_cincinnasite": {
+    "en": "Cincinnasite Chair",
+    "en_changed": false,
+    "ja": "シンシナサイト椅子"
+  },
+  "block.betternether.cherry_bar_stool": {
+    "en": "Cherry Bar Stool",
+    "en_changed": false,
+    "ja": "サクラバースツール"
+  },
+  "block.betternether.cherry_chair": {
+    "en": "Cherry Chair",
+    "en_changed": false,
+    "ja": "サクラ椅子"
+  },
+  "block.betternether.cherry_taburet": {
+    "en": "Cherry Stool",
+    "en_changed": false,
+    "ja": "サクラスツール"
+  },
+  "block.betternether.chest_of_drawers": {
+    "en": "Chest of Drawers",
+    "en_changed": false,
+    "ja": "たんす"
+  },
+  "block.betternether.cincinnasite_anvil": {
+    "en": "Cincinnasite Anvil",
+    "en_changed": false,
+    "ja": "シンシナサイト金床"
+  },
+  "block.betternether.cincinnasite_bars": {
+    "en": "Cincinnasite Bars",
+    "en_changed": false,
+    "ja": "シンシナサイト格子"
+  },
+  "block.betternether.cincinnasite_block": {
+    "en": "Cincinnasite Block",
+    "en_changed": false,
+    "ja": "シンシナサイトブロック"
+  },
+  "block.betternether.cincinnasite_brick_plate": {
+    "en": "Cincinnasite Brick Plate",
+    "en_changed": false,
+    "ja": "シンシナサイトレンガプレート"
+  },
+  "block.betternether.cincinnasite_bricks": {
+    "en": "Cincinnasite Bricks",
+    "en_changed": false,
+    "ja": "シンシナサイトレンガ"
+  },
+  "block.betternether.cincinnasite_bricks_pillar": {
+    "en": "Cincinnasite Brick Pillar",
+    "en_changed": false,
+    "ja": "シンシナサイトレンガ柱"
+  },
+  "block.betternether.cincinnasite_button": {
+    "en": "Cincinnasite Button",
+    "en_changed": false,
+    "ja": "シンシナサイトボタン"
+  },
+  "block.betternether.cincinnasite_carved": {
+    "en": "Carved Cincinnasite",
+    "en_changed": false,
+    "ja": "彫刻されたシンシナサイト"
+  },
+  "block.betternether.cincinnasite_chain": {
+    "en": "Cincinnasite Chain",
+    "en_changed": false,
+    "ja": "シンシナサイト鎖"
+  },
+  "block.betternether.cincinnasite_fire_bowl": {
+    "en": "Cincinnasite Fire Bowl",
+    "en_changed": false,
+    "ja": "シンシナサイト炎ボウル"
+  },
+  "block.betternether.cincinnasite_fire_bowl_soul": {
+    "en": "Cincinnasite Soul Fire Bowl",
+    "en_changed": false,
+    "ja": "シンシナサイト魂の炎ボウル"
+  },
+  "block.betternether.cincinnasite_forge": {
+    "en": "Cincinnasite Forge",
+    "en_changed": false,
+    "ja": "シンシナサイトフォージ"
+  },
+  "block.betternether.cincinnasite_forged": {
+    "en": "Forged Cincinnasite Block",
+    "en_changed": false,
+    "ja": "鍛造されたシンシナサイトブロック"
+  },
+  "block.betternether.cincinnasite_frame": {
+    "en": "Cincinnasite Frame",
+    "en_changed": false,
+    "ja": "シンシナサイトフレーム"
+  },
+  "block.betternether.cincinnasite_lantern": {
+    "en": "Cincinnasite Lantern",
+    "en_changed": false,
+    "ja": "シンシナサイトランタン"
+  },
+  "block.betternether.cincinnasite_lantern_small": {
+    "en": "Small Cincinnasite Lantern",
+    "en_changed": false,
+    "ja": "小さなシンシナサイトランタン"
+  },
+  "block.betternether.cincinnasite_ore": {
+    "en": "Cincinnasite Ore",
+    "en_changed": false,
+    "ja": "シンシナサイト鉱石"
+  },
+  "block.betternether.cincinnasite_pedestal": {
+    "en": "Cincinnasite Pedestal",
+    "en_changed": false,
+    "ja": "シンシナサイトペデスタル"
+  },
+  "block.betternether.cincinnasite_pillar": {
+    "en": "Cincinnasite Pillar",
+    "en_changed": false,
+    "ja": "シンシナサイト柱"
+  },
+  "block.betternether.cincinnasite_plate": {
+    "en": "Cincinnasite Plate",
+    "en_changed": false,
+    "ja": "シンシナサイトプレート"
+  },
+  "block.betternether.cincinnasite_pot": {
+    "en": "Cincinnasite Pot",
+    "en_changed": false,
+    "ja": "シンシナサイト植木鉢"
+  },
+  "block.betternether.cincinnasite_slab": {
+    "en": "Cincinnasite Slab",
+    "en_changed": false,
+    "ja": "シンシナサイトハーフブロック"
+  },
+  "block.betternether.cincinnasite_stairs": {
+    "en": "Cincinnasite Stairs",
+    "en_changed": false,
+    "ja": "シンシナサイト階段"
+  },
+  "block.betternether.cincinnasite_tile_large": {
+    "en": "Large Cincinnasite Tile",
+    "en_changed": false,
+    "ja": "大きなシンシナサイトタイル"
+  },
+  "block.betternether.cincinnasite_tile_small": {
+    "en": "Small Cincinnasite Tile",
+    "en_changed": false,
+    "ja": "小さなシンシナサイトタイル"
+  },
+  "block.betternether.cincinnasite_wall": {
+    "en": "Cincinnasite Wall",
+    "en_changed": false,
+    "ja": "シンシナサイト塀"
+  },
+  "block.betternether.crimson_bar_stool": {
+    "en": "Crimson Bar Stool",
+    "en_changed": false,
+    "ja": "真紅のバースツール"
+  },
+  "block.betternether.crimson_barrel": {
+    "en": "Crimson Barrel",
+    "en_changed": false,
+    "ja": "真紅の樽"
+  },
+  "block.betternether.crimson_bookshelf": {
+    "en": "Crimson Bookshelf",
+    "en_changed": false,
+    "ja": "真紅の本棚"
+  },
+  "block.betternether.crimson_chair": {
+    "en": "Crimson Chair",
+    "en_changed": false,
+    "ja": "真紅の椅子"
+  },
+  "block.betternether.crimson_chest": {
+    "en": "Crimson Chest",
+    "en_changed": false,
+    "ja": "真紅のチェスト"
+  },
+  "block.betternether.crimson_composter": {
+    "en": "Crimson Composter",
+    "en_changed": false,
+    "ja": "真紅のコンポスター"
+  },
+  "block.betternether.crimson_crafting_table": {
+    "en": "Crimson Crafting Table",
+    "en_changed": false,
+    "ja": "真紅の作業台"
+  },
+  "block.betternether.crimson_ladder": {
+    "en": "Crimson Ladder",
+    "en_changed": false,
+    "ja": "真紅のはしご"
+  },
+  "block.betternether.crimson_taburet": {
+    "en": "Crimson Stool",
+    "en_changed": false,
+    "ja": "真紅のスツール"
+  },
+  "block.betternether.dark_oak_bar_stool": {
+    "en": "Dark Oak Bar Stool",
+    "en_changed": false,
+    "ja": "ダークオークバースツール"
+  },
+  "block.betternether.dark_oak_chair": {
+    "en": "Dark Oak Chair",
+    "en_changed": false,
+    "ja": "ダークオーク椅子"
+  },
+  "block.betternether.dark_oak_taburet": {
+    "en": "Dark Oak Stool",
+    "en_changed": false,
+    "ja": "ダークオークスツール"
+  },
+  "block.betternether.egg_plant": {
+    "en": "Egg Plant",
+    "en_changed": false,
+    "ja": "卵植物"
+  },
+  "block.betternether.eye_seed": {
+    "en": "Eye Seed",
+    "en_changed": false,
+    "ja": "目種"
+  },
+  "block.betternether.eye_vine": {
+    "en": "Eye Vine",
+    "en_changed": false,
+    "ja": "目ツタ"
+  },
+  "block.betternether.eyeball": {
+    "en": "Eyeball Block",
+    "en_changed": false,
+    "ja": "眼球ブロック"
+  },
+  "block.betternether.eyeball_small": {
+    "en": "Small Eyeball Block",
+    "en_changed": false,
+    "ja": "小さな眼球ブロック"
+  },
+  "block.betternether.farmland": {
+    "en": "Farmland",
+    "en_changed": false,
+    "ja": "耕地"
+  },
+  "block.betternether.feather_fern": {
+    "en": "Feather Fern",
+    "en_changed": false,
+    "ja": "羽根シダ"
+  },
+  "block.betternether.geyser": {
+    "en": "Geyser",
+    "en_changed": false,
+    "ja": "間欠泉"
+  },
+  "block.betternether.giant_lucis": {
+    "en": "Giant Lucis",
+    "en_changed": false,
+    "ja": "巨大なルシス"
+  },
+  "block.betternether.giant_mold": {
+    "en": "Giant Mold",
+    "en_changed": false,
+    "ja": "巨大なカビ"
+  },
+  "block.betternether.giant_mold_sapling": {
+    "en": "Giant Mold Sapling",
+    "en_changed": false,
+    "ja": "巨大なカビ苗木"
+  },
+  "block.betternether.glowstone_stalactite": {
+    "en": "Glowstone Stalactite",
+    "en_changed": false,
+    "ja": "グロウストーン鍾乳石"
+  },
+  "block.betternether.golden_lumabus_seed": {
+    "en": "Golden Lumabus Seed",
+    "en_changed": false,
+    "ja": "黄金のルマバス種"
+  },
+  "block.betternether.golden_lumabus_vine": {
+    "en": "Golden Lumabus Vine",
+    "en_changed": false,
+    "ja": "黄金のルマバスツタ"
+  },
+  "block.betternether.golden_vine": {
+    "en": "Golden Vine",
+    "en_changed": false,
+    "ja": "黄金のツタ"
+  },
+  "block.betternether.gray_mold": {
+    "en": "Gray Mold",
+    "en_changed": false,
+    "ja": "灰色カビ"
+  },
+  "block.betternether.hook_mushroom": {
+    "en": "Hook Mushroom",
+    "en_changed": false,
+    "ja": "フックキノコ"
+  },
+  "block.betternether.ink_bush": {
+    "en": "Ink Bush",
+    "en_changed": false,
+    "ja": "インク茂み"
+  },
+  "block.betternether.ink_bush_seed": {
+    "en": "Ink Bush Seed",
+    "en_changed": false,
+    "ja": "インク茂み種"
+  },
+  "block.betternether.jellyfish_mushroom": {
+    "en": "Jellyfish Mushroom",
+    "en_changed": false,
+    "ja": "クラゲキノコ"
+  },
+  "block.betternether.jellyfish_mushroom_sapling": {
+    "en": "Jellyfish Mushroom Sapling",
+    "en_changed": false,
+    "ja": "クラゲキノコ苗木"
+  },
+  "block.betternether.jungle_bar_stool": {
+    "en": "Jungle Bar Stool",
+    "en_changed": false,
+    "ja": "ジャングルバースツール"
+  },
+  "block.betternether.jungle_chair": {
+    "en": "Jungle Chair",
+    "en_changed": false,
+    "ja": "ジャングル椅子"
+  },
+  "block.betternether.jungle_grass": {
+    "en": "Jungle Grass",
+    "en_changed": false,
+    "ja": "ジャングル草"
+  },
+  "block.betternether.jungle_moss": {
+    "en": "Jungle Moss",
+    "en_changed": false,
+    "ja": "ジャングル苔"
+  },
+  "block.betternether.jungle_plant": {
+    "en": "Jungle Plant",
+    "en_changed": false,
+    "ja": "ジャングル植物"
+  },
+  "block.betternether.jungle_taburet": {
+    "en": "Jungle Stool",
+    "en_changed": false,
+    "ja": "ジャングルスツール"
+  },
+  "block.betternether.lucis_mushroom": {
+    "en": "Lucis Mushroom",
+    "en_changed": false,
+    "ja": "ルシスキノコ"
+  },
+  "block.betternether.lucis_spore": {
+    "en": "Lucis Spore",
+    "en_changed": false,
+    "ja": "ルシス胞子"
+  },
+  "block.betternether.lumabus_seed": {
+    "en": "Lumabus Seed",
+    "en_changed": false,
+    "ja": "ルマバス種"
+  },
+  "block.betternether.lumabus_vine": {
+    "en": "Lumabus Vine",
+    "en_changed": false,
+    "ja": "ルマバスツタ"
+  },
+  "block.betternether.magma_flower": {
+    "en": "Magma Flower Seed",
+    "en_changed": false,
+    "ja": "マグマ花種"
+  },
+  "block.betternether.mangrove_bar_stool": {
+    "en": "Mangrove Bar Stool",
+    "en_changed": false,
+    "ja": "マングローブバースツール"
+  },
+  "block.betternether.mangrove_chair": {
+    "en": "Mangrove Chair",
+    "en_changed": false,
+    "ja": "マングローブ椅子"
+  },
+  "block.betternether.mangrove_taburet": {
+    "en": "Mangrove Stool",
+    "en_changed": false,
+    "ja": "マングローブスツール"
+  },
+  "block.betternether.moss_cover": {
+    "en": "Moss Cover",
+    "en_changed": false,
+    "ja": "苔カバー"
+  },
+  "block.betternether.mushroom_fir": {
+    "en": "Mushroom Fir",
+    "en_changed": false,
+    "ja": "キノコモミ"
+  },
+  "block.betternether.mushroom_fir_bar_stool": {
+    "en": "Mushroom Fir Bar Stool",
+    "en_changed": false,
+    "ja": "キノコモミバースツール"
+  },
+  "block.betternether.mushroom_fir_bark": {
+    "en": "Mushroom Fir Wood",
+    "en_changed": false,
+    "ja": "キノコモミ木材"
+  },
+  "block.betternether.mushroom_fir_barrel": {
+    "en": "Mushroom Fir Barrel",
+    "en_changed": false,
+    "ja": "キノコモミ樽"
+  },
+  "block.betternether.mushroom_fir_bookshelf": {
+    "en": "Mushroom Fir Bookshelf",
+    "en_changed": false,
+    "ja": "キノコモミ本棚"
+  },
+  "block.betternether.mushroom_fir_button": {
+    "en": "Mushroom Fir Button",
+    "en_changed": false,
+    "ja": "キノコモミボタン"
+  },
+  "block.betternether.mushroom_fir_chair": {
+    "en": "Mushroom Fir Chair",
+    "en_changed": false,
+    "ja": "キノコモミ椅子"
+  },
+  "block.betternether.mushroom_fir_chest": {
+    "en": "Mushroom Fir Chest",
+    "en_changed": false,
+    "ja": "キノコモミチェスト"
+  },
+  "block.betternether.mushroom_fir_composter": {
+    "en": "Mushroom Fir Composter",
+    "en_changed": false,
+    "ja": "キノコモミコンポスター"
+  },
+  "block.betternether.mushroom_fir_crafting_table": {
+    "en": "Mushroom Fir Crafting Table",
+    "en_changed": false,
+    "ja": "キノコモミ作業台"
+  },
+  "block.betternether.mushroom_fir_door": {
+    "en": "Mushroom Fir Door",
+    "en_changed": false,
+    "ja": "キノコモミドア"
+  },
+  "block.betternether.mushroom_fir_fence": {
+    "en": "Mushroom Fir Fence",
+    "en_changed": false,
+    "ja": "キノコモミフェンス"
+  },
+  "block.betternether.mushroom_fir_gate": {
+    "en": "Mushroom Fir Gate",
+    "en_changed": false,
+    "ja": "キノコモミ門"
+  },
+  "block.betternether.mushroom_fir_hanging_sign": {
+    "en": "Mushroom Fir Hanging Sign",
+    "en_changed": false,
+    "ja": "キノコモミ吊り下げ看板"
+  },
+  "block.betternether.mushroom_fir_ladder": {
+    "en": "Mushroom Fir Ladder",
+    "en_changed": false,
+    "ja": "キノコモミはしご"
+  },
+  "block.betternether.mushroom_fir_log": {
+    "en": "Mushroom Fir Log",
+    "en_changed": false,
+    "ja": "キノコモミ原木"
+  },
+  "block.betternether.mushroom_fir_planks": {
+    "en": "Mushroom Fir Planks",
+    "en_changed": false,
+    "ja": "キノコモミ板材"
+  },
+  "block.betternether.mushroom_fir_plate": {
+    "en": "Mushroom Fir Plate",
+    "en_changed": false,
+    "ja": "キノコモミプレート"
+  },
+  "block.betternether.mushroom_fir_sapling": {
+    "en": "Mushroom Fir Sapling",
+    "en_changed": false,
+    "ja": "キノコモミ苗木"
+  },
+  "block.betternether.mushroom_fir_sign": {
+    "en": "Mushroom Fir Sign",
+    "en_changed": false,
+    "ja": "キノコモミ看板"
+  },
+  "block.betternether.mushroom_fir_slab": {
+    "en": "Mushroom Fir Slab",
+    "en_changed": false,
+    "ja": "キノコモミハーフブロック"
+  },
+  "block.betternether.mushroom_fir_stairs": {
+    "en": "Mushroom Fir Stairs",
+    "en_changed": false,
+    "ja": "キノコモミ階段"
+  },
+  "block.betternether.mushroom_fir_stem": {
+    "en": "Mushroom Fir Stem",
+    "en_changed": false,
+    "ja": "キノコモミ幹"
+  },
+  "block.betternether.mushroom_fir_stripped_bark": {
+    "en": "Stripped Mushroom Fir Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだキノコモミ木材"
+  },
+  "block.betternether.mushroom_fir_stripped_log": {
+    "en": "Stripped Mushroom Fir Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだキノコモミ原木"
+  },
+  "block.betternether.mushroom_fir_taburet": {
+    "en": "Mushroom Fir Stool",
+    "en_changed": false,
+    "ja": "キノコモミスツール"
+  },
+  "block.betternether.mushroom_fir_trapdoor": {
+    "en": "Mushroom Fir Trapdoor",
+    "en_changed": false,
+    "ja": "キノコモミトラップドア"
+  },
+  "block.betternether.mushroom_fir_trunk": {
+    "en": "Mushroom Fir Trunk",
+    "en_changed": false,
+    "ja": "キノコモミ幹"
+  },
+  "block.betternether.mushroom_fir_wall": {
+    "en": "Mushroom Fir Wall",
+    "en_changed": false,
+    "ja": "キノコモミ塀"
+  },
+  "block.betternether.mushroom_grass": {
+    "en": "Mushroom Grass",
+    "en_changed": false,
+    "ja": "キノコ草"
+  },
+  "block.betternether.neon_equisetum": {
+    "en": "Neon Equisetum",
+    "en_changed": false,
+    "ja": "ネオントクサ"
+  },
+  "block.betternether.nether_brewing_stand": {
+    "en": "Nether Brewing Stand",
+    "en_changed": false,
+    "ja": "ネザー醸造スタンド"
+  },
+  "block.betternether.nether_brick_tile_large": {
+    "en": "Large Nether Brick Tile",
+    "en_changed": false,
+    "ja": "大きなネザーレンガタイル"
+  },
+  "block.betternether.nether_brick_tile_slab": {
+    "en": "Small Nether Brick Tile Slab",
+    "en_changed": false,
+    "ja": "小さなネザーレンガタイルハーフブロック"
+  },
+  "block.betternether.nether_brick_tile_small": {
+    "en": "Small Nether Brick Tile",
+    "en_changed": false,
+    "ja": "小さなネザーレンガタイル"
+  },
+  "block.betternether.nether_brick_tile_stairs": {
+    "en": "Small Nether Brick Tile Stairs",
+    "en_changed": false,
+    "ja": "小さなネザーレンガタイル階段"
+  },
+  "block.betternether.nether_brick_wall": {
+    "en": "Nether Brick Wall",
+    "en_changed": false,
+    "ja": "ネザーレンガ塀"
+  },
+  "block.betternether.nether_cactus": {
+    "en": "Nether Cactus",
+    "en_changed": false,
+    "ja": "ネザーサボテン"
+  },
+  "block.betternether.nether_grass": {
+    "en": "Nether Grass",
+    "en_changed": false,
+    "ja": "ネザー草"
+  },
+  "block.betternether.nether_lapis_ore": {
+    "en": "Nether Lapis Ore",
+    "en_changed": false,
+    "ja": "ネザーラピスラズリ鉱石"
+  },
+  "block.betternether.nether_mushroom_bar_stool": {
+    "en": "Mushroom Bar Stool",
+    "en_changed": false,
+    "ja": "キノコバースツール"
+  },
+  "block.betternether.nether_mushroom_barrel": {
+    "en": "Mushroom Barrel",
+    "en_changed": false,
+    "ja": "キノコ樽"
+  },
+  "block.betternether.nether_mushroom_bookshelf": {
+    "en": "Mushroom Bookshelf",
+    "en_changed": false,
+    "ja": "キノコ本棚"
+  },
+  "block.betternether.nether_mushroom_button": {
+    "en": "Mushroom Button",
+    "en_changed": false,
+    "ja": "キノコボタン"
+  },
+  "block.betternether.nether_mushroom_chair": {
+    "en": "Mushroom Chair",
+    "en_changed": false,
+    "ja": "キノコ椅子"
+  },
+  "block.betternether.nether_mushroom_chest": {
+    "en": "Mushroom Chest",
+    "en_changed": false,
+    "ja": "キノコチェスト"
+  },
+  "block.betternether.nether_mushroom_composter": {
+    "en": "Mushroom Composter",
+    "en_changed": false,
+    "ja": "キノココンポスター"
+  },
+  "block.betternether.nether_mushroom_crafting_table": {
+    "en": "Mushroom Crafting Table",
+    "en_changed": false,
+    "ja": "キノコ作業台"
+  },
+  "block.betternether.nether_mushroom_door": {
+    "en": "Mushroom Door",
+    "en_changed": false,
+    "ja": "キノコドア"
+  },
+  "block.betternether.nether_mushroom_fence": {
+    "en": "Mushroom Fence",
+    "en_changed": false,
+    "ja": "キノコフェンス"
+  },
+  "block.betternether.nether_mushroom_gate": {
+    "en": "Mushroom Gate",
+    "en_changed": false,
+    "ja": "キノコ門"
+  },
+  "block.betternether.nether_mushroom_hanging_sign": {
+    "en": "Mushroom Hanging Sign",
+    "en_changed": false,
+    "ja": "キノコ吊り下げ看板"
+  },
+  "block.betternether.nether_mushroom_ladder": {
+    "en": "Mushroom Ladder",
+    "en_changed": false,
+    "ja": "キノコはしご"
+  },
+  "block.betternether.nether_mushroom_planks": {
+    "en": "Mushroom Planks",
+    "en_changed": false,
+    "ja": "キノコ板材"
+  },
+  "block.betternether.nether_mushroom_plate": {
+    "en": "Mushroom Plate",
+    "en_changed": false,
+    "ja": "キノコプレート"
+  },
+  "block.betternether.nether_mushroom_sign": {
+    "en": "Mushroom Sign",
+    "en_changed": false,
+    "ja": "キノコ看板"
+  },
+  "block.betternether.nether_mushroom_slab": {
+    "en": "Mushroom Slab",
+    "en_changed": false,
+    "ja": "キノコハーフブロック"
+  },
+  "block.betternether.nether_mushroom_stairs": {
+    "en": "Mushroom Stairs",
+    "en_changed": false,
+    "ja": "キノコ階段"
+  },
+  "block.betternether.nether_mushroom_stem": {
+    "en": "Mushroom Stem",
+    "en_changed": false,
+    "ja": "キノコ幹"
+  },
+  "block.betternether.nether_mushroom_taburet": {
+    "en": "Mushroom Stool",
+    "en_changed": false,
+    "ja": "キノコスツール"
+  },
+  "block.betternether.nether_mushroom_trapdoor": {
+    "en": "Mushroom Trapdoor",
+    "en_changed": false,
+    "ja": "キノコトラップドア"
+  },
+  "block.betternether.nether_mushroom_wall": {
+    "en": "Mushroom Wall",
+    "en_changed": false,
+    "ja": "キノコ塀"
+  },
+  "block.betternether.nether_mycelium": {
+    "en": "Nether Mycelium",
+    "en_changed": false,
+    "ja": "ネザー菌糸類"
+  },
+  "block.betternether.nether_redstone_ore": {
+    "en": "Nether Redstone Ore",
+    "en_changed": false,
+    "ja": "ネザーレッドストーン鉱石"
+  },
+  "block.betternether.nether_reed_bar_stool": {
+    "en": "Reed Bar Stool",
+    "en_changed": false,
+    "ja": "アシバースツール"
+  },
+  "block.betternether.nether_reed_barrel": {
+    "en": "Reeds Barrel",
+    "en_changed": false,
+    "ja": "アシ樽"
+  },
+  "block.betternether.nether_reed_bookshelf": {
+    "en": "Nether Reed Bookshelf",
+    "en_changed": false,
+    "ja": "ネザーアシ本棚"
+  },
+  "block.betternether.nether_reed_button": {
+    "en": "Reeds Button",
+    "en_changed": false,
+    "ja": "アシボタン"
+  },
+  "block.betternether.nether_reed_chair": {
+    "en": "Reeds Chair",
+    "en_changed": false,
+    "ja": "アシ椅子"
+  },
+  "block.betternether.nether_reed_chest": {
+    "en": "Reeds Chest",
+    "en_changed": false,
+    "ja": "アシチェスト"
+  },
+  "block.betternether.nether_reed_composter": {
+    "en": "Nether Reed Composter",
+    "en_changed": false,
+    "ja": "ネザーアシコンポスター"
+  },
+  "block.betternether.nether_reed_crafting_table": {
+    "en": "Reeds Crafting Table",
+    "en_changed": false,
+    "ja": "アシ作業台"
+  },
+  "block.betternether.nether_reed_door": {
+    "en": "Reeds Door",
+    "en_changed": false,
+    "ja": "アシドア"
+  },
+  "block.betternether.nether_reed_fence": {
+    "en": "Reeds Fence",
+    "en_changed": false,
+    "ja": "アシフェンス"
+  },
+  "block.betternether.nether_reed_gate": {
+    "en": "Reeds Gate",
+    "en_changed": false,
+    "ja": "アシ門"
+  },
+  "block.betternether.nether_reed_hanging_sign": {
+    "en": "Nether Reed Hanging Sign",
+    "en_changed": false,
+    "ja": "ネザーアシ吊り下げ看板"
+  },
+  "block.betternether.nether_reed_ladder": {
+    "en": "Reeds Ladder",
+    "en_changed": false,
+    "ja": "アシはしご"
+  },
+  "block.betternether.nether_reed_planks": {
+    "en": "Reeds Block",
+    "en_changed": false,
+    "ja": "アシブロック"
+  },
+  "block.betternether.nether_reed_plate": {
+    "en": "Reeds Pressure Plate",
+    "en_changed": false,
+    "ja": "アシ感圧板"
+  },
+  "block.betternether.nether_reed_roof": {
+    "en": "Reeds Roof Tile",
+    "en_changed": false,
+    "ja": "アシ屋根瓦"
+  },
+  "block.betternether.nether_reed_roof_slab": {
+    "en": "Reeds Roof Tile Slab",
+    "en_changed": false,
+    "ja": "アシ屋根瓦ハーフブロック"
+  },
+  "block.betternether.nether_reed_roof_stairs": {
+    "en": "Reeds Roof Tile Stairs",
+    "en_changed": false,
+    "ja": "アシ屋根瓦階段"
+  },
+  "block.betternether.nether_reed_sign": {
+    "en": "Reeds Sign",
+    "en_changed": false,
+    "ja": "アシ看板"
+  },
+  "block.betternether.nether_reed_slab": {
+    "en": "Reeds Slab",
+    "en_changed": false,
+    "ja": "アシハーフブロック"
+  },
+  "block.betternether.nether_reed_stairs": {
+    "en": "Reeds Stairs",
+    "en_changed": false,
+    "ja": "アシ階段"
+  },
+  "block.betternether.nether_reed_stem": {
+    "en": "Nether Reed",
+    "en_changed": false,
+    "ja": "ネザーアシ"
+  },
+  "block.betternether.nether_reed_taburet": {
+    "en": "Reeds Stool",
+    "en_changed": false,
+    "ja": "アシスツール"
+  },
+  "block.betternether.nether_reed_trapdoor": {
+    "en": "Reeds Trapdoor",
+    "en_changed": false,
+    "ja": "アシトラップドア"
+  },
+  "block.betternether.nether_reed_wall": {
+    "en": "Reeds Wall",
+    "en_changed": false,
+    "ja": "アシ塀"
+  },
+  "block.betternether.nether_ruby_block": {
+    "en": "Nether Ruby Block",
+    "en_changed": false,
+    "ja": "ネザールビーブロック"
+  },
+  "block.betternether.nether_ruby_ore": {
+    "en": "Nether Ruby Ore",
+    "en_changed": false,
+    "ja": "ネザールビー鉱石"
+  },
+  "block.betternether.nether_ruby_slab": {
+    "en": "Nether Ruby Slab",
+    "en_changed": false,
+    "ja": "ネザールビーハーフブロック"
+  },
+  "block.betternether.nether_ruby_stairs": {
+    "en": "Nether Ruby Stairs",
+    "en_changed": false,
+    "ja": "ネザールビー階段"
+  },
+  "block.betternether.nether_sakura_bar_stool": {
+    "en": "Nether Sakura Bar Stool",
+    "en_changed": false,
+    "ja": "ネザーサクラバースツール"
+  },
+  "block.betternether.nether_sakura_bark": {
+    "en": "Nether Sakura Bark",
+    "en_changed": false,
+    "ja": "ネザーサクラ木材"
+  },
+  "block.betternether.nether_sakura_barrel": {
+    "en": "Nether Sakura Barrel",
+    "en_changed": false,
+    "ja": "ネザーサクラ樽"
+  },
+  "block.betternether.nether_sakura_bookshelf": {
+    "en": "Nether Sakura Bookshelf",
+    "en_changed": false,
+    "ja": "ネザーサクラ本棚"
+  },
+  "block.betternether.nether_sakura_button": {
+    "en": "Nether Sakura Button",
+    "en_changed": false,
+    "ja": "ネザーサクラボタン"
+  },
+  "block.betternether.nether_sakura_chair": {
+    "en": "Nether Sakura Chair",
+    "en_changed": false,
+    "ja": "ネザーサクラ椅子"
+  },
+  "block.betternether.nether_sakura_chest": {
+    "en": "Nether Sakura Chest",
+    "en_changed": false,
+    "ja": "ネザーサクラチェスト"
+  },
+  "block.betternether.nether_sakura_composter": {
+    "en": "Nether Sakura Composter",
+    "en_changed": false,
+    "ja": "ネザーサクラコンポスター"
+  },
+  "block.betternether.nether_sakura_crafting_table": {
+    "en": "Nether Sakura Crafting Table",
+    "en_changed": false,
+    "ja": "ネザーサクラ作業台"
+  },
+  "block.betternether.nether_sakura_door": {
+    "en": "Nether Sakura Door",
+    "en_changed": false,
+    "ja": "ネザーサクラドア"
+  },
+  "block.betternether.nether_sakura_fence": {
+    "en": "Nether Sakura Fence",
+    "en_changed": false,
+    "ja": "ネザーサクラフェンス"
+  },
+  "block.betternether.nether_sakura_gate": {
+    "en": "Nether Sakura Gate",
+    "en_changed": false,
+    "ja": "ネザーサクラ門"
+  },
+  "block.betternether.nether_sakura_hanging_sign": {
+    "en": "Nether Sakura Hanging Sign",
+    "en_changed": false,
+    "ja": "ネザーサクラ吊り下げ看板"
+  },
+  "block.betternether.nether_sakura_ladder": {
+    "en": "Nether Sakura Ladder",
+    "en_changed": false,
+    "ja": "ネザーサクラはしご"
+  },
+  "block.betternether.nether_sakura_leaves": {
+    "en": "Nether Sakura Leaves",
+    "en_changed": false,
+    "ja": "ネザーサクラ葉"
+  },
+  "block.betternether.nether_sakura_log": {
+    "en": "Nether Sakura Log",
+    "en_changed": false,
+    "ja": "ネザーサクラ原木"
+  },
+  "block.betternether.nether_sakura_planks": {
+    "en": "Nether Sakura Planks",
+    "en_changed": false,
+    "ja": "ネザーサクラ板材"
+  },
+  "block.betternether.nether_sakura_plate": {
+    "en": "Nether Sakura Plate",
+    "en_changed": false,
+    "ja": "ネザーサクラプレート"
+  },
+  "block.betternether.nether_sakura_sapling": {
+    "en": "Nether Sakura Sapling",
+    "en_changed": false,
+    "ja": "ネザーサクラ苗木"
+  },
+  "block.betternether.nether_sakura_sign": {
+    "en": "Nether Sakura Sign",
+    "en_changed": false,
+    "ja": "ネザーサクラ看板"
+  },
+  "block.betternether.nether_sakura_slab": {
+    "en": "Nether Sakura Slab",
+    "en_changed": false,
+    "ja": "ネザーサクラハーフブロック"
+  },
+  "block.betternether.nether_sakura_stairs": {
+    "en": "Nether Sakura Stairs",
+    "en_changed": false,
+    "ja": "ネザーサクラ階段"
+  },
+  "block.betternether.nether_sakura_stripped_bark": {
+    "en": "Stripped Nether Sakura Bark",
+    "en_changed": false,
+    "ja": "樹皮を剥いだネザーサクラ木材"
+  },
+  "block.betternether.nether_sakura_stripped_log": {
+    "en": "Stripped Nether Sakura Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだネザーサクラ原木"
+  },
+  "block.betternether.nether_sakura_taburet": {
+    "en": "Nether Sakura Stool",
+    "en_changed": false,
+    "ja": "ネザーサクラスツール"
+  },
+  "block.betternether.nether_sakura_trapdoor": {
+    "en": "Nether Sakura Trapdoor",
+    "en_changed": false,
+    "ja": "ネザーサクラトラップドア"
+  },
+  "block.betternether.nether_sakura_wall": {
+    "en": "Nether Sakura Wall",
+    "en_changed": false,
+    "ja": "ネザーサクラ塀"
+  },
+  "block.betternether.netherite_fire_bowl": {
+    "en": "Netherite Fire Bowl",
+    "en_changed": false,
+    "ja": "ネザライト炎ボウル"
+  },
+  "block.betternether.netherite_fire_bowl_soul": {
+    "en": "Netherite Soul Fire Bowl",
+    "en_changed": false,
+    "ja": "ネザライト魂の炎ボウル"
+  },
+  "block.betternether.netherrack_furnace": {
+    "en": "Netherrack Furnace",
+    "en_changed": false,
+    "ja": "ネザーラックかまど"
+  },
+  "block.betternether.netherrack_moss": {
+    "en": "Nether Moss",
+    "en_changed": false,
+    "ja": "ネザー苔"
+  },
+  "block.betternether.netherrack_stalactite": {
+    "en": "Netherrack Stalactite",
+    "en_changed": false,
+    "ja": "ネザーラック鍾乳石"
+  },
+  "block.betternether.oak_bar_stool": {
+    "en": "Oak Bar Stool",
+    "en_changed": false,
+    "ja": "オークバースツール"
+  },
+  "block.betternether.oak_chair": {
+    "en": "Oak Chair",
+    "en_changed": false,
+    "ja": "オーク椅子"
+  },
+  "block.betternether.oak_taburet": {
+    "en": "Oak Stool",
+    "en_changed": false,
+    "ja": "オークスツール"
+  },
+  "block.betternether.obsidian_bricks": {
+    "en": "Obsidian Bricks",
+    "en_changed": false,
+    "ja": "黒曜石レンガ"
+  },
+  "block.betternether.obsidian_bricks_slab": {
+    "en": "Obsidian Brick Slab",
+    "en_changed": false,
+    "ja": "黒曜石レンガハーフブロック"
+  },
+  "block.betternether.obsidian_bricks_stairs": {
+    "en": "Obsidian Brick Stairs",
+    "en_changed": false,
+    "ja": "黒曜石レンガ階段"
+  },
+  "block.betternether.obsidian_glass": {
+    "en": "Obsidian Glass",
+    "en_changed": false,
+    "ja": "黒曜石ガラス"
+  },
+  "block.betternether.obsidian_glass_pane": {
+    "en": "Obsidian Glass Pane",
+    "en_changed": false,
+    "ja": "黒曜石板ガラス"
+  },
+  "block.betternether.obsidian_rod_tiles": {
+    "en": "Thin Obsidian Tile",
+    "en_changed": false,
+    "ja": "薄い黒曜石タイル"
+  },
+  "block.betternether.obsidian_tile": {
+    "en": "Obsidian Tile",
+    "en_changed": false,
+    "ja": "黒曜石タイル"
+  },
+  "block.betternether.obsidian_tile_slab": {
+    "en": "Obsidian Tile Slab",
+    "en_changed": false,
+    "ja": "黒曜石タイルハーフブロック"
+  },
+  "block.betternether.obsidian_tile_small": {
+    "en": "Small Obsidian Tile",
+    "en_changed": false,
+    "ja": "小さな黒曜石タイル"
+  },
+  "block.betternether.obsidian_tile_stairs": {
+    "en": "Obsidian Tile Stairs",
+    "en_changed": false,
+    "ja": "黒曜石タイル階段"
+  },
+  "block.betternether.orange_mushroom": {
+    "en": "Orange Mushroom",
+    "en_changed": false,
+    "ja": "オレンジキノコ"
+  },
+  "block.betternether.pig_statue_respawner": {
+    "en": "Respawner Statue",
+    "en_changed": false,
+    "ja": "リスポナー像"
+  },
+  "block.betternether.potted_plant": {
+    "en": "Potted Plant",
+    "en_changed": false,
+    "ja": "鉢植えの植物"
+  },
+  "block.betternether.quartz_glass": {
+    "en": "Quartz Glass",
+    "en_changed": false,
+    "ja": "クォーツガラス"
+  },
+  "block.betternether.quartz_glass_black": {
+    "en": "Black Quartz Glass",
+    "en_changed": false,
+    "ja": "黒クォーツガラス"
+  },
+  "block.betternether.quartz_glass_blue": {
+    "en": "Blue Quartz Glass",
+    "en_changed": false,
+    "ja": "青クォーツガラス"
+  },
+  "block.betternether.quartz_glass_brown": {
+    "en": "Brown Quartz Glass",
+    "en_changed": false,
+    "ja": "茶クォーツガラス"
+  },
+  "block.betternether.quartz_glass_cyan": {
+    "en": "Cyan Quartz Glass",
+    "en_changed": false,
+    "ja": "シアンクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed": {
+    "en": "Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_black": {
+    "en": "Black Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "黒枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_blue": {
+    "en": "Blue Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "青枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_brown": {
+    "en": "Brown Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "茶枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_cyan": {
+    "en": "Cyan Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "シアン枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_gray": {
+    "en": "Gray Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "灰色枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_green": {
+    "en": "Green Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "緑枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_light_blue": {
+    "en": "Light BlueFramed Quartz Glass",
+    "en_changed": false,
+    "ja": "ライト青枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_light_gray": {
+    "en": "Light Gray Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "ライト灰色枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_lime": {
+    "en": "Lime Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "黄緑枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_magenta": {
+    "en": "Magenta Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "マゼンタ枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_orange": {
+    "en": "Orange Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "オレンジ枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane": {
+    "en": "Framed Quartz Glass Pane",
+    "en_changed": false,
+    "ja": "枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_black": {
+    "en": "Black Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "黒枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_blue": {
+    "en": "Blue Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "青枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_brown": {
+    "en": "Brown Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "茶枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_cyan": {
+    "en": "Cyan Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "シアン枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_gray": {
+    "en": "Gray Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "灰色枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_green": {
+    "en": "Green Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "緑枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_light_blue": {
+    "en": "Light Framed Blue Quartz Pane",
+    "en_changed": false,
+    "ja": "ライト枠付きの青クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_light_gray": {
+    "en": "Light Gray Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "ライト灰色枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_lime": {
+    "en": "Lime Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "黄緑枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_magenta": {
+    "en": "Magenta Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "マゼンタ枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_orange": {
+    "en": "Orange Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "オレンジ枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_pink": {
+    "en": "Pink Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "ピンク枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_purple": {
+    "en": "Purple Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "紫枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_red": {
+    "en": "Red Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "赤枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_white": {
+    "en": "White Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "白枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pane_yellow": {
+    "en": "Yellow Framed Quartz Pane",
+    "en_changed": false,
+    "ja": "黄色枠付きのクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_framed_pink": {
+    "en": "Pink Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "ピンク枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_purple": {
+    "en": "Purple Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "紫枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_red": {
+    "en": "Red Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "赤枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_white": {
+    "en": "White Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "白枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_framed_yellow": {
+    "en": "Yellow Framed Quartz Glass",
+    "en_changed": false,
+    "ja": "黄色枠付きのクォーツガラス"
+  },
+  "block.betternether.quartz_glass_gray": {
+    "en": "Gray Quartz Glass",
+    "en_changed": false,
+    "ja": "灰色クォーツガラス"
+  },
+  "block.betternether.quartz_glass_green": {
+    "en": "Green Quartz Glass",
+    "en_changed": false,
+    "ja": "緑クォーツガラス"
+  },
+  "block.betternether.quartz_glass_light_blue": {
+    "en": "Light Blue Quartz Glass",
+    "en_changed": false,
+    "ja": "ライト青クォーツガラス"
+  },
+  "block.betternether.quartz_glass_light_gray": {
+    "en": "Light Gray Quartz Glass",
+    "en_changed": false,
+    "ja": "ライト灰色クォーツガラス"
+  },
+  "block.betternether.quartz_glass_lime": {
+    "en": "Lime Quartz Glass",
+    "en_changed": false,
+    "ja": "黄緑クォーツガラス"
+  },
+  "block.betternether.quartz_glass_magenta": {
+    "en": "Magenta Quartz Glass",
+    "en_changed": false,
+    "ja": "マゼンタクォーツガラス"
+  },
+  "block.betternether.quartz_glass_orange": {
+    "en": "Orange Quartz Glass",
+    "en_changed": false,
+    "ja": "オレンジクォーツガラス"
+  },
+  "block.betternether.quartz_glass_pane": {
+    "en": "Quartz Glass Pane",
+    "en_changed": false,
+    "ja": "クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_black": {
+    "en": "Black Quartz Pane",
+    "en_changed": false,
+    "ja": "黒クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_blue": {
+    "en": "Blue Quartz Pane",
+    "en_changed": false,
+    "ja": "青クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_brown": {
+    "en": "Brown Quartz Pane",
+    "en_changed": false,
+    "ja": "茶クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_cyan": {
+    "en": "Cyan Quartz Pane",
+    "en_changed": false,
+    "ja": "シアンクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_gray": {
+    "en": "Gray Quartz Pane",
+    "en_changed": false,
+    "ja": "灰色クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_green": {
+    "en": "Green Quartz Pane",
+    "en_changed": false,
+    "ja": "緑クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_light_blue": {
+    "en": "Light Blue Quartz Pane",
+    "en_changed": false,
+    "ja": "ライト青クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_light_gray": {
+    "en": "Light Gray Quartz Pane",
+    "en_changed": false,
+    "ja": "ライト灰色クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_lime": {
+    "en": "Lime Quartz Pane",
+    "en_changed": false,
+    "ja": "黄緑クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_magenta": {
+    "en": "Magenta Quartz Pane",
+    "en_changed": false,
+    "ja": "マゼンタクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_orange": {
+    "en": "Orange Quartz Pane",
+    "en_changed": false,
+    "ja": "オレンジクォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_pink": {
+    "en": "Pink Quartz Pane",
+    "en_changed": false,
+    "ja": "ピンククォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_purple": {
+    "en": "Purple Quartz Pane",
+    "en_changed": false,
+    "ja": "紫クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_red": {
+    "en": "Red Quartz Pane",
+    "en_changed": false,
+    "ja": "赤クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_white": {
+    "en": "White Quartz Pane",
+    "en_changed": false,
+    "ja": "白クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pane_yellow": {
+    "en": "Yellow Quartz Pane",
+    "en_changed": false,
+    "ja": "黄色クォーツ板ガラス"
+  },
+  "block.betternether.quartz_glass_pink": {
+    "en": "Pink Quartz Glass",
+    "en_changed": false,
+    "ja": "ピンククォーツガラス"
+  },
+  "block.betternether.quartz_glass_purple": {
+    "en": "Purple Quartz Glass",
+    "en_changed": false,
+    "ja": "紫クォーツガラス"
+  },
+  "block.betternether.quartz_glass_red": {
+    "en": "Red Quartz Glass",
+    "en_changed": false,
+    "ja": "赤クォーツガラス"
+  },
+  "block.betternether.quartz_glass_white": {
+    "en": "White Quartz Glass",
+    "en_changed": false,
+    "ja": "白クォーツガラス"
+  },
+  "block.betternether.quartz_glass_yellow": {
+    "en": "Yellow Quartz Glass",
+    "en_changed": false,
+    "ja": "黄色クォーツガラス"
+  },
+  "block.betternether.red_large_mushroom": {
+    "en": "Large Red Mushroom",
+    "en_changed": false,
+    "ja": "大きな赤キノコ"
+  },
+  "block.betternether.red_mold": {
+    "en": "Red Mold",
+    "en_changed": false,
+    "ja": "赤カビ"
+  },
+  "block.betternether.roof_tile_cincinnasite": {
+    "en": "Cincinnasite Roof Tile",
+    "en_changed": false,
+    "ja": "シンシナサイト屋根瓦"
+  },
+  "block.betternether.roof_tile_cincinnasite_slab": {
+    "en": "Cincinnasite Roof Tile Slab",
+    "en_changed": false,
+    "ja": "シンシナサイト屋根瓦ハーフブロック"
+  },
+  "block.betternether.roof_tile_cincinnasite_stairs": {
+    "en": "Cincinnasite Roof Tile Stairs",
+    "en_changed": false,
+    "ja": "シンシナサイト屋根瓦階段"
+  },
+  "block.betternether.roof_tile_nether_bricks": {
+    "en": "Nether Bricks Roof Tile",
+    "en_changed": false,
+    "ja": "ネザーレンガ屋根瓦"
+  },
+  "block.betternether.roof_tile_nether_bricks_slab": {
+    "en": "Nether Bricks Roof Tile Slab",
+    "en_changed": false,
+    "ja": "ネザーレンガ屋根瓦ハーフブロック"
+  },
+  "block.betternether.roof_tile_nether_bricks_stairs": {
+    "en": "Nether Bricks Roof Tile Stairs",
+    "en_changed": false,
+    "ja": "ネザーレンガ屋根瓦階段"
+  },
+  "block.betternether.rubeus_bar_stool": {
+    "en": "Rubeus Bar Stool",
+    "en_changed": false,
+    "ja": "ルベウスバースツール"
+  },
+  "block.betternether.rubeus_bark": {
+    "en": "Rubeus Bark",
+    "en_changed": false,
+    "ja": "ルベウス木材"
+  },
+  "block.betternether.rubeus_barrel": {
+    "en": "Rubeus Barrel",
+    "en_changed": false,
+    "ja": "ルベウス樽"
+  },
+  "block.betternether.rubeus_bookshelf": {
+    "en": "Rubeus Bookshelf",
+    "en_changed": false,
+    "ja": "ルベウス本棚"
+  },
+  "block.betternether.rubeus_button": {
+    "en": "Rubeus Button",
+    "en_changed": false,
+    "ja": "ルベウスボタン"
+  },
+  "block.betternether.rubeus_chair": {
+    "en": "Rubeus Chair",
+    "en_changed": false,
+    "ja": "ルベウス椅子"
+  },
+  "block.betternether.rubeus_chest": {
+    "en": "Rubeus Chest",
+    "en_changed": false,
+    "ja": "ルベウスチェスト"
+  },
+  "block.betternether.rubeus_composter": {
+    "en": "Rubeus Composter",
+    "en_changed": false,
+    "ja": "ルベウスコンポスター"
+  },
+  "block.betternether.rubeus_cone": {
+    "en": "Rubeus Cone",
+    "en_changed": false,
+    "ja": "ルベウス松かさ"
+  },
+  "block.betternether.rubeus_crafting_table": {
+    "en": "Rubeus Crafting Table",
+    "en_changed": false,
+    "ja": "ルベウス作業台"
+  },
+  "block.betternether.rubeus_door": {
+    "en": "Rubeus Door",
+    "en_changed": false,
+    "ja": "ルベウスドア"
+  },
+  "block.betternether.rubeus_fence": {
+    "en": "Rubeus Fence",
+    "en_changed": false,
+    "ja": "ルベウスフェンス"
+  },
+  "block.betternether.rubeus_gate": {
+    "en": "Rubeus Gate",
+    "en_changed": false,
+    "ja": "ルベウス門"
+  },
+  "block.betternether.rubeus_hanging_sign": {
+    "en": "Rubeus Hanging Sign",
+    "en_changed": false,
+    "ja": "ルベウス吊り下げ看板"
+  },
+  "block.betternether.rubeus_ladder": {
+    "en": "Rubeus Ladder",
+    "en_changed": false,
+    "ja": "ルベウスはしご"
+  },
+  "block.betternether.rubeus_leaves": {
+    "en": "Rubeus Leaves",
+    "en_changed": false,
+    "ja": "ルベウス葉"
+  },
+  "block.betternether.rubeus_log": {
+    "en": "Rubeus Log",
+    "en_changed": false,
+    "ja": "ルベウス原木"
+  },
+  "block.betternether.rubeus_planks": {
+    "en": "Rubeus Planks",
+    "en_changed": false,
+    "ja": "ルベウス板材"
+  },
+  "block.betternether.rubeus_plate": {
+    "en": "Rubeus Pressure Plate",
+    "en_changed": false,
+    "ja": "ルベウス感圧板"
+  },
+  "block.betternether.rubeus_sapling": {
+    "en": "Rubeus Sapling",
+    "en_changed": false,
+    "ja": "ルベウス苗木"
+  },
+  "block.betternether.rubeus_sign": {
+    "en": "Rubeus Sign",
+    "en_changed": false,
+    "ja": "ルベウス看板"
+  },
+  "block.betternether.rubeus_slab": {
+    "en": "Rubeus Slab",
+    "en_changed": false,
+    "ja": "ルベウスハーフブロック"
+  },
+  "block.betternether.rubeus_stairs": {
+    "en": "Rubeus Stairs",
+    "en_changed": false,
+    "ja": "ルベウス階段"
+  },
+  "block.betternether.rubeus_stripped_bark": {
+    "en": "Stripped Rubeus Bark",
+    "en_changed": false,
+    "ja": "樹皮を剥いだルベウス木材"
+  },
+  "block.betternether.rubeus_stripped_log": {
+    "en": "Stripped Rubeus Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだルベウス原木"
+  },
+  "block.betternether.rubeus_taburet": {
+    "en": "Rubeus Stool",
+    "en_changed": false,
+    "ja": "ルベウススツール"
+  },
+  "block.betternether.rubeus_trapdoor": {
+    "en": "Rubeus Trapdoor",
+    "en_changed": false,
+    "ja": "ルベウストラップドア"
+  },
+  "block.betternether.rubeus_wall": {
+    "en": "Rubeus Wall",
+    "en_changed": false,
+    "ja": "ルベウス塀"
+  },
+  "block.betternether.sepia_bone_grass": {
+    "en": "Sepian Bone Grass",
+    "en_changed": false,
+    "ja": "セピア色のボーングラス"
+  },
+  "block.betternether.sepia_mushroom_grass": {
+    "en": "Sepian Mushroom Grass",
+    "en_changed": false,
+    "ja": "セピア色のキノコグラス"
+  },
+  "block.betternether.smoker": {
+    "en": "Smoker",
+    "en_changed": false,
+    "ja": "燻製器"
+  },
+  "block.betternether.soul_grass": {
+    "en": "Soul Grass",
+    "en_changed": false,
+    "ja": "ソウル草"
+  },
+  "block.betternether.soul_lily": {
+    "en": "Soul Lily",
+    "en_changed": false,
+    "ja": "ソウルユリ"
+  },
+  "block.betternether.soul_lily_sapling": {
+    "en": "Soul Lily Sapling",
+    "en_changed": false,
+    "ja": "ソウルユリ苗木"
+  },
+  "block.betternether.soul_sandstone": {
+    "en": "Soul Sandstone",
+    "en_changed": false,
+    "ja": "ソウルサンドストーン"
+  },
+  "block.betternether.soul_sandstone_chiseled": {
+    "en": "Chiseled Soul Sandstone",
+    "en_changed": false,
+    "ja": "模様入りのソウルサンドストーン"
+  },
+  "block.betternether.soul_sandstone_cut": {
+    "en": "Cut Soul Sandstone",
+    "en_changed": false,
+    "ja": "カットされたソウルサンドストーン"
+  },
+  "block.betternether.soul_sandstone_cut_slab": {
+    "en": "Cut Soul Sandstone Slab",
+    "en_changed": false,
+    "ja": "カットされたソウルサンドストーンハーフブロック"
+  },
+  "block.betternether.soul_sandstone_cut_stairs": {
+    "en": "Cut Soul Sandstone Stairs",
+    "en_changed": false,
+    "ja": "カットされたソウルサンドストーン階段"
+  },
+  "block.betternether.soul_sandstone_slab": {
+    "en": "Soul Sandstone Slab",
+    "en_changed": false,
+    "ja": "ソウルサンドストーンハーフブロック"
+  },
+  "block.betternether.soul_sandstone_smooth": {
+    "en": "Smooth Soul Sandstone",
+    "en_changed": false,
+    "ja": "滑らかなソウルサンドストーン"
+  },
+  "block.betternether.soul_sandstone_smooth_slab": {
+    "en": "Smooth Soul Sandstone Slab",
+    "en_changed": false,
+    "ja": "滑らかなソウルサンドストーンハーフブロック"
+  },
+  "block.betternether.soul_sandstone_smooth_stairs": {
+    "en": "Smooth Soul Sandstone Stairs",
+    "en_changed": false,
+    "ja": "滑らかなソウルサンドストーン階段"
+  },
+  "block.betternether.soul_sandstone_stairs": {
+    "en": "Soul Sandstone Stairs",
+    "en_changed": false,
+    "ja": "ソウルサンドストーン階段"
+  },
+  "block.betternether.soul_sandstone_wall": {
+    "en": "Soul Sandstone Wall",
+    "en_changed": false,
+    "ja": "ソウルサンドストーン塀"
+  },
+  "block.betternether.soul_vein": {
+    "en": "Soul Vein",
+    "en_changed": false,
+    "ja": "ソウル脈"
+  },
+  "block.betternether.spruce_bar_stool": {
+    "en": "Spruce Bar Stool",
+    "en_changed": false,
+    "ja": "トウヒバースツール"
+  },
+  "block.betternether.spruce_chair": {
+    "en": "Spruce Chair",
+    "en_changed": false,
+    "ja": "トウヒ椅子"
+  },
+  "block.betternether.spruce_taburet": {
+    "en": "Spruce Stool",
+    "en_changed": false,
+    "ja": "トウヒスツール"
+  },
+  "block.betternether.stalagnate": {
+    "en": "Stalagnate",
+    "en_changed": false,
+    "ja": "スタラグネイト"
+  },
+  "block.betternether.stalagnate_bar_stool": {
+    "en": "Stalagnate Bar Stool",
+    "en_changed": false,
+    "ja": "スタラグネイトバースツール"
+  },
+  "block.betternether.stalagnate_bark": {
+    "en": "Stalagnate Wood",
+    "en_changed": false,
+    "ja": "スタラグネイト木材"
+  },
+  "block.betternether.stalagnate_barrel": {
+    "en": "Stalagnate Barrel",
+    "en_changed": false,
+    "ja": "スタラグネイト樽"
+  },
+  "block.betternether.stalagnate_bookshelf": {
+    "en": "Stalagnate Bookshelf",
+    "en_changed": false,
+    "ja": "スタラグネイト本棚"
+  },
+  "block.betternether.stalagnate_bowl": {
+    "en": "Stalagnate Bowl",
+    "en_changed": false,
+    "ja": "スタラグネイトボウル"
+  },
+  "block.betternether.stalagnate_bowl_placed": {
+    "en": "Stalagnate Bowl",
+    "en_changed": false,
+    "ja": "スタラグネイトボウル"
+  },
+  "block.betternether.stalagnate_button": {
+    "en": "Stalagnate Button",
+    "en_changed": false,
+    "ja": "スタラグネイトボタン"
+  },
+  "block.betternether.stalagnate_chair": {
+    "en": "Stalagnate Chair",
+    "en_changed": false,
+    "ja": "スタラグネイト椅子"
+  },
+  "block.betternether.stalagnate_chest": {
+    "en": "Stalagnate Chest",
+    "en_changed": false,
+    "ja": "スタラグネイトチェスト"
+  },
+  "block.betternether.stalagnate_composter": {
+    "en": "Stalagnate Composter",
+    "en_changed": false,
+    "ja": "スタラグネイトコンポスター"
+  },
+  "block.betternether.stalagnate_crafting_table": {
+    "en": "Stalagnate Crafting Table",
+    "en_changed": false,
+    "ja": "スタラグネイト作業台"
+  },
+  "block.betternether.stalagnate_door": {
+    "en": "Stalagnate Door",
+    "en_changed": false,
+    "ja": "スタラグネイトドア"
+  },
+  "block.betternether.stalagnate_fence": {
+    "en": "Stalagnate Fence",
+    "en_changed": false,
+    "ja": "スタラグネイトフェンス"
+  },
+  "block.betternether.stalagnate_gate": {
+    "en": "Stalagnate Gate",
+    "en_changed": false,
+    "ja": "スタラグネイト門"
+  },
+  "block.betternether.stalagnate_hanging_sign": {
+    "en": "Stalagnate Hanging Sign",
+    "en_changed": false,
+    "ja": "スタラグネイト吊り下げ看板"
+  },
+  "block.betternether.stalagnate_ladder": {
+    "en": "Stalagnate Ladder",
+    "en_changed": false,
+    "ja": "スタラグネイトはしご"
+  },
+  "block.betternether.stalagnate_log": {
+    "en": "Stalagnate Log",
+    "en_changed": false,
+    "ja": "スタラグネイト原木"
+  },
+  "block.betternether.stalagnate_planks": {
+    "en": "Stalagnate Planks",
+    "en_changed": false,
+    "ja": "スタラグネイト板材"
+  },
+  "block.betternether.stalagnate_plate": {
+    "en": "Stalagnate Pressure Plate",
+    "en_changed": false,
+    "ja": "スタラグネイト感圧板"
+  },
+  "block.betternether.stalagnate_roof": {
+    "en": "Stalagnate Roof Tile",
+    "en_changed": false,
+    "ja": "スタラグネイト屋根瓦"
+  },
+  "block.betternether.stalagnate_roof_slab": {
+    "en": "Stalagnate Roof Tile Slab",
+    "en_changed": false,
+    "ja": "スタラグネイト屋根瓦ハーフブロック"
+  },
+  "block.betternether.stalagnate_roof_stairs": {
+    "en": "Stalagnate Roof Tile Stairs",
+    "en_changed": false,
+    "ja": "スタラグネイト屋根瓦階段"
+  },
+  "block.betternether.stalagnate_seed": {
+    "en": "Stalagnate Seed",
+    "en_changed": false,
+    "ja": "スタラグネイト種"
+  },
+  "block.betternether.stalagnate_sign": {
+    "en": "Stalagnate Sign",
+    "en_changed": false,
+    "ja": "スタラグネイト看板"
+  },
+  "block.betternether.stalagnate_slab": {
+    "en": "Stalagnate Slab",
+    "en_changed": false,
+    "ja": "スタラグネイトハーフブロック"
+  },
+  "block.betternether.stalagnate_stairs": {
+    "en": "Stalagnate Stairs",
+    "en_changed": false,
+    "ja": "スタラグネイト階段"
+  },
+  "block.betternether.stalagnate_stem": {
+    "en": "Stalagnate Stem",
+    "en_changed": false,
+    "ja": "スタラグネイト幹"
+  },
+  "block.betternether.stalagnate_stripped_bark": {
+    "en": "Stripped Stalagnate Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだスタラグネイト木材"
+  },
+  "block.betternether.stalagnate_stripped_log": {
+    "en": "Stripped Stalagnate Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだスタラグネイト原木"
+  },
+  "block.betternether.stalagnate_taburet": {
+    "en": "Stalagnate Stool",
+    "en_changed": false,
+    "ja": "スタラグネイトスツール"
+  },
+  "block.betternether.stalagnate_trapdoor": {
+    "en": "Stalagnate Trapdoor",
+    "en_changed": false,
+    "ja": "スタラグネイトトラップドア"
+  },
+  "block.betternether.stalagnate_wall": {
+    "en": "Stalagnate Wall",
+    "en_changed": false,
+    "ja": "スタラグネイト塀"
+  },
+  "block.betternether.swamp_grass": {
+    "en": "Swamp Grass",
+    "en_changed": false,
+    "ja": "沼地草"
+  },
+  "block.betternether.swampland_grass": {
+    "en": "Swampland Grass",
+    "en_changed": false,
+    "ja": "沼地草"
+  },
+  "block.betternether.taburet_cincinnasite": {
+    "en": "Cincinnasite Stool",
+    "en_changed": false,
+    "ja": "シンシナサイトスツール"
+  },
+  "block.betternether.veined_sand": {
+    "en": "Veined Sand",
+    "en_changed": false,
+    "ja": "脈のある砂"
+  },
+  "block.betternether.wall_moss": {
+    "en": "Wall Moss",
+    "en_changed": false,
+    "ja": "塀苔"
+  },
+  "block.betternether.wall_mushroom_brown": {
+    "en": "Wall Brown Mushroom",
+    "en_changed": false,
+    "ja": "塀茶キノコ"
+  },
+  "block.betternether.wall_mushroom_red": {
+    "en": "Wall Red Mushroom",
+    "en_changed": false,
+    "ja": "塀赤キノコ"
+  },
+  "block.betternether.warped_bar_stool": {
+    "en": "Warped Bar Stool",
+    "en_changed": false,
+    "ja": "歪んだバースツール"
+  },
+  "block.betternether.warped_barrel": {
+    "en": "Warped Barrel",
+    "en_changed": false,
+    "ja": "歪んだ樽"
+  },
+  "block.betternether.warped_bookshelf": {
+    "en": "Warped Bookshelf",
+    "en_changed": false,
+    "ja": "歪んだ本棚"
+  },
+  "block.betternether.warped_chair": {
+    "en": "Warped Chair",
+    "en_changed": false,
+    "ja": "歪んだ椅子"
+  },
+  "block.betternether.warped_chest": {
+    "en": "Warped Chest",
+    "en_changed": false,
+    "ja": "歪んだチェスト"
+  },
+  "block.betternether.warped_composter": {
+    "en": "Warped Composter",
+    "en_changed": false,
+    "ja": "歪んだコンポスター"
+  },
+  "block.betternether.warped_crafting_table": {
+    "en": "Warped Crafting Table",
+    "en_changed": false,
+    "ja": "歪んだ作業台"
+  },
+  "block.betternether.warped_ladder": {
+    "en": "Warped Ladder",
+    "en_changed": false,
+    "ja": "歪んだはしご"
+  },
+  "block.betternether.warped_taburet": {
+    "en": "Warped Stool",
+    "en_changed": false,
+    "ja": "歪んだスツール"
+  },
+  "block.betternether.wart_bar_stool": {
+    "en": "Wart Bar Stool",
+    "en_changed": false,
+    "ja": "ウォートバースツール"
+  },
+  "block.betternether.wart_bark": {
+    "en": "Wart Wood",
+    "en_changed": false,
+    "ja": "ウォート木材"
+  },
+  "block.betternether.wart_barrel": {
+    "en": "Wart Barrel",
+    "en_changed": false,
+    "ja": "ウォート樽"
+  },
+  "block.betternether.wart_bookshelf": {
+    "en": "Wart Bookshelf",
+    "en_changed": false,
+    "ja": "ウォート本棚"
+  },
+  "block.betternether.wart_button": {
+    "en": "Wart Button",
+    "en_changed": false,
+    "ja": "ウォートボタン"
+  },
+  "block.betternether.wart_chair": {
+    "en": "Wart Chair",
+    "en_changed": false,
+    "ja": "ウォート椅子"
+  },
+  "block.betternether.wart_chest": {
+    "en": "Wart Chest",
+    "en_changed": false,
+    "ja": "ウォートチェスト"
+  },
+  "block.betternether.wart_composter": {
+    "en": "Wart Composter",
+    "en_changed": false,
+    "ja": "ウォートコンポスター"
+  },
+  "block.betternether.wart_crafting_table": {
+    "en": "Wart Crafting Table",
+    "en_changed": false,
+    "ja": "ウォート作業台"
+  },
+  "block.betternether.wart_door": {
+    "en": "Wart Door",
+    "en_changed": false,
+    "ja": "ウォートドア"
+  },
+  "block.betternether.wart_fence": {
+    "en": "Wart Fence",
+    "en_changed": false,
+    "ja": "ウォートフェンス"
+  },
+  "block.betternether.wart_gate": {
+    "en": "Wart Gate",
+    "en_changed": false,
+    "ja": "ウォート門"
+  },
+  "block.betternether.wart_hanging_sign": {
+    "en": "Wart Hanging Sign",
+    "en_changed": false,
+    "ja": "ウォート吊り下げ看板"
+  },
+  "block.betternether.wart_ladder": {
+    "en": "Wart Ladder",
+    "en_changed": false,
+    "ja": "ウォートはしご"
+  },
+  "block.betternether.wart_log": {
+    "en": "Wart Log",
+    "en_changed": false,
+    "ja": "ウォート原木"
+  },
+  "block.betternether.wart_planks": {
+    "en": "Wart Planks",
+    "en_changed": false,
+    "ja": "ウォート板材"
+  },
+  "block.betternether.wart_plate": {
+    "en": "Wart Pressure Plate",
+    "en_changed": false,
+    "ja": "ウォート感圧板"
+  },
+  "block.betternether.wart_roof": {
+    "en": "Wart Roof Tile",
+    "en_changed": false,
+    "ja": "ウォート屋根瓦"
+  },
+  "block.betternether.wart_roof_slab": {
+    "en": "Wart Roof Tile Slab",
+    "en_changed": false,
+    "ja": "ウォート屋根瓦ハーフブロック"
+  },
+  "block.betternether.wart_roof_stairs": {
+    "en": "Wart Roof Tile Stairs",
+    "en_changed": false,
+    "ja": "ウォート屋根瓦階段"
+  },
+  "block.betternether.wart_roots": {
+    "en": "Wart Roots",
+    "en_changed": false,
+    "ja": "ウォート根"
+  },
+  "block.betternether.wart_seed": {
+    "en": "Wart Seed",
+    "en_changed": false,
+    "ja": "ウォート種"
+  },
+  "block.betternether.wart_sign": {
+    "en": "Wart Sign",
+    "en_changed": false,
+    "ja": "ウォート看板"
+  },
+  "block.betternether.wart_slab": {
+    "en": "Wart Slab",
+    "en_changed": false,
+    "ja": "ウォートハーフブロック"
+  },
+  "block.betternether.wart_stairs": {
+    "en": "Wart Stairs",
+    "en_changed": false,
+    "ja": "ウォート階段"
+  },
+  "block.betternether.wart_stripped_bark": {
+    "en": "Stripped Wart Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだウォート木材"
+  },
+  "block.betternether.wart_stripped_log": {
+    "en": "Stripped Wart Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだウォート原木"
+  },
+  "block.betternether.wart_taburet": {
+    "en": "Wart Stool",
+    "en_changed": false,
+    "ja": "ウォートスツール"
+  },
+  "block.betternether.wart_trapdoor": {
+    "en": "Wart Trapdoor",
+    "en_changed": false,
+    "ja": "ウォートトラップドア"
+  },
+  "block.betternether.wart_wall": {
+    "en": "Wart Wall",
+    "en_changed": false,
+    "ja": "ウォート塀"
+  },
+  "block.betternether.weeping_obsidian": {
+    "en": " Weeping Obsidian",
+    "en_changed": false,
+    "ja": "泣く黒曜石"
+  },
+  "block.betternether.whispering_gourd": {
+    "en": "Whispering Gourd",
+    "en_changed": false,
+    "ja": "囁く瓢箪"
+  },
+  "block.betternether.whispering_gourd_lantern": {
+    "en": "Whispering Gourd Lantern",
+    "en_changed": false,
+    "ja": "囁く瓢箪ランタン"
+  },
+  "block.betternether.whispering_gourd_vine": {
+    "en": "Whispering Gourd Seeds",
+    "en_changed": false,
+    "ja": "囁く瓢箪種"
+  },
+  "block.betternether.willow_bar_stool": {
+    "en": "Willow Bar Stool",
+    "en_changed": false,
+    "ja": "柳バースツール"
+  },
+  "block.betternether.willow_bark": {
+    "en": "Willow Wood",
+    "en_changed": false,
+    "ja": "柳木材"
+  },
+  "block.betternether.willow_barrel": {
+    "en": "Willow Barrel",
+    "en_changed": false,
+    "ja": "柳樽"
+  },
+  "block.betternether.willow_bookshelf": {
+    "en": "Willow Bookshelf",
+    "en_changed": false,
+    "ja": "柳本棚"
+  },
+  "block.betternether.willow_branch": {
+    "en": "Willow Branch",
+    "en_changed": false,
+    "ja": "柳枝"
+  },
+  "block.betternether.willow_button": {
+    "en": "Willow Button",
+    "en_changed": false,
+    "ja": "柳ボタン"
+  },
+  "block.betternether.willow_chair": {
+    "en": "Willow Chair",
+    "en_changed": false,
+    "ja": "柳椅子"
+  },
+  "block.betternether.willow_chest": {
+    "en": "Willow Chest",
+    "en_changed": false,
+    "ja": "柳チェスト"
+  },
+  "block.betternether.willow_composter": {
+    "en": "Willow Composter",
+    "en_changed": false,
+    "ja": "柳コンポスター"
+  },
+  "block.betternether.willow_crafting_table": {
+    "en": "Willow Crafting Table",
+    "en_changed": false,
+    "ja": "柳作業台"
+  },
+  "block.betternether.willow_door": {
+    "en": "Willow Door",
+    "en_changed": false,
+    "ja": "柳ドア"
+  },
+  "block.betternether.willow_gate": {
+    "en": "Willow Gate",
+    "en_changed": false,
+    "ja": "柳門"
+  },
+  "block.betternether.willow_hanging_sign": {
+    "en": "Willow Hanging Sign",
+    "en_changed": false,
+    "ja": "柳吊り下げ看板"
+  },
+  "block.betternether.willow_ladder": {
+    "en": "Willow Ladder",
+    "en_changed": false,
+    "ja": "柳はしご"
+  },
+  "block.betternether.willow_leaves": {
+    "en": "Willow Leaves",
+    "en_changed": false,
+    "ja": "柳葉"
+  },
+  "block.betternether.willow_log": {
+    "en": "Willow Log",
+    "en_changed": false,
+    "ja": "柳原木"
+  },
+  "block.betternether.willow_planks": {
+    "en": "Willow Planks",
+    "en_changed": false,
+    "ja": "柳板材"
+  },
+  "block.betternether.willow_plate": {
+    "en": "Willow Pressure Plate",
+    "en_changed": false,
+    "ja": "柳感圧板"
+  },
+  "block.betternether.willow_roof": {
+    "en": "Willow Roof Tile",
+    "en_changed": false,
+    "ja": "柳屋根瓦"
+  },
+  "block.betternether.willow_roof_slab": {
+    "en": "Willow Roof Tile Slab",
+    "en_changed": false,
+    "ja": "柳屋根瓦ハーフブロック"
+  },
+  "block.betternether.willow_roof_stairs": {
+    "en": "Willow Roof Tile Stairs",
+    "en_changed": false,
+    "ja": "柳屋根瓦階段"
+  },
+  "block.betternether.willow_sapling": {
+    "en": "Willow Sapling",
+    "en_changed": false,
+    "ja": "柳苗木"
+  },
+  "block.betternether.willow_sign": {
+    "en": "Willow Sign",
+    "en_changed": false,
+    "ja": "柳看板"
+  },
+  "block.betternether.willow_slab": {
+    "en": "Willow Slab",
+    "en_changed": false,
+    "ja": "柳ハーフブロック"
+  },
+  "block.betternether.willow_stairs": {
+    "en": "Willow Stairs",
+    "en_changed": false,
+    "ja": "柳階段"
+  },
+  "block.betternether.willow_stripped_bark": {
+    "en": "Stripped Willow Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだ柳木材"
+  },
+  "block.betternether.willow_stripped_log": {
+    "en": "Stripped Willow Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだ柳原木"
+  },
+  "block.betternether.willow_taburet": {
+    "en": "Willow Stool",
+    "en_changed": false,
+    "ja": "柳スツール"
+  },
+  "block.betternether.willow_torch": {
+    "en": "Willow Torch",
+    "en_changed": false,
+    "ja": "柳松明"
+  },
+  "block.betternether.willow_trapdoor": {
+    "en": "Willow Trapdoor",
+    "en_changed": false,
+    "ja": "柳トラップドア"
+  },
+  "block.betternether.willow_trunk": {
+    "en": "Willow Trunk",
+    "en_changed": false,
+    "ja": "柳幹"
+  },
+  "block.betternether.willow_wall": {
+    "en": "Willow Wall",
+    "en_changed": false,
+    "ja": "柳塀"
+  },
+  "commands.findnethercity.usage": {
+    "en": "Wrong usage, must be /findNetherCity or /findNetherCity x y z",
+    "en_changed": false,
+    "ja": "使用方法が間違っています。/findNetherCity または /findNetherCity x y z としてください"
+  },
+  "commands.findnethercity.usage.console": {
+    "en": "No coordinates in input",
+    "en_changed": false,
+    "ja": "座標が入力されていません"
+  },
+  "commands.findnethercity.usage.coordinates": {
+    "en": "Wrong coordinates",
+    "en_changed": false,
+    "ja": "座標が正しくありません"
+  },
+  "config.betternether.armour": {
+    "en": "§b*§rThin Armor",
+    "en_changed": false,
+    "ja": "§b*§r薄い防具"
+  },
+  "config.betternether.biomes": {
+    "en": "Biomes Options",
+    "en_changed": false,
+    "ja": "バイオームオプション"
+  },
+  "config.betternether.biomes_edges": {
+    "en": "Biomes Edges Options",
+    "en_changed": false,
+    "ja": "バイオーム境界オプション"
+  },
+  "config.betternether.blocks": {
+    "en": "Registered Blocks",
+    "en_changed": false,
+    "ja": "登録済みブロック"
+  },
+  "config.betternether.cities_dist": {
+    "en": "Distance Between Cities [in chunks]",
+    "en_changed": false,
+    "ja": "都市間の距離（チャンク単位）"
+  },
+  "config.betternether.config": {
+    "en": "Better Nether Config",
+    "en_changed": false,
+    "ja": "Better Nether 設定"
+  },
+  "config.betternether.fog": {
+    "en": "Fog Distance",
+    "en_changed": false,
+    "ja": "霧の距離"
+  },
+  "config.betternether.generator": {
+    "en": "Generator Options",
+    "en_changed": false,
+    "ja": "生成オプション"
+  },
+  "config.betternether.global_structures_density": {
+    "en": "Global Foliage & Structures Density",
+    "en_changed": false,
+    "ja": "植物・構造物の全体密度"
+  },
+  "config.betternether.items": {
+    "en": "Registered Items",
+    "en_changed": false,
+    "ja": "登録済みアイテム"
+  },
+  "config.betternether.lavafalls": {
+    "en": "§b*§rLavafall Particles",
+    "en_changed": false,
+    "ja": "§b*§r溶岩滝パーティクル"
+  },
+  "config.betternether.mod_reload": {
+    "en": "§b§lYou need to restart Minecraft to apply this changes!",
+    "en_changed": false,
+    "ja": "§b§lこの変更を適用するにはMinecraftを再起動する必要があります！"
+  },
+  "config.betternether.rendering": {
+    "en": "Render Options",
+    "en_changed": false,
+    "ja": "描画オプション"
+  },
+  "config.betternether.reset": {
+    "en": "Reset",
+    "en_changed": false,
+    "ja": "リセット"
+  },
+  "config.betternether.structures_density": {
+    "en": "Structures Density",
+    "en_changed": false,
+    "ja": "構造物密度"
+  },
+  "config.betternether.subbiomes": {
+    "en": "Sub-biomes Options",
+    "en_changed": false,
+    "ja": "サブバイオームオプション"
+  },
+  "container.chest_of_drawers": {
+    "en": "Chest of Drawers",
+    "en_changed": false,
+    "ja": "たんす"
+  },
+  "container.forge": {
+    "en": "Forge",
+    "en_changed": false,
+    "ja": "フォージ"
+  },
+  "emi.category.betternether.forge": {
+    "en": "Forges",
+    "en_changed": false,
+    "ja": "フォージ"
+  },
+  "enchantment.betternether.obsidian_breaker": {
+    "en": "Obsidian Breaker",
+    "en_changed": false,
+    "ja": "黒曜石破壊"
+  },
+  "enchantment.betternether.obsidian_breaker.desc": {
+    "en": "Increases the breaking speed of Obsidian",
+    "en_changed": false,
+    "ja": "黒曜石の採掘速度を上昇させる"
+  },
+  "enchantment.betternether.ruby_fire": {
+    "en": "Rubys' Fire",
+    "en_changed": false,
+    "ja": "ルビーの炎"
+  },
+  "enchantment.betternether.ruby_fire.desc": {
+    "en": "Auto-Smelts ores (Pickaxe) \n Flame and Knockback (Armor and Sword)",
+    "en_changed": false,
+    "ja": "鉱石を自動精錬（ツルハシ）\n 炎上とノックバック（防具・剣）"
+  },
+  "entity.betternether.firefly": {
+    "en": "Firefly",
+    "en_changed": false,
+    "ja": "ホタル"
+  },
+  "entity.betternether.flying_pig": {
+    "en": "Flying Pig",
+    "en_changed": false,
+    "ja": "空飛ぶ豚"
+  },
+  "entity.betternether.hydrogen_jellyfish": {
+    "en": "Hydrogen Jellyfish",
+    "en_changed": false,
+    "ja": "水素クラゲ"
+  },
+  "entity.betternether.jungle_skeleton": {
+    "en": "Jungle Skeleton",
+    "en_changed": false,
+    "ja": "ジャングルスケルトン"
+  },
+  "entity.betternether.naga": {
+    "en": "Naga",
+    "en_changed": false,
+    "ja": "ナーガ"
+  },
+  "entity.betternether.naga_projectile": {
+    "en": "Naga Projectile",
+    "en_changed": false,
+    "ja": "ナーガの投射物"
+  },
+  "entity.betternether.skull": {
+    "en": "Skull",
+    "en_changed": false,
+    "ja": "頭蓋骨"
+  },
+  "flat_world_preset.betternether.flat": {
+    "en": "Flat Nether",
+    "en_changed": false,
+    "ja": "フラットネザー"
+  },
+  "item.betternether.agave_leaf": {
+    "en": "Agave Leaf",
+    "en_changed": false,
+    "ja": "アガベ葉"
+  },
+  "item.betternether.agave_medicine": {
+    "en": "Agave Medicine",
+    "en_changed": false,
+    "ja": "アガベ薬"
+  },
+  "item.betternether.anchor_tree_boat": {
+    "en": "Anchor Tree Boat",
+    "en_changed": false,
+    "ja": "アンカーツリーボート"
+  },
+  "item.betternether.anchor_tree_chest_boat": {
+    "en": "Anchor Tree Boat with Chest",
+    "en_changed": false,
+    "ja": "アンカーツリーチェスト付きボート"
+  },
+  "item.betternether.black_apple": {
+    "en": "Black Apple",
+    "en_changed": false,
+    "ja": "黒リンゴ"
+  },
+  "item.betternether.cincinnasite": {
+    "en": "Cincinnasite",
+    "en_changed": false,
+    "ja": "シンシナサイト"
+  },
+  "item.betternether.cincinnasite_axe": {
+    "en": "Cincinnasite Axe",
+    "en_changed": false,
+    "ja": "シンシナサイト斧"
+  },
+  "item.betternether.cincinnasite_axe_diamond": {
+    "en": "Cincinnasite-Diamond Axe",
+    "en_changed": false,
+    "ja": "ダイヤモンドシンシナサイト斧"
+  },
+  "item.betternether.cincinnasite_boots": {
+    "en": "Cincinnasite Boots",
+    "en_changed": false,
+    "ja": "シンシナサイトブーツ"
+  },
+  "item.betternether.cincinnasite_chestplate": {
+    "en": "Cincinnasite Chestplate",
+    "en_changed": false,
+    "ja": "シンシナサイトチェストプレート"
+  },
+  "item.betternether.cincinnasite_excavator": {
+    "en": "Cincinnasite Excavator",
+    "en_changed": false,
+    "ja": "シンシナサイト掘削機"
+  },
+  "item.betternether.cincinnasite_excavator_diamond": {
+    "en": "Cincinnasite-Diamond Excavator",
+    "en_changed": false,
+    "ja": "ダイヤモンドシンシナサイト掘削機"
+  },
+  "item.betternether.cincinnasite_hammer": {
+    "en": "Cincinnasite Hammer",
+    "en_changed": false,
+    "ja": "シンシナサイトハンマー"
+  },
+  "item.betternether.cincinnasite_hammer_diamond": {
+    "en": "Cincinnasite-Diamond Hammer",
+    "en_changed": false,
+    "ja": "ダイヤモンドシンシナサイトハンマー"
+  },
+  "item.betternether.cincinnasite_helmet": {
+    "en": "Cincinnasite Helmet",
+    "en_changed": false,
+    "ja": "シンシナサイトヘルメット"
+  },
+  "item.betternether.cincinnasite_hoe": {
+    "en": "Cincinnasite Hoe",
+    "en_changed": false,
+    "ja": "シンシナサイトクワ"
+  },
+  "item.betternether.cincinnasite_hoe_diamond": {
+    "en": "Cincinnasite-Diamond Hoe",
+    "en_changed": false,
+    "ja": "ダイヤモンドシンシナサイトクワ"
+  },
+  "item.betternether.cincinnasite_ingot": {
+    "en": "Cincinnasite Ingot",
+    "en_changed": false,
+    "ja": "シンシナサイトインゴット"
+  },
+  "item.betternether.cincinnasite_leggings": {
+    "en": "Cincinnasite Leggings",
+    "en_changed": false,
+    "ja": "シンシナサイトレギンス"
+  },
+  "item.betternether.cincinnasite_pickaxe": {
+    "en": "Cincinnasite Pickaxe",
+    "en_changed": false,
+    "ja": "シンシナサイトツルハシ"
+  },
+  "item.betternether.cincinnasite_pickaxe_diamond": {
+    "en": "Cincinnasite-Diamond Pickaxe",
+    "en_changed": false,
+    "ja": "ダイヤモンドシンシナサイトツルハシ"
+  },
+  "item.betternether.cincinnasite_shears": {
+    "en": "Cincinnasite Shears",
+    "en_changed": false,
+    "ja": "シンシナサイトハサミ"
+  },
+  "item.betternether.cincinnasite_shovel": {
+    "en": "Cincinnasite Shovel",
+    "en_changed": false,
+    "ja": "シンシナサイトシャベル"
+  },
+  "item.betternether.cincinnasite_shovel_diamond": {
+    "en": "Cincinnasite-Diamond Shovel",
+    "en_changed": false,
+    "ja": "ダイヤモンドシンシナサイトシャベル"
+  },
+  "item.betternether.cincinnasite_sword": {
+    "en": "Cincinnasite Sword",
+    "en_changed": false,
+    "ja": "シンシナサイト剣"
+  },
+  "item.betternether.cincinnasite_sword_diamond": {
+    "en": "Cincinnasite-Diamond Sword",
+    "en_changed": false,
+    "ja": "ダイヤモンドシンシナサイト剣"
+  },
+  "item.betternether.crimson_boat": {
+    "en": "Crimson Boat",
+    "en_changed": false,
+    "ja": "真紅のボート"
+  },
+  "item.betternether.crimson_chest_boat": {
+    "en": "Crimson Boat with Chest",
+    "en_changed": false,
+    "ja": "真紅のチェスト付きボート"
+  },
+  "item.betternether.flaming_ruby_axe": {
+    "en": "Fireruby Axe",
+    "en_changed": false,
+    "ja": "ファイアルビー斧"
+  },
+  "item.betternether.flaming_ruby_boots": {
+    "en": "Fireruby Boots",
+    "en_changed": false,
+    "ja": "ファイアルビーブーツ"
+  },
+  "item.betternether.flaming_ruby_chestplate": {
+    "en": "Fireruby Chestplate",
+    "en_changed": false,
+    "ja": "ファイアルビーチェストプレート"
+  },
+  "item.betternether.flaming_ruby_helmet": {
+    "en": "Fireruby Helmet",
+    "en_changed": false,
+    "ja": "ファイアルビーヘルメット"
+  },
+  "item.betternether.flaming_ruby_hoe": {
+    "en": "Fireruby Hoe",
+    "en_changed": false,
+    "ja": "ファイアルビークワ"
+  },
+  "item.betternether.flaming_ruby_leggings": {
+    "en": "Fireruby Leggings",
+    "en_changed": false,
+    "ja": "ファイアルビーレギンス"
+  },
+  "item.betternether.flaming_ruby_pickaxe": {
+    "en": "Fireruby Pickaxe",
+    "en_changed": false,
+    "ja": "ファイアルビーツルハシ"
+  },
+  "item.betternether.flaming_ruby_shovel": {
+    "en": "Fireruby Shovel",
+    "en_changed": false,
+    "ja": "ファイアルビーシャベル"
+  },
+  "item.betternether.flaming_ruby_sword": {
+    "en": "Fireruby Sword",
+    "en_changed": false,
+    "ja": "ファイアルビー剣"
+  },
+  "item.betternether.glowstone_pile": {
+    "en": "Glowstone Pile",
+    "en_changed": false,
+    "ja": "グロウストーン堆積"
+  },
+  "item.betternether.herbal_medicine": {
+    "en": "Herbal Medicine",
+    "en_changed": false,
+    "ja": "薬草の薬"
+  },
+  "item.betternether.hook_mushroom_cooked": {
+    "en": "Cooked Hook Mushroom",
+    "en_changed": false,
+    "ja": "焼いたフックキノコ"
+  },
+  "item.betternether.lapis_pile": {
+    "en": "Lapis Pile",
+    "en_changed": false,
+    "ja": "ラピスラズリ堆積"
+  },
+  "item.betternether.mushroom_fir_boat": {
+    "en": "Mushroom Fir Boat",
+    "en_changed": false,
+    "ja": "キノコモミボート"
+  },
+  "item.betternether.mushroom_fir_chest_boat": {
+    "en": "Mushroom Fir Boat with Chest",
+    "en_changed": false,
+    "ja": "キノコモミチェスト付きボート"
+  },
+  "item.betternether.nether_mushroom_boat": {
+    "en": "Mushroom Boat",
+    "en_changed": false,
+    "ja": "キノコボート"
+  },
+  "item.betternether.nether_mushroom_chest_boat": {
+    "en": "Mushroom Boat with Chest",
+    "en_changed": false,
+    "ja": "キノコチェスト付きボート"
+  },
+  "item.betternether.nether_reed_boat": {
+    "en": "Nether Reed Raft",
+    "en_changed": false,
+    "ja": "ネザーアシいかだ"
+  },
+  "item.betternether.nether_reed_chest_boat": {
+    "en": "Nether Reed Raft with Chest",
+    "en_changed": false,
+    "ja": "ネザーアシいかだ付きチェスト"
+  },
+  "item.betternether.nether_ruby": {
+    "en": "Nether Ruby",
+    "en_changed": false,
+    "ja": "ネザールビー"
+  },
+  "item.betternether.nether_ruby_axe": {
+    "en": "Nether Ruby Axe",
+    "en_changed": false,
+    "ja": "ネザールビー斧"
+  },
+  "item.betternether.nether_ruby_boots": {
+    "en": "Nether Ruby Boots",
+    "en_changed": false,
+    "ja": "ネザールビーブーツ"
+  },
+  "item.betternether.nether_ruby_chestplate": {
+    "en": "Nether Ruby Chestplate",
+    "en_changed": false,
+    "ja": "ネザールビーチェストプレート"
+  },
+  "item.betternether.nether_ruby_excavator": {
+    "en": "Ruby Excavator",
+    "en_changed": false,
+    "ja": "ルビー掘削機"
+  },
+  "item.betternether.nether_ruby_hammer": {
+    "en": "Nether Ruby Hammer",
+    "en_changed": false,
+    "ja": "ネザールビーハンマー"
+  },
+  "item.betternether.nether_ruby_helmet": {
+    "en": "Nether Ruby Helmet",
+    "en_changed": false,
+    "ja": "ネザールビーヘルメット"
+  },
+  "item.betternether.nether_ruby_hoe": {
+    "en": "Nether Ruby Hoe",
+    "en_changed": false,
+    "ja": "ネザールビークワ"
+  },
+  "item.betternether.nether_ruby_leggings": {
+    "en": "Nether Ruby Leggings",
+    "en_changed": false,
+    "ja": "ネザールビーレギンス"
+  },
+  "item.betternether.nether_ruby_pickaxe": {
+    "en": "Nether Ruby Pickaxe",
+    "en_changed": false,
+    "ja": "ネザールビーツルハシ"
+  },
+  "item.betternether.nether_ruby_shovel": {
+    "en": "Nether Ruby Shovel",
+    "en_changed": false,
+    "ja": "ネザールビーシャベル"
+  },
+  "item.betternether.nether_ruby_sword": {
+    "en": "Nether Ruby Sword",
+    "en_changed": false,
+    "ja": "ネザールビー剣"
+  },
+  "item.betternether.nether_sakura_boat": {
+    "en": "Nether Sakura Boat",
+    "en_changed": false,
+    "ja": "ネザーサクラボート"
+  },
+  "item.betternether.nether_sakura_chest_boat": {
+    "en": "Nether Sakura Boat with Chest",
+    "en_changed": false,
+    "ja": "ネザーサクラチェスト付きボート"
+  },
+  "item.betternether.rubeus_boat": {
+    "en": "Rubeus Boat",
+    "en_changed": false,
+    "ja": "ルベウスボート"
+  },
+  "item.betternether.rubeus_chest_boat": {
+    "en": "Rubeus Boat with Chest",
+    "en_changed": false,
+    "ja": "ルベウスチェスト付きボート"
+  },
+  "item.betternether.smithing_template.bowl_upgrade.additions_slot_description": {
+    "en": "Add Netherite Ingot",
+    "en_changed": false,
+    "ja": "追加ネザライトインゴット"
+  },
+  "item.betternether.smithing_template.bowl_upgrade.applies_to": {
+    "en": "Cincinnasite Fire Bowls",
+    "en_changed": false,
+    "ja": "シンシナサイト炎ボウル"
+  },
+  "item.betternether.smithing_template.bowl_upgrade.base_slot_description": {
+    "en": "Add Cincinnasite Fire Bowl",
+    "en_changed": false,
+    "ja": "追加シンシナサイト炎ボウル"
+  },
+  "item.betternether.smithing_template.bowl_upgrade.ingredients": {
+    "en": "Netherite Ingots",
+    "en_changed": false,
+    "ja": "ネザライトインゴット"
+  },
+  "item.betternether.smithing_template.cincinnasite_diamond_upgrade.additions_slot_description": {
+    "en": "Add a Diamond",
+    "en_changed": false,
+    "ja": "追加ダイヤモンド"
+  },
+  "item.betternether.smithing_template.cincinnasite_diamond_upgrade.applies_to": {
+    "en": "Cincinnasite Tools",
+    "en_changed": false,
+    "ja": "シンシナサイト道具"
+  },
+  "item.betternether.smithing_template.cincinnasite_diamond_upgrade.base_slot_description": {
+    "en": "Add Cincinnasite Armor or Tools",
+    "en_changed": false,
+    "ja": "追加シンシナサイト防具または道具"
+  },
+  "item.betternether.smithing_template.cincinnasite_diamond_upgrade.ingredients": {
+    "en": "Diamonds",
+    "en_changed": false,
+    "ja": "ダイヤモンド"
+  },
+  "item.betternether.smithing_template.flaming_ruby_upgrade.additions_slot_description": {
+    "en": "Add Sculk Catalyst",
+    "en_changed": false,
+    "ja": "追加スカルク触媒"
+  },
+  "item.betternether.smithing_template.flaming_ruby_upgrade.applies_to": {
+    "en": "Ruby Armor or Tools",
+    "en_changed": false,
+    "ja": "ルビー防具または道具"
+  },
+  "item.betternether.smithing_template.flaming_ruby_upgrade.base_slot_description": {
+    "en": "Add Ruby Armor or Tools",
+    "en_changed": false,
+    "ja": "追加ルビー防具または道具"
+  },
+  "item.betternether.smithing_template.flaming_ruby_upgrade.ingredients": {
+    "en": "Sculk Catalysts",
+    "en_changed": false,
+    "ja": "スカルク触媒"
+  },
+  "item.betternether.spawn_egg_firefly": {
+    "en": "Firefly Spawn Egg",
+    "en_changed": false,
+    "ja": "ホタルスポーン・エッグ"
+  },
+  "item.betternether.spawn_egg_flying_pig": {
+    "en": "Flying Pig Spawn Egg",
+    "en_changed": false,
+    "ja": "飛行豚スポーン・エッグ"
+  },
+  "item.betternether.spawn_egg_hydrogen_jellyfish": {
+    "en": "Hydrogen Jellyfish Spawn Egg",
+    "en_changed": false,
+    "ja": "水素クラゲスポーン・エッグ"
+  },
+  "item.betternether.spawn_egg_jungle_skeleton": {
+    "en": "Jungle Skeleton Spawn Egg",
+    "en_changed": false,
+    "ja": "ジャングルスケルトンスポーン・エッグ"
+  },
+  "item.betternether.spawn_egg_naga": {
+    "en": "Naga Spawn Egg",
+    "en_changed": false,
+    "ja": "ナーガスポーン・エッグ"
+  },
+  "item.betternether.spawn_egg_skull": {
+    "en": "Skull Spawn Egg",
+    "en_changed": false,
+    "ja": "頭蓋骨スポーン・エッグ"
+  },
+  "item.betternether.stalagnate_boat": {
+    "en": "Stalagnate Boat",
+    "en_changed": false,
+    "ja": "スタラグネイトボート"
+  },
+  "item.betternether.stalagnate_bowl": {
+    "en": "Stalagnate Bowl",
+    "en_changed": false,
+    "ja": "スタラグネイトボウル"
+  },
+  "item.betternether.stalagnate_bowl_apple": {
+    "en": "Bowl with Black Apple",
+    "en_changed": false,
+    "ja": "ボウル付き黒リンゴ"
+  },
+  "item.betternether.stalagnate_bowl_mushroom": {
+    "en": "Mushroom Stew",
+    "en_changed": false,
+    "ja": "キノコシチュー"
+  },
+  "item.betternether.stalagnate_bowl_wart": {
+    "en": "Wart Soup",
+    "en_changed": false,
+    "ja": "ウォートスープ"
+  },
+  "item.betternether.stalagnate_chest_boat": {
+    "en": "Stalagnate Boat with Chest",
+    "en_changed": false,
+    "ja": "スタラグネイトチェスト付きボート"
+  },
+  "item.betternether.warped_boat": {
+    "en": "Warped Boat",
+    "en_changed": false,
+    "ja": "歪んだボート"
+  },
+  "item.betternether.warped_chest_boat": {
+    "en": "Warped Boat with Chest",
+    "en_changed": false,
+    "ja": "歪んだチェスト付きボート"
+  },
+  "item.betternether.wart_boat": {
+    "en": "Wart Boat",
+    "en_changed": false,
+    "ja": "ウォートボート"
+  },
+  "item.betternether.wart_chest_boat": {
+    "en": "Wart Boat with Chest",
+    "en_changed": false,
+    "ja": "ウォートチェスト付きボート"
+  },
+  "item.betternether.willow_boat": {
+    "en": "Willow Boat",
+    "en_changed": false,
+    "ja": "柳ボート"
+  },
+  "item.betternether.willow_chest_boat": {
+    "en": "Willow Boat with Chest",
+    "en_changed": false,
+    "ja": "柳チェスト付きボート"
+  },
+  "itemGroup.betternether.blocks": {
+    "en": "BetterNether: Blocks",
+    "en_changed": false,
+    "ja": "BetterNether: ブロック"
+  },
+  "itemGroup.betternether.items": {
+    "en": "BetterNether: Items",
+    "en_changed": false,
+    "ja": "BetterNether: アイテム"
+  },
+  "itemGroup.betternether.nature": {
+    "en": "BetterNether: Nature",
+    "en_changed": false,
+    "ja": "BetterNether: 自然"
+  },
+  "message.spawn_help": {
+    "en": "§c§lYou must hold§r %s §c§lto set your spawn point here",
+    "en_changed": false,
+    "ja": "§c§lここにスポーン地点を設定するには§r %s §c§lを持っている必要があります"
+  },
+  "message.spawn_set": {
+    "en": "§2§lYour spawn point was set here",
+    "en_changed": false,
+    "ja": "§2§lここにスポーン地点が設定されました"
+  },
+  "tag.betternether.anchor_tree_logs": {
+    "en": "Anchor Tree Logs",
+    "en_changed": false,
+    "ja": "アンカーツリー原木"
+  },
+  "tag.betternether.mushroom_fir_logs": {
+    "en": "Mushroom Fir Logs",
+    "en_changed": false,
+    "ja": "キノコモミ原木"
+  },
+  "tag.betternether.nether_mushroom_logs": {
+    "en": "Nether Mushroom Logs",
+    "en_changed": false,
+    "ja": "ネザーキノコ原木"
+  },
+  "tag.betternether.nether_reed_logs": {
+    "en": "Nether Reed Logs",
+    "en_changed": false,
+    "ja": "ネザーアシ原木"
+  },
+  "tag.betternether.nether_sakura_logs": {
+    "en": "Nether Sakura Logs",
+    "en_changed": false,
+    "ja": "ネザーサクラ原木"
+  },
+  "tag.betternether.rubeus_logs": {
+    "en": "Rubeus Logs",
+    "en_changed": false,
+    "ja": "ルベウス原木"
+  },
+  "tag.betternether.stalagnate_logs": {
+    "en": "Stalagnate Logs",
+    "en_changed": false,
+    "ja": "スタラグネイト原木"
+  },
+  "tag.betternether.wart_logs": {
+    "en": "Wart Logs",
+    "en_changed": false,
+    "ja": "ウォート原木"
+  },
+  "tag.betternether.willow_logs": {
+    "en": "Willow Logs",
+    "en_changed": false,
+    "ja": "柳原木"
+  },
+  "upgrade.betternether.bowl_upgrade": {
+    "en": "Netherite Fire Bowl Upgrade",
+    "en_changed": false,
+    "ja": "ネザライト炎のボウルアップグレード"
+  },
+  "upgrade.betternether.cincinnasite_diamond_upgrade": {
+    "en": "Diamond Cincinnasite Upgrade",
+    "en_changed": false,
+    "ja": "ダイヤモンドシンシナサイトアップグレード"
+  },
+  "upgrade.betternether.flaming_ruby_upgrade": {
+    "en": "Fireruby Upgrade",
+    "en_changed": false,
+    "ja": "ファイアルビーアップグレード"
+  }
+}

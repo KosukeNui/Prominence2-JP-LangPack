@@ -1,0 +1,98 @@
+{
+  "block.villagersplus.acacia_horticulturist_table": {
+    "en": "Acacia Flower Tub",
+    "ja": "アカシアの花桶"
+  },
+  "block.villagersplus.alchemist_table": {
+    "en": "Alchemist Table",
+    "ja": "錬金術師の作業台"
+  },
+  "block.villagersplus.bamboo_horticulturist_table": {
+    "en": "Bamboo Flower Tub",
+    "ja": "竹の花桶"
+  },
+  "block.villagersplus.birch_horticulturist_table": {
+    "en": "Birch Flower Tub",
+    "ja": "シラカバの花桶"
+  },
+  "block.villagersplus.cherry_horticulturist_table": {
+    "en": "Cherry Flower Tub",
+    "ja": "サクラの花桶"
+  },
+  "block.villagersplus.crimson_horticulturist_table": {
+    "en": "Crimson Flower Tub",
+    "ja": "真紅の木の花桶"
+  },
+  "block.villagersplus.dark_oak_horticulturist_table": {
+    "en": "Dark Oak Flower Tub",
+    "ja": "ダークオークの花桶"
+  },
+  "block.villagersplus.jungle_horticulturist_table": {
+    "en": "Jungle Flower Tub",
+    "ja": "ジャングルの花桶"
+  },
+  "block.villagersplus.mangrove_horticulturist_table": {
+    "en": "Mangrove Flower Tub",
+    "ja": "マングローブの花桶"
+  },
+  "block.villagersplus.oak_horticulturist_table": {
+    "en": "Oak Flower Tub",
+    "ja": "オークの花桶"
+  },
+  "block.villagersplus.occultist_table": {
+    "en": "Enchanted Basin",
+    "ja": "エンチャントされた水盆"
+  },
+  "block.villagersplus.oceanographer_table": {
+    "en": "Aquarium",
+    "ja": "水槽"
+  },
+  "block.villagersplus.spruce_horticulturist_table": {
+    "en": "Spruce Flower Tub",
+    "ja": "トウヒの花桶"
+  },
+  "block.villagersplus.warped_horticulturist_table": {
+    "en": "Warped Flower Tub",
+    "ja": "歪んだ木の花桶"
+  },
+  "container.alchemist_table": {
+    "en": "Alchemist Table",
+    "ja": "錬金術師の作業台"
+  },
+  "entity.minecraft.villager.alchemist": {
+    "en": "Alchemist",
+    "ja": "錬金術師"
+  },
+  "entity.minecraft.villager.horticulturist": {
+    "en": "Horticulturist",
+    "ja": "園芸家"
+  },
+  "entity.minecraft.villager.occultist": {
+    "en": "Occultist",
+    "ja": "オカルティスト"
+  },
+  "entity.minecraft.villager.oceanographer": {
+    "en": "Oceanographer",
+    "ja": "海洋学者"
+  },
+  "entity.minecraft.villager.villagersplus.alchemist": {
+    "en": "Alchemist",
+    "ja": "錬金術師"
+  },
+  "entity.minecraft.villager.villagersplus.horticulturist": {
+    "en": "Horticulturist",
+    "ja": "園芸家"
+  },
+  "entity.minecraft.villager.villagersplus.occultist": {
+    "en": "Occultist",
+    "ja": "オカルティスト"
+  },
+  "entity.minecraft.villager.villagersplus.oceanographer": {
+    "en": "Oceanographer",
+    "ja": "海洋学者"
+  },
+  "itemGroup.villagersplus.group": {
+    "en": "VillagersPlus",
+    "ja": "VillagersPlus"
+  }
+}

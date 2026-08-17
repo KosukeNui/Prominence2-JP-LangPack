@@ -1,0 +1,458 @@
+{
+  "block.convenientdecor.acacia_leaf_pile": {
+    "en": "Acacia Leaf Pile",
+    "ja": "積み重なったアカシアの葉"
+  },
+  "block.convenientdecor.allerts_umbrella": {
+    "en": "Allert's Umbrella",
+    "ja": "アラートの傘"
+  },
+  "block.convenientdecor.azalea_leaf_pile": {
+    "en": "Azalea Leaf Pile",
+    "ja": "積み重なったツツジの葉"
+  },
+  "block.convenientdecor.birch_leaf_pile": {
+    "en": "Birch Leaf Pile",
+    "ja": "積み重なったシラカバの葉"
+  },
+  "block.convenientdecor.black_plastic_shovel": {
+    "en": "Black Plastic Shovel",
+    "ja": "黒のプラスチックシャベル"
+  },
+  "block.convenientdecor.black_umbrella": {
+    "en": "Black Umbrella",
+    "ja": "黒の傘"
+  },
+  "block.convenientdecor.blue_plastic_shovel": {
+    "en": "Blue Plastic Shovel",
+    "ja": "青のプラスチックシャベル"
+  },
+  "block.convenientdecor.blue_umbrella": {
+    "en": "Blue Umbrella",
+    "ja": "青の傘"
+  },
+  "block.convenientdecor.broken_umbrella": {
+    "en": "Broken Umbrella",
+    "ja": "壊れた傘"
+  },
+  "block.convenientdecor.brown_plastic_shovel": {
+    "en": "Brown Plastic Shovel",
+    "ja": "茶のプラスチックシャベル"
+  },
+  "block.convenientdecor.brown_umbrella": {
+    "en": "Brown Umbrella",
+    "ja": "茶の傘"
+  },
+  "block.convenientdecor.cherry_leaf_pile": {
+    "en": "Cherry Leaf Pile",
+    "ja": "積み重なったサクラの葉"
+  },
+  "block.convenientdecor.copper_weather_vane": {
+    "en": "Copper Weather Vane",
+    "ja": "銅の風見鶏"
+  },
+  "block.convenientdecor.cyan_plastic_shovel": {
+    "en": "Cyan Plastic Shovel",
+    "ja": "シアンのプラスチックシャベル"
+  },
+  "block.convenientdecor.cyan_umbrella": {
+    "en": "Cyan Umbrella",
+    "ja": "シアンの傘"
+  },
+  "block.convenientdecor.dark_oak_leaf_pile": {
+    "en": "Dark Oak Leaf Pile",
+    "ja": "積み重なったダークオークの葉"
+  },
+  "block.convenientdecor.flowering_azalea_leaf_pile": {
+    "en": "Flowering Azalea Leaf Pile",
+    "ja": "積み重なった満開のツツジの葉"
+  },
+  "block.convenientdecor.gnome_plushie": {
+    "en": "Silly Gnome Plushie",
+    "ja": "おかしなノームのぬいぐるみ"
+  },
+  "block.convenientdecor.gold_weather_vane": {
+    "en": "Gold Weather Vane",
+    "ja": "金の風見鶏"
+  },
+  "block.convenientdecor.gray_plastic_shovel": {
+    "en": "Gray Plastic Shovel",
+    "ja": "灰のプラスチックシャベル"
+  },
+  "block.convenientdecor.gray_umbrella": {
+    "en": "Gray Umbrella",
+    "ja": "灰の傘"
+  },
+  "block.convenientdecor.green_plastic_shovel": {
+    "en": "Green Plastic Shovel",
+    "ja": "緑のプラスチックシャベル"
+  },
+  "block.convenientdecor.green_umbrella": {
+    "en": "Green Umbrella",
+    "ja": "緑の傘"
+  },
+  "block.convenientdecor.haystack_block": {
+    "en": "Haystack",
+    "ja": "干し草の山"
+  },
+  "block.convenientdecor.iron_weather_vane": {
+    "en": "Iron Weather Vane",
+    "ja": "鉄の風見鶏"
+  },
+  "block.convenientdecor.jungle_leaf_pile": {
+    "en": "Jungle Leaf Pile",
+    "ja": "積み重なったジャングルの葉"
+  },
+  "block.convenientdecor.leaf_pile": {
+    "en": "Oak Leaf Pile",
+    "ja": "積み重なったオークの葉"
+  },
+  "block.convenientdecor.light_blue_plastic_shovel": {
+    "en": "Light Blue Plastic Shovel",
+    "ja": "水色のプラスチックシャベル"
+  },
+  "block.convenientdecor.light_blue_umbrella": {
+    "en": "Light Blue Umbrella",
+    "ja": "水色の傘"
+  },
+  "block.convenientdecor.light_gray_plastic_shovel": {
+    "en": "Light Gray Plastic Shovel",
+    "ja": "明るい灰のプラスチックシャベル"
+  },
+  "block.convenientdecor.light_gray_umbrella": {
+    "en": "Light Gray Umbrella",
+    "ja": "明るい灰の傘"
+  },
+  "block.convenientdecor.lime_plastic_shovel": {
+    "en": "Lime Plastic Shovel",
+    "ja": "黄緑のプラスチックシャベル"
+  },
+  "block.convenientdecor.lime_umbrella": {
+    "en": "Lime Umbrella",
+    "ja": "黄緑の傘"
+  },
+  "block.convenientdecor.magenta_plastic_shovel": {
+    "en": "Magenta Plastic Shovel",
+    "ja": "マゼンタのプラスチックシャベル"
+  },
+  "block.convenientdecor.magenta_umbrella": {
+    "en": "Magenta Umbrella",
+    "ja": "マゼンタの傘"
+  },
+  "block.convenientdecor.mangrove_leaf_pile": {
+    "en": "Mangrove Leaf Pile",
+    "ja": "積み重なったマングローブの葉"
+  },
+  "block.convenientdecor.netherite_weather_vane": {
+    "en": "Netherite Weather Vane",
+    "ja": "ネザライトの風見鶏"
+  },
+  "block.convenientdecor.orange_leaf_pile": {
+    "en": "Orange Oak Leaf Pile",
+    "ja": "積み重なった橙色のオークの葉"
+  },
+  "block.convenientdecor.orange_plastic_shovel": {
+    "en": "Orange Plastic Shovel",
+    "ja": "オレンジのプラスチックシャベル"
+  },
+  "block.convenientdecor.orange_umbrella": {
+    "en": "Orange Umbrella",
+    "ja": "オレンジの傘"
+  },
+  "block.convenientdecor.pink_plastic_shovel": {
+    "en": "Pink Plastic Shovel",
+    "ja": "ピンクのプラスチックシャベル"
+  },
+  "block.convenientdecor.pink_umbrella": {
+    "en": "Pink Umbrella",
+    "ja": "ピンクの傘"
+  },
+  "block.convenientdecor.pitchfork": {
+    "en": "Pitchfork",
+    "ja": "フォーク"
+  },
+  "block.convenientdecor.purple_plastic_shovel": {
+    "en": "Purple Plastic Shovel",
+    "ja": "紫のプラスチックシャベル"
+  },
+  "block.convenientdecor.purple_umbrella": {
+    "en": "Purple Umbrella",
+    "ja": "紫の傘"
+  },
+  "block.convenientdecor.red_leaf_pile": {
+    "en": "Red Oak Leaf Pile",
+    "ja": "積み重なった赤色のオークの葉"
+  },
+  "block.convenientdecor.red_plastic_shovel": {
+    "en": "Red Plastic Shovel",
+    "ja": "赤のプラスチックシャベル"
+  },
+  "block.convenientdecor.red_umbrella": {
+    "en": "Red Umbrella",
+    "ja": "赤の傘"
+  },
+  "block.convenientdecor.shovel": {
+    "en": "Shovel",
+    "ja": "シャベル"
+  },
+  "block.convenientdecor.silly_alien_plushie": {
+    "en": "Silly Alien Plushie",
+    "ja": "おかしなエイリアンのぬいぐるみ"
+  },
+  "block.convenientdecor.spruce_leaf_pile": {
+    "en": "Spruce Leaf Pile",
+    "ja": "積み重なったトウヒの葉"
+  },
+  "block.convenientdecor.umbrella_stand": {
+    "en": "Umbrella Stand",
+    "ja": "傘立て"
+  },
+  "block.convenientdecor.unbundled_hay_block": {
+    "en": "Unbundled Hay Bale",
+    "ja": "ほどかれた干し草の俵"
+  },
+  "block.convenientdecor.watering_can": {
+    "en": "Watering Can",
+    "ja": "じょうろ"
+  },
+  "block.convenientdecor.weather_vane.detection_mode": {
+    "en": "Switched to Weather Detection Mode",
+    "ja": "天候検知モードに切り替えました"
+  },
+  "block.convenientdecor.weather_vane.forecast_mode": {
+    "en": "Switched to Weather Forecast Mode",
+    "ja": "天気予報モードに切り替えました"
+  },
+  "block.convenientdecor.white_plastic_shovel": {
+    "en": "White Plastic Shovel",
+    "ja": "白のプラスチックシャベル"
+  },
+  "block.convenientdecor.white_umbrella": {
+    "en": "White Umbrella",
+    "ja": "白の傘"
+  },
+  "block.convenientdecor.yellow_leaf_pile": {
+    "en": "Yellow Oak Leaf Pile",
+    "ja": "積み重なった黄色のオークの葉"
+  },
+  "block.convenientdecor.yellow_plastic_shovel": {
+    "en": "Yellow Plastic Shovel",
+    "ja": "黄のプラスチックシャベル"
+  },
+  "block.convenientdecor.yellow_umbrella": {
+    "en": "Yellow Umbrella",
+    "ja": "黄の傘"
+  },
+  "item.convenientdecor.black_rain_boots": {
+    "en": "Black Rain Boots",
+    "ja": "黒の長靴"
+  },
+  "item.convenientdecor.black_rain_hat": {
+    "en": "Black Rain Hat",
+    "ja": "黒の雨帽子"
+  },
+  "item.convenientdecor.black_raincoat": {
+    "en": "Black Raincoat",
+    "ja": "黒のレインコート"
+  },
+  "item.convenientdecor.blue_rain_boots": {
+    "en": "Blue Rain Boots",
+    "ja": "青の長靴"
+  },
+  "item.convenientdecor.blue_rain_hat": {
+    "en": "Blue Rain Hat",
+    "ja": "青の雨帽子"
+  },
+  "item.convenientdecor.blue_raincoat": {
+    "en": "Blue Raincoat",
+    "ja": "青のレインコート"
+  },
+  "item.convenientdecor.brown_rain_boots": {
+    "en": "Brown Rain Boots",
+    "ja": "茶の長靴"
+  },
+  "item.convenientdecor.brown_rain_hat": {
+    "en": "Brown Rain Hat",
+    "ja": "茶の雨帽子"
+  },
+  "item.convenientdecor.brown_raincoat": {
+    "en": "Brown Raincoat",
+    "ja": "茶のレインコート"
+  },
+  "item.convenientdecor.cyan_rain_boots": {
+    "en": "Cyan Rain Boots",
+    "ja": "シアンの長靴"
+  },
+  "item.convenientdecor.cyan_rain_hat": {
+    "en": "Cyan Rain Hat",
+    "ja": "シアンの雨帽子"
+  },
+  "item.convenientdecor.cyan_raincoat": {
+    "en": "Cyan Raincoat",
+    "ja": "シアンのレインコート"
+  },
+  "item.convenientdecor.gray_rain_boots": {
+    "en": "Gray Rain Boots",
+    "ja": "灰の長靴"
+  },
+  "item.convenientdecor.gray_rain_hat": {
+    "en": "Gray Rain Hat",
+    "ja": "灰の雨帽子"
+  },
+  "item.convenientdecor.gray_raincoat": {
+    "en": "Gray Raincoat",
+    "ja": "灰のレインコート"
+  },
+  "item.convenientdecor.green_rain_boots": {
+    "en": "Green Rain Boots",
+    "ja": "緑の長靴"
+  },
+  "item.convenientdecor.green_rain_hat": {
+    "en": "Green Rain Hat",
+    "ja": "緑の雨帽子"
+  },
+  "item.convenientdecor.green_raincoat": {
+    "en": "Green Raincoat",
+    "ja": "緑のレインコート"
+  },
+  "item.convenientdecor.light_blue_rain_boots": {
+    "en": "Light Blue Rain Boots",
+    "ja": "水色の長靴"
+  },
+  "item.convenientdecor.light_blue_rain_hat": {
+    "en": "Light Blue Rain Hat",
+    "ja": "水色の雨帽子"
+  },
+  "item.convenientdecor.light_blue_raincoat": {
+    "en": "Light Blue Raincoat",
+    "ja": "水色のレインコート"
+  },
+  "item.convenientdecor.light_gray_rain_boots": {
+    "en": "Light Gray Rain Boots",
+    "ja": "明るい灰の長靴"
+  },
+  "item.convenientdecor.light_gray_rain_hat": {
+    "en": "Light Gray Rain Hat",
+    "ja": "明るい灰の雨帽子"
+  },
+  "item.convenientdecor.light_gray_raincoat": {
+    "en": "Light Gray Raincoat",
+    "ja": "明るい灰のレインコート"
+  },
+  "item.convenientdecor.lime_rain_boots": {
+    "en": "Lime Rain Boots",
+    "ja": "黄緑の長靴"
+  },
+  "item.convenientdecor.lime_rain_hat": {
+    "en": "Lime Rain Hat",
+    "ja": "黄緑の雨帽子"
+  },
+  "item.convenientdecor.lime_raincoat": {
+    "en": "Lime Raincoat",
+    "ja": "黄緑のレインコート"
+  },
+  "item.convenientdecor.magenta_rain_boots": {
+    "en": "Magenta Rain Boots",
+    "ja": "マゼンタの長靴"
+  },
+  "item.convenientdecor.magenta_rain_hat": {
+    "en": "Magenta Rain Hat",
+    "ja": "マゼンタの雨帽子"
+  },
+  "item.convenientdecor.magenta_raincoat": {
+    "en": "Magenta Raincoat",
+    "ja": "マゼンタのレインコート"
+  },
+  "item.convenientdecor.orange_rain_boots": {
+    "en": "Orange Rain Boots",
+    "ja": "オレンジの長靴"
+  },
+  "item.convenientdecor.orange_rain_hat": {
+    "en": "Orange Rain Hat",
+    "ja": "オレンジの雨帽子"
+  },
+  "item.convenientdecor.orange_raincoat": {
+    "en": "Orange Raincoat",
+    "ja": "オレンジのレインコート"
+  },
+  "item.convenientdecor.pink_rain_boots": {
+    "en": "Pink Rain Boots",
+    "ja": "ピンクの長靴"
+  },
+  "item.convenientdecor.pink_rain_hat": {
+    "en": "Pink Rain Hat",
+    "ja": "ピンクの雨帽子"
+  },
+  "item.convenientdecor.pink_raincoat": {
+    "en": "Pink Raincoat",
+    "ja": "ピンクのレインコート"
+  },
+  "item.convenientdecor.purple_rain_boots": {
+    "en": "Purple Rain Boots",
+    "ja": "紫の長靴"
+  },
+  "item.convenientdecor.purple_rain_hat": {
+    "en": "Purple Rain Hat",
+    "ja": "紫の雨帽子"
+  },
+  "item.convenientdecor.purple_raincoat": {
+    "en": "Purple Raincoat",
+    "ja": "紫のレインコート"
+  },
+  "item.convenientdecor.red_rain_boots": {
+    "en": "Red Rain Boots",
+    "ja": "赤の長靴"
+  },
+  "item.convenientdecor.red_rain_hat": {
+    "en": "Red Rain Hat",
+    "ja": "赤の雨帽子"
+  },
+  "item.convenientdecor.red_raincoat": {
+    "en": "Red Raincoat",
+    "ja": "赤のレインコート"
+  },
+  "item.convenientdecor.watering_can": {
+    "en": "Watering Can",
+    "ja": "じょうろ"
+  },
+  "item.convenientdecor.watering_can.water_level": {
+    "en": "Water Level: %s/%s",
+    "ja": "水量: %s/%s"
+  },
+  "item.convenientdecor.white_rain_boots": {
+    "en": "White Rain Boots",
+    "ja": "白の長靴"
+  },
+  "item.convenientdecor.white_rain_hat": {
+    "en": "White Rain Hat",
+    "ja": "白の雨帽子"
+  },
+  "item.convenientdecor.white_raincoat": {
+    "en": "White Raincoat",
+    "ja": "白のレインコート"
+  },
+  "item.convenientdecor.yellow_rain_boots": {
+    "en": "Yellow Rain Boots",
+    "ja": "黄の長靴"
+  },
+  "item.convenientdecor.yellow_rain_hat": {
+    "en": "Yellow Rain Hat",
+    "ja": "黄の雨帽子"
+  },
+  "item.convenientdecor.yellow_raincoat": {
+    "en": "Yellow Raincoat",
+    "ja": "黄のレインコート"
+  },
+  "itemGroup.convenientdecor.convenient_decor": {
+    "en": "Convenient Decor",
+    "ja": "Convenient Decor"
+  },
+  "tooltip.convenientedecor.raincoat.hood_off": {
+    "en": "Right-click to remove hood",
+    "ja": "右クリックでフードを外す"
+  },
+  "tooltip.convenientedecor.raincoat.hood_on": {
+    "en": "Right-click to put on hood",
+    "ja": "右クリックでフードをかぶる"
+  }
+}

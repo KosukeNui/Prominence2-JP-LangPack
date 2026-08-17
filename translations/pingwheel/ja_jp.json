@@ -1,0 +1,246 @@
+{
+  "command.pingwheel.channel.get.description": {
+    "en": "get your current channel",
+    "ja": "現在のチャンネルを取得する"
+  },
+  "command.pingwheel.channel.get.response": {
+    "en": "Current channel: \"%s\"",
+    "ja": "現在のチャンネル: 「%s」"
+  },
+  "command.pingwheel.channel.get.response.default": {
+    "en": "Currently using default channel",
+    "ja": "現在デフォルトチャンネルを使用中"
+  },
+  "command.pingwheel.channel.set.description": {
+    "en": "set your channel, use \"\" for default channel",
+    "ja": "チャンネルを設定する。デフォルトチャンネルにするには\"\"を使用"
+  },
+  "command.pingwheel.channel.set.reject": {
+    "en": "Channel names are limited to a length of %s characters",
+    "ja": "チャンネル名は%s文字までに制限されています"
+  },
+  "command.pingwheel.channel.set.response": {
+    "en": "Set channel to \"%s\"",
+    "ja": "チャンネルを「%s」に設定しました"
+  },
+  "command.pingwheel.channel.set.response.default": {
+    "en": "Set channel to default",
+    "ja": "チャンネルをデフォルトに設定しました"
+  },
+  "command.pingwheel.config.description": {
+    "en": "open configuration interface",
+    "ja": "設定画面を開く"
+  },
+  "command.pingwheel.default_channel.get.description": {
+    "en": "get the current default channel mode",
+    "ja": "現在のデフォルトチャンネルモードを取得する"
+  },
+  "command.pingwheel.default_channel.get.response": {
+    "en": "Current default channel mode: %s",
+    "ja": "現在のデフォルトチャンネルモード: %s"
+  },
+  "command.pingwheel.default_channel.set.description": {
+    "en": "set the default channel mode",
+    "ja": "デフォルトチャンネルモードを設定する"
+  },
+  "command.pingwheel.default_channel.set.reject": {
+    "en": "Unknown mode, valid options are: %s",
+    "ja": "不明なモードです。有効なオプション: %s"
+  },
+  "command.pingwheel.default_channel.set.response": {
+    "en": "Set default channel mode to %s",
+    "ja": "デフォルトチャンネルモードを%sに設定しました"
+  },
+  "command.pingwheel.player_tracking.get.description": {
+    "en": "check if player tracking is currently enabled",
+    "ja": "プレイヤー追跡が有効かどうかを確認する"
+  },
+  "command.pingwheel.player_tracking.get.response": {
+    "en": "Player tracking is currently: %s",
+    "ja": "プレイヤー追跡: %s"
+  },
+  "command.pingwheel.player_tracking.set.description": {
+    "en": "enable or disable the tracking of players",
+    "ja": "プレイヤーの追跡を有効/無効にする"
+  },
+  "command.pingwheel.player_tracking.set.response": {
+    "en": "Player tracking is now: %s",
+    "ja": "プレイヤー追跡: %s"
+  },
+  "command.pingwheel.rate_limit.get.description": {
+    "en": "get the current rate limit for ping usages",
+    "ja": "現在のピン使用回数のレート制限を取得する"
+  },
+  "command.pingwheel.rate_limit.get.response": {
+    "en": "Current rate limit: %s",
+    "ja": "現在のレート制限: %s"
+  },
+  "command.pingwheel.rate_limit.set.description": {
+    "en": "set the rate limit for ping usages",
+    "ja": "ピン使用回数のレート制限を設定する"
+  },
+  "command.pingwheel.rate_limit.set.response": {
+    "en": "Set rate limit to %s",
+    "ja": "レート制限を%sに設定しました"
+  },
+  "command.pingwheel.regen_time.get.description": {
+    "en": "get the current time to regenerate ping usages",
+    "ja": "ピン使用回数が回復する時間を取得する"
+  },
+  "command.pingwheel.regen_time.get.response": {
+    "en": "Current time to regenerate: %s",
+    "ja": "現在の回復時間: %s"
+  },
+  "command.pingwheel.regen_time.set.description": {
+    "en": "set the time to regenerate ping usages",
+    "ja": "ピン使用回数が回復する時間を設定する"
+  },
+  "command.pingwheel.regen_time.set.response": {
+    "en": "Set time to regenerate to %s",
+    "ja": "回復時間を%sに設定しました"
+  },
+  "key.category.pingwheel.name": {
+    "en": "Ping Wheel",
+    "ja": "Ping Wheel"
+  },
+  "key.pingwheel.open_settings": {
+    "en": "Open Settings",
+    "ja": "設定を開く"
+  },
+  "key.pingwheel.ping_location": {
+    "en": "Ping Location",
+    "ja": "位置をピングする"
+  },
+  "settings.pingwheel.channel": {
+    "en": "Ping Channel",
+    "ja": "ピンチャンネル"
+  },
+  "settings.pingwheel.channel.placeholder": {
+    "en": "Synced to %s",
+    "ja": "%sと同期中"
+  },
+  "settings.pingwheel.channel.tooltip": {
+    "en": "You only send and receive Pings to and from players on the same channel",
+    "ja": "同じチャンネルのプレイヤーとのみピンを送受信します"
+  },
+  "settings.pingwheel.correction_period": {
+    "en": "Correction Period: %s",
+    "ja": "補正期間: %s"
+  },
+  "settings.pingwheel.direction_indicator_visible": {
+    "en": "Direction Indicator",
+    "ja": "方向インジケーター"
+  },
+  "settings.pingwheel.item_icon_visible": {
+    "en": "Item Icons",
+    "ja": "アイテムアイコン"
+  },
+  "settings.pingwheel.ping_distance": {
+    "en": "Ping Distance: %s",
+    "ja": "ピン距離: %s"
+  },
+  "settings.pingwheel.ping_duration": {
+    "en": "Ping Duration: %s",
+    "ja": "ピン持続時間: %s"
+  },
+  "settings.pingwheel.ping_size": {
+    "en": "Ping Size: %s",
+    "ja": "ピンサイズ: %s"
+  },
+  "settings.pingwheel.ping_volume": {
+    "en": "Ping Volume: %s",
+    "ja": "ピン音量: %s"
+  },
+  "settings.pingwheel.player_info_mode": {
+    "en": "Player Info",
+    "ja": "プレイヤー情報"
+  },
+  "settings.pingwheel.player_info_mode.hold.tooltip": {
+    "en": "Player Info is shown when the \"%s\" (%s) Key Bind is held",
+    "ja": "「%s」（%s）キーバインドを押している間、プレイヤー情報が表示されます"
+  },
+  "settings.pingwheel.team_color_mode": {
+    "en": "Team Color",
+    "ja": "チームカラー"
+  },
+  "settings.pingwheel.title": {
+    "en": "Ping Wheel Settings",
+    "ja": "Ping Wheel 設定"
+  },
+  "subtitles.pingwheel.ping": {
+    "en": "Location Ping Alert",
+    "ja": "位置ピン通知"
+  },
+  "unit.pingwheel.meters": {
+    "en": "%sm",
+    "ja": "%sm"
+  },
+  "unit.pingwheel.percent": {
+    "en": "%s%%",
+    "ja": "%s%%"
+  },
+  "unit.pingwheel.seconds": {
+    "en": "%ss",
+    "ja": "%s秒"
+  },
+  "value.pingwheel.always": {
+    "en": "Always",
+    "ja": "常に"
+  },
+  "value.pingwheel.auto": {
+    "en": "Auto",
+    "ja": "自動"
+  },
+  "value.pingwheel.compact": {
+    "en": "Compact",
+    "ja": "コンパクト"
+  },
+  "value.pingwheel.disabled": {
+    "en": "Disabled",
+    "ja": "無効"
+  },
+  "value.pingwheel.ftb_teams": {
+    "en": "FTB Teams",
+    "ja": "FTB Teams"
+  },
+  "value.pingwheel.full": {
+    "en": "Full",
+    "ja": "完全"
+  },
+  "value.pingwheel.global": {
+    "en": "Global",
+    "ja": "グローバル"
+  },
+  "value.pingwheel.hidden": {
+    "en": "Hidden",
+    "ja": "非表示"
+  },
+  "value.pingwheel.hold": {
+    "en": "Hold",
+    "ja": "長押し"
+  },
+  "value.pingwheel.infinite": {
+    "en": "∞",
+    "ja": "∞"
+  },
+  "value.pingwheel.labels_only": {
+    "en": "Labels Only",
+    "ja": "ラベルのみ"
+  },
+  "value.pingwheel.ping_only": {
+    "en": "Ping Only",
+    "ja": "ピンのみ"
+  },
+  "value.pingwheel.team_only": {
+    "en": "Team Only",
+    "ja": "チームのみ"
+  },
+  "value.pingwheel.vanilla_team": {
+    "en": "Vanilla Team",
+    "ja": "バニラチーム"
+  },
+  "value.pingwheel.voice_chat": {
+    "en": "Voice Chat",
+    "ja": "ボイスチャット"
+  }
+}

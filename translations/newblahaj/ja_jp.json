@@ -1,0 +1,182 @@
+{
+  "block.newblahaj.ace_shark": {
+    "en": "Ace Toy Shark",
+    "ja": "アセクシャルのおもちゃのサメ"
+  },
+  "block.newblahaj.agender_shark": {
+    "en": "Agender Toy Shark",
+    "ja": "エイジェンダーのおもちゃのサメ"
+  },
+  "block.newblahaj.aro_shark": {
+    "en": "Aro Toy Shark",
+    "ja": "アロマンティックのおもちゃのサメ"
+  },
+  "block.newblahaj.aroace_shark": {
+    "en": "Aroace Toy Shark",
+    "ja": "アロアセクシャルのおもちゃのサメ"
+  },
+  "block.newblahaj.bi_shark": {
+    "en": "Bi Toy Shark",
+    "ja": "バイセクシャルのおもちゃのサメ"
+  },
+  "block.newblahaj.blue_shark": {
+    "en": "Soft Toy Shark",
+    "ja": "ぬいぐるみのサメ"
+  },
+  "block.newblahaj.blue_shark.tooltip": {
+    "en": "a.k.a. Blahaj",
+    "ja": "通称 Blahaj"
+  },
+  "block.newblahaj.blue_whale": {
+    "en": "Soft Toy Blue Whale",
+    "ja": "ぬいぐるみのシロナガスクジラ"
+  },
+  "block.newblahaj.blue_whale.tooltip": {
+    "en": "a.k.a. Blavingad",
+    "ja": "通称 Blavingad"
+  },
+  "block.newblahaj.bread": {
+    "en": "Bread Pillow",
+    "ja": "パンの枕"
+  },
+  "block.newblahaj.brown_bear": {
+    "en": "Soft Toy Brown Bear",
+    "ja": "ぬいぐるみのヒグマ"
+  },
+  "block.newblahaj.brown_bear.tooltip": {
+    "en": "a.k.a. Djungelskog",
+    "ja": "通称 Djungelskog"
+  },
+  "block.newblahaj.capybara": {
+    "en": "Capy \"Chupy\" Bara",
+    "ja": "カピー「チュピー」バラ"
+  },
+  "block.newblahaj.capybara.tooltip": {
+    "en": "a.k.a. Carpincho",
+    "ja": "通称 Carpincho"
+  },
+  "block.newblahaj.creature": {
+    "en": "Soft Toy Dog",
+    "ja": "ぬいぐるみの犬"
+  },
+  "block.newblahaj.creature.tooltip": {
+    "en": "a.k.a. Creature",
+    "ja": "通称 Creature"
+  },
+  "block.newblahaj.demi_r_shark": {
+    "en": "Demi R Toy Shark",
+    "ja": "デミロマンティックのおもちゃのサメ"
+  },
+  "block.newblahaj.demi_s_shark": {
+    "en": "Demi S Toy Shark",
+    "ja": "デミセクシャルのおもちゃのサメ"
+  },
+  "block.newblahaj.demiboy_shark": {
+    "en": "Demiboy Toy Shark",
+    "ja": "デミボーイのおもちゃのサメ"
+  },
+  "block.newblahaj.demigirl_shark": {
+    "en": "Demigirl Toy Shark",
+    "ja": "デミガールのおもちゃのサメ"
+  },
+  "block.newblahaj.enby_shark": {
+    "en": "Enby Toy Shark",
+    "ja": "ノンバイナリーのおもちゃのサメ"
+  },
+  "block.newblahaj.gay_shark": {
+    "en": "Gay Toy Shark",
+    "ja": "ゲイのおもちゃのサメ"
+  },
+  "block.newblahaj.genderfluid_shark": {
+    "en": "Genderfluid Toy Shark",
+    "ja": "ジェンダーフルイドのおもちゃのサメ"
+  },
+  "block.newblahaj.genderqueer_shark": {
+    "en": "Genderqueer Toy Shark",
+    "ja": "ジェンダークィアのおもちゃのサメ"
+  },
+  "block.newblahaj.gray_shark": {
+    "en": "Gray Toy Shark",
+    "ja": "灰色のおもちゃのサメ"
+  },
+  "block.newblahaj.gray_shark.tooltip": {
+    "en": "a.k.a. Klappar Haj",
+    "ja": "通称 Klappar Haj"
+  },
+  "block.newblahaj.grey_r_shark": {
+    "en": "Grey R Toy Shark",
+    "ja": "グレーロマンティックのおもちゃのサメ"
+  },
+  "block.newblahaj.grey_s_shark": {
+    "en": "Grey S Toy Shark",
+    "ja": "グレーセクシャルのおもちゃのサメ"
+  },
+  "block.newblahaj.greyrose_shark": {
+    "en": "Greyrose Toy Shark",
+    "ja": "グレイローズのおもちゃのサメ"
+  },
+  "block.newblahaj.intersex_shark": {
+    "en": "Intersex Toy Shark",
+    "ja": "インターセックスのおもちゃのサメ"
+  },
+  "block.newblahaj.lesbian_shark": {
+    "en": "Lesbian Toy Shark",
+    "ja": "レズビアンのおもちゃのサメ"
+  },
+  "block.newblahaj.pan_shark": {
+    "en": "Pan Toy Shark",
+    "ja": "パンセクシャルのおもちゃのサメ"
+  },
+  "block.newblahaj.poly_shark": {
+    "en": "Poly Toy Shark",
+    "ja": "ポリアモリーのおもちゃのサメ"
+  },
+  "block.newblahaj.pride_shark": {
+    "en": "Pride Toy Shark",
+    "ja": "プライドのおもちゃのサメ"
+  },
+  "block.newblahaj.trans_shark": {
+    "en": "Trans Toy Shark",
+    "ja": "トランスジェンダーのおもちゃのサメ"
+  },
+  "subtitles.newblahaj.block.cuddly_item.hit": {
+    "en": "Plush Getting Shot",
+    "ja": "ぬいぐるみが撃たれる"
+  },
+  "subtitles.newblahaj.block.cuddly_item.use.1": {
+    "en": "Toy Squeaking",
+    "ja": "おもちゃがキュッと鳴る"
+  },
+  "subtitles.newblahaj.block.cuddly_item.use.2": {
+    "en": "Ttapwdtmrds",
+    "ja": "タップウドゥトゥムルズ"
+  },
+  "subtitles.newblahaj.block.cuddly_item.use.3": {
+    "en": "mmm eee",
+    "ja": "んー、いー"
+  },
+  "subtitles.newblahaj.block.cuddly_item.use.4": {
+    "en": "Squeaking Toy",
+    "ja": "キュッと鳴るおもちゃ"
+  },
+  "subtitles.newblahaj.block.cuddly_item.use.5": {
+    "en": "Toy Squirming",
+    "ja": "おもちゃがもぞもぞ動く"
+  },
+  "tag.item.newblahaj.plushies": {
+    "en": "Plushies",
+    "ja": "ぬいぐるみ"
+  },
+  "tag.item.newblahaj.sharks": {
+    "en": "Shark Plushies",
+    "ja": "サメのぬいぐるみ"
+  },
+  "tooltip.newblahaj.owner.craft": {
+    "en": "Crafted by %s",
+    "ja": "%sが作成"
+  },
+  "tooltip.newblahaj.owner.rename": {
+    "en": "%s of %s",
+    "ja": "%sの%s"
+  }
+}

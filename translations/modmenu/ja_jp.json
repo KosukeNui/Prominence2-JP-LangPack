@@ -1,0 +1,772 @@
+{
+  "category.modmenu.name": {
+    "en": "Mod Menu",
+    "en_changed": false,
+    "ja": "Mod Menu"
+  },
+  "key.modmenu.open_menu": {
+    "en": "Open Mod Menu",
+    "en_changed": false,
+    "ja": "Mod Menuを開く"
+  },
+  "modmenu.authorPrefix": {
+    "en": "By %s",
+    "en_changed": false,
+    "ja": "制作：%s"
+  },
+  "modmenu.badge.clientsideOnly": {
+    "en": "Client",
+    "en_changed": false,
+    "ja": "クライアント"
+  },
+  "modmenu.badge.deprecated": {
+    "en": "Deprecated",
+    "en_changed": false,
+    "ja": "非推奨"
+  },
+  "modmenu.badge.forge": {
+    "en": "Forge",
+    "en_changed": false,
+    "ja": "Forge"
+  },
+  "modmenu.badge.library": {
+    "en": "Library",
+    "en_changed": false,
+    "ja": "前提Mod"
+  },
+  "modmenu.badge.minecraft": {
+    "en": "Minecraft",
+    "en_changed": false,
+    "ja": "Minecraft"
+  },
+  "modmenu.badge.modpack": {
+    "en": "Modpack",
+    "en_changed": false,
+    "ja": "モッドパック"
+  },
+  "modmenu.buymeacoffee": {
+    "en": "Buy Me a Coffee",
+    "en_changed": false,
+    "ja": "コーヒー代を寄付する"
+  },
+  "modmenu.childHasUpdate": {
+    "en": "A child of this mod has an update available.",
+    "en_changed": false,
+    "ja": "このMODの子MODにアップデートがあります。"
+  },
+  "modmenu.coindrop": {
+    "en": "Coindrop",
+    "en_changed": false,
+    "ja": "Coindrop"
+  },
+  "modmenu.config": {
+    "en": "Edit Config",
+    "en_changed": false,
+    "ja": "設定の編集"
+  },
+  "modmenu.configsFolder": {
+    "en": "Open Configs Folder",
+    "en_changed": false,
+    "ja": "configフォルダーを開く"
+  },
+  "modmenu.configure": {
+    "en": "Configure...",
+    "en_changed": false,
+    "ja": "設定…"
+  },
+  "modmenu.configure.error": {
+    "en": "Failed to load config screen for '%s'\nReport to '%s', not Mod Menu",
+    "en_changed": false,
+    "ja": "'%s' の設定画面の読み込みに失敗しました\nMod Menuではなく '%s' に報告してください"
+  },
+  "modmenu.credits": {
+    "en": "Credits:",
+    "en_changed": false,
+    "ja": "クレジット："
+  },
+  "modmenu.crowdin": {
+    "en": "Crowdin",
+    "en_changed": false,
+    "ja": "Crowdin"
+  },
+  "modmenu.curseforge": {
+    "en": "CurseForge",
+    "en_changed": false,
+    "ja": "CurseForge"
+  },
+  "modmenu.descriptionTranslation.java": {
+    "en": "The Java runtime environment.",
+    "en_changed": false,
+    "ja": "Javaランタイム環境。"
+  },
+  "modmenu.descriptionTranslation.minecraft": {
+    "en": "The base game.",
+    "en_changed": false,
+    "ja": "ベースとなるゲーム本体。"
+  },
+  "modmenu.descriptionTranslation.modmenu": {
+    "en": "Adds a mod menu to view the list of mods you have installed.",
+    "en_changed": false,
+    "ja": "インストール済みのMod一覧を表示する Modメニューを追加します。"
+  },
+  "modmenu.discord": {
+    "en": "Discord",
+    "en_changed": false,
+    "ja": "Discord"
+  },
+  "modmenu.donate": {
+    "en": "Donate",
+    "en_changed": false,
+    "ja": "Donate"
+  },
+  "modmenu.dropConfirm": {
+    "en": "Do you want to copy the following mods into the mods directory?",
+    "en_changed": false,
+    "ja": "このModをmodsフォルダーにコピーしますか？"
+  },
+  "modmenu.dropInfo.line1": {
+    "en": "Drag and drop files into",
+    "en_changed": false,
+    "ja": "ファイルをここにドラッグ＆ドロップすると"
+  },
+  "modmenu.dropInfo.line2": {
+    "en": "this window to add mods",
+    "en_changed": false,
+    "ja": "Modを追加できます"
+  },
+  "modmenu.dropSuccessful.line1": {
+    "en": "Successfully copied mods",
+    "en_changed": false,
+    "ja": "正常にModをコピーしました"
+  },
+  "modmenu.dropSuccessful.line2": {
+    "en": "Restart game to load mods",
+    "en_changed": false,
+    "ja": "再起動するとModを適用できます"
+  },
+  "modmenu.experimental": {
+    "en": "(Mod Menu update checker is experimental!)",
+    "en_changed": false,
+    "ja": "（Mod Menuのアップデートチェッカーは実験的機能です！）"
+  },
+  "modmenu.flattr": {
+    "en": "Flattr",
+    "en_changed": false,
+    "ja": "Flattr"
+  },
+  "modmenu.github_releases": {
+    "en": "GitHub Releases",
+    "en_changed": false,
+    "ja": "GitHub Releases"
+  },
+  "modmenu.github_sponsors": {
+    "en": "GitHub Sponsors",
+    "en_changed": false,
+    "ja": "GitHub Sponsors"
+  },
+  "modmenu.hasUpdate": {
+    "en": "An update is available:",
+    "en_changed": false,
+    "ja": "アップデートが利用可能です："
+  },
+  "modmenu.issues": {
+    "en": "Issues",
+    "en_changed": false,
+    "ja": "問題を報告"
+  },
+  "modmenu.javaDistributionName": {
+    "en": "Running: %s",
+    "en_changed": false,
+    "ja": "実行中: %s"
+  },
+  "modmenu.kofi": {
+    "en": "Ko-fi",
+    "en_changed": false,
+    "ja": "Ko-fi"
+  },
+  "modmenu.liberapay": {
+    "en": "Liberapay",
+    "en_changed": false,
+    "ja": "Liberapay"
+  },
+  "modmenu.license": {
+    "en": "License:",
+    "en_changed": false,
+    "ja": "ライセンス："
+  },
+  "modmenu.links": {
+    "en": "Links:",
+    "en_changed": false,
+    "ja": "リンク："
+  },
+  "modmenu.loaded": {
+    "en": "(%s Loaded)",
+    "en_changed": false,
+    "ja": "(%s 導入済み)"
+  },
+  "modmenu.loaded.420.secret": {
+    "en": "(%s Loaded...blaze it)",
+    "en_changed": false,
+    "ja": "(%s 導入済み...blaze it)"
+  },
+  "modmenu.loaded.69.secret": {
+    "en": "(%s Loaded...nice)",
+    "en_changed": false,
+    "ja": "(%s 導入済み...nice)"
+  },
+  "modmenu.loaded.short": {
+    "en": "(%s)",
+    "en_changed": false,
+    "ja": "(%s)"
+  },
+  "modmenu.mastodon": {
+    "en": "Mastodon",
+    "en_changed": false,
+    "ja": "Mastodon"
+  },
+  "modmenu.modIdToolTip": {
+    "en": "Mod ID: %s",
+    "en_changed": false,
+    "ja": "MOD ID: %s"
+  },
+  "modmenu.modrinth": {
+    "en": "Modrinth",
+    "en_changed": false,
+    "ja": "Modrinth"
+  },
+  "modmenu.mods.1": {
+    "en": " (%s Mod)",
+    "en_changed": false,
+    "ja": " (%s個のMOD)"
+  },
+  "modmenu.mods.420.secret": {
+    "en": " (%s Mods...blaze it)",
+    "en_changed": false,
+    "ja": " (%s個のMOD...キマってるね)"
+  },
+  "modmenu.mods.69.secret": {
+    "en": " (%s Mods...nice)",
+    "en_changed": false,
+    "ja": " (%s個のMOD...ナイス)"
+  },
+  "modmenu.mods.n": {
+    "en": " (%s Mods)",
+    "en_changed": false,
+    "ja": " (%s個のMOD)"
+  },
+  "modmenu.modsFolder": {
+    "en": "Open Mods Folder",
+    "en_changed": false,
+    "ja": "modsフォルダーを開く"
+  },
+  "modmenu.nameTranslation.java": {
+    "en": "Java",
+    "en_changed": false,
+    "ja": "Java"
+  },
+  "modmenu.nameTranslation.minecraft": {
+    "en": "Minecraft",
+    "en_changed": false,
+    "ja": "Minecraft"
+  },
+  "modmenu.nameTranslation.modmenu": {
+    "en": "Mod Menu",
+    "en_changed": false,
+    "ja": "Mod Menu"
+  },
+  "modmenu.opencollective": {
+    "en": "Open Collective",
+    "en_changed": false,
+    "ja": "Open Collective"
+  },
+  "modmenu.options": {
+    "en": "Mod Menu Options",
+    "en_changed": false,
+    "ja": "Mod Menuのオプション"
+  },
+  "modmenu.patreon": {
+    "en": "Patreon",
+    "en_changed": false,
+    "ja": "Patreon"
+  },
+  "modmenu.paypal": {
+    "en": "PayPal",
+    "en_changed": false,
+    "ja": "PayPal"
+  },
+  "modmenu.reddit": {
+    "en": "Reddit",
+    "en_changed": false,
+    "ja": "Reddit"
+  },
+  "modmenu.search": {
+    "en": "Search for mods",
+    "en_changed": false,
+    "ja": "Modを検索"
+  },
+  "modmenu.searchTerms.clientside": {
+    "en": "clientside gameside",
+    "en_changed": false,
+    "ja": "client clientside クライアント"
+  },
+  "modmenu.searchTerms.configurable": {
+    "en": "configurations configs configures configurable options settings",
+    "en_changed": false,
+    "ja": "設定 コンフィグ 構成 オプション"
+  },
+  "modmenu.searchTerms.deprecated": {
+    "en": "deprecated outdated old",
+    "en_changed": false,
+    "ja": "deprecated outdated old 非推奨 廃止"
+  },
+  "modmenu.searchTerms.hasUpdate": {
+    "en": "updates version",
+    "en_changed": false,
+    "ja": "アップデート バージョン"
+  },
+  "modmenu.searchTerms.library": {
+    "en": "api library",
+    "en_changed": false,
+    "ja": "api library ライブラリ 前提 前提mod"
+  },
+  "modmenu.searchTerms.modpack": {
+    "en": "modpack pack",
+    "en_changed": false,
+    "ja": "モッドパック パック"
+  },
+  "modmenu.searchTerms.patchwork": {
+    "en": "patchwork forge fml",
+    "en_changed": false,
+    "ja": "patchwork forge fml"
+  },
+  "modmenu.showingLibraries.1": {
+    "en": "Showing %s library",
+    "en_changed": false,
+    "ja": "%s個の前提Modを表示中"
+  },
+  "modmenu.showingLibraries.n": {
+    "en": "Showing %s libraries",
+    "en_changed": false,
+    "ja": "%s個の前提Modを表示中"
+  },
+  "modmenu.showingMods.1": {
+    "en": "Showing %s mod",
+    "en_changed": false,
+    "ja": "%s個のModを表示中"
+  },
+  "modmenu.showingMods.n": {
+    "en": "Showing %s mods",
+    "en_changed": false,
+    "ja": "%s個のModを表示中"
+  },
+  "modmenu.showingModsLibraries.1.1": {
+    "en": "Showing %s mod and %s library",
+    "en_changed": false,
+    "ja": "%s個のModと%s個の前提Modを表示中"
+  },
+  "modmenu.showingModsLibraries.1.n": {
+    "en": "Showing %s mod and %s libraries",
+    "en_changed": false,
+    "ja": "%s個のModと%s個の前提Modを表示中"
+  },
+  "modmenu.showingModsLibraries.n.1": {
+    "en": "Showing %s mods and %s library",
+    "en_changed": false,
+    "ja": "%s個のModと%s個の前提Modを表示中"
+  },
+  "modmenu.showingModsLibraries.n.n": {
+    "en": "Showing %s mods and %s libraries",
+    "en_changed": false,
+    "ja": "%s個のModと%s個の前提Modを表示中"
+  },
+  "modmenu.source": {
+    "en": "Source",
+    "en_changed": false,
+    "ja": "ソースコード"
+  },
+  "modmenu.title": {
+    "en": "Mods",
+    "en_changed": false,
+    "ja": "MOD一覧"
+  },
+  "modmenu.toggleFilterOptions": {
+    "en": "Toggle Filter Options",
+    "en_changed": false,
+    "ja": "フィルター設定の切り替え"
+  },
+  "modmenu.twitch": {
+    "en": "Twitch",
+    "en_changed": false,
+    "ja": "Twitch"
+  },
+  "modmenu.twitter": {
+    "en": "Twitter",
+    "en_changed": false,
+    "ja": "Twitter"
+  },
+  "modmenu.updateText": {
+    "en": "v%s on %s",
+    "en_changed": false,
+    "ja": "v%s（%s）"
+  },
+  "modmenu.viewCredits": {
+    "en": "View Credits",
+    "en_changed": false,
+    "ja": "クレジット表示"
+  },
+  "modmenu.website": {
+    "en": "Website",
+    "en_changed": false,
+    "ja": "ウェブサイト"
+  },
+  "modmenu.wiki": {
+    "en": "Wiki",
+    "en_changed": false,
+    "ja": "Wiki"
+  },
+  "modmenu.youtube": {
+    "en": "YouTube",
+    "en_changed": false,
+    "ja": "YouTube"
+  },
+  "option.modmenu.button_update_badge": {
+    "en": "Update Indicator",
+    "en_changed": false,
+    "ja": "アップデート通知"
+  },
+  "option.modmenu.button_update_badge.false": {
+    "en": "Hidden",
+    "en_changed": false,
+    "ja": "非表示"
+  },
+  "option.modmenu.button_update_badge.true": {
+    "en": "Shown",
+    "en_changed": false,
+    "ja": "表示"
+  },
+  "option.modmenu.compact_list": {
+    "en": "List",
+    "en_changed": false,
+    "ja": "表示サイズ"
+  },
+  "option.modmenu.compact_list.false": {
+    "en": "Standard",
+    "en_changed": false,
+    "ja": "標準"
+  },
+  "option.modmenu.compact_list.true": {
+    "en": "Compact",
+    "en_changed": false,
+    "ja": "コンパクト"
+  },
+  "option.modmenu.count_children": {
+    "en": "Children",
+    "en_changed": false,
+    "ja": "子Modをカウント"
+  },
+  "option.modmenu.count_children.false": {
+    "en": "Not Counted",
+    "en_changed": false,
+    "ja": "オフ"
+  },
+  "option.modmenu.count_children.true": {
+    "en": "Counted",
+    "en_changed": false,
+    "ja": "オン"
+  },
+  "option.modmenu.count_hidden_mods": {
+    "en": "Hidden Mods",
+    "en_changed": false,
+    "ja": "非表示Modをカウント"
+  },
+  "option.modmenu.count_hidden_mods.false": {
+    "en": "Not Counted",
+    "en_changed": false,
+    "ja": "オフ"
+  },
+  "option.modmenu.count_hidden_mods.true": {
+    "en": "Counted",
+    "en_changed": false,
+    "ja": "オン"
+  },
+  "option.modmenu.count_libraries": {
+    "en": "Libraries",
+    "en_changed": false,
+    "ja": "前提Modをカウント"
+  },
+  "option.modmenu.count_libraries.false": {
+    "en": "Not Counted",
+    "en_changed": false,
+    "ja": "オフ"
+  },
+  "option.modmenu.count_libraries.true": {
+    "en": "Counted",
+    "en_changed": false,
+    "ja": "オン"
+  },
+  "option.modmenu.easter_eggs": {
+    "en": "Easter Eggs",
+    "en_changed": false,
+    "ja": "イースターエッグ"
+  },
+  "option.modmenu.easter_eggs.false": {
+    "en": "Disabled",
+    "en_changed": false,
+    "ja": "オフ"
+  },
+  "option.modmenu.easter_eggs.true": {
+    "en": "Enabled",
+    "en_changed": false,
+    "ja": "オン"
+  },
+  "option.modmenu.game_menu_button_style": {
+    "en": "Game Menu",
+    "en_changed": false,
+    "ja": "ゲームメニュー"
+  },
+  "option.modmenu.game_menu_button_style.below_bugs": {
+    "en": "Below Bugs",
+    "en_changed": false,
+    "ja": "バグ報告の下"
+  },
+  "option.modmenu.game_menu_button_style.icon": {
+    "en": "Icon",
+    "en_changed": false,
+    "ja": "アイコン"
+  },
+  "option.modmenu.game_menu_button_style.replace_bugs": {
+    "en": "Replace Bugs",
+    "en_changed": false,
+    "ja": "バグ報告を置き換え"
+  },
+  "option.modmenu.hide_badges": {
+    "en": "Mod Badges",
+    "en_changed": false,
+    "ja": "Modタグ"
+  },
+  "option.modmenu.hide_badges.false": {
+    "en": "Shown",
+    "en_changed": false,
+    "ja": "表示"
+  },
+  "option.modmenu.hide_badges.true": {
+    "en": "Hidden",
+    "en_changed": false,
+    "ja": "非表示"
+  },
+  "option.modmenu.hide_config_buttons": {
+    "en": "Config Buttons",
+    "en_changed": false,
+    "ja": "Mod設定ボタン"
+  },
+  "option.modmenu.hide_config_buttons.false": {
+    "en": "Shown",
+    "en_changed": false,
+    "ja": "表示"
+  },
+  "option.modmenu.hide_config_buttons.true": {
+    "en": "Hidden",
+    "en_changed": false,
+    "ja": "非表示"
+  },
+  "option.modmenu.hide_mod_credits": {
+    "en": "Mod Credits",
+    "en_changed": false,
+    "ja": "Modクレジット"
+  },
+  "option.modmenu.hide_mod_credits.false": {
+    "en": "Shown",
+    "en_changed": false,
+    "ja": "表示"
+  },
+  "option.modmenu.hide_mod_credits.true": {
+    "en": "Hidden",
+    "en_changed": false,
+    "ja": "非表示"
+  },
+  "option.modmenu.hide_mod_license": {
+    "en": "Mod License",
+    "en_changed": false,
+    "ja": "Modライセンス"
+  },
+  "option.modmenu.hide_mod_license.false": {
+    "en": "Shown",
+    "en_changed": false,
+    "ja": "表示"
+  },
+  "option.modmenu.hide_mod_license.true": {
+    "en": "Hidden",
+    "en_changed": false,
+    "ja": "非表示"
+  },
+  "option.modmenu.hide_mod_links": {
+    "en": "Mod Links",
+    "en_changed": false,
+    "ja": "Modリンク"
+  },
+  "option.modmenu.hide_mod_links.false": {
+    "en": "Shown",
+    "en_changed": false,
+    "ja": "表示"
+  },
+  "option.modmenu.hide_mod_links.true": {
+    "en": "Hidden",
+    "en_changed": false,
+    "ja": "非表示"
+  },
+  "option.modmenu.mod_count_location": {
+    "en": "Mod Count",
+    "en_changed": false,
+    "ja": "Modカウントの位置"
+  },
+  "option.modmenu.mod_count_location.mods_button": {
+    "en": "Mods Button",
+    "en_changed": false,
+    "ja": "Modsボタン"
+  },
+  "option.modmenu.mod_count_location.none": {
+    "en": "Neither",
+    "en_changed": false,
+    "ja": "なし"
+  },
+  "option.modmenu.mod_count_location.title_screen": {
+    "en": "Title Corner",
+    "en_changed": false,
+    "ja": "タイトル画面端"
+  },
+  "option.modmenu.mod_count_location.title_screen_and_mods_button": {
+    "en": "Both",
+    "en_changed": false,
+    "ja": "両方"
+  },
+  "option.modmenu.mods_button_style": {
+    "en": "Title Screen",
+    "en_changed": false,
+    "ja": "Modsボタン"
+  },
+  "option.modmenu.mods_button_style.classic": {
+    "en": "Below Realms",
+    "en_changed": false,
+    "ja": "Realmsの下"
+  },
+  "option.modmenu.mods_button_style.icon": {
+    "en": "Icon",
+    "en_changed": false,
+    "ja": "アイコン"
+  },
+  "option.modmenu.mods_button_style.replace_realms": {
+    "en": "Replace Realms",
+    "en_changed": false,
+    "ja": "Realmsを置換"
+  },
+  "option.modmenu.mods_button_style.shrink": {
+    "en": "Adjacent",
+    "en_changed": false,
+    "ja": "Realmsの横"
+  },
+  "option.modmenu.quick_configure": {
+    "en": "Quick Configure",
+    "en_changed": false,
+    "ja": "クイック設定"
+  },
+  "option.modmenu.quick_configure.false": {
+    "en": "Disabled",
+    "en_changed": false,
+    "ja": "無効"
+  },
+  "option.modmenu.quick_configure.true": {
+    "en": "Enabled",
+    "en_changed": false,
+    "ja": "有効"
+  },
+  "option.modmenu.random_java_colors": {
+    "en": "Java Color",
+    "en_changed": false,
+    "ja": "Javaロゴの色"
+  },
+  "option.modmenu.random_java_colors.false": {
+    "en": "Always Red",
+    "en_changed": false,
+    "ja": "常に赤"
+  },
+  "option.modmenu.random_java_colors.true": {
+    "en": "Vendor",
+    "en_changed": false,
+    "ja": "ベンダー準拠"
+  },
+  "option.modmenu.show_libraries": {
+    "en": "Libraries",
+    "en_changed": false,
+    "ja": "前提Modを表示"
+  },
+  "option.modmenu.show_libraries.false": {
+    "en": "Hidden",
+    "en_changed": false,
+    "ja": "オフ"
+  },
+  "option.modmenu.show_libraries.true": {
+    "en": "Shown",
+    "en_changed": false,
+    "ja": "オン"
+  },
+  "option.modmenu.sorting": {
+    "en": "Sort",
+    "en_changed": false,
+    "ja": "表示順"
+  },
+  "option.modmenu.sorting.ascending": {
+    "en": "A-Z",
+    "en_changed": false,
+    "ja": "昇順"
+  },
+  "option.modmenu.sorting.descending": {
+    "en": "Z-A",
+    "en_changed": false,
+    "ja": "降順"
+  },
+  "option.modmenu.translate_descriptions": {
+    "en": "Descriptions",
+    "en_changed": false,
+    "ja": "説明文"
+  },
+  "option.modmenu.translate_descriptions.false": {
+    "en": "Not Localized",
+    "en_changed": false,
+    "ja": "未翻訳"
+  },
+  "option.modmenu.translate_descriptions.true": {
+    "en": "Localized",
+    "en_changed": false,
+    "ja": "翻訳済み"
+  },
+  "option.modmenu.translate_names": {
+    "en": "Names",
+    "en_changed": false,
+    "ja": "名前"
+  },
+  "option.modmenu.translate_names.false": {
+    "en": "Not Localized",
+    "en_changed": false,
+    "ja": "未翻訳"
+  },
+  "option.modmenu.translate_names.true": {
+    "en": "Localized",
+    "en_changed": false,
+    "ja": "翻訳済み"
+  },
+  "option.modmenu.update_checker": {
+    "en": "Update Checker",
+    "en_changed": false,
+    "ja": "アップデートチェッカー"
+  },
+  "option.modmenu.update_checker.false": {
+    "en": "Disabled",
+    "en_changed": false,
+    "ja": "無効"
+  },
+  "option.modmenu.update_checker.true": {
+    "en": "Enabled",
+    "en_changed": false,
+    "ja": "有効"
+  }
+}

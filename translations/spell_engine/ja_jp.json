@@ -1,0 +1,510 @@
+{
+  "advancements.rpg_series.classes.description": {
+    "en": "Visit a Spell Binding Table to create your first Spell Book!",
+    "ja": "スペルバインディングテーブルを訪れ、初めての呪文の書を作ろう！"
+  },
+  "advancements.rpg_series.classes.title": {
+    "en": "Choose your path",
+    "ja": "道を選べ"
+  },
+  "advancements.rpg_series.enchant_spell_infinity.description": {
+    "en": "Obtain Spell Infinity enchantment from the Enchanting Table",
+    "ja": "エンチャントテーブルでスペルインフィニティのエンチャントを入手する"
+  },
+  "advancements.rpg_series.enchant_spell_infinity.title": {
+    "en": "Free Energy",
+    "ja": "無限のエネルギー"
+  },
+  "advancements.rpg_series.root.description": {
+    "en": "Discover the art of magical combat!",
+    "ja": "魔法戦闘の技を発見しよう！"
+  },
+  "advancements.rpg_series.root.title": {
+    "en": "Spells",
+    "ja": "呪文"
+  },
+  "advancements.rpg_series.rune_crafter.description": {
+    "en": "Use the Rune Crafting Altar to get twice as many runes",
+    "ja": "ルーン作成祭壇を使ってルーンを2倍入手する"
+  },
+  "advancements.rpg_series.rune_crafter.title": {
+    "en": "Tears and Lamps",
+    "ja": "涙とランプ"
+  },
+  "advancements.rpg_series.spellbinder.description": {
+    "en": "Bind a spell to an eligible magical weapon",
+    "ja": "対応する魔法武器に呪文を結びつける"
+  },
+  "advancements.rpg_series.spellbinder.title": {
+    "en": "Spellbinder",
+    "ja": "スペルバインダー"
+  },
+  "block.spell_engine.spell_binding": {
+    "en": "Spell Binding Table",
+    "ja": "スペルバインディングテーブル"
+  },
+  "block.spell_engine.spell_binding.description": {
+    "en": "Use it to create and fill Spell Books.",
+    "ja": "呪文の書を作成・記入するために使用する。"
+  },
+  "enchantment.spell_engine.spell_infinity": {
+    "en": "Spell Infinity",
+    "ja": "スペルインフィニティ"
+  },
+  "enchantment.spell_engine.spell_infinity.desc": {
+    "en": "Spells are free to cast",
+    "ja": "呪文を無償で詠唱できる"
+  },
+  "entity.spell_engine.spell_area_effect": {
+    "en": "Area Effect",
+    "ja": "範囲効果"
+  },
+  "entity.spell_engine.spell_projectile": {
+    "en": "Spell",
+    "ja": "呪文"
+  },
+  "gui.spell_engine.bar_width": {
+    "en": "Bar width",
+    "ja": "バーの幅"
+  },
+  "gui.spell_engine.close": {
+    "en": "Close",
+    "ja": "閉じる"
+  },
+  "gui.spell_engine.config_menu": {
+    "en": "Spell Engine Config",
+    "ja": "Spell Engine 設定"
+  },
+  "gui.spell_engine.hud": {
+    "en": "HUD",
+    "ja": "HUD"
+  },
+  "gui.spell_engine.icon": {
+    "en": "Icon",
+    "ja": "アイコン"
+  },
+  "gui.spell_engine.parts": {
+    "en": "Parts",
+    "ja": "パーツ"
+  },
+  "gui.spell_engine.preset": {
+    "en": "Preset",
+    "ja": "プリセット"
+  },
+  "gui.spell_engine.reset": {
+    "en": "Reset",
+    "ja": "リセット"
+  },
+  "gui.spell_engine.settings": {
+    "en": "Settings",
+    "ja": "設定"
+  },
+  "gui.spell_engine.spell_binding": {
+    "en": "Spell Binding",
+    "ja": "スペルバインディング"
+  },
+  "gui.spell_engine.spell_binding.already_bound": {
+    "en": "Spell already bound",
+    "ja": "既に呪文が結び付けられています"
+  },
+  "gui.spell_engine.spell_binding.available": {
+    "en": "Bind spell",
+    "ja": "呪文を結びつける"
+  },
+  "gui.spell_engine.spell_binding.level_req_fail": {
+    "en": "Level Requirement: %s",
+    "ja": "必要レベル: %s"
+  },
+  "gui.spell_engine.spell_binding.no_more_slots": {
+    "en": "No more spell slots",
+    "ja": "呪文スロットの空きがありません"
+  },
+  "gui.spell_engine.spell_binding.title": {
+    "en": "Bind Spells",
+    "ja": "呪文を結びつける"
+  },
+  "gui.spell_engine.target": {
+    "en": "Target",
+    "ja": "対象"
+  },
+  "hud.action_impaired.incapacitate": {
+    "en": "Incapacitated",
+    "ja": "行動不能"
+  },
+  "hud.action_impaired.silence": {
+    "en": "Silenced",
+    "ja": "沈黙"
+  },
+  "hud.action_impaired.stun": {
+    "en": "Stunned",
+    "ja": "スタン"
+  },
+  "hud.cast_attempt_error.missing_item": {
+    "en": "Missing %1$s",
+    "ja": "%1$sが不足しています"
+  },
+  "hud.cast_attempt_error.on_cooldown": {
+    "en": "On Cooldown",
+    "ja": "クールダウン中"
+  },
+  "hud.leave_spell_hotbar": {
+    "en": "Press %1$s to leave",
+    "ja": "%1$sを押して離脱"
+  },
+  "keybindings.spell_engine.bypass_spell_hotbar": {
+    "en": "Bypass Spell Hotbar",
+    "ja": "呪文ホットバーを迂回"
+  },
+  "keybindings.spell_engine.spell_hotbar_1": {
+    "en": "Spell Hotbar Slot 1",
+    "ja": "呪文ホットバースロット1"
+  },
+  "keybindings.spell_engine.spell_hotbar_2": {
+    "en": "Spell Hotbar Slot 2",
+    "ja": "呪文ホットバースロット2"
+  },
+  "keybindings.spell_engine.spell_hotbar_3": {
+    "en": "Spell Hotbar Slot 3",
+    "ja": "呪文ホットバースロット3"
+  },
+  "keybindings.spell_engine.spell_hotbar_4": {
+    "en": "Spell Hotbar Slot 4",
+    "ja": "呪文ホットバースロット4"
+  },
+  "keybindings.spell_engine.spell_hotbar_5": {
+    "en": "Spell Hotbar Slot 5",
+    "ja": "呪文ホットバースロット5"
+  },
+  "keybindings.spell_engine.spell_hotbar_6": {
+    "en": "Spell Hotbar Slot 6",
+    "ja": "呪文ホットバースロット6"
+  },
+  "keybindings.spell_engine.spell_hotbar_7": {
+    "en": "Spell Hotbar Slot 7",
+    "ja": "呪文ホットバースロット7"
+  },
+  "keybindings.spell_engine.spell_hotbar_8": {
+    "en": "Spell Hotbar Slot 8",
+    "ja": "呪文ホットバースロット8"
+  },
+  "keybindings.spell_engine.spell_hotbar_9": {
+    "en": "Spell Hotbar Slot 9",
+    "ja": "呪文ホットバースロット9"
+  },
+  "keybindings.spell_engine.tooltip_details": {
+    "en": "Tooltip spell details",
+    "ja": "呪文詳細のツールチップ"
+  },
+  "spell.group.primary": {
+    "en": "(Primary Spell)",
+    "ja": "（主呪文）"
+  },
+  "spell.spell_engine.use_item.description": {
+    "en": "Use one of the held items.",
+    "ja": "持っているアイテムのいずれかを使用する。"
+  },
+  "spell.spell_engine.use_item.name": {
+    "en": "Use Item",
+    "ja": "アイテムを使用"
+  },
+  "spell.spell_engine.use_offhand_item.description": {
+    "en": "Use offhand item when present.",
+    "ja": "サブハンドにアイテムがある場合、それを使用する。"
+  },
+  "spell.spell_engine.use_offhand_item.name": {
+    "en": "Use Offhand Item",
+    "ja": "サブハンドアイテムを使用"
+  },
+  "spell.tooltip.ammo": {
+    "en": "Requires: {item}",
+    "ja": "必要: {item}"
+  },
+  "spell.tooltip.ammo.plural": {
+    "en": "Requires: {item} (x{count})",
+    "ja": "必要: {item} (x{count})"
+  },
+  "spell.tooltip.cast_instant": {
+    "en": "Instant cast",
+    "ja": "即時詠唱"
+  },
+  "spell.tooltip.cast_time": {
+    "en": "Cast Time: {duration} second",
+    "ja": "詠唱時間: {duration}秒"
+  },
+  "spell.tooltip.cast_time.plural": {
+    "en": "Cast Time: {duration} seconds",
+    "ja": "詠唱時間: {duration}秒"
+  },
+  "spell.tooltip.cooldown": {
+    "en": "Cooldown: {duration} second",
+    "ja": "クールダウン: {duration}秒"
+  },
+  "spell.tooltip.cooldown.plural": {
+    "en": "Cooldown: {duration} seconds",
+    "ja": "クールダウン: {duration}秒"
+  },
+  "spell.tooltip.cooldown.proportional": {
+    "en": "Cooldown proportional to usage",
+    "ja": "使用頻度に応じたクールダウン"
+  },
+  "spell.tooltip.hold_for_details": {
+    "en": "(Hold %1$s for details)",
+    "ja": "（%1$sを長押しで詳細）"
+  },
+  "spell.tooltip.host.additional": {
+    "en": "Additional spells:",
+    "ja": "追加の呪文:"
+  },
+  "spell.tooltip.host.limit": {
+    "en": "({current}/{max})",
+    "ja": "（{current}/{max}）"
+  },
+  "spell.tooltip.host.list.arrow": {
+    "en": "Skills:",
+    "ja": "スキル:"
+  },
+  "spell.tooltip.host.list.spell": {
+    "en": "Spells:",
+    "ja": "呪文:"
+  },
+  "spell.tooltip.host.pre_loaded": {
+    "en": "Cast spell upon use",
+    "ja": "使用時に呪文を詠唱"
+  },
+  "spell.tooltip.host.proxy.arrow": {
+    "en": "Uses archery skills from equipped Spell Book",
+    "ja": "装備中の呪文の書から弓術スキルを使用"
+  },
+  "spell.tooltip.host.proxy.spell": {
+    "en": "Casts spells from equipped Spell Book",
+    "ja": "装備中の呪文の書から呪文を詠唱"
+  },
+  "spell.tooltip.range": {
+    "en": "Range: {range} block",
+    "ja": "射程: {range}ブロック"
+  },
+  "spell.tooltip.range.plural": {
+    "en": "Range: {range} blocks",
+    "ja": "射程: {range}ブロック"
+  },
+  "spell.tooltip.spell_binding_tip": {
+    "en": "(Use Spell Binding Table to add spells)",
+    "ja": "（スペルバインディングテーブルで呪文を追加できます）"
+  },
+  "spell_engine.mod_name": {
+    "en": "Spell Engine",
+    "ja": "Spell Engine"
+  },
+  "text.autoconfig.spell_engine.option.client.alwaysShowFullTooltip": {
+    "en": "Always show full spell tooltip",
+    "ja": "常に呪文の完全なツールチップを表示"
+  },
+  "text.autoconfig.spell_engine.option.client.alwaysShowFullTooltip.@Tooltip": {
+    "en": "Show all spell details on item tooltips, without having to press a button",
+    "ja": "ボタンを押さなくても、アイテムのツールチップに全ての呪文詳細を表示する"
+  },
+  "text.autoconfig.spell_engine.option.client.autoSwapHands": {
+    "en": "Auto swap Spear & Bow",
+    "ja": "槍と弓を自動入れ替え"
+  },
+  "text.autoconfig.spell_engine.option.client.autoSwapHands.@Tooltip": {
+    "en": "Having a Spear and Bow in main and offhand, attack key will swap to the Spear, use key will swap to the Bow.",
+    "ja": "メインハンドとサブハンドに槍と弓を持っている場合、攻撃キーで槍に、使用キーで弓に自動的に持ち替える。"
+  },
+  "text.autoconfig.spell_engine.option.client.filterInvalidTargets": {
+    "en": "Filter invalid targets",
+    "ja": "無効な対象をフィルタリング"
+  },
+  "text.autoconfig.spell_engine.option.client.filterInvalidTargets.@Tooltip": {
+    "en": "Prevent targeting allies with hostile spells, enemies with helpful spells",
+    "ja": "敵対的な呪文で味方を、支援的な呪文で敵を対象にするのを防ぐ"
+  },
+  "text.autoconfig.spell_engine.option.client.highlightTarget": {
+    "en": "Highlight target",
+    "ja": "対象をハイライト"
+  },
+  "text.autoconfig.spell_engine.option.client.highlightTarget.@Tooltip": {
+    "en": "Render glowing effect on targeted entity",
+    "ja": "狙っているエンティティに発光エフェクトを描画する"
+  },
+  "text.autoconfig.spell_engine.option.client.holdToCastChannelled": {
+    "en": "Hold to cast CHANNELLED spells",
+    "ja": "詠唱継続系の呪文をキー長押しで発動"
+  },
+  "text.autoconfig.spell_engine.option.client.holdToCastChannelled.@Tooltip": {
+    "en": "This applies for channeled spells only! If enabled, the spell casting stops when releasing the key, otherwise when the key is pressed again",
+    "ja": "これは詠唱継続系の呪文にのみ適用されます！有効にすると、キーを離した時に詠唱が止まります。無効の場合はキーをもう一度押すと止まります"
+  },
+  "text.autoconfig.spell_engine.option.client.holdToCastCharged": {
+    "en": "Hold to cast CHARGED spells",
+    "ja": "チャージ系の呪文をキー長押しで発動"
+  },
+  "text.autoconfig.spell_engine.option.client.holdToCastCharged.@Tooltip": {
+    "en": "This applies for charged spells only! If enabled, the spell casting stops when releasing the key, otherwise when the key is pressed again",
+    "ja": "これはチャージ系の呪文にのみ適用されます！有効にすると、キーを離した時に詠唱が止まります。無効の場合はキーをもう一度押すと止まります"
+  },
+  "text.autoconfig.spell_engine.option.client.shoulderSurfingAdaptiveWhileUse": {
+    "en": "Shoulder Surfing bow-like behaviour",
+    "ja": "Shoulder Surfingの弓のような挙動"
+  },
+  "text.autoconfig.spell_engine.option.client.shoulderSurfingAdaptiveWhileUse.@Tooltip": {
+    "en": "Allow Shoulder Surfing Adaptive cursor for spell caster items, only while casting spells",
+    "ja": "呪文詠唱中のみ、呪文詠唱アイテムに対しShoulder Surfingの適応型カーソルを許可する"
+  },
+  "text.autoconfig.spell_engine.option.client.showSpellBindingTooltip": {
+    "en": "Spell Binding hint",
+    "ja": "スペルバインディングのヒント"
+  },
+  "text.autoconfig.spell_engine.option.client.showSpellBindingTooltip.@Tooltip": {
+    "en": "Show Spell Binding Table hint to tooltip of empty staves",
+    "ja": "空の杖のツールチップにスペルバインディングテーブルのヒントを表示する"
+  },
+  "text.autoconfig.spell_engine.option.client.showSpellBookSuppportTooltip": {
+    "en": "Spell Book support hint",
+    "ja": "呪文の書対応のヒント"
+  },
+  "text.autoconfig.spell_engine.option.client.showSpellBookSuppportTooltip.@Tooltip": {
+    "en": "Weapons tooltips show `Casts spells from equipped Spell Book`",
+    "ja": "武器のツールチップに「装備中の呪文の書から呪文を詠唱」と表示する"
+  },
+  "text.autoconfig.spell_engine.option.client.showSpellCastErrors": {
+    "en": "Spell cast error messages",
+    "ja": "呪文詠唱エラーメッセージ"
+  },
+  "text.autoconfig.spell_engine.option.client.showSpellCastErrors.@Tooltip": {
+    "en": "Show error message on HUD about the failure of spell cast attempts",
+    "ja": "呪文詠唱の失敗についてHUDにエラーメッセージを表示する"
+  },
+  "text.autoconfig.spell_engine.option.client.showTargetNameWhenMultiple": {
+    "en": "Show target name when multiple",
+    "ja": "複数対象時に対象名を表示"
+  },
+  "text.autoconfig.spell_engine.option.client.showTargetNameWhenMultiple.@Tooltip": {
+    "en": "Show target name when more than one entity is being targeted",
+    "ja": "複数のエンティティが対象になっている場合、対象名を表示する"
+  },
+  "text.autoconfig.spell_engine.option.client.sneakingByPassSpellHotbar": {
+    "en": "Sneaking bypasses Spell Hotbar",
+    "ja": "スニークで呪文ホットバーを迂回"
+  },
+  "text.autoconfig.spell_engine.option.client.sneakingByPassSpellHotbar.@Tooltip": {
+    "en": "If enabled, sneak to use shield with an active Spell Hotbar",
+    "ja": "有効にすると、呪文ホットバーがアクティブでもスニークで盾を使用できる"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbarShowsOffhand": {
+    "en": "Show offhand item on Spell Hotbar",
+    "ja": "呪文ホットバーにサブハンドアイテムを表示"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbarShowsOffhand.@Tooltip": {
+    "en": "Show usable offhand item on Spell Hotbar, if present",
+    "ja": "使用可能なサブハンドアイテムがある場合、呪文ホットバーに表示する"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_1_defer": {
+    "en": "Spell Hotbar Slot 1 fallback",
+    "ja": "呪文ホットバースロット1のフォールバック"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_1_defer.@Tooltip": {
+    "en": "Spell Hotbar Slot 1 to use the selected vanilla keybind, when unassigned in Options/Controls/Key Binds",
+    "ja": "オプション/操作設定/キー割り当てで未割り当ての場合、呪文ホットバースロット1はバニラのキーバインドを使用する"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_2_defer": {
+    "en": "Spell Hotbar Slot 2 fallback",
+    "ja": "呪文ホットバースロット2のフォールバック"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_2_defer.@Tooltip": {
+    "en": "Spell Hotbar Slot 1 to use the selected vanilla keybind, when unassigned in Options/Controls/Key Binds",
+    "ja": "オプション/操作設定/キー割り当てで未割り当ての場合、呪文ホットバースロット1はバニラのキーバインドを使用する"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_3_defer": {
+    "en": "Spell Hotbar Slot 3 fallback",
+    "ja": "呪文ホットバースロット3のフォールバック"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_3_defer.@Tooltip": {
+    "en": "Spell Hotbar Slot 3 to use the selected vanilla keybind, when unassigned in Options/Controls/Key Binds",
+    "ja": "オプション/操作設定/キー割り当てで未割り当ての場合、呪文ホットバースロット3はバニラのキーバインドを使用する"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_4_defer": {
+    "en": "Spell Hotbar Slot 4 fallback",
+    "ja": "呪文ホットバースロット4のフォールバック"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_4_defer.@Tooltip": {
+    "en": "Spell Hotbar Slot 4 to use the selected vanilla keybind, when unassigned in Options/Controls/Key Binds",
+    "ja": "オプション/操作設定/キー割り当てで未割り当ての場合、呪文ホットバースロット4はバニラのキーバインドを使用する"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_5_defer": {
+    "en": "Spell Hotbar Slot 5 fallback",
+    "ja": "呪文ホットバースロット5のフォールバック"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_5_defer.@Tooltip": {
+    "en": "Spell Hotbar Slot 5 to use the selected vanilla keybind, when unassigned in Options/Controls/Key Binds",
+    "ja": "オプション/操作設定/キー割り当てで未割り当ての場合、呪文ホットバースロット5はバニラのキーバインドを使用する"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_6_defer": {
+    "en": "Spell Hotbar Slot 6 fallback",
+    "ja": "呪文ホットバースロット6のフォールバック"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_6_defer.@Tooltip": {
+    "en": "Spell Hotbar Slot 6 to use the selected vanilla keybind, when unassigned in Options/Controls/Key Binds",
+    "ja": "オプション/操作設定/キー割り当てで未割り当ての場合、呪文ホットバースロット6はバニラのキーバインドを使用する"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_7_defer": {
+    "en": "Spell Hotbar Slot 7 fallback",
+    "ja": "呪文ホットバースロット7のフォールバック"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_7_defer.@Tooltip": {
+    "en": "Spell Hotbar Slot 7 to use the selected vanilla keybind, when unassigned in Options/Controls/Key Binds",
+    "ja": "オプション/操作設定/キー割り当てで未割り当ての場合、呪文ホットバースロット7はバニラのキーバインドを使用する"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_8_defer": {
+    "en": "Spell Hotbar Slot 8 fallback",
+    "ja": "呪文ホットバースロット8のフォールバック"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_8_defer.@Tooltip": {
+    "en": "Spell Hotbar Slot 8 to use the selected vanilla keybind, when unassigned in Options/Controls/Key Binds",
+    "ja": "オプション/操作設定/キー割り当てで未割り当ての場合、呪文ホットバースロット8はバニラのキーバインドを使用する"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_9_defer": {
+    "en": "Spell Hotbar Slot 9 fallback",
+    "ja": "呪文ホットバースロット9のフォールバック"
+  },
+  "text.autoconfig.spell_engine.option.client.spellHotbar_9_defer.@Tooltip": {
+    "en": "Spell Hotbar Slot 9 to use the selected vanilla keybind, when unassigned in Options/Controls/Key Binds",
+    "ja": "オプション/操作設定/キー割り当てで未割り当ての場合、呪文ホットバースロット9はバニラのキーバインドを使用する"
+  },
+  "text.autoconfig.spell_engine.option.client.stickyTarget": {
+    "en": "Sticky target",
+    "ja": "対象を固定"
+  },
+  "text.autoconfig.spell_engine.option.client.stickyTarget.@Tooltip": {
+    "en": "Keep targeting the last entity aimed at, until releasing or cancelling",
+    "ja": "離すかキャンセルするまで、最後に狙ったエンティティを対象にし続ける"
+  },
+  "text.autoconfig.spell_engine.option.client.useKeyHighPriority": {
+    "en": "Prioritize casting spell for 'use' keybind",
+    "ja": "「使用」キーバインドでの呪文詠唱を優先"
+  },
+  "text.autoconfig.spell_engine.option.client.useKeyHighPriority.@Tooltip": {
+    "en": "Spell on the 'use' keybind will try to cast spells before interacting blocks and entities",
+    "ja": "「使用」キーバインドの呪文は、ブロックやエンティティとの操作より先に詠唱を試みる"
+  },
+  "text.autoconfig.spell_engine.title": {
+    "en": "Spell Engine",
+    "ja": "Spell Engine"
+  },
+  "trinkets.slot.charm.spell_book": {
+    "en": "Spell Book",
+    "ja": "呪文の書"
+  },
+  "tutorial.spell_hotbar.description": {
+    "en": "Press %1$s",
+    "ja": "%1$sを押す"
+  },
+  "tutorial.spell_hotbar.title": {
+    "en": "Focus Spell Hotbar",
+    "ja": "呪文ホットバーにフォーカス"
+  },
+  "tutorial.spell_hotbar.unbound": {
+    "en": "Bind a key!",
+    "ja": "キーを割り当ててください！"
+  }
+}

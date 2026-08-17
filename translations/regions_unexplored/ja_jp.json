@@ -1,0 +1,4862 @@
+{
+  "advancements.regions_unexplored.ancient_specimens.description": {
+    "en": "Collect every Bioshroom Stem type.",
+    "en_changed": false,
+    "ja": "すべての種類のバイオシュルームの幹を集める"
+  },
+  "advancements.regions_unexplored.ancient_specimens.title": {
+    "en": "Ancient Specimens",
+    "en_changed": false,
+    "ja": "古代の標本"
+  },
+  "advancements.regions_unexplored.blind_as_a_bat.description": {
+    "en": "Consume a Duskmelon.",
+    "en_changed": false,
+    "ja": "ダスクメロンを食べる"
+  },
+  "advancements.regions_unexplored.blind_as_a_bat.title": {
+    "en": "Blind as a Bat",
+    "en_changed": false,
+    "ja": "コウモリのように盲目"
+  },
+  "advancements.regions_unexplored.description": {
+    "en": "Discover the many biomes and explore the world!",
+    "en_changed": false,
+    "ja": "多くのバイオームを発見して世界を探検しよう！"
+  },
+  "advancements.regions_unexplored.downer.description": {
+    "en": "Walk through and take damage from a Dorcel Flower.",
+    "en_changed": false,
+    "ja": "ドーセルを通り抜けてダメージを受ける"
+  },
+  "advancements.regions_unexplored.downer.title": {
+    "en": "Downer",
+    "en_changed": false,
+    "ja": "どんより"
+  },
+  "advancements.regions_unexplored.eternal_expedition.description": {
+    "en": "Venture into all Nether biomes from Regions Unexplored!",
+    "en_changed": false,
+    "ja": "Regions Unexploredで追加されるネザーバイオームをすべて発見する"
+  },
+  "advancements.regions_unexplored.eternal_expedition.title": {
+    "en": "Eternal Expedition",
+    "en_changed": false,
+    "ja": "永遠の遠征"
+  },
+  "advancements.regions_unexplored.every_bit_of_the_rainbow.description": {
+    "en": "Collect or craft every colour of the Snowbelle Flower.",
+    "en_changed": false,
+    "ja": "すべての色のスノーベルの花を集めるか作る"
+  },
+  "advancements.regions_unexplored.every_bit_of_the_rainbow.title": {
+    "en": "Every Bit of the Rainbow",
+    "en_changed": false,
+    "ja": "虹のすべての部分"
+  },
+  "advancements.regions_unexplored.from_the_tree_tops.description": {
+    "en": "Hang from a Kapok tree's vines.",
+    "en_changed": false,
+    "ja": "カポックの木のツタにぶら下がる"
+  },
+  "advancements.regions_unexplored.from_the_tree_tops.title": {
+    "en": "From the Tree Tops",
+    "en_changed": false,
+    "ja": "木のてっぺんから"
+  },
+  "advancements.regions_unexplored.got_wood.description": {
+    "en": "Collect every log from Regions Unexplored.",
+    "en_changed": false,
+    "ja": "Regions Unexploredで追加される原木をすべて集める"
+  },
+  "advancements.regions_unexplored.got_wood.title": {
+    "en": "Got Wood?",
+    "en_changed": false,
+    "ja": "すごく...大きいです..."
+  },
+  "advancements.regions_unexplored.light_as_a_frog.description": {
+    "en": "Walk or bounce on a Giant Lily Pad.",
+    "en_changed": false,
+    "ja": "大きなスイレンの葉の上を歩くか跳ねる"
+  },
+  "advancements.regions_unexplored.light_as_a_frog.title": {
+    "en": "Light as a Frog",
+    "en_changed": false,
+    "ja": "カエルのように軽い"
+  },
+  "advancements.regions_unexplored.light_snack.description": {
+    "en": "Consume a Hanging Earlight Fruit.",
+    "en_changed": false,
+    "ja": "ぶら下がったイヤーライトの実を食べる"
+  },
+  "advancements.regions_unexplored.light_snack.title": {
+    "en": "Light Snack",
+    "en_changed": false,
+    "ja": "軽食"
+  },
+  "advancements.regions_unexplored.mycologist.description": {
+    "en": "Collect every Bioshroom type.",
+    "en_changed": false,
+    "ja": "すべての種類のバイオシュルームを集める"
+  },
+  "advancements.regions_unexplored.mycologist.title": {
+    "en": "Mycologist",
+    "en_changed": false,
+    "ja": "菌類学者"
+  },
+  "advancements.regions_unexplored.pioneer.description": {
+    "en": "Explore all Surface biomes from Regions Unexplored!",
+    "en_changed": false,
+    "ja": "Regions Unexploredで追加される地表バイオームをすべて発見する"
+  },
+  "advancements.regions_unexplored.pioneer.title": {
+    "en": "Pioneer",
+    "en_changed": false,
+    "ja": "開拓者"
+  },
+  "advancements.regions_unexplored.regions_explored.description": {
+    "en": "You've explored all the biomes from Regions Unexplored",
+    "en_changed": false,
+    "ja": "Regions Unexploredで追加されるバイオームをすべて発見する"
+  },
+  "advancements.regions_unexplored.regions_explored.title": {
+    "en": "Regions Explored",
+    "en_changed": false,
+    "ja": "未踏の地"
+  },
+  "advancements.regions_unexplored.spelunker.description": {
+    "en": "Find all Cave biomes from Regions Unexplored!",
+    "en_changed": false,
+    "ja": "Regions Unexploredで追加される地下バイオームをすべて発見する"
+  },
+  "advancements.regions_unexplored.spelunker.title": {
+    "en": "Spelunker",
+    "en_changed": false,
+    "ja": "洞窟探検家"
+  },
+  "advancements.regions_unexplored.this_tree_bleeds_red.description": {
+    "en": "Chop down a Socotra tree.",
+    "en_changed": false,
+    "ja": "リュウケツジュの木を切る"
+  },
+  "advancements.regions_unexplored.this_tree_bleeds_red.title": {
+    "en": "This Tree Bleeds Red",
+    "en_changed": false,
+    "ja": "真っ赤に流れる木の血潮"
+  },
+  "advancements.regions_unexplored.title": {
+    "en": "Regions Unexplored",
+    "en_changed": false,
+    "ja": "Regions Unexplored"
+  },
+  "biome.regions_unexplored.alpha_grove": {
+    "en": "Alpha Grove",
+    "en_changed": false,
+    "ja": "アルファの林"
+  },
+  "biome.regions_unexplored.ancient_delta": {
+    "en": "Ancient Delta",
+    "en_changed": false,
+    "ja": "古代の三角州"
+  },
+  "biome.regions_unexplored.arid_mountains": {
+    "en": "Arid Mountains",
+    "en_changed": false,
+    "ja": "乾燥した山"
+  },
+  "biome.regions_unexplored.ashen_woodland": {
+    "en": "Ashen Woodland",
+    "en_changed": false,
+    "ja": "灰の森林"
+  },
+  "biome.regions_unexplored.autumnal_maple_forest": {
+    "en": "Autumnal Maple Forest",
+    "en_changed": false,
+    "ja": "秋のカエデの森"
+  },
+  "biome.regions_unexplored.bamboo_forest": {
+    "en": "Bamboo Forest",
+    "en_changed": false,
+    "ja": "竹の森"
+  },
+  "biome.regions_unexplored.baobab_savanna": {
+    "en": "Baobab Savanna",
+    "en_changed": false,
+    "ja": "バオバブサバンナ"
+  },
+  "biome.regions_unexplored.barley_fields": {
+    "en": "Barley Fields",
+    "en_changed": false,
+    "ja": "大麦畑"
+  },
+  "biome.regions_unexplored.bayou": {
+    "en": "Bayou",
+    "en_changed": false,
+    "ja": "バイユー"
+  },
+  "biome.regions_unexplored.bioshroom_caves": {
+    "en": "Bioshroom Caves",
+    "en_changed": false,
+    "ja": "バイオシュルームの洞窟"
+  },
+  "biome.regions_unexplored.blackstone_basin": {
+    "en": "Blackstone Basin",
+    "en_changed": false,
+    "ja": "ブラックストーンの盆地"
+  },
+  "biome.regions_unexplored.blackwood_taiga": {
+    "en": "Blackwood Taiga",
+    "en_changed": false,
+    "ja": "黒いタイガ"
+  },
+  "biome.regions_unexplored.boreal_taiga": {
+    "en": "Boreal Taiga",
+    "en_changed": false,
+    "ja": "北方タイガ"
+  },
+  "biome.regions_unexplored.chalk_cliffs": {
+    "en": "Chalk Cliffs",
+    "en_changed": false,
+    "ja": "チョークの崖"
+  },
+  "biome.regions_unexplored.clover_plains": {
+    "en": "Clover Plains",
+    "en_changed": false,
+    "ja": "クローバー平原"
+  },
+  "biome.regions_unexplored.cold_boreal_taiga": {
+    "en": "Cold Boreal Taiga",
+    "en_changed": false,
+    "ja": "冷たい北方タイガ"
+  },
+  "biome.regions_unexplored.cold_deciduous_forest": {
+    "en": "Cold Deciduous Forest",
+    "en_changed": false,
+    "ja": "冷たい落葉樹林"
+  },
+  "biome.regions_unexplored.cold_river": {
+    "en": "Cold River",
+    "en_changed": false,
+    "ja": "冷たい川"
+  },
+  "biome.regions_unexplored.deciduous_forest": {
+    "en": "Deciduous Forest",
+    "en_changed": false,
+    "ja": "落葉樹林"
+  },
+  "biome.regions_unexplored.dry_bushland": {
+    "en": "Dry Bushland",
+    "en_changed": false,
+    "ja": "乾燥した低木地帯"
+  },
+  "biome.regions_unexplored.eucalyptus_forest": {
+    "en": "Eucalyptus Forest",
+    "en_changed": false,
+    "ja": "ユーカリの森"
+  },
+  "biome.regions_unexplored.fen": {
+    "en": "Fen",
+    "en_changed": false,
+    "ja": "沼地"
+  },
+  "biome.regions_unexplored.flower_fields": {
+    "en": "Flower Fields",
+    "en_changed": false,
+    "ja": "花畑"
+  },
+  "biome.regions_unexplored.frozen_pine_taiga": {
+    "en": "Frozen Pine Taiga",
+    "en_changed": false,
+    "ja": "凍ったマツのタイガ"
+  },
+  "biome.regions_unexplored.frozen_tundra": {
+    "en": "Frozen Tundra",
+    "en_changed": false,
+    "ja": "凍ったツンドラ"
+  },
+  "biome.regions_unexplored.fungal_fen": {
+    "en": "Fungal Fen",
+    "en_changed": false,
+    "ja": "菌類の沼地"
+  },
+  "biome.regions_unexplored.glistering_meadow": {
+    "en": "Glistering Meadow",
+    "en_changed": false,
+    "ja": "きらめく草原"
+  },
+  "biome.regions_unexplored.golden_boreal_taiga": {
+    "en": "Golden Boreal Taiga",
+    "en_changed": false,
+    "ja": "金色の北方タイガ"
+  },
+  "biome.regions_unexplored.grassland": {
+    "en": "Grassland",
+    "en_changed": false,
+    "ja": "草原"
+  },
+  "biome.regions_unexplored.grassy_beach": {
+    "en": "Grassy Beach",
+    "en_changed": false,
+    "ja": "草の生えた砂浜"
+  },
+  "biome.regions_unexplored.gravel_beach": {
+    "en": "Gravel Beach",
+    "en_changed": false,
+    "ja": "砂利浜"
+  },
+  "biome.regions_unexplored.highland_fields": {
+    "en": "Highland Fields",
+    "en_changed": false,
+    "ja": "高原草地"
+  },
+  "biome.regions_unexplored.hyacinth_deeps": {
+    "en": "Hyacinth Deeps",
+    "en_changed": false,
+    "ja": "ヒヤシンスの深海"
+  },
+  "biome.regions_unexplored.icy_heights": {
+    "en": "Icy Heights",
+    "en_changed": false,
+    "ja": "氷の高台"
+  },
+  "biome.regions_unexplored.infernal_holt": {
+    "en": "Infernal Holt",
+    "en_changed": false,
+    "ja": "地獄の雑木林"
+  },
+  "biome.regions_unexplored.joshua_desert": {
+    "en": "Joshua Desert",
+    "en_changed": false,
+    "ja": "ジョシュアの砂漠"
+  },
+  "biome.regions_unexplored.magnolia_woodland": {
+    "en": "Magnolia Woodland",
+    "en_changed": false,
+    "ja": "モクレンの森"
+  },
+  "biome.regions_unexplored.maple_forest": {
+    "en": "Maple Forest",
+    "en_changed": false,
+    "ja": "カエデの森"
+  },
+  "biome.regions_unexplored.marsh": {
+    "en": "Marsh",
+    "en_changed": false,
+    "ja": "沼地"
+  },
+  "biome.regions_unexplored.mauve_hills": {
+    "en": "Mauve Hills",
+    "en_changed": false,
+    "ja": "モーヴの丘"
+  },
+  "biome.regions_unexplored.mountains": {
+    "en": "Mountains",
+    "en_changed": false,
+    "ja": "山岳"
+  },
+  "biome.regions_unexplored.muddy_river": {
+    "en": "Muddy River",
+    "en_changed": false,
+    "ja": "ぬかるんだ川"
+  },
+  "biome.regions_unexplored.mycotoxic_undergrowth": {
+    "en": "Mycotoxic Undergrowth",
+    "en_changed": false,
+    "ja": "真菌毒の藪"
+  },
+  "biome.regions_unexplored.old_growth_bayou": {
+    "en": "Old Growth Bayou",
+    "en_changed": false,
+    "ja": "バイユーの原生林"
+  },
+  "biome.regions_unexplored.orchard": {
+    "en": "Orchard",
+    "en_changed": false,
+    "ja": "オーチャード"
+  },
+  "biome.regions_unexplored.outback": {
+    "en": "Outback",
+    "en_changed": false,
+    "ja": "奥地"
+  },
+  "biome.regions_unexplored.pine_slopes": {
+    "en": "Pine Slopes",
+    "en_changed": false,
+    "ja": "マツの斜面"
+  },
+  "biome.regions_unexplored.pine_taiga": {
+    "en": "Pine Taiga",
+    "en_changed": false,
+    "ja": "マツのタイガ"
+  },
+  "biome.regions_unexplored.poppy_fields": {
+    "en": "Poppy Fields",
+    "en_changed": false,
+    "ja": "ポピー畑"
+  },
+  "biome.regions_unexplored.prairie": {
+    "en": "Prairie",
+    "en_changed": false,
+    "ja": "大草原"
+  },
+  "biome.regions_unexplored.prismachasm": {
+    "en": "Prismachasm",
+    "en_changed": false,
+    "ja": "虹の裂け目"
+  },
+  "biome.regions_unexplored.pumpkin_fields": {
+    "en": "Pumpkin Fields",
+    "en_changed": false,
+    "ja": "カボチャ畑"
+  },
+  "biome.regions_unexplored.rainforest": {
+    "en": "Rainforest",
+    "en_changed": false,
+    "ja": "熱帯雨林"
+  },
+  "biome.regions_unexplored.redstone_abyss": {
+    "en": "Redstone Abyss",
+    "en_changed": false,
+    "ja": "レッドストーンアビス"
+  },
+  "biome.regions_unexplored.redstone_caves": {
+    "en": "Redstone Caves",
+    "en_changed": false,
+    "ja": "レッドストーンの洞窟"
+  },
+  "biome.regions_unexplored.redwoods": {
+    "en": "Redwoods",
+    "en_changed": false,
+    "ja": "セコイアの森"
+  },
+  "biome.regions_unexplored.rocky_meadow": {
+    "en": "Rocky Meadow",
+    "en_changed": false,
+    "ja": "岩だらけの草原"
+  },
+  "biome.regions_unexplored.rocky_reef": {
+    "en": "Rocky Reef",
+    "en_changed": false,
+    "ja": "岩礁"
+  },
+  "biome.regions_unexplored.saguaro_desert": {
+    "en": "Saguaro Desert",
+    "en_changed": false,
+    "ja": "サグアロ砂漠"
+  },
+  "biome.regions_unexplored.scorching_caves": {
+    "en": "Scorching Caves",
+    "en_changed": false,
+    "ja": "灼熱の洞窟"
+  },
+  "biome.regions_unexplored.shrubland": {
+    "en": "Shrubland",
+    "en_changed": false,
+    "ja": "低木地帯"
+  },
+  "biome.regions_unexplored.silver_birch_forest": {
+    "en": "Silver Birch Forest",
+    "en_changed": false,
+    "ja": "銀のシラカバの森"
+  },
+  "biome.regions_unexplored.sparse_rainforest": {
+    "en": "Sparse Rainforest",
+    "en_changed": false,
+    "ja": "まばらな熱帯雨林"
+  },
+  "biome.regions_unexplored.sparse_redwoods": {
+    "en": "Sparse Redwoods",
+    "en_changed": false,
+    "ja": "まばらなセコイアの森"
+  },
+  "biome.regions_unexplored.spires": {
+    "en": "Spires",
+    "en_changed": false,
+    "ja": "尖塔"
+  },
+  "biome.regions_unexplored.steppe": {
+    "en": "Steppe",
+    "en_changed": false,
+    "ja": "ステップ"
+  },
+  "biome.regions_unexplored.temperate_grove": {
+    "en": "Temperate Grove",
+    "en_changed": false,
+    "ja": "温帯林"
+  },
+  "biome.regions_unexplored.towering_cliffs": {
+    "en": "Towering Cliffs",
+    "en_changed": false,
+    "ja": "そびえ立つ崖"
+  },
+  "biome.regions_unexplored.tropical_river": {
+    "en": "Tropical River",
+    "en_changed": false,
+    "ja": "熱帯の川"
+  },
+  "biome.regions_unexplored.tropics": {
+    "en": "Tropics",
+    "en_changed": false,
+    "ja": "熱帯"
+  },
+  "biome.regions_unexplored.willow_forest": {
+    "en": "Willow Forest",
+    "en_changed": false,
+    "ja": "ヤナギの森"
+  },
+  "block.regions_unexplored.acacia_branch": {
+    "en": "Acacia Branch",
+    "en_changed": false,
+    "ja": "アカシアの枝"
+  },
+  "block.regions_unexplored.acacia_shrub": {
+    "en": "Acacia Shrub",
+    "en_changed": false,
+    "ja": "アカシアの低木"
+  },
+  "block.regions_unexplored.alpha_dandelion": {
+    "en": "Alpha Dandelion",
+    "en_changed": false,
+    "ja": "アルファタンポポ"
+  },
+  "block.regions_unexplored.alpha_grass_block": {
+    "en": "Alpha Grass Block",
+    "en_changed": false,
+    "ja": "アルファ草ブロック"
+  },
+  "block.regions_unexplored.alpha_leaves": {
+    "en": "Alpha Leaves",
+    "en_changed": false,
+    "ja": "アルファの葉"
+  },
+  "block.regions_unexplored.alpha_log": {
+    "en": "Alpha Log",
+    "en_changed": false,
+    "ja": "アルファの原木"
+  },
+  "block.regions_unexplored.alpha_planks": {
+    "en": "Alpha Planks",
+    "en_changed": false,
+    "ja": "アルファの木材"
+  },
+  "block.regions_unexplored.alpha_rose": {
+    "en": "Alpha Rose",
+    "en_changed": false,
+    "ja": "アルファバラ"
+  },
+  "block.regions_unexplored.alpha_sapling": {
+    "en": "Alpha Sapling",
+    "en_changed": false,
+    "ja": "アルファの苗木"
+  },
+  "block.regions_unexplored.alpha_slab": {
+    "en": "Alpha Slab",
+    "en_changed": false,
+    "ja": "アルファのハーフブロック"
+  },
+  "block.regions_unexplored.alpha_stairs": {
+    "en": "Alpha Stairs",
+    "en_changed": false,
+    "ja": "アルファの階段"
+  },
+  "block.regions_unexplored.apple_oak_leaves": {
+    "en": "Apple Oak Leaves",
+    "en_changed": false,
+    "ja": "アップルオークの葉"
+  },
+  "block.regions_unexplored.apple_oak_sapling": {
+    "en": "Apple Oak Sapling",
+    "en_changed": false,
+    "ja": "アップルオークの苗木"
+  },
+  "block.regions_unexplored.argillite": {
+    "en": "Argillite",
+    "en_changed": false,
+    "ja": "珪質粘土岩"
+  },
+  "block.regions_unexplored.argillite_grass_block": {
+    "en": "Argillite Grass Block",
+    "en_changed": false,
+    "ja": "草の生えた珪質粘土岩"
+  },
+  "block.regions_unexplored.ash": {
+    "en": "Ash",
+    "en_changed": false,
+    "ja": "灰"
+  },
+  "block.regions_unexplored.ash_vent": {
+    "en": "Ash Vent",
+    "en_changed": false,
+    "ja": "灰の噴出孔"
+  },
+  "block.regions_unexplored.ashen_dirt": {
+    "en": "Ashen Dirt",
+    "en_changed": false,
+    "ja": "灰を被った土"
+  },
+  "block.regions_unexplored.ashen_grass": {
+    "en": "Ashen Grass",
+    "en_changed": false,
+    "ja": "灰を被った草"
+  },
+  "block.regions_unexplored.ashen_leaves": {
+    "en": "Ashen Leaves",
+    "en_changed": false,
+    "ja": "灰の葉"
+  },
+  "block.regions_unexplored.ashen_log": {
+    "en": "Ashen Log",
+    "en_changed": false,
+    "ja": "灰の原木"
+  },
+  "block.regions_unexplored.ashen_sapling": {
+    "en": "Ashen Sapling",
+    "en_changed": false,
+    "ja": "灰の苗木"
+  },
+  "block.regions_unexplored.ashen_shrub": {
+    "en": "Ashen Shrub",
+    "en_changed": false,
+    "ja": "灰の低木"
+  },
+  "block.regions_unexplored.ashen_wood": {
+    "en": "Ashen Wood",
+    "en_changed": false,
+    "ja": "灰の木"
+  },
+  "block.regions_unexplored.aster": {
+    "en": "Aster",
+    "en_changed": false,
+    "ja": "アスター"
+  },
+  "block.regions_unexplored.bamboo_leaves": {
+    "en": "Bamboo Leaves",
+    "en_changed": false,
+    "ja": "竹の葉"
+  },
+  "block.regions_unexplored.bamboo_log": {
+    "en": "Bamboo Log",
+    "en_changed": false,
+    "ja": "太い竹"
+  },
+  "block.regions_unexplored.bamboo_sapling": {
+    "en": "Bamboo Sapling",
+    "en_changed": false,
+    "ja": "竹の苗木"
+  },
+  "block.regions_unexplored.baobab_branch": {
+    "en": "Baobab Branch",
+    "en_changed": false,
+    "ja": "バオバブの枝"
+  },
+  "block.regions_unexplored.baobab_button": {
+    "en": "Baobab Button",
+    "en_changed": false,
+    "ja": "バオバブのボタン"
+  },
+  "block.regions_unexplored.baobab_door": {
+    "en": "Baobab Door",
+    "en_changed": false,
+    "ja": "バオバブのドア"
+  },
+  "block.regions_unexplored.baobab_fence": {
+    "en": "Baobab Fence",
+    "en_changed": false,
+    "ja": "バオバブのフェンス"
+  },
+  "block.regions_unexplored.baobab_fence_gate": {
+    "en": "Baobab Fence Gate",
+    "en_changed": false,
+    "ja": "バオバブのフェンスゲート"
+  },
+  "block.regions_unexplored.baobab_hanging_sign": {
+    "en": "Baobab Hanging Sign",
+    "en_changed": false,
+    "ja": "バオバブの吊り看板"
+  },
+  "block.regions_unexplored.baobab_leaves": {
+    "en": "Baobab Leaves",
+    "en_changed": false,
+    "ja": "バオバブの葉"
+  },
+  "block.regions_unexplored.baobab_log": {
+    "en": "Baobab Log",
+    "en_changed": false,
+    "ja": "バオバブの原木"
+  },
+  "block.regions_unexplored.baobab_planks": {
+    "en": "Baobab Planks",
+    "en_changed": false,
+    "ja": "バオバブの木材"
+  },
+  "block.regions_unexplored.baobab_pressure_plate": {
+    "en": "Baobab Pressure Plate",
+    "en_changed": false,
+    "ja": "バオバブの感圧板"
+  },
+  "block.regions_unexplored.baobab_sapling": {
+    "en": "Baobab Sapling",
+    "en_changed": false,
+    "ja": "バオバブの苗木"
+  },
+  "block.regions_unexplored.baobab_shrub": {
+    "en": "Baobab Shrub",
+    "en_changed": false,
+    "ja": "バオバブの低木"
+  },
+  "block.regions_unexplored.baobab_sign": {
+    "en": "Baobab Sign",
+    "en_changed": false,
+    "ja": "バオバブの看板"
+  },
+  "block.regions_unexplored.baobab_slab": {
+    "en": "Baobab Slab",
+    "en_changed": false,
+    "ja": "バオバブのハーフブロック"
+  },
+  "block.regions_unexplored.baobab_stairs": {
+    "en": "Baobab Stairs",
+    "en_changed": false,
+    "ja": "バオバブの階段"
+  },
+  "block.regions_unexplored.baobab_trapdoor": {
+    "en": "Baobab Trapdoor",
+    "en_changed": false,
+    "ja": "バオバブのトラップドア"
+  },
+  "block.regions_unexplored.baobab_wood": {
+    "en": "Baobab Wood",
+    "en_changed": false,
+    "ja": "バオバブの木"
+  },
+  "block.regions_unexplored.barley": {
+    "en": "Barley",
+    "en_changed": false,
+    "ja": "大麦"
+  },
+  "block.regions_unexplored.barrel_cactus": {
+    "en": "Barrel Cactus",
+    "en_changed": false,
+    "ja": "タマサボテン"
+  },
+  "block.regions_unexplored.birch_branch": {
+    "en": "Birch Branch",
+    "en_changed": false,
+    "ja": "シラカバの枝"
+  },
+  "block.regions_unexplored.birch_shrub": {
+    "en": "Birch Shrub",
+    "en_changed": false,
+    "ja": "シラカバの低木"
+  },
+  "block.regions_unexplored.black_painted_planks": {
+    "en": "Black Painted Planks",
+    "en_changed": false,
+    "ja": "黒色に塗られた木材"
+  },
+  "block.regions_unexplored.black_painted_slab": {
+    "en": "Black Painted Slab",
+    "en_changed": false,
+    "ja": "黒色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.black_painted_stairs": {
+    "en": "Black Painted Stairs",
+    "en_changed": false,
+    "ja": "黒色に塗られた階段"
+  },
+  "block.regions_unexplored.black_snowbelle": {
+    "en": "Black Snowbelle",
+    "en_changed": false,
+    "ja": "黒色のスノーベル"
+  },
+  "block.regions_unexplored.blackstone_cluster": {
+    "en": "Blackstone Cluster",
+    "en_changed": false,
+    "ja": "ブラックストーンの塊"
+  },
+  "block.regions_unexplored.blackwood_branch": {
+    "en": "Blackwood Branch",
+    "en_changed": false,
+    "ja": "黒い木の枝"
+  },
+  "block.regions_unexplored.blackwood_button": {
+    "en": "Blackwood Button",
+    "en_changed": false,
+    "ja": "黒い木のボタン"
+  },
+  "block.regions_unexplored.blackwood_door": {
+    "en": "Blackwood Door",
+    "en_changed": false,
+    "ja": "黒い木のドア"
+  },
+  "block.regions_unexplored.blackwood_fence": {
+    "en": "Blackwood Fence",
+    "en_changed": false,
+    "ja": "黒い木のフェンス"
+  },
+  "block.regions_unexplored.blackwood_fence_gate": {
+    "en": "Blackwood Fence Gate",
+    "en_changed": false,
+    "ja": "黒い木のフェンスゲート"
+  },
+  "block.regions_unexplored.blackwood_hanging_sign": {
+    "en": "Blackwood Hanging Sign",
+    "en_changed": false,
+    "ja": "黒い木の吊り看板"
+  },
+  "block.regions_unexplored.blackwood_leaves": {
+    "en": "Blackwood Leaves",
+    "en_changed": false,
+    "ja": "黒い木の葉"
+  },
+  "block.regions_unexplored.blackwood_log": {
+    "en": "Blackwood Log",
+    "en_changed": false,
+    "ja": "黒い木の原木"
+  },
+  "block.regions_unexplored.blackwood_planks": {
+    "en": "Blackwood Planks",
+    "en_changed": false,
+    "ja": "黒い木の木材"
+  },
+  "block.regions_unexplored.blackwood_pressure_plate": {
+    "en": "Blackwood Pressure Plate",
+    "en_changed": false,
+    "ja": "黒い木の感圧板"
+  },
+  "block.regions_unexplored.blackwood_sapling": {
+    "en": "Blackwood Sapling",
+    "en_changed": false,
+    "ja": "黒い木の苗木"
+  },
+  "block.regions_unexplored.blackwood_shrub": {
+    "en": "Blackwood Shrub",
+    "en_changed": false,
+    "ja": "黒い木の低木"
+  },
+  "block.regions_unexplored.blackwood_sign": {
+    "en": "Blackwood Sign",
+    "en_changed": false,
+    "ja": "黒い木の看板"
+  },
+  "block.regions_unexplored.blackwood_slab": {
+    "en": "Blackwood Slab",
+    "en_changed": false,
+    "ja": "黒い木のハーフブロック"
+  },
+  "block.regions_unexplored.blackwood_stairs": {
+    "en": "Blackwood Stairs",
+    "en_changed": false,
+    "ja": "黒い木の階段"
+  },
+  "block.regions_unexplored.blackwood_trapdoor": {
+    "en": "Blackwood Trapdoor",
+    "en_changed": false,
+    "ja": "黒い木のトラップドア"
+  },
+  "block.regions_unexplored.blackwood_wood": {
+    "en": "Blackwood Wood",
+    "en_changed": false,
+    "ja": "黒い木"
+  },
+  "block.regions_unexplored.bladed_grass": {
+    "en": "Bladed Grass",
+    "en_changed": false,
+    "ja": "太い草"
+  },
+  "block.regions_unexplored.bladed_tall_grass": {
+    "en": "Bladed Tall Grass",
+    "en_changed": false,
+    "ja": "背の高い太い草"
+  },
+  "block.regions_unexplored.bleeding_heart": {
+    "en": "Bleeding Heart",
+    "en_changed": false,
+    "ja": "ケマンソウ"
+  },
+  "block.regions_unexplored.blue_bioshroom": {
+    "en": "Blue Bioshroom",
+    "en_changed": false,
+    "ja": "青色のバイオシュルーム"
+  },
+  "block.regions_unexplored.blue_bioshroom_block": {
+    "en": "Blue Bioshroom Block",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームブロック"
+  },
+  "block.regions_unexplored.blue_bioshroom_button": {
+    "en": "Blue Bioshroom Button",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームのボタン"
+  },
+  "block.regions_unexplored.blue_bioshroom_door": {
+    "en": "Blue Bioshroom Door",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームのドア"
+  },
+  "block.regions_unexplored.blue_bioshroom_fence": {
+    "en": "Blue Bioshroom Fence",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームのフェンス"
+  },
+  "block.regions_unexplored.blue_bioshroom_fence_gate": {
+    "en": "Blue Bioshroom Fence Gate",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームのフェンスゲート"
+  },
+  "block.regions_unexplored.blue_bioshroom_hanging_sign": {
+    "en": "Blue Bioshroom Hanging Sign",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームの吊り看板"
+  },
+  "block.regions_unexplored.blue_bioshroom_hyphae": {
+    "en": "Blue Bioshroom Hyphae",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームの菌糸"
+  },
+  "block.regions_unexplored.blue_bioshroom_planks": {
+    "en": "Blue Bioshroom Planks",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームの木材"
+  },
+  "block.regions_unexplored.blue_bioshroom_pressure_plate": {
+    "en": "Blue Bioshroom Pressure Plate",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームの感圧板"
+  },
+  "block.regions_unexplored.blue_bioshroom_sign": {
+    "en": "Blue Bioshroom Sign",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームの看板"
+  },
+  "block.regions_unexplored.blue_bioshroom_slab": {
+    "en": "Blue Bioshroom Slab",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームのハーフブロック"
+  },
+  "block.regions_unexplored.blue_bioshroom_stairs": {
+    "en": "Blue Bioshroom Stairs",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームの階段"
+  },
+  "block.regions_unexplored.blue_bioshroom_stem": {
+    "en": "Blue Bioshroom Stem",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームの幹"
+  },
+  "block.regions_unexplored.blue_bioshroom_trapdoor": {
+    "en": "Blue Bioshroom Trapdoor",
+    "en_changed": false,
+    "ja": "青色のバイオシュルームのトラップドア"
+  },
+  "block.regions_unexplored.blue_lupine": {
+    "en": "Blue Lupine",
+    "en_changed": false,
+    "ja": "青色のルピナス"
+  },
+  "block.regions_unexplored.blue_magnolia_flowers": {
+    "en": "Blue Magnolia Flowers",
+    "en_changed": false,
+    "ja": "青色のモクレンの花"
+  },
+  "block.regions_unexplored.blue_magnolia_leaves": {
+    "en": "Blue Magnolia Leaves",
+    "en_changed": false,
+    "ja": "青色のモクレンの葉"
+  },
+  "block.regions_unexplored.blue_magnolia_sapling": {
+    "en": "Blue Magnolia Sapling",
+    "en_changed": false,
+    "ja": "青色のモクレンの苗木"
+  },
+  "block.regions_unexplored.blue_magnolia_shrub": {
+    "en": "Blue Magnolia Shrub",
+    "en_changed": false,
+    "ja": "青色のモクレンの低木"
+  },
+  "block.regions_unexplored.blue_painted_planks": {
+    "en": "Blue Painted Planks",
+    "en_changed": false,
+    "ja": "青色に塗られた木材"
+  },
+  "block.regions_unexplored.blue_painted_slab": {
+    "en": "Blue Painted Slab",
+    "en_changed": false,
+    "ja": "青色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.blue_painted_stairs": {
+    "en": "Blue Painted Stairs",
+    "en_changed": false,
+    "ja": "青色に塗られた階段"
+  },
+  "block.regions_unexplored.blue_snowbelle": {
+    "en": "Blue Snowbelle",
+    "en_changed": false,
+    "ja": "青色のスノーベル"
+  },
+  "block.regions_unexplored.brimsprout": {
+    "en": "Brimsprout",
+    "en_changed": false,
+    "ja": "あふれる芽"
+  },
+  "block.regions_unexplored.brimsprout_nylium": {
+    "en": "Brimsprout Nylium",
+    "en_changed": false,
+    "ja": "あふれるナイリウム"
+  },
+  "block.regions_unexplored.brimwood_button": {
+    "en": "Brimwood Button",
+    "en_changed": false,
+    "ja": "ブリムウッドのボタン"
+  },
+  "block.regions_unexplored.brimwood_door": {
+    "en": "Brimwood Door",
+    "en_changed": false,
+    "ja": "ブリムウッドのドア"
+  },
+  "block.regions_unexplored.brimwood_fence": {
+    "en": "Brimwood Fence",
+    "en_changed": false,
+    "ja": "ブリムウッドのフェンス"
+  },
+  "block.regions_unexplored.brimwood_fence_gate": {
+    "en": "Brimwood Fence Gate",
+    "en_changed": false,
+    "ja": "ブリムウッドのフェンスゲート"
+  },
+  "block.regions_unexplored.brimwood_hanging_sign": {
+    "en": "Brimwood Hanging Sign",
+    "en_changed": false,
+    "ja": "ブリムウッドの吊り看板"
+  },
+  "block.regions_unexplored.brimwood_leaves": {
+    "en": "Brimwood Leaves",
+    "en_changed": false,
+    "ja": "ブリムウッドの葉"
+  },
+  "block.regions_unexplored.brimwood_log": {
+    "en": "Brimwood Log",
+    "en_changed": false,
+    "ja": "ブリムウッドの原木"
+  },
+  "block.regions_unexplored.brimwood_log_magma": {
+    "en": "Brimwood Log Magma",
+    "en_changed": false,
+    "ja": "マグマが流れているブリムウッドの原木"
+  },
+  "block.regions_unexplored.brimwood_planks": {
+    "en": "Brimwood Planks",
+    "en_changed": false,
+    "ja": "ブリムウッドの木材"
+  },
+  "block.regions_unexplored.brimwood_pressure_plate": {
+    "en": "Brimwood Pressure Plate",
+    "en_changed": false,
+    "ja": "ブリムウッドの感圧板"
+  },
+  "block.regions_unexplored.brimwood_sapling": {
+    "en": "Brimwood Sapling",
+    "en_changed": false,
+    "ja": "ブリムウッドの苗木"
+  },
+  "block.regions_unexplored.brimwood_shrub": {
+    "en": "Brimwood Shrub",
+    "en_changed": false,
+    "ja": "ブリムウッドの低木"
+  },
+  "block.regions_unexplored.brimwood_sign": {
+    "en": "Brimwood Sign",
+    "en_changed": false,
+    "ja": "ブリムウッドの看板"
+  },
+  "block.regions_unexplored.brimwood_slab": {
+    "en": "Brimwood Slab",
+    "en_changed": false,
+    "ja": "ブリムウッドのハーフブロック"
+  },
+  "block.regions_unexplored.brimwood_stairs": {
+    "en": "Brimwood Stairs",
+    "en_changed": false,
+    "ja": "ブリムウッドの階段"
+  },
+  "block.regions_unexplored.brimwood_trapdoor": {
+    "en": "Brimwood Trapdoor",
+    "en_changed": false,
+    "ja": "ブリムウッドのトラップドア"
+  },
+  "block.regions_unexplored.brimwood_wood": {
+    "en": "Brimwood Wood",
+    "en_changed": false,
+    "ja": "ブリムウッドの木"
+  },
+  "block.regions_unexplored.brown_painted_planks": {
+    "en": "Brown Painted Planks",
+    "en_changed": false,
+    "ja": "茶色に塗られた木材"
+  },
+  "block.regions_unexplored.brown_painted_slab": {
+    "en": "Brown Painted Slab",
+    "en_changed": false,
+    "ja": "茶色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.brown_painted_stairs": {
+    "en": "Brown Painted Stairs",
+    "en_changed": false,
+    "ja": "茶色に塗られた階段"
+  },
+  "block.regions_unexplored.brown_snowbelle": {
+    "en": "Brown Snowbelle",
+    "en_changed": false,
+    "ja": "茶色のスノーベル"
+  },
+  "block.regions_unexplored.cactus_flower": {
+    "en": "Cactus Flower",
+    "en_changed": false,
+    "ja": "サボテンの花"
+  },
+  "block.regions_unexplored.cattail": {
+    "en": "Cattail",
+    "en_changed": false,
+    "ja": "ガマ"
+  },
+  "block.regions_unexplored.cave_hyssop": {
+    "en": "Cave Hyssop",
+    "en_changed": false,
+    "ja": "ケイブヒソップ"
+  },
+  "block.regions_unexplored.chalk": {
+    "en": "Chalk",
+    "en_changed": false,
+    "ja": "チョーク"
+  },
+  "block.regions_unexplored.chalk_brick_slab": {
+    "en": "Chalk Brick Slab",
+    "en_changed": false,
+    "ja": "チョークレンガのハーフブロック"
+  },
+  "block.regions_unexplored.chalk_brick_stairs": {
+    "en": "Chalk Brick Stairs",
+    "en_changed": false,
+    "ja": "チョークレンガの階段"
+  },
+  "block.regions_unexplored.chalk_bricks": {
+    "en": "Chalk Bricks",
+    "en_changed": false,
+    "ja": "チョークレンガ"
+  },
+  "block.regions_unexplored.chalk_grass_block": {
+    "en": "Chalk Grass Block",
+    "en_changed": false,
+    "ja": "草の生えたチョーク"
+  },
+  "block.regions_unexplored.chalk_pillar": {
+    "en": "Chalk Pillar",
+    "en_changed": false,
+    "ja": "チョークの柱"
+  },
+  "block.regions_unexplored.chalk_slab": {
+    "en": "Chalk Slab",
+    "en_changed": false,
+    "ja": "チョークのハーフブロック"
+  },
+  "block.regions_unexplored.chalk_stairs": {
+    "en": "Chalk Stairs",
+    "en_changed": false,
+    "ja": "チョークの階段"
+  },
+  "block.regions_unexplored.cherry_branch": {
+    "en": "Cherry Branch",
+    "en_changed": false,
+    "ja": "サクラの枝"
+  },
+  "block.regions_unexplored.cherry_shrub": {
+    "en": "Cherry Shrub",
+    "en_changed": false,
+    "ja": "サクラの低木"
+  },
+  "block.regions_unexplored.clover": {
+    "en": "Clover",
+    "en_changed": false,
+    "ja": "クローバー"
+  },
+  "block.regions_unexplored.cobalt_button": {
+    "en": "Cobalt Button",
+    "en_changed": false,
+    "ja": "コバルトのボタン"
+  },
+  "block.regions_unexplored.cobalt_door": {
+    "en": "Cobalt Door",
+    "en_changed": false,
+    "ja": "コバルトのドア"
+  },
+  "block.regions_unexplored.cobalt_earlight": {
+    "en": "Cobalt Earlight",
+    "en_changed": false,
+    "ja": "コバルトのイヤーライト"
+  },
+  "block.regions_unexplored.cobalt_fence": {
+    "en": "Cobalt Fence",
+    "en_changed": false,
+    "ja": "コバルトのフェンス"
+  },
+  "block.regions_unexplored.cobalt_fence_gate": {
+    "en": "Cobalt Fence Gate",
+    "en_changed": false,
+    "ja": "コバルトのフェンスゲート"
+  },
+  "block.regions_unexplored.cobalt_hanging_sign": {
+    "en": "Cobalt Hanging Sign",
+    "en_changed": false,
+    "ja": "コバルトの吊り看板"
+  },
+  "block.regions_unexplored.cobalt_log": {
+    "en": "Cobalt Log",
+    "en_changed": false,
+    "ja": "コバルトの原木"
+  },
+  "block.regions_unexplored.cobalt_nylium": {
+    "en": "Cobalt Nylium",
+    "en_changed": false,
+    "ja": "コバルトのナイリウム"
+  },
+  "block.regions_unexplored.cobalt_obsidian": {
+    "en": "Cobalt Obsidian",
+    "en_changed": false,
+    "ja": "コバルトの黒曜石"
+  },
+  "block.regions_unexplored.cobalt_planks": {
+    "en": "Cobalt Planks",
+    "en_changed": false,
+    "ja": "コバルトの木材"
+  },
+  "block.regions_unexplored.cobalt_pressure_plate": {
+    "en": "Cobalt Pressure Plate",
+    "en_changed": false,
+    "ja": "コバルトの感圧板"
+  },
+  "block.regions_unexplored.cobalt_roots": {
+    "en": "Cobalt Roots",
+    "en_changed": false,
+    "ja": "コバルトの根"
+  },
+  "block.regions_unexplored.cobalt_sapling": {
+    "en": "Cobalt Sapling",
+    "en_changed": false,
+    "ja": "コバルトの苗木"
+  },
+  "block.regions_unexplored.cobalt_sign": {
+    "en": "Cobalt Sign",
+    "en_changed": false,
+    "ja": "コバルトの看板"
+  },
+  "block.regions_unexplored.cobalt_slab": {
+    "en": "Cobalt Slab",
+    "en_changed": false,
+    "ja": "コバルトのハーフブロック"
+  },
+  "block.regions_unexplored.cobalt_stairs": {
+    "en": "Cobalt Stairs",
+    "en_changed": false,
+    "ja": "コバルトの階段"
+  },
+  "block.regions_unexplored.cobalt_trapdoor": {
+    "en": "Cobalt Trapdoor",
+    "en_changed": false,
+    "ja": "コバルトのトラップドア"
+  },
+  "block.regions_unexplored.cobalt_webbing": {
+    "en": "Cobalt Webbing",
+    "en_changed": false,
+    "ja": "コバルトの網"
+  },
+  "block.regions_unexplored.cobalt_wood": {
+    "en": "Cobalt Wood",
+    "en_changed": false,
+    "ja": "コバルトの木"
+  },
+  "block.regions_unexplored.corpse_flower": {
+    "en": "Corpse Flower",
+    "en_changed": false,
+    "ja": "ショクダイオオコンニャク"
+  },
+  "block.regions_unexplored.cyan_painted_planks": {
+    "en": "Cyan Painted Planks",
+    "en_changed": false,
+    "ja": "青緑色に塗られた木材"
+  },
+  "block.regions_unexplored.cyan_painted_slab": {
+    "en": "Cyan Painted Slab",
+    "en_changed": false,
+    "ja": "青緑色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.cyan_painted_stairs": {
+    "en": "Cyan Painted Stairs",
+    "en_changed": false,
+    "ja": "青緑色に塗られた階段"
+  },
+  "block.regions_unexplored.cyan_snowbelle": {
+    "en": "Cyan Snowbelle",
+    "en_changed": false,
+    "ja": "青緑色のスノーベル"
+  },
+  "block.regions_unexplored.cypress_branch": {
+    "en": "Cypress Branch",
+    "en_changed": false,
+    "ja": "ヒノキの枝"
+  },
+  "block.regions_unexplored.cypress_button": {
+    "en": "Cypress Button",
+    "en_changed": false,
+    "ja": "ヒノキのボタン"
+  },
+  "block.regions_unexplored.cypress_door": {
+    "en": "Cypress Door",
+    "en_changed": false,
+    "ja": "ヒノキのドア"
+  },
+  "block.regions_unexplored.cypress_fence": {
+    "en": "Cypress Fence",
+    "en_changed": false,
+    "ja": "ヒノキのフェンス"
+  },
+  "block.regions_unexplored.cypress_fence_gate": {
+    "en": "Cypress Fence Gate",
+    "en_changed": false,
+    "ja": "ヒノキのフェンスゲート"
+  },
+  "block.regions_unexplored.cypress_hanging_sign": {
+    "en": "Cypress Hanging Sign",
+    "en_changed": false,
+    "ja": "ヒノキの吊り看板"
+  },
+  "block.regions_unexplored.cypress_leaves": {
+    "en": "Cypress Leaves",
+    "en_changed": false,
+    "ja": "ヒノキの葉"
+  },
+  "block.regions_unexplored.cypress_log": {
+    "en": "Cypress Log",
+    "en_changed": false,
+    "ja": "ヒノキの原木"
+  },
+  "block.regions_unexplored.cypress_planks": {
+    "en": "Cypress Planks",
+    "en_changed": false,
+    "ja": "ヒノキの木材"
+  },
+  "block.regions_unexplored.cypress_pressure_plate": {
+    "en": "Cypress Pressure Plate",
+    "en_changed": false,
+    "ja": "ヒノキの感圧板"
+  },
+  "block.regions_unexplored.cypress_sapling": {
+    "en": "Cypress Sapling",
+    "en_changed": false,
+    "ja": "ヒノキの苗木"
+  },
+  "block.regions_unexplored.cypress_shrub": {
+    "en": "Cypress Shrub",
+    "en_changed": false,
+    "ja": "ヒノキの低木"
+  },
+  "block.regions_unexplored.cypress_sign": {
+    "en": "Cypress Sign",
+    "en_changed": false,
+    "ja": "ヒノキの看板"
+  },
+  "block.regions_unexplored.cypress_slab": {
+    "en": "Cypress Slab",
+    "en_changed": false,
+    "ja": "ヒノキのハーフブロック"
+  },
+  "block.regions_unexplored.cypress_stairs": {
+    "en": "Cypress Stairs",
+    "en_changed": false,
+    "ja": "ヒノキの階段"
+  },
+  "block.regions_unexplored.cypress_trapdoor": {
+    "en": "Cypress Trapdoor",
+    "en_changed": false,
+    "ja": "ヒノキのトラップドア"
+  },
+  "block.regions_unexplored.cypress_wood": {
+    "en": "Cypress Wood",
+    "en_changed": false,
+    "ja": "ヒノキの木"
+  },
+  "block.regions_unexplored.daisy": {
+    "en": "Daisy",
+    "en_changed": false,
+    "ja": "デイジー"
+  },
+  "block.regions_unexplored.dark_oak_branch": {
+    "en": "Dark Oak Branch",
+    "en_changed": false,
+    "ja": "ダークオークの枝"
+  },
+  "block.regions_unexplored.dark_oak_shrub": {
+    "en": "Dark Oak Shrub",
+    "en_changed": false,
+    "ja": "ダークオークの低木"
+  },
+  "block.regions_unexplored.day_lily": {
+    "en": "Day Lily",
+    "en_changed": false,
+    "ja": "ヘメロカリス"
+  },
+  "block.regions_unexplored.dead_branch": {
+    "en": "Dead Branch",
+    "en_changed": false,
+    "ja": "枯れた木の枝"
+  },
+  "block.regions_unexplored.dead_button": {
+    "en": "Dead Button",
+    "en_changed": false,
+    "ja": "枯れた木のボタン"
+  },
+  "block.regions_unexplored.dead_door": {
+    "en": "Dead Door",
+    "en_changed": false,
+    "ja": "枯れた木のドア"
+  },
+  "block.regions_unexplored.dead_fence": {
+    "en": "Dead Fence",
+    "en_changed": false,
+    "ja": "枯れた木のフェンス"
+  },
+  "block.regions_unexplored.dead_fence_gate": {
+    "en": "Dead Fence Gate",
+    "en_changed": false,
+    "ja": "枯れた木のフェンスゲート"
+  },
+  "block.regions_unexplored.dead_hanging_sign": {
+    "en": "Dead Hanging Sign",
+    "en_changed": false,
+    "ja": "枯れた木の吊り看板"
+  },
+  "block.regions_unexplored.dead_leaves": {
+    "en": "Dead Leaves",
+    "en_changed": false,
+    "ja": "枯れた木の葉"
+  },
+  "block.regions_unexplored.dead_log": {
+    "en": "Dead Log",
+    "en_changed": false,
+    "ja": "枯れた木の原木"
+  },
+  "block.regions_unexplored.dead_pine_leaves": {
+    "en": "Dead Pine Leaves",
+    "en_changed": false,
+    "ja": "枯れたマツの葉"
+  },
+  "block.regions_unexplored.dead_pine_sapling": {
+    "en": "Dead Pine Sapling",
+    "en_changed": false,
+    "ja": "枯れたマツの苗木"
+  },
+  "block.regions_unexplored.dead_pine_shrub": {
+    "en": "Dead Pine Shrub",
+    "en_changed": false,
+    "ja": "枯れたマツの低木"
+  },
+  "block.regions_unexplored.dead_planks": {
+    "en": "Dead Planks",
+    "en_changed": false,
+    "ja": "枯れた木の木材"
+  },
+  "block.regions_unexplored.dead_pressure_plate": {
+    "en": "Dead Pressure Plate",
+    "en_changed": false,
+    "ja": "枯れた木の感圧板"
+  },
+  "block.regions_unexplored.dead_sapling": {
+    "en": "Dead Sapling",
+    "en_changed": false,
+    "ja": "枯れた木の苗木"
+  },
+  "block.regions_unexplored.dead_shrub": {
+    "en": "Dead Shrub",
+    "en_changed": false,
+    "ja": "枯れた低木"
+  },
+  "block.regions_unexplored.dead_sign": {
+    "en": "Dead Sign",
+    "en_changed": false,
+    "ja": "枯れた木の看板"
+  },
+  "block.regions_unexplored.dead_slab": {
+    "en": "Dead Slab",
+    "en_changed": false,
+    "ja": "枯れた木のハーフブロック"
+  },
+  "block.regions_unexplored.dead_stairs": {
+    "en": "Dead Stairs",
+    "en_changed": false,
+    "ja": "枯れた木の階段"
+  },
+  "block.regions_unexplored.dead_steppe_shrub": {
+    "en": "Dead Steppe Shrub",
+    "en_changed": false,
+    "ja": "枯れた茂み"
+  },
+  "block.regions_unexplored.dead_trapdoor": {
+    "en": "Dead Trapdoor",
+    "en_changed": false,
+    "ja": "枯れた木のトラップドア"
+  },
+  "block.regions_unexplored.dead_wood": {
+    "en": "Dead Wood",
+    "en_changed": false,
+    "ja": "枯れた木"
+  },
+  "block.regions_unexplored.deepslate_grass_block": {
+    "en": "Deepslate Grass Block",
+    "en_changed": false,
+    "ja": "草の生えたディープスレート"
+  },
+  "block.regions_unexplored.deepslate_prismoss": {
+    "en": "Deepslate Prismoss",
+    "en_changed": false,
+    "ja": "プリズモスの生えたディープスレート"
+  },
+  "block.regions_unexplored.deepslate_viridescent_nylium": {
+    "en": "Deepslate Viridescent Nylium",
+    "en_changed": false,
+    "ja": "淡緑のナイリウムのディープスレート"
+  },
+  "block.regions_unexplored.dorcel": {
+    "en": "Dorcel",
+    "en_changed": false,
+    "ja": "ドーセル"
+  },
+  "block.regions_unexplored.dropleaf": {
+    "en": "Dropleaf",
+    "en_changed": false,
+    "ja": "ドロップリーフ"
+  },
+  "block.regions_unexplored.duckweed": {
+    "en": "Duckweed",
+    "en_changed": false,
+    "ja": "ウキクサ"
+  },
+  "block.regions_unexplored.duskmelon": {
+    "en": "Duskmelon Slice",
+    "en_changed": false,
+    "ja": "ダスクメロンの薄切り"
+  },
+  "block.regions_unexplored.dusktrap": {
+    "en": "Dusktrap",
+    "en_changed": false,
+    "ja": "ダスクトラップ"
+  },
+  "block.regions_unexplored.elephant_ear": {
+    "en": "Elephant Ear",
+    "en_changed": false,
+    "ja": "エレファントイヤー"
+  },
+  "block.regions_unexplored.enchanted_birch_leaf_pile": {
+    "en": "Enchanted Birch Leaf Pile",
+    "en_changed": false,
+    "ja": "エンチャントされたシラカバの落ち葉"
+  },
+  "block.regions_unexplored.enchanted_birch_leaves": {
+    "en": "Enchanted Birch Leaves",
+    "en_changed": false,
+    "ja": "エンチャントされたシラカバの葉"
+  },
+  "block.regions_unexplored.enchanted_birch_sapling": {
+    "en": "Enchanted Birch Sapling",
+    "en_changed": false,
+    "ja": "エンチャントされたシラカバの苗木"
+  },
+  "block.regions_unexplored.enchanted_birch_shrub": {
+    "en": "Enchanted Birch Shrub",
+    "en_changed": false,
+    "ja": "エンチャントされたシラカバの低木"
+  },
+  "block.regions_unexplored.eucalyptus_branch": {
+    "en": "Eucalyptus Branch",
+    "en_changed": false,
+    "ja": "ユーカリの枝"
+  },
+  "block.regions_unexplored.eucalyptus_button": {
+    "en": "Eucalyptus Button",
+    "en_changed": false,
+    "ja": "ユーカリのボタン"
+  },
+  "block.regions_unexplored.eucalyptus_door": {
+    "en": "Eucalyptus Door",
+    "en_changed": false,
+    "ja": "ユーカリのドア"
+  },
+  "block.regions_unexplored.eucalyptus_fence": {
+    "en": "Eucalyptus Fence",
+    "en_changed": false,
+    "ja": "ユーカリのフェンス"
+  },
+  "block.regions_unexplored.eucalyptus_fence_gate": {
+    "en": "Eucalyptus Fence Gate",
+    "en_changed": false,
+    "ja": "ユーカリのフェンスゲート"
+  },
+  "block.regions_unexplored.eucalyptus_hanging_sign": {
+    "en": "Eucalyptus Hanging Sign",
+    "en_changed": false,
+    "ja": "ユーカリの吊り看板"
+  },
+  "block.regions_unexplored.eucalyptus_leaves": {
+    "en": "Eucalyptus Leaves",
+    "en_changed": false,
+    "ja": "ユーカリの葉"
+  },
+  "block.regions_unexplored.eucalyptus_log": {
+    "en": "Eucalyptus Log",
+    "en_changed": false,
+    "ja": "ユーカリの原木"
+  },
+  "block.regions_unexplored.eucalyptus_planks": {
+    "en": "Eucalyptus Planks",
+    "en_changed": false,
+    "ja": "ユーカリの木材"
+  },
+  "block.regions_unexplored.eucalyptus_pressure_plate": {
+    "en": "Eucalyptus Pressure Plate",
+    "en_changed": false,
+    "ja": "ユーカリの感圧板"
+  },
+  "block.regions_unexplored.eucalyptus_sapling": {
+    "en": "Eucalyptus Sapling",
+    "en_changed": false,
+    "ja": "ユーカリの苗木"
+  },
+  "block.regions_unexplored.eucalyptus_shrub": {
+    "en": "Eucalyptus Shrub",
+    "en_changed": false,
+    "ja": "ユーカリの低木"
+  },
+  "block.regions_unexplored.eucalyptus_sign": {
+    "en": "Eucalyptus Sign",
+    "en_changed": false,
+    "ja": "ユーカリの看板"
+  },
+  "block.regions_unexplored.eucalyptus_slab": {
+    "en": "Eucalyptus Slab",
+    "en_changed": false,
+    "ja": "ユーカリのハーフブロック"
+  },
+  "block.regions_unexplored.eucalyptus_stairs": {
+    "en": "Eucalyptus Stairs",
+    "en_changed": false,
+    "ja": "ユーカリの階段"
+  },
+  "block.regions_unexplored.eucalyptus_trapdoor": {
+    "en": "Eucalyptus Trapdoor",
+    "en_changed": false,
+    "ja": "ユーカリのトラップドア"
+  },
+  "block.regions_unexplored.eucalyptus_wood": {
+    "en": "Eucalyptus Wood",
+    "en_changed": false,
+    "ja": "ユーカリの木"
+  },
+  "block.regions_unexplored.felicia_daisy": {
+    "en": "Felicia Daisy",
+    "en_changed": false,
+    "ja": "ブルーデイジー"
+  },
+  "block.regions_unexplored.fireweed": {
+    "en": "Fireweed",
+    "en_changed": false,
+    "ja": "ヤナギラン"
+  },
+  "block.regions_unexplored.flowering_leaves": {
+    "en": "Flowering Leaves",
+    "en_changed": false,
+    "ja": "開花した葉"
+  },
+  "block.regions_unexplored.flowering_lily_pad": {
+    "en": "Flowering Lily Pad",
+    "en_changed": false,
+    "ja": "開花したスイレンの葉"
+  },
+  "block.regions_unexplored.flowering_sapling": {
+    "en": "Flowering Sapling",
+    "en_changed": false,
+    "ja": "開花した苗木"
+  },
+  "block.regions_unexplored.flowering_shrub": {
+    "en": "Flowering Shrub",
+    "en_changed": false,
+    "ja": "開花した低木"
+  },
+  "block.regions_unexplored.frozen_grass": {
+    "en": "Frozen Grass",
+    "en_changed": false,
+    "ja": "凍った草"
+  },
+  "block.regions_unexplored.giant_lily_pad": {
+    "en": "Giant Lily Pad",
+    "en_changed": false,
+    "ja": "巨大なスイレンの葉"
+  },
+  "block.regions_unexplored.glister_bulb": {
+    "en": "Glister Bulb",
+    "en_changed": false,
+    "ja": "きらめく球"
+  },
+  "block.regions_unexplored.glister_spire": {
+    "en": "Glister Spire",
+    "en_changed": false,
+    "ja": "きらめく細茎"
+  },
+  "block.regions_unexplored.glistering_bloom": {
+    "en": "Glistering Bloom",
+    "en_changed": false,
+    "ja": "きらめく花"
+  },
+  "block.regions_unexplored.glistering_fern": {
+    "en": "Glistering Fern",
+    "en_changed": false,
+    "ja": "きらめくシダ"
+  },
+  "block.regions_unexplored.glistering_ivy": {
+    "en": "Glistering Ivy",
+    "en_changed": false,
+    "ja": "きらめくツタ"
+  },
+  "block.regions_unexplored.glistering_nylium": {
+    "en": "Glistering Nylium",
+    "en_changed": false,
+    "ja": "きらめくナイリウム"
+  },
+  "block.regions_unexplored.glistering_sprout": {
+    "en": "Glistering Sprout",
+    "en_changed": false,
+    "ja": "きらめく芽"
+  },
+  "block.regions_unexplored.glistering_wart": {
+    "en": "Glistering Wart",
+    "en_changed": false,
+    "ja": "きらめくイボ"
+  },
+  "block.regions_unexplored.glowing_blue_bioshroom_block": {
+    "en": "Glowing Blue Bioshroom Block",
+    "en_changed": false,
+    "ja": "光る青色のバイオシュルームブロック"
+  },
+  "block.regions_unexplored.glowing_green_bioshroom_block": {
+    "en": "Glowing Green Bioshroom Block",
+    "en_changed": false,
+    "ja": "光る緑色のバイオシュルームブロック"
+  },
+  "block.regions_unexplored.glowing_pink_bioshroom_block": {
+    "en": "Glowing Pink Bioshroom Block",
+    "en_changed": false,
+    "ja": "光る桃色のバイオシュルームブロック"
+  },
+  "block.regions_unexplored.glowing_yellow_bioshroom_block": {
+    "en": "Glowing Yellow Bioshroom Block",
+    "en_changed": false,
+    "ja": "光る黄色のバイオシュルームブロック"
+  },
+  "block.regions_unexplored.golden_larch_leaves": {
+    "en": "Golden Larch Leaves",
+    "en_changed": false,
+    "ja": "金色のカラマツの葉"
+  },
+  "block.regions_unexplored.golden_larch_sapling": {
+    "en": "Golden Larch Sapling",
+    "en_changed": false,
+    "ja": "金色のカラマツの苗木"
+  },
+  "block.regions_unexplored.golden_larch_shrub": {
+    "en": "Golden Larch Shrub",
+    "en_changed": false,
+    "ja": "金色のカラマツの低木"
+  },
+  "block.regions_unexplored.gray_painted_planks": {
+    "en": "Gray Painted Planks",
+    "en_changed": false,
+    "ja": "灰色に塗られた木材"
+  },
+  "block.regions_unexplored.gray_painted_slab": {
+    "en": "Gray Painted Slab",
+    "en_changed": false,
+    "ja": "灰色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.gray_painted_stairs": {
+    "en": "Gray Painted Stairs",
+    "en_changed": false,
+    "ja": "灰色に塗られた階段"
+  },
+  "block.regions_unexplored.gray_snowbelle": {
+    "en": "Gray Snowbelle",
+    "en_changed": false,
+    "ja": "灰色のスノーベル"
+  },
+  "block.regions_unexplored.green_bioshroom": {
+    "en": "Green Bioshroom",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルーム"
+  },
+  "block.regions_unexplored.green_bioshroom_block": {
+    "en": "Green Bioshroom Block",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームブロック"
+  },
+  "block.regions_unexplored.green_bioshroom_button": {
+    "en": "Green Bioshroom Button",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームのボタン"
+  },
+  "block.regions_unexplored.green_bioshroom_door": {
+    "en": "Green Bioshroom Door",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームのドア"
+  },
+  "block.regions_unexplored.green_bioshroom_fence": {
+    "en": "Green Bioshroom Fence",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームのフェンス"
+  },
+  "block.regions_unexplored.green_bioshroom_fence_gate": {
+    "en": "Green Bioshroom Fence Gate",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームのフェンスゲート"
+  },
+  "block.regions_unexplored.green_bioshroom_hanging_sign": {
+    "en": "Green Bioshroom Hanging Sign",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームの吊り看板"
+  },
+  "block.regions_unexplored.green_bioshroom_hyphae": {
+    "en": "Green Bioshroom Hyphae",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームの菌糸"
+  },
+  "block.regions_unexplored.green_bioshroom_planks": {
+    "en": "Green Bioshroom Planks",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームの木材"
+  },
+  "block.regions_unexplored.green_bioshroom_pressure_plate": {
+    "en": "Green Bioshroom Pressure Plate",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームの感圧板"
+  },
+  "block.regions_unexplored.green_bioshroom_sign": {
+    "en": "Green Bioshroom Sign",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームの看板"
+  },
+  "block.regions_unexplored.green_bioshroom_slab": {
+    "en": "Green Bioshroom Slab",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームのハーフブロック"
+  },
+  "block.regions_unexplored.green_bioshroom_stairs": {
+    "en": "Green Bioshroom Stairs",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームの階段"
+  },
+  "block.regions_unexplored.green_bioshroom_stem": {
+    "en": "Green Bioshroom Stem",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームの幹"
+  },
+  "block.regions_unexplored.green_bioshroom_trapdoor": {
+    "en": "Green Bioshroom Trapdoor",
+    "en_changed": false,
+    "ja": "緑色のバイオシュルームのトラップドア"
+  },
+  "block.regions_unexplored.green_painted_planks": {
+    "en": "Green Painted Planks",
+    "en_changed": false,
+    "ja": "緑色に塗られた木材"
+  },
+  "block.regions_unexplored.green_painted_slab": {
+    "en": "Green Painted Slab",
+    "en_changed": false,
+    "ja": "緑色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.green_painted_stairs": {
+    "en": "Green Painted Stairs",
+    "en_changed": false,
+    "ja": "緑色に塗られた階段"
+  },
+  "block.regions_unexplored.green_snowbelle": {
+    "en": "Green Snowbelle",
+    "en_changed": false,
+    "ja": "緑色のスノーベル"
+  },
+  "block.regions_unexplored.hanging_earlight": {
+    "en": "Hanging Earlight Fruit",
+    "en_changed": false,
+    "ja": "垂れたイヤーライトの果実"
+  },
+  "block.regions_unexplored.hanging_prismarite": {
+    "en": "Hanging Prismarite",
+    "en_changed": false,
+    "ja": "垂れ下がったプリズマライト"
+  },
+  "block.regions_unexplored.hibiscus": {
+    "en": "Hibiscus",
+    "en_changed": false,
+    "ja": "ハイビスカス"
+  },
+  "block.regions_unexplored.hyacinth_bloom": {
+    "en": "Hyacinth Bloom",
+    "en_changed": false,
+    "ja": "咲いたヒヤシンス"
+  },
+  "block.regions_unexplored.hyacinth_flowers": {
+    "en": "Hyacinth Flowers",
+    "en_changed": false,
+    "ja": "ヒヤシンスの花"
+  },
+  "block.regions_unexplored.hyacinth_lamp": {
+    "en": "Hyacinth Lamp",
+    "en_changed": false,
+    "ja": "ヒヤシンスのランプ"
+  },
+  "block.regions_unexplored.hyssop": {
+    "en": "Hyssop",
+    "en_changed": false,
+    "ja": "ヒソップ"
+  },
+  "block.regions_unexplored.icicle": {
+    "en": "Icicle",
+    "en_changed": false,
+    "ja": "氷柱"
+  },
+  "block.regions_unexplored.joshua_beard": {
+    "en": "Joshua Beard",
+    "en_changed": false,
+    "ja": "ジョシュアのひげ"
+  },
+  "block.regions_unexplored.joshua_button": {
+    "en": "Joshua Button",
+    "en_changed": false,
+    "ja": "ジョシュアのボタン"
+  },
+  "block.regions_unexplored.joshua_door": {
+    "en": "Joshua Door",
+    "en_changed": false,
+    "ja": "ジョシュアのドア"
+  },
+  "block.regions_unexplored.joshua_fence": {
+    "en": "Joshua Fence",
+    "en_changed": false,
+    "ja": "ジョシュアのフェンス"
+  },
+  "block.regions_unexplored.joshua_fence_gate": {
+    "en": "Joshua Fence Gate",
+    "en_changed": false,
+    "ja": "ジョシュアのフェンスゲート"
+  },
+  "block.regions_unexplored.joshua_hanging_sign": {
+    "en": "Joshua Hanging Sign",
+    "en_changed": false,
+    "ja": "ジョシュアの吊り看板"
+  },
+  "block.regions_unexplored.joshua_leaves": {
+    "en": "Joshua Leaves",
+    "en_changed": false,
+    "ja": "ジョシュアの葉"
+  },
+  "block.regions_unexplored.joshua_log": {
+    "en": "Joshua Log",
+    "en_changed": false,
+    "ja": "ジョシュアの原木"
+  },
+  "block.regions_unexplored.joshua_planks": {
+    "en": "Joshua Planks",
+    "en_changed": false,
+    "ja": "ジョシュアの木材"
+  },
+  "block.regions_unexplored.joshua_pressure_plate": {
+    "en": "Joshua Pressure Plate",
+    "en_changed": false,
+    "ja": "ジョシュアの感圧板"
+  },
+  "block.regions_unexplored.joshua_sapling": {
+    "en": "Joshua Sapling",
+    "en_changed": false,
+    "ja": "ジョシュアの苗木"
+  },
+  "block.regions_unexplored.joshua_shrub": {
+    "en": "Joshua Shrub",
+    "en_changed": false,
+    "ja": "ジョシュアの低木"
+  },
+  "block.regions_unexplored.joshua_sign": {
+    "en": "Joshua Sign",
+    "en_changed": false,
+    "ja": "ジョシュアの看板"
+  },
+  "block.regions_unexplored.joshua_slab": {
+    "en": "Joshua Slab",
+    "en_changed": false,
+    "ja": "ジョシュアのハーフブロック"
+  },
+  "block.regions_unexplored.joshua_stairs": {
+    "en": "Joshua Stairs",
+    "en_changed": false,
+    "ja": "ジョシュアの階段"
+  },
+  "block.regions_unexplored.joshua_trapdoor": {
+    "en": "Joshua Trapdoor",
+    "en_changed": false,
+    "ja": "ジョシュアのトラップドア"
+  },
+  "block.regions_unexplored.joshua_wood": {
+    "en": "Joshua Wood",
+    "en_changed": false,
+    "ja": "ジョシュアの木"
+  },
+  "block.regions_unexplored.jungle_branch": {
+    "en": "Jungle Branch",
+    "en_changed": false,
+    "ja": "ジャングルの枝"
+  },
+  "block.regions_unexplored.jungle_shrub": {
+    "en": "Jungle Shrub",
+    "en_changed": false,
+    "ja": "ジャングルの低木"
+  },
+  "block.regions_unexplored.kapok_branch": {
+    "en": "Kapok Branch",
+    "en_changed": false,
+    "ja": "カポックの枝"
+  },
+  "block.regions_unexplored.kapok_button": {
+    "en": "Kapok Button",
+    "en_changed": false,
+    "ja": "カポックのボタン"
+  },
+  "block.regions_unexplored.kapok_door": {
+    "en": "Kapok Door",
+    "en_changed": false,
+    "ja": "カポックのドア"
+  },
+  "block.regions_unexplored.kapok_fence": {
+    "en": "Kapok Fence",
+    "en_changed": false,
+    "ja": "カポックのフェンス"
+  },
+  "block.regions_unexplored.kapok_fence_gate": {
+    "en": "Kapok Fence Gate",
+    "en_changed": false,
+    "ja": "カポックのフェンスゲート"
+  },
+  "block.regions_unexplored.kapok_hanging_sign": {
+    "en": "Kapok Hanging Sign",
+    "en_changed": false,
+    "ja": "カポックの吊り看板"
+  },
+  "block.regions_unexplored.kapok_leaves": {
+    "en": "Kapok Leaves",
+    "en_changed": false,
+    "ja": "カポックの葉"
+  },
+  "block.regions_unexplored.kapok_log": {
+    "en": "Kapok Log",
+    "en_changed": false,
+    "ja": "カポックの原木"
+  },
+  "block.regions_unexplored.kapok_planks": {
+    "en": "Kapok Planks",
+    "en_changed": false,
+    "ja": "カポックの木材"
+  },
+  "block.regions_unexplored.kapok_pressure_plate": {
+    "en": "Kapok Pressure Plate",
+    "en_changed": false,
+    "ja": "カポックの感圧板"
+  },
+  "block.regions_unexplored.kapok_sapling": {
+    "en": "Kapok Sapling",
+    "en_changed": false,
+    "ja": "カポックの苗木"
+  },
+  "block.regions_unexplored.kapok_shrub": {
+    "en": "Kapok Shrub",
+    "en_changed": false,
+    "ja": "カポックの低木"
+  },
+  "block.regions_unexplored.kapok_sign": {
+    "en": "Kapok Sign",
+    "en_changed": false,
+    "ja": "カポックの看板"
+  },
+  "block.regions_unexplored.kapok_slab": {
+    "en": "Kapok Slab",
+    "en_changed": false,
+    "ja": "カポックのハーフブロック"
+  },
+  "block.regions_unexplored.kapok_stairs": {
+    "en": "Kapok Stairs",
+    "en_changed": false,
+    "ja": "カポックの階段"
+  },
+  "block.regions_unexplored.kapok_trapdoor": {
+    "en": "Kapok Trapdoor",
+    "en_changed": false,
+    "ja": "カポックのトラップドア"
+  },
+  "block.regions_unexplored.kapok_vines": {
+    "en": "Kapok Vines",
+    "en_changed": false,
+    "ja": "カポックのツタ"
+  },
+  "block.regions_unexplored.kapok_wood": {
+    "en": "Kapok Wood",
+    "en_changed": false,
+    "ja": "カポックの木"
+  },
+  "block.regions_unexplored.larch_branch": {
+    "en": "Larch Branch",
+    "en_changed": false,
+    "ja": "カラマツの枝"
+  },
+  "block.regions_unexplored.larch_button": {
+    "en": "Larch Button",
+    "en_changed": false,
+    "ja": "カラマツのボタン"
+  },
+  "block.regions_unexplored.larch_door": {
+    "en": "Larch Door",
+    "en_changed": false,
+    "ja": "カラマツのドア"
+  },
+  "block.regions_unexplored.larch_fence": {
+    "en": "Larch Fence",
+    "en_changed": false,
+    "ja": "カラマツのフェンス"
+  },
+  "block.regions_unexplored.larch_fence_gate": {
+    "en": "Larch Fence Gate",
+    "en_changed": false,
+    "ja": "カラマツのフェンスゲート"
+  },
+  "block.regions_unexplored.larch_hanging_sign": {
+    "en": "Larch Hanging Sign",
+    "en_changed": false,
+    "ja": "カラマツの吊り看板"
+  },
+  "block.regions_unexplored.larch_leaves": {
+    "en": "Larch Leaves",
+    "en_changed": false,
+    "ja": "カラマツの葉"
+  },
+  "block.regions_unexplored.larch_log": {
+    "en": "Larch Log",
+    "en_changed": false,
+    "ja": "カラマツの原木"
+  },
+  "block.regions_unexplored.larch_planks": {
+    "en": "Larch Planks",
+    "en_changed": false,
+    "ja": "カラマツの木材"
+  },
+  "block.regions_unexplored.larch_pressure_plate": {
+    "en": "Larch Pressure Plate",
+    "en_changed": false,
+    "ja": "カラマツの感圧板"
+  },
+  "block.regions_unexplored.larch_sapling": {
+    "en": "Larch Sapling",
+    "en_changed": false,
+    "ja": "カラマツの苗木"
+  },
+  "block.regions_unexplored.larch_shrub": {
+    "en": "Larch Shrub",
+    "en_changed": false,
+    "ja": "カラマツの低木"
+  },
+  "block.regions_unexplored.larch_sign": {
+    "en": "Larch Sign",
+    "en_changed": false,
+    "ja": "カラマツの看板"
+  },
+  "block.regions_unexplored.larch_slab": {
+    "en": "Larch Slab",
+    "en_changed": false,
+    "ja": "カラマツのハーフブロック"
+  },
+  "block.regions_unexplored.larch_stairs": {
+    "en": "Larch Stairs",
+    "en_changed": false,
+    "ja": "カラマツの階段"
+  },
+  "block.regions_unexplored.larch_trapdoor": {
+    "en": "Larch Trapdoor",
+    "en_changed": false,
+    "ja": "カラマツのトラップドア"
+  },
+  "block.regions_unexplored.larch_wood": {
+    "en": "Larch Wood",
+    "en_changed": false,
+    "ja": "カラマツの木"
+  },
+  "block.regions_unexplored.large_prismarite_cluster": {
+    "en": "Large Prismarite Cluster",
+    "en_changed": false,
+    "ja": "大きいプリズマライトの塊"
+  },
+  "block.regions_unexplored.light_blue_painted_planks": {
+    "en": "Light Blue Painted Planks",
+    "en_changed": false,
+    "ja": "水色に塗られた木材"
+  },
+  "block.regions_unexplored.light_blue_painted_slab": {
+    "en": "Light Blue Painted Slab",
+    "en_changed": false,
+    "ja": "水色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.light_blue_painted_stairs": {
+    "en": "Light Blue Painted Stairs",
+    "en_changed": false,
+    "ja": "水色に塗られた階段"
+  },
+  "block.regions_unexplored.light_blue_snowbelle": {
+    "en": "Light Blue Snowbelle",
+    "en_changed": false,
+    "ja": "水色のスノーベル"
+  },
+  "block.regions_unexplored.light_gray_painted_planks": {
+    "en": "Light Gray Painted Planks",
+    "en_changed": false,
+    "ja": "薄灰色に塗られた木材"
+  },
+  "block.regions_unexplored.light_gray_painted_slab": {
+    "en": "Light Gray Painted Slab",
+    "en_changed": false,
+    "ja": "薄灰色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.light_gray_painted_stairs": {
+    "en": "Light Gray Painted Stairs",
+    "en_changed": false,
+    "ja": "薄灰色に塗られた階段"
+  },
+  "block.regions_unexplored.light_gray_snowbelle": {
+    "en": "Light Gray Snowbelle",
+    "en_changed": false,
+    "ja": "薄灰色のスノーベル"
+  },
+  "block.regions_unexplored.lime_painted_planks": {
+    "en": "Lime Painted Planks",
+    "en_changed": false,
+    "ja": "黄緑色に塗られた木材"
+  },
+  "block.regions_unexplored.lime_painted_slab": {
+    "en": "Lime Painted Slab",
+    "en_changed": false,
+    "ja": "黄緑色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.lime_painted_stairs": {
+    "en": "Lime Painted Stairs",
+    "en_changed": false,
+    "ja": "黄緑色に塗られた階段"
+  },
+  "block.regions_unexplored.lime_snowbelle": {
+    "en": "Lime Snowbelle",
+    "en_changed": false,
+    "ja": "黄緑色のスノーベル"
+  },
+  "block.regions_unexplored.magenta_painted_planks": {
+    "en": "Magenta Painted Planks",
+    "en_changed": false,
+    "ja": "赤紫色に塗られた木材"
+  },
+  "block.regions_unexplored.magenta_painted_slab": {
+    "en": "Magenta Painted Slab",
+    "en_changed": false,
+    "ja": "赤紫色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.magenta_painted_stairs": {
+    "en": "Magenta Painted Stairs",
+    "en_changed": false,
+    "ja": "赤紫色に塗られた階段"
+  },
+  "block.regions_unexplored.magenta_snowbelle": {
+    "en": "Magenta Snowbelle",
+    "en_changed": false,
+    "ja": "赤紫色のスノーベル"
+  },
+  "block.regions_unexplored.magnolia_branch": {
+    "en": "Magnolia Branch",
+    "en_changed": false,
+    "ja": "モクレンの枝"
+  },
+  "block.regions_unexplored.magnolia_button": {
+    "en": "Magnolia Button",
+    "en_changed": false,
+    "ja": "モクレンのボタン"
+  },
+  "block.regions_unexplored.magnolia_door": {
+    "en": "Magnolia Door",
+    "en_changed": false,
+    "ja": "モクレンのドア"
+  },
+  "block.regions_unexplored.magnolia_fence": {
+    "en": "Magnolia Fence",
+    "en_changed": false,
+    "ja": "モクレンのフェンス"
+  },
+  "block.regions_unexplored.magnolia_fence_gate": {
+    "en": "Magnolia Fence Gate",
+    "en_changed": false,
+    "ja": "モクレンのフェンスゲート"
+  },
+  "block.regions_unexplored.magnolia_hanging_sign": {
+    "en": "Magnolia Hanging Sign",
+    "en_changed": false,
+    "ja": "モクレンの吊り看板"
+  },
+  "block.regions_unexplored.magnolia_leaves": {
+    "en": "Magnolia Leaves",
+    "en_changed": false,
+    "ja": "モクレンの葉"
+  },
+  "block.regions_unexplored.magnolia_log": {
+    "en": "Magnolia Log",
+    "en_changed": false,
+    "ja": "モクレンの原木"
+  },
+  "block.regions_unexplored.magnolia_planks": {
+    "en": "Magnolia Planks",
+    "en_changed": false,
+    "ja": "モクレンの木材"
+  },
+  "block.regions_unexplored.magnolia_pressure_plate": {
+    "en": "Magnolia Pressure Plate",
+    "en_changed": false,
+    "ja": "モクレンの感圧板"
+  },
+  "block.regions_unexplored.magnolia_sapling": {
+    "en": "Magnolia Sapling",
+    "en_changed": false,
+    "ja": "モクレンの苗木"
+  },
+  "block.regions_unexplored.magnolia_shrub": {
+    "en": "Magnolia Shrub",
+    "en_changed": false,
+    "ja": "モクレンの低木"
+  },
+  "block.regions_unexplored.magnolia_sign": {
+    "en": "Magnolia Sign",
+    "en_changed": false,
+    "ja": "モクレンの看板"
+  },
+  "block.regions_unexplored.magnolia_slab": {
+    "en": "Magnolia Slab",
+    "en_changed": false,
+    "ja": "モクレンのハーフブロック"
+  },
+  "block.regions_unexplored.magnolia_stairs": {
+    "en": "Magnolia Stairs",
+    "en_changed": false,
+    "ja": "モクレンの階段"
+  },
+  "block.regions_unexplored.magnolia_trapdoor": {
+    "en": "Magnolia Trapdoor",
+    "en_changed": false,
+    "ja": "モクレンのトラップドア"
+  },
+  "block.regions_unexplored.magnolia_wood": {
+    "en": "Magnolia Wood",
+    "en_changed": false,
+    "ja": "モクレンの木"
+  },
+  "block.regions_unexplored.mallow": {
+    "en": "Mallow",
+    "en_changed": false,
+    "ja": "マロウ"
+  },
+  "block.regions_unexplored.mangrove_branch": {
+    "en": "Mangrove Branch",
+    "en_changed": false,
+    "ja": "マングローブの枝"
+  },
+  "block.regions_unexplored.mangrove_shrub": {
+    "en": "Mangrove Shrub",
+    "en_changed": false,
+    "ja": "マングローブの低木"
+  },
+  "block.regions_unexplored.maple_branch": {
+    "en": "Maple Branch",
+    "en_changed": false,
+    "ja": "カエデの枝"
+  },
+  "block.regions_unexplored.maple_button": {
+    "en": "Maple Button",
+    "en_changed": false,
+    "ja": "カエデのボタン"
+  },
+  "block.regions_unexplored.maple_door": {
+    "en": "Maple Door",
+    "en_changed": false,
+    "ja": "カエデのドア"
+  },
+  "block.regions_unexplored.maple_fence": {
+    "en": "Maple Fence",
+    "en_changed": false,
+    "ja": "カエデのフェンス"
+  },
+  "block.regions_unexplored.maple_fence_gate": {
+    "en": "Maple Fence Gate",
+    "en_changed": false,
+    "ja": "カエデのフェンスゲート"
+  },
+  "block.regions_unexplored.maple_hanging_sign": {
+    "en": "Maple Hanging Sign",
+    "en_changed": false,
+    "ja": "カエデの吊り看板"
+  },
+  "block.regions_unexplored.maple_leaf_pile": {
+    "en": "Maple Leaf Pile",
+    "en_changed": false,
+    "ja": "カエデの落ち葉"
+  },
+  "block.regions_unexplored.maple_leaves": {
+    "en": "Maple Leaves",
+    "en_changed": false,
+    "ja": "カエデの葉"
+  },
+  "block.regions_unexplored.maple_log": {
+    "en": "Maple Log",
+    "en_changed": false,
+    "ja": "カエデの原木"
+  },
+  "block.regions_unexplored.maple_planks": {
+    "en": "Maple Planks",
+    "en_changed": false,
+    "ja": "カエデの木材"
+  },
+  "block.regions_unexplored.maple_pressure_plate": {
+    "en": "Maple Pressure Plate",
+    "en_changed": false,
+    "ja": "カエデの感圧板"
+  },
+  "block.regions_unexplored.maple_sapling": {
+    "en": "Maple Sapling",
+    "en_changed": false,
+    "ja": "カエデの苗木"
+  },
+  "block.regions_unexplored.maple_shrub": {
+    "en": "Maple Shrub",
+    "en_changed": false,
+    "ja": "カエデの低木"
+  },
+  "block.regions_unexplored.maple_sign": {
+    "en": "Maple Sign",
+    "en_changed": false,
+    "ja": "カエデの看板"
+  },
+  "block.regions_unexplored.maple_slab": {
+    "en": "Maple Slab",
+    "en_changed": false,
+    "ja": "カエデのハーフブロック"
+  },
+  "block.regions_unexplored.maple_stairs": {
+    "en": "Maple Stairs",
+    "en_changed": false,
+    "ja": "カエデの階段"
+  },
+  "block.regions_unexplored.maple_trapdoor": {
+    "en": "Maple Trapdoor",
+    "en_changed": false,
+    "ja": "カエデのトラップドア"
+  },
+  "block.regions_unexplored.maple_wood": {
+    "en": "Maple Wood",
+    "en_changed": false,
+    "ja": "カエデの木"
+  },
+  "block.regions_unexplored.mauve_branch": {
+    "en": "Mauve Branch",
+    "en_changed": false,
+    "ja": "モーヴの枝"
+  },
+  "block.regions_unexplored.mauve_button": {
+    "en": "Mauve Button",
+    "en_changed": false,
+    "ja": "モーヴのボタン"
+  },
+  "block.regions_unexplored.mauve_door": {
+    "en": "Mauve Door",
+    "en_changed": false,
+    "ja": "モーヴのドア"
+  },
+  "block.regions_unexplored.mauve_fence": {
+    "en": "Mauve Fence",
+    "en_changed": false,
+    "ja": "モーヴのフェンス"
+  },
+  "block.regions_unexplored.mauve_fence_gate": {
+    "en": "Mauve Fence Gate",
+    "en_changed": false,
+    "ja": "モーヴのフェンスゲート"
+  },
+  "block.regions_unexplored.mauve_hanging_sign": {
+    "en": "Mauve Hanging Sign",
+    "en_changed": false,
+    "ja": "モーヴの吊り看板"
+  },
+  "block.regions_unexplored.mauve_leaves": {
+    "en": "Mauve Leaves",
+    "en_changed": false,
+    "ja": "モーヴの葉"
+  },
+  "block.regions_unexplored.mauve_log": {
+    "en": "Mauve Log",
+    "en_changed": false,
+    "ja": "モーヴの原木"
+  },
+  "block.regions_unexplored.mauve_planks": {
+    "en": "Mauve Planks",
+    "en_changed": false,
+    "ja": "モーヴの木材"
+  },
+  "block.regions_unexplored.mauve_pressure_plate": {
+    "en": "Mauve Pressure Plate",
+    "en_changed": false,
+    "ja": "モーヴの感圧板"
+  },
+  "block.regions_unexplored.mauve_sapling": {
+    "en": "Mauve Sapling",
+    "en_changed": false,
+    "ja": "モーヴの苗木"
+  },
+  "block.regions_unexplored.mauve_shrub": {
+    "en": "Mauve Shrub",
+    "en_changed": false,
+    "ja": "モーヴの低木"
+  },
+  "block.regions_unexplored.mauve_sign": {
+    "en": "Mauve Sign",
+    "en_changed": false,
+    "ja": "モーヴの看板"
+  },
+  "block.regions_unexplored.mauve_slab": {
+    "en": "Mauve Slab",
+    "en_changed": false,
+    "ja": "モーヴのハーフブロック"
+  },
+  "block.regions_unexplored.mauve_stairs": {
+    "en": "Mauve Stairs",
+    "en_changed": false,
+    "ja": "モーヴの階段"
+  },
+  "block.regions_unexplored.mauve_trapdoor": {
+    "en": "Mauve Trapdoor",
+    "en_changed": false,
+    "ja": "モーヴのトラップドア"
+  },
+  "block.regions_unexplored.mauve_wood": {
+    "en": "Mauve Wood",
+    "en_changed": false,
+    "ja": "モーヴの木"
+  },
+  "block.regions_unexplored.meadow_sage": {
+    "en": "Meadow Sage",
+    "en_changed": false,
+    "ja": "メドウセージ"
+  },
+  "block.regions_unexplored.medium_grass": {
+    "en": "Medium Grass",
+    "en_changed": false,
+    "ja": "中くらいの草"
+  },
+  "block.regions_unexplored.mossy_stone": {
+    "en": "Mossy Stone",
+    "en_changed": false,
+    "ja": "苔むした石"
+  },
+  "block.regions_unexplored.mycotoxic_daisy": {
+    "en": "Mycotoxic Daisy",
+    "en_changed": false,
+    "ja": "真菌毒デイジー"
+  },
+  "block.regions_unexplored.mycotoxic_grass": {
+    "en": "Mycotoxic Grass",
+    "en_changed": false,
+    "ja": "真菌毒の草"
+  },
+  "block.regions_unexplored.mycotoxic_moss": {
+    "en": "Mycotoxic Moss",
+    "en_changed": false,
+    "ja": "真菌毒の苔"
+  },
+  "block.regions_unexplored.mycotoxic_mushrooms": {
+    "en": "Mycotoxic Mushrooms",
+    "en_changed": false,
+    "ja": "真菌毒キノコ"
+  },
+  "block.regions_unexplored.oak_branch": {
+    "en": "Oak Branch",
+    "en_changed": false,
+    "ja": "オークの枝"
+  },
+  "block.regions_unexplored.oak_shrub": {
+    "en": "Oak Shrub",
+    "en_changed": false,
+    "ja": "オークの低木"
+  },
+  "block.regions_unexplored.orange_coneflower": {
+    "en": "Orange Coneflower",
+    "en_changed": false,
+    "ja": "橙色のコーンフラワー"
+  },
+  "block.regions_unexplored.orange_maple_leaf_pile": {
+    "en": "Orange Maple Leaf Pile",
+    "en_changed": false,
+    "ja": "橙色のカエデの落ち葉"
+  },
+  "block.regions_unexplored.orange_maple_leaves": {
+    "en": "Orange Maple Leaves",
+    "en_changed": false,
+    "ja": "橙色のカエデの葉"
+  },
+  "block.regions_unexplored.orange_maple_sapling": {
+    "en": "Orange Maple Sapling",
+    "en_changed": false,
+    "ja": "橙色のカエデの苗木"
+  },
+  "block.regions_unexplored.orange_maple_shrub": {
+    "en": "Orange Maple Shrub",
+    "en_changed": false,
+    "ja": "橙色のカエデの低木"
+  },
+  "block.regions_unexplored.orange_painted_planks": {
+    "en": "Orange Painted Planks",
+    "en_changed": false,
+    "ja": "橙色に塗られた木材"
+  },
+  "block.regions_unexplored.orange_painted_slab": {
+    "en": "Orange Painted Slab",
+    "en_changed": false,
+    "ja": "橙色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.orange_painted_stairs": {
+    "en": "Orange Painted Stairs",
+    "en_changed": false,
+    "ja": "橙色に塗られた階段"
+  },
+  "block.regions_unexplored.orange_snowbelle": {
+    "en": "Orange Snowbelle",
+    "en_changed": false,
+    "ja": "橙色のスノーベル"
+  },
+  "block.regions_unexplored.overgrown_bone_block": {
+    "en": "Overgrown Bone Block",
+    "en_changed": false,
+    "ja": "育ちすぎた骨ブロック"
+  },
+  "block.regions_unexplored.palm_beard": {
+    "en": "Palm Beard",
+    "en_changed": false,
+    "ja": "ヤシのひげ"
+  },
+  "block.regions_unexplored.palm_button": {
+    "en": "Palm Button",
+    "en_changed": false,
+    "ja": "ヤシのボタン"
+  },
+  "block.regions_unexplored.palm_door": {
+    "en": "Palm Door",
+    "en_changed": false,
+    "ja": "ヤシのドア"
+  },
+  "block.regions_unexplored.palm_fence": {
+    "en": "Palm Fence",
+    "en_changed": false,
+    "ja": "ヤシのフェンス"
+  },
+  "block.regions_unexplored.palm_fence_gate": {
+    "en": "Palm Fence Gate",
+    "en_changed": false,
+    "ja": "ヤシのフェンスゲート"
+  },
+  "block.regions_unexplored.palm_hanging_sign": {
+    "en": "Palm Hanging Sign",
+    "en_changed": false,
+    "ja": "ヤシの吊り看板"
+  },
+  "block.regions_unexplored.palm_leaves": {
+    "en": "Palm Leaves",
+    "en_changed": false,
+    "ja": "ヤシの葉"
+  },
+  "block.regions_unexplored.palm_log": {
+    "en": "Palm Log",
+    "en_changed": false,
+    "ja": "ヤシの原木"
+  },
+  "block.regions_unexplored.palm_planks": {
+    "en": "Palm Planks",
+    "en_changed": false,
+    "ja": "ヤシの木材"
+  },
+  "block.regions_unexplored.palm_pressure_plate": {
+    "en": "Palm Pressure Plate",
+    "en_changed": false,
+    "ja": "ヤシの感圧板"
+  },
+  "block.regions_unexplored.palm_sapling": {
+    "en": "Palm Sapling",
+    "en_changed": false,
+    "ja": "ヤシの苗木"
+  },
+  "block.regions_unexplored.palm_shrub": {
+    "en": "Palm Shrub",
+    "en_changed": false,
+    "ja": "ヤシの低木"
+  },
+  "block.regions_unexplored.palm_sign": {
+    "en": "Palm Sign",
+    "en_changed": false,
+    "ja": "ヤシの看板"
+  },
+  "block.regions_unexplored.palm_slab": {
+    "en": "Palm Slab",
+    "en_changed": false,
+    "ja": "ヤシのハーフブロック"
+  },
+  "block.regions_unexplored.palm_stairs": {
+    "en": "Palm Stairs",
+    "en_changed": false,
+    "ja": "ヤシの階段"
+  },
+  "block.regions_unexplored.palm_trapdoor": {
+    "en": "Palm Trapdoor",
+    "en_changed": false,
+    "ja": "ヤシのトラップドア"
+  },
+  "block.regions_unexplored.palm_wood": {
+    "en": "Palm Wood",
+    "en_changed": false,
+    "ja": "ヤシの木"
+  },
+  "block.regions_unexplored.peat_coarse_dirt": {
+    "en": "Peat Coarse Dirt",
+    "en_changed": false,
+    "ja": "荒い泥炭土"
+  },
+  "block.regions_unexplored.peat_dirt": {
+    "en": "Peat Dirt",
+    "en_changed": false,
+    "ja": "泥炭土"
+  },
+  "block.regions_unexplored.peat_dirt_path": {
+    "en": "Peat Dirt Path",
+    "en_changed": false,
+    "ja": "泥炭土の道"
+  },
+  "block.regions_unexplored.peat_farmland": {
+    "en": "Peat Farmland",
+    "en_changed": false,
+    "ja": "泥炭土の耕地"
+  },
+  "block.regions_unexplored.peat_grass_block": {
+    "en": "Peat Grass Block",
+    "en_changed": false,
+    "ja": "泥炭土の草ブロック"
+  },
+  "block.regions_unexplored.peat_mud": {
+    "en": "Peat Mud",
+    "en_changed": false,
+    "ja": "泥炭土の泥"
+  },
+  "block.regions_unexplored.peat_podzol": {
+    "en": "Peat Podzol",
+    "en_changed": false,
+    "ja": "泥炭土のポドゾル"
+  },
+  "block.regions_unexplored.pine_branch": {
+    "en": "Pine Branch",
+    "en_changed": false,
+    "ja": "マツの枝"
+  },
+  "block.regions_unexplored.pine_button": {
+    "en": "Pine Button",
+    "en_changed": false,
+    "ja": "マツのボタン"
+  },
+  "block.regions_unexplored.pine_door": {
+    "en": "Pine Door",
+    "en_changed": false,
+    "ja": "マツのドア"
+  },
+  "block.regions_unexplored.pine_fence": {
+    "en": "Pine Fence",
+    "en_changed": false,
+    "ja": "マツのフェンス"
+  },
+  "block.regions_unexplored.pine_fence_gate": {
+    "en": "Pine Fence Gate",
+    "en_changed": false,
+    "ja": "マツのフェンスゲート"
+  },
+  "block.regions_unexplored.pine_hanging_sign": {
+    "en": "Pine Hanging Sign",
+    "en_changed": false,
+    "ja": "マツの吊り看板"
+  },
+  "block.regions_unexplored.pine_leaves": {
+    "en": "Pine Leaves",
+    "en_changed": false,
+    "ja": "マツの葉"
+  },
+  "block.regions_unexplored.pine_log": {
+    "en": "Pine Log",
+    "en_changed": false,
+    "ja": "マツの原木"
+  },
+  "block.regions_unexplored.pine_planks": {
+    "en": "Pine Planks",
+    "en_changed": false,
+    "ja": "マツの木材"
+  },
+  "block.regions_unexplored.pine_pressure_plate": {
+    "en": "Pine Pressure Plate",
+    "en_changed": false,
+    "ja": "マツの感圧板"
+  },
+  "block.regions_unexplored.pine_sapling": {
+    "en": "Pine Sapling",
+    "en_changed": false,
+    "ja": "マツの苗木"
+  },
+  "block.regions_unexplored.pine_shrub": {
+    "en": "Pine Shrub",
+    "en_changed": false,
+    "ja": "マツの低木"
+  },
+  "block.regions_unexplored.pine_sign": {
+    "en": "Pine Sign",
+    "en_changed": false,
+    "ja": "マツの看板"
+  },
+  "block.regions_unexplored.pine_slab": {
+    "en": "Pine Slab",
+    "en_changed": false,
+    "ja": "マツのハーフブロック"
+  },
+  "block.regions_unexplored.pine_stairs": {
+    "en": "Pine Stairs",
+    "en_changed": false,
+    "ja": "マツの階段"
+  },
+  "block.regions_unexplored.pine_trapdoor": {
+    "en": "Pine Trapdoor",
+    "en_changed": false,
+    "ja": "マツのトラップドア"
+  },
+  "block.regions_unexplored.pine_wood": {
+    "en": "Pine Wood",
+    "en_changed": false,
+    "ja": "マツの木"
+  },
+  "block.regions_unexplored.pink_bioshroom": {
+    "en": "Pink Bioshroom",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルーム"
+  },
+  "block.regions_unexplored.pink_bioshroom_block": {
+    "en": "Pink Bioshroom Block",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームブロック"
+  },
+  "block.regions_unexplored.pink_bioshroom_button": {
+    "en": "Pink Bioshroom Button",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームのボタン"
+  },
+  "block.regions_unexplored.pink_bioshroom_door": {
+    "en": "Pink Bioshroom Door",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームのドア"
+  },
+  "block.regions_unexplored.pink_bioshroom_fence": {
+    "en": "Pink Bioshroom Fence",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームのフェンス"
+  },
+  "block.regions_unexplored.pink_bioshroom_fence_gate": {
+    "en": "Pink Bioshroom Fence Gate",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームのフェンスゲート"
+  },
+  "block.regions_unexplored.pink_bioshroom_hanging_sign": {
+    "en": "Pink Bioshroom Hanging Sign",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームの吊り看板"
+  },
+  "block.regions_unexplored.pink_bioshroom_hyphae": {
+    "en": "Pink Bioshroom Hyphae",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームの菌糸"
+  },
+  "block.regions_unexplored.pink_bioshroom_planks": {
+    "en": "Pink Bioshroom Planks",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームの木材"
+  },
+  "block.regions_unexplored.pink_bioshroom_pressure_plate": {
+    "en": "Pink Bioshroom Pressure Plate",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームの感圧板"
+  },
+  "block.regions_unexplored.pink_bioshroom_sign": {
+    "en": "Pink Bioshroom Sign",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームの看板"
+  },
+  "block.regions_unexplored.pink_bioshroom_slab": {
+    "en": "Pink Bioshroom Slab",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームのハーフブロック"
+  },
+  "block.regions_unexplored.pink_bioshroom_stairs": {
+    "en": "Pink Bioshroom Stairs",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームの階段"
+  },
+  "block.regions_unexplored.pink_bioshroom_stem": {
+    "en": "Pink Bioshroom Stem",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームの幹"
+  },
+  "block.regions_unexplored.pink_bioshroom_trapdoor": {
+    "en": "Pink Bioshroom Trapdoor",
+    "en_changed": false,
+    "ja": "桃色のバイオシュルームのトラップドア"
+  },
+  "block.regions_unexplored.pink_lupine": {
+    "en": "Pink Lupine",
+    "en_changed": false,
+    "ja": "桃色のルピナス"
+  },
+  "block.regions_unexplored.pink_magnolia_flowers": {
+    "en": "Pink Magnolia Flowers",
+    "en_changed": false,
+    "ja": "桃色のモクレンの花"
+  },
+  "block.regions_unexplored.pink_magnolia_leaves": {
+    "en": "Pink Magnolia Leaves",
+    "en_changed": false,
+    "ja": "桃色のモクレンの葉"
+  },
+  "block.regions_unexplored.pink_magnolia_sapling": {
+    "en": "Pink Magnolia Sapling",
+    "en_changed": false,
+    "ja": "桃色のモクレンの苗木"
+  },
+  "block.regions_unexplored.pink_magnolia_shrub": {
+    "en": "Pink Magnolia Shrub",
+    "en_changed": false,
+    "ja": "桃色のモクレンの低木"
+  },
+  "block.regions_unexplored.pink_painted_planks": {
+    "en": "Pink Painted Planks",
+    "en_changed": false,
+    "ja": "桃色に塗られた木材"
+  },
+  "block.regions_unexplored.pink_painted_slab": {
+    "en": "Pink Painted Slab",
+    "en_changed": false,
+    "ja": "桃色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.pink_painted_stairs": {
+    "en": "Pink Painted Stairs",
+    "en_changed": false,
+    "ja": "桃色に塗られた階段"
+  },
+  "block.regions_unexplored.pink_snowbelle": {
+    "en": "Pink Snowbelle",
+    "en_changed": false,
+    "ja": "桃色のスノーベル"
+  },
+  "block.regions_unexplored.pointed_redstone": {
+    "en": "Pointed Redstone",
+    "en_changed": false,
+    "ja": "尖ったレッドストーン"
+  },
+  "block.regions_unexplored.polished_chalk": {
+    "en": "Polished Chalk",
+    "en_changed": false,
+    "ja": "磨かれたチョーク"
+  },
+  "block.regions_unexplored.polished_chalk_slab": {
+    "en": "Polished Chalk Slab",
+    "en_changed": false,
+    "ja": "磨かれたチョークのハーフブロック"
+  },
+  "block.regions_unexplored.polished_chalk_stairs": {
+    "en": "Polished Chalk Stairs",
+    "en_changed": false,
+    "ja": "磨かれたチョークの階段"
+  },
+  "block.regions_unexplored.poppy_bush": {
+    "en": "Poppy Bush",
+    "en_changed": false,
+    "ja": "ポピーの低木"
+  },
+  "block.regions_unexplored.prismaglass": {
+    "en": "Prismaglass",
+    "en_changed": false,
+    "ja": "プリズマグラス"
+  },
+  "block.regions_unexplored.prismarite_cluster": {
+    "en": "Prismarite Cluster",
+    "en_changed": false,
+    "ja": "プリズマライトの塊"
+  },
+  "block.regions_unexplored.prismoss": {
+    "en": "Prismoss",
+    "en_changed": false,
+    "ja": "プリズモス"
+  },
+  "block.regions_unexplored.prismoss_sprout": {
+    "en": "Prismoss Sprout",
+    "en_changed": false,
+    "ja": "プリズモスの芽"
+  },
+  "block.regions_unexplored.purple_coneflower": {
+    "en": "Purple Coneflower",
+    "en_changed": false,
+    "ja": "紫色のコーンフラワー"
+  },
+  "block.regions_unexplored.purple_lupine": {
+    "en": "Purple Lupine",
+    "en_changed": false,
+    "ja": "紫色のルピナス"
+  },
+  "block.regions_unexplored.purple_painted_planks": {
+    "en": "Purple Painted Planks",
+    "en_changed": false,
+    "ja": "紫色に塗られた木材"
+  },
+  "block.regions_unexplored.purple_painted_slab": {
+    "en": "Purple Painted Slab",
+    "en_changed": false,
+    "ja": "紫色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.purple_painted_stairs": {
+    "en": "Purple Painted Stairs",
+    "en_changed": false,
+    "ja": "紫色に塗られた階段"
+  },
+  "block.regions_unexplored.purple_snowbelle": {
+    "en": "Purple Snowbelle",
+    "en_changed": false,
+    "ja": "紫色のスノーベル"
+  },
+  "block.regions_unexplored.raw_redstone_block": {
+    "en": "Raw Redstone Block",
+    "en_changed": false,
+    "ja": "レッドストーンの原石ブロック"
+  },
+  "block.regions_unexplored.red_lupine": {
+    "en": "Red Lupine",
+    "en_changed": false,
+    "ja": "赤色のルピナス"
+  },
+  "block.regions_unexplored.red_maple_leaf_pile": {
+    "en": "Red Maple Leaf Pile",
+    "en_changed": false,
+    "ja": "赤色のカエデの落ち葉"
+  },
+  "block.regions_unexplored.red_maple_leaves": {
+    "en": "Red Maple Leaves",
+    "en_changed": false,
+    "ja": "赤色のカエデの葉"
+  },
+  "block.regions_unexplored.red_maple_sapling": {
+    "en": "Red Maple Sapling",
+    "en_changed": false,
+    "ja": "赤色のカエデの苗木"
+  },
+  "block.regions_unexplored.red_maple_shrub": {
+    "en": "Red Maple Shrub",
+    "en_changed": false,
+    "ja": "赤色のカエデの低木"
+  },
+  "block.regions_unexplored.red_painted_planks": {
+    "en": "Red Painted Planks",
+    "en_changed": false,
+    "ja": "赤色に塗られた木材"
+  },
+  "block.regions_unexplored.red_painted_slab": {
+    "en": "Red Painted Slab",
+    "en_changed": false,
+    "ja": "赤色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.red_painted_stairs": {
+    "en": "Red Painted Stairs",
+    "en_changed": false,
+    "ja": "赤色に塗られた階段"
+  },
+  "block.regions_unexplored.red_snowbelle": {
+    "en": "Red Snowbelle",
+    "en_changed": false,
+    "ja": "赤色のスノーベル"
+  },
+  "block.regions_unexplored.redstone_bud": {
+    "en": "Redstone Bud",
+    "en_changed": false,
+    "ja": "レッドストーンの塊"
+  },
+  "block.regions_unexplored.redstone_bulb": {
+    "en": "Redstone Bulb",
+    "en_changed": false,
+    "ja": "レッドストーンの球"
+  },
+  "block.regions_unexplored.redwood_branch": {
+    "en": "Redwood Branch",
+    "en_changed": false,
+    "ja": "セコイアの枝"
+  },
+  "block.regions_unexplored.redwood_button": {
+    "en": "Redwood Button",
+    "en_changed": false,
+    "ja": "セコイアのボタン"
+  },
+  "block.regions_unexplored.redwood_door": {
+    "en": "Redwood Door",
+    "en_changed": false,
+    "ja": "セコイアのドア"
+  },
+  "block.regions_unexplored.redwood_fence": {
+    "en": "Redwood Fence",
+    "en_changed": false,
+    "ja": "セコイアのフェンス"
+  },
+  "block.regions_unexplored.redwood_fence_gate": {
+    "en": "Redwood Fence Gate",
+    "en_changed": false,
+    "ja": "セコイアのフェンスゲート"
+  },
+  "block.regions_unexplored.redwood_hanging_sign": {
+    "en": "Redwood Hanging Sign",
+    "en_changed": false,
+    "ja": "セコイアの吊り看板"
+  },
+  "block.regions_unexplored.redwood_leaves": {
+    "en": "Redwood Leaves",
+    "en_changed": false,
+    "ja": "セコイアの葉"
+  },
+  "block.regions_unexplored.redwood_log": {
+    "en": "Redwood Log",
+    "en_changed": false,
+    "ja": "セコイアの原木"
+  },
+  "block.regions_unexplored.redwood_planks": {
+    "en": "Redwood Planks",
+    "en_changed": false,
+    "ja": "セコイアの木材"
+  },
+  "block.regions_unexplored.redwood_pressure_plate": {
+    "en": "Redwood Pressure Plate",
+    "en_changed": false,
+    "ja": "セコイアの感圧板"
+  },
+  "block.regions_unexplored.redwood_sapling": {
+    "en": "Redwood Sapling",
+    "en_changed": false,
+    "ja": "セコイアの苗木"
+  },
+  "block.regions_unexplored.redwood_shrub": {
+    "en": "Redwood Shrub",
+    "en_changed": false,
+    "ja": "セコイアの低木"
+  },
+  "block.regions_unexplored.redwood_sign": {
+    "en": "Redwood Sign",
+    "en_changed": false,
+    "ja": "セコイアの看板"
+  },
+  "block.regions_unexplored.redwood_slab": {
+    "en": "Redwood Slab",
+    "en_changed": false,
+    "ja": "セコイアのハーフブロック"
+  },
+  "block.regions_unexplored.redwood_stairs": {
+    "en": "Redwood Stairs",
+    "en_changed": false,
+    "ja": "セコイアの階段"
+  },
+  "block.regions_unexplored.redwood_trapdoor": {
+    "en": "Redwood Trapdoor",
+    "en_changed": false,
+    "ja": "セコイアのトラップドア"
+  },
+  "block.regions_unexplored.redwood_wood": {
+    "en": "Redwood Wood",
+    "en_changed": false,
+    "ja": "セコイアの木"
+  },
+  "block.regions_unexplored.saguaro_cactus": {
+    "en": "Saguaro Cactus",
+    "en_changed": false,
+    "ja": "サグアロサボテン"
+  },
+  "block.regions_unexplored.salmon_poppy_bush": {
+    "en": "Salmon Poppy Bush",
+    "en_changed": false,
+    "ja": "サーモンポピーの低木"
+  },
+  "block.regions_unexplored.salmonberry_bush": {
+    "en": "Salmonberry",
+    "en_changed": false,
+    "ja": "サーモンベリー"
+  },
+  "block.regions_unexplored.sandy_grass": {
+    "en": "Sandy Grass",
+    "en_changed": false,
+    "ja": "砂っぽい草"
+  },
+  "block.regions_unexplored.sandy_tall_grass": {
+    "en": "Sandy Tall Grass",
+    "en_changed": false,
+    "ja": "背の高い砂っぽい草"
+  },
+  "block.regions_unexplored.silt_coarse_dirt": {
+    "en": "Silt Coarse Dirt",
+    "en_changed": false,
+    "ja": "荒いシルト土"
+  },
+  "block.regions_unexplored.silt_dirt": {
+    "en": "Silt Dirt",
+    "en_changed": false,
+    "ja": "シルト土"
+  },
+  "block.regions_unexplored.silt_dirt_path": {
+    "en": "Silt Dirt Path",
+    "en_changed": false,
+    "ja": "シルト土の道"
+  },
+  "block.regions_unexplored.silt_farmland": {
+    "en": "Silt Farmland",
+    "en_changed": false,
+    "ja": "シルト土の耕地"
+  },
+  "block.regions_unexplored.silt_grass_block": {
+    "en": "Silt Grass Block",
+    "en_changed": false,
+    "ja": "シルト土の草ブロック"
+  },
+  "block.regions_unexplored.silt_mud": {
+    "en": "Silt Mud",
+    "en_changed": false,
+    "ja": "シルト土の泥"
+  },
+  "block.regions_unexplored.silt_podzol": {
+    "en": "Silt Podzol",
+    "en_changed": false,
+    "ja": "シルト土のポドゾル"
+  },
+  "block.regions_unexplored.silver_birch_branch": {
+    "en": "Silver Birch Branch",
+    "en_changed": false,
+    "ja": "銀のシラカバの枝"
+  },
+  "block.regions_unexplored.silver_birch_leaf_pile": {
+    "en": "Silver Birch Leaf Pile",
+    "en_changed": false,
+    "ja": "銀のシラカバの落ち葉"
+  },
+  "block.regions_unexplored.silver_birch_leaves": {
+    "en": "Silver Birch Leaves",
+    "en_changed": false,
+    "ja": "銀のシラカバの葉"
+  },
+  "block.regions_unexplored.silver_birch_log": {
+    "en": "Silver Birch Log",
+    "en_changed": false,
+    "ja": "銀のシラカバの原木"
+  },
+  "block.regions_unexplored.silver_birch_sapling": {
+    "en": "Silver Birch Sapling",
+    "en_changed": false,
+    "ja": "銀のシラカバの苗木"
+  },
+  "block.regions_unexplored.silver_birch_shrub": {
+    "en": "Silver Birch Shrub",
+    "en_changed": false,
+    "ja": "銀のシラカバの低木"
+  },
+  "block.regions_unexplored.silver_birch_wood": {
+    "en": "Silver Birch Wood",
+    "en_changed": false,
+    "ja": "銀のシラカバの木"
+  },
+  "block.regions_unexplored.small_desert_shrub": {
+    "en": "Small Desert Shrub",
+    "en_changed": false,
+    "ja": "小さな砂漠の低木"
+  },
+  "block.regions_unexplored.small_oak_leaves": {
+    "en": "Small Oak Leaves",
+    "en_changed": false,
+    "ja": "小さなオークの葉"
+  },
+  "block.regions_unexplored.small_oak_log": {
+    "en": "Small Oak Log",
+    "en_changed": false,
+    "ja": "小さなオークの原木"
+  },
+  "block.regions_unexplored.small_oak_sapling": {
+    "en": "Small Oak Sapling",
+    "en_changed": false,
+    "ja": "小さなオークの苗木"
+  },
+  "block.regions_unexplored.socotra_branch": {
+    "en": "Socotra Branch",
+    "en_changed": false,
+    "ja": "リュウケツジュの枝"
+  },
+  "block.regions_unexplored.socotra_button": {
+    "en": "Socotra Button",
+    "en_changed": false,
+    "ja": "リュウケツジュのボタン"
+  },
+  "block.regions_unexplored.socotra_door": {
+    "en": "Socotra Door",
+    "en_changed": false,
+    "ja": "リュウケツジュのドア"
+  },
+  "block.regions_unexplored.socotra_fence": {
+    "en": "Socotra Fence",
+    "en_changed": false,
+    "ja": "リュウケツジュのフェンス"
+  },
+  "block.regions_unexplored.socotra_fence_gate": {
+    "en": "Socotra Fence Gate",
+    "en_changed": false,
+    "ja": "リュウケツジュのフェンスゲート"
+  },
+  "block.regions_unexplored.socotra_hanging_sign": {
+    "en": "Socotra Hanging Sign",
+    "en_changed": false,
+    "ja": "リュウケツジュの吊り看板"
+  },
+  "block.regions_unexplored.socotra_leaves": {
+    "en": "Socotra Leaves",
+    "en_changed": false,
+    "ja": "リュウケツジュの葉"
+  },
+  "block.regions_unexplored.socotra_log": {
+    "en": "Socotra Log",
+    "en_changed": false,
+    "ja": "リュウケツジュの原木"
+  },
+  "block.regions_unexplored.socotra_planks": {
+    "en": "Socotra Planks",
+    "en_changed": false,
+    "ja": "リュウケツジュの木材"
+  },
+  "block.regions_unexplored.socotra_pressure_plate": {
+    "en": "Socotra Pressure Plate",
+    "en_changed": false,
+    "ja": "リュウケツジュの感圧板"
+  },
+  "block.regions_unexplored.socotra_sapling": {
+    "en": "Socotra Sapling",
+    "en_changed": false,
+    "ja": "リュウケツジュの苗木"
+  },
+  "block.regions_unexplored.socotra_shrub": {
+    "en": "Socotra Shrub",
+    "en_changed": false,
+    "ja": "リュウケツジュの低木"
+  },
+  "block.regions_unexplored.socotra_sign": {
+    "en": "Socotra Sign",
+    "en_changed": false,
+    "ja": "リュウケツジュの看板"
+  },
+  "block.regions_unexplored.socotra_slab": {
+    "en": "Socotra Slab",
+    "en_changed": false,
+    "ja": "リュウケツジュのハーフブロック"
+  },
+  "block.regions_unexplored.socotra_stairs": {
+    "en": "Socotra Stairs",
+    "en_changed": false,
+    "ja": "リュウケツジュの階段"
+  },
+  "block.regions_unexplored.socotra_trapdoor": {
+    "en": "Socotra Trapdoor",
+    "en_changed": false,
+    "ja": "リュウケツジュのトラップドア"
+  },
+  "block.regions_unexplored.socotra_wood": {
+    "en": "Socotra Wood",
+    "en_changed": false,
+    "ja": "リュウケツジュの木"
+  },
+  "block.regions_unexplored.spanish_moss": {
+    "en": "Spanish Moss",
+    "en_changed": false,
+    "ja": "サルオガセモドキ"
+  },
+  "block.regions_unexplored.spanish_moss_plant": {
+    "en": "Spanish Moss",
+    "en_changed": false,
+    "ja": "サルオガセモドキ"
+  },
+  "block.regions_unexplored.spruce_branch": {
+    "en": "Spruce Branch",
+    "en_changed": false,
+    "ja": "トウヒの枝"
+  },
+  "block.regions_unexplored.spruce_shrub": {
+    "en": "Spruce Shrub",
+    "en_changed": false,
+    "ja": "トウヒの低木"
+  },
+  "block.regions_unexplored.steppe_grass": {
+    "en": "Steppe Grass",
+    "en_changed": false,
+    "ja": "ステップ草"
+  },
+  "block.regions_unexplored.steppe_shrub": {
+    "en": "Steppe Shrub",
+    "en_changed": false,
+    "ja": "ステップの低木"
+  },
+  "block.regions_unexplored.steppe_tall_grass": {
+    "en": "Steppe Tall Grass",
+    "en_changed": false,
+    "ja": "背の高いステップ草"
+  },
+  "block.regions_unexplored.stone_bud": {
+    "en": "Stone Bud",
+    "en_changed": false,
+    "ja": "石の芽"
+  },
+  "block.regions_unexplored.stone_grass_block": {
+    "en": "Stone Grass Block",
+    "en_changed": false,
+    "ja": "草の生えた石"
+  },
+  "block.regions_unexplored.stripped_bamboo_log": {
+    "en": "Stripped Bamboo Log",
+    "en_changed": false,
+    "ja": "表皮を剥いだ太い竹"
+  },
+  "block.regions_unexplored.stripped_baobab_log": {
+    "en": "Stripped Baobab Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだバオバブの原木"
+  },
+  "block.regions_unexplored.stripped_baobab_wood": {
+    "en": "Stripped Baobab Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだバオバブの木"
+  },
+  "block.regions_unexplored.stripped_blackwood_log": {
+    "en": "Stripped Blackwood Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだ黒い木の原木"
+  },
+  "block.regions_unexplored.stripped_blackwood_wood": {
+    "en": "Stripped Blackwood Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだ黒い木"
+  },
+  "block.regions_unexplored.stripped_blue_bioshroom_hyphae": {
+    "en": "Stripped Blue Bioshroom Hyphae",
+    "en_changed": false,
+    "ja": "表皮を剥いだ青色のバイオシュルームの菌糸"
+  },
+  "block.regions_unexplored.stripped_blue_bioshroom_stem": {
+    "en": "Stripped Blue Bioshroom Stem",
+    "en_changed": false,
+    "ja": "表皮を剥いだ青色のバイオシュルームの幹"
+  },
+  "block.regions_unexplored.stripped_brimwood_log": {
+    "en": "Stripped Brimwood Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだブリムウッドの原木"
+  },
+  "block.regions_unexplored.stripped_brimwood_wood": {
+    "en": "Stripped Brimwood Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだブリムウッドの木"
+  },
+  "block.regions_unexplored.stripped_cobalt_log": {
+    "en": "Stripped Cobalt Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだコバルトの原木"
+  },
+  "block.regions_unexplored.stripped_cobalt_wood": {
+    "en": "Stripped Cobalt Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだコバルトの木"
+  },
+  "block.regions_unexplored.stripped_cypress_log": {
+    "en": "Stripped Cypress Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだヒノキの原木"
+  },
+  "block.regions_unexplored.stripped_cypress_wood": {
+    "en": "Stripped Cypress Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだヒノキの木"
+  },
+  "block.regions_unexplored.stripped_dead_log": {
+    "en": "Stripped Dead Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだ枯れた原木"
+  },
+  "block.regions_unexplored.stripped_dead_wood": {
+    "en": "Stripped Dead Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだ枯れた木"
+  },
+  "block.regions_unexplored.stripped_eucalyptus_log": {
+    "en": "Stripped Eucalyptus Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだユーカリの原木"
+  },
+  "block.regions_unexplored.stripped_eucalyptus_wood": {
+    "en": "Stripped Eucalyptus Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだユーカリの木"
+  },
+  "block.regions_unexplored.stripped_green_bioshroom_hyphae": {
+    "en": "Stripped Green Bioshroom Hyphae",
+    "en_changed": false,
+    "ja": "表皮を剥いだ緑色のバイオシュルームの菌糸"
+  },
+  "block.regions_unexplored.stripped_green_bioshroom_stem": {
+    "en": "Stripped Green Bioshroom Stem",
+    "en_changed": false,
+    "ja": "表皮を剥いだ緑色のバイオシュルームの幹"
+  },
+  "block.regions_unexplored.stripped_joshua_log": {
+    "en": "Stripped Joshua Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだジョシュアの原木"
+  },
+  "block.regions_unexplored.stripped_joshua_wood": {
+    "en": "Stripped Joshua Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだジョシュアの木"
+  },
+  "block.regions_unexplored.stripped_kapok_log": {
+    "en": "Stripped Kapok Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだカポックの原木"
+  },
+  "block.regions_unexplored.stripped_kapok_wood": {
+    "en": "Stripped Kapok Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだカポックの木"
+  },
+  "block.regions_unexplored.stripped_larch_log": {
+    "en": "Stripped Larch Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだカラマツの原木"
+  },
+  "block.regions_unexplored.stripped_larch_wood": {
+    "en": "Stripped Larch Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだカラマツの木"
+  },
+  "block.regions_unexplored.stripped_magnolia_log": {
+    "en": "Stripped Magnolia Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだモクレンの原木"
+  },
+  "block.regions_unexplored.stripped_magnolia_wood": {
+    "en": "Stripped Magnolia Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだモクレンの木"
+  },
+  "block.regions_unexplored.stripped_maple_log": {
+    "en": "Stripped Maple Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだカエデの原木"
+  },
+  "block.regions_unexplored.stripped_maple_wood": {
+    "en": "Stripped Maple Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだカエデの木"
+  },
+  "block.regions_unexplored.stripped_mauve_log": {
+    "en": "Stripped Mauve Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだモーヴの原木"
+  },
+  "block.regions_unexplored.stripped_mauve_wood": {
+    "en": "Stripped Mauve Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだモーヴの木"
+  },
+  "block.regions_unexplored.stripped_palm_log": {
+    "en": "Stripped Palm Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだヤシの原木"
+  },
+  "block.regions_unexplored.stripped_palm_wood": {
+    "en": "Stripped Palm Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだヤシの木"
+  },
+  "block.regions_unexplored.stripped_pine_log": {
+    "en": "Stripped Pine Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだマツの原木"
+  },
+  "block.regions_unexplored.stripped_pine_wood": {
+    "en": "Stripped Pine Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだマツの木"
+  },
+  "block.regions_unexplored.stripped_pink_bioshroom_hyphae": {
+    "en": "Stripped Pink Bioshroom Hyphae",
+    "en_changed": false,
+    "ja": "表皮を剥いだ桃色のバイオシュルームの菌糸"
+  },
+  "block.regions_unexplored.stripped_pink_bioshroom_stem": {
+    "en": "Stripped Pink Bioshroom Stem",
+    "en_changed": false,
+    "ja": "表皮を剥いだ桃色のバイオシュルームの幹"
+  },
+  "block.regions_unexplored.stripped_redwood_log": {
+    "en": "Stripped Redwood Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだセコイアの原木"
+  },
+  "block.regions_unexplored.stripped_redwood_wood": {
+    "en": "Stripped Redwood Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだセコイアの木"
+  },
+  "block.regions_unexplored.stripped_small_oak_log": {
+    "en": "Stripped Small Oak Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだ小さなオークの原木"
+  },
+  "block.regions_unexplored.stripped_socotra_log": {
+    "en": "Stripped Socotra Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだリュウケツジュの原木"
+  },
+  "block.regions_unexplored.stripped_socotra_wood": {
+    "en": "Stripped Socotra Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだリュウケツジュの木"
+  },
+  "block.regions_unexplored.stripped_willow_log": {
+    "en": "Stripped Willow Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだヤナギの原木"
+  },
+  "block.regions_unexplored.stripped_willow_wood": {
+    "en": "Stripped Willow Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだヤナギの木"
+  },
+  "block.regions_unexplored.stripped_yellow_bioshroom_hyphae": {
+    "en": "Stripped Yellow Bioshroom Hyphae",
+    "en_changed": false,
+    "ja": "表皮を剥いだ黄色のバイオシュルームの菌糸"
+  },
+  "block.regions_unexplored.stripped_yellow_bioshroom_stem": {
+    "en": "Stripped Yellow Bioshroom Stem",
+    "en_changed": false,
+    "ja": "表皮を剥いだ黄色のバイオシュルームの幹"
+  },
+  "block.regions_unexplored.tall_blue_bioshroom": {
+    "en": "Tall Blue Bioshroom",
+    "en_changed": false,
+    "ja": "背の高い青色のバイオシュルーム"
+  },
+  "block.regions_unexplored.tall_cobalt_earlight": {
+    "en": "Tall Cobalt Earlight",
+    "en_changed": false,
+    "ja": "背の高いコバルトのイヤーライト"
+  },
+  "block.regions_unexplored.tall_green_bioshroom": {
+    "en": "Tall Green Bioshroom",
+    "en_changed": false,
+    "ja": "背の高い緑色のバイオシュルーム"
+  },
+  "block.regions_unexplored.tall_hyacinth_stock": {
+    "en": "Tall Hyacinth Stock",
+    "en_changed": false,
+    "ja": "背の高いヒヤシンスの茎"
+  },
+  "block.regions_unexplored.tall_pink_bioshroom": {
+    "en": "Tall Pink Bioshroom",
+    "en_changed": false,
+    "ja": "背の高い桃色のバイオシュルーム"
+  },
+  "block.regions_unexplored.tall_yellow_bioshroom": {
+    "en": "Tall Yellow Bioshroom",
+    "en_changed": false,
+    "ja": "背の高い黄色のバイオシュルーム"
+  },
+  "block.regions_unexplored.tassel": {
+    "en": "Tassel",
+    "en_changed": false,
+    "ja": "タッセル"
+  },
+  "block.regions_unexplored.tsubaki": {
+    "en": "Tsubaki",
+    "en_changed": false,
+    "ja": "ツバキ"
+  },
+  "block.regions_unexplored.viridescent_nylium": {
+    "en": "Viridescent Nylium",
+    "en_changed": false,
+    "ja": "緑がかったナイリウム"
+  },
+  "block.regions_unexplored.volcanic_ash": {
+    "en": "Volcanic Ash",
+    "en_changed": false,
+    "ja": "火山灰"
+  },
+  "block.regions_unexplored.waratah": {
+    "en": "Waratah",
+    "en_changed": false,
+    "ja": "ワラタ"
+  },
+  "block.regions_unexplored.white_magnolia_flowers": {
+    "en": "White Magnolia Flowers",
+    "en_changed": false,
+    "ja": "白色のモクレンの花"
+  },
+  "block.regions_unexplored.white_magnolia_leaves": {
+    "en": "White Magnolia Leaves",
+    "en_changed": false,
+    "ja": "白色のモクレンの葉"
+  },
+  "block.regions_unexplored.white_magnolia_sapling": {
+    "en": "White Magnolia Sapling",
+    "en_changed": false,
+    "ja": "白色のモクレンの苗木"
+  },
+  "block.regions_unexplored.white_magnolia_shrub": {
+    "en": "White Magnolia Shrub",
+    "en_changed": false,
+    "ja": "白色のモクレンの低木"
+  },
+  "block.regions_unexplored.white_painted_planks": {
+    "en": "White Painted Planks",
+    "en_changed": false,
+    "ja": "白色に塗られた木材"
+  },
+  "block.regions_unexplored.white_painted_slab": {
+    "en": "White Painted Slab",
+    "en_changed": false,
+    "ja": "白色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.white_painted_stairs": {
+    "en": "White Painted Stairs",
+    "en_changed": false,
+    "ja": "白色に塗られた階段"
+  },
+  "block.regions_unexplored.white_snowbelle": {
+    "en": "White Snowbelle",
+    "en_changed": false,
+    "ja": "白色のスノーベル"
+  },
+  "block.regions_unexplored.white_trillium": {
+    "en": "White Trillium",
+    "en_changed": false,
+    "ja": "白色のエンレイソウ"
+  },
+  "block.regions_unexplored.willow_branch": {
+    "en": "Willow Branch",
+    "en_changed": false,
+    "ja": "ヤナギの枝"
+  },
+  "block.regions_unexplored.willow_button": {
+    "en": "Willow Button",
+    "en_changed": false,
+    "ja": "ヤナギのボタン"
+  },
+  "block.regions_unexplored.willow_door": {
+    "en": "Willow Door",
+    "en_changed": false,
+    "ja": "ヤナギのドア"
+  },
+  "block.regions_unexplored.willow_fence": {
+    "en": "Willow Fence",
+    "en_changed": false,
+    "ja": "ヤナギのフェンス"
+  },
+  "block.regions_unexplored.willow_fence_gate": {
+    "en": "Willow Fence Gate",
+    "en_changed": false,
+    "ja": "ヤナギのフェンスゲート"
+  },
+  "block.regions_unexplored.willow_hanging_sign": {
+    "en": "Willow Hanging Sign",
+    "en_changed": false,
+    "ja": "ヤナギの吊り看板"
+  },
+  "block.regions_unexplored.willow_leaves": {
+    "en": "Willow Leaves",
+    "en_changed": false,
+    "ja": "ヤナギの葉"
+  },
+  "block.regions_unexplored.willow_log": {
+    "en": "Willow Log",
+    "en_changed": false,
+    "ja": "ヤナギの原木"
+  },
+  "block.regions_unexplored.willow_planks": {
+    "en": "Willow Planks",
+    "en_changed": false,
+    "ja": "ヤナギの木材"
+  },
+  "block.regions_unexplored.willow_pressure_plate": {
+    "en": "Willow Pressure Plate",
+    "en_changed": false,
+    "ja": "ヤナギの感圧板"
+  },
+  "block.regions_unexplored.willow_sapling": {
+    "en": "Willow Sapling",
+    "en_changed": false,
+    "ja": "ヤナギの苗木"
+  },
+  "block.regions_unexplored.willow_shrub": {
+    "en": "Willow Shrub",
+    "en_changed": false,
+    "ja": "ヤナギの低木"
+  },
+  "block.regions_unexplored.willow_sign": {
+    "en": "Willow Sign",
+    "en_changed": false,
+    "ja": "ヤナギの看板"
+  },
+  "block.regions_unexplored.willow_slab": {
+    "en": "Willow Slab",
+    "en_changed": false,
+    "ja": "ヤナギのハーフブロック"
+  },
+  "block.regions_unexplored.willow_stairs": {
+    "en": "Willow Stairs",
+    "en_changed": false,
+    "ja": "ヤナギの階段"
+  },
+  "block.regions_unexplored.willow_trapdoor": {
+    "en": "Willow Trapdoor",
+    "en_changed": false,
+    "ja": "ヤナギのトラップドア"
+  },
+  "block.regions_unexplored.willow_wood": {
+    "en": "Willow Wood",
+    "en_changed": false,
+    "ja": "ヤナギの木"
+  },
+  "block.regions_unexplored.wilting_trillium": {
+    "en": "Wilting Trillium",
+    "en_changed": false,
+    "ja": "しおれたエンレイソウ"
+  },
+  "block.regions_unexplored.windswept_grass": {
+    "en": "Windswept Grass",
+    "en_changed": false,
+    "ja": "吹きさらしの草"
+  },
+  "block.regions_unexplored.yellow_bioshroom": {
+    "en": "Yellow Bioshroom",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルーム"
+  },
+  "block.regions_unexplored.yellow_bioshroom_block": {
+    "en": "Yellow Bioshroom Block",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームブロック"
+  },
+  "block.regions_unexplored.yellow_bioshroom_button": {
+    "en": "Yellow Bioshroom Button",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームのボタン"
+  },
+  "block.regions_unexplored.yellow_bioshroom_door": {
+    "en": "Yellow Bioshroom Door",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームのドア"
+  },
+  "block.regions_unexplored.yellow_bioshroom_fence": {
+    "en": "Yellow Bioshroom Fence",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームのフェンス"
+  },
+  "block.regions_unexplored.yellow_bioshroom_fence_gate": {
+    "en": "Yellow Bioshroom Fence Gate",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームのフェンスゲート"
+  },
+  "block.regions_unexplored.yellow_bioshroom_hanging_sign": {
+    "en": "Yellow Bioshroom Hanging Sign",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームの吊り看板"
+  },
+  "block.regions_unexplored.yellow_bioshroom_hyphae": {
+    "en": "Yellow Bioshroom Hyphae",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームの菌糸"
+  },
+  "block.regions_unexplored.yellow_bioshroom_planks": {
+    "en": "Yellow Bioshroom Planks",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームの木材"
+  },
+  "block.regions_unexplored.yellow_bioshroom_pressure_plate": {
+    "en": "Yellow Bioshroom Pressure Plate",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームの感圧板"
+  },
+  "block.regions_unexplored.yellow_bioshroom_sign": {
+    "en": "Yellow Bioshroom Sign",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームの看板"
+  },
+  "block.regions_unexplored.yellow_bioshroom_slab": {
+    "en": "Yellow Bioshroom Slab",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームのハーフブロック"
+  },
+  "block.regions_unexplored.yellow_bioshroom_stairs": {
+    "en": "Yellow Bioshroom Stairs",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームの階段"
+  },
+  "block.regions_unexplored.yellow_bioshroom_stem": {
+    "en": "Yellow Bioshroom Stem",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームの幹"
+  },
+  "block.regions_unexplored.yellow_bioshroom_trapdoor": {
+    "en": "Yellow Bioshroom Trapdoor",
+    "en_changed": false,
+    "ja": "黄色のバイオシュルームのトラップドア"
+  },
+  "block.regions_unexplored.yellow_lupine": {
+    "en": "Yellow Lupine",
+    "en_changed": false,
+    "ja": "黄色のルピナス"
+  },
+  "block.regions_unexplored.yellow_painted_planks": {
+    "en": "Yellow Painted Planks",
+    "en_changed": false,
+    "ja": "黄色に塗られた木材"
+  },
+  "block.regions_unexplored.yellow_painted_slab": {
+    "en": "Yellow Painted Slab",
+    "en_changed": false,
+    "ja": "黄色に塗られたハーフブロック"
+  },
+  "block.regions_unexplored.yellow_painted_stairs": {
+    "en": "Yellow Painted Stairs",
+    "en_changed": false,
+    "ja": "黄色に塗られた階段"
+  },
+  "block.regions_unexplored.yellow_snowbelle": {
+    "en": "Yellow Snowbelle",
+    "en_changed": false,
+    "ja": "黄色のスノーベル"
+  },
+  "config.regions_unexplored": {
+    "en": "Common",
+    "en_changed": false,
+    "ja": "共通"
+  },
+  "config.regions_unexplored.REGION_NETHER_WEIGHT": {
+    "en": "Region Nether Weight",
+    "en_changed": false,
+    "ja": "ネザーリージョンの重み"
+  },
+  "config.regions_unexplored.REGION_PRIMARY_WEIGHT": {
+    "en": "Region Primary Weight",
+    "en_changed": false,
+    "ja": "主要リージョンの重み"
+  },
+  "config.regions_unexplored.REGION_SECONDARY_WEIGHT": {
+    "en": "Region Secondary Weight",
+    "en_changed": false,
+    "ja": "副次リージョンの重み"
+  },
+  "config.regions_unexplored.TOGGLE_CUSTOM_REGIONS": {
+    "en": "Toggle Custom Regions",
+    "en_changed": false,
+    "ja": "カスタムリージョンの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles": {
+    "en": "Biome Toggles",
+    "en_changed": false,
+    "ja": "バイオーム切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.caveBiomes": {
+    "en": "Cave Biomes",
+    "en_changed": false,
+    "ja": "洞窟バイオーム"
+  },
+  "config.regions_unexplored.biomeToggles.caveBiomes.TOGGLE_ANCIENT_DELTA": {
+    "en": "Toggle Ancient Delta",
+    "en_changed": false,
+    "ja": "古のデルタの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.caveBiomes.TOGGLE_BIOSHROOM_CAVES": {
+    "en": "Toggle Bioshroom Caves",
+    "en_changed": false,
+    "ja": "バイオシュルームの洞窟の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.caveBiomes.TOGGLE_PRISMACHASM": {
+    "en": "Toggle Prismachasm",
+    "en_changed": false,
+    "ja": "プリズマキャズムの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.caveBiomes.TOGGLE_REDSTONE_CAVES": {
+    "en": "Toggle Redstone Caves",
+    "en_changed": false,
+    "ja": "レッドストーンの洞窟の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.caveBiomes.TOGGLE_SCORCHING_CAVES": {
+    "en": "Toggle Scorching Caves",
+    "en_changed": false,
+    "ja": "灼熱の洞窟の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.netherBiomes": {
+    "en": "Nether Biomes",
+    "en_changed": false,
+    "ja": "ネザーバイオーム"
+  },
+  "config.regions_unexplored.biomeToggles.netherBiomes.TOGGLE_BLACKSTONE_BASIN": {
+    "en": "Toggle Blackstone Basin",
+    "en_changed": false,
+    "ja": "ブラックストーン盆地の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.netherBiomes.TOGGLE_GLISTERING_MEADOW": {
+    "en": "Toggle Glistering Meadow",
+    "en_changed": false,
+    "ja": "きらめく草地の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.netherBiomes.TOGGLE_INFERNAL_HOLT": {
+    "en": "Toggle Infernal Holt",
+    "en_changed": false,
+    "ja": "業火の木立の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.netherBiomes.TOGGLE_MYCOTOXIC_UNDERGROWTH": {
+    "en": "Toggle Mycotoxic Undergrowth",
+    "en_changed": false,
+    "ja": "菌毒の下草の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.netherBiomes.TOGGLE_REDSTONE_ABYSS": {
+    "en": "Toggle Redstone Abyss",
+    "en_changed": false,
+    "ja": "レッドストーンの深淵の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes": {
+    "en": "Overworld Biomes",
+    "en_changed": false,
+    "ja": "オーバーワールドバイオーム"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_ALPHA_GROVE": {
+    "en": "Toggle Alpha Grove",
+    "en_changed": false,
+    "ja": "アルファの木立の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_ARID_MOUNTAINS": {
+    "en": "Toggle Arid Mountains",
+    "en_changed": false,
+    "ja": "乾燥した山地の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_ASHEN_WOODLAND": {
+    "en": "Toggle Ashen Woodland",
+    "en_changed": false,
+    "ja": "灰の森林の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_AUTUMNAL_MAPLE_FOREST": {
+    "en": "Toggle Autumnal Maple Forest",
+    "en_changed": false,
+    "ja": "秋色のカエデの森の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_BAMBOO_FOREST": {
+    "en": "Toggle Bamboo Forest",
+    "en_changed": false,
+    "ja": "竹林の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_BAOBAB_SAVANNA": {
+    "en": "Toggle Baobab Savanna",
+    "en_changed": false,
+    "ja": "バオバブサバンナの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_BARLEY_FIELDS": {
+    "en": "Toggle Barley Fields",
+    "en_changed": false,
+    "ja": "大麦畑の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_BAYOU": {
+    "en": "Toggle Bayou",
+    "en_changed": false,
+    "ja": "バイユーの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_BLACKWOOD_TAIGA": {
+    "en": "Toggle Blackwood Taiga",
+    "en_changed": false,
+    "ja": "黒木のタイガの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_BOREAL_TAIGA": {
+    "en": "Toggle Boreal Taiga",
+    "en_changed": false,
+    "ja": "北方タイガの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_CHALK_CLIFFS": {
+    "en": "Toggle Chalk Cliffs",
+    "en_changed": false,
+    "ja": "白亜の断崖の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_CLOVER_PLAINS": {
+    "en": "Toggle Clover Plains",
+    "en_changed": false,
+    "ja": "クローバー平原の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_COLD_BOREAL_TAIGA": {
+    "en": "Toggle Cold Boreal Taiga",
+    "en_changed": false,
+    "ja": "寒冷な北方タイガの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_COLD_DECIDUOUS_FOREST": {
+    "en": "Toggle Cold Deciduous Forest",
+    "en_changed": false,
+    "ja": "寒冷な落葉樹林の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_COLD_RIVER": {
+    "en": "Toggle Cold River",
+    "en_changed": false,
+    "ja": "冷たい川の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_DECIDUOUS_FOREST": {
+    "en": "Toggle Deciduous Forest",
+    "en_changed": false,
+    "ja": "落葉樹林の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_DRY_BUSHLAND": {
+    "en": "Toggle Dry Bushland",
+    "en_changed": false,
+    "ja": "乾いた低木地の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_EUCALYPTUS_FOREST": {
+    "en": "Toggle Eycalyptus Forest",
+    "en_changed": false,
+    "ja": "ユーカリの森の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_FEN": {
+    "en": "Toggle Fen",
+    "en_changed": false,
+    "ja": "湿原の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_FLOWER_FIELDS": {
+    "en": "Toggle Flower Fields",
+    "en_changed": false,
+    "ja": "花畑の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_FROZEN_PINE_TAIGA": {
+    "en": "Toggle Frozen Pine Taiga",
+    "en_changed": false,
+    "ja": "凍てついた松のタイガの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_FROZEN_TUNDRA": {
+    "en": "Toggle Frozen Tundra",
+    "en_changed": false,
+    "ja": "凍てついたツンドラの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_FUNGAL_FEN": {
+    "en": "Toggle Fungal Fen",
+    "en_changed": false,
+    "ja": "菌類の湿原の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_GOLDEN_BOREAL_TAIGA": {
+    "en": "Toggle Golden Boreal Taiga",
+    "en_changed": false,
+    "ja": "黄金の北方タイガの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_GRASSLAND": {
+    "en": "Toggle Grassland",
+    "en_changed": false,
+    "ja": "草原の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_GRASSY_BEACH": {
+    "en": "Toggle Grassy Beach",
+    "en_changed": false,
+    "ja": "草の生えた浜辺の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_GRAVEL_BEACH": {
+    "en": "Toggle Gravel Beach",
+    "en_changed": false,
+    "ja": "砂利の浜辺の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_HIGHLAND_FIELDS": {
+    "en": "Toggle Highland Fields",
+    "en_changed": false,
+    "ja": "高地の草原の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_HYACINTH_DEEPS": {
+    "en": "Toggle Hyacinth Deeps",
+    "en_changed": false,
+    "ja": "ヒヤシンスの深みの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_ICY_DESERT": {
+    "en": "Toggle Icy Desert",
+    "en_changed": false,
+    "ja": "氷の砂漠の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_ICY_HEIGHTS": {
+    "en": "Toggle Icy Heights",
+    "en_changed": false,
+    "ja": "氷の高地の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_JOSHUA_DESERT": {
+    "en": "Toggle Josua Desert",
+    "en_changed": false,
+    "ja": "ジョシュアツリー砂漠の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_LUSH_HILLS": {
+    "en": "Toggle Lush Hills",
+    "en_changed": false,
+    "ja": "緑豊かな丘陵の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_MAGNOLIA_WOODLAND": {
+    "en": "Toggle Magnolia Woodland",
+    "en_changed": false,
+    "ja": "モクレンの森林の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_MAPLE_FOREST": {
+    "en": "Toggle Maple Forest",
+    "en_changed": false,
+    "ja": "カエデの森の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_MARSH": {
+    "en": "Toggle Marsh",
+    "en_changed": false,
+    "ja": "沼地の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_MAUVE_HILLS": {
+    "en": "Toggle Mauve Hills",
+    "en_changed": false,
+    "ja": "モーヴ色の丘陵の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_MEADOW": {
+    "en": "Toggle Meadow",
+    "en_changed": false,
+    "ja": "草地の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_MOUNTAINS": {
+    "en": "Toggle Mountains",
+    "en_changed": false,
+    "ja": "山地の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_MUDDY_RIVER": {
+    "en": "Toggle Muddy River",
+    "en_changed": false,
+    "ja": "泥の川の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_OLD_GROWTH_BAYOU": {
+    "en": "Toggle Old Growth Bayou",
+    "en_changed": false,
+    "ja": "原生バイユーの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_ORCHARD": {
+    "en": "Toggle Orchard",
+    "en_changed": false,
+    "ja": "果樹園の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_OUTBACK": {
+    "en": "Toggle Outback",
+    "en_changed": false,
+    "ja": "アウトバックの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_PINE_SLOPES": {
+    "en": "Toggle Pine Slopes",
+    "en_changed": false,
+    "ja": "松の斜面の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_PINE_TAIGA": {
+    "en": "Toggle Pine Taiga",
+    "en_changed": false,
+    "ja": "松のタイガの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_POPPY_FIELDS": {
+    "en": "Toggle Poppy Fields",
+    "en_changed": false,
+    "ja": "ポピー畑の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_PRAIRIE": {
+    "en": "Toggle Prairie",
+    "en_changed": false,
+    "ja": "プレーリーの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_PUMPKIN_FIELDS": {
+    "en": "Toggle Pumpkin Fields",
+    "en_changed": false,
+    "ja": "カボチャ畑の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_RAINFOREST": {
+    "en": "Toggle Rainforest",
+    "en_changed": false,
+    "ja": "熱帯雨林の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_REDWOODS": {
+    "en": "Toggle Redwoods",
+    "en_changed": false,
+    "ja": "レッドウッドの森の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_ROCKY_REEF": {
+    "en": "Toggle Rocky Reef",
+    "en_changed": false,
+    "ja": "岩礁の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_SAGUARO_DESERT": {
+    "en": "Toggle Saguaro Desert",
+    "en_changed": false,
+    "ja": "サワロサボテンの砂漠の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_SHRUBLAND": {
+    "en": "Toggle Shrubland",
+    "en_changed": false,
+    "ja": "低木地の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_SILVER_BIRCH_FOREST": {
+    "en": "Toggle Silver Birch Forest",
+    "en_changed": false,
+    "ja": "シルバーバーチの森の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_SPARSE_RAINFOREST": {
+    "en": "Toggle Sparse Rainforest",
+    "en_changed": false,
+    "ja": "まばらな熱帯雨林の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_SPARSE_REDWOODS": {
+    "en": "Toggle Sparse Redwoods",
+    "en_changed": false,
+    "ja": "まばらなレッドウッドの森の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_SPIRES": {
+    "en": "Toggle Spires",
+    "en_changed": false,
+    "ja": "尖塔の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_STEPPE": {
+    "en": "Toggle Steppe",
+    "en_changed": false,
+    "ja": "ステップの切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_TEMPERATE_GROVE": {
+    "en": "Toggle Temperate Grove",
+    "en_changed": false,
+    "ja": "温帯の木立の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_TOWERING_CLIFFS": {
+    "en": "Toggle Towering Cliffs",
+    "en_changed": false,
+    "ja": "そびえ立つ断崖の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_TROPICAL_RIVER": {
+    "en": "Toggle Tropical River",
+    "en_changed": false,
+    "ja": "熱帯の川の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_TROPICS": {
+    "en": "Toggle Tropics",
+    "en_changed": false,
+    "ja": "熱帯の切り替え"
+  },
+  "config.regions_unexplored.biomeToggles.overworldBiomes.TOGGLE_WILLOW_FOREST": {
+    "en": "Toggle Willow Forest",
+    "en_changed": false,
+    "ja": "柳の森の切り替え"
+  },
+  "config.regions_unexplored.client": {
+    "en": "Client",
+    "en_changed": false,
+    "ja": "クライアント"
+  },
+  "config.regions_unexplored.client.TOGGLE_BLUE_MAGNOLIA_LEAVES_PARTICLE": {
+    "en": "Toggle Blue Magnolia Leaves Particle",
+    "en_changed": false,
+    "ja": "青いモクレンの葉パーティクルの切り替え"
+  },
+  "config.regions_unexplored.client.TOGGLE_ENCHANTED_BIRCH_LEAVES_PARTICLE": {
+    "en": "Toggle Enchanted Birch Leaves Particle",
+    "en_changed": false,
+    "ja": "エンチャントされたシラカバの葉パーティクルの切り替え"
+  },
+  "config.regions_unexplored.client.TOGGLE_MAUVE_LEAVES_PARTICLE": {
+    "en": "Toggle Mauve Leaves Particle",
+    "en_changed": false,
+    "ja": "モーヴ色の葉パーティクルの切り替え"
+  },
+  "config.regions_unexplored.client.TOGGLE_ORANGE_MAPLE_LEAVES_PARTICLE": {
+    "en": "Toggle Orange Maple Leaves Particle",
+    "en_changed": false,
+    "ja": "オレンジのカエデの葉パーティクルの切り替え"
+  },
+  "config.regions_unexplored.client.TOGGLE_PINK_MAGNOLIA_LEAVES_PARTICLE": {
+    "en": "Toggle Pink Magnolia Leaves Particle",
+    "en_changed": false,
+    "ja": "ピンクのモクレンの葉パーティクルの切り替え"
+  },
+  "config.regions_unexplored.client.TOGGLE_RED_MAPLE_LEAVES_PARTICLE": {
+    "en": "Toggle Red Maple Leaves Particle",
+    "en_changed": false,
+    "ja": "赤いカエデの葉パーティクルの切り替え"
+  },
+  "config.regions_unexplored.client.TOGGLE_SILVER_BIRCH_LEAVES_PARTICLE": {
+    "en": "Toggle Silver Birch Leaves Particle",
+    "en_changed": false,
+    "ja": "シルバーバーチの葉パーティクルの切り替え"
+  },
+  "config.regions_unexplored.client.TOGGLE_WHITE_MAGNOLIA_LEAVES_PARTICLE": {
+    "en": "Toggle White Magnolia Leaves Particle",
+    "en_changed": false,
+    "ja": "白いモクレンの葉パーティクルの切り替え"
+  },
+  "config.regions_unexplored.regions": {
+    "en": "Regions",
+    "en_changed": false,
+    "ja": "リージョン"
+  },
+  "config.regions_unexplored.regions.arid": {
+    "en": "Arid",
+    "en_changed": false,
+    "ja": "乾燥"
+  },
+  "config.regions_unexplored.regions.beachBiomes": {
+    "en": "Beach Biomes",
+    "en_changed": false,
+    "ja": "ビーチバイオーム"
+  },
+  "config.regions_unexplored.regions.cave": {
+    "en": "Cave Biome",
+    "en_changed": false,
+    "ja": "洞窟バイオーム"
+  },
+  "config.regions_unexplored.regions.cold": {
+    "en": "Cold",
+    "en_changed": false,
+    "ja": "寒冷"
+  },
+  "config.regions_unexplored.regions.coolBiomes": {
+    "en": "Cool Biomes",
+    "en_changed": false,
+    "ja": "涼しいバイオーム"
+  },
+  "config.regions_unexplored.regions.deepOceans": {
+    "en": "Deep Oceans",
+    "en_changed": false,
+    "ja": "深海"
+  },
+  "config.regions_unexplored.regions.dry": {
+    "en": "Dry",
+    "en_changed": false,
+    "ja": "乾燥"
+  },
+  "config.regions_unexplored.regions.hot": {
+    "en": "Hot",
+    "en_changed": false,
+    "ja": "高温"
+  },
+  "config.regions_unexplored.regions.hotBiomes": {
+    "en": "Hot Biomes",
+    "en_changed": false,
+    "ja": "高温バイオーム"
+  },
+  "config.regions_unexplored.regions.humid": {
+    "en": "Humid",
+    "en_changed": false,
+    "ja": "湿潤"
+  },
+  "config.regions_unexplored.regions.icy": {
+    "en": "Icy",
+    "en_changed": false,
+    "ja": "氷結"
+  },
+  "config.regions_unexplored.regions.icyBiomes": {
+    "en": "Icy Biomes",
+    "en_changed": false,
+    "ja": "氷結バイオーム"
+  },
+  "config.regions_unexplored.regions.islandBiomes": {
+    "en": "Island Biomes",
+    "en_changed": false,
+    "ja": "島バイオーム"
+  },
+  "config.regions_unexplored.regions.middleBiomes": {
+    "en": "Middle Biomes",
+    "en_changed": false,
+    "ja": "中間バイオーム"
+  },
+  "config.regions_unexplored.regions.middleBiomesVariants": {
+    "en": "Middle Biomes Variants",
+    "en_changed": false,
+    "ja": "中間バイオームバリアント"
+  },
+  "config.regions_unexplored.regions.neutral": {
+    "en": "Neutral",
+    "en_changed": false,
+    "ja": "中立"
+  },
+  "config.regions_unexplored.regions.neutralBiomes": {
+    "en": "Neutral Biomes",
+    "en_changed": false,
+    "ja": "中立バイオーム"
+  },
+  "config.regions_unexplored.regions.neutral_arid": {
+    "en": "Neutral Arid",
+    "en_changed": false,
+    "ja": "中立乾燥"
+  },
+  "config.regions_unexplored.regions.oceanBiomes": {
+    "en": "Ocean Biomes",
+    "en_changed": false,
+    "ja": "海洋バイオーム"
+  },
+  "config.regions_unexplored.regions.oceans": {
+    "en": "Oceans",
+    "en_changed": false,
+    "ja": "海洋"
+  },
+  "config.regions_unexplored.regions.otherBiomes": {
+    "en": "Other Biomes",
+    "en_changed": false,
+    "ja": "その他のバイオーム"
+  },
+  "config.regions_unexplored.regions.peakBiomes": {
+    "en": "Peak Biomes",
+    "en_changed": false,
+    "ja": "山頂バイオーム"
+  },
+  "config.regions_unexplored.regions.peakBiomesVariants": {
+    "en": "Peak Biomes Variants",
+    "en_changed": false,
+    "ja": "山頂バイオームバリアント"
+  },
+  "config.regions_unexplored.regions.plateauBiomes": {
+    "en": "Plateau Biomes",
+    "en_changed": false,
+    "ja": "高原バイオーム"
+  },
+  "config.regions_unexplored.regions.plateauBiomesVariants": {
+    "en": "Plateau Biomes Variants",
+    "en_changed": false,
+    "ja": "高原バイオームバリアント"
+  },
+  "config.regions_unexplored.regions.primaryRegions": {
+    "en": "Primary Regions",
+    "en_changed": false,
+    "ja": "主要リージョン"
+  },
+  "config.regions_unexplored.regions.riverBiomes": {
+    "en": "River Biomes",
+    "en_changed": false,
+    "ja": "河川バイオーム"
+  },
+  "config.regions_unexplored.regions.riverBiomesVariants": {
+    "en": "River Biomes Variants",
+    "en_changed": false,
+    "ja": "河川バイオームバリアント"
+  },
+  "config.regions_unexplored.regions.secondaryRegions": {
+    "en": "Secondary Regions",
+    "en_changed": false,
+    "ja": "副次リージョン"
+  },
+  "config.regions_unexplored.regions.sha_cli": {
+    "en": "Shattered Cliff Biome",
+    "en_changed": false,
+    "ja": "砕けた崖バイオーム"
+  },
+  "config.regions_unexplored.regions.shatteredBiomes": {
+    "en": "Shattered Biomes",
+    "en_changed": false,
+    "ja": "砕けたバイオーム"
+  },
+  "config.regions_unexplored.regions.shoreBiomes": {
+    "en": "Shore Biomes",
+    "en_changed": false,
+    "ja": "海岸バイオーム"
+  },
+  "config.regions_unexplored.regions.slopeBiomes": {
+    "en": "Slope Biomes",
+    "en_changed": false,
+    "ja": "斜面バイオーム"
+  },
+  "config.regions_unexplored.regions.slopeBiomesVariants": {
+    "en": "Slope Biomes Variants",
+    "en_changed": false,
+    "ja": "斜面バイオームバリアント"
+  },
+  "config.regions_unexplored.regions.stoneBeachBiomes": {
+    "en": "Stone Beach Biomes",
+    "en_changed": false,
+    "ja": "石浜バイオーム"
+  },
+  "config.regions_unexplored.regions.swampBiomes": {
+    "en": "Swamp Biomes",
+    "en_changed": false,
+    "ja": "沼地バイオーム"
+  },
+  "config.regions_unexplored.regions.undergroundBiomes": {
+    "en": "Underground Biomes",
+    "en_changed": false,
+    "ja": "地下バイオーム"
+  },
+  "config.regions_unexplored.regions.warm": {
+    "en": "Warm",
+    "en_changed": false,
+    "ja": "温暖"
+  },
+  "config.regions_unexplored.regions.warmBiomes": {
+    "en": "Warm Biomes",
+    "en_changed": false,
+    "ja": "温暖バイオーム"
+  },
+  "config.regions_unexplored.regions.wet": {
+    "en": "Wet",
+    "en_changed": false,
+    "ja": "湿潤"
+  },
+  "config.regions_unexplored.worldGenOptions": {
+    "en": "Worldgen Options",
+    "en_changed": false,
+    "ja": "ワールド生成オプション"
+  },
+  "config.regions_unexplored.worldGenOptions.blockColorOptions": {
+    "en": "Block Color Options",
+    "en_changed": false,
+    "ja": "ブロック色オプション"
+  },
+  "config.regions_unexplored.worldGenOptions.blockColorOptions.EUCALYPTUS_BRIGHTNESS": {
+    "en": "Eucalyptus Brightness",
+    "en_changed": false,
+    "ja": "ユーカリの明るさ"
+  },
+  "config.regions_unexplored.worldGenOptions.blockColorOptions.EUCALYPTUS_SATURATION": {
+    "en": "Eucalyptus Saturation",
+    "en_changed": false,
+    "ja": "ユーカリの彩度"
+  },
+  "config.regions_unexplored.worldGenOptions.blockColorOptions.EUCALYPTUS_TRANSITION_SIZE": {
+    "en": "Eucalyptus Transition Size",
+    "en_changed": false,
+    "ja": "ユーカリの遷移サイズ"
+  },
+  "config.regions_unexplored.worldGenOptions.surfaceRules": {
+    "en": "Surface Rules",
+    "en_changed": false,
+    "ja": "地表ルール"
+  },
+  "config.regions_unexplored.worldGenOptions.surfaceRules.TOGGLE_CUSTOM_DIRTS": {
+    "en": "Toggle Custom Dirts",
+    "en_changed": false,
+    "ja": "カスタム土の切り替え"
+  },
+  "death.attack.dorcel": {
+    "en": "%s was dragged underground by Dorcel",
+    "en_changed": false,
+    "ja": "%sはドーセルによって地下に引きずり込まれた"
+  },
+  "death.attack.dorcel.player": {
+    "en": "%s was dragged underground by Dorcel",
+    "en_changed": false,
+    "ja": "%sはドーセルによって地下に引きずり込まれた"
+  },
+  "death.attack.dusk_trap": {
+    "en": "%s was eaten by a Dusktrap",
+    "en_changed": false,
+    "ja": "%sはダスクトラップに食べられた"
+  },
+  "death.attack.dusk_trap.player": {
+    "en": "%s was eaten by a Dusktrap",
+    "en_changed": false,
+    "ja": "%sはダスクトラップに食べられた"
+  },
+  "entity.regions_unexplored.boat": {
+    "en": "Boat",
+    "en_changed": false,
+    "ja": "ボート"
+  },
+  "entity.regions_unexplored.chest_boat": {
+    "en": "Boat With Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのボート"
+  },
+  "item.regions_unexplored.baobab_boat": {
+    "en": "Baobab Boat",
+    "en_changed": false,
+    "ja": "バオバブのボート"
+  },
+  "item.regions_unexplored.baobab_chest_boat": {
+    "en": "Baobab Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのバオバブのボート"
+  },
+  "item.regions_unexplored.blackwood_boat": {
+    "en": "Blackwood Boat",
+    "en_changed": false,
+    "ja": "黒い木のボート"
+  },
+  "item.regions_unexplored.blackwood_chest_boat": {
+    "en": "Blackwood Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きの黒い木のボート"
+  },
+  "item.regions_unexplored.cypress_boat": {
+    "en": "Cypress Boat",
+    "en_changed": false,
+    "ja": "ヒノキのボート"
+  },
+  "item.regions_unexplored.cypress_chest_boat": {
+    "en": "Cypress Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのヒノキのボート"
+  },
+  "item.regions_unexplored.dead_boat": {
+    "en": "Dead Boat",
+    "en_changed": false,
+    "ja": "枯れた木のボート"
+  },
+  "item.regions_unexplored.dead_chest_boat": {
+    "en": "Dead Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きの枯れた木のボート"
+  },
+  "item.regions_unexplored.eucalyptus_boat": {
+    "en": "Eucalyptus Boat",
+    "en_changed": false,
+    "ja": "ユーカリのボート"
+  },
+  "item.regions_unexplored.eucalyptus_chest_boat": {
+    "en": "Eucalyptus Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのユーカリのボート"
+  },
+  "item.regions_unexplored.joshua_boat": {
+    "en": "Joshua Boat",
+    "en_changed": false,
+    "ja": "ジョシュアのボート"
+  },
+  "item.regions_unexplored.joshua_chest_boat": {
+    "en": "Joshua Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのジョシュアのボート"
+  },
+  "item.regions_unexplored.kapok_boat": {
+    "en": "Kapok Boat",
+    "en_changed": false,
+    "ja": "カポックのボート"
+  },
+  "item.regions_unexplored.kapok_chest_boat": {
+    "en": "Kapok Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのカポックのボート"
+  },
+  "item.regions_unexplored.larch_boat": {
+    "en": "Larch Boat",
+    "en_changed": false,
+    "ja": "カラマツのボート"
+  },
+  "item.regions_unexplored.larch_chest_boat": {
+    "en": "Larch Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのカラマツのボート"
+  },
+  "item.regions_unexplored.magnolia_boat": {
+    "en": "Magnolia Boat",
+    "en_changed": false,
+    "ja": "モクレンのボート"
+  },
+  "item.regions_unexplored.magnolia_chest_boat": {
+    "en": "Magnolia Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのモクレンのボート"
+  },
+  "item.regions_unexplored.maple_boat": {
+    "en": "Maple Boat",
+    "en_changed": false,
+    "ja": "カエデのボート"
+  },
+  "item.regions_unexplored.maple_chest_boat": {
+    "en": "Maple Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのカエデのボート"
+  },
+  "item.regions_unexplored.mauve_boat": {
+    "en": "Mauve Boat",
+    "en_changed": false,
+    "ja": "モーヴのボート"
+  },
+  "item.regions_unexplored.mauve_chest_boat": {
+    "en": "Mauve Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのモーヴのボート"
+  },
+  "item.regions_unexplored.palm_boat": {
+    "en": "Palm Boat",
+    "en_changed": false,
+    "ja": "ヤシのボート"
+  },
+  "item.regions_unexplored.palm_chest_boat": {
+    "en": "Palm Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのヤシのボート"
+  },
+  "item.regions_unexplored.pine_boat": {
+    "en": "Pine Boat",
+    "en_changed": false,
+    "ja": "マツのボート"
+  },
+  "item.regions_unexplored.pine_chest_boat": {
+    "en": "Pine Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのマツのボート"
+  },
+  "item.regions_unexplored.redwood_boat": {
+    "en": "Redwood Boat",
+    "en_changed": false,
+    "ja": "セコイアのボート"
+  },
+  "item.regions_unexplored.redwood_chest_boat": {
+    "en": "Redwood Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのセコイアのボート"
+  },
+  "item.regions_unexplored.socotra_boat": {
+    "en": "Socotra Boat",
+    "en_changed": false,
+    "ja": "リュウケツジュのボート"
+  },
+  "item.regions_unexplored.socotra_chest_boat": {
+    "en": "Socotra Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのリュウケツジュのボート"
+  },
+  "item.regions_unexplored.willow_boat": {
+    "en": "Willow Boat",
+    "en_changed": false,
+    "ja": "ヤナギのボート"
+  },
+  "item.regions_unexplored.willow_chest_boat": {
+    "en": "Willow Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのヤナギのボート"
+  },
+  "itemGroup.regions_unexplored_main": {
+    "en": "Regions Unexplored",
+    "en_changed": false,
+    "ja": "Regions Unexplored"
+  }
+}

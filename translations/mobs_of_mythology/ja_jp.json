@@ -1,0 +1,198 @@
+{
+  "advancements.mobs_of_mythology.description": {
+    "en": "Discover a World of Mythological Creatures in Minecraft!",
+    "ja": "Minecraftで神話上の生物の世界を発見しよう！"
+  },
+  "advancements.mobs_of_mythology.title": {
+    "en": "Mobs of Mythology",
+    "ja": "Mobs of Mythology"
+  },
+  "block.mobs_of_mythology.bronze_block": {
+    "en": "Bronze Block",
+    "ja": "青銅ブロック"
+  },
+  "block.mobs_of_mythology.cut_bronze_block": {
+    "en": "Cut Bronze Block",
+    "ja": "カットされた青銅ブロック"
+  },
+  "category.mobs_of_mythology": {
+    "en": "Mobs of Mythology",
+    "ja": "Mobs of Mythology"
+  },
+  "config.mobs_of_mythology.option.automatonAlwaysHostile": {
+    "en": "Automaton Hostile always",
+    "ja": "オートマトンを常に敵対的にする"
+  },
+  "config.mobs_of_mythology.option.automatonAttackDamage": {
+    "en": "Automaton Attack Damage",
+    "ja": "オートマトンの攻撃力"
+  },
+  "config.mobs_of_mythology.option.automatonHealth": {
+    "en": "Automaton Health",
+    "ja": "オートマトンの体力"
+  },
+  "config.mobs_of_mythology.option.brownSporelingLines": {
+    "en": "Brown Sporeling Lines",
+    "ja": "茶色いスポアリングの台詞"
+  },
+  "config.mobs_of_mythology.option.chupacabraAttackDamage": {
+    "en": "Chupacabra Attack Damage",
+    "ja": "チュパカブラの攻撃力"
+  },
+  "config.mobs_of_mythology.option.chupacabraHealth": {
+    "en": "Chupacabra Health",
+    "ja": "チュパカブラの体力"
+  },
+  "config.mobs_of_mythology.option.chupacabraSpawnWeight": {
+    "en": "Chupacabra Spawn Weight",
+    "ja": "チュパカブラのスポーン重み"
+  },
+  "config.mobs_of_mythology.option.drakeAttackDamage": {
+    "en": "Drake Attack Damage",
+    "ja": "ドレイクの攻撃力"
+  },
+  "config.mobs_of_mythology.option.drakeHealth": {
+    "en": "Drake Health",
+    "ja": "ドレイクの体力"
+  },
+  "config.mobs_of_mythology.option.drakeSpawnWeight": {
+    "en": "Drake Spawn Weight",
+    "ja": "ドレイクのスポーン重み"
+  },
+  "config.mobs_of_mythology.option.koboldAttackDamage": {
+    "en": "Kobold Attack Damage",
+    "ja": "コボルドの攻撃力"
+  },
+  "config.mobs_of_mythology.option.koboldHealth": {
+    "en": "Kobold Health",
+    "ja": "コボルドの体力"
+  },
+  "config.mobs_of_mythology.option.koboldSpawnWeight": {
+    "en": "Kobold Spawn Weight",
+    "ja": "コボルドのスポーン重み"
+  },
+  "config.mobs_of_mythology.option.koboldWarriorArmor": {
+    "en": "Kobold Warrior Armor",
+    "ja": "コボルド戦士の防御力"
+  },
+  "config.mobs_of_mythology.option.koboldWarriorAttackDamage": {
+    "en": "Kobold Warrior Attack Damage",
+    "ja": "コボルド戦士の攻撃力"
+  },
+  "config.mobs_of_mythology.option.koboldWarriorHealth": {
+    "en": "Kobold Warrior Health",
+    "ja": "コボルド戦士の体力"
+  },
+  "config.mobs_of_mythology.option.koboldWarriorSpawnWeight": {
+    "en": "Kobold Warrior Spawn Weight",
+    "ja": "コボルド戦士のスポーン重み"
+  },
+  "config.mobs_of_mythology.option.redSporelingLines": {
+    "en": "Red Sporeling Lines",
+    "ja": "赤いスポアリングの台詞"
+  },
+  "config.mobs_of_mythology.option.shouldKoboldsSteal": {
+    "en": "Should Kobolds Steal",
+    "ja": "コボルドが盗みを働くか"
+  },
+  "config.mobs_of_mythology.option.sporelingHealth": {
+    "en": "Sporeling Health",
+    "ja": "スポアリングの体力"
+  },
+  "config.mobs_of_mythology.option.sporelingSpawnWeight": {
+    "en": "Sporeling Spawn Weight",
+    "ja": "スポアリングのスポーン重み"
+  },
+  "config.screen.mobs_of_mythology": {
+    "en": "Mobs of Mythology Config",
+    "ja": "Mobs of Mythology 設定"
+  },
+  "entity.mobs_of_mythology.automaton": {
+    "en": "Automaton",
+    "ja": "オートマトン"
+  },
+  "entity.mobs_of_mythology.chupacabra": {
+    "en": "Chupacabra",
+    "ja": "チュパカブラ"
+  },
+  "entity.mobs_of_mythology.drake": {
+    "en": "Drake",
+    "ja": "ドレイク"
+  },
+  "entity.mobs_of_mythology.kobold": {
+    "en": "Kobold",
+    "ja": "コボルド"
+  },
+  "entity.mobs_of_mythology.kobold_warrior": {
+    "en": "Kobold Warrior",
+    "ja": "コボルド戦士"
+  },
+  "entity.mobs_of_mythology.sporeling": {
+    "en": "Sporeling",
+    "ja": "スポアリング"
+  },
+  "item.mobs_of_mythology.automaton_head": {
+    "en": "Automaton Head",
+    "ja": "オートマトンの頭部"
+  },
+  "item.mobs_of_mythology.automaton_spawn_egg": {
+    "en": "Automaton Spawn Egg",
+    "ja": "オートマトンのスポーンエッグ"
+  },
+  "item.mobs_of_mythology.bronze_ingot": {
+    "en": "Bronze Ingot",
+    "ja": "青銅インゴット"
+  },
+  "item.mobs_of_mythology.chupacabra_meat": {
+    "en": "Chupacabra Meat",
+    "ja": "チュパカブラの肉"
+  },
+  "item.mobs_of_mythology.chupacabra_spawn_egg": {
+    "en": "Chupacabra Spawn Egg",
+    "ja": "チュパカブラのスポーンエッグ"
+  },
+  "item.mobs_of_mythology.cooked_chupacabra_meat": {
+    "en": "Cooked Chupacabra Meat",
+    "ja": "焼いたチュパカブラの肉"
+  },
+  "item.mobs_of_mythology.drake_spawn_egg": {
+    "en": "Drake Spawn Egg",
+    "ja": "ドレイクのスポーンエッグ"
+  },
+  "item.mobs_of_mythology.gear": {
+    "en": "Automaton Gear",
+    "ja": "オートマトンの歯車"
+  },
+  "item.mobs_of_mythology.kobold_spawn_egg": {
+    "en": "Kobold Spawn Egg",
+    "ja": "コボルドのスポーンエッグ"
+  },
+  "item.mobs_of_mythology.kobold_spear": {
+    "en": "Kobold Spear",
+    "ja": "コボルドの槍"
+  },
+  "item.mobs_of_mythology.kobold_warrior_spawn_egg": {
+    "en": "Kobold Warrior Spawn Egg",
+    "ja": "コボルド戦士のスポーンエッグ"
+  },
+  "item.mobs_of_mythology.sporeling_spawn_egg": {
+    "en": "Sporeling Spawn Egg",
+    "ja": "スポアリングのスポーンエッグ"
+  },
+  "item.mobs_of_mythology.wendigo_spawn_egg": {
+    "en": "Wendigo Spawn Egg",
+    "ja": "ウェンディゴのスポーンエッグ"
+  },
+  "sound.mobs_of_mythology.drake_death": {
+    "en": "Drake death",
+    "ja": "ドレイクの断末魔"
+  },
+  "sound.mobs_of_mythology.drake_roar": {
+    "en": "Drake roar",
+    "ja": "ドレイクの咆哮"
+  },
+  "sound.mobs_of_mythology.robotic_voice": {
+    "en": "Robotic voice",
+    "ja": "機械音声"
+  }
+}

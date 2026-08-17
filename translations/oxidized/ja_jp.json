@@ -1,0 +1,154 @@
+{
+  "block.oxidized.copper_button": {
+    "en": "Copper Button",
+    "ja": "銅のボタン"
+  },
+  "block.oxidized.copper_kiln": {
+    "en": "Copper Kiln",
+    "ja": "銅の窯"
+  },
+  "block.oxidized.copper_lantern": {
+    "en": "Copper Lantern",
+    "ja": "銅のランタン"
+  },
+  "block.oxidized.copper_pan": {
+    "en": "Copper Pan",
+    "ja": "銅のフライパン"
+  },
+  "block.oxidized.copper_rail": {
+    "en": "Copper Rail",
+    "ja": "銅のレール"
+  },
+  "block.oxidized.copper_trap": {
+    "en": "Copper Trap",
+    "ja": "銅のトラップ"
+  },
+  "block.oxidized.vertical_cut_copper": {
+    "en": "Vertical Cut Copper",
+    "ja": "縦向きのカットされた銅"
+  },
+  "block.oxidized.vertical_exposed_cut_copper": {
+    "en": "Vertical Exposed Cut Copper",
+    "ja": "縦向きの風化したカットされた銅"
+  },
+  "block.oxidized.vertical_oxidized_cut_copper": {
+    "en": "Vertical Oxidized Cut Copper",
+    "ja": "縦向きの酸化したカットされた銅"
+  },
+  "block.oxidized.vertical_weathered_cut_copper": {
+    "en": "Vertical Weathered Cut Copper",
+    "ja": "縦向きの錆びたカットされた銅"
+  },
+  "block.oxidized.waxed_vertical_cut_copper": {
+    "en": "Waxed Vertical Cut Copper",
+    "ja": "ろう引きの縦向きのカットされた銅"
+  },
+  "block.oxidized.waxed_vertical_exposed_cut_copper": {
+    "en": "Waxed Vertical Exposed Cut Copper",
+    "ja": "ろう引きの縦向きの風化したカットされた銅"
+  },
+  "block.oxidized.waxed_vertical_oxidized_cut_copper": {
+    "en": "Waxed Vertical Oxidized Cut Copper",
+    "ja": "ろう引きの縦向きの酸化したカットされた銅"
+  },
+  "block.oxidized.waxed_vertical_weathered_cut_copper": {
+    "en": "Waxed Vertical Weathered Cut Copper",
+    "ja": "ろう引きの縦向きの錆びたカットされた銅"
+  },
+  "category.oxidized.kiln_smelting": {
+    "en": "Copper Kiln Smelting",
+    "ja": "銅の窯精錬"
+  },
+  "container.oxidized.copper_kiln": {
+    "en": "Copper Kiln",
+    "ja": "銅の窯"
+  },
+  "death.attack.trap": {
+    "en": "%s was caught in a trap",
+    "ja": "%sはトラップに捕らえられた"
+  },
+  "entity.oxidized.copper_golem": {
+    "en": "Copper Golem",
+    "ja": "銅のゴーレム"
+  },
+  "gui.recipebook.toggleRecipes.kiln": {
+    "en": "Showing Kiln Recipes",
+    "ja": "窯レシピを表示中"
+  },
+  "item.oxidized.copper_barometer": {
+    "en": "Copper Barometer",
+    "ja": "銅の気圧計"
+  },
+  "item.oxidized.copper_golem_spawn_egg": {
+    "en": "Copper Golem Spawn Egg",
+    "ja": "銅のゴーレムのスポーンエッグ"
+  },
+  "item.oxidized.copper_nugget": {
+    "en": "Copper Nugget",
+    "ja": "銅塊"
+  },
+  "item.oxidized.copper_pulsar": {
+    "en": "Copper Pulsar",
+    "ja": "銅のパルサー"
+  },
+  "item.oxidized.rose_gold_axe": {
+    "en": "Rose Gold Axe",
+    "ja": "ローズゴールドの斧"
+  },
+  "item.oxidized.rose_gold_hoe": {
+    "en": "Rose Gold Hoe",
+    "ja": "ローズゴールドのクワ"
+  },
+  "item.oxidized.rose_gold_pickaxe": {
+    "en": "Rose Gold Pickaxe",
+    "ja": "ローズゴールドのツルハシ"
+  },
+  "item.oxidized.rose_gold_shovel": {
+    "en": "Rose Gold Shovel",
+    "ja": "ローズゴールドのシャベル"
+  },
+  "item.oxidized.rose_gold_sword": {
+    "en": "Rose Gold Sword",
+    "ja": "ローズゴールドの剣"
+  },
+  "itemGroup.oxidized.oxidized": {
+    "en": "Oxidized",
+    "ja": "Oxidized"
+  },
+  "text.oxidized.clearweather": {
+    "en": "Precipitation will fall in %s seconds",
+    "ja": "%s秒後に降水が始まります"
+  },
+  "text.oxidized.rain": {
+    "en": "Rain will end in %s seconds",
+    "ja": "%s秒後に雨が止みます"
+  },
+  "text.oxidized.rose_gold_template": {
+    "en": "Rose Gold Upgrade",
+    "ja": "ローズゴールドアップグレード"
+  },
+  "text.oxidized.rose_gold_template.base_desc": {
+    "en": "Add golden tool",
+    "ja": "金の道具を追加"
+  },
+  "text.oxidized.rose_gold_template.ing_desc": {
+    "en": "Add copper ingot",
+    "ja": "銅インゴットを追加"
+  },
+  "text.oxidized.rose_gold_template_applies": {
+    "en": "Golden Equipment",
+    "ja": "金の装備"
+  },
+  "text.oxidized.rose_gold_template_ingredient": {
+    "en": "Copper Ingot",
+    "ja": "銅インゴット"
+  },
+  "text.oxidized.snow": {
+    "en": "Snow will end in %s seconds",
+    "ja": "%s秒後に雪が止みます"
+  },
+  "text.oxidized.thunderstorm": {
+    "en": "Thunderstorm will end in %s seconds",
+    "ja": "%s秒後に雷雨が止みます"
+  }
+}

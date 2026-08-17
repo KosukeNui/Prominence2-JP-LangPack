@@ -1,0 +1,90 @@
+{
+  "colorwheel.alert.ask_disable": {
+    "en": "Disable this alert",
+    "ja": "この警告を無効化"
+  },
+  "colorwheel.alert.broken_pack": {
+    "en": "Current shader pack contains broken shaders, expect graphical issues",
+    "ja": "現在のシェーダーパックには壊れたシェーダーが含まれています。描画上の問題が発生する可能性があります"
+  },
+  "colorwheel.alert.broken_pack.disable": {
+    "en": "Disable broken shader pack alert",
+    "ja": "壊れたシェーダーパックの警告を無効化"
+  },
+  "colorwheel.alert.incompatible_pack": {
+    "en": "The shader pack %1$s is not compatible",
+    "ja": "シェーダーパック%1$sは互換性がありません"
+  },
+  "colorwheel.alert.incompatible_pack.ask_fallback_mode": {
+    "en": "You may request Colorwheel support to the shader pack developer. You may also enable the %1$s for fully automatic support. There WILL BE graphical issues and extensive support WON'T be provided.",
+    "ja": "シェーダーパックの開発者にColorwheelのサポートを要望できます。または、完全自動サポートのために%1$sを有効にすることもできます。描画上の問題が必ず発生し、十分なサポートは提供されません。"
+  },
+  "colorwheel.alert.incompatible_pack.disable": {
+    "en": "Disable incompatible shader pack alert",
+    "ja": "非互換シェーダーパックの警告を無効化"
+  },
+  "colorwheel.alert.incompatible_pack.patch_available": {
+    "en": "You should select %1$s in the Shader Packs menu instead",
+    "ja": "代わりにシェーダーパックメニューで%1$sを選択することをお勧めします"
+  },
+  "colorwheel.click_here": {
+    "en": "click here",
+    "ja": "ここをクリック"
+  },
+  "colorwheel.fallback_mode": {
+    "en": "fallback mode",
+    "ja": "フォールバックモード"
+  },
+  "colorwheel.fallback_mode.enable": {
+    "en": "Enable fallback mode",
+    "ja": "フォールバックモードを有効化"
+  },
+  "command.colorwheel.alert_broken_pack.get.off": {
+    "en": "Broken shader pack alert is disabled",
+    "ja": "壊れたシェーダーパックの警告は無効です"
+  },
+  "command.colorwheel.alert_broken_pack.get.on": {
+    "en": "Broken shader pack alert is enabled",
+    "ja": "壊れたシェーダーパックの警告は有効です"
+  },
+  "command.colorwheel.alert_broken_pack.set.off": {
+    "en": "Broken shader pack alert is now disabled",
+    "ja": "壊れたシェーダーパックの警告を無効にしました"
+  },
+  "command.colorwheel.alert_broken_pack.set.on": {
+    "en": "Broken shader pack alert is now enabled",
+    "ja": "壊れたシェーダーパックの警告を有効にしました"
+  },
+  "command.colorwheel.alert_incompatible_pack.get.off": {
+    "en": "Incompatible shader pack alert is disabled",
+    "ja": "非互換シェーダーパックの警告は無効です"
+  },
+  "command.colorwheel.alert_incompatible_pack.get.on": {
+    "en": "Incompatible shader pack alert is enabled",
+    "ja": "非互換シェーダーパックの警告は有効です"
+  },
+  "command.colorwheel.alert_incompatible_pack.set.off": {
+    "en": "Incompatible shader pack alert is now disabled",
+    "ja": "非互換シェーダーパックの警告を無効にしました"
+  },
+  "command.colorwheel.alert_incompatible_pack.set.on": {
+    "en": "Incompatible shader pack alert is now enabled",
+    "ja": "非互換シェーダーパックの警告を有効にしました"
+  },
+  "command.colorwheel.fallback_mode.get.off": {
+    "en": "Fallback mode is disabled",
+    "ja": "フォールバックモードは無効です"
+  },
+  "command.colorwheel.fallback_mode.get.on": {
+    "en": "Fallback mode is enabled",
+    "ja": "フォールバックモードは有効です"
+  },
+  "command.colorwheel.fallback_mode.set.off": {
+    "en": "Fallback mode is now disabled",
+    "ja": "フォールバックモードを無効にしました"
+  },
+  "command.colorwheel.fallback_mode.set.on": {
+    "en": "Fallback mode is now enabled. Here be dragons !",
+    "ja": "フォールバックモードを有効にしました。ここから先は自己責任で！"
+  }
+}

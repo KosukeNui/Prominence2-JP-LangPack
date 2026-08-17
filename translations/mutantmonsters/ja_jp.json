@@ -1,0 +1,562 @@
+{
+  "advancements.mutantmonsters.burn_zombie_burn.description": {
+    "en": "Use a flint and steel to light a mutant zombie on fire when it's down",
+    "en_changed": false,
+    "ja": "ダウン中のミュータントゾンビに火打ち石と打ち金で火をつける"
+  },
+  "advancements.mutantmonsters.burn_zombie_burn.title": {
+    "en": "Burn Zombie Burn",
+    "en_changed": false,
+    "ja": "燃えろゾンビ燃えろ"
+  },
+  "advancements.mutantmonsters.frosty_the_snow_golem.description": {
+    "en": "Create a Mutant Snow Golem",
+    "en_changed": false,
+    "ja": "ミュータントスノーゴーレムを作成する"
+  },
+  "advancements.mutantmonsters.frosty_the_snow_golem.title": {
+    "en": "Frosty the Snow Golem",
+    "en_changed": false,
+    "ja": "フロスティ・ザ・スノーゴーレム"
+  },
+  "advancements.mutantmonsters.gunpowder_spice.description": {
+    "en": "...and everything nice. Obtain a potion of Chemical X.",
+    "en_changed": false,
+    "ja": "...そして素敵なもの全て。ケミカルXのポーションを入手する"
+  },
+  "advancements.mutantmonsters.gunpowder_spice.title": {
+    "en": "Gunpowder, spice...",
+    "en_changed": false,
+    "ja": "火薬とスパイス..."
+  },
+  "advancements.mutantmonsters.hulk_smash.description": {
+    "en": "Kill a Mutant Zombie using a Hulk Hammer",
+    "en_changed": false,
+    "ja": "ハルクハンマーでミュータントゾンビを倒す"
+  },
+  "advancements.mutantmonsters.hulk_smash.title": {
+    "en": "Hulk Smash!",
+    "en_changed": false,
+    "ja": "ハルク・スマッシュ！"
+  },
+  "advancements.mutantmonsters.no_bones_about_it.description": {
+    "en": "Kill a Mutant Skeleton using a crossbow while wearing a full set of Mutant Skeleton armor",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンの防具フルセットを装備してクロスボウでミュータントスケルトンを倒す"
+  },
+  "advancements.mutantmonsters.no_bones_about_it.title": {
+    "en": "No Bones About It",
+    "en_changed": false,
+    "ja": "骨は関係ない"
+  },
+  "advancements.mutantmonsters.overpowered.description": {
+    "en": "Survive a charged Mutant Creeper's death explosion",
+    "en_changed": false,
+    "ja": "チャージされたミュータントクリーパーの死亡爆発を生き延びる"
+  },
+  "advancements.mutantmonsters.overpowered.title": {
+    "en": "Overpowered",
+    "en_changed": false,
+    "ja": "チャージ爆発を生き延びた"
+  },
+  "advancements.mutantmonsters.soul_catcher.description": {
+    "en": "Kill a Mutant Enderman with a block it threw at you",
+    "en_changed": false,
+    "ja": "ミュータントエンダーマンが投げたブロックでそれを倒す"
+  },
+  "advancements.mutantmonsters.soul_catcher.title": {
+    "en": "Soul Catcher",
+    "en_changed": false,
+    "ja": "魂の捕獲者"
+  },
+  "advancements.mutantmonsters.spider_pig_spider_pig.description": {
+    "en": "Feed a Pig a Fermented Spider Eye and throw Chemical X at it",
+    "en_changed": false,
+    "ja": "ブタに発酵したクモの目を与えてケミカルXを浴びせる"
+  },
+  "advancements.mutantmonsters.spider_pig_spider_pig.title": {
+    "en": "Spider-Pig, Spider-Pig...",
+    "en_changed": false,
+    "ja": "スパイダーピッグ..."
+  },
+  "advancements.mutantmonsters.you_da_bomby.description": {
+    "en": "Hatch a Creeper Minion from its egg",
+    "en_changed": false,
+    "ja": "クリーパーミニオンの卵を孵化させる"
+  },
+  "advancements.mutantmonsters.you_da_bomby.title": {
+    "en": "You da Bomby",
+    "en_changed": false,
+    "ja": "お前が爆弾だ"
+  },
+  "block.mutantmonsters.mutant_skeleton_skull": {
+    "en": "Mutant Skeleton Skull",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンの頭"
+  },
+  "block.mutantmonsters.mutant_skeleton_wall_skull": {
+    "en": "Mutant Skeleton Wall Skull",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンの壁頭"
+  },
+  "effect.mutantmonsters.chemical_x": {
+    "en": "Chemical X",
+    "en_changed": false,
+    "ja": "ケミカルX"
+  },
+  "entity.mutantmonsters.body_part": {
+    "en": "Body Part",
+    "en_changed": false,
+    "ja": "体の部位"
+  },
+  "entity.mutantmonsters.chemical_x": {
+    "en": "Chemical X",
+    "en_changed": false,
+    "ja": "ケミカルX"
+  },
+  "entity.mutantmonsters.creeper_minion": {
+    "en": "Creeper Minion",
+    "en_changed": false,
+    "ja": "クリーパーミニオン"
+  },
+  "entity.mutantmonsters.creeper_minion_egg": {
+    "en": "Creeper Minion Egg",
+    "en_changed": false,
+    "ja": "クリーパーミニオンの卵"
+  },
+  "entity.mutantmonsters.endersoul_clone": {
+    "en": "Endersoul Clone",
+    "en_changed": false,
+    "ja": "エンダーソウルの複製"
+  },
+  "entity.mutantmonsters.endersoul_fragment": {
+    "en": "Endersoul Fragment",
+    "en_changed": false,
+    "ja": "エンダーソウルの欠片"
+  },
+  "entity.mutantmonsters.mutant_arrow": {
+    "en": "Mutant Arrow",
+    "en_changed": false,
+    "ja": "ミュータントの矢"
+  },
+  "entity.mutantmonsters.mutant_creeper": {
+    "en": "Mutant Creeper",
+    "en_changed": false,
+    "ja": "ミュータントクリーパー"
+  },
+  "entity.mutantmonsters.mutant_enderman": {
+    "en": "Mutant Enderman",
+    "en_changed": false,
+    "ja": "ミュータントエンダーマン"
+  },
+  "entity.mutantmonsters.mutant_skeleton": {
+    "en": "Mutant Skeleton",
+    "en_changed": false,
+    "ja": "ミュータントスケルトン"
+  },
+  "entity.mutantmonsters.mutant_snow_golem": {
+    "en": "Mutant Snow Golem",
+    "en_changed": false,
+    "ja": "ミュータントスノーゴーレム"
+  },
+  "entity.mutantmonsters.mutant_zombie": {
+    "en": "Mutant Zombie",
+    "en_changed": false,
+    "ja": "ミュータントゾンビ"
+  },
+  "entity.mutantmonsters.mutant_zombie_villager": {
+    "en": "Mutant Zombie Villager",
+    "en_changed": false,
+    "ja": "ミュータントゾンビヴィレジャー"
+  },
+  "entity.mutantmonsters.skull_spirit": {
+    "en": "Skull Spirit",
+    "en_changed": false,
+    "ja": "頭骨の精霊"
+  },
+  "entity.mutantmonsters.spider_pig": {
+    "en": "Spider Pig",
+    "en_changed": false,
+    "ja": "スパイダーピッグ"
+  },
+  "entity.mutantmonsters.throwable_block": {
+    "en": "Throwable Block",
+    "en_changed": false,
+    "ja": "投擲ブロック"
+  },
+  "gui.mutantmonsters.creeper_minion_tracker.blast_radius": {
+    "en": "Blast Radius",
+    "en_changed": false,
+    "ja": "爆発半径"
+  },
+  "gui.mutantmonsters.creeper_minion_tracker.destroys_blocks": {
+    "en": "Destroys Blocks",
+    "en_changed": false,
+    "ja": "ブロック破壊"
+  },
+  "gui.mutantmonsters.creeper_minion_tracker.explosion": {
+    "en": "Explosion",
+    "en_changed": false,
+    "ja": "爆発"
+  },
+  "gui.mutantmonsters.creeper_minion_tracker.explosion.continuous": {
+    "en": "Continuous",
+    "en_changed": false,
+    "ja": "連続"
+  },
+  "gui.mutantmonsters.creeper_minion_tracker.explosion.one_time": {
+    "en": "One-time",
+    "en_changed": false,
+    "ja": "一回限り"
+  },
+  "gui.mutantmonsters.creeper_minion_tracker.health": {
+    "en": "Health",
+    "en_changed": false,
+    "ja": "体力"
+  },
+  "gui.mutantmonsters.creeper_minion_tracker.ride_on_shoulder": {
+    "en": "Ride On Shoulder",
+    "en_changed": false,
+    "ja": "肩に乗る"
+  },
+  "gui.mutantmonsters.creeper_minion_tracker.show_name": {
+    "en": "Always Show Name",
+    "en_changed": false,
+    "ja": "名前を常に表示"
+  },
+  "item.minecraft.lingering_potion.effect.chemical_x": {
+    "en": "Lingering Potion of Chemical X",
+    "en_changed": false,
+    "ja": "残留ポーション(ケミカルX)"
+  },
+  "item.minecraft.potion.effect.chemical_x": {
+    "en": "Potion of Chemical X",
+    "en_changed": false,
+    "ja": "ポーション(ケミカルX)"
+  },
+  "item.minecraft.splash_potion.effect.chemical_x": {
+    "en": "Splash Potion of Chemical X",
+    "en_changed": false,
+    "ja": "スプラッシュポーション(ケミカルX)"
+  },
+  "item.minecraft.tipped_arrow.effect.chemical_x": {
+    "en": "Arrow of Chemical X",
+    "en_changed": false,
+    "ja": "矢(ケミカルX)"
+  },
+  "item.mutantmonsters.chemical_x": {
+    "en": "Chemical X",
+    "en_changed": false,
+    "ja": "ケミカルX"
+  },
+  "item.mutantmonsters.creeper_minion_spawn_egg": {
+    "en": "Creeper Minion Spawn Egg",
+    "en_changed": false,
+    "ja": "クリーパーミニオンスポーンエッグ"
+  },
+  "item.mutantmonsters.creeper_minion_tracker": {
+    "en": "Creeper Minion Tracker",
+    "en_changed": false,
+    "ja": "クリーパーミニオントラッカー"
+  },
+  "item.mutantmonsters.creeper_minion_tracker.tame_success": {
+    "en": "%1$s was tamed by %2$s",
+    "en_changed": false,
+    "ja": "%2$sが%1$sを手懐けた"
+  },
+  "item.mutantmonsters.creeper_shard": {
+    "en": "Creeper Shard",
+    "en_changed": false,
+    "ja": "クリーパーの欠片"
+  },
+  "item.mutantmonsters.endersoul_hand": {
+    "en": "Endersoul Hand",
+    "en_changed": false,
+    "ja": "エンダーソウルハンド"
+  },
+  "item.mutantmonsters.endersoul_hand.teleport_failed": {
+    "en": "Unable to teleport to location",
+    "en_changed": false,
+    "ja": "この場所にテレポートできません"
+  },
+  "item.mutantmonsters.hulk_hammer": {
+    "en": "Hulk Hammer",
+    "en_changed": false,
+    "ja": "ハルクハンマー"
+  },
+  "item.mutantmonsters.mutant_creeper_spawn_egg": {
+    "en": "Mutant Creeper Spawn Egg",
+    "en_changed": false,
+    "ja": "ミュータントクリーパースポーンエッグ"
+  },
+  "item.mutantmonsters.mutant_enderman_spawn_egg": {
+    "en": "Mutant Enderman Spawn Egg",
+    "en_changed": false,
+    "ja": "ミュータントエンダーマンスポーンエッグ"
+  },
+  "item.mutantmonsters.mutant_skeleton_arms": {
+    "en": "Mutant Skeleton Arms",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンの腕"
+  },
+  "item.mutantmonsters.mutant_skeleton_boots": {
+    "en": "Mutant Skeleton Boots",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンのブーツ"
+  },
+  "item.mutantmonsters.mutant_skeleton_chestplate": {
+    "en": "Mutant Skeleton Chestplate",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンのチェストプレート"
+  },
+  "item.mutantmonsters.mutant_skeleton_leggings": {
+    "en": "Mutant Skeleton Leggings",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンのレギンス"
+  },
+  "item.mutantmonsters.mutant_skeleton_limb": {
+    "en": "Mutant Skeleton Limb",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンの手足"
+  },
+  "item.mutantmonsters.mutant_skeleton_pelvis": {
+    "en": "Mutant Skeleton Pelvis",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンの骨盤"
+  },
+  "item.mutantmonsters.mutant_skeleton_rib": {
+    "en": "Mutant Skeleton Rib",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンの肋骨"
+  },
+  "item.mutantmonsters.mutant_skeleton_rib_cage": {
+    "en": "Mutant Skeleton Rib Cage",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンの胸郭"
+  },
+  "item.mutantmonsters.mutant_skeleton_shoulder_pad": {
+    "en": "Mutant Skeleton Shoulder Pad",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンの肩当て"
+  },
+  "item.mutantmonsters.mutant_skeleton_skull": {
+    "en": "Mutant Skeleton Skull",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンの頭蓋骨"
+  },
+  "item.mutantmonsters.mutant_skeleton_spawn_egg": {
+    "en": "Mutant Skeleton Spawn Egg",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンスポーンエッグ"
+  },
+  "item.mutantmonsters.mutant_snow_golem_spawn_egg": {
+    "en": "Mutant Snow Golem Spawn Egg",
+    "en_changed": false,
+    "ja": "ミュータントスノーゴーレムスポーンエッグ"
+  },
+  "item.mutantmonsters.mutant_zombie_spawn_egg": {
+    "en": "Mutant Zombie Spawn Egg",
+    "en_changed": false,
+    "ja": "ミュータントゾンビスポーンエッグ"
+  },
+  "item.mutantmonsters.mutant_zombie_villager_spawn_egg": {
+    "en": "Mutant Zombie Villager Spawn Egg",
+    "en_changed": false,
+    "ja": "ミュータントゾンビヴィレジャースポーンエッグ"
+  },
+  "item.mutantmonsters.spider_pig_spawn_egg": {
+    "en": "Spider Pig Spawn Egg",
+    "en_changed": false,
+    "ja": "スパイダーピッグスポーンエッグ"
+  },
+  "itemGroup.mutantmonsters": {
+    "en": "Mutant Monsters",
+    "en_changed": false,
+    "ja": "ミュータントモンスター"
+  },
+  "itemGroup.mutantmonsters.main": {
+    "en": "Mutant Monsters",
+    "en_changed": false,
+    "ja": "ミュータントモンスター"
+  },
+  "subtitles.mutantmonsters.entity.creeper_minion.ambient": {
+    "en": "Creeper Minion hisses",
+    "en_changed": false,
+    "ja": "クリーパーミニオンが鳴く"
+  },
+  "subtitles.mutantmonsters.entity.creeper_minion.death": {
+    "en": "Creeper Minion dies",
+    "en_changed": false,
+    "ja": "クリーパーミニオンが死亡"
+  },
+  "subtitles.mutantmonsters.entity.creeper_minion.hurt": {
+    "en": "Creeper Minion hurts",
+    "en_changed": false,
+    "ja": "クリーパーミニオンが怯む"
+  },
+  "subtitles.mutantmonsters.entity.creeper_minion.primed": {
+    "en": "Creeper Minion primes",
+    "en_changed": false,
+    "ja": "クリーパーミニオンが点火"
+  },
+  "subtitles.mutantmonsters.entity.creeper_minion_egg.hatch": {
+    "en": "Creeper Minion Egg hatches",
+    "en_changed": false,
+    "ja": "クリーパーミニオンの卵が孵化"
+  },
+  "subtitles.mutantmonsters.entity.endersoul_clone.death": {
+    "en": "Endersoul Clone dies",
+    "en_changed": false,
+    "ja": "エンダーソウルの複製が消滅"
+  },
+  "subtitles.mutantmonsters.entity.endersoul_clone.teleport": {
+    "en": "Endersoul Clone teleports",
+    "en_changed": false,
+    "ja": "エンダーソウルの複製がテレポート"
+  },
+  "subtitles.mutantmonsters.entity.endersoul_fragment.explode": {
+    "en": "Endersoul Fragment explodes",
+    "en_changed": false,
+    "ja": "エンダーソウルの欠片が爆発"
+  },
+  "subtitles.mutantmonsters.entity.mutant_creeper.ambient": {
+    "en": "Mutant Creeper hisses",
+    "en_changed": false,
+    "ja": "ミュータントクリーパーが鳴く"
+  },
+  "subtitles.mutantmonsters.entity.mutant_creeper.charge": {
+    "en": "Mutant Creeper charges",
+    "en_changed": false,
+    "ja": "ミュータントクリーパーがチャージ"
+  },
+  "subtitles.mutantmonsters.entity.mutant_creeper.death": {
+    "en": "Mutant Creeper dies",
+    "en_changed": false,
+    "ja": "ミュータントクリーパーが死亡"
+  },
+  "subtitles.mutantmonsters.entity.mutant_creeper.hurt": {
+    "en": "Mutant Creeper hurts",
+    "en_changed": false,
+    "ja": "ミュータントクリーパーが怯む"
+  },
+  "subtitles.mutantmonsters.entity.mutant_creeper.primed": {
+    "en": "Mutant Creeper primes",
+    "en_changed": false,
+    "ja": "ミュータントクリーパーが点火"
+  },
+  "subtitles.mutantmonsters.entity.mutant_enderman.ambient": {
+    "en": "Mutant Enderman breathes",
+    "en_changed": false,
+    "ja": "ミュータントエンダーマンが息をする"
+  },
+  "subtitles.mutantmonsters.entity.mutant_enderman.death": {
+    "en": "Mutant Enderman dies",
+    "en_changed": false,
+    "ja": "ミュータントエンダーマンが死亡"
+  },
+  "subtitles.mutantmonsters.entity.mutant_enderman.hurt": {
+    "en": "Mutant Enderman hurts",
+    "en_changed": false,
+    "ja": "ミュータントエンダーマンが怯む"
+  },
+  "subtitles.mutantmonsters.entity.mutant_enderman.morph": {
+    "en": "Mutant Enderman morphs",
+    "en_changed": false,
+    "ja": "ミュータントエンダーマンが変形"
+  },
+  "subtitles.mutantmonsters.entity.mutant_enderman.scream": {
+    "en": "Mutant Enderman screams",
+    "en_changed": false,
+    "ja": "ミュータントエンダーマンが叫ぶ"
+  },
+  "subtitles.mutantmonsters.entity.mutant_enderman.stare": {
+    "en": "Mutant Enderman cries out",
+    "en_changed": false,
+    "ja": "ミュータントエンダーマンが声を上げる"
+  },
+  "subtitles.mutantmonsters.entity.mutant_enderman.teleport": {
+    "en": "Mutant Enderman teleports",
+    "en_changed": false,
+    "ja": "ミュータントエンダーマンがテレポート"
+  },
+  "subtitles.mutantmonsters.entity.mutant_skeleton.ambient": {
+    "en": "Mutant Skeleton rattles",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンがガタガタ鳴る"
+  },
+  "subtitles.mutantmonsters.entity.mutant_skeleton.death": {
+    "en": "Mutant Skeleton dies",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンが死亡"
+  },
+  "subtitles.mutantmonsters.entity.mutant_skeleton.hurt": {
+    "en": "Mutant Skeleton hurts",
+    "en_changed": false,
+    "ja": "ミュータントスケルトンが怯む"
+  },
+  "subtitles.mutantmonsters.entity.mutant_skeleton.step": {
+    "en": "Footsteps",
+    "en_changed": false,
+    "ja": "足音"
+  },
+  "subtitles.mutantmonsters.entity.mutant_snow_golem.death": {
+    "en": "Mutant Snow Golem dies",
+    "en_changed": false,
+    "ja": "ミュータントスノーゴーレムが死亡"
+  },
+  "subtitles.mutantmonsters.entity.mutant_snow_golem.hurt": {
+    "en": "Mutant Snow Golem hurts",
+    "en_changed": false,
+    "ja": "ミュータントスノーゴーレムが怯む"
+  },
+  "subtitles.mutantmonsters.entity.mutant_zombie.ambient": {
+    "en": "Mutant Zombie grumbles",
+    "en_changed": false,
+    "ja": "ミュータントゾンビがうめく"
+  },
+  "subtitles.mutantmonsters.entity.mutant_zombie.attack": {
+    "en": "Mutant Zombie attacks",
+    "en_changed": false,
+    "ja": "ミュータントゾンビが攻撃"
+  },
+  "subtitles.mutantmonsters.entity.mutant_zombie.death": {
+    "en": "Mutant Zombie dies",
+    "en_changed": false,
+    "ja": "ミュータントゾンビが死亡"
+  },
+  "subtitles.mutantmonsters.entity.mutant_zombie.grunt": {
+    "en": "Mutant Zombie grunts",
+    "en_changed": false,
+    "ja": "ミュータントゾンビが唸る"
+  },
+  "subtitles.mutantmonsters.entity.mutant_zombie.hurt": {
+    "en": "Mutant Zombie hurts",
+    "en_changed": false,
+    "ja": "ミュータントゾンビが怯む"
+  },
+  "subtitles.mutantmonsters.entity.mutant_zombie.roar": {
+    "en": "Mutant Zombie roars",
+    "en_changed": false,
+    "ja": "ミュータントゾンビが咆哮"
+  },
+  "subtitles.mutantmonsters.entity.spider_pig.ambient": {
+    "en": "Spider-Pig oinks",
+    "en_changed": false,
+    "ja": "スパイダーピッグが鳴く"
+  },
+  "subtitles.mutantmonsters.entity.spider_pig.charge": {
+    "en": "Spider-Pig charges",
+    "en_changed": false,
+    "ja": "スパイダーピッグが突進"
+  },
+  "subtitles.mutantmonsters.entity.spider_pig.death": {
+    "en": "Spider-Pig dies",
+    "en_changed": false,
+    "ja": "スパイダーピッグが死亡"
+  },
+  "subtitles.mutantmonsters.entity.spider_pig.hurt": {
+    "en": "Spider-Pig hurts",
+    "en_changed": false,
+    "ja": "スパイダーピッグが怯む"
+  }
+}

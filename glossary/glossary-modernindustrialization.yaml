@@ -1,0 +1,311 @@
+# 【このファイルは不使用・レビュー不要】
+# ユーザーからMIはMC1.21で公式日本語化されたとの情報提供があり、
+# ATM10インスタンス同梱のModern-Industrialization-2.4.3.jar（公式ja_jp.json）を
+# 直接使用する方式に切り替えた（詳細はprogress.md参照）。
+# このファイルは公式訳を知る前の下書きで、一部の訳語が公式と異なる
+# （例: Tin=スズ(誤)→錫(公式), Plate=プレート(誤)→板(公式), Annealed=焼きなましされた(誤)→なまし(公式)）。
+# 参考記録として残すのみで、phase3/modern_industrialization/ja_jp.jsonの生成には使用していない。
+#
+# Modern Industrialization (MI) 専用語彙集 — レビュー待ち
+#
+# GregTech系の工業化MOD。実在元素・化学物質・合金名（公知の標準和名）と、
+# 機械・部品名（MI独自、標準的な工業用語で直訳）を収録。
+# 「元素/化合物 × Ingot/Dust/Plate/Ore/Block of等」の組み合わせパターンが多いが、
+# Assembler/Centrifuge/Distillation Tower等、固有の機械名も多数ある混合型MOD。
+#
+# ============================================================
+# 元素・金属・鉱石（実在、標準和名）
+# ============================================================
+- {en: Uranium, ja: ウラン, status: pending}
+- {en: Copper, ja: 銅, status: pending}
+- {en: Titanium, ja: チタン, status: pending}
+- {en: Bronze, ja: 青銅, status: pending}
+- {en: Aluminum, ja: アルミニウム, status: pending}
+- {en: Tin, ja: スズ, status: pending}
+- {en: "Stainless (Steel)", ja: ステンレス鋼, status: pending}
+- {en: Steel, ja: 鋼鉄, status: pending}
+- {en: Platinum, ja: プラチナ, status: pending}
+- {en: Iridium, ja: イリジウム, status: pending}
+- {en: Tungsten, ja: タングステン, status: pending}
+- {en: Invar, ja: インバー, status: pending, context: 鉄-ニッケル合金の商標名}
+- {en: Chromium, ja: クロム, status: pending}
+- {en: Silicon, ja: シリコン, status: pending}
+- {en: Gold, ja: 金, status: pending}
+- {en: Cupronickel, ja: 白銅, status: pending, context: 銅-ニッケル合金}
+- {en: Lead, ja: 鉛, status: pending}
+- {en: Nickel, ja: ニッケル, status: pending}
+- {en: Kanthal, ja: カンタル, status: pending, context: Fe-Cr-Al系発熱線の商標名}
+- {en: Silver, ja: 銀, status: pending}
+- {en: Iron, ja: 鉄, status: pending}
+- {en: Antimony, ja: アンチモン, status: pending}
+- {en: Cadmium, ja: カドミウム, status: pending}
+- {en: Beryllium, ja: ベリリウム, status: pending}
+- {en: Coal, ja: 石炭, status: pending}
+- {en: Electrum, ja: エレクトラム, status: pending, context: 金銀合金}
+- {en: Lignite, ja: 褐炭, status: pending}
+- {en: Bauxite, ja: ボーキサイト, status: pending}
+- {en: Monazite, ja: モナズ石, status: pending}
+- {en: Salt, ja: 塩, status: pending}
+- {en: Helium, ja: ヘリウム, status: pending}
+- {en: Plutonium, ja: プルトニウム, status: pending}
+- {en: Sodium, ja: ナトリウム, status: pending}
+- {en: Manganese, ja: マンガン, status: pending}
+- {en: Neodymium, ja: ネオジム, status: pending}
+- {en: Sulfur, ja: 硫黄, status: pending}
+- {en: Yttrium, ja: イットリウム, status: pending}
+- {en: Carbon, ja: 炭素, status: pending}
+- {en: Depleted, ja: 劣化, status: pending, context: "Depleted Uranium=劣化ウラン"}
+- {en: Mox, ja: MOX, status: pending, context: MOX燃料の略称、そのまま維持}
+- {en: Diamond, ja: ダイヤモンド, status: pending}
+- {en: Emerald, ja: エメラルド, status: pending}
+- {en: "Lapis Lazuli", ja: ラピスラズリ, status: pending}
+- {en: Quartz, ja: クォーツ, status: pending}
+- {en: Netherite, ja: ネザライト, status: pending}
+- {en: Ruby, ja: ルビー, status: pending}
+- {en: Redstone, ja: レッドストーン, status: pending}
+- {en: Deepslate, ja: 深層岩, status: pending}
+
+# ============================================================
+# 化学物質・流体（実在、標準和名）
+# ============================================================
+- {en: Acetylene, ja: アセチレン, status: pending}
+- {en: "Acrylic Acid", ja: アクリル酸, status: pending}
+- {en: "Acrylic Glue", ja: アクリル系接着剤, status: pending}
+- {en: Argon, ja: アルゴン, status: pending}
+- {en: Benzene, ja: ベンゼン, status: pending}
+- {en: Butadiene, ja: ブタジエン, status: pending}
+- {en: Caprolactam, ja: カプロラクタム, status: pending}
+- {en: Chlorine, ja: 塩素, status: pending}
+- {en: Chloride, ja: 塩化物, status: pending}
+- {en: Creosote, ja: クレオソート, status: pending}
+- {en: Cryofluid, ja: 冷却流体, status: pending, context: MI独自の冷却材}
+- {en: Deuterium, ja: 重水素, status: pending}
+- {en: "Diethyl Ether", ja: ジエチルエーテル, status: pending}
+- {en: Ethanol, ja: エタノール, status: pending}
+- {en: Ethylbenzene, ja: エチルベンゼン, status: pending}
+- {en: Ethylene, ja: エチレン, status: pending}
+- {en: Hydrogen, ja: 水素, status: pending}
+- {en: Hydrochloric, ja: 塩酸, status: pending}
+- {en: Hydroxide, ja: 水酸化物, status: pending}
+- {en: Methane, ja: メタン, status: pending}
+- {en: Naphtha, ja: ナフサ, status: pending}
+- {en: Nitrogen, ja: 窒素, status: pending}
+- {en: Nylon, ja: ナイロン, status: pending}
+- {en: Oxygen, ja: 酸素, status: pending}
+- {en: Polyethylene, ja: ポリエチレン, status: pending}
+- {en: Polyvinyl, ja: ポリビニル, status: pending}
+- {en: Propene, ja: プロペン, status: pending}
+- {en: Shale, ja: シェール, status: pending}
+- {en: Styrene, ja: スチレン, status: pending}
+- {en: "Styrene-Butadiene", ja: スチレン-ブタジエンゴム, status: pending}
+- {en: Sulfuric, ja: 硫酸, status: pending}
+- {en: Toluene, ja: トルエン, status: pending}
+- {en: Tritium, ja: トリチウム, status: pending}
+- {en: Vinyl, ja: ビニル, status: pending}
+- {en: "Crude Oil", ja: 原油, status: pending}
+- {en: Diesel, ja: ディーゼル, status: pending}
+- {en: Biodiesel, ja: バイオディーゼル, status: pending}
+- {en: Glue, ja: 接着剤, status: pending}
+- {en: Rubber, ja: ゴム, status: pending}
+- {en: Synthetic, ja: 合成, status: pending}
+- {en: Molten, ja: 溶融, status: pending}
+- {en: Liquid, ja: 液体, status: pending}
+- {en: Purified, ja: 精製された, status: pending}
+- {en: Acid, ja: 酸, status: pending}
+- {en: Boosted, ja: ブースト, status: pending}
+- {en: "Steam-Cracked", ja: スチームクラッキングされた, status: pending}
+- {en: Water, ja: 水, status: pending}
+- {en: Oil, ja: 石油, status: pending}
+- {en: Air, ja: 空気, status: pending}
+- {en: Coke, ja: コークス, status: pending}
+- {en: Plasma, ja: プラズマ, status: pending}
+- {en: Fire, ja: 耐火, status: pending, context: "Fire Clay Bricks等"}
+- {en: Clay, ja: 粘土, status: pending}
+
+# ============================================================
+# 機械・部品・アイテム形状語（MI独自、標準工業用語で直訳）
+# ============================================================
+- {en: Dust, ja: 粉, status: pending}
+- {en: Bucket, ja: バケツ, status: pending}
+- {en: Ingot, ja: インゴット, status: pending}
+- {en: Plate, ja: プレート, status: pending}
+- {en: Block, ja: ブロック, status: pending}
+- {en: Pipe, ja: パイプ, status: pending}
+- {en: Rod, ja: 棒, status: pending}
+- {en: Hatch, ja: ハッチ, status: pending}
+- {en: Fuel, ja: 燃料, status: pending}
+- {en: Nugget, ja: 欠片, status: pending}
+- {en: Double, ja: 二重, status: pending}
+- {en: Wire, ja: ワイヤー, status: pending}
+- {en: Large, ja: 大型, status: pending}
+- {en: Fluid, ja: 液体, status: pending}
+- {en: Item, ja: アイテム, status: pending}
+- {en: Machine, ja: 機械, status: pending}
+- {en: Ore, ja: 鉱石, status: pending}
+- {en: Raw, ja: 未加工の, status: pending}
+- {en: Advanced, ja: アドバンスド, status: pending}
+- {en: Casing, ja: ケーシング, status: pending}
+- {en: ME, ja: ME, status: pending, context: AE2の略称、そのまま}
+- {en: Drill, ja: ドリル, status: pending}
+- {en: Input, ja: 入力, status: pending}
+- {en: Output, ja: 出力, status: pending}
+- {en: Superconductor, ja: 超伝導体, status: pending}
+- {en: Battery, ja: バッテリー, status: pending}
+- {en: Heavy, ja: 重, status: pending}
+- {en: Quantum, ja: クォンタム, status: pending}
+- {en: Crushed, ja: 粉砕された, status: pending}
+- {en: Unit, ja: ユニット, status: pending}
+- {en: Electric, ja: 電気, status: pending}
+- {en: Curved, ja: 湾曲した, status: pending}
+- {en: Tank, ja: タンク, status: pending}
+- {en: Annealed, ja: 焼きなましされた, status: pending}
+- {en: Solution, ja: 溶液, status: pending}
+- {en: Energy, ja: エネルギー, status: pending}
+- {en: High, ja: 高, status: pending}
+- {en: Pressure, ja: 圧力, status: pending}
+- {en: Bolt, ja: ボルト, status: pending}
+- {en: Cable, ja: ケーブル, status: pending}
+- {en: Gear, ja: 歯車, status: pending}
+- {en: Ring, ja: リング, status: pending}
+- {en: Transformer, ja: 変圧器, status: pending}
+- {en: Nuclear, ja: 核, status: pending}
+- {en: Circuit, ja: 回路, status: pending}
+- {en: Barrel, ja: バレル, status: pending}
+- {en: Pump, ja: ポンプ, status: pending}
+- {en: Storage, ja: 貯蔵, status: pending}
+- {en: Highly, ja: 高度, status: pending}
+- {en: Turbo, ja: ターボ, status: pending}
+- {en: Blade, ja: ブレード, status: pending}
+- {en: Head, ja: ヘッド, status: pending}
+- {en: Hot, ja: 高温の, status: pending}
+- {en: Boiler, ja: ボイラー, status: pending}
+- {en: Blastproof, ja: 耐爆, status: pending}
+- {en: Upgrade, ja: アップグレード, status: pending}
+- {en: Rotor, ja: ローター, status: pending}
+- {en: Hull, ja: ハル, status: pending, context: "機械の外殻(船体の意)"}
+- {en: Furnace, ja: 炉, status: pending}
+- {en: Hammer, ja: ハンマー, status: pending}
+- {en: Turbine, ja: タービン, status: pending}
+- {en: Soldering, ja: はんだ付け, status: pending}
+- {en: Board, ja: 基板, status: pending}
+- {en: Quad, ja: クアッド, status: pending}
+- {en: Compressor, ja: 圧縮機, status: pending}
+- {en: Packer, ja: パッカー, status: pending}
+- {en: Generator, ja: 発電機, status: pending}
+- {en: Motor, ja: モーター, status: pending}
+- {en: Cutting, ja: 切断, status: pending}
+- {en: Macerator, ja: 粉砕機, status: pending}
+- {en: Mixer, ja: ミキサー, status: pending}
+- {en: Reactor, ja: 反応炉, status: pending}
+- {en: Creative, ja: クリエイティブ, status: pending}
+- {en: Coil, ja: コイル, status: pending}
+- {en: Heat, ja: 熱, status: pending}
+- {en: Exchanger, ja: 交換機, status: pending}
+- {en: Gate, ja: ゲート, status: pending}
+- {en: Fine, ja: 細い, status: pending}
+- {en: Magnetic, ja: 磁性, status: pending}
+- {en: Mixed, ja: 混合, status: pending}
+- {en: Basic, ja: ベーシック, status: pending}
+- {en: Configurable, ja: 設定可能な, status: pending}
+- {en: Blast, ja: 溶鉱, status: pending, context: "Blast Furnace=溶鉱炉"}
+- {en: Quarry, ja: 採石機, status: pending}
+- {en: Unpacker, ja: アンパッカー, status: pending}
+- {en: Wiremill, ja: 伸線機, status: pending}
+- {en: Fusion, ja: 核融合, status: pending}
+- {en: Plant, ja: プラント, status: pending}
+- {en: Analog, ja: アナログ, status: pending}
+- {en: Control, ja: 制御, status: pending}
+- {en: Mining, ja: 採掘, status: pending}
+- {en: Digital, ja: デジタル, status: pending}
+- {en: Electronic, ja: 電子, status: pending}
+- {en: Memory, ja: メモリ, status: pending}
+- {en: Template, ja: テンプレート, status: pending}
+- {en: Processing, ja: 処理, status: pending}
+- {en: Boots, ja: ブーツ, status: pending}
+- {en: Helmet, ja: ヘルメット, status: pending}
+- {en: Assembler, ja: 組立機, status: pending}
+- {en: Plated, ja: めっきされた, status: pending}
+- {en: Centrifuge, ja: 遠心分離機, status: pending}
+- {en: Chemical, ja: 化学, status: pending}
+- {en: Clean, ja: クリーン, status: pending}
+- {en: Oven, ja: オーブン, status: pending}
+- {en: Chest, ja: チェスト, status: pending}
+- {en: Distillation, ja: 蒸留, status: pending}
+- {en: Tower, ja: タワー, status: pending}
+- {en: Distillery, ja: 蒸留機, status: pending}
+- {en: Electrolyzer, ja: 電解装置, status: pending}
+- {en: Forge, ja: 鍛造, status: pending}
+- {en: Frostproof, ja: 耐寒, status: pending}
+- {en: Chamber, ja: チャンバー, status: pending}
+- {en: Heatproof, ja: 耐熱, status: pending}
+- {en: Implosion, ja: 爆縮, status: pending}
+- {en: Industrial, ja: 工業用, status: pending}
+- {en: Nuke, ja: 核爆弾, status: pending}
+- {en: Drilling, ja: 掘削, status: pending}
+- {en: Rig, ja: リグ, status: pending}
+- {en: Handling, ja: 取扱, status: pending}
+- {en: Polarizer, ja: 偏光機, status: pending}
+- {en: Pressurizer, ja: 加圧機, status: pending}
+- {en: Replicator, ja: 複製機, status: pending}
+- {en: Solid, ja: 固体, status: pending}
+- {en: Automatic, ja: 自動, status: pending}
+- {en: "Trash Can", ja: ゴミ箱, status: pending}
+- {en: Vacuum, ja: 真空, status: pending}
+- {en: Freezer, ja: 冷凍機, status: pending}
+- {en: Intake, ja: 吸気, status: pending}
+- {en: Arithmetic, ja: 算術, status: pending}
+- {en: Logic, ja: 論理, status: pending}
+- {en: Capacitor, ja: コンデンサ, status: pending}
+- {en: "Config Card", ja: 設定カード, status: pending}
+- {en: Conveyor, ja: コンベア, status: pending}
+- {en: Cooling, ja: 冷却, status: pending}
+- {en: Cell, ja: セル, status: pending}
+- {en: Chainsaw, ja: チェーンソー, status: pending}
+- {en: Jetpack, ja: ジェットパック, status: pending}
+- {en: Diode, ja: ダイオード, status: pending}
+- {en: EU, ja: EU, status: pending, context: MI独自エネルギー単位、そのまま}
+- {en: "P2P Tunnel", ja: P2Pトンネル, status: pending}
+- {en: Gravichestplate, ja: 重力チェストプレート, status: pending}
+- {en: Guidebook, ja: ガイドブック, status: pending}
+- {en: Inductor, ja: インダクタ, status: pending}
+- {en: Rotary, ja: 回転式, status: pending}
+- {en: Management, ja: 管理, status: pending}
+- {en: Monocrystalline, ja: 単結晶, status: pending}
+- {en: "NOT/AND/OR", ja: "NOT/AND/OR", status: pending, context: 論理演算子、そのまま}
+- {en: "Op Amp", ja: オペアンプ, status: pending}
+- {en: Piston, ja: ピストン, status: pending}
+- {en: Portable, ja: 携帯用, status: pending}
+- {en: Qubit, ja: 量子ビット, status: pending}
+- {en: Chestplate, ja: チェストプレート, status: pending}
+- {en: Leggings, ja: レギンス, status: pending}
+- {en: Sword, ja: 剣, status: pending}
+- {en: "Random Access", ja: ランダムアクセス, status: pending}
+- {en: Module, ja: モジュール, status: pending}
+- {en: Resistor, ja: 抵抗器, status: pending}
+- {en: "Robot Arm", ja: ロボットアーム, status: pending}
+- {en: Sheet, ja: シート, status: pending}
+- {en: "N-Doped", ja: N型, status: pending}
+- {en: "P-Doped", ja: P型, status: pending}
+- {en: Wafer, ja: ウェハー, status: pending}
+- {en: Singularity, ja: 特異点, status: pending}
+- {en: Small, ja: 小型, status: pending}
+- {en: Transistor, ja: トランジスタ, status: pending}
+- {en: Ultradense, ja: 超高密度, status: pending}
+- {en: Metal, ja: 金属, status: pending}
+- {en: Ball, ja: 球, status: pending}
+- {en: Uncooked, ja: 未調理の, status: pending}
+- {en: Wood, ja: 木材, status: pending}
+- {en: Pulp, ja: パルプ, status: pending}
+- {en: Wrench, ja: レンチ, status: pending}
+- {en: Light, ja: 軽, status: pending}
+- {en: TNT, ja: TNT, status: pending, context: バニラ準拠、そのまま}
+
+# ============================================================
+# 電圧/圧力ティア略称（そのまま維持、業界標準の略称）
+# ============================================================
+- {en: "LV/MV/HV/EV/LE/HE", ja: "LV/MV/HV/EV/LE/HE", status: pending, context: MI独自の電圧・圧力ティア略称。翻訳せずそのまま表記する。}
+
+# ============================================================
+# 色（vanilla標準、glossary-common.yamlと統一）
+# ============================================================
+- {en: "White/Orange/Magenta/Yellow/Lime/Pink/Gray/Cyan/Purple/Blue/Brown/Green/Red/Black", ja: "白色/橙色/赤紫色/黄色/黄緑色/桃色/灰色/青緑色/紫色/青色/茶色/緑色/赤色/黒色", status: pending, context: vanilla準拠の16色訳語}

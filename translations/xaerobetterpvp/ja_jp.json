@@ -1,0 +1,381 @@
+{
+  "gui.xaero_air_low": {
+    "en": "Low Oxygen Value",
+    "en_changed": false,
+    "ja": "低酸素"
+  },
+  "gui.xaero_air_setting": {
+    "en": "Oxygen Notifications",
+    "en_changed": false,
+    "ja": "低酸素の通知"
+  },
+  "gui.xaero_archery_status": {
+    "en": "Display Left Arrows",
+    "en_changed": false,
+    "ja": "残りの矢の数"
+  },
+  "gui.xaero_armour_main_hand": {
+    "en": "Main Hand Item",
+    "ja": "メインハンドのアイテム"
+  },
+  "gui.xaero_armour_off_hand": {
+    "en": "Off-Hand Item",
+    "ja": "オフハンドのアイテム"
+  },
+  "gui.xaero_armour_status": {
+    "en": "Armor Status",
+    "en_changed": false,
+    "ja": "防具の表示"
+  },
+  "gui.xaero_armour_status_settings": {
+    "en": "Armor Status Settings",
+    "en_changed": false,
+    "ja": "防具表示の設定"
+  },
+  "gui.xaero_being_shot_setting": {
+    "en": "\"Being Shot\" Notifications",
+    "en_changed": false,
+    "ja": "矢の通知"
+  },
+  "gui.xaero_better_pvp_server_profiles": {
+    "en": "Better PVP Server Settings",
+    "ja": "Better PVPサーバー設定"
+  },
+  "gui.xaero_better_pvp_settings": {
+    "en": "Better PvP Settings",
+    "en_changed": false,
+    "ja": "Better PvPの設定"
+  },
+  "gui.xaero_both": {
+    "en": "Both",
+    "en_changed": false,
+    "ja": "両方"
+  },
+  "gui.xaero_box_armour_status": {
+    "en": "An interface displaying info about your currently worn armor and item held at the time.",
+    "en_changed": false,
+    "ja": "防具と手に持っているアイテムの表示"
+  },
+  "gui.xaero_box_entity_info": {
+    "en": "An interface displaying information about the living entity that you are pointing at, including players.",
+    "en_changed": false,
+    "ja": "カーソルを合わせたエンティティやプレイヤーの情報を表示"
+  },
+  "gui.xaero_box_minimap": {
+    "en": "A minimap displaying your nearest surroundings and entities.",
+    "en_changed": false,
+    "ja": "周囲の地図とエンティティ表示(プレイヤー、Mob、アイテムなど)"
+  },
+  "gui.xaero_box_notifications": {
+    "en": "On-screen notifications for various things, such as low health value, low hunger value, low oxygen value, danger of explosion, and being shot by (an) arrow(s).",
+    "en_changed": false,
+    "ja": "空腹、低HP、爆発、矢などの通知"
+  },
+  "gui.xaero_box_potion_effects": {
+    "en": "An interface displaying currently active potion effects.",
+    "en_changed": false,
+    "ja": "ポーション効果の表示と残り時間の表示"
+  },
+  "gui.xaero_box_quick_use": {
+    "en": "Action-bar-like system of key bindings that lets you automatically use a specified item from your hotbar without having to switch away from your currently held item. Holding the key binding lets you keep using the item like if you were holding the right mouse button. For example: placing torches, TNT, throwing potions, eating food, drinking.",
+    "en_changed": false,
+    "ja": "キー(キー設定から変更可能)を押すと ホットバー(インベントリの1番下)にある アイテムを右クリックすることができる。 押し続けると右クリックし続けている状態になる。"
+  },
+  "gui.xaero_box_sneak": {
+    "en": "Allows you to toggle your sneak ON/OFF and stay sneaking without having to hold anything.",
+    "en_changed": false,
+    "ja": "スニーク状態の切り替え"
+  },
+  "gui.xaero_box_sprint": {
+    "en": "Sprint by holding one single (configurable) key binding.",
+    "en_changed": false,
+    "ja": "ダッシュキー(キー設定から変更可能)のみでダッシュができるようにする"
+  },
+  "gui.xaero_box_xp": {
+    "en": "Gained or lost experience indicator flying across your screen.",
+    "en_changed": false,
+    "ja": "経験値を取得したり失ったりしたときに画面上に通知"
+  },
+  "gui.xaero_custom_settings": {
+    "en": "Custom Settings",
+    "en_changed": false,
+    "ja": "詳細設定"
+  },
+  "gui.xaero_durability": {
+    "en": "Durability In",
+    "en_changed": false,
+    "ja": "耐久度"
+  },
+  "gui.xaero_enchants_color": {
+    "en": "Enchant Color",
+    "en_changed": false,
+    "ja": "エンチャントの色"
+  },
+  "gui.xaero_entity_info": {
+    "en": "Entity Info",
+    "en_changed": false,
+    "ja": "エンティティ情報"
+  },
+  "gui.xaero_entity_info_armour": {
+    "en": "Display Armor Info",
+    "en_changed": false,
+    "ja": "防御力の表示"
+  },
+  "gui.xaero_entity_info_armour_numbers": {
+    "en": "Armor in Numbers",
+    "en_changed": false,
+    "ja": "防御力を数字で表示"
+  },
+  "gui.xaero_entity_info_distance": {
+    "en": "Reach Distance",
+    "en_changed": false,
+    "ja": "表示する距離"
+  },
+  "gui.xaero_entity_info_max_hearts": {
+    "en": "Max Heart Number",
+    "en_changed": false,
+    "ja": "最大HP"
+  },
+  "gui.xaero_entity_info_numbers": {
+    "en": "Health in Numbers",
+    "en_changed": false,
+    "ja": "体力を数字で表示"
+  },
+  "gui.xaero_entity_info_potion_effects": {
+    "en": "Potion Effects (SP Only)",
+    "en_changed": false,
+    "ja": "ポーション効果（シングル限定）"
+  },
+  "gui.xaero_entity_info_potion_effects_scale": {
+    "en": "Potion Effect Scale",
+    "en_changed": false,
+    "ja": "ポーション効果の大きさ"
+  },
+  "gui.xaero_entity_info_settings": {
+    "en": "Entity Info Settings",
+    "en_changed": false,
+    "ja": "エンティティ情報の設定"
+  },
+  "gui.xaero_entity_info_stay": {
+    "en": "Continue Displaying For",
+    "en_changed": false,
+    "ja": "表示させる時間"
+  },
+  "gui.xaero_entity_tooltip_settings": {
+    "en": "Item Tooltip Settings",
+    "ja": "アイテムツールチップ設定"
+  },
+  "gui.xaero_explosion_setting": {
+    "en": "Explosion Notifications",
+    "en_changed": false,
+    "ja": "爆発の通知"
+  },
+  "gui.xaero_held_centered_position": {
+    "en": "Held Items When Centered",
+    "ja": "中央表示時の手持ちアイテム"
+  },
+  "gui.xaero_held_centered_position_hotbar": {
+    "en": "Hotbar",
+    "ja": "ホットバー"
+  },
+  "gui.xaero_held_centered_position_screen_edges": {
+    "en": "Edges",
+    "ja": "画面端"
+  },
+  "gui.xaero_hp_low": {
+    "en": "Low Health Value",
+    "en_changed": false,
+    "ja": "低HP"
+  },
+  "gui.xaero_hp_setting": {
+    "en": "Health Notifications",
+    "en_changed": false,
+    "ja": "低HPの通知"
+  },
+  "gui.xaero_hunger_low": {
+    "en": "Low Hunger Value",
+    "en_changed": false,
+    "ja": "空腹"
+  },
+  "gui.xaero_hunger_setting": {
+    "en": "Hunger Notifications",
+    "en_changed": false,
+    "ja": "空腹の通知"
+  },
+  "gui.xaero_item_tooltip": {
+    "en": "Item Tooltip",
+    "ja": "アイテムツールチップ"
+  },
+  "gui.xaero_item_tooltip_min_lines": {
+    "en": "Minimum Lines",
+    "ja": "最小行数"
+  },
+  "gui.xaero_item_tooltip_time": {
+    "en": "Display For",
+    "en_changed": false,
+    "ja": "表示秒数"
+  },
+  "gui.xaero_miscellaneous": {
+    "en": "Miscellaneous",
+    "en_changed": false,
+    "ja": "その他"
+  },
+  "gui.xaero_miscellaneous_settings": {
+    "en": "Miscellaneous Settings",
+    "en_changed": false,
+    "ja": "その他の設定"
+  },
+  "gui.xaero_no_durability": {
+    "en": "None",
+    "ja": "なし"
+  },
+  "gui.xaero_notification_settings": {
+    "en": "Notification Settings",
+    "en_changed": false,
+    "ja": "通知の設定"
+  },
+  "gui.xaero_notifications": {
+    "en": "Notifications",
+    "en_changed": false,
+    "ja": "通知"
+  },
+  "gui.xaero_numeral": {
+    "en": "Numbers",
+    "en_changed": false,
+    "ja": "数字"
+  },
+  "gui.xaero_percent": {
+    "en": "Percents",
+    "en_changed": false,
+    "ja": "パーセント"
+  },
+  "gui.xaero_potion_effects_blink": {
+    "en": "Blink When Runs Out",
+    "ja": "効果切れ時に点滅"
+  },
+  "gui.xaero_potion_names": {
+    "en": "Potion Effect Names",
+    "en_changed": false,
+    "ja": "ポーション効果の名前"
+  },
+  "gui.xaero_potion_status": {
+    "en": "Potion Status",
+    "en_changed": false,
+    "ja": "ポーション効果"
+  },
+  "gui.xaero_potion_status_settings": {
+    "en": "Potion Status Settings",
+    "en_changed": false,
+    "ja": "ポーション効果の設定"
+  },
+  "gui.xaero_preset_classic": {
+    "en": "Classic",
+    "en_changed": false,
+    "ja": "クラシック"
+  },
+  "gui.xaero_preset_fancy": {
+    "en": "Fancy",
+    "en_changed": false,
+    "ja": "ファンシー"
+  },
+  "gui.xaero_preset_social": {
+    "en": "Social",
+    "en_changed": false,
+    "ja": "ソーシャル"
+  },
+  "gui.xaero_quick_eat": {
+    "en": "Quick Eat",
+    "en_changed": false,
+    "ja": "クイック満腹"
+  },
+  "gui.xaero_quick_use": {
+    "en": "Quick Item Use",
+    "en_changed": false,
+    "ja": "クイック右クリック"
+  },
+  "gui.xaero_quick_use_1": {
+    "en": "Quick Use 1",
+    "en_changed": false,
+    "ja": "ホットバー 1 を右クリック"
+  },
+  "gui.xaero_quick_use_2": {
+    "en": "Quick Use 2",
+    "en_changed": false,
+    "ja": "ホットバー 2 を右クリック"
+  },
+  "gui.xaero_quick_use_3": {
+    "en": "Quick Use 3",
+    "en_changed": false,
+    "ja": "ホットバー 3 を右クリック"
+  },
+  "gui.xaero_quick_use_4": {
+    "en": "Quick Use 4",
+    "en_changed": false,
+    "ja": "ホットバー 4 を右クリック"
+  },
+  "gui.xaero_quick_use_5": {
+    "en": "Quick Use 5",
+    "en_changed": false,
+    "ja": "ホットバー 5 を右クリック"
+  },
+  "gui.xaero_quick_use_6": {
+    "en": "Quick Use 6",
+    "en_changed": false,
+    "ja": "ホットバー 6 を右クリック"
+  },
+  "gui.xaero_quick_use_7": {
+    "en": "Quick Use 7",
+    "en_changed": false,
+    "ja": "ホットバー 7 を右クリック"
+  },
+  "gui.xaero_quick_use_8": {
+    "en": "Quick Use 8",
+    "en_changed": false,
+    "ja": "ホットバー 8 を右クリック"
+  },
+  "gui.xaero_quick_use_9": {
+    "en": "Quick Use 9",
+    "en_changed": false,
+    "ja": "ホットバー 9 を右クリック"
+  },
+  "gui.xaero_restores": {
+    "en": "Restores",
+    "en_changed": false,
+    "ja": "回復"
+  },
+  "gui.xaero_show_enchants": {
+    "en": "Display Enchants",
+    "en_changed": false,
+    "ja": "エンチャントの表示"
+  },
+  "gui.xaero_show_entity_model": {
+    "en": "Display Entity Model",
+    "en_changed": false,
+    "ja": "エンティティを表示"
+  },
+  "gui.xaero_show_full_amount": {
+    "en": "Full Held Item Quantity",
+    "en_changed": false,
+    "ja": "持っているアイテムの合計"
+  },
+  "gui.xaero_sneak": {
+    "en": "Toggle Sneak",
+    "en_changed": false,
+    "ja": "トグルスニーク"
+  },
+  "gui.xaero_sprint": {
+    "en": "Better Sprint",
+    "en_changed": false,
+    "ja": "ダッシュキー"
+  },
+  "gui.xaero_toggle_sneak": {
+    "en": "Toggle Sneak",
+    "en_changed": false,
+    "ja": "トグルスニーク"
+  },
+  "gui.xaero_xp_setting": {
+    "en": "XP Drops",
+    "en_changed": false,
+    "ja": "経験値の表示"
+  }
+}

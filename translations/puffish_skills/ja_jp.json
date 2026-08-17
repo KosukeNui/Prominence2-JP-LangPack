@@ -1,0 +1,205 @@
+{
+  "category.puffish_skills.skills": {
+    "en": "Skills",
+    "en_changed": false,
+    "ja": "スキル"
+  },
+  "chat.puffish_skills.new_point": {
+    "en": "You have a new skill point. Press %s to open your skill tree.",
+    "en_changed": false,
+    "ja": "スキルポイントを新たに獲得しました。%sを押すとスキルツリーを確認できます。"
+  },
+  "command.puffish_skills.category.erase.success.multiple": {
+    "en": "Erased category %s for %s players",
+    "en_changed": false,
+    "ja": "%2$s人のプレーヤーの%1$sカテゴリを内容をクリアしました"
+  },
+  "command.puffish_skills.category.erase.success.single": {
+    "en": "Erased category %s for %s",
+    "en_changed": false,
+    "ja": "%2$sの%1$sカテゴリを内容をクリアしました"
+  },
+  "command.puffish_skills.category.lock.success.multiple": {
+    "en": "Locked category %s for %s players",
+    "en_changed": false,
+    "ja": "%2$s人のプレーヤーの%1$sカテゴリをロックしました"
+  },
+  "command.puffish_skills.category.lock.success.single": {
+    "en": "Locked category %s for %s",
+    "en_changed": false,
+    "ja": "%2$sの%1$sカテゴリをロックしました"
+  },
+  "command.puffish_skills.category.open.success.multiple": {
+    "en": "Opened category %s screen for %s players",
+    "ja": "%s人のプレイヤーにカテゴリ%s画面を開きました"
+  },
+  "command.puffish_skills.category.open.success.single": {
+    "en": "Opened category %s screen for %s",
+    "ja": "%sにカテゴリ%s画面を開きました"
+  },
+  "command.puffish_skills.category.unlock.success.multiple": {
+    "en": "Unlocked category %s for %s players",
+    "en_changed": false,
+    "ja": "%2$s人のプレーヤーの%1$sカテゴリをアンロックしました"
+  },
+  "command.puffish_skills.category.unlock.success.single": {
+    "en": "Unlocked category %s for %s",
+    "en_changed": false,
+    "ja": "%2$sの%1$sカテゴリをアンロックしました"
+  },
+  "command.puffish_skills.experience.add.success.multiple": {
+    "en": "Added %s experience to category %s for %s players",
+    "en_changed": false,
+    "ja": "%3$s人のプレーヤーに%2$sカテゴリで経験値を %1$s 追加しました"
+  },
+  "command.puffish_skills.experience.add.success.single": {
+    "en": "Added %s experience to category %s for %s",
+    "en_changed": false,
+    "ja": "%3$sに%2$sカテゴリで経験値を %1$s 追加しました"
+  },
+  "command.puffish_skills.experience.get.success": {
+    "en": "%3$s has %1$s experience in category %2$s",
+    "ja": "%3$sはカテゴリ%2$sで%1$s経験値を持っています"
+  },
+  "command.puffish_skills.experience.set.success.multiple": {
+    "en": "Set %s experience in category %s for %s players",
+    "en_changed": false,
+    "ja": "%3$s人のプレーヤーの%2$sカテゴリでの経験値を %1$s に設定しました"
+  },
+  "command.puffish_skills.experience.set.success.single": {
+    "en": "Set %s experience in category %s for %s",
+    "en_changed": false,
+    "ja": "%3$sの%2$sカテゴリでの経験値を %1$s に設定しました"
+  },
+  "command.puffish_skills.no_experience": {
+    "en": "Experience is not enabled for this category",
+    "en_changed": false,
+    "ja": "このカテゴリでは経験値を有効にすることができません"
+  },
+  "command.puffish_skills.no_such_category": {
+    "en": "There is no category with ID %s",
+    "en_changed": false,
+    "ja": "%sというIDのカテゴリはありません"
+  },
+  "command.puffish_skills.no_such_skill": {
+    "en": "There is no skill with ID %s",
+    "en_changed": false,
+    "ja": "%sというIDのスキルはありません"
+  },
+  "command.puffish_skills.open.success.multiple": {
+    "en": "Opened skills screen for %s players",
+    "ja": "%s人のプレイヤーにスキル画面を開きました"
+  },
+  "command.puffish_skills.open.success.single": {
+    "en": "Opened skills screen for %s",
+    "ja": "%sにスキル画面を開きました"
+  },
+  "command.puffish_skills.points.add.success.multiple": {
+    "en": "Added %s points to category %s for %s players",
+    "en_changed": false,
+    "ja": "%3$s人のプレーヤーに%2$sカテゴリでポイントを %1$s 追加しました"
+  },
+  "command.puffish_skills.points.add.success.single": {
+    "en": "Added %s points to category %s for %s",
+    "en_changed": false,
+    "ja": "%3$sに%2$sカテゴリでポイントを %1$s 追加しました"
+  },
+  "command.puffish_skills.points.get.success": {
+    "en": "%3$s has %1$s points in category %2$s",
+    "ja": "%3$sはカテゴリ%2$sで%1$sポイントを持っています"
+  },
+  "command.puffish_skills.points.set.success.multiple": {
+    "en": "Set %s points in category %s for %s players",
+    "en_changed": false,
+    "ja": "%3$s人のプレーヤーの%2$sカテゴリでのポイントを %1$s に設定しました"
+  },
+  "command.puffish_skills.points.set.success.single": {
+    "en": "Set %s points in category %s for %s",
+    "en_changed": false,
+    "ja": "%3$sの%2$sカテゴリでのポイントを %1$s に設定しました"
+  },
+  "command.puffish_skills.skills.lock.success.multiple": {
+    "en": "Locked %s skill in category %s for %s players",
+    "en_changed": false,
+    "ja": "%3$s人のプレーヤーの%2$sカテゴリでのスキル %1$s をロックしました"
+  },
+  "command.puffish_skills.skills.lock.success.single": {
+    "en": "Locked %s skill in category %s for %s",
+    "en_changed": false,
+    "ja": "%3$sの%2$sカテゴリでのスキル %1$s をロックしました"
+  },
+  "command.puffish_skills.skills.reset.success.multiple": {
+    "en": "Reset all skills in category %s for %s players",
+    "en_changed": false,
+    "ja": "%2$s人のプレーヤーの%1$sカテゴリでのスキルをすべてリセットしました"
+  },
+  "command.puffish_skills.skills.reset.success.single": {
+    "en": "Reset all skills in category %s for %s",
+    "en_changed": false,
+    "ja": "%2$sの%1$sカテゴリでのスキルをすべてリセットしました"
+  },
+  "command.puffish_skills.skills.unlock.success.multiple": {
+    "en": "Unlocked %s skill in category %s for %s players",
+    "en_changed": false,
+    "ja": "%3$s人のプレーヤーの%2$sカテゴリでのスキル %1$s をアンロックしました"
+  },
+  "command.puffish_skills.skills.unlock.success.single": {
+    "en": "Unlocked %s skill in category %s for %s",
+    "en_changed": false,
+    "ja": "%3$sの%2$sカテゴリでのスキル %1$s をアンロックしました"
+  },
+  "gamerule.puffish_skills:announceNewPoints": {
+    "en": "Announce new skill points",
+    "en_changed": false,
+    "ja": "スキルポイント獲得の通知"
+  },
+  "key.puffish_skills.open": {
+    "en": "Open Skill Tree",
+    "en_changed": false,
+    "ja": "スキルツリーの開閉"
+  },
+  "text.puffish_skills.points_left": {
+    "en": "Points left: ",
+    "en_changed": false,
+    "ja": "残りポイント: "
+  },
+  "text.puffish_skills.skills": {
+    "en": "Skills",
+    "en_changed": false,
+    "ja": "スキル"
+  },
+  "toast.puffish_skills.invalid_config.description": {
+    "en": "Invalid configuration, check game logs.",
+    "en_changed": false,
+    "ja": "構成設定が不正ですので、ゲームログを確認してください。"
+  },
+  "toast.puffish_skills.missing_config.description": {
+    "en": "No skill trees provided, make sure to add one.",
+    "ja": "スキルツリーが設定されていません。追加してください。"
+  },
+  "tooltip.puffish_skills.current_level": {
+    "en": "Current level: %s",
+    "en_changed": false,
+    "ja": "現在のレベル: %s"
+  },
+  "tooltip.puffish_skills.earned_points": {
+    "en": "Earned points: %s",
+    "en_changed": false,
+    "ja": "これまで獲得したポイント: %s"
+  },
+  "tooltip.puffish_skills.experience_progress": {
+    "en": "Experience: %s/%s (%s%%)",
+    "en_changed": false,
+    "ja": "経験値: %s/%s (%s%%)"
+  },
+  "tooltip.puffish_skills.spent_points": {
+    "en": "Spent points: %s",
+    "en_changed": false,
+    "ja": "使用済みポイント: %s"
+  },
+  "tooltip.puffish_skills.to_next_level": {
+    "en": "To next level: %s",
+    "en_changed": false,
+    "ja": "次のレベルまで: %s"
+  }
+}

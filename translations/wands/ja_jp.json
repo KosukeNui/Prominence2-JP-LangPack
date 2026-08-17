@@ -1,0 +1,1394 @@
+{
+  "category.wands.general": {
+    "en": "General",
+    "ja": "一般"
+  },
+  "category.wands.preview": {
+    "en": "Preview",
+    "ja": "プレビュー"
+  },
+  "item.wands.copper_wand": {
+    "en": "Copper Wand",
+    "ja": "銅の魔法の杖"
+  },
+  "item.wands.creative_wand": {
+    "en": "Creative Wand",
+    "ja": "クリエイティブの魔法の杖"
+  },
+  "item.wands.diamond_wand": {
+    "en": "Diamond Wand",
+    "ja": "ダイヤモンドの魔法の杖"
+  },
+  "item.wands.gradient": {
+    "en": "Gradient",
+    "ja": "グラデーション"
+  },
+  "item.wands.iron_wand": {
+    "en": "Iron Wand",
+    "ja": "鉄の魔法の杖"
+  },
+  "item.wands.magic_bag_1": {
+    "en": "Magic Bag Tier 1",
+    "ja": "魔法の袋 1段階"
+  },
+  "item.wands.magic_bag_2": {
+    "en": "Magic Bag Tier 2",
+    "ja": "魔法の袋 2段階"
+  },
+  "item.wands.magic_bag_3": {
+    "en": "Magic Bag Tier 3",
+    "ja": "魔法の袋 3段階"
+  },
+  "item.wands.netherite_wand": {
+    "en": "Netherite Wand",
+    "ja": "ネザライトの魔法の杖"
+  },
+  "item.wands.palette": {
+    "en": "Palette",
+    "ja": "パレット"
+  },
+  "item.wands.random": {
+    "en": "Random",
+    "ja": "ランダム"
+  },
+  "item.wands.round_robin": {
+    "en": "Sequential",
+    "ja": "順番に"
+  },
+  "item.wands.stone_wand": {
+    "en": "Stone Wand",
+    "ja": "石の魔法の杖"
+  },
+  "itemGroup.wands.wands_tab": {
+    "en": "Building Wands",
+    "ja": "Building Wands"
+  },
+  "key.categories.wands": {
+    "en": "Building Wands",
+    "ja": "Building Wands"
+  },
+  "key.category.wands.wands": {
+    "en": "Building Wands",
+    "ja": "Building Wands"
+  },
+  "key.wands.area_diagonal_spread": {
+    "en": "Area Diagonal Spread",
+    "ja": "範囲の斜め方向への拡張"
+  },
+  "key.wands.clear_wand": {
+    "en": "Clear Wand",
+    "ja": "杖をクリア"
+  },
+  "key.wands.cycle_palette": {
+    "en": "Cycle Palette",
+    "ja": "パレットを切替"
+  },
+  "key.wands.inc_sel_block": {
+    "en": "Include block in selection",
+    "ja": "選択にブロックを含める"
+  },
+  "key.wands.m_dec": {
+    "en": "Pin Left / Grid M Decrease",
+    "ja": "左ピン / グリッドM減少"
+  },
+  "key.wands.m_inc": {
+    "en": "Pin Right / Grid M Increase",
+    "ja": "右ピン / グリッドM増加"
+  },
+  "key.wands.n_dec": {
+    "en": "Pin Down or Back / Grid N Decrease",
+    "ja": "下/後ピン / グリッドN減少"
+  },
+  "key.wands.n_inc": {
+    "en": "Pin Up or Forward / Grid N Increase",
+    "ja": "上/前ピン / グリッドN増加"
+  },
+  "key.wands.palette_menu": {
+    "en": "Palette Menu",
+    "ja": "パレットメニュー"
+  },
+  "key.wands.pin": {
+    "en": "Pin position",
+    "ja": "位置を固定"
+  },
+  "key.wands.toggle_stair_slab": {
+    "en": "Toggle Stairs/Slabs",
+    "ja": "階段/ハーフブロックを切替"
+  },
+  "key.wands.wand_action": {
+    "en": "Action",
+    "ja": "アクション"
+  },
+  "key.wands.wand_conf": {
+    "en": "Configuration",
+    "ja": "設定"
+  },
+  "key.wands.wand_fill_circle": {
+    "en": "Circle fill",
+    "ja": "円を塗りつぶす"
+  },
+  "key.wands.wand_invert": {
+    "en": "Invert",
+    "ja": "反転"
+  },
+  "key.wands.wand_menu": {
+    "en": "Wand Menu",
+    "ja": "杖メニュー"
+  },
+  "key.wands.wand_mode": {
+    "en": "Mode",
+    "ja": "モード"
+  },
+  "key.wands.wand_orientation": {
+    "en": "Orientation",
+    "ja": "向き"
+  },
+  "key.wands.wand_palette_mode": {
+    "en": "Palette Mode",
+    "ja": "パレットモード"
+  },
+  "key.wands.wand_rotate": {
+    "en": "Rotation",
+    "ja": "回転"
+  },
+  "key.wands.wand_undo": {
+    "en": "Undo",
+    "ja": "元に戻す"
+  },
+  "magic_bag_menu": {
+    "en": "Magic Bag Menu",
+    "ja": "魔法の袋メニュー"
+  },
+  "option.wands.advancement_allow_diamond_wand": {
+    "en": "Allow diamond wand",
+    "ja": "ダイヤモンドの杖を許可"
+  },
+  "option.wands.advancement_allow_iron_wand": {
+    "en": "Allow iron wand",
+    "ja": "鉄の杖を許可"
+  },
+  "option.wands.advancement_allow_netherite_wand": {
+    "en": "Allow netherite wand",
+    "ja": "ネザライトの杖を許可"
+  },
+  "option.wands.advancement_allow_stone_wand": {
+    "en": "Allow stone wand",
+    "ja": "石の杖を許可"
+  },
+  "option.wands.advancement_allow_stone_wand_tt": {
+    "en": "",
+    "ja": ""
+  },
+  "option.wands.allow_copper_tools_to_break": {
+    "en": "Allow copper tools to break",
+    "ja": "銅の道具の破損を許可"
+  },
+  "option.wands.allow_copper_wand_to_break": {
+    "en": "Allow copper wand to break",
+    "ja": "銅の杖の破損を許可"
+  },
+  "option.wands.allow_diamond_tools_to_break": {
+    "en": "Allow diamond tools to break",
+    "ja": "ダイヤモンドの道具の破損を許可"
+  },
+  "option.wands.allow_diamond_wand_to_break": {
+    "en": "Allow diamond wand to break",
+    "ja": "ダイヤモンドの杖の破損を許可"
+  },
+  "option.wands.allow_iron_tools_to_break": {
+    "en": "Allow iron tools to break",
+    "ja": "鉄の道具の破損を許可"
+  },
+  "option.wands.allow_iron_wand_to_break": {
+    "en": "Allow iron wand to break",
+    "ja": "鉄の杖の破損を許可"
+  },
+  "option.wands.allow_netherite_tools_to_break": {
+    "en": "Allow netherite tools to break",
+    "ja": "ネザライトの道具の破損を許可"
+  },
+  "option.wands.allow_netherite_wand_to_break": {
+    "en": "Allow netherite wand to break",
+    "ja": "ネザライトの杖の破損を許可"
+  },
+  "option.wands.allow_offhand_to_break": {
+    "en": "Allow tool to break",
+    "ja": "道具の破損を許可"
+  },
+  "option.wands.allow_offhand_to_break_tt": {
+    "en": "",
+    "ja": ""
+  },
+  "option.wands.allow_stone_tools_to_break": {
+    "en": "Allow stone tools to break",
+    "ja": "石の道具の破損を許可"
+  },
+  "option.wands.allow_stone_wand_to_break": {
+    "en": "Allow stone wand to break",
+    "ja": "石の杖の破損を許可"
+  },
+  "option.wands.allow_wand_to_break": {
+    "en": "Allow wand to break",
+    "ja": "杖の破損を許可"
+  },
+  "option.wands.allow_wand_to_break_tt": {
+    "en": "",
+    "ja": ""
+  },
+  "option.wands.allow_wooden_tools_to_break": {
+    "en": "Allow wooden tools to break",
+    "ja": "木製の道具の破損を許可"
+  },
+  "option.wands.block_color": {
+    "en": "Block tint",
+    "ja": "ブロックの色調"
+  },
+  "option.wands.block_outline_color": {
+    "en": "Block outline",
+    "ja": "ブロックの輪郭"
+  },
+  "option.wands.block_outlines": {
+    "en": "Block outlines",
+    "ja": "ブロックの輪郭"
+  },
+  "option.wands.blocks_per_xp": {
+    "en": "Blocks per xp",
+    "ja": "経験値あたりのブロック数"
+  },
+  "option.wands.blocks_per_xp_tt": {
+    "en": "x=0 disabled; x=1.0 consumes 1 xp point per block; x>1 consumes x points per block ; 0>x<1 consumes 1/x points per block ",
+    "ja": "x=0で無効化。x=1.0はブロック1個につき経験値1消費。x>1はブロック1個につきx消費。0>x<1はブロック1個につき1/x消費"
+  },
+  "option.wands.bounding_box_color": {
+    "en": "Bounding Box",
+    "ja": "バウンディングボックス"
+  },
+  "option.wands.check_advancements": {
+    "en": "Enable Advancements",
+    "ja": "実績を有効化"
+  },
+  "option.wands.check_advancements_tt": {
+    "en": "",
+    "ja": ""
+  },
+  "option.wands.copper_wand_limit": {
+    "en": "Copper wand limit",
+    "ja": "銅の杖の上限"
+  },
+  "option.wands.copy_outlines": {
+    "en": "Copy mode outlines",
+    "ja": "コピーモードの輪郭"
+  },
+  "option.wands.creative_wand_limit": {
+    "en": "Creative wand limit",
+    "ja": "クリエイティブの杖の上限"
+  },
+  "option.wands.destroy_color": {
+    "en": "Destroy",
+    "ja": "破壊"
+  },
+  "option.wands.destroy_in_survival_drop": {
+    "en": "Destroying survival drop items",
+    "ja": "サバイバルでの破壊時のドロップ"
+  },
+  "option.wands.destroy_in_survival_drop_tt": {
+    "en": "Destroying blocks in survival drop items",
+    "ja": "サバイバルでブロックを破壊した際のアイテムドロップ"
+  },
+  "option.wands.diamond_wand_durability": {
+    "en": "Diamond wand durability",
+    "ja": "ダイヤモンドの杖の耐久値"
+  },
+  "option.wands.diamond_wand_limit": {
+    "en": "Diamond wand limit",
+    "ja": "ダイヤモンドの杖の上限"
+  },
+  "option.wands.disable_info_messages": {
+    "en": "Disable info messages",
+    "ja": "情報メッセージを無効化"
+  },
+  "option.wands.disable_info_messages_tt": {
+    "en": "Hide informational chat messages (mode changes, wand cleared, etc.)",
+    "ja": "情報系のチャットメッセージ（モード変更、杖クリア等）を非表示にする"
+  },
+  "option.wands.end_color": {
+    "en": "End",
+    "ja": "終点"
+  },
+  "option.wands.fancy_preview": {
+    "en": "Fancy Preview",
+    "ja": "高品質プレビュー"
+  },
+  "option.wands.fancy_preview_tt": {
+    "en": "Show fancy block preview",
+    "ja": "高品質なブロックプレビューを表示する"
+  },
+  "option.wands.fill_outlines": {
+    "en": "Fill mode outlines",
+    "ja": "塗りつぶしモードの輪郭"
+  },
+  "option.wands.hud_mode": {
+    "en": "Wand HUD",
+    "ja": "杖HUD"
+  },
+  "option.wands.hud_mode_tt": {
+    "en": "Off: hidden, Minimal: basic controls, Full: all wand details",
+    "ja": "オフ: 非表示、最小限: 基本操作のみ、フル: 全ての杖情報"
+  },
+  "option.wands.iron_wand_durability": {
+    "en": "Iron wand durability",
+    "ja": "鉄の杖の耐久値"
+  },
+  "option.wands.iron_wand_limit": {
+    "en": "Iron wand limit",
+    "ja": "鉄の杖の上限"
+  },
+  "option.wands.line_color": {
+    "en": "Line",
+    "ja": "線"
+  },
+  "option.wands.line_thickness": {
+    "en": "Line Thickness",
+    "ja": "線の太さ"
+  },
+  "option.wands.line_thickness_tt": {
+    "en": "Thick lines thickness",
+    "ja": "太線の太さ"
+  },
+  "option.wands.lines": {
+    "en": "Lines",
+    "ja": "線"
+  },
+  "option.wands.lines_tt": {
+    "en": "Display lines",
+    "ja": "線を表示する"
+  },
+  "option.wands.netherite_wand_durability": {
+    "en": "Netherite wand durability",
+    "ja": "ネザライトの杖の耐久値"
+  },
+  "option.wands.netherite_wand_limit": {
+    "en": "Netherite wand limit",
+    "ja": "ネザライトの杖の上限"
+  },
+  "option.wands.opacity": {
+    "en": "Opacity",
+    "ja": "不透明度"
+  },
+  "option.wands.opacity_tt": {
+    "en": "block preview opacity",
+    "ja": "ブロックプレビューの不透明度"
+  },
+  "option.wands.paste_bb_color": {
+    "en": "Paste",
+    "ja": "貼り付け"
+  },
+  "option.wands.paste_outlines": {
+    "en": "Paste mode outlines",
+    "ja": "貼り付けモードの輪郭"
+  },
+  "option.wands.render_last": {
+    "en": "Render last",
+    "ja": "最後に描画"
+  },
+  "option.wands.render_last_tt": {
+    "en": "Render preview last, try this for shaders!",
+    "ja": "プレビューを最後に描画する。シェーダー使用時に試してみてください！"
+  },
+  "option.wands.restart_required": {
+    "en": "Restart required",
+    "ja": "再起動が必要"
+  },
+  "option.wands.start_color": {
+    "en": "Start",
+    "ja": "始点"
+  },
+  "option.wands.stone_wand_durability": {
+    "en": "Stone wand durability",
+    "ja": "石の杖の耐久値"
+  },
+  "option.wands.stone_wand_limit": {
+    "en": "Stone wand limit",
+    "ja": "石の杖の上限"
+  },
+  "option.wands.survival_unenchanted_drops": {
+    "en": "Unenchanted tools drop items",
+    "ja": "エンチャントなし道具でのアイテムドロップ"
+  },
+  "option.wands.survival_unenchanted_drops_tt": {
+    "en": "Destroying blocks using unenchanted tools drop items",
+    "ja": "エンチャントされていない道具でブロックを破壊した際のアイテムドロップ"
+  },
+  "option.wands.thick_lines": {
+    "en": "Thick Lines",
+    "ja": "太線"
+  },
+  "option.wands.thick_lines_tt": {
+    "en": "Show thick lines",
+    "ja": "太線を表示する"
+  },
+  "option.wands.toast_in_action_bar": {
+    "en": "Toast in action bar",
+    "ja": "アクションバーにトースト表示"
+  },
+  "option.wands.toast_in_action_bar_tt": {
+    "en": "Show toast messages (no tool, damaged tool) in the action bar instead of as popups",
+    "ja": "トーストメッセージ（道具なし、道具破損等）をポップアップの代わりにアクションバーに表示する"
+  },
+  "option.wands.tool_use_color": {
+    "en": "Tool Use",
+    "ja": "道具の使用"
+  },
+  "option.wands.wand_mode_display_x_pos": {
+    "en": "Wand info x pos %",
+    "ja": "杖情報のX座標 %"
+  },
+  "option.wands.wand_mode_display_x_pos_tt": {
+    "en": "Horizontal position of the wand info display",
+    "ja": "杖情報表示の水平方向の位置"
+  },
+  "option.wands.wand_mode_display_y_pos": {
+    "en": "Wand info y pos %",
+    "ja": "杖情報のY座標 %"
+  },
+  "option.wands.wand_screen_x_offset": {
+    "en": "wand menu x offset",
+    "ja": "杖メニューのXオフセット"
+  },
+  "option.wands.wand_screen_x_offset_tt": {
+    "en": "moves the wand's menu x to the left",
+    "ja": "杖メニューを左に移動させる"
+  },
+  "option.wands.wand_screen_y_offset": {
+    "en": "wand menu y offset",
+    "ja": "杖メニューのYオフセット"
+  },
+  "option.wands.wand_screen_y_offset_tt": {
+    "en": "moves the wand's menu y to the top",
+    "ja": "杖メニューを上に移動させる"
+  },
+  "option.wands.wand_tools_display_x_pos": {
+    "en": "Wand tools x pos %",
+    "ja": "杖道具のX座標 %"
+  },
+  "option.wands.wand_tools_display_y_pos": {
+    "en": "Wand tools y pos %",
+    "ja": "杖道具のY座標 %"
+  },
+  "screen.wands.action_prefix": {
+    "en": "Action",
+    "ja": "アクション"
+  },
+  "screen.wands.axis": {
+    "en": "Block Axis",
+    "ja": "ブロックの軸"
+  },
+  "screen.wands.blast_radius": {
+    "en": "Blast Radius",
+    "ja": "爆発半径"
+  },
+  "screen.wands.block_facing_prefix": {
+    "en": "Block Facing",
+    "ja": "ブロックの向き"
+  },
+  "screen.wands.block_flip": {
+    "en": "Block Flip",
+    "ja": "ブロックの反転"
+  },
+  "screen.wands.box_depth": {
+    "en": "Depth",
+    "ja": "奥行き"
+  },
+  "screen.wands.box_height": {
+    "en": "Height",
+    "ja": "高さ"
+  },
+  "screen.wands.box_invert": {
+    "en": "Invert Depth",
+    "ja": "奥行きを反転"
+  },
+  "screen.wands.box_offset_x": {
+    "en": "Offset x",
+    "ja": "Xオフセット"
+  },
+  "screen.wands.box_offset_y": {
+    "en": "Offset y",
+    "ja": "Yオフセット"
+  },
+  "screen.wands.box_width": {
+    "en": "Width",
+    "ja": "幅"
+  },
+  "screen.wands.conf": {
+    "en": "Config",
+    "ja": "設定"
+  },
+  "screen.wands.diagonal_spread": {
+    "en": "Diagonal Spread",
+    "ja": "斜め方向への拡張"
+  },
+  "screen.wands.drop_on": {
+    "en": "Drop on",
+    "ja": "ドロップ先"
+  },
+  "screen.wands.even_circle": {
+    "en": "Even",
+    "ja": "偶数"
+  },
+  "screen.wands.even_size": {
+    "en": "Even Size",
+    "ja": "偶数サイズ"
+  },
+  "screen.wands.filled": {
+    "en": "Filled",
+    "ja": "塗りつぶし"
+  },
+  "screen.wands.filled_circle": {
+    "en": "Filled",
+    "ja": "塗りつぶし"
+  },
+  "screen.wands.grid_m": {
+    "en": "Rows",
+    "ja": "行数"
+  },
+  "screen.wands.grid_m_offset": {
+    "en": "Row Offset",
+    "ja": "行オフセット"
+  },
+  "screen.wands.grid_m_skip": {
+    "en": "Row Skip",
+    "ja": "行の間隔"
+  },
+  "screen.wands.grid_n": {
+    "en": "Cols",
+    "ja": "列数"
+  },
+  "screen.wands.grid_n_offset": {
+    "en": "Col Offset",
+    "ja": "列オフセット"
+  },
+  "screen.wands.grid_n_skip": {
+    "en": "Col Skip",
+    "ja": "列の間隔"
+  },
+  "screen.wands.include_block": {
+    "en": "Include Block",
+    "ja": "ブロックを含める"
+  },
+  "screen.wands.invert": {
+    "en": "Invert",
+    "ja": "反転"
+  },
+  "screen.wands.keep_start": {
+    "en": "Keep Start",
+    "ja": "始点を保持"
+  },
+  "screen.wands.limit": {
+    "en": "Limit",
+    "ja": "上限"
+  },
+  "screen.wands.match_state": {
+    "en": "Match State",
+    "ja": "状態が一致"
+  },
+  "screen.wands.mirror": {
+    "en": "Mirror",
+    "ja": "ミラー"
+  },
+  "screen.wands.mirror_fb": {
+    "en": "Mirror F/B",
+    "ja": "前後ミラー"
+  },
+  "screen.wands.mirror_lr": {
+    "en": "Mirror L/R",
+    "ja": "左右ミラー"
+  },
+  "screen.wands.multiplier": {
+    "en": "Multiplier",
+    "ja": "倍率"
+  },
+  "screen.wands.orientation": {
+    "en": "Orientation",
+    "ja": "向き"
+  },
+  "screen.wands.orthogonal_only": {
+    "en": "Orthogonal",
+    "ja": "直交方向のみ"
+  },
+  "screen.wands.pick_tools": {
+    "en": "Select wand tools",
+    "ja": "杖の道具を選択"
+  },
+  "screen.wands.plane": {
+    "en": "Plane",
+    "ja": "平面"
+  },
+  "screen.wands.reach_distance": {
+    "en": "Reach",
+    "ja": "リーチ距離"
+  },
+  "screen.wands.replace_blocks": {
+    "en": "Replace",
+    "ja": "置換"
+  },
+  "screen.wands.rock_noise": {
+    "en": "Noise",
+    "ja": "ノイズ"
+  },
+  "screen.wands.rock_radius": {
+    "en": "Radius",
+    "ja": "半径"
+  },
+  "screen.wands.rot_0": {
+    "en": "0°",
+    "ja": "0°"
+  },
+  "screen.wands.rot_180": {
+    "en": "180°",
+    "ja": "180°"
+  },
+  "screen.wands.rot_270": {
+    "en": "270°",
+    "ja": "270°"
+  },
+  "screen.wands.rot_90": {
+    "en": "90°",
+    "ja": "90°"
+  },
+  "screen.wands.rotation_prefix": {
+    "en": "Pattern Rotate",
+    "ja": "パターンの回転"
+  },
+  "screen.wands.skip_block": {
+    "en": "Skip %",
+    "ja": "スキップ率 %"
+  },
+  "screen.wands.slab_flip": {
+    "en": "Slab/Stair Flip",
+    "ja": "ハーフブロック/階段の反転"
+  },
+  "screen.wands.state_mode.adjust": {
+    "en": "Adjust",
+    "ja": "調整"
+  },
+  "screen.wands.state_mode.auto": {
+    "en": "Auto",
+    "ja": "自動"
+  },
+  "screen.wands.state_mode.clone": {
+    "en": "Clone",
+    "ja": "複製"
+  },
+  "screen.wands.state_mode_prefix": {
+    "en": "Block",
+    "ja": "ブロック"
+  },
+  "screen.wands.target_air": {
+    "en": "Target air",
+    "ja": "空気を対象"
+  },
+  "screen.wands.tools": {
+    "en": "Tools",
+    "ja": "道具"
+  },
+  "text.cloth-config.enum.hudmode.full": {
+    "en": "Full",
+    "ja": "フル"
+  },
+  "text.cloth-config.enum.hudmode.minimal": {
+    "en": "Minimal",
+    "ja": "最小限"
+  },
+  "text.cloth-config.enum.hudmode.off": {
+    "en": "Off",
+    "ja": "オフ"
+  },
+  "title.wands.config": {
+    "en": "Building Wands Configuration",
+    "ja": "Building Wands 設定"
+  },
+  "tooltip.wands.action.destroy": {
+    "en": "Destroy blocks",
+    "ja": "ブロックを破壊する"
+  },
+  "tooltip.wands.action.place": {
+    "en": "Place blocks",
+    "ja": "ブロックを設置する"
+  },
+  "tooltip.wands.action.replace": {
+    "en": "Replace existing blocks",
+    "ja": "既存のブロックを置換する"
+  },
+  "tooltip.wands.action.use": {
+    "en": "Use tools on blocks",
+    "ja": "ブロックに道具を使用する"
+  },
+  "tooltip.wands.area_rot_0": {
+    "en": "No pattern rotation",
+    "ja": "パターン回転なし"
+  },
+  "tooltip.wands.area_rot_180": {
+    "en": "Rotate entire pattern 180°",
+    "ja": "パターン全体を180°回転"
+  },
+  "tooltip.wands.area_rot_270": {
+    "en": "Rotate entire pattern 270° clockwise",
+    "ja": "パターン全体を時計回りに270°回転"
+  },
+  "tooltip.wands.area_rot_90": {
+    "en": "Rotate entire pattern 90° clockwise",
+    "ja": "パターン全体を時計回りに90°回転"
+  },
+  "tooltip.wands.axis_x": {
+    "en": "Orient blocks along X axis",
+    "ja": "X軸に沿ってブロックを配置する"
+  },
+  "tooltip.wands.axis_y": {
+    "en": "Orient blocks along Y axis",
+    "ja": "Y軸に沿ってブロックを配置する"
+  },
+  "tooltip.wands.axis_z": {
+    "en": "Orient blocks along Z axis",
+    "ja": "Z軸に沿ってブロックを配置する"
+  },
+  "tooltip.wands.blast_radius": {
+    "en": "Explosion radius in blocks",
+    "ja": "爆発の半径（ブロック数）"
+  },
+  "tooltip.wands.block_facing.0": {
+    "en": "No block rotation",
+    "ja": "ブロックの回転なし"
+  },
+  "tooltip.wands.block_facing.180": {
+    "en": "Rotate each block 180°",
+    "ja": "各ブロックを180°回転"
+  },
+  "tooltip.wands.block_facing.270": {
+    "en": "Rotate each block 270° clockwise",
+    "ja": "各ブロックを時計回りに270°回転"
+  },
+  "tooltip.wands.block_facing.90": {
+    "en": "Rotate each block 90° clockwise",
+    "ja": "各ブロックを時計回りに90°回転"
+  },
+  "tooltip.wands.block_flip.bottom": {
+    "en": "Place stairs and slabs on the bottom half",
+    "ja": "階段とハーフブロックを下半分に設置する"
+  },
+  "tooltip.wands.block_flip.top": {
+    "en": "Place stairs and slabs on the top half",
+    "ja": "階段とハーフブロックを上半分に設置する"
+  },
+  "tooltip.wands.box_depth": {
+    "en": "Depth/length of the box",
+    "ja": "ボックスの奥行き/長さ"
+  },
+  "tooltip.wands.box_height": {
+    "en": "Height of the box",
+    "ja": "ボックスの高さ"
+  },
+  "tooltip.wands.box_invert": {
+    "en": "Extend the box into the clicked face instead of away from it",
+    "ja": "クリックした面から離れる方向ではなく、面に向かってボックスを伸ばす"
+  },
+  "tooltip.wands.box_offset_x": {
+    "en": "Horizontal offset from center",
+    "ja": "中心からの水平オフセット"
+  },
+  "tooltip.wands.box_offset_y": {
+    "en": "Vertical offset from center",
+    "ja": "中心からの垂直オフセット"
+  },
+  "tooltip.wands.box_width": {
+    "en": "Width of the box",
+    "ja": "ボックスの幅"
+  },
+  "tooltip.wands.clear_p1": {
+    "en": "When enabled, clears the first point (P1) after placement.\nDisable to keep P1 for repeated operations.",
+    "ja": "有効にすると、設置後に最初の点（P1）をクリアします。\n繰り返し操作のためにP1を保持するには無効にしてください。"
+  },
+  "tooltip.wands.conf": {
+    "en": "Open wand configuration screen",
+    "ja": "杖の設定画面を開く"
+  },
+  "tooltip.wands.drop_on_player": {
+    "en": "Where excess items are dropped: on player or at build site",
+    "ja": "余ったアイテムのドロップ先: プレイヤーの位置または建築場所"
+  },
+  "tooltip.wands.even_size": {
+    "en": "Use even-sized dimensions",
+    "ja": "偶数サイズの寸法を使用する"
+  },
+  "tooltip.wands.filled": {
+    "en": "Fill inside of shape",
+    "ja": "図形の内側を塗りつぶす"
+  },
+  "tooltip.wands.grid_m": {
+    "en": "Number of rows in the grid pattern",
+    "ja": "グリッドパターンの行数"
+  },
+  "tooltip.wands.grid_m_offset": {
+    "en": "Offset rows from starting position",
+    "ja": "開始位置から行をオフセットする"
+  },
+  "tooltip.wands.grid_m_skip": {
+    "en": "Spacing between rows (blocks to skip)",
+    "ja": "行同士の間隔（スキップするブロック数）"
+  },
+  "tooltip.wands.grid_n": {
+    "en": "Number of columns in the grid pattern",
+    "ja": "グリッドパターンの列数"
+  },
+  "tooltip.wands.grid_n_offset": {
+    "en": "Offset columns from starting position",
+    "ja": "開始位置から列をオフセットする"
+  },
+  "tooltip.wands.grid_n_skip": {
+    "en": "Spacing between columns (blocks to skip)",
+    "ja": "列同士の間隔（スキップするブロック数）"
+  },
+  "tooltip.wands.include_block": {
+    "en": "Include clicked block in selection",
+    "ja": "クリックしたブロックを選択に含める"
+  },
+  "tooltip.wands.invert": {
+    "en": "Place blocks in the opposite direction from the clicked face",
+    "ja": "クリックした面と逆方向にブロックを設置する"
+  },
+  "tooltip.wands.keep_start": {
+    "en": "Keep the first point (P1) after placement\nfor repeated operations from the same start",
+    "ja": "同じ始点から繰り返し操作するために、\n設置後も最初の点（P1）を保持する"
+  },
+  "tooltip.wands.limit": {
+    "en": "Maximum blocks in selection",
+    "ja": "選択範囲の最大ブロック数"
+  },
+  "tooltip.wands.match_state": {
+    "en": "Only affect blocks with matching state",
+    "ja": "一致する状態のブロックのみ対象にする"
+  },
+  "tooltip.wands.mirror_fb": {
+    "en": "Mirror front/back",
+    "ja": "前後をミラーする"
+  },
+  "tooltip.wands.mirror_lr": {
+    "en": "Mirror left/right",
+    "ja": "左右をミラーする"
+  },
+  "tooltip.wands.mirror_none": {
+    "en": "No mirroring",
+    "ja": "ミラーなし"
+  },
+  "tooltip.wands.mode.area": {
+    "en": "Select connected blocks of the same type. Spreads to neighbors.",
+    "ja": "同じ種類の連結したブロックを選択する。隣接ブロックに拡張されます。"
+  },
+  "tooltip.wands.mode.blast": {
+    "en": "Create an explosion. Destroys blocks in a radius.",
+    "ja": "爆発を発生させる。半径内のブロックを破壊します。"
+  },
+  "tooltip.wands.mode.box": {
+    "en": "Create a 3D box in facing direction. Set width, height, depth.",
+    "ja": "向いている方向に3Dボックスを作成する。幅・高さ・奥行きを設定します。"
+  },
+  "tooltip.wands.mode.circle": {
+    "en": "Draw a circle on a plane.",
+    "ja": "平面上に円を描く。"
+  },
+  "tooltip.wands.mode.column": {
+    "en": "Extend blocks vertically in a column. Click a block face to extend.",
+    "ja": "ブロックを縦方向の列に伸ばす。ブロック面をクリックして伸ばします。"
+  },
+  "tooltip.wands.mode.copy": {
+    "en": "Copy a region to clipboard. Click two corners to define area.",
+    "ja": "領域をクリップボードにコピーする。2つの角をクリックして範囲を指定します。"
+  },
+  "tooltip.wands.mode.direction": {
+    "en": "Place blocks in the direction you're facing. Use multiplier to extend.",
+    "ja": "向いている方向にブロックを設置する。倍率で伸ばす距離を調整できます。"
+  },
+  "tooltip.wands.mode.fill": {
+    "en": "Fill a rectangular area.",
+    "ja": "長方形の範囲を塗りつぶす。"
+  },
+  "tooltip.wands.mode.grid": {
+    "en": "Create an MxN grid pattern. Adjust grid size and spacing.",
+    "ja": "MxNのグリッドパターンを作成する。グリッドサイズと間隔を調整できます。"
+  },
+  "tooltip.wands.mode.line": {
+    "en": "Draw a line between two points.",
+    "ja": "2点間に線を描く。"
+  },
+  "tooltip.wands.mode.paste": {
+    "en": "Paste copied blocks. Can rotate and mirror.",
+    "ja": "コピーしたブロックを貼り付ける。回転・ミラーが可能です。"
+  },
+  "tooltip.wands.mode.rock": {
+    "en": "Generate natural rock formations. Adjust radius and noise.",
+    "ja": "自然な岩の形状を生成する。半径とノイズを調整できます。"
+  },
+  "tooltip.wands.mode.row": {
+    "en": "Extend blocks horizontally in a row. Click a block face to extend.",
+    "ja": "ブロックを横方向の列に伸ばす。ブロック面をクリックして伸ばします。"
+  },
+  "tooltip.wands.mode.row_col": {
+    "en": "Extend blocks in a row or column. Use orientation option to switch.",
+    "ja": "ブロックを行または列に伸ばす。向きオプションで切り替えます。"
+  },
+  "tooltip.wands.mode.sphere": {
+    "en": "Create a 3D sphere.",
+    "ja": "3D球体を作成する。"
+  },
+  "tooltip.wands.mode.vein": {
+    "en": "Mine connected ore veins or use tools on connected blocks.",
+    "ja": "連結した鉱脈を採掘するか、連結したブロックに道具を使用する。"
+  },
+  "tooltip.wands.multiplier": {
+    "en": "Number of blocks to place in direction",
+    "ja": "方向に設置するブロック数"
+  },
+  "tooltip.wands.orientation.col": {
+    "en": "Extend blocks vertically in a column",
+    "ja": "ブロックを縦方向の列に伸ばす"
+  },
+  "tooltip.wands.orientation.row": {
+    "en": "Extend blocks horizontally in a row",
+    "ja": "ブロックを横方向の列に伸ばす"
+  },
+  "tooltip.wands.orthogonal_only": {
+    "en": "When on, only spread to adjacent faces (no diagonals)",
+    "ja": "オンの場合、隣接する面のみに拡張する（斜めなし）"
+  },
+  "tooltip.wands.palette.mode.gradient": {
+    "en": "Gradient",
+    "ja": "グラデーション"
+  },
+  "tooltip.wands.palette.mode.gradient_desc": {
+    "en": "Create vertical gradients using palette rows.\nHeight sets the vertical span. \nWorks with: Fill, Sphere, Box, Rock, and vertical Lines.",
+    "ja": "パレットの行を使って垂直方向のグラデーションを作成する。\n高さで垂直方向の範囲を設定します。\n塗りつぶし・球体・ボックス・岩・垂直の線で使用できます。"
+  },
+  "tooltip.wands.palette.mode.random": {
+    "en": "Random",
+    "ja": "ランダム"
+  },
+  "tooltip.wands.palette.mode.random_desc": {
+    "en": "Pick a random block from the palette for each placement.\nMultiple of the same block will use it more often.",
+    "ja": "設置ごとにパレットからランダムなブロックを選ぶ。\n同じブロックが複数あるとその分よく使われます。"
+  },
+  "tooltip.wands.palette.mode.round_robin": {
+    "en": "Sequential",
+    "ja": "順番に"
+  },
+  "tooltip.wands.palette.mode.round_robin_desc": {
+    "en": "Cycle through palette blocks in order (1, 2, 3, 1, 2, 3...)",
+    "ja": "パレットのブロックを順番に循環させる（1, 2, 3, 1, 2, 3...）"
+  },
+  "tooltip.wands.palette.rotate": {
+    "en": "Rotate",
+    "ja": "回転"
+  },
+  "tooltip.wands.palette.rotate_desc": {
+    "en": "Randomly rotate blocks when placing",
+    "ja": "設置時にブロックをランダムに回転させる"
+  },
+  "tooltip.wands.pick_tools": {
+    "en": "Select tools for wand",
+    "ja": "杖の道具を選択する"
+  },
+  "tooltip.wands.plane_xy": {
+    "en": "Vertical plane facing east/west (XY)",
+    "ja": "東西を向く垂直面（XY）"
+  },
+  "tooltip.wands.plane_xz": {
+    "en": "Horizontal plane (XZ)",
+    "ja": "水平面（XZ）"
+  },
+  "tooltip.wands.plane_yz": {
+    "en": "Vertical plane facing north/south (YZ)",
+    "ja": "南北を向く垂直面（YZ）"
+  },
+  "tooltip.wands.reach_distance": {
+    "en": "Extend wand reach distance",
+    "ja": "杖のリーチ距離を延長する"
+  },
+  "tooltip.wands.replace_blocks.all": {
+    "en": "Replace any existing block. Requires a tool to break the block.",
+    "ja": "既存の任意のブロックを置換する。ブロックを壊すための道具が必要です。"
+  },
+  "tooltip.wands.replace_blocks.none": {
+    "en": "Only place on empty air blocks",
+    "ja": "空気ブロックにのみ設置する"
+  },
+  "tooltip.wands.replace_blocks.replaceable": {
+    "en": "Place on air, fluids, plants, and snow layers (default)",
+    "ja": "空気・流体・植物・雪の層に設置する（デフォルト）"
+  },
+  "tooltip.wands.rock_noise": {
+    "en": "Noise variation for natural appearance",
+    "ja": "自然な見た目にするためのノイズの変化量"
+  },
+  "tooltip.wands.rock_radius": {
+    "en": "Radius of the rock formation",
+    "ja": "岩の形状の半径"
+  },
+  "tooltip.wands.skip_block": {
+    "en": "Percentage of blocks to skip",
+    "ja": "スキップするブロックの割合"
+  },
+  "tooltip.wands.slab_flip": {
+    "en": "Toggle top/bottom for slabs and stairs",
+    "ja": "ハーフブロックと階段の上下を切り替える"
+  },
+  "tooltip.wands.state_mode.adjust": {
+    "en": "Manually control block orientation\nUse Block Flip and Block Facing below",
+    "ja": "ブロックの向きを手動で制御する\n下の「ブロックの反転」「ブロックの向き」を使用してください"
+  },
+  "tooltip.wands.state_mode.auto": {
+    "en": "Standard placement\nMinecraft decides orientation based on where you look",
+    "ja": "標準的な設置\n見ている方向に応じてMinecraftが向きを決定します"
+  },
+  "tooltip.wands.state_mode.clone": {
+    "en": "Copy exact block state from the source block",
+    "ja": "元のブロックの正確な状態をコピーする"
+  },
+  "tooltip.wands.target_air": {
+    "en": "Target air blocks instead of solid blocks",
+    "ja": "頑丈なブロックの代わりに空気ブロックを対象にする"
+  },
+  "tooltip.wands.tools_tab": {
+    "en": "Manage wand tools and mod config",
+    "ja": "杖の道具とMOD設定を管理する"
+  },
+  "wands.action.destroy": {
+    "en": "Destroy",
+    "ja": "破壊"
+  },
+  "wands.action.place": {
+    "en": "Place",
+    "ja": "設置"
+  },
+  "wands.action.replace": {
+    "en": "Replace",
+    "ja": "置換"
+  },
+  "wands.action.use": {
+    "en": "Use",
+    "ja": "使用"
+  },
+  "wands.hud.blocks": {
+    "en": "Blocks",
+    "ja": "ブロック"
+  },
+  "wands.hud.clear": {
+    "en": "Clear",
+    "ja": "クリア"
+  },
+  "wands.hud.copied_blocks": {
+    "en": "Copied Blocks",
+    "ja": "コピーしたブロック"
+  },
+  "wands.hud.count": {
+    "en": "N",
+    "ja": "N"
+  },
+  "wands.hud.cycle_palette": {
+    "en": "Cycle Palette",
+    "ja": "パレットを切替"
+  },
+  "wands.hud.mode": {
+    "en": "Mode",
+    "ja": "モード"
+  },
+  "wands.hud.move_pin": {
+    "en": "Move pin",
+    "ja": "ピンを移動"
+  },
+  "wands.hud.p1": {
+    "en": "P1",
+    "ja": "P1"
+  },
+  "wands.hud.p2": {
+    "en": "P2",
+    "ja": "P2"
+  },
+  "wands.hud.pin": {
+    "en": "Pin",
+    "ja": "ピン"
+  },
+  "wands.hud.pos": {
+    "en": "pos",
+    "ja": "位置"
+  },
+  "wands.hud.randomize": {
+    "en": "Randomize",
+    "ja": "ランダム化"
+  },
+  "wands.hud.redo": {
+    "en": "Redo",
+    "ja": "やり直す"
+  },
+  "wands.hud.rotate": {
+    "en": "Rotate",
+    "ja": "回転"
+  },
+  "wands.hud.rotation": {
+    "en": "Rotation",
+    "ja": "回転"
+  },
+  "wands.hud.settings": {
+    "en": "Settings",
+    "ja": "設定"
+  },
+  "wands.hud.size": {
+    "en": "Size",
+    "ja": "サイズ"
+  },
+  "wands.hud.skip": {
+    "en": "Skip",
+    "ja": "スキップ"
+  },
+  "wands.hud.undo": {
+    "en": "Undo",
+    "ja": "元に戻す"
+  },
+  "wands.hud.unpin": {
+    "en": "Unpin",
+    "ja": "ピン解除"
+  },
+  "wands.hud.volume": {
+    "en": "Volume",
+    "ja": "体積"
+  },
+  "wands.instruction.circle.set_center": {
+    "en": "Set center",
+    "ja": "中心を設定"
+  },
+  "wands.instruction.circle.set_edge": {
+    "en": "Set edge point",
+    "ja": "端の点を設定"
+  },
+  "wands.instruction.copy.expand_selection": {
+    "en": "Expand selection",
+    "ja": "選択範囲を拡張"
+  },
+  "wands.instruction.copy.set_first_corner": {
+    "en": "Set first corner",
+    "ja": "最初の角を設定"
+  },
+  "wands.instruction.copy.set_opposite_corner": {
+    "en": "Set opposite corner",
+    "ja": "反対側の角を設定"
+  },
+  "wands.instruction.fill.set_first_corner": {
+    "en": "Set first corner",
+    "ja": "最初の角を設定"
+  },
+  "wands.instruction.fill.set_opposite_corner": {
+    "en": "Set opposite corner",
+    "ja": "反対側の角を設定"
+  },
+  "wands.instruction.line.set_end": {
+    "en": "Set end point",
+    "ja": "終点を設定"
+  },
+  "wands.instruction.line.set_start": {
+    "en": "Set start point",
+    "ja": "始点を設定"
+  },
+  "wands.instruction.pin.move": {
+    "en": "Move position",
+    "ja": "位置を移動"
+  },
+  "wands.instruction.sphere.set_center": {
+    "en": "Set center",
+    "ja": "中心を設定"
+  },
+  "wands.instruction.sphere.set_edge": {
+    "en": "Set edge point",
+    "ja": "端の点を設定"
+  },
+  "wands.message.bucket_blocks_destroy": {
+    "en": "Bucket in offhand blocks destroy/replace",
+    "ja": "オフハンドのバケツはブロックの破壊/置換をブロックする"
+  },
+  "wands.message.claimed_chunk": {
+    "en": "Can't use wand on claimed chunk",
+    "ja": "クレームされたチャンクでは杖を使用できません"
+  },
+  "wands.message.damaged_tool": {
+    "en": "Tool nearly broken — Replace tool in wand [%s]",
+    "ja": "道具がほぼ壊れています — 杖[%s]の道具を交換してください"
+  },
+  "wands.message.gradient_no_effect": {
+    "en": "Gradient has no effect (mode places blocks at same Y level)",
+    "ja": "グラデーションは効果がありません（このモードは同じY座標にブロックを設置します）"
+  },
+  "wands.message.incorrect_tool": {
+    "en": "Incorrect tool",
+    "ja": "不適切な道具"
+  },
+  "wands.message.inventory_full": {
+    "en": "Inventory full",
+    "ja": "インベントリが満杯です"
+  },
+  "wands.message.need_offhand_block": {
+    "en": "You need a block or palette in the offhand",
+    "ja": "オフハンドにブロックまたはパレットが必要です"
+  },
+  "wands.message.need_water_buckets": {
+    "en": "You need 2 water buckets in the inventory",
+    "ja": "インベントリに水入りバケツが2個必要です"
+  },
+  "wands.message.no_tool": {
+    "en": "No tool — Add a tool to wand [%s]",
+    "ja": "道具がありません — 杖[%s]に道具を追加してください"
+  },
+  "wands.message.no_use_action": {
+    "en": "No Use action for some blocks in selection",
+    "ja": "選択範囲の一部のブロックには使用アクションがありません"
+  },
+  "wands.message.not_enough_xp": {
+    "en": "Not enough XP",
+    "ja": "経験値が足りません"
+  },
+  "wands.message.offhand_restricts_destroy": {
+    "en": "Offhand block restricts destroy to matching blocks",
+    "ja": "オフハンドのブロックにより、破壊対象が一致するブロックに制限されます"
+  },
+  "wands.message.pin_cleared": {
+    "en": "Position unpinned",
+    "ja": "位置のピン留めを解除しました"
+  },
+  "wands.message.pin_set": {
+    "en": "Position pinned",
+    "ja": "位置をピン留めしました"
+  },
+  "wands.message.shape_complete": {
+    "en": "%1$s %2$s complete",
+    "ja": "%1$s %2$s 完了"
+  },
+  "wands.message.target_air_needs_offhand": {
+    "en": "Target air requires a block in offhand or palette",
+    "ja": "空気を対象にするにはオフハンドにブロックまたはパレットが必要です"
+  },
+  "wands.message.wand_cleared": {
+    "en": "Wand cleared",
+    "ja": "杖をクリアしました"
+  },
+  "wands.message.wand_damaged": {
+    "en": "Wand damaged",
+    "ja": "杖が破損しました"
+  },
+  "wands.message.wand_limit_reached": {
+    "en": "Wand limit reached",
+    "ja": "杖の上限に達しました"
+  },
+  "wands.message.wrong_tool": {
+    "en": "Wrong tool — Add %1$s to wand [%2$s]",
+    "ja": "道具が違います — 杖[%2$s]に%1$sを追加してください"
+  },
+  "wands.mode_selector.title": {
+    "en": "Select Mode",
+    "ja": "モードを選択"
+  },
+  "wands.modes.2d_shapes": {
+    "en": "2D Shapes",
+    "ja": "2D図形"
+  },
+  "wands.modes.3d_shapes": {
+    "en": "3D Shapes",
+    "ja": "3D図形"
+  },
+  "wands.modes.area": {
+    "en": "Area",
+    "ja": "エリア"
+  },
+  "wands.modes.blast": {
+    "en": "Blast",
+    "ja": "爆破"
+  },
+  "wands.modes.box": {
+    "en": "Box",
+    "ja": "ボックス"
+  },
+  "wands.modes.circle": {
+    "en": "Circle",
+    "ja": "円"
+  },
+  "wands.modes.copy": {
+    "en": "Copy",
+    "ja": "コピー"
+  },
+  "wands.modes.direction": {
+    "en": "Direction",
+    "ja": "方向"
+  },
+  "wands.modes.fill": {
+    "en": "Fill",
+    "ja": "塗りつぶし"
+  },
+  "wands.modes.grid": {
+    "en": "Grid",
+    "ja": "グリッド"
+  },
+  "wands.modes.line": {
+    "en": "Line",
+    "ja": "線"
+  },
+  "wands.modes.paste": {
+    "en": "Paste",
+    "ja": "貼り付け"
+  },
+  "wands.modes.rock": {
+    "en": "Rock",
+    "ja": "岩"
+  },
+  "wands.modes.row_col": {
+    "en": "Row/Column",
+    "ja": "行/列"
+  },
+  "wands.modes.sphere": {
+    "en": "Sphere",
+    "ja": "球体"
+  },
+  "wands.modes.vein": {
+    "en": "Vein",
+    "ja": "鉱脈"
+  },
+  "wands.orientation.col": {
+    "en": "Column",
+    "ja": "列"
+  },
+  "wands.orientation.row": {
+    "en": "Row",
+    "ja": "行"
+  },
+  "wands.state_mode.apply": {
+    "en": "Adjust",
+    "ja": "調整"
+  },
+  "wands.state_mode.apply_flip": {
+    "en": "Adjust (Top)",
+    "ja": "調整（上）"
+  },
+  "wands.state_mode.clone": {
+    "en": "Clone",
+    "ja": "複製"
+  },
+  "wands.state_mode.target": {
+    "en": "Auto",
+    "ja": "自動"
+  },
+  "wands.target.air": {
+    "en": "Air",
+    "ja": "空気"
+  },
+  "wands.target.block": {
+    "en": "Block",
+    "ja": "ブロック"
+  },
+  "wands.target.block_and_air": {
+    "en": "Block and Air",
+    "ja": "ブロックと空気"
+  }
+}

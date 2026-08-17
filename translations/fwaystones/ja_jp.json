@@ -1,0 +1,795 @@
+{
+  "block.fwaystones.blackstone_brick_waystone": {
+    "en": "Blackstone Brick Waystone",
+    "en_changed": false,
+    "ja": "ブラックストーンのウェイストーン"
+  },
+  "block.fwaystones.deepslate_brick_waystone": {
+    "en": "Deepslate Brick Waystone",
+    "en_changed": false,
+    "ja": "深層岩レンガのウェイストーン"
+  },
+  "block.fwaystones.desert_waystone": {
+    "en": "Desert Waystone",
+    "en_changed": false,
+    "ja": "砂漠のウェイストーン"
+  },
+  "block.fwaystones.end_stone_brick_waystone": {
+    "en": "End Stone Brick Waystone",
+    "en_changed": false,
+    "ja": "エンドストーンレンガのウェイストーン"
+  },
+  "block.fwaystones.nether_brick_waystone": {
+    "en": "Nether Brick Waystone",
+    "en_changed": false,
+    "ja": "ネザーレンガのウェイストーン"
+  },
+  "block.fwaystones.red_desert_waystone": {
+    "en": "Red Desert Waystone",
+    "en_changed": false,
+    "ja": "赤い砂漠のウェイストーン"
+  },
+  "block.fwaystones.red_nether_brick_waystone": {
+    "en": "Red Nether Brick Waystone",
+    "en_changed": false,
+    "ja": "赤いネザーレンガのウェイストーン"
+  },
+  "block.fwaystones.stone_brick_waystone": {
+    "en": "Stone Brick Waystone",
+    "en_changed": false,
+    "ja": "石レンガのウェイストーン"
+  },
+  "block.fwaystones.waystone": {
+    "en": "Waystone",
+    "en_changed": false,
+    "ja": "ウェイストーン"
+  },
+  "container.fwaystones.abyss_watcher": {
+    "en": "Abyss Watcher",
+    "en_changed": false,
+    "ja": "アビスウォッチャー"
+  },
+  "container.fwaystones.pocket_wormhole": {
+    "en": "Pocket Wormhole",
+    "en_changed": false,
+    "ja": "ポケットワームホール"
+  },
+  "container.fwaystones.waystone": {
+    "en": "Waystones",
+    "en_changed": false,
+    "ja": "ウェイストーン"
+  },
+  "fwaystones.config.global": {
+    "en": "Toggle global waystone",
+    "en_changed": false,
+    "ja": "グローバルウェイストーンへ切り替え"
+  },
+  "fwaystones.config.no_owner": {
+    "en": "No one",
+    "en_changed": false,
+    "ja": "未所有"
+  },
+  "fwaystones.config.owner": {
+    "en": "Owned by %s",
+    "en_changed": false,
+    "ja": "%s が所有"
+  },
+  "fwaystones.config.tooltip.back": {
+    "en": "Back to waystone list",
+    "en_changed": false,
+    "ja": "ウェイストーン一覧へ戻る"
+  },
+  "fwaystones.config.tooltip.config": {
+    "en": "Open config menu",
+    "en_changed": false,
+    "ja": "設定メニューを開く"
+  },
+  "fwaystones.config.tooltip.delete_name": {
+    "en": "Clear waystone name",
+    "en_changed": false,
+    "ja": "ウェイストーンの名前を消去"
+  },
+  "fwaystones.config.tooltip.lock_search": {
+    "en": "Don't auto select search",
+    "ja": "検索を自動選択しない"
+  },
+  "fwaystones.config.tooltip.make_global": {
+    "en": "Make waystone global",
+    "ja": "ウェイストーンをグローバルにする"
+  },
+  "fwaystones.config.tooltip.make_non_global": {
+    "en": "Make waystone non-global",
+    "ja": "ウェイストーンを非グローバルにする"
+  },
+  "fwaystones.config.tooltip.randomize_name": {
+    "en": "Generate random waystone name",
+    "en_changed": false,
+    "ja": "ウェイストーンの名前をランダム生成"
+  },
+  "fwaystones.config.tooltip.revoke_ownership": {
+    "en": "Revoke ownership",
+    "en_changed": false,
+    "ja": "所有権を破棄"
+  },
+  "fwaystones.config.tooltip.set_name": {
+    "en": "Save waystone name",
+    "en_changed": false,
+    "ja": "ウェイストーンの名前を保存"
+  },
+  "fwaystones.config.tooltip.toggle_discovered_view": {
+    "en": "Toggle discovered waystone visibility",
+    "en_changed": false,
+    "ja": "発見されたウェイストーンの表示切り替え"
+  },
+  "fwaystones.config.tooltip.toggle_global_view": {
+    "en": "Toggle global waystone visibility",
+    "en_changed": false,
+    "ja": "グローバルウェイストーンの表示切り替え"
+  },
+  "fwaystones.config.tooltip.unlock_search": {
+    "en": "Auto select search",
+    "ja": "検索を自動選択する"
+  },
+  "fwaystones.config.view_discovered": {
+    "en": "View discovered waystones",
+    "en_changed": false,
+    "ja": "発見したウェイストーンを表示"
+  },
+  "fwaystones.config.view_global": {
+    "en": "View global waystones",
+    "en_changed": false,
+    "ja": "グローバルウェイストーンを表示"
+  },
+  "fwaystones.cost.free": {
+    "en": "Free",
+    "en_changed": false,
+    "ja": "コスト無し"
+  },
+  "fwaystones.cost.health": {
+    "en": "Half-Hearts",
+    "en_changed": false,
+    "ja": "ハート半分"
+  },
+  "fwaystones.cost.hunger": {
+    "en": "Hunger",
+    "en_changed": false,
+    "ja": "満腹度"
+  },
+  "fwaystones.cost.item": {
+    "en": "Items",
+    "en_changed": false,
+    "ja": "アイテム"
+  },
+  "fwaystones.cost.level": {
+    "en": "Level(s)",
+    "en_changed": false,
+    "ja": "レベル"
+  },
+  "fwaystones.cost.xp": {
+    "en": "XP",
+    "en_changed": false,
+    "ja": "経験値"
+  },
+  "fwaystones.debug.debugger_tooltip1": {
+    "en": "§6[§e?§6] §3What are we testing today?",
+    "en_changed": false,
+    "ja": "§6[§e?§6] §3本日は何をテストしますか"
+  },
+  "fwaystones.debug.debugger_tooltip2": {
+    "en": "§6[§e?§6] §3What needs testing?",
+    "en_changed": false,
+    "ja": "§6[§e?§6] §3テストに必要なものは？"
+  },
+  "fwaystones.debug.debugger_tooltip3": {
+    "en": "§6[§e?§6] §3Anything broken?",
+    "en_changed": false,
+    "ja": "§6[§e?§6] §3何か故障箇所が？"
+  },
+  "fwaystones.debug.debugger_tooltip4": {
+    "en": "§6[§e?§6] §3Does something need fixing?",
+    "en_changed": false,
+    "ja": "§6[§e?§6] §3何か修正が必要ですか？"
+  },
+  "fwaystones.discover_item_paid": {
+    "en": "§6Paid %d %s §6for discovery",
+    "en_changed": false,
+    "ja": "§6発見に必要な %d §6個の次のアイテムが消費された : %s"
+  },
+  "fwaystones.discover_item_paid.arg_color": {
+    "en": "#FFFF55",
+    "ja": "#FFFF55"
+  },
+  "fwaystones.discover_waystone": {
+    "en": "§6【%s§6】§3has been discovered!",
+    "en_changed": false,
+    "ja": "§6【%s§6】§3を発見した！"
+  },
+  "fwaystones.discover_waystone.arg_color": {
+    "en": "#55FFFF",
+    "ja": "#55FFFF"
+  },
+  "fwaystones.gui.contains": {
+    "en": "Search anywhere in name (exact match)",
+    "en_changed": false,
+    "ja": "検索条件 : 検索文字を含む"
+  },
+  "fwaystones.gui.contains_subsequence": {
+    "en": "Search for subsequence of letters",
+    "ja": "文字の部分一致で検索"
+  },
+  "fwaystones.gui.cost_tooltip": {
+    "en": "Cost: %s",
+    "en_changed": false,
+    "ja": "コスト : %s"
+  },
+  "fwaystones.gui.dimension_tooltip": {
+    "en": "Dimension: %s",
+    "ja": "ディメンション: %s"
+  },
+  "fwaystones.gui.displayed_waystones": {
+    "en": "Displayed waystones: %s",
+    "en_changed": false,
+    "ja": "表示されたウェイストーン : %s"
+  },
+  "fwaystones.gui.forget_tooltip": {
+    "en": "Forget Waystone",
+    "en_changed": false,
+    "ja": "ウェイストーンを消去"
+  },
+  "fwaystones.gui.starts_with": {
+    "en": "Search at start of name",
+    "en_changed": false,
+    "ja": "検索条件 : 検索文字から始まる"
+  },
+  "fwaystones.integration.journeymap.category": {
+    "en": "Fabric-Waystones",
+    "ja": "Fabric-Waystones"
+  },
+  "fwaystones.integration.journeymap.category.tooltip": {
+    "en": "Fabric-Waystones Journeymap Properties",
+    "en_changed": false,
+    "ja": "Fabric-WaystonesとJourneymapのプロパティ"
+  },
+  "fwaystones.integration.journeymap.enable": {
+    "en": "Enable",
+    "en_changed": false,
+    "ja": "有効"
+  },
+  "fwaystones.integration.journeymap.enable.tooltip": {
+    "en": "Enable Integration, disabling will not hide existing waypoints but it will prevent new ones being created when waystones are discovered",
+    "en_changed": false,
+    "ja": "既存のウェイポイントは非表示になりませんが、ウェイストーンが発見されたときに新しいウェイポイントが作成されなくなります"
+  },
+  "fwaystones.integration.journeymap.random_color": {
+    "en": "Randomize Color",
+    "en_changed": false,
+    "ja": "色付けのランダム化"
+  },
+  "fwaystones.integration.journeymap.random_color.tooltip": {
+    "en": "Randomizes waypoint color on creation",
+    "en_changed": false,
+    "ja": "ウェイポイントが作成された時の色をランダムに決定します"
+  },
+  "fwaystones.integration.journeymap.theme.off": {
+    "en": "Show Waystones",
+    "en_changed": false,
+    "ja": "ウェイストーンの表示"
+  },
+  "fwaystones.integration.journeymap.theme.off.tooltip": {
+    "en": "Show Waystone waypoint display",
+    "en_changed": false,
+    "ja": "ウェイストーンのウェイポイントを表示します"
+  },
+  "fwaystones.integration.journeymap.theme.on": {
+    "en": "Hide Waystones",
+    "en_changed": false,
+    "ja": "ウェイストーンの非表示"
+  },
+  "fwaystones.integration.journeymap.theme.on.tooltip": {
+    "en": "Hide Waystone waypoint display",
+    "en_changed": false,
+    "ja": "ウェイストーンのウェイポイントを隠します"
+  },
+  "fwaystones.learned.infinite.multiple": {
+    "en": "§3Learned %s §3waystones!",
+    "en_changed": false,
+    "ja": "§3 %s つの§3ウェイストーンを記憶した！"
+  },
+  "fwaystones.learned.infinite.multiple.arg_color": {
+    "en": "#55FFFF",
+    "ja": "#55FFFF"
+  },
+  "fwaystones.learned.infinite.none": {
+    "en": "§6You already know everything there is to know!",
+    "en_changed": false,
+    "ja": "§6あなたは既に何でも知っている！"
+  },
+  "fwaystones.learned.infinite.single": {
+    "en": "§3Learned one waystone!",
+    "en_changed": false,
+    "ja": "§3新たなウェイストーンを記憶した！"
+  },
+  "fwaystones.learned.multiple": {
+    "en": "§3Learned %s §3new waystones!",
+    "en_changed": false,
+    "ja": "§3新たな %s §3つのウェイストーンを記憶した！"
+  },
+  "fwaystones.learned.multiple.arg_color": {
+    "en": "#55FFFF",
+    "ja": "#55FFFF"
+  },
+  "fwaystones.learned.none": {
+    "en": "§3No new waystones learned!",
+    "en_changed": false,
+    "ja": "§3新たなウェイストーンは記憶できない！"
+  },
+  "fwaystones.learned.single": {
+    "en": "§3Learned one new waystone!",
+    "en_changed": false,
+    "ja": "§3新たなウェイストーンを記憶した！"
+  },
+  "fwaystones.local_void.empty_tooltip": {
+    "en": "§3Unbound",
+    "en_changed": false,
+    "ja": "§3空白"
+  },
+  "fwaystones.local_void.tooltip": {
+    "en": "§6Bound to: %s",
+    "en_changed": false,
+    "ja": "§6繋がれた : %s"
+  },
+  "fwaystones.local_void.tooltip.arg_color": {
+    "en": "#FFFF55",
+    "ja": "#FFFF55"
+  },
+  "fwaystones.missing_discover_item": {
+    "en": "§cMissing %d §cof discover item: %s",
+    "en_changed": false,
+    "ja": "§c発見に必要な %d §c個の次のアイテムが見つかりません : %s"
+  },
+  "fwaystones.missing_discover_item.arg_color": {
+    "en": "#AA0000",
+    "ja": "#AA0000"
+  },
+  "fwaystones.no_teleport.blacklisted_dimension_destination": {
+    "en": "§c§lYou are unable to travel to the dimension of this Waystone",
+    "en_changed": false,
+    "ja": "§c§lこのウェイストーンのあるディメンションには移動できません"
+  },
+  "fwaystones.no_teleport.blacklisted_dimension_source": {
+    "en": "§c§lYou are unable to travel from the dimension of this Waystone",
+    "en_changed": false,
+    "ja": "§c§lこのウェイストーンのあるディメンションからは移動できません"
+  },
+  "fwaystones.no_teleport.health": {
+    "en": "§c§lYou are too weak to travel",
+    "en_changed": false,
+    "ja": "§c§lあまりに体力が消耗されたため旅へ出ることができない"
+  },
+  "fwaystones.no_teleport.hunger": {
+    "en": "§c§lYou are too hungry to travel",
+    "en_changed": false,
+    "ja": "§c§lあまりの飢えによって旅へ出ることができない"
+  },
+  "fwaystones.no_teleport.invalid_waystone": {
+    "en": "§c§lThis Waystone does not exist",
+    "en_changed": false,
+    "ja": "§c§lこのウェイストーンは存在しません"
+  },
+  "fwaystones.no_teleport.item": {
+    "en": "§c§lYou lack the required items to travel",
+    "en_changed": false,
+    "ja": "§c§l旅へ出るためのアイテムが無い"
+  },
+  "fwaystones.no_teleport.level": {
+    "en": "§c§lYou lack the required XP to travel",
+    "en_changed": false,
+    "ja": "§c§l旅へ出るための経験値が不足している"
+  },
+  "fwaystones.no_teleport.xp": {
+    "en": "§c§lYou lack the required XP to travel",
+    "en_changed": false,
+    "ja": "§c§l旅へ出るための経験値が不足している"
+  },
+  "fwaystones.no_teleport_message.cooldown": {
+    "en": "§4You must rest for %s §4more seconds",
+    "en_changed": false,
+    "ja": "§4 %s §4秒以上間隔を空ける必要があります"
+  },
+  "fwaystones.no_teleport_message.cooldown.arg_color": {
+    "en": "#FF5555",
+    "ja": "#FF5555"
+  },
+  "fwaystones.scroll.infinite": {
+    "en": "§6Discover everything there is to discover",
+    "en_changed": false,
+    "ja": "§6見つけるべきもの全てを見つける"
+  },
+  "fwaystones.scroll.infinite_tooltip": {
+    "en": "§6Existing waystones: %s",
+    "en_changed": false,
+    "ja": "§6現存するウェイストーン : %s"
+  },
+  "fwaystones.scroll.infinite_tooltip.arg_color": {
+    "en": "#FFFF55",
+    "ja": "#FFFF55"
+  },
+  "fwaystones.scroll.tooltip": {
+    "en": "§6Stored waystones: %s",
+    "en_changed": false,
+    "ja": "§6保存されたウェイストーン : %s"
+  },
+  "fwaystones.scroll.tooltip.arg_color": {
+    "en": "#FFFF55",
+    "ja": "#FFFF55"
+  },
+  "fwaystones.void_totem.empty_tooltip": {
+    "en": "§3Unbound",
+    "en_changed": false,
+    "ja": "§3空白"
+  },
+  "fwaystones.void_totem.tooltip": {
+    "en": "§6Respawn point: %s",
+    "en_changed": false,
+    "ja": "§6リスポーンポイント : %s"
+  },
+  "fwaystones.void_totem.tooltip.arg_color": {
+    "en": "#FFFF55",
+    "ja": "#FFFF55"
+  },
+  "fwaystones.waystone_tooltip.global": {
+    "en": "§6[§eGlobal§6]",
+    "en_changed": false,
+    "ja": "§6[§eグローバル§6]"
+  },
+  "fwaystones.waystone_tooltip.global_off": {
+    "en": "§3OFF",
+    "ja": "§3OFF"
+  },
+  "fwaystones.waystone_tooltip.global_on": {
+    "en": "§3ON",
+    "ja": "§3ON"
+  },
+  "fwaystones.waystone_tooltip.name": {
+    "en": "§6[§eStored name§6] §3%s",
+    "en_changed": false,
+    "ja": "§6[§e保存された名前 §6] §3%s"
+  },
+  "fwaystones.waystone_tooltip.name.arg_color": {
+    "en": "#00AAAA",
+    "ja": "#00AAAA"
+  },
+  "item.fwaystones.abyss_watcher": {
+    "en": "Abyss Watcher",
+    "en_changed": false,
+    "ja": "アビスウォッチャー"
+  },
+  "item.fwaystones.blackstone_brick_waystone": {
+    "en": "Blackstone Brick Waystone",
+    "en_changed": false,
+    "ja": "ブラックストーンのウェイストーン"
+  },
+  "item.fwaystones.deepslate_brick_waystone": {
+    "en": "Deepslate Brick Waystone",
+    "en_changed": false,
+    "ja": "深層岩レンガのウェイストーン"
+  },
+  "item.fwaystones.desert_waystone": {
+    "en": "Desert Waystone",
+    "en_changed": false,
+    "ja": "砂漠のウェイストーン"
+  },
+  "item.fwaystones.empty_scroll": {
+    "en": "Empty Scroll",
+    "en_changed": false,
+    "ja": "白紙の巻物"
+  },
+  "item.fwaystones.end_stone_brick_waystone": {
+    "en": "End Stone Brick Waystone",
+    "en_changed": false,
+    "ja": "エンドストーンレンガのウェイストーン"
+  },
+  "item.fwaystones.local_void": {
+    "en": "Local Void",
+    "en_changed": false,
+    "ja": "ローカルヴォイド"
+  },
+  "item.fwaystones.nether_brick_waystone": {
+    "en": "Nether Brick Waystone",
+    "en_changed": false,
+    "ja": "ネザーレンガのウェイストーン"
+  },
+  "item.fwaystones.pocket_wormhole": {
+    "en": "Pocket Wormhole",
+    "en_changed": false,
+    "ja": "ポケットワームホール"
+  },
+  "item.fwaystones.red_desert_waystone": {
+    "en": "Red Desert Waystone",
+    "en_changed": false,
+    "ja": "赤い砂漠のウェイストーン"
+  },
+  "item.fwaystones.red_nether_brick_waystone": {
+    "en": "Red Nether Brick Waystone",
+    "en_changed": false,
+    "ja": "赤いネザーレンガのウェイストーン"
+  },
+  "item.fwaystones.scroll_of_infinite_knowledge": {
+    "en": "Scroll of Infinite Knowledge",
+    "en_changed": false,
+    "ja": "万古慧眼の巻物"
+  },
+  "item.fwaystones.stone_brick_waystone": {
+    "en": "Stone Brick Waystone",
+    "en_changed": false,
+    "ja": "石レンガのウェイストーン"
+  },
+  "item.fwaystones.void_totem": {
+    "en": "Void Totem",
+    "en_changed": false,
+    "ja": "ヴォイドトーテム"
+  },
+  "item.fwaystones.waystone": {
+    "en": "Waystone",
+    "en_changed": false,
+    "ja": "ウェイストーン"
+  },
+  "item.fwaystones.waystone_debugger": {
+    "en": "Waystone Debugger",
+    "en_changed": false,
+    "ja": "ウェイストーンデバッガー"
+  },
+  "item.fwaystones.waystone_scroll": {
+    "en": "Waystone Scroll",
+    "en_changed": false,
+    "ja": "ウェイストーンの巻物"
+  },
+  "itemGroup.fwaystones.fwaystones": {
+    "en": "Waystones",
+    "ja": "ウェイストーン"
+  },
+  "text.config.fwaystones/config.category.teleportation_cooldown": {
+    "en": "Cooldowns when teleporting",
+    "en_changed": false,
+    "ja": "テレポート時のクールダウン"
+  },
+  "text.config.fwaystones/config.category.teleportation_cost": {
+    "en": "Cost of teleportation",
+    "en_changed": false,
+    "ja": "テレポートコスト"
+  },
+  "text.config.fwaystones/config.category.worldgen": {
+    "en": "Worldgen Options",
+    "en_changed": false,
+    "ja": "生成オプション"
+  },
+  "text.config.fwaystones/config.option.add_waystone_structure_piece": {
+    "en": "Which structures pieces to be added to which village pools",
+    "en_changed": false,
+    "ja": "どの村にどの構造物を追加するか"
+  },
+  "text.config.fwaystones/config.option.can_owners_redeem_payments": {
+    "en": "Should Waystone owners be able to redeem payments",
+    "en_changed": false,
+    "ja": "ウェイストーンの所有者は支払いを換金できるようになる"
+  },
+  "text.config.fwaystones/config.option.consume_infinite_knowledge_scroll_on_use": {
+    "en": "Should the Infinite Knowledge Scroll be consumed when used",
+    "en_changed": false,
+    "ja": "使用時に万古慧眼の巻物が消費される"
+  },
+  "text.config.fwaystones/config.option.consume_local_void_on_use": {
+    "en": "Should the Local Void be consumed when used",
+    "en_changed": false,
+    "ja": "使用時にローカルヴォイドが消費される"
+  },
+  "text.config.fwaystones/config.option.disable_teleportation_from_dimensions": {
+    "en": "Blacklist teleportation FROM these dimensions",
+    "en_changed": false,
+    "ja": "次のディメンション から のテレポートをブラックリスト化する"
+  },
+  "text.config.fwaystones/config.option.disable_teleportation_to_dimensions": {
+    "en": "Blacklist teleportation TO these dimensions",
+    "en_changed": false,
+    "ja": "次のディメンション への テレポートをブラックリスト化する"
+  },
+  "text.config.fwaystones/config.option.discover_waystone_on_map_use": {
+    "en": "Should Waystones be discovered when a map is used on them",
+    "en_changed": false,
+    "ja": "地図を使用するとウェイストーンを発見できる"
+  },
+  "text.config.fwaystones/config.option.discover_with_item": {
+    "en": "Item used for discovering Waystones",
+    "en_changed": false,
+    "ja": "ウェイストーンを発見するためのアイテム"
+  },
+  "text.config.fwaystones/config.option.free_local_void_teleport": {
+    "en": "Should the Local Void be free to use",
+    "en_changed": false,
+    "ja": "ローカルヴォイドは使用時にコストを要求する"
+  },
+  "text.config.fwaystones/config.option.global_mode_toggle_permission_levels": {
+    "en": "Who can toggle the global mode of Waystones",
+    "en_changed": false,
+    "ja": "誰がウェイストーンのグローバルモードの切り替えができるか"
+  },
+  "text.config.fwaystones/config.option.global_mode_toggle_permission_levels.value.anyone": {
+    "en": "Anyone",
+    "en_changed": false,
+    "ja": "誰でも"
+  },
+  "text.config.fwaystones/config.option.global_mode_toggle_permission_levels.value.none": {
+    "en": "No one",
+    "en_changed": false,
+    "ja": "誰もできない"
+  },
+  "text.config.fwaystones/config.option.global_mode_toggle_permission_levels.value.op": {
+    "en": "OPs",
+    "en_changed": false,
+    "ja": "オペレーター"
+  },
+  "text.config.fwaystones/config.option.global_mode_toggle_permission_levels.value.owner": {
+    "en": "Owners",
+    "en_changed": false,
+    "ja": "所有者"
+  },
+  "text.config.fwaystones/config.option.ignore_dimension_blacklists_if_same_dimension": {
+    "en": "Should the dimension blacklists be ignored if the player is teleporting to the same dimension",
+    "en_changed": false,
+    "ja": "プレイヤーが同じディメンションへテレポートしている場合、ブラックリストは無視される"
+  },
+  "text.config.fwaystones/config.option.permission_level_for_breaking_waystones": {
+    "en": "Who can break Waystones",
+    "en_changed": false,
+    "ja": "誰がウィイストーンを破壊できるか"
+  },
+  "text.config.fwaystones/config.option.permission_level_for_breaking_waystones.value.anyone": {
+    "en": "Anyone",
+    "en_changed": false,
+    "ja": "誰でも"
+  },
+  "text.config.fwaystones/config.option.permission_level_for_breaking_waystones.value.none": {
+    "en": "No one",
+    "en_changed": false,
+    "ja": "誰もできない"
+  },
+  "text.config.fwaystones/config.option.permission_level_for_breaking_waystones.value.op": {
+    "en": "OPs",
+    "en_changed": false,
+    "ja": "オペレーター"
+  },
+  "text.config.fwaystones/config.option.permission_level_for_breaking_waystones.value.owner": {
+    "en": "Owners",
+    "en_changed": false,
+    "ja": "所有者"
+  },
+  "text.config.fwaystones/config.option.store_waystone_data_on_sneak_break": {
+    "en": "Should Waystone data be stored when a Waystone is broken while sneaking",
+    "en_changed": false,
+    "ja": "スニークしながらウェイストーンを破壊した場合、ウェイストーンのデータは保存される"
+  },
+  "text.config.fwaystones/config.option.take_amount_from_discover_item": {
+    "en": "Amount of items taken from player when discovering a Waystone",
+    "en_changed": false,
+    "ja": "ウェイストーンを発見する際にプレイヤーが支払うアイテムの数"
+  },
+  "text.config.fwaystones/config.option.teleportation_cooldown.cooldown_ticks_from_abyss_watcher": {
+    "en": "Cooldown in ticks from using Abyss Watchers",
+    "en_changed": false,
+    "ja": "アビスウォッチャーを使用した時のクールダウン (ティック)"
+  },
+  "text.config.fwaystones/config.option.teleportation_cooldown.cooldown_ticks_from_local_void": {
+    "en": "Cooldown in ticks from using Local Voids",
+    "en_changed": false,
+    "ja": "ローカルヴォイド使用時のクールダウン (ティック)"
+  },
+  "text.config.fwaystones/config.option.teleportation_cooldown.cooldown_ticks_from_pocket_wormhole": {
+    "en": "Cooldown in ticks from using Pocket Wormholes",
+    "en_changed": false,
+    "ja": "ポケットワームホール使用時のクウールダウン (ティック)"
+  },
+  "text.config.fwaystones/config.option.teleportation_cooldown.cooldown_ticks_from_void_totem": {
+    "en": "Cooldown in ticks from using Void Totems",
+    "en_changed": false,
+    "ja": "ヴォイドトーテム使用時のクールダウン (ティック)"
+  },
+  "text.config.fwaystones/config.option.teleportation_cooldown.cooldown_ticks_from_waystone": {
+    "en": "Cooldown in ticks using from Waystones",
+    "en_changed": false,
+    "ja": "ウェイストーン使用時のクールダウン (ティック)"
+  },
+  "text.config.fwaystones/config.option.teleportation_cooldown.cooldown_ticks_when_hurt": {
+    "en": "Cooldown in ticks when hurt",
+    "en_changed": false,
+    "ja": "ダメージを受けた時のクールダウン"
+  },
+  "text.config.fwaystones/config.option.teleportation_cost.base_cost": {
+    "en": "The initial cost for teleportation",
+    "en_changed": false,
+    "ja": "テレポートの初期コスト"
+  },
+  "text.config.fwaystones/config.option.teleportation_cost.cost_item": {
+    "en": "The item used for teleportation cost (if cost is Item)",
+    "en_changed": false,
+    "ja": "テレポートするために消費されるアイテム(コストがアイテムの場合)"
+  },
+  "text.config.fwaystones/config.option.teleportation_cost.cost_multiplier_between_dimensions": {
+    "en": "The cost multiplier for teleportation between dimensions",
+    "en_changed": false,
+    "ja": "ディメンション間のテレポートのコスト倍率"
+  },
+  "text.config.fwaystones/config.option.teleportation_cost.cost_per_block_distance": {
+    "en": "The cost increase per block distance for teleportation",
+    "en_changed": false,
+    "ja": "テレポートのブロック距離ごとのコスト増加量"
+  },
+  "text.config.fwaystones/config.option.teleportation_cost.cost_type": {
+    "en": "The type of cost for teleportation",
+    "en_changed": false,
+    "ja": "テレポートするためのコストの種類"
+  },
+  "text.config.fwaystones/config.option.teleportation_cost.cost_type.value.experience": {
+    "en": "Experience",
+    "en_changed": false,
+    "ja": "経験値"
+  },
+  "text.config.fwaystones/config.option.teleportation_cost.cost_type.value.health": {
+    "en": "Health",
+    "en_changed": false,
+    "ja": "体力"
+  },
+  "text.config.fwaystones/config.option.teleportation_cost.cost_type.value.hunger": {
+    "en": "Hunger",
+    "en_changed": false,
+    "ja": "満腹度"
+  },
+  "text.config.fwaystones/config.option.teleportation_cost.cost_type.value.item": {
+    "en": "Item",
+    "en_changed": false,
+    "ja": "アイテム"
+  },
+  "text.config.fwaystones/config.option.teleportation_cost.cost_type.value.level": {
+    "en": "Level(s)",
+    "en_changed": false,
+    "ja": "レベル"
+  },
+  "text.config.fwaystones/config.option.teleportation_cost.cost_type.value.none": {
+    "en": "Free",
+    "en_changed": false,
+    "ja": "コスト無し"
+  },
+  "text.config.fwaystones/config.option.waystone_block_hardness": {
+    "en": "The hardness of Waystone blocks",
+    "en_changed": false,
+    "ja": "ウェイストーンブロックの硬さ"
+  },
+  "text.config.fwaystones/config.option.waystone_block_required_mining_level": {
+    "en": "The required mining level to break Waystone blocks",
+    "en_changed": false,
+    "ja": "ウェイストーンブロックを破壊するために必要な採掘レベル"
+  },
+  "text.config.fwaystones/config.option.worldgen.generate_in_villages": {
+    "en": "Should Waystones generate in villages",
+    "en_changed": false,
+    "ja": "ウェイストーンを村に生成する"
+  },
+  "text.config.fwaystones/config.option.worldgen.max_per_village": {
+    "en": "Maximum number of Waystones to generate per village",
+    "en_changed": false,
+    "ja": "1つの村に生成できるウェイストーンの最大数"
+  },
+  "text.config.fwaystones/config.option.worldgen.min_per_village": {
+    "en": "Minimum number of Waystones to generate per village",
+    "en_changed": false,
+    "ja": "村ごとに生成するウェイストーンの最低数"
+  },
+  "text.config.fwaystones/config.option.worldgen.unbreakable_generated_waystones": {
+    "en": "Should generated Waystones be unbreakable?",
+    "ja": "生成されたウェイストーンを破壊不能にするか"
+  },
+  "text.config.fwaystones/config.option.worldgen.village_waystone_weight": {
+    "en": "Village Waystone weight (ignored with min/max)",
+    "en_changed": false,
+    "ja": "村のウェイストーンの生成頻度 ( min もしくは max で無視される)"
+  }
+}

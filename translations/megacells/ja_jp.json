@@ -1,0 +1,330 @@
+{
+  "block.megacells.16m_crafting_storage": {
+    "en": "16M MEGA Crafting Storage",
+    "ja": "16M MEGAクラフトストレージ"
+  },
+  "block.megacells.1m_crafting_storage": {
+    "en": "1M MEGA Crafting Storage",
+    "ja": "1M MEGAクラフトストレージ"
+  },
+  "block.megacells.256m_crafting_storage": {
+    "en": "256M MEGA Crafting Storage",
+    "ja": "256M MEGAクラフトストレージ"
+  },
+  "block.megacells.4m_crafting_storage": {
+    "en": "4M MEGA Crafting Storage",
+    "ja": "4M MEGAクラフトストレージ"
+  },
+  "block.megacells.64m_crafting_storage": {
+    "en": "64M MEGA Crafting Storage",
+    "ja": "64M MEGAクラフトストレージ"
+  },
+  "block.megacells.mega_crafting_accelerator": {
+    "en": "MEGA Crafting Co-Processing Unit",
+    "ja": "MEGAクラフト共同処理ユニット"
+  },
+  "block.megacells.mega_crafting_monitor": {
+    "en": "MEGA Crafting Monitor",
+    "ja": "MEGAクラフトモニター"
+  },
+  "block.megacells.mega_crafting_unit": {
+    "en": "MEGA Crafting Unit",
+    "ja": "MEGAクラフトユニット"
+  },
+  "block.megacells.mega_energy_cell": {
+    "en": "Superdense Energy Cell",
+    "ja": "超高密度エネルギーセル"
+  },
+  "block.megacells.mega_interface": {
+    "en": "MEGA Interface",
+    "ja": "MEGAインターフェース"
+  },
+  "block.megacells.mega_pattern_provider": {
+    "en": "MEGA Pattern Provider",
+    "ja": "MEGAパターンプロバイダー"
+  },
+  "block.megacells.sky_steel_block": {
+    "en": "Sky Steel Block",
+    "ja": "スカイスチールブロック"
+  },
+  "gui.megacells.ModName": {
+    "en": "MEGA Cells",
+    "ja": "MEGA Cells"
+  },
+  "gui.tooltips.megacells.ALot": {
+    "en": "A lot.",
+    "ja": "大量。"
+  },
+  "gui.tooltips.megacells.AcceleratorThreads": {
+    "en": "Provides 4 co-processing threads per block.",
+    "ja": "1ブロックあたり4つの共同処理スレッドを提供する。"
+  },
+  "gui.tooltips.megacells.Compression": {
+    "en": "Compression: %s",
+    "ja": "圧縮率: %s"
+  },
+  "gui.tooltips.megacells.Contains": {
+    "en": "Contains: %s",
+    "ja": "内容: %s"
+  },
+  "gui.tooltips.megacells.Disabled": {
+    "en": "Disabled",
+    "ja": "無効"
+  },
+  "gui.tooltips.megacells.Empty": {
+    "en": "Empty",
+    "ja": "空"
+  },
+  "gui.tooltips.megacells.Enabled": {
+    "en": "Enabled",
+    "ja": "有効"
+  },
+  "gui.tooltips.megacells.FilterChemicalUnsupported": {
+    "en": "Filter chemical unsupported!",
+    "ja": "化学物質のフィルターには対応していません！"
+  },
+  "gui.tooltips.megacells.MismatchedFilter": {
+    "en": "Mismatched filter!",
+    "ja": "フィルターが一致しません！"
+  },
+  "gui.tooltips.megacells.NotPartitioned": {
+    "en": "Not Partitioned",
+    "ja": "未分割"
+  },
+  "gui.tooltips.megacells.PartitionedFor": {
+    "en": "Partitioned for: %s",
+    "ja": "分割対象: %s"
+  },
+  "gui.tooltips.megacells.ProcessingOnly": {
+    "en": "Supports processing patterns only.",
+    "ja": "加工パターンのみ対応。"
+  },
+  "gui.tooltips.megacells.Quantity": {
+    "en": "Quantity: %s",
+    "ja": "数量: %s"
+  },
+  "item.megacells.accumulation_processor": {
+    "en": "Accumulation Processor",
+    "ja": "蓄積プロセッサー"
+  },
+  "item.megacells.accumulation_processor_press": {
+    "en": "Inscriber Accumulation Press",
+    "ja": "刻印機用蓄積プレス"
+  },
+  "item.megacells.bulk_cell_component": {
+    "en": "MEGA Bulk Storage Component",
+    "ja": "MEGAバルクストレージコンポーネント"
+  },
+  "item.megacells.bulk_item_cell": {
+    "en": "MEGA Bulk Item Storage Cell",
+    "ja": "MEGAバルクアイテムストレージセル"
+  },
+  "item.megacells.cable_mega_interface": {
+    "en": "MEGA Interface",
+    "ja": "MEGAインターフェース"
+  },
+  "item.megacells.cable_mega_pattern_provider": {
+    "en": "MEGA Pattern Provider",
+    "ja": "MEGAパターンプロバイダー"
+  },
+  "item.megacells.cell_component_16m": {
+    "en": "16M MEGA Storage Component",
+    "ja": "16M MEGAストレージコンポーネント"
+  },
+  "item.megacells.cell_component_1m": {
+    "en": "1M MEGA Storage Component",
+    "ja": "1M MEGAストレージコンポーネント"
+  },
+  "item.megacells.cell_component_256m": {
+    "en": "256M MEGA Storage Component",
+    "ja": "256M MEGAストレージコンポーネント"
+  },
+  "item.megacells.cell_component_4m": {
+    "en": "4M MEGA Storage Component",
+    "ja": "4M MEGAストレージコンポーネント"
+  },
+  "item.megacells.cell_component_64m": {
+    "en": "64M MEGA Storage Component",
+    "ja": "64M MEGAストレージコンポーネント"
+  },
+  "item.megacells.cell_dock": {
+    "en": "ME Cell Dock",
+    "ja": "MEセルドック"
+  },
+  "item.megacells.compression_card": {
+    "en": "Compression Card",
+    "ja": "圧縮カード"
+  },
+  "item.megacells.decompression_module": {
+    "en": "MEGA Decompression Module",
+    "ja": "MEGA展開モジュール"
+  },
+  "item.megacells.decompression_pattern": {
+    "en": "Decompression Pattern",
+    "ja": "展開パターン"
+  },
+  "item.megacells.fluid_storage_cell_16m": {
+    "en": "16M MEGA Fluid Storage Cell",
+    "ja": "16M MEGA液体ストレージセル"
+  },
+  "item.megacells.fluid_storage_cell_1m": {
+    "en": "1M MEGA Fluid Storage Cell",
+    "ja": "1M MEGA液体ストレージセル"
+  },
+  "item.megacells.fluid_storage_cell_256m": {
+    "en": "256M MEGA Fluid Storage Cell",
+    "ja": "256M MEGA液体ストレージセル"
+  },
+  "item.megacells.fluid_storage_cell_4m": {
+    "en": "4M MEGA Fluid Storage Cell",
+    "ja": "4M MEGA液体ストレージセル"
+  },
+  "item.megacells.fluid_storage_cell_64m": {
+    "en": "64M MEGA Fluid Storage Cell",
+    "ja": "64M MEGA液体ストレージセル"
+  },
+  "item.megacells.greater_energy_card": {
+    "en": "Greater Energy Card",
+    "ja": "上位エネルギーカード"
+  },
+  "item.megacells.item_storage_cell_16m": {
+    "en": "16M MEGA Item Storage Cell",
+    "ja": "16M MEGAアイテムストレージセル"
+  },
+  "item.megacells.item_storage_cell_1m": {
+    "en": "1M MEGA Item Storage Cell",
+    "ja": "1M MEGAアイテムストレージセル"
+  },
+  "item.megacells.item_storage_cell_256m": {
+    "en": "256M MEGA Item Storage Cell",
+    "ja": "256M MEGAアイテムストレージセル"
+  },
+  "item.megacells.item_storage_cell_4m": {
+    "en": "4M MEGA Item Storage Cell",
+    "ja": "4M MEGAアイテムストレージセル"
+  },
+  "item.megacells.item_storage_cell_64m": {
+    "en": "64M MEGA Item Storage Cell",
+    "ja": "64M MEGAアイテムストレージセル"
+  },
+  "item.megacells.mana_storage_cell_16m": {
+    "en": "16M MEGA Mana Storage Cell",
+    "ja": "16M MEGAマナストレージセル"
+  },
+  "item.megacells.mana_storage_cell_1m": {
+    "en": "1M MEGA Mana Storage Cell",
+    "ja": "1M MEGAマナストレージセル"
+  },
+  "item.megacells.mana_storage_cell_256m": {
+    "en": "256M MEGA Mana Storage Cell",
+    "ja": "256M MEGAマナストレージセル"
+  },
+  "item.megacells.mana_storage_cell_4m": {
+    "en": "4M MEGA Mana Storage Cell",
+    "ja": "4M MEGAマナストレージセル"
+  },
+  "item.megacells.mana_storage_cell_64m": {
+    "en": "64M MEGA Mana Storage Cell",
+    "ja": "64M MEGAマナストレージセル"
+  },
+  "item.megacells.mega_fluid_cell_housing": {
+    "en": "MEGA Fluid Cell Housing",
+    "ja": "MEGA液体セルハウジング"
+  },
+  "item.megacells.mega_item_cell_housing": {
+    "en": "MEGA Item Cell Housing",
+    "ja": "MEGAアイテムセルハウジング"
+  },
+  "item.megacells.mega_mana_cell_housing": {
+    "en": "MEGA Mana Cell Housing",
+    "ja": "MEGAマナセルハウジング"
+  },
+  "item.megacells.portable_fluid_cell_16m": {
+    "en": "16M Portable Fluid Cell",
+    "ja": "16M ポータブル液体セル"
+  },
+  "item.megacells.portable_fluid_cell_1m": {
+    "en": "1M Portable Fluid Cell",
+    "ja": "1M ポータブル液体セル"
+  },
+  "item.megacells.portable_fluid_cell_256m": {
+    "en": "256M Portable Fluid Cell",
+    "ja": "256M ポータブル液体セル"
+  },
+  "item.megacells.portable_fluid_cell_4m": {
+    "en": "4M Portable Fluid Cell",
+    "ja": "4M ポータブル液体セル"
+  },
+  "item.megacells.portable_fluid_cell_64m": {
+    "en": "64M Portable Fluid Cell",
+    "ja": "64M ポータブル液体セル"
+  },
+  "item.megacells.portable_item_cell_16m": {
+    "en": "16M Portable Item Cell",
+    "ja": "16M ポータブルアイテムセル"
+  },
+  "item.megacells.portable_item_cell_1m": {
+    "en": "1M Portable Item Cell",
+    "ja": "1M ポータブルアイテムセル"
+  },
+  "item.megacells.portable_item_cell_256m": {
+    "en": "256M Portable Item Cell",
+    "ja": "256M ポータブルアイテムセル"
+  },
+  "item.megacells.portable_item_cell_4m": {
+    "en": "4M Portable Item Cell",
+    "ja": "4M ポータブルアイテムセル"
+  },
+  "item.megacells.portable_item_cell_64m": {
+    "en": "64M Portable Item Cell",
+    "ja": "64M ポータブルアイテムセル"
+  },
+  "item.megacells.portable_mana_cell_16m": {
+    "en": "16M Portable Mana Cell",
+    "ja": "16M ポータブルマナセル"
+  },
+  "item.megacells.portable_mana_cell_1m": {
+    "en": "1M Portable Mana Cell",
+    "ja": "1M ポータブルマナセル"
+  },
+  "item.megacells.portable_mana_cell_256m": {
+    "en": "256M Portable Mana Cell",
+    "ja": "256M ポータブルマナセル"
+  },
+  "item.megacells.portable_mana_cell_4m": {
+    "en": "4M Portable Mana Cell",
+    "ja": "4M ポータブルマナセル"
+  },
+  "item.megacells.portable_mana_cell_64m": {
+    "en": "64M Portable Mana Cell",
+    "ja": "64M ポータブルマナセル"
+  },
+  "item.megacells.printed_accumulation_processor": {
+    "en": "Printed Accumulation Circuit",
+    "ja": "印刷された蓄積回路"
+  },
+  "item.megacells.sky_steel_ingot": {
+    "en": "Sky Steel Ingot",
+    "ja": "スカイスチールインゴット"
+  },
+  "text.autoconfig.megacells.option.AllowSpentWaste": {
+    "en": "(AppMek) Allow Spent Nuclear Waste",
+    "ja": "（AppMek）使用済み核廃棄物を許可"
+  },
+  "text.autoconfig.megacells.option.AllowSpentWaste.@Tooltip": {
+    "en": "Whether the MEGA Radioactive Cell should be able to store Spent Nuclear Waste.",
+    "ja": "MEGA放射性セルが使用済み核廃棄物を保存できるようにするか。"
+  },
+  "text.autoconfig.megacells.option.CompressionChainLimit": {
+    "en": "Bulk Compression chain limit",
+    "ja": "バルク圧縮チェーンの上限"
+  },
+  "text.autoconfig.megacells.option.CompressionChainLimit.@Tooltip": {
+    "en": "The maximum number of variants that a compression-enabled Bulk Cell may report as being stored.",
+    "ja": "圧縮対応のバルクセルが保存中として報告できるバリエーションの最大数。"
+  },
+  "text.autoconfig.megacells.title": {
+    "en": "MEGA Cells",
+    "ja": "MEGA Cells"
+  }
+}

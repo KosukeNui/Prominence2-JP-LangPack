@@ -1,0 +1,2912 @@
+{
+  "block.stoneworks.andesite_brick_slab": {
+    "en": "Andesite Brick Slab",
+    "en_changed": false,
+    "ja": "安山岩レンガのハーフブロック"
+  },
+  "block.stoneworks.andesite_brick_stairs": {
+    "en": "Andesite Brick Stairs",
+    "en_changed": false,
+    "ja": "安山岩レンガの階段"
+  },
+  "block.stoneworks.andesite_brick_wall": {
+    "en": "Andesite Brick Wall",
+    "en_changed": false,
+    "ja": "安山岩レンガの塀"
+  },
+  "block.stoneworks.andesite_bricks": {
+    "en": "Andesite Bricks",
+    "en_changed": false,
+    "ja": "安山岩レンガ"
+  },
+  "block.stoneworks.andesite_paver_slab": {
+    "en": "Andesite Paver Slab",
+    "en_changed": false,
+    "ja": "安山岩舗装材ハーフブロック"
+  },
+  "block.stoneworks.andesite_paver_stairs": {
+    "en": "Andesite Paver Stairs",
+    "en_changed": false,
+    "ja": "安山岩舗装材階段"
+  },
+  "block.stoneworks.andesite_paver_wall": {
+    "en": "Andesite Paver Wall",
+    "en_changed": false,
+    "ja": "安山岩舗装材塀"
+  },
+  "block.stoneworks.andesite_pavers": {
+    "en": "Andesite Pavers",
+    "en_changed": false,
+    "ja": "安山岩舗装材"
+  },
+  "block.stoneworks.andesite_pillar": {
+    "en": "Andesite Pillar",
+    "en_changed": false,
+    "ja": "安山岩柱"
+  },
+  "block.stoneworks.andesite_plate_slab": {
+    "en": "Andesite Plate Slab",
+    "en_changed": false,
+    "ja": "安山岩プレートハーフブロック"
+  },
+  "block.stoneworks.andesite_plate_stairs": {
+    "en": "Andesite Plate Stairs",
+    "en_changed": false,
+    "ja": "安山岩プレート階段"
+  },
+  "block.stoneworks.andesite_plate_wall": {
+    "en": "Andesite Plate Wall",
+    "en_changed": false,
+    "ja": "安山岩プレート塀"
+  },
+  "block.stoneworks.andesite_plates": {
+    "en": "Andesite Plates",
+    "en_changed": false,
+    "ja": "安山岩プレート"
+  },
+  "block.stoneworks.andesite_shingle_slab": {
+    "en": "Andesite Shingle Slab",
+    "en_changed": false,
+    "ja": "安山岩段葺きハーフブロック"
+  },
+  "block.stoneworks.andesite_shingle_stairs": {
+    "en": "Andesite Shingle Stairs",
+    "en_changed": false,
+    "ja": "安山岩段葺き階段"
+  },
+  "block.stoneworks.andesite_shingle_wall": {
+    "en": "Andesite Shingle Wall",
+    "en_changed": false,
+    "ja": "安山岩段葺き塀"
+  },
+  "block.stoneworks.andesite_shingles": {
+    "en": "Andesite Shingles",
+    "en_changed": false,
+    "ja": "安山岩段葺き"
+  },
+  "block.stoneworks.andesite_tile_slab": {
+    "en": "Andesite Tile Slab",
+    "en_changed": false,
+    "ja": "安山岩タイルハーフブロック"
+  },
+  "block.stoneworks.andesite_tile_stairs": {
+    "en": "Andesite Tile Stairs",
+    "en_changed": false,
+    "ja": "安山岩タイル階段"
+  },
+  "block.stoneworks.andesite_tile_wall": {
+    "en": "Andesite Tile Wall",
+    "en_changed": false,
+    "ja": "安山岩タイル塀"
+  },
+  "block.stoneworks.andesite_tiles": {
+    "en": "Andesite Tiles",
+    "en_changed": false,
+    "ja": "安山岩タイル"
+  },
+  "block.stoneworks.basalt_brick_slab": {
+    "en": "Basalt Brick Slab",
+    "en_changed": false,
+    "ja": "玄武岩レンガのハーフブロック"
+  },
+  "block.stoneworks.basalt_brick_stairs": {
+    "en": "Basalt Brick Stairs",
+    "en_changed": false,
+    "ja": "玄武岩レンガの階段"
+  },
+  "block.stoneworks.basalt_brick_wall": {
+    "en": "Basalt Brick Wall",
+    "en_changed": false,
+    "ja": "玄武岩レンガの塀"
+  },
+  "block.stoneworks.basalt_bricks": {
+    "en": "Basalt Bricks",
+    "en_changed": false,
+    "ja": "玄武岩レンガ"
+  },
+  "block.stoneworks.basalt_paver_slab": {
+    "en": "Basalt Paver Slab",
+    "en_changed": false,
+    "ja": "玄武岩舗装材ハーフブロック"
+  },
+  "block.stoneworks.basalt_paver_stairs": {
+    "en": "Basalt Paver Stairs",
+    "en_changed": false,
+    "ja": "玄武岩舗装材階段"
+  },
+  "block.stoneworks.basalt_paver_wall": {
+    "en": "Basalt Paver Wall",
+    "en_changed": false,
+    "ja": "玄武岩舗装材塀"
+  },
+  "block.stoneworks.basalt_pavers": {
+    "en": "Basalt Pavers",
+    "en_changed": false,
+    "ja": "玄武岩舗装材"
+  },
+  "block.stoneworks.basalt_plate_slab": {
+    "en": "Basalt Plate Slab",
+    "en_changed": false,
+    "ja": "玄武岩プレートハーフブロック"
+  },
+  "block.stoneworks.basalt_plate_stairs": {
+    "en": "Basalt Plate Stairs",
+    "en_changed": false,
+    "ja": "玄武岩プレート階段"
+  },
+  "block.stoneworks.basalt_plate_wall": {
+    "en": "Basalt Plate Wall",
+    "en_changed": false,
+    "ja": "玄武岩プレート塀"
+  },
+  "block.stoneworks.basalt_plates": {
+    "en": "Basalt Plates",
+    "en_changed": false,
+    "ja": "玄武岩プレート"
+  },
+  "block.stoneworks.basalt_shingle_slab": {
+    "en": "Basalt Shingle Slab",
+    "en_changed": false,
+    "ja": "玄武岩段葺きハーフブロック"
+  },
+  "block.stoneworks.basalt_shingle_stairs": {
+    "en": "Basalt Shingle Stairs",
+    "en_changed": false,
+    "ja": "玄武岩段葺き階段"
+  },
+  "block.stoneworks.basalt_shingle_wall": {
+    "en": "Basalt Shingle Wall",
+    "en_changed": false,
+    "ja": "玄武岩段葺き塀"
+  },
+  "block.stoneworks.basalt_shingles": {
+    "en": "Basalt Shingles",
+    "en_changed": false,
+    "ja": "玄武岩段葺き"
+  },
+  "block.stoneworks.basalt_tile_slab": {
+    "en": "Basalt Tile Slab",
+    "en_changed": false,
+    "ja": "玄武岩タイルハーフブロック"
+  },
+  "block.stoneworks.basalt_tile_stairs": {
+    "en": "Basalt Tile Stairs",
+    "en_changed": false,
+    "ja": "玄武岩タイル階段"
+  },
+  "block.stoneworks.basalt_tile_wall": {
+    "en": "Basalt Tile Wall",
+    "en_changed": false,
+    "ja": "玄武岩タイル塀"
+  },
+  "block.stoneworks.basalt_tiles": {
+    "en": "Basalt Tiles",
+    "en_changed": false,
+    "ja": "玄武岩タイル"
+  },
+  "block.stoneworks.blackstone_paver_slab": {
+    "en": "Blackstone Paver Slab",
+    "en_changed": false,
+    "ja": "ブラックストーン舗装材ハーフブロック"
+  },
+  "block.stoneworks.blackstone_paver_stairs": {
+    "en": "Blackstone Paver Stairs",
+    "en_changed": false,
+    "ja": "ブラックストーン舗装材階段"
+  },
+  "block.stoneworks.blackstone_paver_wall": {
+    "en": "Blackstone Paver Wall",
+    "en_changed": false,
+    "ja": "ブラックストーン舗装材塀"
+  },
+  "block.stoneworks.blackstone_pavers": {
+    "en": "Blackstone Pavers",
+    "en_changed": false,
+    "ja": "ブラックストーン舗装材"
+  },
+  "block.stoneworks.blackstone_pillar": {
+    "en": "Blackstone Pillar",
+    "en_changed": false,
+    "ja": "ブラックストーン柱"
+  },
+  "block.stoneworks.blackstone_plate_slab": {
+    "en": "Blackstone Plate Slab",
+    "en_changed": false,
+    "ja": "ブラックストーンプレートハーフブロック"
+  },
+  "block.stoneworks.blackstone_plate_stairs": {
+    "en": "Blackstone Plate Stairs",
+    "en_changed": false,
+    "ja": "ブラックストーンプレート階段"
+  },
+  "block.stoneworks.blackstone_plate_wall": {
+    "en": "Blackstone Plate Wall",
+    "en_changed": false,
+    "ja": "ブラックストーンプレート塀"
+  },
+  "block.stoneworks.blackstone_plates": {
+    "en": "Blackstone Plates",
+    "en_changed": false,
+    "ja": "ブラックストーンプレート"
+  },
+  "block.stoneworks.blackstone_shingle_slab": {
+    "en": "Blackstone Shingle Slab",
+    "en_changed": false,
+    "ja": "ブラックストーン段葺きハーフブロック"
+  },
+  "block.stoneworks.blackstone_shingle_stairs": {
+    "en": "Blackstone Shingle Stairs",
+    "en_changed": false,
+    "ja": "ブラックストーン段葺き階段"
+  },
+  "block.stoneworks.blackstone_shingle_wall": {
+    "en": "Blackstone Shingle Wall",
+    "en_changed": false,
+    "ja": "ブラックストーン段葺き塀"
+  },
+  "block.stoneworks.blackstone_shingles": {
+    "en": "Blackstone Shingles",
+    "en_changed": false,
+    "ja": "ブラックストーン段葺き"
+  },
+  "block.stoneworks.blackstone_tile_slab": {
+    "en": "Blackstone Tile Slab",
+    "en_changed": false,
+    "ja": "ブラックストーンタイルハーフブロック"
+  },
+  "block.stoneworks.blackstone_tile_stairs": {
+    "en": "Blackstone Tile Stairs",
+    "en_changed": false,
+    "ja": "ブラックストーンタイル階段"
+  },
+  "block.stoneworks.blackstone_tile_wall": {
+    "en": "Blackstone Tile Wall",
+    "en_changed": false,
+    "ja": "ブラックストーンタイル塀"
+  },
+  "block.stoneworks.blackstone_tiles": {
+    "en": "Blackstone Tiles",
+    "en_changed": false,
+    "ja": "ブラックストーンタイル"
+  },
+  "block.stoneworks.calcite_brick_slab": {
+    "en": "Calcite Brick Slab",
+    "en_changed": false,
+    "ja": "方解石レンガのハーフブロック"
+  },
+  "block.stoneworks.calcite_brick_stairs": {
+    "en": "Calcite Brick Stairs",
+    "en_changed": false,
+    "ja": "方解石レンガの階段"
+  },
+  "block.stoneworks.calcite_brick_wall": {
+    "en": "Calcite Brick Wall",
+    "en_changed": false,
+    "ja": "方解石レンガの塀"
+  },
+  "block.stoneworks.calcite_bricks": {
+    "en": "Calcite Bricks",
+    "en_changed": false,
+    "ja": "方解石レンガ"
+  },
+  "block.stoneworks.calcite_paver_slab": {
+    "en": "Calcite Paver Slab",
+    "en_changed": false,
+    "ja": "方解石舗装材ハーフブロック"
+  },
+  "block.stoneworks.calcite_paver_stairs": {
+    "en": "Calcite Paver Stairs",
+    "en_changed": false,
+    "ja": "方解石舗装材階段"
+  },
+  "block.stoneworks.calcite_paver_wall": {
+    "en": "Calcite Paver Wall",
+    "en_changed": false,
+    "ja": "方解石舗装材塀"
+  },
+  "block.stoneworks.calcite_pavers": {
+    "en": "Calcite Pavers",
+    "en_changed": false,
+    "ja": "方解石舗装材"
+  },
+  "block.stoneworks.calcite_pillar": {
+    "en": "Calcite Pillar",
+    "en_changed": false,
+    "ja": "方解石柱"
+  },
+  "block.stoneworks.calcite_plate_slab": {
+    "en": "Calcite Plate Slab",
+    "en_changed": false,
+    "ja": "方解石プレートハーフブロック"
+  },
+  "block.stoneworks.calcite_plate_stairs": {
+    "en": "Calcite Plate Stairs",
+    "en_changed": false,
+    "ja": "方解石プレート階段"
+  },
+  "block.stoneworks.calcite_plate_wall": {
+    "en": "Calcite Plate Wall",
+    "en_changed": false,
+    "ja": "方解石プレート塀"
+  },
+  "block.stoneworks.calcite_plates": {
+    "en": "Calcite Plates",
+    "en_changed": false,
+    "ja": "方解石プレート"
+  },
+  "block.stoneworks.calcite_shingle_slab": {
+    "en": "Calcite Shingle Slab",
+    "en_changed": false,
+    "ja": "方解石段葺きハーフブロック"
+  },
+  "block.stoneworks.calcite_shingle_stairs": {
+    "en": "Calcite Shingle Stairs",
+    "en_changed": false,
+    "ja": "方解石段葺き階段"
+  },
+  "block.stoneworks.calcite_shingle_wall": {
+    "en": "Calcite Shingle Wall",
+    "en_changed": false,
+    "ja": "方解石段葺き塀"
+  },
+  "block.stoneworks.calcite_shingles": {
+    "en": "Calcite Shingles",
+    "en_changed": false,
+    "ja": "方解石段葺き"
+  },
+  "block.stoneworks.calcite_tile_slab": {
+    "en": "Calcite Tile Slab",
+    "en_changed": false,
+    "ja": "方解石タイルハーフブロック"
+  },
+  "block.stoneworks.calcite_tile_stairs": {
+    "en": "Calcite Tile Stairs",
+    "en_changed": false,
+    "ja": "方解石タイル階段"
+  },
+  "block.stoneworks.calcite_tile_wall": {
+    "en": "Calcite Tile Wall",
+    "en_changed": false,
+    "ja": "方解石タイル塀"
+  },
+  "block.stoneworks.calcite_tiles": {
+    "en": "Calcite Tiles",
+    "en_changed": false,
+    "ja": "方解石タイル"
+  },
+  "block.stoneworks.chiseled_andesite": {
+    "en": "Chiseled Andesite",
+    "en_changed": false,
+    "ja": "模様入りの安山岩"
+  },
+  "block.stoneworks.chiseled_basalt": {
+    "en": "Chiseled Basalt",
+    "en_changed": false,
+    "ja": "模様入りの玄武岩"
+  },
+  "block.stoneworks.chiseled_calcite": {
+    "en": "Chiseled Calcite",
+    "en_changed": false,
+    "ja": "模様入りの方解石"
+  },
+  "block.stoneworks.chiseled_dark_prismarine": {
+    "en": "Chiseled Dark Prismarine",
+    "en_changed": false,
+    "ja": "模様入りのダークプリズマリン"
+  },
+  "block.stoneworks.chiseled_diorite": {
+    "en": "Chiseled Diorite",
+    "en_changed": false,
+    "ja": "模様入りの閃緑岩"
+  },
+  "block.stoneworks.chiseled_end_stone": {
+    "en": "Chiseled End Stone",
+    "en_changed": false,
+    "ja": "模様入りのエンド石"
+  },
+  "block.stoneworks.chiseled_granite": {
+    "en": "Chiseled Granite",
+    "en_changed": false,
+    "ja": "模様入りの花崗岩"
+  },
+  "block.stoneworks.chiseled_prismarine": {
+    "en": "Chiseled Prismarine",
+    "en_changed": false,
+    "ja": "模様入りのプリズマリン"
+  },
+  "block.stoneworks.chiseled_purpur": {
+    "en": "Chiseled Purpur",
+    "en_changed": false,
+    "ja": "模様入りのプルプァ"
+  },
+  "block.stoneworks.chiseled_tuff": {
+    "en": "Chiseled Tuff",
+    "en_changed": false,
+    "ja": "模様入りの凝灰岩"
+  },
+  "block.stoneworks.cobbled_andesite": {
+    "en": "Cobbled Andesite",
+    "en_changed": false,
+    "ja": "打ち欠いた安山岩"
+  },
+  "block.stoneworks.cobbled_andesite_slab": {
+    "en": "Cobbled Andesite Slab",
+    "en_changed": false,
+    "ja": "打ち欠いた安山岩ハーフブロック"
+  },
+  "block.stoneworks.cobbled_andesite_stairs": {
+    "en": "Cobbled Andesite Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いた安山岩階段"
+  },
+  "block.stoneworks.cobbled_andesite_wall": {
+    "en": "Cobbled Andesite Wall",
+    "en_changed": false,
+    "ja": "打ち欠いた安山岩塀"
+  },
+  "block.stoneworks.cobbled_basalt": {
+    "en": "Cobbled Basalt",
+    "en_changed": false,
+    "ja": "打ち欠いた玄武岩"
+  },
+  "block.stoneworks.cobbled_basalt_slab": {
+    "en": "Cobbled Basalt Slab",
+    "en_changed": false,
+    "ja": "打ち欠いた玄武岩ハーフブロック"
+  },
+  "block.stoneworks.cobbled_basalt_stairs": {
+    "en": "Cobbled Basalt Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いた玄武岩階段"
+  },
+  "block.stoneworks.cobbled_basalt_wall": {
+    "en": "Cobbled Basalt Wall",
+    "en_changed": false,
+    "ja": "打ち欠いた玄武岩塀"
+  },
+  "block.stoneworks.cobbled_blackstone": {
+    "en": "Cobbled Blackstone",
+    "en_changed": false,
+    "ja": "打ち欠いたブラックストーン"
+  },
+  "block.stoneworks.cobbled_blackstone_slab": {
+    "en": "Cobbled Blackstone Slab",
+    "en_changed": false,
+    "ja": "打ち欠いたブラックストーンハーフブロック"
+  },
+  "block.stoneworks.cobbled_blackstone_stairs": {
+    "en": "Cobbled Blackstone Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いたブラックストーン階段"
+  },
+  "block.stoneworks.cobbled_blackstone_wall": {
+    "en": "Cobbled Blackstone Wall",
+    "en_changed": false,
+    "ja": "打ち欠いたブラックストーン塀"
+  },
+  "block.stoneworks.cobbled_calcite": {
+    "en": "Cobbled Calcite",
+    "en_changed": false,
+    "ja": "打ち欠いた方解石"
+  },
+  "block.stoneworks.cobbled_calcite_slab": {
+    "en": "Cobbled Calcite Slab",
+    "en_changed": false,
+    "ja": "打ち欠いた方解石ハーフブロック"
+  },
+  "block.stoneworks.cobbled_calcite_stairs": {
+    "en": "Cobbled Calcite Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いた方解石階段"
+  },
+  "block.stoneworks.cobbled_calcite_wall": {
+    "en": "Cobbled Calcite Wall",
+    "en_changed": false,
+    "ja": "打ち欠いた方解石塀"
+  },
+  "block.stoneworks.cobbled_dark_prismarine": {
+    "en": "Cobbled Dark Prismarine",
+    "en_changed": false,
+    "ja": "打ち欠いたダークプリズマリン"
+  },
+  "block.stoneworks.cobbled_dark_prismarine_slab": {
+    "en": "Cobbled Dark Prismarine Slab",
+    "en_changed": false,
+    "ja": "打ち欠いたダークプリズマリンハーフブロック"
+  },
+  "block.stoneworks.cobbled_dark_prismarine_stairs": {
+    "en": "Cobbled Dark Prismarine Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いたダークプリズマリン階段"
+  },
+  "block.stoneworks.cobbled_dark_prismarine_wall": {
+    "en": "Cobbled Dark Prismarine Wall",
+    "en_changed": false,
+    "ja": "打ち欠いたダークプリズマリン塀"
+  },
+  "block.stoneworks.cobbled_diorite": {
+    "en": "Cobbled Diorite",
+    "en_changed": false,
+    "ja": "打ち欠いた閃緑岩"
+  },
+  "block.stoneworks.cobbled_diorite_slab": {
+    "en": "Cobbled Diorite Slab",
+    "en_changed": false,
+    "ja": "打ち欠いた閃緑岩ハーフブロック"
+  },
+  "block.stoneworks.cobbled_diorite_stairs": {
+    "en": "Cobbled Diorite Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いた閃緑岩階段"
+  },
+  "block.stoneworks.cobbled_diorite_wall": {
+    "en": "Cobbled Diorite Wall",
+    "en_changed": false,
+    "ja": "打ち欠いた閃緑岩塀"
+  },
+  "block.stoneworks.cobbled_end_stone": {
+    "en": "Cobbled End Stone",
+    "en_changed": false,
+    "ja": "打ち欠いたエンド石"
+  },
+  "block.stoneworks.cobbled_end_stone_slab": {
+    "en": "Cobbled End Stone Slab",
+    "en_changed": false,
+    "ja": "打ち欠いたエンド石ハーフブロック"
+  },
+  "block.stoneworks.cobbled_end_stone_stairs": {
+    "en": "Cobbled End Stone Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いたエンド石階段"
+  },
+  "block.stoneworks.cobbled_end_stone_wall": {
+    "en": "Cobbled End Stone Wall",
+    "en_changed": false,
+    "ja": "打ち欠いたエンド石塀"
+  },
+  "block.stoneworks.cobbled_granite": {
+    "en": "Cobbled Granite",
+    "en_changed": false,
+    "ja": "打ち欠いた花崗岩"
+  },
+  "block.stoneworks.cobbled_granite_slab": {
+    "en": "Cobbled Granite Slab",
+    "en_changed": false,
+    "ja": "打ち欠いた花崗岩ハーフブロック"
+  },
+  "block.stoneworks.cobbled_granite_stairs": {
+    "en": "Cobbled Granite Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いた花崗岩階段"
+  },
+  "block.stoneworks.cobbled_granite_wall": {
+    "en": "Cobbled Granite Wall",
+    "en_changed": false,
+    "ja": "打ち欠いた花崗岩塀"
+  },
+  "block.stoneworks.cobbled_netherrack": {
+    "en": "Cobbled Netherrack",
+    "en_changed": false,
+    "ja": "打ち欠いたネザーラック"
+  },
+  "block.stoneworks.cobbled_netherrack_slab": {
+    "en": "Cobbled Netherrack Slab",
+    "en_changed": false,
+    "ja": "打ち欠いたネザーラックハーフブロック"
+  },
+  "block.stoneworks.cobbled_netherrack_stairs": {
+    "en": "Cobbled Netherrack Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いたネザーラック階段"
+  },
+  "block.stoneworks.cobbled_netherrack_wall": {
+    "en": "Cobbled Netherrack Wall",
+    "en_changed": false,
+    "ja": "打ち欠いたネザーラック塀"
+  },
+  "block.stoneworks.cobbled_prismarine": {
+    "en": "Cobbled Prismarine",
+    "en_changed": false,
+    "ja": "打ち欠いたプリズマリン"
+  },
+  "block.stoneworks.cobbled_prismarine_slab": {
+    "en": "Cobbled Prismarine Slab",
+    "en_changed": false,
+    "ja": "打ち欠いたプリズマリンハーフブロック"
+  },
+  "block.stoneworks.cobbled_prismarine_stairs": {
+    "en": "Cobbled Prismarine Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いたプリズマリン階段"
+  },
+  "block.stoneworks.cobbled_prismarine_wall": {
+    "en": "Cobbled Prismarine Wall",
+    "en_changed": false,
+    "ja": "打ち欠いたプリズマリン塀"
+  },
+  "block.stoneworks.cobbled_purpur": {
+    "en": "Cobbled Purpur",
+    "en_changed": false,
+    "ja": "打ち欠いたプルプァ"
+  },
+  "block.stoneworks.cobbled_purpur_slab": {
+    "en": "Cobbled Purpur Slab",
+    "en_changed": false,
+    "ja": "打ち欠いたプルプァハーフブロック"
+  },
+  "block.stoneworks.cobbled_purpur_stairs": {
+    "en": "Cobbled Purpur Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いたプルプァ階段"
+  },
+  "block.stoneworks.cobbled_purpur_wall": {
+    "en": "Cobbled Purpur Wall",
+    "en_changed": false,
+    "ja": "打ち欠いたプルプァ塀"
+  },
+  "block.stoneworks.cobbled_quartz": {
+    "en": "Cobbled Quartz",
+    "en_changed": false,
+    "ja": "打ち欠いたクォーツ"
+  },
+  "block.stoneworks.cobbled_quartz_slab": {
+    "en": "Cobbled Quartz Slab",
+    "en_changed": false,
+    "ja": "打ち欠いたクォーツハーフブロック"
+  },
+  "block.stoneworks.cobbled_quartz_stairs": {
+    "en": "Cobbled Quartz Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いたクォーツ階段"
+  },
+  "block.stoneworks.cobbled_quartz_wall": {
+    "en": "Cobbled Quartz Wall",
+    "en_changed": false,
+    "ja": "打ち欠いたクォーツ塀"
+  },
+  "block.stoneworks.cobbled_red_sandstone": {
+    "en": "Cobbled Red Sandstone",
+    "en_changed": false,
+    "ja": "打ち欠いた赤い砂岩"
+  },
+  "block.stoneworks.cobbled_red_sandstone_slab": {
+    "en": "Cobbled Red Sandstone Slab",
+    "en_changed": false,
+    "ja": "打ち欠いた赤い砂岩ハーフブロック"
+  },
+  "block.stoneworks.cobbled_red_sandstone_stairs": {
+    "en": "Cobbled Red Sandstone Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いた赤い砂岩階段"
+  },
+  "block.stoneworks.cobbled_red_sandstone_wall": {
+    "en": "Cobbled Red Sandstone Wall",
+    "en_changed": false,
+    "ja": "打ち欠いた赤い砂岩塀"
+  },
+  "block.stoneworks.cobbled_sandstone": {
+    "en": "Cobbled Sandstone",
+    "en_changed": false,
+    "ja": "打ち欠いた砂岩"
+  },
+  "block.stoneworks.cobbled_sandstone_slab": {
+    "en": "Cobbled Sandstone Slab",
+    "en_changed": false,
+    "ja": "打ち欠いた砂岩ハーフブロック"
+  },
+  "block.stoneworks.cobbled_sandstone_stairs": {
+    "en": "Cobbled Sandstone Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いた砂岩階段"
+  },
+  "block.stoneworks.cobbled_sandstone_wall": {
+    "en": "Cobbled Sandstone Wall",
+    "en_changed": false,
+    "ja": "打ち欠いた砂岩塀"
+  },
+  "block.stoneworks.cobbled_tuff": {
+    "en": "Cobbled Tuff",
+    "en_changed": false,
+    "ja": "打ち欠いた凝灰岩"
+  },
+  "block.stoneworks.cobbled_tuff_slab": {
+    "en": "Cobbled Tuff Slab",
+    "en_changed": false,
+    "ja": "打ち欠いた凝灰岩ハーフブロック"
+  },
+  "block.stoneworks.cobbled_tuff_stairs": {
+    "en": "Cobbled Tuff Stairs",
+    "en_changed": false,
+    "ja": "打ち欠いた凝灰岩階段"
+  },
+  "block.stoneworks.cobbled_tuff_wall": {
+    "en": "Cobbled Tuff Wall",
+    "en_changed": false,
+    "ja": "打ち欠いた凝灰岩塀"
+  },
+  "block.stoneworks.cracked_andesite_bricks": {
+    "en": "Cracked Andesite Bricks",
+    "en_changed": false,
+    "ja": "ひび割れた安山岩レンガ"
+  },
+  "block.stoneworks.cracked_andesite_tiles": {
+    "en": "Cracked Andesite Tiles",
+    "en_changed": false,
+    "ja": "ひび割れた安山岩タイル"
+  },
+  "block.stoneworks.cracked_basalt_bricks": {
+    "en": "Cracked Basalt Bricks",
+    "en_changed": false,
+    "ja": "ひび割れた玄武岩レンガ"
+  },
+  "block.stoneworks.cracked_basalt_tiles": {
+    "en": "Cracked Basalt Tiles",
+    "en_changed": false,
+    "ja": "ひび割れた玄武岩タイル"
+  },
+  "block.stoneworks.cracked_blackstone_tiles": {
+    "en": "Cracked Blackstone Tiles",
+    "en_changed": false,
+    "ja": "ひび割れたブラックストーンタイル"
+  },
+  "block.stoneworks.cracked_calcite_bricks": {
+    "en": "Cracked Calcite Bricks",
+    "en_changed": false,
+    "ja": "ひび割れた方解石レンガ"
+  },
+  "block.stoneworks.cracked_calcite_tiles": {
+    "en": "Cracked Calcite Tiles",
+    "en_changed": false,
+    "ja": "ひび割れた方解石タイル"
+  },
+  "block.stoneworks.cracked_dark_prismarine_bricks": {
+    "en": "Cracked Dark Prismarine Bricks",
+    "en_changed": false,
+    "ja": "ひび割れたダークプリズマリンレンガ"
+  },
+  "block.stoneworks.cracked_dark_prismarine_tiles": {
+    "en": "Cracked Dark Prismarine Tiles",
+    "en_changed": false,
+    "ja": "ひび割れたダークプリズマリンタイル"
+  },
+  "block.stoneworks.cracked_diorite_bricks": {
+    "en": "Cracked Diorite Bricks",
+    "en_changed": false,
+    "ja": "ひび割れた閃緑岩レンガ"
+  },
+  "block.stoneworks.cracked_diorite_tiles": {
+    "en": "Cracked Diorite Tiles",
+    "en_changed": false,
+    "ja": "ひび割れた閃緑岩タイル"
+  },
+  "block.stoneworks.cracked_end_stone_bricks": {
+    "en": "Cracked End Stone Bricks",
+    "en_changed": false,
+    "ja": "ひび割れたエンド石レンガ"
+  },
+  "block.stoneworks.cracked_end_stone_tiles": {
+    "en": "Cracked End Stone Tiles",
+    "en_changed": false,
+    "ja": "ひび割れたエンド石タイル"
+  },
+  "block.stoneworks.cracked_granite_bricks": {
+    "en": "Cracked Granite Bricks",
+    "en_changed": false,
+    "ja": "ひび割れた花崗岩レンガ"
+  },
+  "block.stoneworks.cracked_granite_tiles": {
+    "en": "Cracked Granite Tiles",
+    "en_changed": false,
+    "ja": "ひび割れた花崗岩タイル"
+  },
+  "block.stoneworks.cracked_netherrack_bricks": {
+    "en": "Cracked Netherrack Bricks",
+    "en_changed": false,
+    "ja": "ひび割れたネザーラックレンガ"
+  },
+  "block.stoneworks.cracked_prismarine_bricks": {
+    "en": "Cracked Prismarine Bricks",
+    "en_changed": false,
+    "ja": "ひび割れたプリズマリンレンガ"
+  },
+  "block.stoneworks.cracked_prismarine_tiles": {
+    "en": "Cracked Prismarine Tiles",
+    "en_changed": false,
+    "ja": "ひび割れたプリズマリンタイル"
+  },
+  "block.stoneworks.cracked_purpur_bricks": {
+    "en": "Cracked Purpur Bricks",
+    "en_changed": false,
+    "ja": "ひび割れたプルプァレンガ"
+  },
+  "block.stoneworks.cracked_purpur_tiles": {
+    "en": "Cracked Purpur Tiles",
+    "en_changed": false,
+    "ja": "ひび割れたプルプァタイル"
+  },
+  "block.stoneworks.cracked_quartz_bricks": {
+    "en": "Cracked Quartz Bricks",
+    "en_changed": false,
+    "ja": "ひび割れたクォーツレンガ"
+  },
+  "block.stoneworks.cracked_quartz_tiles": {
+    "en": "Cracked Quartz Tiles",
+    "en_changed": false,
+    "ja": "ひび割れたクォーツタイル"
+  },
+  "block.stoneworks.cracked_red_sandstone_bricks": {
+    "en": "Cracked Red Sandstone Bricks",
+    "en_changed": false,
+    "ja": "ひび割れた赤い砂岩レンガ"
+  },
+  "block.stoneworks.cracked_red_sandstone_tiles": {
+    "en": "Cracked Red Sandstone Tiles",
+    "en_changed": false,
+    "ja": "ひび割れた赤い砂岩タイル"
+  },
+  "block.stoneworks.cracked_sandstone_bricks": {
+    "en": "Cracked Sandstone Bricks",
+    "en_changed": false,
+    "ja": "ひび割れた砂岩レンガ"
+  },
+  "block.stoneworks.cracked_sandstone_tiles": {
+    "en": "Cracked Sandstone Tiles",
+    "en_changed": false,
+    "ja": "ひび割れた砂岩タイル"
+  },
+  "block.stoneworks.cracked_stone_tiles": {
+    "en": "Cracked Stone Tiles",
+    "en_changed": false,
+    "ja": "ひび割れた石タイル"
+  },
+  "block.stoneworks.cracked_tuff_bricks": {
+    "en": "Cracked Tuff Bricks",
+    "en_changed": false,
+    "ja": "ひび割れた凝灰岩レンガ"
+  },
+  "block.stoneworks.cracked_tuff_tiles": {
+    "en": "Cracked Tuff Tiles",
+    "en_changed": false,
+    "ja": "ひび割れた凝灰岩タイル"
+  },
+  "block.stoneworks.dark_prismarine_brick_slab": {
+    "en": "Dark Prismarine Brick Slab",
+    "en_changed": false,
+    "ja": "ダークプリズマリンレンガのハーフブロック"
+  },
+  "block.stoneworks.dark_prismarine_brick_stairs": {
+    "en": "Dark Prismarine Brick Stairs",
+    "en_changed": false,
+    "ja": "ダークプリズマリンレンガの階段"
+  },
+  "block.stoneworks.dark_prismarine_brick_wall": {
+    "en": "Dark Prismarine Brick Wall",
+    "en_changed": false,
+    "ja": "ダークプリズマリンレンガの塀"
+  },
+  "block.stoneworks.dark_prismarine_bricks": {
+    "en": "Dark Prismarine Bricks",
+    "en_changed": false,
+    "ja": "ダークプリズマリンレンガ"
+  },
+  "block.stoneworks.dark_prismarine_pillar": {
+    "en": "Dark Prismarine Pillar",
+    "en_changed": false,
+    "ja": "ダークプリズマリン柱"
+  },
+  "block.stoneworks.dark_prismarine_plate_slab": {
+    "en": "Dark Prismarine Plate Slab",
+    "en_changed": false,
+    "ja": "ダークプリズマリンプレートハーフブロック"
+  },
+  "block.stoneworks.dark_prismarine_plate_stairs": {
+    "en": "Dark Prismarine Plate Stairs",
+    "en_changed": false,
+    "ja": "ダークプリズマリンプレート階段"
+  },
+  "block.stoneworks.dark_prismarine_plate_wall": {
+    "en": "Dark Prismarine Plate Wall",
+    "en_changed": false,
+    "ja": "ダークプリズマリンプレート塀"
+  },
+  "block.stoneworks.dark_prismarine_plates": {
+    "en": "Dark Prismarine Plates",
+    "en_changed": false,
+    "ja": "ダークプリズマリンプレート"
+  },
+  "block.stoneworks.dark_prismarine_shingle_slab": {
+    "en": "Dark Prismarine Shingle Slab",
+    "en_changed": false,
+    "ja": "ダークプリズマリン段葺きハーフブロック"
+  },
+  "block.stoneworks.dark_prismarine_shingle_stairs": {
+    "en": "Dark Prismarine Shingle Stairs",
+    "en_changed": false,
+    "ja": "ダークプリズマリン段葺き階段"
+  },
+  "block.stoneworks.dark_prismarine_shingle_wall": {
+    "en": "Dark Prismarine Shingle Wall",
+    "en_changed": false,
+    "ja": "ダークプリズマリン段葺き塀"
+  },
+  "block.stoneworks.dark_prismarine_shingles": {
+    "en": "Dark Prismarine Shingles",
+    "en_changed": false,
+    "ja": "ダークプリズマリン段葺き"
+  },
+  "block.stoneworks.dark_prismarine_tile_slab": {
+    "en": "Dark Prismarine Tile Slab",
+    "en_changed": false,
+    "ja": "ダークプリズマリンタイルハーフブロック"
+  },
+  "block.stoneworks.dark_prismarine_tile_stairs": {
+    "en": "Dark Prismarine Tile Stairs",
+    "en_changed": false,
+    "ja": "ダークプリズマリンタイル階段"
+  },
+  "block.stoneworks.dark_prismarine_tile_wall": {
+    "en": "Dark Prismarine Tile Wall",
+    "en_changed": false,
+    "ja": "ダークプリズマリンタイル塀"
+  },
+  "block.stoneworks.dark_prismarine_tiles": {
+    "en": "Dark Prismarine Tiles",
+    "en_changed": false,
+    "ja": "ダークプリズマリンタイル"
+  },
+  "block.stoneworks.deepslate_paver_slab": {
+    "en": "Deepslate Paver Slab",
+    "en_changed": false,
+    "ja": "深層岩舗装材ハーフブロック"
+  },
+  "block.stoneworks.deepslate_paver_stairs": {
+    "en": "Deepslate Paver Stairs",
+    "en_changed": false,
+    "ja": "深層岩舗装材階段"
+  },
+  "block.stoneworks.deepslate_paver_wall": {
+    "en": "Deepslate Paver Wall",
+    "en_changed": false,
+    "ja": "深層岩舗装材塀"
+  },
+  "block.stoneworks.deepslate_pavers": {
+    "en": "Deepslate Pavers",
+    "en_changed": false,
+    "ja": "深層岩舗装材"
+  },
+  "block.stoneworks.deepslate_pillar": {
+    "en": "Deepslate Pillar",
+    "en_changed": false,
+    "ja": "深層岩柱"
+  },
+  "block.stoneworks.deepslate_plate_slab": {
+    "en": "Deepslate Plate Slab",
+    "en_changed": false,
+    "ja": "深層岩プレートハーフブロック"
+  },
+  "block.stoneworks.deepslate_plate_stairs": {
+    "en": "Deepslate Plate Stairs",
+    "en_changed": false,
+    "ja": "深層岩プレート階段"
+  },
+  "block.stoneworks.deepslate_plate_wall": {
+    "en": "Deepslate Plate Wall",
+    "en_changed": false,
+    "ja": "深層岩プレート塀"
+  },
+  "block.stoneworks.deepslate_plates": {
+    "en": "Deepslate Plates",
+    "en_changed": false,
+    "ja": "深層岩プレート"
+  },
+  "block.stoneworks.deepslate_shingle_slab": {
+    "en": "Deepslate Shingle Slab",
+    "en_changed": false,
+    "ja": "深層岩段葺きハーフブロック"
+  },
+  "block.stoneworks.deepslate_shingle_stairs": {
+    "en": "Deepslate Shingle Stairs",
+    "en_changed": false,
+    "ja": "深層岩段葺き階段"
+  },
+  "block.stoneworks.deepslate_shingle_wall": {
+    "en": "Deepslate Shingle Wall",
+    "en_changed": false,
+    "ja": "深層岩段葺き塀"
+  },
+  "block.stoneworks.deepslate_shingles": {
+    "en": "Deepslate Shingles",
+    "en_changed": false,
+    "ja": "深層岩段葺き"
+  },
+  "block.stoneworks.diorite_brick_slab": {
+    "en": "Diorite Brick Slab",
+    "en_changed": false,
+    "ja": "閃緑岩レンガのハーフブロック"
+  },
+  "block.stoneworks.diorite_brick_stairs": {
+    "en": "Diorite Brick Stairs",
+    "en_changed": false,
+    "ja": "閃緑岩レンガの階段"
+  },
+  "block.stoneworks.diorite_brick_wall": {
+    "en": "Diorite Brick Wall",
+    "en_changed": false,
+    "ja": "閃緑岩レンガの塀"
+  },
+  "block.stoneworks.diorite_bricks": {
+    "en": "Diorite Bricks",
+    "en_changed": false,
+    "ja": "閃緑岩レンガ"
+  },
+  "block.stoneworks.diorite_paver_slab": {
+    "en": "Diorite Paver Slab",
+    "en_changed": false,
+    "ja": "閃緑岩舗装材ハーフブロック"
+  },
+  "block.stoneworks.diorite_paver_stairs": {
+    "en": "Diorite Paver Stairs",
+    "en_changed": false,
+    "ja": "閃緑岩舗装材階段"
+  },
+  "block.stoneworks.diorite_paver_wall": {
+    "en": "Diorite Paver Wall",
+    "en_changed": false,
+    "ja": "閃緑岩舗装材塀"
+  },
+  "block.stoneworks.diorite_pavers": {
+    "en": "Diorite Pavers",
+    "en_changed": false,
+    "ja": "閃緑岩舗装材"
+  },
+  "block.stoneworks.diorite_pillar": {
+    "en": "Diorite Pillar",
+    "en_changed": false,
+    "ja": "閃緑岩柱"
+  },
+  "block.stoneworks.diorite_plate_slab": {
+    "en": "Diorite Plate Slab",
+    "en_changed": false,
+    "ja": "閃緑岩プレートハーフブロック"
+  },
+  "block.stoneworks.diorite_plate_stairs": {
+    "en": "Diorite Plate Stairs",
+    "en_changed": false,
+    "ja": "閃緑岩プレート階段"
+  },
+  "block.stoneworks.diorite_plate_wall": {
+    "en": "Diorite Plate Wall",
+    "en_changed": false,
+    "ja": "閃緑岩プレート塀"
+  },
+  "block.stoneworks.diorite_plates": {
+    "en": "Diorite Plates",
+    "en_changed": false,
+    "ja": "閃緑岩プレート"
+  },
+  "block.stoneworks.diorite_shingle_slab": {
+    "en": "Diorite Shingle Slab",
+    "en_changed": false,
+    "ja": "閃緑岩段葺きハーフブロック"
+  },
+  "block.stoneworks.diorite_shingle_stairs": {
+    "en": "Diorite Shingle Stairs",
+    "en_changed": false,
+    "ja": "閃緑岩段葺き階段"
+  },
+  "block.stoneworks.diorite_shingle_wall": {
+    "en": "Diorite Shingle Wall",
+    "en_changed": false,
+    "ja": "閃緑岩段葺き塀"
+  },
+  "block.stoneworks.diorite_shingles": {
+    "en": "Diorite Shingles",
+    "en_changed": false,
+    "ja": "閃緑岩段葺き"
+  },
+  "block.stoneworks.diorite_tile_slab": {
+    "en": "Diorite Tile Slab",
+    "en_changed": false,
+    "ja": "閃緑岩タイルハーフブロック"
+  },
+  "block.stoneworks.diorite_tile_stairs": {
+    "en": "Diorite Tile Stairs",
+    "en_changed": false,
+    "ja": "閃緑岩タイル階段"
+  },
+  "block.stoneworks.diorite_tile_wall": {
+    "en": "Diorite Tile Wall",
+    "en_changed": false,
+    "ja": "閃緑岩タイル塀"
+  },
+  "block.stoneworks.diorite_tiles": {
+    "en": "Diorite Tiles",
+    "en_changed": false,
+    "ja": "閃緑岩タイル"
+  },
+  "block.stoneworks.end_stone_paver_slab": {
+    "en": "End Stone Paver Slab",
+    "en_changed": false,
+    "ja": "エンド石舗装材ハーフブロック"
+  },
+  "block.stoneworks.end_stone_paver_stairs": {
+    "en": "End Stone Paver Stairs",
+    "en_changed": false,
+    "ja": "エンド石舗装材階段"
+  },
+  "block.stoneworks.end_stone_paver_wall": {
+    "en": "End Stone Paver Wall",
+    "en_changed": false,
+    "ja": "エンド石舗装材塀"
+  },
+  "block.stoneworks.end_stone_pavers": {
+    "en": "End Stone Pavers",
+    "en_changed": false,
+    "ja": "エンド石舗装材"
+  },
+  "block.stoneworks.end_stone_pillar": {
+    "en": "End Stone Pillar",
+    "en_changed": false,
+    "ja": "エンド石柱"
+  },
+  "block.stoneworks.end_stone_plate_slab": {
+    "en": "End Stone Plate Slab",
+    "en_changed": false,
+    "ja": "エンド石プレートハーフブロック"
+  },
+  "block.stoneworks.end_stone_plate_stairs": {
+    "en": "End Stone Plate Stairs",
+    "en_changed": false,
+    "ja": "エンド石プレート階段"
+  },
+  "block.stoneworks.end_stone_plate_wall": {
+    "en": "End Stone Plate Wall",
+    "en_changed": false,
+    "ja": "エンド石プレート塀"
+  },
+  "block.stoneworks.end_stone_plates": {
+    "en": "End Stone Plates",
+    "en_changed": false,
+    "ja": "エンド石プレート"
+  },
+  "block.stoneworks.end_stone_shingle_slab": {
+    "en": "End Stone Shingle Slab",
+    "en_changed": false,
+    "ja": "エンド石段葺きハーフブロック"
+  },
+  "block.stoneworks.end_stone_shingle_stairs": {
+    "en": "End Stone Shingle Stairs",
+    "en_changed": false,
+    "ja": "エンド石段葺き階段"
+  },
+  "block.stoneworks.end_stone_shingle_wall": {
+    "en": "End Stone Shingle Wall",
+    "en_changed": false,
+    "ja": "エンド石段葺き塀"
+  },
+  "block.stoneworks.end_stone_shingles": {
+    "en": "End Stone Shingles",
+    "en_changed": false,
+    "ja": "エンド石段葺き"
+  },
+  "block.stoneworks.end_stone_tile_slab": {
+    "en": "End Stone Tile Slab",
+    "en_changed": false,
+    "ja": "エンド石タイルハーフブロック"
+  },
+  "block.stoneworks.end_stone_tile_stairs": {
+    "en": "End Stone Tile Stairs",
+    "en_changed": false,
+    "ja": "エンド石タイル階段"
+  },
+  "block.stoneworks.end_stone_tile_wall": {
+    "en": "End Stone Tile Wall",
+    "en_changed": false,
+    "ja": "エンド石タイル塀"
+  },
+  "block.stoneworks.end_stone_tiles": {
+    "en": "End Stone Tiles",
+    "en_changed": false,
+    "ja": "エンド石タイル"
+  },
+  "block.stoneworks.granite_brick_slab": {
+    "en": "Granite Brick Slab",
+    "en_changed": false,
+    "ja": "花崗岩レンガのハーフブロック"
+  },
+  "block.stoneworks.granite_brick_stairs": {
+    "en": "Granite Brick Stairs",
+    "en_changed": false,
+    "ja": "花崗岩レンガの階段"
+  },
+  "block.stoneworks.granite_brick_wall": {
+    "en": "Granite Brick Wall",
+    "en_changed": false,
+    "ja": "花崗岩レンガの塀"
+  },
+  "block.stoneworks.granite_bricks": {
+    "en": "Granite Bricks",
+    "en_changed": false,
+    "ja": "花崗岩レンガ"
+  },
+  "block.stoneworks.granite_paver_slab": {
+    "en": "Granite Paver Slab",
+    "en_changed": false,
+    "ja": "花崗岩舗装材ハーフブロック"
+  },
+  "block.stoneworks.granite_paver_stairs": {
+    "en": "Granite Paver Stairs",
+    "en_changed": false,
+    "ja": "花崗岩舗装材階段"
+  },
+  "block.stoneworks.granite_paver_wall": {
+    "en": "Granite Paver Wall",
+    "en_changed": false,
+    "ja": "花崗岩舗装材塀"
+  },
+  "block.stoneworks.granite_pavers": {
+    "en": "Granite Pavers",
+    "en_changed": false,
+    "ja": "花崗岩舗装材"
+  },
+  "block.stoneworks.granite_pillar": {
+    "en": "Granite Pillar",
+    "en_changed": false,
+    "ja": "花崗岩柱"
+  },
+  "block.stoneworks.granite_plate_slab": {
+    "en": "Granite Plate Slab",
+    "en_changed": false,
+    "ja": "花崗岩プレートハーフブロック"
+  },
+  "block.stoneworks.granite_plate_stairs": {
+    "en": "Granite Plate Stairs",
+    "en_changed": false,
+    "ja": "花崗岩プレート階段"
+  },
+  "block.stoneworks.granite_plate_wall": {
+    "en": "Granite Plate Wall",
+    "en_changed": false,
+    "ja": "花崗岩プレート塀"
+  },
+  "block.stoneworks.granite_plates": {
+    "en": "Granite Plates",
+    "en_changed": false,
+    "ja": "花崗岩プレート"
+  },
+  "block.stoneworks.granite_shingle_slab": {
+    "en": "Granite Shingle Slab",
+    "en_changed": false,
+    "ja": "花崗岩段葺きハーフブロック"
+  },
+  "block.stoneworks.granite_shingle_stairs": {
+    "en": "Granite Shingle Stairs",
+    "en_changed": false,
+    "ja": "花崗岩段葺き階段"
+  },
+  "block.stoneworks.granite_shingle_wall": {
+    "en": "Granite Shingle Wall",
+    "en_changed": false,
+    "ja": "花崗岩段葺き塀"
+  },
+  "block.stoneworks.granite_shingles": {
+    "en": "Granite Shingles",
+    "en_changed": false,
+    "ja": "花崗岩段葺き"
+  },
+  "block.stoneworks.granite_tile_slab": {
+    "en": "Granite Tile Slab",
+    "en_changed": false,
+    "ja": "花崗岩タイルハーフブロック"
+  },
+  "block.stoneworks.granite_tile_stairs": {
+    "en": "Granite Tile Stairs",
+    "en_changed": false,
+    "ja": "花崗岩タイル階段"
+  },
+  "block.stoneworks.granite_tile_wall": {
+    "en": "Granite Tile Wall",
+    "en_changed": false,
+    "ja": "花崗岩タイル塀"
+  },
+  "block.stoneworks.granite_tiles": {
+    "en": "Granite Tiles",
+    "en_changed": false,
+    "ja": "花崗岩タイル"
+  },
+  "block.stoneworks.mossy_andesite_brick_slab": {
+    "en": "Mossy Andesite Brick Slab",
+    "en_changed": false,
+    "ja": "苔むした安山岩レンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_andesite_brick_stairs": {
+    "en": "Mossy Andesite Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むした安山岩レンガの階段"
+  },
+  "block.stoneworks.mossy_andesite_brick_wall": {
+    "en": "Mossy Andesite Brick Wall",
+    "en_changed": false,
+    "ja": "苔むした安山岩レンガの塀"
+  },
+  "block.stoneworks.mossy_andesite_bricks": {
+    "en": "Mossy Andesite Bricks",
+    "en_changed": false,
+    "ja": "苔むした安山岩レンガ"
+  },
+  "block.stoneworks.mossy_basalt_brick_slab": {
+    "en": "Mossy Basalt Brick Slab",
+    "en_changed": false,
+    "ja": "苔むした玄武岩レンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_basalt_brick_stairs": {
+    "en": "Mossy Basalt Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むした玄武岩レンガの階段"
+  },
+  "block.stoneworks.mossy_basalt_brick_wall": {
+    "en": "Mossy Basalt Brick Wall",
+    "en_changed": false,
+    "ja": "苔むした玄武岩レンガの塀"
+  },
+  "block.stoneworks.mossy_basalt_bricks": {
+    "en": "Mossy Basalt Bricks",
+    "en_changed": false,
+    "ja": "苔むした玄武岩レンガ"
+  },
+  "block.stoneworks.mossy_blackstone_brick_slab": {
+    "en": "Mossy Blackstone Brick Slab",
+    "en_changed": false,
+    "ja": "苔むしたブラックストーンレンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_blackstone_brick_stairs": {
+    "en": "Mossy Blackstone Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むしたブラックストーンレンガの階段"
+  },
+  "block.stoneworks.mossy_blackstone_brick_wall": {
+    "en": "Mossy Blackstone Brick Wall",
+    "en_changed": false,
+    "ja": "苔むしたブラックストーンレンガの塀"
+  },
+  "block.stoneworks.mossy_blackstone_bricks": {
+    "en": "Mossy Blackstone Bricks",
+    "en_changed": false,
+    "ja": "苔むしたブラックストーンレンガ"
+  },
+  "block.stoneworks.mossy_calcite_brick_slab": {
+    "en": "Mossy Calcite Brick Slab",
+    "en_changed": false,
+    "ja": "苔むした方解石レンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_calcite_brick_stairs": {
+    "en": "Mossy Calcite Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むした方解石レンガの階段"
+  },
+  "block.stoneworks.mossy_calcite_brick_wall": {
+    "en": "Mossy Calcite Brick Wall",
+    "en_changed": false,
+    "ja": "苔むした方解石レンガの塀"
+  },
+  "block.stoneworks.mossy_calcite_bricks": {
+    "en": "Mossy Calcite Bricks",
+    "en_changed": false,
+    "ja": "苔むした方解石レンガ"
+  },
+  "block.stoneworks.mossy_cobbled_andesite": {
+    "en": "Mossy Cobbled Andesite",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた安山岩"
+  },
+  "block.stoneworks.mossy_cobbled_andesite_slab": {
+    "en": "Mossy Cobbled Andesite Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた安山岩ハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_andesite_stairs": {
+    "en": "Mossy Cobbled Andesite Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた安山岩階段"
+  },
+  "block.stoneworks.mossy_cobbled_andesite_wall": {
+    "en": "Mossy Cobbled Andesite Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた安山岩塀"
+  },
+  "block.stoneworks.mossy_cobbled_basalt": {
+    "en": "Mossy Cobbled Basalt",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた玄武岩"
+  },
+  "block.stoneworks.mossy_cobbled_basalt_slab": {
+    "en": "Mossy Cobbled Basalt Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた玄武岩ハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_basalt_stairs": {
+    "en": "Mossy Cobbled Basalt Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた玄武岩階段"
+  },
+  "block.stoneworks.mossy_cobbled_basalt_wall": {
+    "en": "Mossy Cobbled Basalt Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた玄武岩塀"
+  },
+  "block.stoneworks.mossy_cobbled_blackstone": {
+    "en": "Mossy Cobbled Blackstone",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたブラックストーン"
+  },
+  "block.stoneworks.mossy_cobbled_blackstone_slab": {
+    "en": "Mossy Cobbled Blackstone Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたブラックストーンハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_blackstone_stairs": {
+    "en": "Mossy Cobbled Blackstone Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたブラックストーン階段"
+  },
+  "block.stoneworks.mossy_cobbled_blackstone_wall": {
+    "en": "Mossy Cobbled Blackstone Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたブラックストーン塀"
+  },
+  "block.stoneworks.mossy_cobbled_calcite": {
+    "en": "Mossy Cobbled Calcite",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた方解石"
+  },
+  "block.stoneworks.mossy_cobbled_calcite_slab": {
+    "en": "Mossy Cobbled Calcite Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた方解石ハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_calcite_stairs": {
+    "en": "Mossy Cobbled Calcite Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた方解石階段"
+  },
+  "block.stoneworks.mossy_cobbled_calcite_wall": {
+    "en": "Mossy Cobbled Calcite Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた方解石塀"
+  },
+  "block.stoneworks.mossy_cobbled_dark_prismarine": {
+    "en": "Mossy Cobbled Dark Prismarine",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたダークプリズマリン"
+  },
+  "block.stoneworks.mossy_cobbled_dark_prismarine_slab": {
+    "en": "Mossy Cobbled Dark Prismarine Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたダークプリズマリンハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_dark_prismarine_stairs": {
+    "en": "Mossy Cobbled Dark Prismarine Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたダークプリズマリン階段"
+  },
+  "block.stoneworks.mossy_cobbled_dark_prismarine_wall": {
+    "en": "Mossy Cobbled Dark Prismarine Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたダークプリズマリン塀"
+  },
+  "block.stoneworks.mossy_cobbled_deepslate": {
+    "en": "Mossy Cobbled Deepslate",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた深層岩"
+  },
+  "block.stoneworks.mossy_cobbled_deepslate_slab": {
+    "en": "Mossy Cobbled Deepslate Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた深層岩ハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_deepslate_stairs": {
+    "en": "Mossy Cobbled Deepslate Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた深層岩階段"
+  },
+  "block.stoneworks.mossy_cobbled_deepslate_wall": {
+    "en": "Mossy Cobbled Deepslate Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた深層岩塀"
+  },
+  "block.stoneworks.mossy_cobbled_diorite": {
+    "en": "Mossy Cobbled Diorite",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた閃緑岩"
+  },
+  "block.stoneworks.mossy_cobbled_diorite_slab": {
+    "en": "Mossy Cobbled Diorite Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた閃緑岩ハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_diorite_stairs": {
+    "en": "Mossy Cobbled Diorite Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた閃緑岩階段"
+  },
+  "block.stoneworks.mossy_cobbled_diorite_wall": {
+    "en": "Mossy Cobbled Diorite Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた閃緑岩塀"
+  },
+  "block.stoneworks.mossy_cobbled_end_stone": {
+    "en": "Mossy Cobbled End Stone",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたエンド石"
+  },
+  "block.stoneworks.mossy_cobbled_end_stone_slab": {
+    "en": "Mossy Cobbled End Stone Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたエンド石ハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_end_stone_stairs": {
+    "en": "Mossy Cobbled End Stone Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたエンド石階段"
+  },
+  "block.stoneworks.mossy_cobbled_end_stone_wall": {
+    "en": "Mossy Cobbled End Stone Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたエンド石塀"
+  },
+  "block.stoneworks.mossy_cobbled_granite": {
+    "en": "Mossy Cobbled Granite",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた花崗岩"
+  },
+  "block.stoneworks.mossy_cobbled_granite_slab": {
+    "en": "Mossy Cobbled Granite Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた花崗岩ハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_granite_stairs": {
+    "en": "Mossy Cobbled Granite Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた花崗岩階段"
+  },
+  "block.stoneworks.mossy_cobbled_granite_wall": {
+    "en": "Mossy Cobbled Granite Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた花崗岩塀"
+  },
+  "block.stoneworks.mossy_cobbled_netherrack": {
+    "en": "Mossy Cobbled Netherrack",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたネザーラック"
+  },
+  "block.stoneworks.mossy_cobbled_netherrack_slab": {
+    "en": "Mossy Cobbled Netherrack Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたネザーラックハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_netherrack_stairs": {
+    "en": "Mossy Cobbled Netherrack Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたネザーラック階段"
+  },
+  "block.stoneworks.mossy_cobbled_netherrack_wall": {
+    "en": "Mossy Cobbled Netherrack Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたネザーラック塀"
+  },
+  "block.stoneworks.mossy_cobbled_prismarine": {
+    "en": "Mossy Cobbled Prismarine",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたプリズマリン"
+  },
+  "block.stoneworks.mossy_cobbled_prismarine_slab": {
+    "en": "Mossy Cobbled Prismarine Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたプリズマリンハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_prismarine_stairs": {
+    "en": "Mossy Cobbled Prismarine Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたプリズマリン階段"
+  },
+  "block.stoneworks.mossy_cobbled_prismarine_wall": {
+    "en": "Mossy Cobbled Prismarine Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたプリズマリン塀"
+  },
+  "block.stoneworks.mossy_cobbled_purpur": {
+    "en": "Mossy Cobbled Purpur",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたプルプァ"
+  },
+  "block.stoneworks.mossy_cobbled_purpur_slab": {
+    "en": "Mossy Cobbled Purpur Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたプルプァハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_purpur_stairs": {
+    "en": "Mossy Cobbled Purpur Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたプルプァ階段"
+  },
+  "block.stoneworks.mossy_cobbled_purpur_wall": {
+    "en": "Mossy Cobbled Purpur Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたプルプァ塀"
+  },
+  "block.stoneworks.mossy_cobbled_quartz": {
+    "en": "Mossy Cobbled Quartz",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたクォーツ"
+  },
+  "block.stoneworks.mossy_cobbled_quartz_slab": {
+    "en": "Mossy Cobbled Quartz Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたクォーツハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_quartz_stairs": {
+    "en": "Mossy Cobbled Quartz Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたクォーツ階段"
+  },
+  "block.stoneworks.mossy_cobbled_quartz_wall": {
+    "en": "Mossy Cobbled Quartz Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いたクォーツ塀"
+  },
+  "block.stoneworks.mossy_cobbled_red_sandstone": {
+    "en": "Mossy Cobbled Red Sandstone",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた赤い砂岩"
+  },
+  "block.stoneworks.mossy_cobbled_red_sandstone_slab": {
+    "en": "Mossy Cobbled Red Sandstone Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた赤い砂岩ハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_red_sandstone_stairs": {
+    "en": "Mossy Cobbled Red Sandstone Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた赤い砂岩階段"
+  },
+  "block.stoneworks.mossy_cobbled_red_sandstone_wall": {
+    "en": "Mossy Cobbled Red Sandstone Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた赤い砂岩塀"
+  },
+  "block.stoneworks.mossy_cobbled_sandstone": {
+    "en": "Mossy Cobbled Sandstone",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた砂岩"
+  },
+  "block.stoneworks.mossy_cobbled_sandstone_slab": {
+    "en": "Mossy Cobbled Sandstone Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた砂岩ハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_sandstone_stairs": {
+    "en": "Mossy Cobbled Sandstone Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた砂岩階段"
+  },
+  "block.stoneworks.mossy_cobbled_sandstone_wall": {
+    "en": "Mossy Cobbled Sandstone Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた砂岩塀"
+  },
+  "block.stoneworks.mossy_cobbled_tuff": {
+    "en": "Mossy Cobbled Tuff",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた凝灰岩"
+  },
+  "block.stoneworks.mossy_cobbled_tuff_slab": {
+    "en": "Mossy Cobbled Tuff Slab",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた凝灰岩ハーフブロック"
+  },
+  "block.stoneworks.mossy_cobbled_tuff_stairs": {
+    "en": "Mossy Cobbled Tuff Stairs",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた凝灰岩階段"
+  },
+  "block.stoneworks.mossy_cobbled_tuff_wall": {
+    "en": "Mossy Cobbled Tuff Wall",
+    "en_changed": false,
+    "ja": "苔むした打ち欠いた凝灰岩塀"
+  },
+  "block.stoneworks.mossy_dark_prismarine_brick_slab": {
+    "en": "Mossy Dark Prismarine Brick Slab",
+    "en_changed": false,
+    "ja": "苔むしたダークプリズマリンレンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_dark_prismarine_brick_stairs": {
+    "en": "Mossy Dark Prismarine Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むしたダークプリズマリンレンガの階段"
+  },
+  "block.stoneworks.mossy_dark_prismarine_brick_wall": {
+    "en": "Mossy Dark Prismarine Brick Wall",
+    "en_changed": false,
+    "ja": "苔むしたダークプリズマリンレンガの塀"
+  },
+  "block.stoneworks.mossy_dark_prismarine_bricks": {
+    "en": "Mossy Dark Prismarine Bricks",
+    "en_changed": false,
+    "ja": "苔むしたダークプリズマリンレンガ"
+  },
+  "block.stoneworks.mossy_deepslate_brick_slab": {
+    "en": "Mossy Deepslate Brick Slab",
+    "en_changed": false,
+    "ja": "苔むした深層岩レンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_deepslate_brick_stairs": {
+    "en": "Mossy Deepslate Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むした深層岩レンガの階段"
+  },
+  "block.stoneworks.mossy_deepslate_brick_wall": {
+    "en": "Mossy Deepslate Brick Wall",
+    "en_changed": false,
+    "ja": "苔むした深層岩レンガの塀"
+  },
+  "block.stoneworks.mossy_deepslate_bricks": {
+    "en": "Mossy Deepslate Bricks",
+    "en_changed": false,
+    "ja": "苔むした深層岩レンガ"
+  },
+  "block.stoneworks.mossy_diorite_brick_slab": {
+    "en": "Mossy Diorite Brick Slab",
+    "en_changed": false,
+    "ja": "苔むした閃緑岩レンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_diorite_brick_stairs": {
+    "en": "Mossy Diorite Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むした閃緑岩レンガの階段"
+  },
+  "block.stoneworks.mossy_diorite_brick_wall": {
+    "en": "Mossy Diorite Brick Wall",
+    "en_changed": false,
+    "ja": "苔むした閃緑岩レンガの塀"
+  },
+  "block.stoneworks.mossy_diorite_bricks": {
+    "en": "Mossy Diorite Bricks",
+    "en_changed": false,
+    "ja": "苔むした閃緑岩レンガ"
+  },
+  "block.stoneworks.mossy_end_stone_brick_slab": {
+    "en": "Mossy End Stone Brick Slab",
+    "en_changed": false,
+    "ja": "苔むしたエンド石レンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_end_stone_brick_stairs": {
+    "en": "Mossy End Stone Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むしたエンド石レンガの階段"
+  },
+  "block.stoneworks.mossy_end_stone_brick_wall": {
+    "en": "Mossy End Stone Brick Wall",
+    "en_changed": false,
+    "ja": "苔むしたエンド石レンガの塀"
+  },
+  "block.stoneworks.mossy_end_stone_bricks": {
+    "en": "Mossy End Stone Bricks",
+    "en_changed": false,
+    "ja": "苔むしたエンド石レンガ"
+  },
+  "block.stoneworks.mossy_granite_brick_slab": {
+    "en": "Mossy Granite Brick Slab",
+    "en_changed": false,
+    "ja": "苔むした花崗岩レンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_granite_brick_stairs": {
+    "en": "Mossy Granite Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むした花崗岩レンガの階段"
+  },
+  "block.stoneworks.mossy_granite_brick_wall": {
+    "en": "Mossy Granite Brick Wall",
+    "en_changed": false,
+    "ja": "苔むした花崗岩レンガの塀"
+  },
+  "block.stoneworks.mossy_granite_bricks": {
+    "en": "Mossy Granite Bricks",
+    "en_changed": false,
+    "ja": "苔むした花崗岩レンガ"
+  },
+  "block.stoneworks.mossy_netherrack_brick_slab": {
+    "en": "Mossy Netherrack Brick Slab",
+    "en_changed": false,
+    "ja": "苔むしたネザーラックレンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_netherrack_brick_stairs": {
+    "en": "Mossy Netherrack Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むしたネザーラックレンガの階段"
+  },
+  "block.stoneworks.mossy_netherrack_brick_wall": {
+    "en": "Mossy Netherrack Brick Wall",
+    "en_changed": false,
+    "ja": "苔むしたネザーラックレンガの塀"
+  },
+  "block.stoneworks.mossy_netherrack_bricks": {
+    "en": "Mossy Netherrack Bricks",
+    "en_changed": false,
+    "ja": "苔むしたネザーラックレンガ"
+  },
+  "block.stoneworks.mossy_prismarine_brick_slab": {
+    "en": "Mossy Prismarine Brick Slab",
+    "en_changed": false,
+    "ja": "苔むしたプリズマリンレンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_prismarine_brick_stairs": {
+    "en": "Mossy Prismarine Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むしたプリズマリンレンガの階段"
+  },
+  "block.stoneworks.mossy_prismarine_brick_wall": {
+    "en": "Mossy Prismarine Brick Wall",
+    "en_changed": false,
+    "ja": "苔むしたプリズマリンレンガの塀"
+  },
+  "block.stoneworks.mossy_prismarine_bricks": {
+    "en": "Mossy Prismarine Bricks",
+    "en_changed": false,
+    "ja": "苔むしたプリズマリンレンガ"
+  },
+  "block.stoneworks.mossy_purpur_brick_slab": {
+    "en": "Mossy Purpur Brick Slab",
+    "en_changed": false,
+    "ja": "苔むしたプルプァレンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_purpur_brick_stairs": {
+    "en": "Mossy Purpur Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むしたプルプァレンガの階段"
+  },
+  "block.stoneworks.mossy_purpur_brick_wall": {
+    "en": "Mossy Purpur Brick Wall",
+    "en_changed": false,
+    "ja": "苔むしたプルプァレンガの塀"
+  },
+  "block.stoneworks.mossy_purpur_bricks": {
+    "en": "Mossy Purpur Bricks",
+    "en_changed": false,
+    "ja": "苔むしたプルプァレンガ"
+  },
+  "block.stoneworks.mossy_quartz_brick_slab": {
+    "en": "Mossy Quartz Brick Slab",
+    "en_changed": false,
+    "ja": "苔むしたクォーツレンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_quartz_brick_stairs": {
+    "en": "Mossy Quartz Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むしたクォーツレンガの階段"
+  },
+  "block.stoneworks.mossy_quartz_brick_wall": {
+    "en": "Mossy Quartz Brick Wall",
+    "en_changed": false,
+    "ja": "苔むしたクォーツレンガの塀"
+  },
+  "block.stoneworks.mossy_quartz_bricks": {
+    "en": "Mossy Quartz Bricks",
+    "en_changed": false,
+    "ja": "苔むしたクォーツレンガ"
+  },
+  "block.stoneworks.mossy_red_sandstone_brick_slab": {
+    "en": "Mossy Red Sandstone Brick Slab",
+    "en_changed": false,
+    "ja": "苔むした赤い砂岩レンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_red_sandstone_brick_stairs": {
+    "en": "Mossy Red Sandstone Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むした赤い砂岩レンガの階段"
+  },
+  "block.stoneworks.mossy_red_sandstone_brick_wall": {
+    "en": "Mossy Red Sandstone Brick Wall",
+    "en_changed": false,
+    "ja": "苔むした赤い砂岩レンガの塀"
+  },
+  "block.stoneworks.mossy_red_sandstone_bricks": {
+    "en": "Mossy Red Sandstone Bricks",
+    "en_changed": false,
+    "ja": "苔むした赤い砂岩レンガ"
+  },
+  "block.stoneworks.mossy_sandstone_brick_slab": {
+    "en": "Mossy Sandstone Brick Slab",
+    "en_changed": false,
+    "ja": "苔むした砂岩レンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_sandstone_brick_stairs": {
+    "en": "Mossy Sandstone Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むした砂岩レンガの階段"
+  },
+  "block.stoneworks.mossy_sandstone_brick_wall": {
+    "en": "Mossy Sandstone Brick Wall",
+    "en_changed": false,
+    "ja": "苔むした砂岩レンガの塀"
+  },
+  "block.stoneworks.mossy_sandstone_bricks": {
+    "en": "Mossy Sandstone Bricks",
+    "en_changed": false,
+    "ja": "苔むした砂岩レンガ"
+  },
+  "block.stoneworks.mossy_tuff_brick_slab": {
+    "en": "Mossy Tuff Brick Slab",
+    "en_changed": false,
+    "ja": "苔むした凝灰岩レンガのハーフブロック"
+  },
+  "block.stoneworks.mossy_tuff_brick_stairs": {
+    "en": "Mossy Tuff Brick Stairs",
+    "en_changed": false,
+    "ja": "苔むした凝灰岩レンガの階段"
+  },
+  "block.stoneworks.mossy_tuff_brick_wall": {
+    "en": "Mossy Tuff Brick Wall",
+    "en_changed": false,
+    "ja": "苔むした凝灰岩レンガの塀"
+  },
+  "block.stoneworks.mossy_tuff_bricks": {
+    "en": "Mossy Tuff Bricks",
+    "en_changed": false,
+    "ja": "苔むした凝灰岩レンガ"
+  },
+  "block.stoneworks.nether_brick_paver_slab": {
+    "en": "Nether Brick Paver Slab",
+    "en_changed": false,
+    "ja": "ネザーレンガの舗装材ハーフブロック"
+  },
+  "block.stoneworks.nether_brick_paver_stairs": {
+    "en": "Nether Brick Paver Stairs",
+    "en_changed": false,
+    "ja": "ネザーレンガの舗装材階段"
+  },
+  "block.stoneworks.nether_brick_paver_wall": {
+    "en": "Nether Brick Paver Wall",
+    "en_changed": false,
+    "ja": "ネザーレンガの舗装材塀"
+  },
+  "block.stoneworks.nether_brick_pavers": {
+    "en": "Nether Brick Pavers",
+    "en_changed": false,
+    "ja": "ネザーレンガの舗装材"
+  },
+  "block.stoneworks.nether_brick_pillar": {
+    "en": "Nether Brick Pillar",
+    "en_changed": false,
+    "ja": "ネザーレンガの柱"
+  },
+  "block.stoneworks.nether_brick_plate_slab": {
+    "en": "Nether Brick Plate Slab",
+    "en_changed": false,
+    "ja": "ネザーレンガのプレートハーフブロック"
+  },
+  "block.stoneworks.nether_brick_plate_stairs": {
+    "en": "Nether Brick Plate Stairs",
+    "en_changed": false,
+    "ja": "ネザーレンガのプレート階段"
+  },
+  "block.stoneworks.nether_brick_plate_wall": {
+    "en": "Nether Brick Plate Wall",
+    "en_changed": false,
+    "ja": "ネザーレンガのプレート塀"
+  },
+  "block.stoneworks.nether_brick_plates": {
+    "en": "Nether Brick Plates",
+    "en_changed": false,
+    "ja": "ネザーレンガのプレート"
+  },
+  "block.stoneworks.nether_brick_shingle_slab": {
+    "en": "Nether Brick Shingle Slab",
+    "en_changed": false,
+    "ja": "ネザーレンガの段葺きハーフブロック"
+  },
+  "block.stoneworks.nether_brick_shingle_stairs": {
+    "en": "Nether Brick Shingle Stairs",
+    "en_changed": false,
+    "ja": "ネザーレンガの段葺き階段"
+  },
+  "block.stoneworks.nether_brick_shingle_wall": {
+    "en": "Nether Brick Shingle Wall",
+    "en_changed": false,
+    "ja": "ネザーレンガの段葺き塀"
+  },
+  "block.stoneworks.nether_brick_shingles": {
+    "en": "Nether Brick Shingles",
+    "en_changed": false,
+    "ja": "ネザーレンガの段葺き"
+  },
+  "block.stoneworks.netherrack_brick_slab": {
+    "en": "Netherrack Brick Slab",
+    "en_changed": false,
+    "ja": "ネザーラックレンガのハーフブロック"
+  },
+  "block.stoneworks.netherrack_brick_stairs": {
+    "en": "Netherrack Brick Stairs",
+    "en_changed": false,
+    "ja": "ネザーラックレンガの階段"
+  },
+  "block.stoneworks.netherrack_brick_wall": {
+    "en": "Netherrack Brick Wall",
+    "en_changed": false,
+    "ja": "ネザーラックレンガの塀"
+  },
+  "block.stoneworks.netherrack_bricks": {
+    "en": "Netherrack Bricks",
+    "en_changed": false,
+    "ja": "ネザーラックレンガ"
+  },
+  "block.stoneworks.polished_calcite": {
+    "en": "Polished Calcite",
+    "en_changed": false,
+    "ja": "磨かれた方解石"
+  },
+  "block.stoneworks.polished_calcite_slab": {
+    "en": "Polished Calcite Slab",
+    "en_changed": false,
+    "ja": "磨かれた方解石ハーフブロック"
+  },
+  "block.stoneworks.polished_calcite_stairs": {
+    "en": "Polished Calcite Stairs",
+    "en_changed": false,
+    "ja": "磨かれた方解石階段"
+  },
+  "block.stoneworks.polished_calcite_wall": {
+    "en": "Polished Calcite Wall",
+    "en_changed": false,
+    "ja": "磨かれた方解石塀"
+  },
+  "block.stoneworks.polished_dark_prismarine": {
+    "en": "Polished Dark Prismarine",
+    "en_changed": false,
+    "ja": "磨かれたダークプリズマリン"
+  },
+  "block.stoneworks.polished_dark_prismarine_slab": {
+    "en": "Polished Dark Prismarine Slab",
+    "en_changed": false,
+    "ja": "磨かれたダークプリズマリンハーフブロック"
+  },
+  "block.stoneworks.polished_dark_prismarine_stairs": {
+    "en": "Polished Dark Prismarine Stairs",
+    "en_changed": false,
+    "ja": "磨かれたダークプリズマリン階段"
+  },
+  "block.stoneworks.polished_dark_prismarine_wall": {
+    "en": "Polished Dark Prismarine Wall",
+    "en_changed": false,
+    "ja": "磨かれたダークプリズマリン塀"
+  },
+  "block.stoneworks.polished_end_stone": {
+    "en": "Polished End Stone",
+    "en_changed": false,
+    "ja": "磨かれたエンド石"
+  },
+  "block.stoneworks.polished_end_stone_slab": {
+    "en": "Polished End Stone Slab",
+    "en_changed": false,
+    "ja": "磨かれたエンド石ハーフブロック"
+  },
+  "block.stoneworks.polished_end_stone_stairs": {
+    "en": "Polished End Stone Stairs",
+    "en_changed": false,
+    "ja": "磨かれたエンド石階段"
+  },
+  "block.stoneworks.polished_end_stone_wall": {
+    "en": "Polished End Stone Wall",
+    "en_changed": false,
+    "ja": "磨かれたエンド石塀"
+  },
+  "block.stoneworks.polished_netherrack": {
+    "en": "Polished Netherrack",
+    "en_changed": false,
+    "ja": "磨かれたネザーラック"
+  },
+  "block.stoneworks.polished_netherrack_slab": {
+    "en": "Polished Netherrack Slab",
+    "en_changed": false,
+    "ja": "磨かれたネザーラックハーフブロック"
+  },
+  "block.stoneworks.polished_netherrack_stairs": {
+    "en": "Polished Netherrack Stairs",
+    "en_changed": false,
+    "ja": "磨かれたネザーラック階段"
+  },
+  "block.stoneworks.polished_netherrack_wall": {
+    "en": "Polished Netherrack Wall",
+    "en_changed": false,
+    "ja": "磨かれたネザーラック塀"
+  },
+  "block.stoneworks.polished_prismarine": {
+    "en": "Polished Prismarine",
+    "en_changed": false,
+    "ja": "磨かれたプリズマリン"
+  },
+  "block.stoneworks.polished_prismarine_slab": {
+    "en": "Polished Prismarine Slab",
+    "en_changed": false,
+    "ja": "磨かれたプリズマリンハーフブロック"
+  },
+  "block.stoneworks.polished_prismarine_stairs": {
+    "en": "Polished Prismarine Stairs",
+    "en_changed": false,
+    "ja": "磨かれたプリズマリン階段"
+  },
+  "block.stoneworks.polished_prismarine_wall": {
+    "en": "Polished Prismarine Wall",
+    "en_changed": false,
+    "ja": "磨かれたプリズマリン塀"
+  },
+  "block.stoneworks.polished_purpur": {
+    "en": "Polished Purpur",
+    "en_changed": false,
+    "ja": "磨かれたプルプァ"
+  },
+  "block.stoneworks.polished_purpur_slab": {
+    "en": "Polished Purpur Slab",
+    "en_changed": false,
+    "ja": "磨かれたプルプァハーフブロック"
+  },
+  "block.stoneworks.polished_purpur_stairs": {
+    "en": "Polished Purpur Stairs",
+    "en_changed": false,
+    "ja": "磨かれたプルプァ階段"
+  },
+  "block.stoneworks.polished_purpur_wall": {
+    "en": "Polished Purpur Wall",
+    "en_changed": false,
+    "ja": "磨かれたプルプァ塀"
+  },
+  "block.stoneworks.polished_quartz": {
+    "en": "Polished Quartz",
+    "en_changed": false,
+    "ja": "磨かれたクォーツ"
+  },
+  "block.stoneworks.polished_quartz_slab": {
+    "en": "Polished Quartz Slab",
+    "en_changed": false,
+    "ja": "磨かれたクォーツハーフブロック"
+  },
+  "block.stoneworks.polished_quartz_stairs": {
+    "en": "Polished Quartz Stairs",
+    "en_changed": false,
+    "ja": "磨かれたクォーツ階段"
+  },
+  "block.stoneworks.polished_quartz_wall": {
+    "en": "Polished Quartz Wall",
+    "en_changed": false,
+    "ja": "磨かれたクォーツ塀"
+  },
+  "block.stoneworks.polished_tuff": {
+    "en": "Polished Tuff",
+    "en_changed": false,
+    "ja": "磨かれた凝灰岩"
+  },
+  "block.stoneworks.polished_tuff_slab": {
+    "en": "Polished Tuff Slab",
+    "en_changed": false,
+    "ja": "磨かれた凝灰岩ハーフブロック"
+  },
+  "block.stoneworks.polished_tuff_stairs": {
+    "en": "Polished Tuff Stairs",
+    "en_changed": false,
+    "ja": "磨かれた凝灰岩階段"
+  },
+  "block.stoneworks.polished_tuff_wall": {
+    "en": "Polished Tuff Wall",
+    "en_changed": false,
+    "ja": "磨かれた凝灰岩塀"
+  },
+  "block.stoneworks.prismarine_brick_slab": {
+    "en": "Prismarine Brick Slab",
+    "en_changed": false,
+    "ja": "プリズマリンレンガのハーフブロック"
+  },
+  "block.stoneworks.prismarine_brick_stairs": {
+    "en": "Prismarine Brick Stairs",
+    "en_changed": false,
+    "ja": "プリズマリンレンガの階段"
+  },
+  "block.stoneworks.prismarine_brick_wall": {
+    "en": "Prismarine Brick Wall",
+    "en_changed": false,
+    "ja": "プリズマリンレンガの塀"
+  },
+  "block.stoneworks.prismarine_bricks": {
+    "en": "Prismarine Bricks",
+    "en_changed": false,
+    "ja": "プリズマリンレンガ"
+  },
+  "block.stoneworks.prismarine_paver_slab": {
+    "en": "Prismarine Paver Slab",
+    "en_changed": false,
+    "ja": "プリズマリン舗装材ハーフブロック"
+  },
+  "block.stoneworks.prismarine_paver_stairs": {
+    "en": "Prismarine Paver Stairs",
+    "en_changed": false,
+    "ja": "プリズマリン舗装材階段"
+  },
+  "block.stoneworks.prismarine_paver_wall": {
+    "en": "Prismarine Paver Wall",
+    "en_changed": false,
+    "ja": "プリズマリン舗装材塀"
+  },
+  "block.stoneworks.prismarine_pavers": {
+    "en": "Prismarine Pavers",
+    "en_changed": false,
+    "ja": "プリズマリン舗装材"
+  },
+  "block.stoneworks.prismarine_pillar": {
+    "en": "Prismarine Pillar",
+    "en_changed": false,
+    "ja": "プリズマリン柱"
+  },
+  "block.stoneworks.prismarine_plate_slab": {
+    "en": "Prismarine Plate Slab",
+    "en_changed": false,
+    "ja": "プリズマリンプレートハーフブロック"
+  },
+  "block.stoneworks.prismarine_plate_stairs": {
+    "en": "Prismarine Plate Stairs",
+    "en_changed": false,
+    "ja": "プリズマリンプレート階段"
+  },
+  "block.stoneworks.prismarine_plate_wall": {
+    "en": "Prismarine Plate Wall",
+    "en_changed": false,
+    "ja": "プリズマリンプレート塀"
+  },
+  "block.stoneworks.prismarine_plates": {
+    "en": "Prismarine Plates",
+    "en_changed": false,
+    "ja": "プリズマリンプレート"
+  },
+  "block.stoneworks.prismarine_tile_slab": {
+    "en": "Prismarine Tile Slab",
+    "en_changed": false,
+    "ja": "プリズマリンタイルハーフブロック"
+  },
+  "block.stoneworks.prismarine_tile_stairs": {
+    "en": "Prismarine Tile Stairs",
+    "en_changed": false,
+    "ja": "プリズマリンタイル階段"
+  },
+  "block.stoneworks.prismarine_tile_wall": {
+    "en": "Prismarine Tile Wall",
+    "en_changed": false,
+    "ja": "プリズマリンタイル塀"
+  },
+  "block.stoneworks.prismarine_tiles": {
+    "en": "Prismarine Tiles",
+    "en_changed": false,
+    "ja": "プリズマリンタイル"
+  },
+  "block.stoneworks.purpur_brick_slab": {
+    "en": "Purpur Brick Slab",
+    "en_changed": false,
+    "ja": "プルプァレンガのハーフブロック"
+  },
+  "block.stoneworks.purpur_brick_stairs": {
+    "en": "Purpur Brick Stairs",
+    "en_changed": false,
+    "ja": "プルプァレンガの階段"
+  },
+  "block.stoneworks.purpur_brick_wall": {
+    "en": "Purpur Brick Wall",
+    "en_changed": false,
+    "ja": "プルプァレンガの塀"
+  },
+  "block.stoneworks.purpur_bricks": {
+    "en": "Purpur Bricks",
+    "en_changed": false,
+    "ja": "プルプァレンガ"
+  },
+  "block.stoneworks.purpur_paver_slab": {
+    "en": "Purpur Paver Slab",
+    "en_changed": false,
+    "ja": "プルプァ舗装材ハーフブロック"
+  },
+  "block.stoneworks.purpur_paver_stairs": {
+    "en": "Purpur Paver Stairs",
+    "en_changed": false,
+    "ja": "プルプァ舗装材階段"
+  },
+  "block.stoneworks.purpur_paver_wall": {
+    "en": "Purpur Paver Wall",
+    "en_changed": false,
+    "ja": "プルプァ舗装材塀"
+  },
+  "block.stoneworks.purpur_pavers": {
+    "en": "Purpur Pavers",
+    "en_changed": false,
+    "ja": "プルプァ舗装材"
+  },
+  "block.stoneworks.purpur_shingle_slab": {
+    "en": "Purpur Shingle Slab",
+    "en_changed": false,
+    "ja": "プルプァ段葺きハーフブロック"
+  },
+  "block.stoneworks.purpur_shingle_stairs": {
+    "en": "Purpur Shingle Stairs",
+    "en_changed": false,
+    "ja": "プルプァ段葺き階段"
+  },
+  "block.stoneworks.purpur_shingle_wall": {
+    "en": "Purpur Shingle Wall",
+    "en_changed": false,
+    "ja": "プルプァ段葺き塀"
+  },
+  "block.stoneworks.purpur_shingles": {
+    "en": "Purpur Shingles",
+    "en_changed": false,
+    "ja": "プルプァ段葺き"
+  },
+  "block.stoneworks.purpur_tile_slab": {
+    "en": "Purpur Tile Slab",
+    "en_changed": false,
+    "ja": "プルプァタイルハーフブロック"
+  },
+  "block.stoneworks.purpur_tile_stairs": {
+    "en": "Purpur Tile Stairs",
+    "en_changed": false,
+    "ja": "プルプァタイル階段"
+  },
+  "block.stoneworks.purpur_tile_wall": {
+    "en": "Purpur Tile Wall",
+    "en_changed": false,
+    "ja": "プルプァタイル塀"
+  },
+  "block.stoneworks.purpur_tiles": {
+    "en": "Purpur Tiles",
+    "en_changed": false,
+    "ja": "プルプァタイル"
+  },
+  "block.stoneworks.quartz_paver_slab": {
+    "en": "Quartz Paver Slab",
+    "en_changed": false,
+    "ja": "クォーツ舗装材ハーフブロック"
+  },
+  "block.stoneworks.quartz_paver_stairs": {
+    "en": "Quartz Paver Stairs",
+    "en_changed": false,
+    "ja": "クォーツ舗装材階段"
+  },
+  "block.stoneworks.quartz_paver_wall": {
+    "en": "Quartz Paver Wall",
+    "en_changed": false,
+    "ja": "クォーツ舗装材塀"
+  },
+  "block.stoneworks.quartz_pavers": {
+    "en": "Quartz Pavers",
+    "en_changed": false,
+    "ja": "クォーツ舗装材"
+  },
+  "block.stoneworks.quartz_plate_slab": {
+    "en": "Quartz Plate Slab",
+    "en_changed": false,
+    "ja": "クォーツプレートハーフブロック"
+  },
+  "block.stoneworks.quartz_plate_stairs": {
+    "en": "Quartz Plate Stairs",
+    "en_changed": false,
+    "ja": "クォーツプレート階段"
+  },
+  "block.stoneworks.quartz_plate_wall": {
+    "en": "Quartz Plate Wall",
+    "en_changed": false,
+    "ja": "クォーツプレート塀"
+  },
+  "block.stoneworks.quartz_plates": {
+    "en": "Quartz Plates",
+    "en_changed": false,
+    "ja": "クォーツプレート"
+  },
+  "block.stoneworks.quartz_shingle_slab": {
+    "en": "Quartz Shingle Slab",
+    "en_changed": false,
+    "ja": "クォーツ段葺きハーフブロック"
+  },
+  "block.stoneworks.quartz_shingle_stairs": {
+    "en": "Quartz Shingle Stairs",
+    "en_changed": false,
+    "ja": "クォーツ段葺き階段"
+  },
+  "block.stoneworks.quartz_shingle_wall": {
+    "en": "Quartz Shingle Wall",
+    "en_changed": false,
+    "ja": "クォーツ段葺き塀"
+  },
+  "block.stoneworks.quartz_shingles": {
+    "en": "Quartz Shingles",
+    "en_changed": false,
+    "ja": "クォーツ段葺き"
+  },
+  "block.stoneworks.quartz_tile_slab": {
+    "en": "Quartz Tile Slab",
+    "en_changed": false,
+    "ja": "クォーツタイルハーフブロック"
+  },
+  "block.stoneworks.quartz_tile_stairs": {
+    "en": "Quartz Tile Stairs",
+    "en_changed": false,
+    "ja": "クォーツタイル階段"
+  },
+  "block.stoneworks.quartz_tile_wall": {
+    "en": "Quartz Tile Wall",
+    "en_changed": false,
+    "ja": "クォーツタイル塀"
+  },
+  "block.stoneworks.quartz_tiles": {
+    "en": "Quartz Tiles",
+    "en_changed": false,
+    "ja": "クォーツタイル"
+  },
+  "block.stoneworks.raw_dark_prismarine": {
+    "en": "Raw Dark Prismarine",
+    "en_changed": false,
+    "ja": "未加工のダークプリズマリン"
+  },
+  "block.stoneworks.raw_dark_prismarine_slab": {
+    "en": "Raw Dark Prismarine Slab",
+    "en_changed": false,
+    "ja": "未加工のダークプリズマリンハーフブロック"
+  },
+  "block.stoneworks.raw_dark_prismarine_stairs": {
+    "en": "Raw Dark Prismarine Stairs",
+    "en_changed": false,
+    "ja": "未加工のダークプリズマリン階段"
+  },
+  "block.stoneworks.raw_dark_prismarine_wall": {
+    "en": "Raw Dark Prismarine Wall",
+    "en_changed": false,
+    "ja": "未加工のダークプリズマリン塀"
+  },
+  "block.stoneworks.raw_purpur": {
+    "en": "Raw Purpur",
+    "en_changed": false,
+    "ja": "未加工のプルプァ"
+  },
+  "block.stoneworks.raw_purpur_slab": {
+    "en": "Raw Purpur Slab",
+    "en_changed": false,
+    "ja": "未加工のプルプァハーフブロック"
+  },
+  "block.stoneworks.raw_purpur_stairs": {
+    "en": "Raw Purpur Stairs",
+    "en_changed": false,
+    "ja": "未加工のプルプァ階段"
+  },
+  "block.stoneworks.raw_purpur_wall": {
+    "en": "Raw Purpur Wall",
+    "en_changed": false,
+    "ja": "未加工のプルプァ塀"
+  },
+  "block.stoneworks.red_sandstone_brick_slab": {
+    "en": "Red Sandstone Brick Slab",
+    "en_changed": false,
+    "ja": "赤い砂岩レンガのハーフブロック"
+  },
+  "block.stoneworks.red_sandstone_brick_stairs": {
+    "en": "Red Sandstone Brick Stairs",
+    "en_changed": false,
+    "ja": "赤い砂岩レンガの階段"
+  },
+  "block.stoneworks.red_sandstone_brick_wall": {
+    "en": "Red Sandstone Brick Wall",
+    "en_changed": false,
+    "ja": "赤い砂岩レンガの塀"
+  },
+  "block.stoneworks.red_sandstone_bricks": {
+    "en": "Red Sandstone Bricks",
+    "en_changed": false,
+    "ja": "赤い砂岩レンガ"
+  },
+  "block.stoneworks.red_sandstone_paver_slab": {
+    "en": "Red Sandstone Paver Slab",
+    "en_changed": false,
+    "ja": "赤い砂岩舗装材ハーフブロック"
+  },
+  "block.stoneworks.red_sandstone_paver_stairs": {
+    "en": "Red Sandstone Paver Stairs",
+    "en_changed": false,
+    "ja": "赤い砂岩舗装材階段"
+  },
+  "block.stoneworks.red_sandstone_paver_wall": {
+    "en": "Red Sandstone Paver Wall",
+    "en_changed": false,
+    "ja": "赤い砂岩舗装材塀"
+  },
+  "block.stoneworks.red_sandstone_pavers": {
+    "en": "Red Sandstone Pavers",
+    "en_changed": false,
+    "ja": "赤い砂岩舗装材"
+  },
+  "block.stoneworks.red_sandstone_pillar": {
+    "en": "Red Sandstone Pillar",
+    "en_changed": false,
+    "ja": "赤い砂岩柱"
+  },
+  "block.stoneworks.red_sandstone_plate_slab": {
+    "en": "Red Sandstone Plate Slab",
+    "en_changed": false,
+    "ja": "赤い砂岩プレートハーフブロック"
+  },
+  "block.stoneworks.red_sandstone_plate_stairs": {
+    "en": "Red Sandstone Plate Stairs",
+    "en_changed": false,
+    "ja": "赤い砂岩プレート階段"
+  },
+  "block.stoneworks.red_sandstone_plate_wall": {
+    "en": "Red Sandstone Plate Wall",
+    "en_changed": false,
+    "ja": "赤い砂岩プレート塀"
+  },
+  "block.stoneworks.red_sandstone_plates": {
+    "en": "Red Sandstone Plates",
+    "en_changed": false,
+    "ja": "赤い砂岩プレート"
+  },
+  "block.stoneworks.red_sandstone_shingle_slab": {
+    "en": "Red Sandstone Shingle Slab",
+    "en_changed": false,
+    "ja": "赤い砂岩段葺きハーフブロック"
+  },
+  "block.stoneworks.red_sandstone_shingle_stairs": {
+    "en": "Red Sandstone Shingle Stairs",
+    "en_changed": false,
+    "ja": "赤い砂岩段葺き階段"
+  },
+  "block.stoneworks.red_sandstone_shingle_wall": {
+    "en": "Red Sandstone Shingle Wall",
+    "en_changed": false,
+    "ja": "赤い砂岩段葺き塀"
+  },
+  "block.stoneworks.red_sandstone_shingles": {
+    "en": "Red Sandstone Shingles",
+    "en_changed": false,
+    "ja": "赤い砂岩段葺き"
+  },
+  "block.stoneworks.red_sandstone_tile_slab": {
+    "en": "Red Sandstone Tile Slab",
+    "en_changed": false,
+    "ja": "赤い砂岩タイルハーフブロック"
+  },
+  "block.stoneworks.red_sandstone_tile_stairs": {
+    "en": "Red Sandstone Tile Stairs",
+    "en_changed": false,
+    "ja": "赤い砂岩タイル階段"
+  },
+  "block.stoneworks.red_sandstone_tile_wall": {
+    "en": "Red Sandstone Tile Wall",
+    "en_changed": false,
+    "ja": "赤い砂岩タイル塀"
+  },
+  "block.stoneworks.red_sandstone_tiles": {
+    "en": "Red Sandstone Tiles",
+    "en_changed": false,
+    "ja": "赤い砂岩タイル"
+  },
+  "block.stoneworks.sandstone_brick_slab": {
+    "en": "Sandstone Brick Slab",
+    "en_changed": false,
+    "ja": "砂岩レンガのハーフブロック"
+  },
+  "block.stoneworks.sandstone_brick_stairs": {
+    "en": "Sandstone Brick Stairs",
+    "en_changed": false,
+    "ja": "砂岩レンガの階段"
+  },
+  "block.stoneworks.sandstone_brick_wall": {
+    "en": "Sandstone Brick Wall",
+    "en_changed": false,
+    "ja": "砂岩レンガの塀"
+  },
+  "block.stoneworks.sandstone_bricks": {
+    "en": "Sandstone Bricks",
+    "en_changed": false,
+    "ja": "砂岩レンガ"
+  },
+  "block.stoneworks.sandstone_paver_slab": {
+    "en": "Sandstone Paver Slab",
+    "en_changed": false,
+    "ja": "砂岩舗装材ハーフブロック"
+  },
+  "block.stoneworks.sandstone_paver_stairs": {
+    "en": "Sandstone Paver Stairs",
+    "en_changed": false,
+    "ja": "砂岩舗装材階段"
+  },
+  "block.stoneworks.sandstone_paver_wall": {
+    "en": "Sandstone Paver Wall",
+    "en_changed": false,
+    "ja": "砂岩舗装材塀"
+  },
+  "block.stoneworks.sandstone_pavers": {
+    "en": "Sandstone Pavers",
+    "en_changed": false,
+    "ja": "砂岩舗装材"
+  },
+  "block.stoneworks.sandstone_pillar": {
+    "en": "Sandstone Pillar",
+    "en_changed": false,
+    "ja": "砂岩柱"
+  },
+  "block.stoneworks.sandstone_plate_slab": {
+    "en": "Sandstone Plate Slab",
+    "en_changed": false,
+    "ja": "砂岩プレートハーフブロック"
+  },
+  "block.stoneworks.sandstone_plate_stairs": {
+    "en": "Sandstone Plate Stairs",
+    "en_changed": false,
+    "ja": "砂岩プレート階段"
+  },
+  "block.stoneworks.sandstone_plate_wall": {
+    "en": "Sandstone Plate Wall",
+    "en_changed": false,
+    "ja": "砂岩プレート塀"
+  },
+  "block.stoneworks.sandstone_plates": {
+    "en": "Sandstone Plates",
+    "en_changed": false,
+    "ja": "砂岩プレート"
+  },
+  "block.stoneworks.sandstone_shingle_slab": {
+    "en": "Sandstone Shingle Slab",
+    "en_changed": false,
+    "ja": "砂岩段葺きハーフブロック"
+  },
+  "block.stoneworks.sandstone_shingle_stairs": {
+    "en": "Sandstone Shingle Stairs",
+    "en_changed": false,
+    "ja": "砂岩段葺き階段"
+  },
+  "block.stoneworks.sandstone_shingle_wall": {
+    "en": "Sandstone Shingle Wall",
+    "en_changed": false,
+    "ja": "砂岩段葺き塀"
+  },
+  "block.stoneworks.sandstone_shingles": {
+    "en": "Sandstone Shingles",
+    "en_changed": false,
+    "ja": "砂岩段葺き"
+  },
+  "block.stoneworks.sandstone_tile_slab": {
+    "en": "Sandstone Tile Slab",
+    "en_changed": false,
+    "ja": "砂岩タイルハーフブロック"
+  },
+  "block.stoneworks.sandstone_tile_stairs": {
+    "en": "Sandstone Tile Stairs",
+    "en_changed": false,
+    "ja": "砂岩タイル階段"
+  },
+  "block.stoneworks.sandstone_tile_wall": {
+    "en": "Sandstone Tile Wall",
+    "en_changed": false,
+    "ja": "砂岩タイル塀"
+  },
+  "block.stoneworks.sandstone_tiles": {
+    "en": "Sandstone Tiles",
+    "en_changed": false,
+    "ja": "砂岩タイル"
+  },
+  "block.stoneworks.stone_paver_slab": {
+    "en": "Stone Paver Slab",
+    "en_changed": false,
+    "ja": "石舗装材ハーフブロック"
+  },
+  "block.stoneworks.stone_paver_stairs": {
+    "en": "Stone Paver Stairs",
+    "en_changed": false,
+    "ja": "石舗装材階段"
+  },
+  "block.stoneworks.stone_paver_wall": {
+    "en": "Stone Paver Wall",
+    "en_changed": false,
+    "ja": "石舗装材塀"
+  },
+  "block.stoneworks.stone_pavers": {
+    "en": "Stone Pavers",
+    "en_changed": false,
+    "ja": "石舗装材"
+  },
+  "block.stoneworks.stone_pillar": {
+    "en": "Stone Pillar",
+    "en_changed": false,
+    "ja": "石柱"
+  },
+  "block.stoneworks.stone_plate_slab": {
+    "en": "Stone Plate Slab",
+    "en_changed": false,
+    "ja": "石プレートハーフブロック"
+  },
+  "block.stoneworks.stone_plate_stairs": {
+    "en": "Stone Plate Stairs",
+    "en_changed": false,
+    "ja": "石プレート階段"
+  },
+  "block.stoneworks.stone_plate_wall": {
+    "en": "Stone Plate Wall",
+    "en_changed": false,
+    "ja": "石プレート塀"
+  },
+  "block.stoneworks.stone_plates": {
+    "en": "Stone Plates",
+    "en_changed": false,
+    "ja": "石プレート"
+  },
+  "block.stoneworks.stone_shingle_slab": {
+    "en": "Stone Shingle Slab",
+    "en_changed": false,
+    "ja": "石段葺きハーフブロック"
+  },
+  "block.stoneworks.stone_shingle_stairs": {
+    "en": "Stone Shingle Stairs",
+    "en_changed": false,
+    "ja": "石段葺き階段"
+  },
+  "block.stoneworks.stone_shingle_wall": {
+    "en": "Stone Shingle Wall",
+    "en_changed": false,
+    "ja": "石段葺き塀"
+  },
+  "block.stoneworks.stone_shingles": {
+    "en": "Stone Shingles",
+    "en_changed": false,
+    "ja": "石段葺き"
+  },
+  "block.stoneworks.stone_tile_slab": {
+    "en": "Stone Tile Slab",
+    "en_changed": false,
+    "ja": "石タイルハーフブロック"
+  },
+  "block.stoneworks.stone_tile_stairs": {
+    "en": "Stone Tile Stairs",
+    "en_changed": false,
+    "ja": "石タイル階段"
+  },
+  "block.stoneworks.stone_tile_wall": {
+    "en": "Stone Tile Wall",
+    "en_changed": false,
+    "ja": "石タイル塀"
+  },
+  "block.stoneworks.stone_tiles": {
+    "en": "Stone Tiles",
+    "en_changed": false,
+    "ja": "石タイル"
+  },
+  "block.stoneworks.tuff_brick_slab": {
+    "en": "Tuff Brick Slab",
+    "en_changed": false,
+    "ja": "凝灰岩レンガのハーフブロック"
+  },
+  "block.stoneworks.tuff_brick_stairs": {
+    "en": "Tuff Brick Stairs",
+    "en_changed": false,
+    "ja": "凝灰岩レンガの階段"
+  },
+  "block.stoneworks.tuff_brick_wall": {
+    "en": "Tuff Brick Wall",
+    "en_changed": false,
+    "ja": "凝灰岩レンガの塀"
+  },
+  "block.stoneworks.tuff_bricks": {
+    "en": "Tuff Bricks",
+    "en_changed": false,
+    "ja": "凝灰岩レンガ"
+  },
+  "block.stoneworks.tuff_paver_slab": {
+    "en": "Tuff Paver Slab",
+    "en_changed": false,
+    "ja": "凝灰岩舗装材ハーフブロック"
+  },
+  "block.stoneworks.tuff_paver_stairs": {
+    "en": "Tuff Paver Stairs",
+    "en_changed": false,
+    "ja": "凝灰岩舗装材階段"
+  },
+  "block.stoneworks.tuff_paver_wall": {
+    "en": "Tuff Paver Wall",
+    "en_changed": false,
+    "ja": "凝灰岩舗装材塀"
+  },
+  "block.stoneworks.tuff_pavers": {
+    "en": "Tuff Pavers",
+    "en_changed": false,
+    "ja": "凝灰岩舗装材"
+  },
+  "block.stoneworks.tuff_pillar": {
+    "en": "Tuff Pillar",
+    "en_changed": false,
+    "ja": "凝灰岩柱"
+  },
+  "block.stoneworks.tuff_plate_slab": {
+    "en": "Tuff Plate Slab",
+    "en_changed": false,
+    "ja": "凝灰岩プレートハーフブロック"
+  },
+  "block.stoneworks.tuff_plate_stairs": {
+    "en": "Tuff Plate Stairs",
+    "en_changed": false,
+    "ja": "凝灰岩プレート階段"
+  },
+  "block.stoneworks.tuff_plate_wall": {
+    "en": "Tuff Plate Wall",
+    "en_changed": false,
+    "ja": "凝灰岩プレート塀"
+  },
+  "block.stoneworks.tuff_plates": {
+    "en": "Tuff Plates",
+    "en_changed": false,
+    "ja": "凝灰岩プレート"
+  },
+  "block.stoneworks.tuff_shingle_slab": {
+    "en": "Tuff Shingle Slab",
+    "en_changed": false,
+    "ja": "凝灰岩段葺きハーフブロック"
+  },
+  "block.stoneworks.tuff_shingle_stairs": {
+    "en": "Tuff Shingle Stairs",
+    "en_changed": false,
+    "ja": "凝灰岩段葺き階段"
+  },
+  "block.stoneworks.tuff_shingle_wall": {
+    "en": "Tuff Shingle Wall",
+    "en_changed": false,
+    "ja": "凝灰岩段葺き塀"
+  },
+  "block.stoneworks.tuff_shingles": {
+    "en": "Tuff Shingles",
+    "en_changed": false,
+    "ja": "凝灰岩段葺き"
+  },
+  "block.stoneworks.tuff_tile_slab": {
+    "en": "Tuff Tile Slab",
+    "en_changed": false,
+    "ja": "凝灰岩タイルハーフブロック"
+  },
+  "block.stoneworks.tuff_tile_stairs": {
+    "en": "Tuff Tile Stairs",
+    "en_changed": false,
+    "ja": "凝灰岩タイル階段"
+  },
+  "block.stoneworks.tuff_tile_wall": {
+    "en": "Tuff Tile Wall",
+    "en_changed": false,
+    "ja": "凝灰岩タイル塀"
+  },
+  "block.stoneworks.tuff_tiles": {
+    "en": "Tuff Tiles",
+    "en_changed": false,
+    "ja": "凝灰岩タイル"
+  },
+  "itemGroup.stoneworks.main": {
+    "en": "Stoneworks",
+    "en_changed": false,
+    "ja": "Stoneworks"
+  }
+}

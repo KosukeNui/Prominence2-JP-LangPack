@@ -1,0 +1,2945 @@
+{
+  "advancements.adventure.globe.description": {
+    "en": "Spin a globe at ludicrous speed",
+    "en_changed": false,
+    "ja": "地球儀をとてつもない速度で回転させる"
+  },
+  "advancements.adventure.globe.title": {
+    "en": "You Spin Me Right Round Baby",
+    "en_changed": false,
+    "ja": "俺を振り回してるぜベイベー"
+  },
+  "advancements.adventure.way_sign.description": {
+    "en": "Follow me to find a village",
+    "en_changed": false,
+    "ja": "村を見つけたいなら道標に従おう！"
+  },
+  "advancements.adventure.way_sign.title": {
+    "en": "This Must be a Sign!",
+    "en_changed": false,
+    "ja": "どこからどう見ても道標"
+  },
+  "advancements.husbandry.soap.description": {
+    "en": "Eat a bar of soap. Don't try this at home",
+    "en_changed": false,
+    "ja": "石鹸を食べる（絶対に真似しないでください）"
+  },
+  "advancements.husbandry.soap.title": {
+    "en": "Tide Pod Challenge",
+    "en_changed": false,
+    "ja": "キ〇ワイプおいしい！"
+  },
+  "advancements.husbandry.sus_stew.description": {
+    "en": "Drink a suspicious stew",
+    "en_changed": false,
+    "ja": "怪しげなシチューを飲む"
+  },
+  "advancements.husbandry.sus_stew.title": {
+    "en": "When the Stew is Sus",
+    "en_changed": false,
+    "ja": "シチューが怪しいとき"
+  },
+  "advancements.husbandry.turn_table.description": {
+    "en": "Use a Turn Table to rotate yourself",
+    "en_changed": false,
+    "ja": "回転台を使用して自分自身を回転させる"
+  },
+  "advancements.husbandry.turn_table.title": {
+    "en": "How the Turn Tables",
+    "ja": "形勢逆転"
+  },
+  "advancements.husbandry.wrench.description": {
+    "en": "Use a Wrench to rotate a block",
+    "en_changed": false,
+    "ja": "レンチを使用してブロックを回転させる"
+  },
+  "advancements.husbandry.wrench.title": {
+    "en": "Engineer Gaming",
+    "en_changed": false,
+    "ja": "暇を持て余したエンジニアの遊び"
+  },
+  "advancements.nether.goblet.description": {
+    "en": "Drink from a Chalice",
+    "en_changed": false,
+    "ja": "ゴブレットで何かを飲む"
+  },
+  "advancements.nether.goblet.title": {
+    "en": "Consume the Concoction Chalice",
+    "en_changed": false,
+    "ja": "センシティブな杯"
+  },
+  "advancements.story.unenchanter.description": {
+    "en": "Grind an Enchanted Golden Apple",
+    "en_changed": false,
+    "ja": "エンチャントされた金のリンゴを砥ぐ"
+  },
+  "advancements.story.unenchanter.title": {
+    "en": "Why Would You do That!?",
+    "en_changed": false,
+    "ja": "なんでそんなことするんですか？"
+  },
+  "block.minecraft.banner.supplementaries.dragon.black": {
+    "en": "Black Dragon Charge",
+    "ja": "黒のドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.blue": {
+    "en": "Blue Dragon Charge",
+    "ja": "青のドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.brown": {
+    "en": "Brown Dragon Charge",
+    "ja": "茶のドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.cyan": {
+    "en": "Cyan Dragon Charge",
+    "ja": "空色のドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.gray": {
+    "en": "Gray Dragon Charge",
+    "ja": "灰のドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.green": {
+    "en": "Green Dragon Charge",
+    "ja": "緑のドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.light_blue": {
+    "en": "Light Blue Dragon Charge",
+    "ja": "水色のドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.light_gray": {
+    "en": "Light Gray Dragon Charge",
+    "ja": "薄灰のドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.lime": {
+    "en": "Lime Dragon Charge",
+    "ja": "黄緑のドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.magenta": {
+    "en": "Magenta Dragon Charge",
+    "ja": "赤紫のドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.orange": {
+    "en": "Orange Dragon Charge",
+    "ja": "オレンジのドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.pink": {
+    "en": "Pink Dragon Charge",
+    "ja": "ピンクのドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.purple": {
+    "en": "Purple Dragon Charge",
+    "ja": "紫のドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.red": {
+    "en": "Red Dragon Charge",
+    "ja": "赤のドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.white": {
+    "en": "White Dragon Charge",
+    "ja": "白のドラゴン紋章"
+  },
+  "block.minecraft.banner.supplementaries.dragon.yellow": {
+    "en": "Yellow Dragon Charge",
+    "ja": "黄のドラゴン紋章"
+  },
+  "block.supplementaries.ash": {
+    "en": "Ash",
+    "en_changed": false,
+    "ja": "灰"
+  },
+  "block.supplementaries.ash_bricks": {
+    "en": "Ash Bricks",
+    "en_changed": false,
+    "ja": "灰レンガ"
+  },
+  "block.supplementaries.ash_bricks_slab": {
+    "en": "Ash Brick Slab",
+    "en_changed": false,
+    "ja": "灰レンガのハーフブロック"
+  },
+  "block.supplementaries.ash_bricks_stairs": {
+    "en": "Ash Brick Stairs",
+    "en_changed": false,
+    "ja": "灰レンガの階段"
+  },
+  "block.supplementaries.ash_bricks_vertical_slab": {
+    "en": "Ash Brick Vertical Slab",
+    "en_changed": false,
+    "ja": "灰レンガの縦ハーフブロック"
+  },
+  "block.supplementaries.ash_bricks_wall": {
+    "en": "Ash Brick Wall",
+    "en_changed": false,
+    "ja": "灰レンガの塀"
+  },
+  "block.supplementaries.ashen_basalt": {
+    "en": "Basalt",
+    "en_changed": false,
+    "ja": "玄武岩"
+  },
+  "block.supplementaries.awning": {
+    "en": "Awning",
+    "en_changed": false,
+    "ja": "日よけ"
+  },
+  "block.supplementaries.awning_black": {
+    "en": "Black Awning",
+    "en_changed": false,
+    "ja": "黒色の日よけ"
+  },
+  "block.supplementaries.awning_blue": {
+    "en": "Blue Awning",
+    "en_changed": false,
+    "ja": "青色の日よけ"
+  },
+  "block.supplementaries.awning_brown": {
+    "en": "Brown Awning",
+    "en_changed": false,
+    "ja": "茶色の日よけ"
+  },
+  "block.supplementaries.awning_cyan": {
+    "en": "Cyan Awning",
+    "en_changed": false,
+    "ja": "青緑色の日よけ"
+  },
+  "block.supplementaries.awning_gray": {
+    "en": "Gray Awning",
+    "en_changed": false,
+    "ja": "灰色の日よけ"
+  },
+  "block.supplementaries.awning_green": {
+    "en": "Green Awning",
+    "en_changed": false,
+    "ja": "緑色の日よけ"
+  },
+  "block.supplementaries.awning_light_blue": {
+    "en": "Light Blue Awning",
+    "en_changed": false,
+    "ja": "空色の日よけ"
+  },
+  "block.supplementaries.awning_light_gray": {
+    "en": "Light Gray Awning",
+    "en_changed": false,
+    "ja": "薄灰色の日よけ"
+  },
+  "block.supplementaries.awning_lime": {
+    "en": "Lime Awning",
+    "en_changed": false,
+    "ja": "黄緑色の日よけ"
+  },
+  "block.supplementaries.awning_magenta": {
+    "en": "Magenta Awning",
+    "en_changed": false,
+    "ja": "赤紫色の日よけ"
+  },
+  "block.supplementaries.awning_orange": {
+    "en": "Orange Awning",
+    "en_changed": false,
+    "ja": "橙色の日よけ"
+  },
+  "block.supplementaries.awning_pink": {
+    "en": "Pink Awning",
+    "en_changed": false,
+    "ja": "桃色の日よけ"
+  },
+  "block.supplementaries.awning_purple": {
+    "en": "Purple Awning",
+    "en_changed": false,
+    "ja": "紫色の日よけ"
+  },
+  "block.supplementaries.awning_red": {
+    "en": "Red Awning",
+    "en_changed": false,
+    "ja": "赤色の日よけ"
+  },
+  "block.supplementaries.awning_white": {
+    "en": "White Awning",
+    "en_changed": false,
+    "ja": "白色の日よけ"
+  },
+  "block.supplementaries.awning_yellow": {
+    "en": "Yellow Awning",
+    "en_changed": false,
+    "ja": "黄色の日よけ"
+  },
+  "block.supplementaries.bamboo_spikes": {
+    "en": "Bamboo Spikes",
+    "en_changed": false,
+    "ja": "竹スパイク"
+  },
+  "block.supplementaries.bellows": {
+    "en": "Bellows",
+    "en_changed": false,
+    "ja": "ふいご"
+  },
+  "block.supplementaries.blackboard": {
+    "en": "Blackboard",
+    "en_changed": false,
+    "ja": "黒板"
+  },
+  "block.supplementaries.blackstone_lamp": {
+    "en": "Blackstone Lamp",
+    "en_changed": false,
+    "ja": "ブラックストーンランプ"
+  },
+  "block.supplementaries.blackstone_tile": {
+    "en": "Blackstone Tiles",
+    "en_changed": false,
+    "ja": "ブラックストーンタイル"
+  },
+  "block.supplementaries.blackstone_tile_slab": {
+    "en": "Blackstone Tile Slab",
+    "en_changed": false,
+    "ja": "ブラックストーンタイルのハーフブロック"
+  },
+  "block.supplementaries.blackstone_tile_stairs": {
+    "en": "Blackstone Tile Stairs",
+    "en_changed": false,
+    "ja": "ブラックストーンタイルの階段"
+  },
+  "block.supplementaries.blackstone_tile_vertical_slab": {
+    "en": "Blackstone Tile Vertical Slab",
+    "en_changed": false,
+    "ja": "ブラックストーンタイルの縦ハーフブロック"
+  },
+  "block.supplementaries.blackstone_tile_wall": {
+    "en": "Blackstone Tile Wall",
+    "en_changed": false,
+    "ja": "ブラックストーンタイルの塀"
+  },
+  "block.supplementaries.blaze_rod": {
+    "en": "Blaze Rod",
+    "en_changed": false,
+    "ja": "ブレイズロッド"
+  },
+  "block.supplementaries.book_pile": {
+    "en": "Book Pile",
+    "en_changed": false,
+    "ja": "重ね置きされた本"
+  },
+  "block.supplementaries.book_pile_horizontal": {
+    "en": "Book Pile",
+    "en_changed": false,
+    "ja": "重ね置きされた本"
+  },
+  "block.supplementaries.brass_lantern": {
+    "en": "Brass Lantern",
+    "en_changed": false,
+    "ja": "真鍮のランタン"
+  },
+  "block.supplementaries.bubble_block": {
+    "en": "Bubble Block",
+    "en_changed": false,
+    "ja": "泡ブロック"
+  },
+  "block.supplementaries.cage": {
+    "en": "Cage",
+    "en_changed": false,
+    "ja": "ケージ"
+  },
+  "block.supplementaries.candelabra": {
+    "en": "Gold Candelabra",
+    "en_changed": false,
+    "ja": "金の燭台"
+  },
+  "block.supplementaries.candelabra_silver": {
+    "en": "Silver Candelabra",
+    "en_changed": false,
+    "ja": "銀の燭台"
+  },
+  "block.supplementaries.candle_holder": {
+    "en": "Candle Holder",
+    "en_changed": false,
+    "ja": "ろうそく立て"
+  },
+  "block.supplementaries.candle_holder_black": {
+    "en": "Black Candle Holder",
+    "en_changed": false,
+    "ja": "黒色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_blue": {
+    "en": "Blue Candle Holder",
+    "en_changed": false,
+    "ja": "青色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_brown": {
+    "en": "Brown Candle Holder",
+    "en_changed": false,
+    "ja": "茶色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_cupric": {
+    "en": "Cupric Candle Holder",
+    "ja": "銅のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_cyan": {
+    "en": "Cyan Candle Holder",
+    "en_changed": false,
+    "ja": "青緑色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_ender": {
+    "en": "Ender Candle Holder",
+    "ja": "エンダーろうそく立て"
+  },
+  "block.supplementaries.candle_holder_gray": {
+    "en": "Gray Candle Holder",
+    "en_changed": false,
+    "ja": "灰色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_green": {
+    "en": "Green Candle Holder",
+    "en_changed": false,
+    "ja": "緑色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_light_blue": {
+    "en": "Light Blue Candle Holder",
+    "en_changed": false,
+    "ja": "空色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_light_gray": {
+    "en": "Light Gray Candle Holder",
+    "en_changed": false,
+    "ja": "薄灰色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_lime": {
+    "en": "Lime Candle Holder",
+    "en_changed": false,
+    "ja": "黄緑色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_magenta": {
+    "en": "Magenta Candle Holder",
+    "en_changed": false,
+    "ja": "赤紫色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_orange": {
+    "en": "Orange Candle Holder",
+    "en_changed": false,
+    "ja": "橙色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_pink": {
+    "en": "Pink Candle Holder",
+    "en_changed": false,
+    "ja": "桃色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_purple": {
+    "en": "Purple Candle Holder",
+    "en_changed": false,
+    "ja": "紫色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_red": {
+    "en": "Red Candle Holder",
+    "en_changed": false,
+    "ja": "赤色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_soul": {
+    "en": "Soul Candle Holder",
+    "en_changed": false,
+    "ja": "魂のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_spectacle": {
+    "en": "Spectacle Candle Holder",
+    "en_changed": false,
+    "ja": "Spectacleのろうそく立て"
+  },
+  "block.supplementaries.candle_holder_white": {
+    "en": "White Candle Holder",
+    "en_changed": false,
+    "ja": "白色のろうそく立て"
+  },
+  "block.supplementaries.candle_holder_yellow": {
+    "en": "Yellow Candle Holder",
+    "en_changed": false,
+    "ja": "黄色のろうそく立て"
+  },
+  "block.supplementaries.cannon": {
+    "en": "Cannon",
+    "en_changed": false,
+    "ja": "大砲"
+  },
+  "block.supplementaries.cannonball": {
+    "en": "Cannonball",
+    "en_changed": false,
+    "ja": "砲弾"
+  },
+  "block.supplementaries.checker_block": {
+    "en": "Checker Block",
+    "en_changed": false,
+    "ja": "チェッカーブロック"
+  },
+  "block.supplementaries.checker_slab": {
+    "en": "Checker Slab",
+    "en_changed": false,
+    "ja": "チェッカーのハーフブロック"
+  },
+  "block.supplementaries.clock_block": {
+    "en": "Clock Block",
+    "en_changed": false,
+    "ja": "時計ブロック"
+  },
+  "block.supplementaries.cog_block": {
+    "en": "Cog Block",
+    "en_changed": false,
+    "ja": "歯車ブロック"
+  },
+  "block.supplementaries.crank": {
+    "en": "Crank",
+    "en_changed": false,
+    "ja": "クランク"
+  },
+  "block.supplementaries.crimson_lantern": {
+    "en": "Crimson Lantern",
+    "en_changed": false,
+    "ja": "真紅のランタン"
+  },
+  "block.supplementaries.crystal_display": {
+    "en": "Crystal Display",
+    "en_changed": false,
+    "ja": "クリスタルディスプレイ"
+  },
+  "block.supplementaries.daub": {
+    "en": "Daub",
+    "en_changed": false,
+    "ja": "土壁"
+  },
+  "block.supplementaries.daub_brace": {
+    "en": "Wattle and Daub Brace",
+    "en_changed": false,
+    "ja": "補強された木舞壁"
+  },
+  "block.supplementaries.daub_cross_brace": {
+    "en": "Wattle and Daub Cross Brace",
+    "en_changed": false,
+    "ja": "交差補強された木舞壁"
+  },
+  "block.supplementaries.daub_frame": {
+    "en": "Wattle and Daub Frame",
+    "en_changed": false,
+    "ja": "木舞壁"
+  },
+  "block.supplementaries.deepslate_lamp": {
+    "en": "Deepslate Lamp",
+    "en_changed": false,
+    "ja": "深層岩ランプ"
+  },
+  "block.supplementaries.doormat": {
+    "en": "Doormat",
+    "en_changed": false,
+    "ja": "ドアマット"
+  },
+  "block.supplementaries.end_stone_lamp": {
+    "en": "End Stone Lamp",
+    "en_changed": false,
+    "ja": "エンドストーンランプ"
+  },
+  "block.supplementaries.enderman_head": {
+    "en": "Enderman Head",
+    "en_changed": false,
+    "ja": "エンダーマンの頭"
+  },
+  "block.supplementaries.faucet": {
+    "en": "Faucet",
+    "en_changed": false,
+    "ja": "蛇口"
+  },
+  "block.supplementaries.feather_block": {
+    "en": "Feather Block",
+    "en_changed": false,
+    "ja": "羽根ブロック"
+  },
+  "block.supplementaries.fine_wood": {
+    "en": "Fine Wood",
+    "en_changed": false,
+    "ja": "丸太壁"
+  },
+  "block.supplementaries.fine_wood_slab": {
+    "en": "Fine Wood Slab",
+    "en_changed": false,
+    "ja": "丸太壁のハーフブロック"
+  },
+  "block.supplementaries.fine_wood_stairs": {
+    "en": "Fine Wood Stairs",
+    "en_changed": false,
+    "ja": "丸太壁の階段"
+  },
+  "block.supplementaries.fire_pit": {
+    "en": "Fire Pit",
+    "en_changed": false,
+    "ja": "ファイヤーピット"
+  },
+  "block.supplementaries.flag": {
+    "en": "Flag",
+    "en_changed": false,
+    "ja": "フラッグ"
+  },
+  "block.supplementaries.flag_black": {
+    "en": "Black Flag",
+    "en_changed": false,
+    "ja": "黒色のフラッグ"
+  },
+  "block.supplementaries.flag_blue": {
+    "en": "Blue Flag",
+    "en_changed": false,
+    "ja": "青色のフラッグ"
+  },
+  "block.supplementaries.flag_brown": {
+    "en": "Brown Flag",
+    "en_changed": false,
+    "ja": "茶色のフラッグ"
+  },
+  "block.supplementaries.flag_cyan": {
+    "en": "Cyan Flag",
+    "en_changed": false,
+    "ja": "青緑色のフラッグ"
+  },
+  "block.supplementaries.flag_gray": {
+    "en": "Gray Flag",
+    "en_changed": false,
+    "ja": "灰色のフラッグ"
+  },
+  "block.supplementaries.flag_green": {
+    "en": "Green Flag",
+    "en_changed": false,
+    "ja": "緑色のフラッグ"
+  },
+  "block.supplementaries.flag_light_blue": {
+    "en": "Light Blue Flag",
+    "en_changed": false,
+    "ja": "空色のフラッグ"
+  },
+  "block.supplementaries.flag_light_gray": {
+    "en": "Light Gray Flag",
+    "en_changed": false,
+    "ja": "薄灰色のフラッグ"
+  },
+  "block.supplementaries.flag_lime": {
+    "en": "Lime Flag",
+    "en_changed": false,
+    "ja": "黄緑色のフラッグ"
+  },
+  "block.supplementaries.flag_magenta": {
+    "en": "Magenta Flag",
+    "en_changed": false,
+    "ja": "赤紫色のフラッグ"
+  },
+  "block.supplementaries.flag_orange": {
+    "en": "Orange Flag",
+    "en_changed": false,
+    "ja": "橙色のフラッグ"
+  },
+  "block.supplementaries.flag_pink": {
+    "en": "Pink Flag",
+    "en_changed": false,
+    "ja": "桃色のフラッグ"
+  },
+  "block.supplementaries.flag_purple": {
+    "en": "Purple Flag",
+    "en_changed": false,
+    "ja": "紫色のフラッグ"
+  },
+  "block.supplementaries.flag_red": {
+    "en": "Red Flag",
+    "en_changed": false,
+    "ja": "赤色のフラッグ"
+  },
+  "block.supplementaries.flag_white": {
+    "en": "White Flag",
+    "en_changed": false,
+    "ja": "白色のフラッグ"
+  },
+  "block.supplementaries.flag_yellow": {
+    "en": "Yellow Flag",
+    "en_changed": false,
+    "ja": "黄色のフラッグ"
+  },
+  "block.supplementaries.flax": {
+    "en": "Flax",
+    "en_changed": false,
+    "ja": "亜麻"
+  },
+  "block.supplementaries.flax_block": {
+    "en": "Flax Bale",
+    "en_changed": false,
+    "ja": "亜麻の俵"
+  },
+  "block.supplementaries.flint_block": {
+    "en": "Block of Flint",
+    "en_changed": false,
+    "ja": "火打石ブロック"
+  },
+  "block.supplementaries.flower_box": {
+    "en": "Flower Box",
+    "en_changed": false,
+    "ja": "フラワーボックス"
+  },
+  "block.supplementaries.fodder": {
+    "en": "Fodder",
+    "en_changed": false,
+    "ja": "飼料"
+  },
+  "block.supplementaries.globe": {
+    "en": "Globe",
+    "en_changed": false,
+    "ja": "地球儀"
+  },
+  "block.supplementaries.globe_sepia": {
+    "en": "Sepia Globe",
+    "en_changed": false,
+    "ja": "骨董地球儀"
+  },
+  "block.supplementaries.goblet": {
+    "en": "Goblet",
+    "en_changed": false,
+    "ja": "ゴブレット"
+  },
+  "block.supplementaries.gold_door": {
+    "en": "Gold Door",
+    "en_changed": false,
+    "ja": "金のドア"
+  },
+  "block.supplementaries.gold_gate": {
+    "en": "Gold Gate",
+    "en_changed": false,
+    "ja": "金の門"
+  },
+  "block.supplementaries.gold_lantern": {
+    "en": "Gold Lantern",
+    "en_changed": false,
+    "ja": "金のランタン"
+  },
+  "block.supplementaries.gold_trapdoor": {
+    "en": "Gold Trapdoor",
+    "en_changed": false,
+    "ja": "金のトラップドア"
+  },
+  "block.supplementaries.gravel_bricks": {
+    "en": "Gravel Bricks",
+    "en_changed": false,
+    "ja": "砂利レンガ"
+  },
+  "block.supplementaries.gunpowder": {
+    "en": "Gunpowder",
+    "en_changed": false,
+    "ja": "火薬"
+  },
+  "block.supplementaries.hourglass": {
+    "en": "Hourglass",
+    "en_changed": false,
+    "ja": "砂時計"
+  },
+  "block.supplementaries.iron_gate": {
+    "en": "Iron Gate",
+    "en_changed": false,
+    "ja": "鉄の門"
+  },
+  "block.supplementaries.item_shelf": {
+    "en": "Item Shelf",
+    "en_changed": false,
+    "ja": "棚"
+  },
+  "block.supplementaries.jar": {
+    "en": "Jar",
+    "en_changed": false,
+    "ja": "瓶"
+  },
+  "block.supplementaries.jar_boat": {
+    "en": "Boat in a Jar",
+    "en_changed": false,
+    "ja": "ボトルシップ"
+  },
+  "block.supplementaries.jar_tinted": {
+    "en": "Tinted Jar",
+    "en_changed": false,
+    "ja": "遮光瓶"
+  },
+  "block.supplementaries.lapis_bricks": {
+    "en": "Lapis Bricks",
+    "en_changed": false,
+    "ja": "ラピスラズリレンガ"
+  },
+  "block.supplementaries.lapis_bricks_slab": {
+    "en": "Lapis Brick Slab",
+    "en_changed": false,
+    "ja": "ラピスラズリレンガのハーフブロック"
+  },
+  "block.supplementaries.lapis_bricks_stairs": {
+    "en": "Lapis Brick Stairs",
+    "en_changed": false,
+    "ja": "ラピスラズリレンガの階段"
+  },
+  "block.supplementaries.lapis_bricks_vertical_slab": {
+    "en": "Lapis Brick Vertical Slab",
+    "en_changed": false,
+    "ja": "ラピスラズリレンガの縦ハーフブロック"
+  },
+  "block.supplementaries.lapis_bricks_wall": {
+    "en": "Lapis Brick Wall",
+    "en_changed": false,
+    "ja": "ラピスラズリレンガの塀"
+  },
+  "block.supplementaries.lead_door": {
+    "en": "Lead Door",
+    "en_changed": false,
+    "ja": "鉛のドア"
+  },
+  "block.supplementaries.lead_lantern": {
+    "en": "Lead Lantern",
+    "en_changed": false,
+    "ja": "鉛のランタン"
+  },
+  "block.supplementaries.lead_trapdoor": {
+    "en": "Lead Trapdoor",
+    "en_changed": false,
+    "ja": "鉛のトラップドア"
+  },
+  "block.supplementaries.lock_block": {
+    "en": "Lock Block",
+    "en_changed": false,
+    "ja": "鍵ブロック"
+  },
+  "block.supplementaries.lumisene": {
+    "en": "Lumisene",
+    "en_changed": false,
+    "ja": "輝油"
+  },
+  "block.supplementaries.lunch_basket": {
+    "en": "Lunch Basket",
+    "en_changed": false,
+    "ja": "ランチバスケット"
+  },
+  "block.supplementaries.netherite_door": {
+    "en": "Netherite Door",
+    "en_changed": false,
+    "ja": "ネザライトのドア"
+  },
+  "block.supplementaries.netherite_trapdoor": {
+    "en": "Netherite Trapdoor",
+    "en_changed": false,
+    "ja": "ネザライトのトラップドア"
+  },
+  "block.supplementaries.notice_board": {
+    "en": "Notice Board",
+    "en_changed": false,
+    "ja": "掲示板"
+  },
+  "block.supplementaries.pancake": {
+    "en": "Pancake",
+    "en_changed": false,
+    "ja": "パンケーキ"
+  },
+  "block.supplementaries.pancake.desc": {
+    "en": "Hlzfss - Pancake Music",
+    "ja": "Hlzfss - Pancake Music"
+  },
+  "block.supplementaries.pedestal": {
+    "en": "Pedestal",
+    "en_changed": false,
+    "ja": "台座"
+  },
+  "block.supplementaries.planter": {
+    "en": "Planter",
+    "en_changed": false,
+    "ja": "プランター"
+  },
+  "block.supplementaries.potted_flax": {
+    "en": "Potted Flax",
+    "en_changed": false,
+    "ja": "植えられた亜麻"
+  },
+  "block.supplementaries.present": {
+    "en": "Present",
+    "en_changed": false,
+    "ja": "プレゼント"
+  },
+  "block.supplementaries.present_black": {
+    "en": "Black Present",
+    "en_changed": false,
+    "ja": "黒色のプレゼント"
+  },
+  "block.supplementaries.present_blue": {
+    "en": "Blue Present",
+    "en_changed": false,
+    "ja": "青色のプレゼント"
+  },
+  "block.supplementaries.present_brown": {
+    "en": "Brown Present",
+    "en_changed": false,
+    "ja": "茶色のプレゼント"
+  },
+  "block.supplementaries.present_cyan": {
+    "en": "Cyan Present",
+    "en_changed": false,
+    "ja": "青緑色のプレゼント"
+  },
+  "block.supplementaries.present_gray": {
+    "en": "Gray Present",
+    "en_changed": false,
+    "ja": "灰色のプレゼント"
+  },
+  "block.supplementaries.present_green": {
+    "en": "Green Present",
+    "en_changed": false,
+    "ja": "緑色のプレゼント"
+  },
+  "block.supplementaries.present_light_blue": {
+    "en": "Light Blue Present",
+    "en_changed": false,
+    "ja": "空色のプレゼント"
+  },
+  "block.supplementaries.present_light_gray": {
+    "en": "Light Gray Present",
+    "en_changed": false,
+    "ja": "薄灰色のプレゼント"
+  },
+  "block.supplementaries.present_lime": {
+    "en": "Lime Present",
+    "en_changed": false,
+    "ja": "黄緑色のプレゼント"
+  },
+  "block.supplementaries.present_magenta": {
+    "en": "Magenta Present",
+    "en_changed": false,
+    "ja": "赤紫色のプレゼント"
+  },
+  "block.supplementaries.present_orange": {
+    "en": "Orange Present",
+    "en_changed": false,
+    "ja": "橙色のプレゼント"
+  },
+  "block.supplementaries.present_pink": {
+    "en": "Pink Present",
+    "en_changed": false,
+    "ja": "桃色のプレゼント"
+  },
+  "block.supplementaries.present_purple": {
+    "en": "Purple Present",
+    "en_changed": false,
+    "ja": "紫色のプレゼント"
+  },
+  "block.supplementaries.present_red": {
+    "en": "Red Present",
+    "en_changed": false,
+    "ja": "赤色のプレゼント"
+  },
+  "block.supplementaries.present_white": {
+    "en": "White Present",
+    "en_changed": false,
+    "ja": "白色のプレゼント"
+  },
+  "block.supplementaries.present_yellow": {
+    "en": "Yellow Present",
+    "en_changed": false,
+    "ja": "黄色のプレゼント"
+  },
+  "block.supplementaries.pulley_block": {
+    "en": "Pulley Block",
+    "en_changed": false,
+    "ja": "滑車ブロック"
+  },
+  "block.supplementaries.raked_gravel": {
+    "en": "Raked Gravel",
+    "en_changed": false,
+    "ja": "かきならした砂利"
+  },
+  "block.supplementaries.redstone_illuminator": {
+    "en": "Redstone Illuminator",
+    "en_changed": false,
+    "ja": "レッドストーンイルミネーター"
+  },
+  "block.supplementaries.relayer": {
+    "en": "Relayer",
+    "en_changed": false,
+    "ja": "リレイヤー"
+  },
+  "block.supplementaries.rope": {
+    "en": "Rope",
+    "en_changed": false,
+    "ja": "ロープ"
+  },
+  "block.supplementaries.rope_knot": {
+    "en": "Roped Post",
+    "en_changed": false,
+    "ja": "縛られた杭"
+  },
+  "block.supplementaries.sack": {
+    "en": "Sack",
+    "en_changed": false,
+    "ja": "袋"
+  },
+  "block.supplementaries.safe": {
+    "en": "Safe",
+    "en_changed": false,
+    "ja": "金庫"
+  },
+  "block.supplementaries.sconce": {
+    "en": "Sconce",
+    "en_changed": false,
+    "ja": "燭台"
+  },
+  "block.supplementaries.sconce_ender": {
+    "en": "Ender Sconce",
+    "en_changed": false,
+    "ja": "エンダー燭台"
+  },
+  "block.supplementaries.sconce_ender_wall": {
+    "en": "Ender Sconce",
+    "en_changed": false,
+    "ja": "エンダー燭台"
+  },
+  "block.supplementaries.sconce_glow": {
+    "en": "Glow Sconce",
+    "en_changed": false,
+    "ja": "輝く燭台"
+  },
+  "block.supplementaries.sconce_glow_wall": {
+    "en": "Glow Sconce",
+    "en_changed": false,
+    "ja": "輝く燭台"
+  },
+  "block.supplementaries.sconce_green": {
+    "en": "Cupric Sconce",
+    "en_changed": false,
+    "ja": "銅の燭台"
+  },
+  "block.supplementaries.sconce_lever": {
+    "en": "Sconce Lever",
+    "en_changed": false,
+    "ja": "燭台レバー"
+  },
+  "block.supplementaries.sconce_nether_brass": {
+    "en": "Nether Brass Sconce",
+    "en_changed": false,
+    "ja": "ネザー真鍮の燭台"
+  },
+  "block.supplementaries.sconce_nether_brass_wall": {
+    "en": "Nether Brass Sconce",
+    "en_changed": false,
+    "ja": "ネザー真鍮の燭台"
+  },
+  "block.supplementaries.sconce_soul": {
+    "en": "Soul Sconce",
+    "en_changed": false,
+    "ja": "魂の燭台"
+  },
+  "block.supplementaries.sconce_soul_wall": {
+    "en": "Soul Sconce",
+    "en_changed": false,
+    "ja": "魂の燭台"
+  },
+  "block.supplementaries.sconce_wall": {
+    "en": "Sconce",
+    "en_changed": false,
+    "ja": "燭台"
+  },
+  "block.supplementaries.sign_post": {
+    "en": "Sign Post",
+    "en_changed": false,
+    "ja": "道標"
+  },
+  "block.supplementaries.silver_door": {
+    "en": "Silver Door",
+    "en_changed": false,
+    "ja": "銀のドア"
+  },
+  "block.supplementaries.silver_lantern": {
+    "en": "Silver Lantern",
+    "en_changed": false,
+    "ja": "銀のランタン"
+  },
+  "block.supplementaries.silver_trapdoor": {
+    "en": "Silver Trapdoor",
+    "en_changed": false,
+    "ja": "銀のトラップドア"
+  },
+  "block.supplementaries.skull_candle": {
+    "en": "Skull Candle",
+    "en_changed": false,
+    "ja": "ろうそくが立てられた頭"
+  },
+  "block.supplementaries.slidy_block": {
+    "en": "Sliding Block",
+    "en_changed": false,
+    "ja": "スライドブロック"
+  },
+  "block.supplementaries.soap_block": {
+    "en": "Soap Block",
+    "en_changed": false,
+    "ja": "石鹸ブロック"
+  },
+  "block.supplementaries.speaker_block": {
+    "en": "Speaker Block",
+    "en_changed": false,
+    "ja": "スピーカーブロック"
+  },
+  "block.supplementaries.spring_launcher": {
+    "en": "Spring Launcher",
+    "en_changed": false,
+    "ja": "スプリングランチャー"
+  },
+  "block.supplementaries.spring_launcher_arm": {
+    "en": "Spring Launcher Arm",
+    "en_changed": false,
+    "ja": "スプリングランチャーアーム"
+  },
+  "block.supplementaries.spring_launcher_head": {
+    "en": "Spring Launcher",
+    "en_changed": false,
+    "ja": "スプリングランチャー"
+  },
+  "block.supplementaries.statue": {
+    "en": "Statue",
+    "en_changed": false,
+    "ja": "塑像"
+  },
+  "block.supplementaries.stick": {
+    "en": "Stick",
+    "en_changed": false,
+    "ja": "棒"
+  },
+  "block.supplementaries.stone_lamp": {
+    "en": "Stone Lamp",
+    "en_changed": false,
+    "ja": "石ランプ"
+  },
+  "block.supplementaries.stone_tile": {
+    "en": "Stone Tiles",
+    "en_changed": false,
+    "ja": "石タイル"
+  },
+  "block.supplementaries.stone_tile_slab": {
+    "en": "Stone Tile Slab",
+    "en_changed": false,
+    "ja": "石タイルのハーフブロック"
+  },
+  "block.supplementaries.stone_tile_stairs": {
+    "en": "Stone Tile Stairs",
+    "en_changed": false,
+    "ja": "石タイルの階段"
+  },
+  "block.supplementaries.stone_tile_vertical_slab": {
+    "en": "Stone Tile Vertical Slab",
+    "en_changed": false,
+    "ja": "石タイルの縦ハーフブロック"
+  },
+  "block.supplementaries.stone_tile_wall": {
+    "en": "Stone Tile Wall",
+    "en_changed": false,
+    "ja": "石タイルの塀"
+  },
+  "block.supplementaries.structure_temp": {
+    "en": "0",
+    "ja": "0"
+  },
+  "block.supplementaries.sugar_cube": {
+    "en": "Sugar Cube",
+    "en_changed": false,
+    "ja": "角砂糖"
+  },
+  "block.supplementaries.suspicious_gravel_bricks": {
+    "en": "Suspicious Gravel Bricks",
+    "en_changed": false,
+    "ja": "怪しげな砂利レンガ"
+  },
+  "block.supplementaries.tater_in_a_jar": {
+    "en": "Tater in a Jar",
+    "en_changed": false,
+    "ja": "小さなポテト入りの瓶"
+  },
+  "block.supplementaries.timber_brace": {
+    "en": "Timber Brace",
+    "en_changed": false,
+    "ja": "補強された梁"
+  },
+  "block.supplementaries.timber_cross_brace": {
+    "en": "Timber Cross Brace",
+    "en_changed": false,
+    "ja": "交差補強された梁"
+  },
+  "block.supplementaries.timber_frame": {
+    "en": "Timber Frame",
+    "en_changed": false,
+    "ja": "梁"
+  },
+  "block.supplementaries.trapped_present": {
+    "en": "Trapped Present",
+    "en_changed": false,
+    "ja": "トラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_black": {
+    "en": "Trapped Black Present",
+    "en_changed": false,
+    "ja": "黒色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_blue": {
+    "en": "Trapped Blue Present",
+    "en_changed": false,
+    "ja": "青色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_brown": {
+    "en": "Trapped Brown Present",
+    "en_changed": false,
+    "ja": "茶色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_cyan": {
+    "en": "Trapped Cyan Present",
+    "en_changed": false,
+    "ja": "青緑色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_gray": {
+    "en": "Trapped Gray Present",
+    "en_changed": false,
+    "ja": "灰色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_green": {
+    "en": "Trapped Green Present",
+    "en_changed": false,
+    "ja": "緑色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_light_blue": {
+    "en": "Trapped Light Blue Present",
+    "en_changed": false,
+    "ja": "空色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_light_gray": {
+    "en": "Trapped Light Gray Present",
+    "en_changed": false,
+    "ja": "薄灰色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_lime": {
+    "en": "Trapped Lime Present",
+    "en_changed": false,
+    "ja": "黄緑色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_magenta": {
+    "en": "Trapped Magenta Present",
+    "en_changed": false,
+    "ja": "赤紫色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_orange": {
+    "en": "Trapped Orange Present",
+    "en_changed": false,
+    "ja": "橙色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_pink": {
+    "en": "Trapped Pink Present",
+    "en_changed": false,
+    "ja": "桃色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_purple": {
+    "en": "Trapped Purple Present",
+    "en_changed": false,
+    "ja": "紫色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_red": {
+    "en": "Trapped Red Present",
+    "en_changed": false,
+    "ja": "赤色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_white": {
+    "en": "Trapped White Present",
+    "en_changed": false,
+    "ja": "白色のトラッププレゼント"
+  },
+  "block.supplementaries.trapped_present_yellow": {
+    "en": "Trapped Yellow Present",
+    "en_changed": false,
+    "ja": "黄色のトラッププレゼント"
+  },
+  "block.supplementaries.turn_table": {
+    "en": "Turn Table",
+    "en_changed": false,
+    "ja": "回転台"
+  },
+  "block.supplementaries.urn": {
+    "en": "Urn",
+    "en_changed": false,
+    "ja": "壺"
+  },
+  "block.supplementaries.wicker_fence": {
+    "en": "Wicker Fence",
+    "en_changed": false,
+    "ja": "枝編みフェンス"
+  },
+  "block.supplementaries.wild_flax": {
+    "en": "Wild Flax",
+    "en_changed": false,
+    "ja": "野生の亜麻"
+  },
+  "block.supplementaries.wind_vane": {
+    "en": "Wind Vane",
+    "en_changed": false,
+    "ja": "風向計"
+  },
+  "block_type.supplementaries.hanging_sign": {
+    "en": "Hanging Sign",
+    "en_changed": false,
+    "ja": "吊り看板"
+  },
+  "block_type.supplementaries.sign_post": {
+    "en": "Sign Post",
+    "en_changed": false,
+    "ja": "道標"
+  },
+  "commands.supplementaries.registry.copy_elements_names": {
+    "en": "Click to copy all entry names to clipboard",
+    "en_changed": false,
+    "ja": "クリックしてすべての項目名をクリップボードにコピー"
+  },
+  "commands.supplementaries.registry.element": {
+    "en": "%s : %s",
+    "en_changed": false,
+    "ja": "%s：%s"
+  },
+  "commands.supplementaries.registry.elements_count": {
+    "en": "Entries: %s",
+    "en_changed": false,
+    "ja": "項目数：%s"
+  },
+  "commands.supplementaries.registry.error.unknown_registry": {
+    "en": "Unknown registry '%s'",
+    "en_changed": false,
+    "ja": "「%s」は不明なレジストリです"
+  },
+  "commands.supplementaries.registry.page_info": {
+    "en": "%s <page %s / %s>",
+    "en_changed": false,
+    "ja": "%s <ページ %s／%s>"
+  },
+  "commands.supplementaries.registry.registry_key": {
+    "en": "%s",
+    "ja": "%s"
+  },
+  "config.jade.plugin_supplementaries.hat_stand": {
+    "en": "Hat Stand",
+    "en_changed": false,
+    "ja": "帽子立て"
+  },
+  "create.display_source.fill_level.fluid_amount": {
+    "en": "Fluid Amount",
+    "en_changed": false,
+    "ja": "流体の量"
+  },
+  "create.item_attributes.present_recipient": {
+    "en": "Present addressed to: \"%1$s\"",
+    "en_changed": false,
+    "ja": "「%1$s」宛のプレゼントか"
+  },
+  "create.item_attributes.present_recipient.inverted": {
+    "en": "Present not addressed to: \"%1$s\"",
+    "en_changed": false,
+    "ja": "「%1$s」宛のプレゼントでないか"
+  },
+  "death.attack.supplementaries.bamboo_spikes": {
+    "en": "%1$s was impaled on a spike",
+    "en_changed": false,
+    "ja": "%1$sはスパイクに突き刺さった"
+  },
+  "death.attack.supplementaries.bamboo_spikes.player": {
+    "en": "%1$s impaled on a spike whilst fighting %2$s",
+    "en_changed": false,
+    "ja": "%1$sは%2$sと戦いながらスパイクに突き刺さった"
+  },
+  "death.attack.supplementaries.cannonball": {
+    "en": "%1$s was blasted to bits",
+    "en_changed": false,
+    "ja": "%1$sは木っ端みじんにされた"
+  },
+  "death.attack.supplementaries.cannonball.player": {
+    "en": "%1$s was blasted to bits by %2$s",
+    "en_changed": false,
+    "ja": "%1$sは%2$sによって木っ端みじんにされた"
+  },
+  "death.attack.supplementaries.slingshot": {
+    "en": "%1$s was stoned to death by %2$s",
+    "en_changed": false,
+    "ja": "%1$sは%2$sによって石打ちにされた"
+  },
+  "death.attack.supplementaries.slingshot.item": {
+    "en": "%1$s was stoned to death by %2$s using %3$s",
+    "en_changed": false,
+    "ja": "%1$sは%2$sの%3$sによって石打ちにされた"
+  },
+  "death.attack.supplementaries.xp_extracting": {
+    "en": "%1$s wasn't so experienced after all",
+    "en_changed": false,
+    "ja": "%1$sは経験値が尽きた"
+  },
+  "death.attack.supplementaries.xp_extracting.player": {
+    "en": "%1$s extracted too much while fighting %2$s",
+    "en_changed": false,
+    "ja": "%1$sは%2$sと戦いながら経験値が尽きた"
+  },
+  "effect.supplementaries.flammable": {
+    "en": "Flammable",
+    "en_changed": false,
+    "ja": "引火"
+  },
+  "effect.supplementaries.flammable.description": {
+    "en": "Increases on fire duration and spreads fire as you walk",
+    "en_changed": false,
+    "ja": "炎上の持続時間が増加し、歩いた地点に炎を残すようになります。"
+  },
+  "effect.supplementaries.overencumbered": {
+    "en": "Overencumbered",
+    "en_changed": false,
+    "ja": "重量超過"
+  },
+  "effect.supplementaries.overencumbered.description": {
+    "en": "Prevents sprinting. Further levels reduce jump height hinder walking speed respectively",
+    "en_changed": false,
+    "ja": "ダッシュができなくなります。レベルが上がるとジャンプの高さが半減し、歩行速度も低下します。"
+  },
+  "enchantment.supplementaries.lumisene_fire_aspect": {
+    "en": "Lumisene Fire Aspect",
+    "en_changed": false,
+    "ja": "輝油火属性"
+  },
+  "enchantment.supplementaries.lumisene_fire_aspect.desc": {
+    "en": "Causes additional lumisene fire damage when used to attack a mob.",
+    "en_changed": false,
+    "ja": "攻撃時に相手を輝油炎上させます。"
+  },
+  "enchantment.supplementaries.lumisene_flame": {
+    "en": "Lumisene Flame",
+    "en_changed": false,
+    "ja": "輝油フレイム"
+  },
+  "enchantment.supplementaries.lumisene_flame.desc": {
+    "en": "Arrows fired from the bow will deal additional lumisene fire damage.",
+    "en_changed": false,
+    "ja": "発射した矢が輝油炎上ダメージを与えるようになります。"
+  },
+  "enchantment.supplementaries.stasis": {
+    "en": "Stasis",
+    "en_changed": false,
+    "ja": "均衡"
+  },
+  "enchantment.supplementaries.stasis.desc": {
+    "en": "Allows Slingshots projectiles to ignore gravity",
+    "en_changed": false,
+    "ja": "パチンコで撃ったブロックが重力を無視できるようになります"
+  },
+  "entity.supplementaries.brick_projectile": {
+    "en": "Brick Projectile",
+    "en_changed": false,
+    "ja": "投げられたレンガ"
+  },
+  "entity.supplementaries.cannonball": {
+    "en": "Cannonball",
+    "en_changed": false,
+    "ja": "砲弾"
+  },
+  "entity.supplementaries.dispenser_minecart": {
+    "en": "Minecart with Dispenser",
+    "en_changed": false,
+    "ja": "ディスペンサー付きのトロッコ"
+  },
+  "entity.supplementaries.falling_ash": {
+    "en": "Falling Ash",
+    "en_changed": false,
+    "ja": "落下中の灰"
+  },
+  "entity.supplementaries.falling_lantern": {
+    "en": "Falling Lantern",
+    "en_changed": false,
+    "ja": "落下中のランタン"
+  },
+  "entity.supplementaries.falling_urn": {
+    "en": "Falling Urn",
+    "en_changed": false,
+    "ja": "落下中の壺"
+  },
+  "entity.supplementaries.hat_stand": {
+    "en": "Hat Stand",
+    "en_changed": false,
+    "ja": "帽子立て"
+  },
+  "entity.supplementaries.red_merchant": {
+    "en": "Red Merchant",
+    "en_changed": false,
+    "ja": "レッド商人"
+  },
+  "entity.supplementaries.rope_arrow": {
+    "en": "Rope Arrow",
+    "en_changed": false,
+    "ja": "ロープの矢"
+  },
+  "entity.supplementaries.slimeball_projectile": {
+    "en": "Slimeball Projectile",
+    "en_changed": false,
+    "ja": "投げられたスライムボール"
+  },
+  "entity.supplementaries.slingshot_projectile": {
+    "en": "Slingshot Projectile",
+    "en_changed": false,
+    "ja": "パチンコの発射物"
+  },
+  "entity.supplementaries.throwable_brick": {
+    "en": "Brick Projectile",
+    "en_changed": false,
+    "ja": "投げられたレンガ"
+  },
+  "filled_map.adventure": {
+    "en": "Adventurer Map",
+    "en_changed": false,
+    "ja": "冒険家の地図"
+  },
+  "filled_map.antique": {
+    "en": "Weathered Map",
+    "en_changed": false,
+    "ja": "骨董地図"
+  },
+  "filled_map.antique.tooltip": {
+    "en": "Weathered",
+    "en_changed": false,
+    "ja": "骨董品"
+  },
+  "filled_map.bastion_remnant": {
+    "en": "Bastion Explorer Map",
+    "en_changed": false,
+    "ja": "砦の遺跡の地図"
+  },
+  "filled_map.desert_pyramid": {
+    "en": "Desert Explorer Map",
+    "en_changed": false,
+    "ja": "砂漠探検家の地図"
+  },
+  "filled_map.end_city": {
+    "en": "Outer End Explorer Map",
+    "en_changed": false,
+    "ja": "エンド探検家の地図"
+  },
+  "filled_map.igloo": {
+    "en": "Tundra Explorer Map",
+    "en_changed": false,
+    "ja": "ツンドラ探検家の地図"
+  },
+  "filled_map.jungle_temple": {
+    "en": "Jungle Explorer Map",
+    "en_changed": false,
+    "ja": "密林探検家の地図"
+  },
+  "filled_map.mineshaft": {
+    "en": "Underground Explorer Map",
+    "en_changed": false,
+    "ja": "地下探検家の地図"
+  },
+  "filled_map.nether_fortress": {
+    "en": "Nether Fortress Explorer Map",
+    "en_changed": false,
+    "ja": "ネザー要塞の地図"
+  },
+  "filled_map.ocean_ruin": {
+    "en": "Ocean Depths Explorer Map",
+    "en_changed": false,
+    "ja": "深海探検家の地図"
+  },
+  "filled_map.pillager_outpost": {
+    "en": "Outpost Explorer Map",
+    "en_changed": false,
+    "ja": "前哨基地の地図"
+  },
+  "filled_map.ruined_portal": {
+    "en": "Ruined Portal Explorer Map",
+    "en_changed": false,
+    "ja": "荒廃したポータルの地図"
+  },
+  "filled_map.shipwreck": {
+    "en": "Shipwreck Explorer Map",
+    "en_changed": false,
+    "ja": "難破船の地図"
+  },
+  "filled_map.sliced.tooltip": {
+    "en": "Slice: %d",
+    "en_changed": false,
+    "ja": "層：%d"
+  },
+  "filled_map.stronghold": {
+    "en": "Stronghold Explorer Map",
+    "en_changed": false,
+    "ja": "要塞の地図"
+  },
+  "filled_map.structure": {
+    "en": "%s Explorer Map",
+    "en_changed": false,
+    "ja": "%sの地図"
+  },
+  "filled_map.swamp_hut": {
+    "en": "Swamp Explorer Map",
+    "en_changed": false,
+    "ja": "沼地探検家の地図"
+  },
+  "filled_map.village": {
+    "en": "Village Pathfinder Map",
+    "en_changed": false,
+    "ja": "村の地図"
+  },
+  "fluid.supplementaries.experience": {
+    "en": "Experience",
+    "en_changed": false,
+    "ja": "経験値"
+  },
+  "fluid.supplementaries.honey": {
+    "en": "Honey",
+    "en_changed": false,
+    "ja": "ハチミツ"
+  },
+  "fluid.supplementaries.jar_fluid": {
+    "en": "Jar Fluid",
+    "en_changed": false,
+    "ja": "瓶の流体"
+  },
+  "fluid.supplementaries.lumisene": {
+    "en": "Lumisene",
+    "en_changed": false,
+    "ja": "輝油"
+  },
+  "fluid.supplementaries.milk": {
+    "en": "Milk",
+    "en_changed": false,
+    "ja": "ミルク"
+  },
+  "fluid.supplementaries.sap": {
+    "en": "Sap",
+    "en_changed": false,
+    "ja": "樹液"
+  },
+  "fluid.supplementaries.slime": {
+    "en": "Slime",
+    "en_changed": false,
+    "ja": "スライム"
+  },
+  "globe.supplementaries.earth": {
+    "en": "Earth",
+    "en_changed": false,
+    "ja": "地球"
+  },
+  "globe.supplementaries.flat": {
+    "en": "Flat",
+    "en_changed": false,
+    "ja": "平面"
+  },
+  "globe.supplementaries.moon": {
+    "en": "Moon",
+    "en_changed": false,
+    "ja": "月"
+  },
+  "globe.supplementaries.sun": {
+    "en": "Sun",
+    "en_changed": false,
+    "ja": "太陽"
+  },
+  "gui.supplementaries.amendments.message": {
+    "en": "As of update 2.8.0 some of Supplementaries features in the Tweaks section were moved to a dedicated mod, Amendments.\n\n The mods are meant to function separately, but if you wish to keep all the already-existing old blocks you must install Amendments.\n\n The features moved are the following: WALL LANTERNS, SKULL CANDLES, CEILING POTS, CEILING BANNERS and SKULL PILES. \n\nNote that if you proceed without it, all those existing blocks will be lost.",
+    "en_changed": false,
+    "ja": "アップデート2.8.0以降、Supplementariesの一部の機能がAmendmentsに移行しました。2つのModは別々に機能しますが、既存のブロックを引き継ぎたい場合は、Amendmentsを導入する必要があります。\n\n移行した機能：壁に付けられたランタン、ろうそくが立てられた頭、天井に付けられた植木鉢、天井に付けられた旗、重ね置きされた頭\n\nこのままワールドを読み込むと、既存のブロックがすべて失われます。ご注意ください。"
+  },
+  "gui.supplementaries.amendments.suggestions": {
+    "en": "You can get the mod HERE",
+    "en_changed": false,
+    "ja": "Modを入手する"
+  },
+  "gui.supplementaries.amendments.title": {
+    "en": "Warning: Amendments is not installed",
+    "en_changed": false,
+    "ja": "警告：Amendmentsが導入されていません"
+  },
+  "gui.supplementaries.blackboard.clear": {
+    "en": "Clear",
+    "en_changed": false,
+    "ja": "削除"
+  },
+  "gui.supplementaries.blackboard.edit": {
+    "en": "Edit Blackboard",
+    "en_changed": false,
+    "ja": "黒板の編集"
+  },
+  "gui.supplementaries.blackboard.undo": {
+    "en": "Undo",
+    "en_changed": false,
+    "ja": "元に戻す"
+  },
+  "gui.supplementaries.cannon": {
+    "en": "Cannon",
+    "en_changed": false,
+    "ja": "大砲"
+  },
+  "gui.supplementaries.cannon.maneuver": {
+    "en": "Maneuver",
+    "en_changed": false,
+    "ja": "操作"
+  },
+  "gui.supplementaries.doormat": {
+    "en": "Doormat",
+    "en_changed": false,
+    "ja": "ドアマット"
+  },
+  "gui.supplementaries.doormat.edit": {
+    "en": "Edit Doormat message",
+    "en_changed": false,
+    "ja": "ドアマットの編集"
+  },
+  "gui.supplementaries.incompatible_mods.message": {
+    "en": "Supplementaries has detected the following mods that are known to cause crashes:\n\n %s\n\nThese issues are not fixable by supplementaries as they are from these mods instead.\nPlease remove them or be advised of random crashes. If you think this issue has been solve please contact us instead.",
+    "en_changed": false,
+    "ja": "Supplementariesは、クラッシュの原因となる可能性がある以下のModを検出しました：\n\n%s\n\nこれらの問題は該当するMod側に起因するもので、Supplementaries側では修正できません。言い換えれば、これらの不具合は該当するMod側で修正されるべき問題です。\n該当するModを削除するか、突然クラッシュが発生する可能性があることを認識したうえでご利用ください。問題が解決されたと思われる場合は、私達にご連絡ください。"
+  },
+  "gui.supplementaries.incompatible_mods.title": {
+    "en": "Warning: Incompatible mods found",
+    "en_changed": false,
+    "ja": "警告：互換性のないModが見つかりました"
+  },
+  "gui.supplementaries.lunch_basket": {
+    "en": "Lunch Basket",
+    "en_changed": false,
+    "ja": "ランチバスケット"
+  },
+  "gui.supplementaries.notice_board": {
+    "en": "Notice Board",
+    "en_changed": false,
+    "ja": "掲示板"
+  },
+  "gui.supplementaries.optifine.message": {
+    "en": "Before proceeding, please note that Optifine is known to cause issues and crashes.\n\n The mod is not suited for the modded environment and has had many instances of terrible compatibility even with Forge itself.\n\n Moreover, in terms of performance, way better and extremely more performant alterantives exist such as Modern fix, Embeddium as well as Oculus for shaders. \n\nWhether you play modded or vanilla, you should always use the mods listed here below instead.",
+    "en_changed": false,
+    "ja": "続行する前に、Optifineは多くの不具合、クラッシュの原因となることで知られています。\n\nOptifineはMod環境に適しておらず、Forgeでさえ競合するおそれがあります。\n\nさらにパフォーマンスの観点ではModern Fix、Embeddium、シェーダーはOculusなど、はるかに優れた代替手段が存在します。\n\nMod環境やバニラに関わらず、代わりに以下のModを使用することを強くお勧めします。"
+  },
+  "gui.supplementaries.optifine.suggestions": {
+    "en": "Here's a selection of mods that we recommend using instead.",
+    "en_changed": false,
+    "ja": "推奨するMod一覧"
+  },
+  "gui.supplementaries.optifine.title": {
+    "en": "WARNING: OPTIFINE DETECTED",
+    "en_changed": false,
+    "ja": "警告：OPTIFINEを検知しました"
+  },
+  "gui.supplementaries.orange_trader.get": {
+    "en": "I receive:",
+    "en_changed": false,
+    "ja": "要求："
+  },
+  "gui.supplementaries.orange_trader.receive": {
+    "en": "You receive:",
+    "en_changed": false,
+    "ja": "販売："
+  },
+  "gui.supplementaries.orange_trader.trade": {
+    "en": "TRADE OFFER",
+    "en_changed": false,
+    "ja": "取引オファー"
+  },
+  "gui.supplementaries.pedestal": {
+    "en": "Pedestal",
+    "en_changed": false,
+    "ja": "台座"
+  },
+  "gui.supplementaries.present": {
+    "en": "Gift",
+    "en_changed": false,
+    "ja": "プレゼント"
+  },
+  "gui.supplementaries.present.pack": {
+    "en": "Pack",
+    "en_changed": false,
+    "ja": "梱包"
+  },
+  "gui.supplementaries.present.send": {
+    "en": "To:",
+    "ja": "宛先："
+  },
+  "gui.supplementaries.present.trapped": {
+    "en": "Prime",
+    "en_changed": false,
+    "ja": "仕込む"
+  },
+  "gui.supplementaries.pulley_block": {
+    "en": "Pulley Block",
+    "en_changed": false,
+    "ja": "滑車ブロック"
+  },
+  "gui.supplementaries.sack": {
+    "en": "Sack",
+    "en_changed": false,
+    "ja": "袋"
+  },
+  "gui.supplementaries.safe": {
+    "en": "Safe",
+    "en_changed": false,
+    "ja": "金庫"
+  },
+  "gui.supplementaries.safe.name": {
+    "en": "%1$s's %2$s",
+    "en_changed": false,
+    "ja": "%1$sの%2$s"
+  },
+  "gui.supplementaries.safe.password": {
+    "en": "%2$s key: %1$s",
+    "en_changed": false,
+    "ja": "%2$s 鍵：%1$s"
+  },
+  "gui.supplementaries.speaker_block": {
+    "en": "Speaker Block",
+    "en_changed": false,
+    "ja": "スピーカーブロック"
+  },
+  "gui.supplementaries.speaker_block.action_bar_message": {
+    "en": "Status Message",
+    "en_changed": false,
+    "ja": "ステータスメッセージ"
+  },
+  "gui.supplementaries.speaker_block.blocks": {
+    "en": " blocks",
+    "en_changed": false,
+    "ja": "ブロック"
+  },
+  "gui.supplementaries.speaker_block.chat_message": {
+    "en": "Chat Message",
+    "en_changed": false,
+    "ja": "チャットメッセージ"
+  },
+  "gui.supplementaries.speaker_block.edit": {
+    "en": "Edit Speaker Block Message",
+    "en_changed": false,
+    "ja": "スピーカーブロックの編集"
+  },
+  "gui.supplementaries.speaker_block.narrator_message": {
+    "en": "Narrator Message",
+    "en_changed": false,
+    "ja": "音声読み上げメッセージ"
+  },
+  "gui.supplementaries.speaker_block.title_message": {
+    "en": "Title Message",
+    "en_changed": false,
+    "ja": "タイトルメッセージ"
+  },
+  "gui.supplementaries.speaker_block.volume": {
+    "en": "Volume: ",
+    "en_changed": false,
+    "ja": "音量："
+  },
+  "gui.supplementaries.trapped_present": {
+    "en": "Trapped Present",
+    "en_changed": false,
+    "ja": "トラッププレゼント"
+  },
+  "gui.supplementaries.welcome_screen.turn_off": {
+    "en": "Don't show this again",
+    "en_changed": false,
+    "ja": "二度と表示しない"
+  },
+  "item.supplementaries.altimeter": {
+    "en": "Altimeter",
+    "en_changed": false,
+    "ja": "高度計"
+  },
+  "item.supplementaries.antique_ink": {
+    "en": "Antique Ink",
+    "en_changed": false,
+    "ja": "骨董のスミ"
+  },
+  "item.supplementaries.ash": {
+    "en": "Ash",
+    "en_changed": false,
+    "ja": "灰"
+  },
+  "item.supplementaries.ash_brick": {
+    "en": "Ash Brick",
+    "en_changed": false,
+    "ja": "灰レンガ"
+  },
+  "item.supplementaries.bamboo_spikes_tipped": {
+    "en": "Tipped Bamboo Spikes",
+    "en_changed": false,
+    "ja": "効能付きの竹スパイク"
+  },
+  "item.supplementaries.bamboo_spikes_tipped.effect": {
+    "en": "Bamboo Spikes of %s",
+    "en_changed": false,
+    "ja": "%sの竹スパイク"
+  },
+  "item.supplementaries.bomb": {
+    "en": "Bomb",
+    "en_changed": false,
+    "ja": "爆弾"
+  },
+  "item.supplementaries.bomb_blue": {
+    "en": "Blue Bomb",
+    "en_changed": false,
+    "ja": "青い爆弾"
+  },
+  "item.supplementaries.bomb_blue_projectile": {
+    "en": "Blue Bomb",
+    "en_changed": false,
+    "ja": "青い爆弾"
+  },
+  "item.supplementaries.bomb_projectile": {
+    "en": "Bomb",
+    "en_changed": false,
+    "ja": "爆弾"
+  },
+  "item.supplementaries.bomb_spiky": {
+    "en": "Spiky Bomb",
+    "en_changed": false,
+    "ja": "榴散爆弾"
+  },
+  "item.supplementaries.bomb_spiky_projectile": {
+    "en": "Spiky Bomb",
+    "en_changed": false,
+    "ja": "榴散爆弾"
+  },
+  "item.supplementaries.bubble_blower": {
+    "en": "Bubble Blower",
+    "en_changed": false,
+    "ja": "シャボン玉枠"
+  },
+  "item.supplementaries.bunting": {
+    "en": "Bunting",
+    "en_changed": false,
+    "ja": "三角旗"
+  },
+  "item.supplementaries.bunting_black": {
+    "en": "Black Bunting",
+    "en_changed": false,
+    "ja": "黒色の三角旗"
+  },
+  "item.supplementaries.bunting_blue": {
+    "en": "Blue Bunting",
+    "en_changed": false,
+    "ja": "青色の三角旗"
+  },
+  "item.supplementaries.bunting_brown": {
+    "en": "Brown Bunting",
+    "en_changed": false,
+    "ja": "茶色の三角旗"
+  },
+  "item.supplementaries.bunting_cyan": {
+    "en": "Cyan Bunting",
+    "en_changed": false,
+    "ja": "青緑色の三角旗"
+  },
+  "item.supplementaries.bunting_gray": {
+    "en": "Gray Bunting",
+    "en_changed": false,
+    "ja": "灰色の三角旗"
+  },
+  "item.supplementaries.bunting_green": {
+    "en": "Green Bunting",
+    "en_changed": false,
+    "ja": "緑色の三角旗"
+  },
+  "item.supplementaries.bunting_light_blue": {
+    "en": "Light Blue Bunting",
+    "en_changed": false,
+    "ja": "空色の三角旗"
+  },
+  "item.supplementaries.bunting_light_gray": {
+    "en": "Light Gray Bunting",
+    "en_changed": false,
+    "ja": "薄灰色の三角旗"
+  },
+  "item.supplementaries.bunting_lime": {
+    "en": "Lime Bunting",
+    "en_changed": false,
+    "ja": "黄緑色の三角旗"
+  },
+  "item.supplementaries.bunting_magenta": {
+    "en": "Magenta Bunting",
+    "en_changed": false,
+    "ja": "赤紫色の三角旗"
+  },
+  "item.supplementaries.bunting_orange": {
+    "en": "Orange Bunting",
+    "en_changed": false,
+    "ja": "橙色の三角旗"
+  },
+  "item.supplementaries.bunting_pink": {
+    "en": "Pink Bunting",
+    "en_changed": false,
+    "ja": "桃色の三角旗"
+  },
+  "item.supplementaries.bunting_purple": {
+    "en": "Purple Bunting",
+    "en_changed": false,
+    "ja": "紫色の三角旗"
+  },
+  "item.supplementaries.bunting_red": {
+    "en": "Red Bunting",
+    "en_changed": false,
+    "ja": "赤色の三角旗"
+  },
+  "item.supplementaries.bunting_white": {
+    "en": "White Bunting",
+    "en_changed": false,
+    "ja": "白色の三角旗"
+  },
+  "item.supplementaries.bunting_yellow": {
+    "en": "Yellow Bunting",
+    "en_changed": false,
+    "ja": "黄色の三角旗"
+  },
+  "item.supplementaries.candy": {
+    "en": "Candy",
+    "en_changed": false,
+    "ja": "キャンディ"
+  },
+  "item.supplementaries.cannon_boat": {
+    "en": "%s Boat with Cannon",
+    "ja": "大砲付きの%sボート"
+  },
+  "item.supplementaries.cannon_boat_bamboo": {
+    "en": "Bamboo Raft with Cannon",
+    "ja": "大砲付きの竹のいかだ"
+  },
+  "item.supplementaries.cartographers_quill": {
+    "en": "Cartographer's Quill",
+    "en_changed": false,
+    "ja": "製図家の羽根ペン"
+  },
+  "item.supplementaries.confetti_popper": {
+    "en": "Confetti Popper",
+    "en_changed": false,
+    "ja": "紙吹雪クラッカー"
+  },
+  "item.supplementaries.dispenser_minecart": {
+    "en": "Minecart with Dispenser",
+    "en_changed": false,
+    "ja": "ディスペンサー付きのトロッコ"
+  },
+  "item.supplementaries.dragon_banner_pattern": {
+    "en": "Banner Pattern",
+    "ja": "旗の模様"
+  },
+  "item.supplementaries.dragon_banner_pattern.desc": {
+    "en": "Dragon Charge",
+    "ja": "ドラゴン模様"
+  },
+  "item.supplementaries.flax": {
+    "en": "Flax",
+    "en_changed": false,
+    "ja": "亜麻"
+  },
+  "item.supplementaries.flax_seeds": {
+    "en": "Flax Seeds",
+    "en_changed": false,
+    "ja": "亜麻仁"
+  },
+  "item.supplementaries.flute": {
+    "en": "Flute",
+    "en_changed": false,
+    "ja": "フルート"
+  },
+  "item.supplementaries.hat_stand": {
+    "en": "Hat Stand",
+    "en_changed": false,
+    "ja": "帽子立て"
+  },
+  "item.supplementaries.key": {
+    "en": "Key",
+    "en_changed": false,
+    "ja": "鍵"
+  },
+  "item.supplementaries.lumisene": {
+    "en": "Lumisene",
+    "en_changed": false,
+    "ja": "輝油"
+  },
+  "item.supplementaries.lumisene_bottle": {
+    "en": "Lumisene Bottle",
+    "en_changed": false,
+    "ja": "輝油入りの瓶"
+  },
+  "item.supplementaries.lumisene_bucket": {
+    "en": "Lumisene Bucket",
+    "en_changed": false,
+    "ja": "輝油入りバケツ"
+  },
+  "item.supplementaries.lunch_basket": {
+    "en": "Lunch Basket",
+    "en_changed": false,
+    "ja": "ランチバスケット"
+  },
+  "item.supplementaries.music_disc_heave_ho": {
+    "en": "Music Disc",
+    "en_changed": false,
+    "ja": "レコード"
+  },
+  "item.supplementaries.music_disc_heave_ho.desc": {
+    "en": "Hlzfss - Heave Ho!",
+    "ja": "Hlzfss - Heave Ho!"
+  },
+  "item.supplementaries.pancake_disc": {
+    "en": "Pancake",
+    "en_changed": false,
+    "ja": "パンケーキ"
+  },
+  "item.supplementaries.quiver": {
+    "en": "Quiver",
+    "en_changed": false,
+    "ja": "矢筒"
+  },
+  "item.supplementaries.red_merchant_spawn_egg": {
+    "en": "Red Merchant Spawn Egg",
+    "en_changed": false,
+    "ja": "レッド商人のスポーンエッグ"
+  },
+  "item.supplementaries.rope_arrow": {
+    "en": "Rope Arrow",
+    "en_changed": false,
+    "ja": "ロープの矢"
+  },
+  "item.supplementaries.sign_post": {
+    "en": "%s Sign Post",
+    "en_changed": false,
+    "ja": "%sの道標"
+  },
+  "item.supplementaries.slice_map": {
+    "en": "Slice Map",
+    "en_changed": false,
+    "ja": "分層地図"
+  },
+  "item.supplementaries.slingshot": {
+    "en": "Slingshot",
+    "en_changed": false,
+    "ja": "パチンコ"
+  },
+  "item.supplementaries.soap": {
+    "en": "Soap",
+    "en_changed": false,
+    "ja": "石鹸"
+  },
+  "item.supplementaries.soap_water": {
+    "en": "Soapy Water",
+    "en_changed": false,
+    "ja": "石鹸水"
+  },
+  "item.supplementaries.speedometer": {
+    "en": "Speedometer",
+    "en_changed": false,
+    "ja": "速度計"
+  },
+  "item.supplementaries.way_sign": {
+    "en": "%s Way Sign",
+    "ja": "%s道標"
+  },
+  "item.supplementaries.wrench": {
+    "en": "Wrench",
+    "en_changed": false,
+    "ja": "レンチ"
+  },
+  "itemGroup.jars": {
+    "en": "Jars",
+    "en_changed": false,
+    "ja": "瓶"
+  },
+  "itemGroup.supplementaries": {
+    "en": "Supplementaries",
+    "ja": "Supplementaries"
+  },
+  "leaves_type.twilightforest.dark": {
+    "en": "Darkwood",
+    "en_changed": false,
+    "ja": "ダークウッド"
+  },
+  "leaves_type.ulterlands.souldrained": {
+    "en": "Petrified",
+    "ja": "石化"
+  },
+  "message.supplementaries.altimeter": {
+    "en": "Y: %d",
+    "en_changed": false,
+    "ja": "Y：%d"
+  },
+  "message.supplementaries.argument.instrument.invalid": {
+    "en": "Instrument must be one of %1$s, found %2$s",
+    "en_changed": false,
+    "ja": "楽器は%1$sのいずれかである必要がありますが、%2$sが見つかりました"
+  },
+  "message.supplementaries.argument.source.invalid": {
+    "en": "Source must be one of %1$s, found %2$s",
+    "en_changed": false,
+    "ja": "ソースは%1$sのいずれかである必要がありますが、%2$sが見つかりました"
+  },
+  "message.supplementaries.blackboard": {
+    "en": "Waxed",
+    "en_changed": false,
+    "ja": "蝋引き済み"
+  },
+  "message.supplementaries.bubble_blower_tooltip": {
+    "en": "Soap: %1$s / %2$s",
+    "en_changed": false,
+    "ja": "石鹸：%1$s／%2$s"
+  },
+  "message.supplementaries.bunting": {
+    "en": "Can be placed on ropes",
+    "ja": "ロープに設置できます"
+  },
+  "message.supplementaries.cage.fail": {
+    "en": "You can only capture small animals",
+    "en_changed": false,
+    "ja": "小さな動物のみ入れることができます"
+  },
+  "message.supplementaries.cage.fail_health": {
+    "en": "You can only catch animals with less than %s health",
+    "en_changed": false,
+    "ja": "体力が%s以下の動物のみ入れることができます"
+  },
+  "message.supplementaries.cage.fail_tamed": {
+    "en": "You must tame this animal first",
+    "en_changed": false,
+    "ja": "先にこの動物を手懐けてください"
+  },
+  "message.supplementaries.cage.tooltip": {
+    "en": "[%s] to place",
+    "en_changed": false,
+    "ja": "［%s］で設置"
+  },
+  "message.supplementaries.candle_holder": {
+    "en": "Stackable",
+    "en_changed": false,
+    "ja": "積み重ねることができます"
+  },
+  "message.supplementaries.cannon": {
+    "en": "Can shoot anything",
+    "ja": "なんでも撃つことができます"
+  },
+  "message.supplementaries.cannon_maneuver": {
+    "en": "Press %1$s to Dismount, %2$s to Fire",
+    "en_changed": false,
+    "ja": "%2$sで降りる、%2$sで発射する"
+  },
+  "message.supplementaries.cartographers_quill": {
+    "en": "Unknown",
+    "en_changed": false,
+    "ja": "不明"
+  },
+  "message.supplementaries.command.configs": {
+    "en": "Install Configured to access configs",
+    "en_changed": false,
+    "ja": "設定にアクセスするにはConfiguredを導入してください"
+  },
+  "message.supplementaries.command.configs_reloaded": {
+    "en": "Configs reloaded",
+    "en_changed": false,
+    "ja": "設定を再読み込みしました"
+  },
+  "message.supplementaries.command.dice": {
+    "en": "Rolled D%1$d: %2$d",
+    "en_changed": false,
+    "ja": "ダイスロール D%1$d：%2$d"
+  },
+  "message.supplementaries.command.globe_changed": {
+    "en": "Globe seed changed",
+    "en_changed": false,
+    "ja": "地球儀のシード値が変更されました"
+  },
+  "message.supplementaries.command.globe_reset": {
+    "en": "Globe seed reset",
+    "en_changed": false,
+    "ja": "地球儀のシード値がリセットされました"
+  },
+  "message.supplementaries.command.record.start": {
+    "en": "Noteblocks recording started",
+    "en_changed": false,
+    "ja": "音符ブロックの録音を開始しました"
+  },
+  "message.supplementaries.command.record.stop": {
+    "en": "Noteblocks recording stopped: saved song at recorded_songs/%s",
+    "en_changed": false,
+    "ja": "音符ブロックの録音を停止しました：recorded_songs/%sに保存されました"
+  },
+  "message.supplementaries.compass": {
+    "en": "X: %d, Z: %d",
+    "en_changed": false,
+    "ja": "X：%d, Z：%d"
+  },
+  "message.supplementaries.death_marker": {
+    "en": "Last Death",
+    "en_changed": false,
+    "ja": "最終死亡地点"
+  },
+  "message.supplementaries.door.locked": {
+    "en": "This door is locked",
+    "en_changed": false,
+    "ja": "このドアはロックされています"
+  },
+  "message.supplementaries.flower_box": {
+    "en": "Can hold any big plant",
+    "ja": "大きな植物を植えることができます"
+  },
+  "message.supplementaries.fluid_tooltip": {
+    "en": "%s: %d mBtl",
+    "en_changed": false,
+    "ja": "%s：%d mBtl"
+  },
+  "message.supplementaries.globe": {
+    "en": "Sold by the Wandering Trader",
+    "en_changed": false,
+    "ja": "行商人が取引することがあります"
+  },
+  "message.supplementaries.hourglass": {
+    "en": "Accepts any dust, sand or powder",
+    "en_changed": false,
+    "ja": "粉末や砂を入れることができます"
+  },
+  "message.supplementaries.jar": {
+    "en": "Can store bowls, bottles, buckets, cookies and small mobs",
+    "en_changed": false,
+    "ja": "液体やクッキー、小さなMobを入れることができます"
+  },
+  "message.supplementaries.key.lockable": {
+    "en": "Key Lockable",
+    "en_changed": false,
+    "ja": "鍵でロックできます"
+  },
+  "message.supplementaries.lock_block.locked": {
+    "en": "This block is locked",
+    "en_changed": false,
+    "ja": "このブロックはロックされています"
+  },
+  "message.supplementaries.lunch_box.tooltip": {
+    "en": "[%s] to switch mode",
+    "en_changed": false,
+    "ja": "［%s］でモードを切り替え"
+  },
+  "message.supplementaries.lunch_box.tooltip.closed": {
+    "en": "Closed",
+    "en_changed": false,
+    "ja": "閉じている"
+  },
+  "message.supplementaries.lunch_box.tooltip.open": {
+    "en": "Opened",
+    "en_changed": false,
+    "ja": "開いている"
+  },
+  "message.supplementaries.placeable": {
+    "en": "Placeable",
+    "en_changed": false,
+    "ja": "設置可能"
+  },
+  "message.supplementaries.potion.lingering": {
+    "en": "Lingering",
+    "en_changed": false,
+    "ja": "残留"
+  },
+  "message.supplementaries.potion.splash": {
+    "en": "Splash",
+    "en_changed": false,
+    "ja": "スプラッシュ"
+  },
+  "message.supplementaries.present.from": {
+    "en": "From: %s",
+    "en_changed": false,
+    "ja": "%sから"
+  },
+  "message.supplementaries.present.info": {
+    "en": "This present is addressed to: %s",
+    "en_changed": false,
+    "ja": "このプレゼントは%s宛です"
+  },
+  "message.supplementaries.present.public": {
+    "en": "Packed",
+    "en_changed": false,
+    "ja": "梱包済み"
+  },
+  "message.supplementaries.present.to": {
+    "en": "To: %s",
+    "en_changed": false,
+    "ja": "%sへ"
+  },
+  "message.supplementaries.quill_failed": {
+    "en": "A Cartographer's Quill could not find any target nearby.",
+    "en_changed": false,
+    "ja": "製図家の羽根ペンは対象を見つけることができませんでした"
+  },
+  "message.supplementaries.quill_finished": {
+    "en": "A Cartographer Map has been completed.",
+    "en_changed": false,
+    "ja": "地図が完成しました"
+  },
+  "message.supplementaries.quill_retry": {
+    "en": "A Cartographer's Quill could not find any target nearby. Try somewhere else.",
+    "en_changed": false,
+    "ja": "製図家の羽根ペンは対象を見つけることができませんでした。他の場所でお試しください"
+  },
+  "message.supplementaries.quiver.tooltip": {
+    "en": "%s [%s]",
+    "en_changed": false,
+    "ja": "%s［%s］"
+  },
+  "message.supplementaries.road_sign": {
+    "en": "%d bl",
+    "ja": "%d ブロック"
+  },
+  "message.supplementaries.rope_arrow": {
+    "en": "Rope: %s",
+    "en_changed": false,
+    "ja": "ロープ：%s"
+  },
+  "message.supplementaries.rope_arrow_tooltip": {
+    "en": "Ropes: %1$s / %2$s",
+    "en_changed": false,
+    "ja": "ロープ：%1$s／%2$s"
+  },
+  "message.supplementaries.sack": {
+    "en": "Quite heavy to carry",
+    "en_changed": false,
+    "ja": "持ち運ぶにはかなり重い"
+  },
+  "message.supplementaries.safe.assigned_key": {
+    "en": "Assigned to '%s' key",
+    "en_changed": false,
+    "ja": "鍵「%s」が割り当てられました"
+  },
+  "message.supplementaries.safe.assigned_key_generic": {
+    "en": "Assigned to key",
+    "en_changed": false,
+    "ja": "鍵が割り当てられました"
+  },
+  "message.supplementaries.safe.bound": {
+    "en": "Locked",
+    "en_changed": false,
+    "ja": "ロックされています"
+  },
+  "message.supplementaries.safe.cleared": {
+    "en": "Cleared ownership",
+    "en_changed": false,
+    "ja": "所有権が消去されました"
+  },
+  "message.supplementaries.safe.incorrect_key": {
+    "en": "You do not have the correct key",
+    "en_changed": false,
+    "ja": "正しい鍵を持っていません"
+  },
+  "message.supplementaries.safe.locked": {
+    "en": "This safe is locked",
+    "en_changed": false,
+    "ja": "この金庫はロックされています"
+  },
+  "message.supplementaries.safe.owner": {
+    "en": "This safe is owned by %s",
+    "en_changed": false,
+    "ja": "この金庫は%sが所有しています"
+  },
+  "message.supplementaries.safe.unbound": {
+    "en": "Unbound",
+    "en_changed": false,
+    "ja": "ロックされていません"
+  },
+  "message.supplementaries.speedometer": {
+    "en": "%s Blocks/s",
+    "en_changed": false,
+    "ja": "秒速%sブロック"
+  },
+  "message.supplementaries.tattered": {
+    "en": "Tattered",
+    "en_changed": false,
+    "ja": "骨董品"
+  },
+  "message.supplementaries.throwable_brick": {
+    "en": "Can be thrown",
+    "en_changed": false,
+    "ja": "投げることができます"
+  },
+  "message.supplementaries.timber_frame": {
+    "en": "Accepts any full block",
+    "en_changed": false,
+    "ja": "立方体ブロックを入れることができます"
+  },
+  "message.supplementaries.trapdoor.locked": {
+    "en": "This trapdoor is locked",
+    "en_changed": false,
+    "ja": "このトラップドアはロックされています"
+  },
+  "message.supplementaries.wind_vane": {
+    "en": "Reacts to weather",
+    "en_changed": false,
+    "ja": "天候に反応します"
+  },
+  "painting.supplementaries.bombs.author": {
+    "en": "Plantkillable",
+    "ja": "Plantkillable"
+  },
+  "painting.supplementaries.bombs.title": {
+    "en": "Bombs",
+    "ja": "爆弾"
+  },
+  "structure.supplementaries.way_sign": {
+    "en": "Way Sign",
+    "en_changed": false,
+    "ja": "道標"
+  },
+  "subtitles.supplementaries.aeugh": {
+    "en": "Pufferfish æüghs",
+    "ja": "フグがÆÜGHする"
+  },
+  "subtitles.supplementaries.bellows.blow": {
+    "en": "Bellows blows",
+    "en_changed": false,
+    "ja": "ふいごが空気を出す"
+  },
+  "subtitles.supplementaries.bellows.retract": {
+    "en": "Bellows contracts",
+    "en_changed": false,
+    "ja": "ふいごが空気を吸う"
+  },
+  "subtitles.supplementaries.blackboard.draw": {
+    "en": "Blackboard drawn on",
+    "en_changed": false,
+    "ja": "黒板に描かれる"
+  },
+  "subtitles.supplementaries.bomb": {
+    "en": "Bomb explodes",
+    "en_changed": false,
+    "ja": "爆弾が爆発する"
+  },
+  "subtitles.supplementaries.brick.throw": {
+    "en": "Brick flies",
+    "en_changed": false,
+    "ja": "レンガが投げられる"
+  },
+  "subtitles.supplementaries.bubble.blow": {
+    "en": "Bubble blown",
+    "en_changed": false,
+    "ja": "シャボン玉が飛ばされる"
+  },
+  "subtitles.supplementaries.bubble.pop": {
+    "en": "Bubble pop",
+    "en_changed": false,
+    "ja": "シャボン玉が弾ける"
+  },
+  "subtitles.supplementaries.cannon.fire": {
+    "en": "Cannon fires",
+    "en_changed": false,
+    "ja": "大砲が発射する"
+  },
+  "subtitles.supplementaries.cannonball.break": {
+    "en": "Cannonball breaks",
+    "en_changed": false,
+    "ja": "砲弾が破壊される"
+  },
+  "subtitles.supplementaries.clock_tick": {
+    "en": "Clock ticking",
+    "en_changed": false,
+    "ja": "時計が音を立てる"
+  },
+  "subtitles.supplementaries.confetti_popper": {
+    "en": "Confetti popper pop",
+    "en_changed": false,
+    "ja": "紙吹雪クラッカーから発射される"
+  },
+  "subtitles.supplementaries.crank.turn": {
+    "en": "Crank turned",
+    "en_changed": false,
+    "ja": "クランクが回る"
+  },
+  "subtitles.supplementaries.entity.bounce": {
+    "en": "Entity bounces",
+    "en_changed": false,
+    "ja": "エンティティが弾む"
+  },
+  "subtitles.supplementaries.faucet.turn": {
+    "en": "Faucet turns",
+    "en_changed": false,
+    "ja": "蛇口がひねられる"
+  },
+  "subtitles.supplementaries.generic.block.move": {
+    "en": "Block moves",
+    "en_changed": false,
+    "ja": "ブロックが移動する"
+  },
+  "subtitles.supplementaries.generic.block.rotate": {
+    "en": "Block rotates",
+    "en_changed": false,
+    "ja": "ブロックが回転する"
+  },
+  "subtitles.supplementaries.globe.spin": {
+    "en": "Globe spins",
+    "en_changed": false,
+    "ja": "地球儀が回る"
+  },
+  "subtitles.supplementaries.gunpowder.ignite": {
+    "en": "Gunpowder fizzles",
+    "en_changed": false,
+    "ja": "火薬が着火される"
+  },
+  "subtitles.supplementaries.jar.break": {
+    "en": "Jar broken",
+    "en_changed": false,
+    "ja": "瓶が破壊される"
+  },
+  "subtitles.supplementaries.jar.cookie": {
+    "en": "Cookie placed in a jar",
+    "en_changed": false,
+    "ja": "クッキーが瓶に入れられる"
+  },
+  "subtitles.supplementaries.jar.place": {
+    "en": "Jar placed",
+    "en_changed": false,
+    "ja": "瓶が設置される"
+  },
+  "subtitles.supplementaries.lunch_basket.close": {
+    "en": "Lunch basket closed",
+    "en_changed": false,
+    "ja": "ランチバスケットが閉じる"
+  },
+  "subtitles.supplementaries.lunch_basket.open": {
+    "en": "Lunch basket opened",
+    "en_changed": false,
+    "ja": "ランチバスケットが開く"
+  },
+  "subtitles.supplementaries.present.break": {
+    "en": "Present broken",
+    "en_changed": false,
+    "ja": "プレゼントが破壊される"
+  },
+  "subtitles.supplementaries.present.open": {
+    "en": "Present opened",
+    "en_changed": false,
+    "ja": "プレゼントが開く"
+  },
+  "subtitles.supplementaries.present.pack": {
+    "en": "Present packed",
+    "en_changed": false,
+    "ja": "プレゼントが梱包される"
+  },
+  "subtitles.supplementaries.present.place": {
+    "en": "Present placed",
+    "en_changed": false,
+    "ja": "プレゼントが設置される"
+  },
+  "subtitles.supplementaries.rope.break": {
+    "en": "Rope broken",
+    "en_changed": false,
+    "ja": "ロープが破壊される"
+  },
+  "subtitles.supplementaries.rope.place": {
+    "en": "Rope placed",
+    "en_changed": false,
+    "ja": "ロープが設置される"
+  },
+  "subtitles.supplementaries.rope.slide": {
+    "en": "Rope slide",
+    "en_changed": false,
+    "ja": "ロープを滑り降りる"
+  },
+  "subtitles.supplementaries.sack.break": {
+    "en": "Sack broken",
+    "en_changed": false,
+    "ja": "袋が破壊される"
+  },
+  "subtitles.supplementaries.sack.open": {
+    "en": "Sack opened",
+    "en_changed": false,
+    "ja": "袋が開く"
+  },
+  "subtitles.supplementaries.sack.place": {
+    "en": "Sack placed",
+    "en_changed": false,
+    "ja": "袋が設置される"
+  },
+  "subtitles.supplementaries.slimeball.throw": {
+    "en": "Slimeball flies",
+    "en_changed": false,
+    "ja": "スライムボールが投げられる"
+  },
+  "subtitles.supplementaries.slimed": {
+    "en": "Entity slimed",
+    "en_changed": false,
+    "ja": "エンティティがスライムまみれになる"
+  },
+  "subtitles.supplementaries.slingshot.charge": {
+    "en": "Slingshot charged",
+    "en_changed": false,
+    "ja": "パチンコが引かれる"
+  },
+  "subtitles.supplementaries.slingshot.release": {
+    "en": "Slingshot released",
+    "en_changed": false,
+    "ja": "パチンコが打たれる"
+  },
+  "subtitles.supplementaries.soap.wash": {
+    "en": "Soap washing",
+    "en_changed": false,
+    "ja": "石鹸で洗う"
+  },
+  "subtitles.supplementaries.turntable.cat": {
+    "en": "Ching Cheng Hanji",
+    "ja": "Ching Cheng Hanji"
+  },
+  "supplementaries.display_source.fluid_amount": {
+    "en": "Fluid Amount",
+    "en_changed": false,
+    "ja": "流体の量"
+  },
+  "supplementaries.display_source.item_name": {
+    "en": "Item Name",
+    "en_changed": false,
+    "ja": "アイテム名"
+  },
+  "supplementaries.display_source.notice_board": {
+    "en": "Copy Notice Board",
+    "en_changed": false,
+    "ja": "掲示板の内容をコピー"
+  },
+  "supplementaries.display_source.time_of_day": {
+    "en": "Time of Day",
+    "en_changed": false,
+    "ja": "時間"
+  },
+  "supplementaries.display_source.world_position": {
+    "en": "World Position",
+    "en_changed": false,
+    "ja": "座標"
+  },
+  "supplementaries.gui.controls": {
+    "en": "Supplementaries",
+    "ja": "Supplementaries"
+  },
+  "supplementaries.keybind.quiver": {
+    "en": "Quiver",
+    "en_changed": false,
+    "ja": "矢筒"
+  },
+  "supplementaries.virtual_resourcepack.description": {
+    "en": "dynamic runtime resources",
+    "ja": "ダイナミックランタイムリソース"
+  },
+  "supplementaries.virtual_resourcepack.title": {
+    "en": "Virtual Resourcepack",
+    "ja": "仮想リソースパック"
+  },
+  "tag.item.supplementaries.altimeters": {
+    "en": "Altimeters",
+    "ja": "高度計"
+  },
+  "tag.item.supplementaries.awnings": {
+    "en": "Awnings",
+    "ja": "日よけ"
+  },
+  "tag.item.supplementaries.blackboard_black": {
+    "en": "Black Blackboards",
+    "ja": "黒の黒板"
+  },
+  "tag.item.supplementaries.blackboard_blue": {
+    "en": "Blue Blackboards",
+    "ja": "青の黒板"
+  },
+  "tag.item.supplementaries.blackboard_brown": {
+    "en": "Brown Blackboards",
+    "ja": "茶の黒板"
+  },
+  "tag.item.supplementaries.blackboard_cyan": {
+    "en": "Cyan Blackboards",
+    "ja": "空色の黒板"
+  },
+  "tag.item.supplementaries.blackboard_gray": {
+    "en": "Gray Blackboards",
+    "ja": "灰の黒板"
+  },
+  "tag.item.supplementaries.blackboard_green": {
+    "en": "Green Blackboards",
+    "ja": "緑の黒板"
+  },
+  "tag.item.supplementaries.blackboard_light_blue": {
+    "en": "Light Blue Blackboards",
+    "ja": "水色の黒板"
+  },
+  "tag.item.supplementaries.blackboard_light_gray": {
+    "en": "Light Gray Blackboards",
+    "ja": "薄灰の黒板"
+  },
+  "tag.item.supplementaries.blackboard_lime": {
+    "en": "Lime Blackboards",
+    "ja": "黄緑の黒板"
+  },
+  "tag.item.supplementaries.blackboard_magenta": {
+    "en": "Magenta Blackboards",
+    "ja": "赤紫の黒板"
+  },
+  "tag.item.supplementaries.blackboard_orange": {
+    "en": "Orange Blackboards",
+    "ja": "オレンジの黒板"
+  },
+  "tag.item.supplementaries.blackboard_pink": {
+    "en": "Pink Blackboards",
+    "ja": "ピンクの黒板"
+  },
+  "tag.item.supplementaries.blackboard_purple": {
+    "en": "Purple Blackboards",
+    "ja": "紫の黒板"
+  },
+  "tag.item.supplementaries.blackboard_red": {
+    "en": "Red Blackboards",
+    "ja": "赤の黒板"
+  },
+  "tag.item.supplementaries.blackboard_white": {
+    "en": "White Blackboards",
+    "ja": "白の黒板"
+  },
+  "tag.item.supplementaries.blackboard_yellow": {
+    "en": "Yellow Blackboards",
+    "ja": "黄の黒板"
+  },
+  "tag.item.supplementaries.candle_holders": {
+    "en": "Candle Holders",
+    "ja": "キャンドルホルダー"
+  },
+  "tag.item.supplementaries.chains": {
+    "en": "Chains",
+    "ja": "鎖"
+  },
+  "tag.item.supplementaries.concrete_powders": {
+    "en": "Concrete Powder",
+    "ja": "コンクリートパウダー"
+  },
+  "tag.item.supplementaries.cookies": {
+    "en": "Cookies",
+    "ja": "クッキー"
+  },
+  "tag.item.supplementaries.enchantable.stasis": {
+    "en": "Stasis Enchantable",
+    "ja": "スタシス付与可能"
+  },
+  "tag.item.supplementaries.fire_sources": {
+    "en": "Fire Sources",
+    "ja": "着火源"
+  },
+  "tag.item.supplementaries.flags": {
+    "en": "Flags",
+    "ja": "旗"
+  },
+  "tag.item.supplementaries.flower_box_plantable": {
+    "en": "Flower Box Plantable",
+    "ja": "花箱に植栽可能"
+  },
+  "tag.item.supplementaries.hourglass_dusts": {
+    "en": "Hourglass Dusts",
+    "ja": "砂時計の粉"
+  },
+  "tag.item.supplementaries.hourglass_sands": {
+    "en": "Hourglass Sands",
+    "ja": "砂時計の砂"
+  },
+  "tag.item.supplementaries.ignite_flint_blocks": {
+    "en": "Ignite Flint Blocks",
+    "ja": "火打石で着火可能なブロック"
+  },
+  "tag.item.supplementaries.keys": {
+    "en": "Keys",
+    "ja": "鍵"
+  },
+  "tag.item.supplementaries.lunch_basket_blacklist": {
+    "en": "Lunch Basket Blacklist",
+    "ja": "ランチバスケットの除外リスト"
+  },
+  "tag.item.supplementaries.overencumbering": {
+    "en": "Overencumbering",
+    "ja": "過積載"
+  },
+  "tag.item.supplementaries.pedestal_downright": {
+    "en": "Pedestal Downright",
+    "ja": "台座（下向き）"
+  },
+  "tag.item.supplementaries.pedestal_upright": {
+    "en": "Pedestal Upright",
+    "ja": "台座（上向き）"
+  },
+  "tag.item.supplementaries.placeable_books": {
+    "en": "Placeable Books",
+    "ja": "設置可能な本"
+  },
+  "tag.item.supplementaries.presents": {
+    "en": "Presents",
+    "ja": "プレゼント"
+  },
+  "tag.item.supplementaries.ropes": {
+    "en": "Ropes",
+    "ja": "ロープ"
+  },
+  "tag.item.supplementaries.sacks": {
+    "en": "Sacks",
+    "ja": "袋"
+  },
+  "tag.item.supplementaries.sconces": {
+    "en": "Sconces",
+    "ja": "壁掛けランプ"
+  },
+  "tag.item.supplementaries.shulker_blacklist": {
+    "en": "Shulker Blacklist",
+    "ja": "シュルカーの除外リスト"
+  },
+  "tag.item.supplementaries.sign_posts": {
+    "en": "Sign Posts",
+    "ja": "道標"
+  },
+  "tag.item.supplementaries.statue_swords": {
+    "en": "Statue Swords",
+    "ja": "像の剣"
+  },
+  "tag.item.supplementaries.statue_tools": {
+    "en": "Statue Tools",
+    "ja": "像の道具"
+  },
+  "tag.item.supplementaries.straw": {
+    "en": "Straw",
+    "ja": "藁"
+  },
+  "tag.item.supplementaries.throwable_bricks": {
+    "en": "Throwable Bricks",
+    "ja": "投げられるレンガ"
+  },
+  "tag.item.supplementaries.trapped_presents": {
+    "en": "Trapped Presents",
+    "ja": "トラップ付きプレゼント"
+  },
+  "tag.item.supplementaries.wattle_and_daub": {
+    "en": "Wattle and Daub",
+    "ja": "木舞と壁土"
+  },
+  "tag.item.supplementaries.weapon_projectile_overlay_blacklist": {
+    "en": "Weapon Projectile Overlay Blacklist",
+    "ja": "武器飛び道具オーバーレイ除外リスト"
+  },
+  "trinkets.slot.chest.quiver": {
+    "en": "Quiver",
+    "en_changed": false,
+    "ja": "矢筒"
+  },
+  "trinkets.slot.legs.key": {
+    "en": "Key",
+    "en_changed": false,
+    "ja": "鍵"
+  },
+  "trinkets.slot.legs.quiver": {
+    "en": "Quiver",
+    "en_changed": false,
+    "ja": "矢筒"
+  },
+  "wood_type.domum_ornamentum.cactus": {
+    "en": "Green Cactus",
+    "ja": "緑色のサボテンの"
+  },
+  "wood_type.domum_ornamentum.cactus_extra": {
+    "en": "Cactus",
+    "ja": "サボテンの"
+  },
+  "wood_type.twilightforest.dark": {
+    "en": "Darkwood",
+    "en_changed": false,
+    "ja": "ダークウッドの"
+  },
+  "wood_type.twilightforest.sorting": {
+    "en": "Sortingwood",
+    "en_changed": false,
+    "ja": "分類の木の"
+  },
+  "wood_type.twilightforest.time": {
+    "en": "Timewood",
+    "en_changed": false,
+    "ja": "刻の木の"
+  },
+  "wood_type.twilightforest.trans": {
+    "en": "Transwood",
+    "en_changed": false,
+    "ja": "変化の木の"
+  }
+}

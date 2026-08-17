@@ -1,0 +1,110 @@
+{
+  "block.alloy_forgery.bricks_forge_controller": {
+    "en": "Brick Forge Controller",
+    "ja": "レンガの鍛冶炉コントローラー"
+  },
+  "block.alloy_forgery.deepslate_bricks_forge_controller": {
+    "en": "Deepslate Brick Forge Controller",
+    "ja": "深層岩レンガの鍛冶炉コントローラー"
+  },
+  "block.alloy_forgery.end_stone_bricks_forge_controller": {
+    "en": "End Stone Brick Forge Controller",
+    "ja": "エンドストーンレンガの鍛冶炉コントローラー"
+  },
+  "block.alloy_forgery.polished_blackstone_forge_controller": {
+    "en": "Polished Blackstone Forge Controller",
+    "ja": "磨かれたブラックストーンの鍛冶炉コントローラー"
+  },
+  "block.alloy_forgery.prismarine_bricks_forge_controller": {
+    "en": "Prismarine Bricks Forge Controller",
+    "ja": "プリズマリンレンガの鍛冶炉コントローラー"
+  },
+  "block.alloy_forgery.stone_bricks_forge_controller": {
+    "en": "Stone Brick Forge Controller",
+    "ja": "石レンガの鍛冶炉コントローラー"
+  },
+  "container.alloy_forgery.forge_controller": {
+    "en": "Alloy Forge",
+    "ja": "合金鍛冶炉"
+  },
+  "container.alloy_forgery.rei.button": {
+    "en": "Cycle Tier Overrides",
+    "ja": "ティア上書きを切り替え"
+  },
+  "container.alloy_forgery.rei.fuel_per_tick": {
+    "en": "Fuel per tick: %d",
+    "ja": "1tickあたりの燃料: %d"
+  },
+  "container.alloy_forgery.rei.min_tier": {
+    "en": "Required Tier: %d",
+    "ja": "必要ティア: %d"
+  },
+  "container.alloy_forgery.rei.title": {
+    "en": "Alloy Forging",
+    "ja": "合金鍛冶"
+  },
+  "emi.category.alloy_forgery.alloy_forge": {
+    "en": "Alloy Forging",
+    "ja": "合金鍛冶"
+  },
+  "itemGroup.alloy_forgery.alloy_forgery": {
+    "en": "Alloy Forgery",
+    "ja": "Alloy Forgery"
+  },
+  "itemGroup.alloy_forgery.alloy_forgery.button.curseforge": {
+    "en": "CurseForge",
+    "ja": "CurseForge"
+  },
+  "itemGroup.alloy_forgery.alloy_forgery.button.discord": {
+    "en": "Discord",
+    "ja": "Discord"
+  },
+  "itemGroup.alloy_forgery.alloy_forgery.button.github": {
+    "en": "GitHub",
+    "ja": "GitHub"
+  },
+  "itemGroup.alloy_forgery.alloy_forgery.button.modrinth": {
+    "en": "Modrinth",
+    "ja": "Modrinth"
+  },
+  "message.alloy_forgery.invalid_multiblock": {
+    "en": "Invalid Multiblock Configuration",
+    "ja": "無効なマルチブロック構成です"
+  },
+  "tag.item.c.copper_ores": {
+    "en": "Copper Ores",
+    "ja": "銅鉱石"
+  },
+  "tag.item.c.gold_ores": {
+    "en": "Gold Ores",
+    "ja": "金鉱石"
+  },
+  "tag.item.c.iron_ores": {
+    "en": "Iron Ores",
+    "ja": "鉄鉱石"
+  },
+  "tag.item.c.raw_copper_blocks": {
+    "en": "Raw Copper Ore Blocks",
+    "ja": "銅の原石ブロック"
+  },
+  "tag.item.c.raw_gold_blocks": {
+    "en": "Raw Gold Ore Blocks",
+    "ja": "金の原石ブロック"
+  },
+  "tag.item.c.raw_iron_blocks": {
+    "en": "Raw Iron Ore Blocks",
+    "ja": "鉄の原石ブロック"
+  },
+  "tooltip.alloy_forgery.forge_tier": {
+    "en": "Tier: %d",
+    "ja": "ティア: %d"
+  },
+  "tooltip.alloy_forgery.fuel_capacity": {
+    "en": "Fuel Capacity: %d",
+    "ja": "燃料容量: %d"
+  },
+  "tooltip.alloy_forgery.invalid_tier": {
+    "en": "This recipe requires a Forge Controller of Tier %d",
+    "ja": "このレシピにはティア%dの鍛冶炉コントローラーが必要です"
+  }
+}

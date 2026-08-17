@@ -1,0 +1,422 @@
+{
+  "argument.entity.options.pehkui.scale_nbt.description": {
+    "en": "Entities with scale NBT",
+    "ja": "スケールNBTを持つエンティティ"
+  },
+  "argument.entity.options.pehkui.scale_range.description": {
+    "en": "Entities with scale value",
+    "ja": "指定したスケール値を持つエンティティ"
+  },
+  "argument.entity.options.pehkui.scale_type.description": {
+    "en": "Entities with scale type",
+    "ja": "指定したスケールタイプを持つエンティティ"
+  },
+  "argument.pehkui.easing.invalid": {
+    "en": "Unknown easing '%s'",
+    "ja": "不明なイージング '%s'"
+  },
+  "argument.pehkui.modifier.invalid": {
+    "en": "Unknown scale modifier '%s'",
+    "ja": "不明なスケール修正子 '%s'"
+  },
+  "argument.pehkui.type.invalid": {
+    "en": "Unknown scale type '%s'",
+    "ja": "不明なスケールタイプ '%s'"
+  },
+  "commands.pehkui.debug.audit.end": {
+    "en": "Mixin environment audit complete!",
+    "ja": "Mixin環境の監査が完了しました！"
+  },
+  "commands.pehkui.debug.audit.end.client": {
+    "en": "Mixin environment audit (client) complete!",
+    "ja": "Mixin環境の監査（クライアント）が完了しました！"
+  },
+  "commands.pehkui.debug.audit.start": {
+    "en": "Starting Mixin environment audit...",
+    "ja": "Mixin環境の監査を開始しています..."
+  },
+  "commands.pehkui.debug.audit.start.client": {
+    "en": "Starting Mixin environment audit (client)...",
+    "ja": "Mixin環境の監査（クライアント）を開始しています..."
+  },
+  "commands.pehkui.debug.config.changed.value": {
+    "en": "Config \"%s\" was changed from \"%s\" to \"%s\"",
+    "ja": "設定「%s」を「%s」から「%s」に変更しました"
+  },
+  "commands.pehkui.debug.config.get.value": {
+    "en": "Config \"%s\" is currently set to \"%s\"",
+    "ja": "設定「%s」は現在「%s」に設定されています"
+  },
+  "commands.pehkui.debug.config.reset": {
+    "en": "%s config entries have been reset to their default values",
+    "ja": "%s件の設定項目がデフォルト値にリセットされました"
+  },
+  "commands.pehkui.debug.config.reset.value": {
+    "en": "Config \"%s\" was reset from \"%s\" to default \"%s\"",
+    "ja": "設定「%s」を「%s」からデフォルトの「%s」にリセットしました"
+  },
+  "commands.pehkui.debug.delete.uuid.invalid": {
+    "en": "Invalid UUID \"%s\".",
+    "ja": "無効なUUID「%s」。"
+  },
+  "commands.pehkui.debug.test.success": {
+    "en": "Tests succeeded: %d/%d",
+    "ja": "テスト成功: %d/%d"
+  },
+  "commands.pehkui.scale.delay.get.message": {
+    "en": "Delay: %s ticks",
+    "ja": "遅延: %s tick"
+  },
+  "commands.pehkui.scale.easing": {
+    "en": "Easing: %s",
+    "ja": "イージング: %s"
+  },
+  "commands.pehkui.scale.easing.default": {
+    "en": "Easing: default (%s)",
+    "ja": "イージング: デフォルト（%s）"
+  },
+  "commands.pehkui.scale.get.factor.message": {
+    "en": "Scale: %s | (%s)",
+    "ja": "スケール: %s | (%s)"
+  },
+  "commands.pehkui.scale.get.fraction.factor.message": {
+    "en": "Scale: %s (1/%s) | (%s)",
+    "ja": "スケール: %s (1/%s) | (%s)"
+  },
+  "commands.pehkui.scale.get.fraction.message": {
+    "en": "Scale: %s (1/%s)",
+    "ja": "スケール: %s (1/%s)"
+  },
+  "commands.pehkui.scale.get.message": {
+    "en": "Scale: %s",
+    "ja": "スケール: %s"
+  },
+  "commands.pehkui.scale.modifier.get.message": {
+    "en": "%s",
+    "ja": "%s"
+  },
+  "commands.pehkui.scale.persist.default.false": {
+    "en": "Persistent: default (false)",
+    "ja": "永続化: デフォルト（false）"
+  },
+  "commands.pehkui.scale.persist.default.true": {
+    "en": "Persistent: default (true)",
+    "ja": "永続化: デフォルト（true）"
+  },
+  "commands.pehkui.scale.persist.false": {
+    "en": "Persistent: false",
+    "ja": "永続化: false"
+  },
+  "commands.pehkui.scale.persist.true": {
+    "en": "Persistent: true",
+    "ja": "永続化: true"
+  },
+  "pehkui.configgui.accurateNetherPortals": {
+    "en": "Whether the collision of Nether Portals should be adjusted to fit the selection box",
+    "ja": "ネザーポータルの当たり判定を選択ボックスに合わせて調整するか"
+  },
+  "pehkui.configgui.enableCommands": {
+    "en": "Whether commands such as /scale should be enabled",
+    "ja": "/scale等のコマンドを有効にするか"
+  },
+  "pehkui.configgui.enableDebugCommands": {
+    "en": "Whether internal debugging commands should be enabled",
+    "ja": "内部デバッグコマンドを有効にするか"
+  },
+  "pehkui.configgui.keepAllScalesOnRespawn": {
+    "en": "Whether all scales should not get reset on respawn",
+    "ja": "リスポーン時に全てのスケールをリセットしないようにするか"
+  },
+  "pehkui.configgui.minimumCameraDepth": {
+    "en": "Minimum value for the projection matrix's camera depth. Vanilla defaults to 0.05",
+    "ja": "投影行列のカメラ深度の最小値。バニラのデフォルトは0.05"
+  },
+  "pehkui.configgui.scale_limits.attack.maximum": {
+    "en": "Maximum value for the scale type pehkui:attack",
+    "ja": "スケールタイプ pehkui:attack（攻撃力）の最大値"
+  },
+  "pehkui.configgui.scale_limits.attack.minimum": {
+    "en": "Minimum value for the scale type pehkui:attack",
+    "ja": "スケールタイプ pehkui:attack（攻撃力）の最小値"
+  },
+  "pehkui.configgui.scale_limits.attack_speed.maximum": {
+    "en": "Maximum value for the scale type pehkui:attack_speed",
+    "ja": "スケールタイプ pehkui:attack_speed（攻撃速度）の最大値"
+  },
+  "pehkui.configgui.scale_limits.attack_speed.minimum": {
+    "en": "Minimum value for the scale type pehkui:attack_speed",
+    "ja": "スケールタイプ pehkui:attack_speed（攻撃速度）の最小値"
+  },
+  "pehkui.configgui.scale_limits.base.maximum": {
+    "en": "Maximum value for the scale type pehkui:base",
+    "ja": "スケールタイプ pehkui:base（基本）の最大値"
+  },
+  "pehkui.configgui.scale_limits.base.minimum": {
+    "en": "Minimum value for the scale type pehkui:base",
+    "ja": "スケールタイプ pehkui:base（基本）の最小値"
+  },
+  "pehkui.configgui.scale_limits.block_reach.maximum": {
+    "en": "Maximum value for the scale type pehkui:block_reach",
+    "ja": "スケールタイプ pehkui:block_reach（ブロック操作範囲）の最大値"
+  },
+  "pehkui.configgui.scale_limits.block_reach.minimum": {
+    "en": "Minimum value for the scale type pehkui:block_reach",
+    "ja": "スケールタイプ pehkui:block_reach（ブロック操作範囲）の最小値"
+  },
+  "pehkui.configgui.scale_limits.defense.maximum": {
+    "en": "Maximum value for the scale type pehkui:defense",
+    "ja": "スケールタイプ pehkui:defense（防御力）の最大値"
+  },
+  "pehkui.configgui.scale_limits.defense.minimum": {
+    "en": "Minimum value for the scale type pehkui:defense",
+    "ja": "スケールタイプ pehkui:defense（防御力）の最小値"
+  },
+  "pehkui.configgui.scale_limits.drops.maximum": {
+    "en": "Maximum value for the scale type pehkui:drops",
+    "ja": "スケールタイプ pehkui:drops（ドロップ）の最大値"
+  },
+  "pehkui.configgui.scale_limits.drops.minimum": {
+    "en": "Minimum value for the scale type pehkui:drops",
+    "ja": "スケールタイプ pehkui:drops（ドロップ）の最小値"
+  },
+  "pehkui.configgui.scale_limits.entity_reach.maximum": {
+    "en": "Maximum value for the scale type pehkui:entity_reach",
+    "ja": "スケールタイプ pehkui:entity_reach（エンティティ操作範囲）の最大値"
+  },
+  "pehkui.configgui.scale_limits.entity_reach.minimum": {
+    "en": "Minimum value for the scale type pehkui:entity_reach",
+    "ja": "スケールタイプ pehkui:entity_reach（エンティティ操作範囲）の最小値"
+  },
+  "pehkui.configgui.scale_limits.explosions.maximum": {
+    "en": "Maximum value for the scale type pehkui:explosions",
+    "ja": "スケールタイプ pehkui:explosions（爆発）の最大値"
+  },
+  "pehkui.configgui.scale_limits.explosions.minimum": {
+    "en": "Minimum value for the scale type pehkui:explosions",
+    "ja": "スケールタイプ pehkui:explosions（爆発）の最小値"
+  },
+  "pehkui.configgui.scale_limits.eye_height.maximum": {
+    "en": "Maximum value for the scale type pehkui:eye_height",
+    "ja": "スケールタイプ pehkui:eye_height（目線の高さ）の最大値"
+  },
+  "pehkui.configgui.scale_limits.eye_height.minimum": {
+    "en": "Minimum value for the scale type pehkui:eye_height",
+    "ja": "スケールタイプ pehkui:eye_height（目線の高さ）の最小値"
+  },
+  "pehkui.configgui.scale_limits.falling.maximum": {
+    "en": "Maximum value for the scale type pehkui:falling",
+    "ja": "スケールタイプ pehkui:falling（落下）の最大値"
+  },
+  "pehkui.configgui.scale_limits.falling.minimum": {
+    "en": "Minimum value for the scale type pehkui:falling",
+    "ja": "スケールタイプ pehkui:falling（落下）の最小値"
+  },
+  "pehkui.configgui.scale_limits.flight.maximum": {
+    "en": "Maximum value for the scale type pehkui:flight",
+    "ja": "スケールタイプ pehkui:flight（飛行）の最大値"
+  },
+  "pehkui.configgui.scale_limits.flight.minimum": {
+    "en": "Minimum value for the scale type pehkui:flight",
+    "ja": "スケールタイプ pehkui:flight（飛行）の最小値"
+  },
+  "pehkui.configgui.scale_limits.health.maximum": {
+    "en": "Maximum value for the scale type pehkui:health",
+    "ja": "スケールタイプ pehkui:health（体力）の最大値"
+  },
+  "pehkui.configgui.scale_limits.health.minimum": {
+    "en": "Minimum value for the scale type pehkui:health",
+    "ja": "スケールタイプ pehkui:health（体力）の最小値"
+  },
+  "pehkui.configgui.scale_limits.height.maximum": {
+    "en": "Maximum value for the scale type pehkui:height",
+    "ja": "スケールタイプ pehkui:height（高さ）の最大値"
+  },
+  "pehkui.configgui.scale_limits.height.minimum": {
+    "en": "Minimum value for the scale type pehkui:height",
+    "ja": "スケールタイプ pehkui:height（高さ）の最小値"
+  },
+  "pehkui.configgui.scale_limits.held_item.maximum": {
+    "en": "Maximum value for the scale type pehkui:held_item",
+    "ja": "スケールタイプ pehkui:held_item（持ちアイテム）の最大値"
+  },
+  "pehkui.configgui.scale_limits.held_item.minimum": {
+    "en": "Minimum value for the scale type pehkui:held_item",
+    "ja": "スケールタイプ pehkui:held_item（持ちアイテム）の最小値"
+  },
+  "pehkui.configgui.scale_limits.hitbox_height.maximum": {
+    "en": "Maximum value for the scale type pehkui:hitbox_height",
+    "ja": "スケールタイプ pehkui:hitbox_height（当たり判定の高さ）の最大値"
+  },
+  "pehkui.configgui.scale_limits.hitbox_height.minimum": {
+    "en": "Minimum value for the scale type pehkui:hitbox_height",
+    "ja": "スケールタイプ pehkui:hitbox_height（当たり判定の高さ）の最小値"
+  },
+  "pehkui.configgui.scale_limits.hitbox_width.maximum": {
+    "en": "Maximum value for the scale type pehkui:hitbox_width",
+    "ja": "スケールタイプ pehkui:hitbox_width（当たり判定の幅）の最大値"
+  },
+  "pehkui.configgui.scale_limits.hitbox_width.minimum": {
+    "en": "Minimum value for the scale type pehkui:hitbox_width",
+    "ja": "スケールタイプ pehkui:hitbox_width（当たり判定の幅）の最小値"
+  },
+  "pehkui.configgui.scale_limits.interaction_box_height.maximum": {
+    "en": "Maximum value for the scale type pehkui:interaction_box_height",
+    "ja": "スケールタイプ pehkui:interaction_box_height（操作範囲の高さ）の最大値"
+  },
+  "pehkui.configgui.scale_limits.interaction_box_height.minimum": {
+    "en": "Minimum value for the scale type pehkui:interaction_box_height",
+    "ja": "スケールタイプ pehkui:interaction_box_height（操作範囲の高さ）の最小値"
+  },
+  "pehkui.configgui.scale_limits.interaction_box_width.maximum": {
+    "en": "Maximum value for the scale type pehkui:interaction_box_width",
+    "ja": "スケールタイプ pehkui:interaction_box_width（操作範囲の幅）の最大値"
+  },
+  "pehkui.configgui.scale_limits.interaction_box_width.minimum": {
+    "en": "Minimum value for the scale type pehkui:interaction_box_width",
+    "ja": "スケールタイプ pehkui:interaction_box_width（操作範囲の幅）の最小値"
+  },
+  "pehkui.configgui.scale_limits.jump_height.maximum": {
+    "en": "Maximum value for the scale type pehkui:jump_height",
+    "ja": "スケールタイプ pehkui:jump_height（ジャンプの高さ）の最大値"
+  },
+  "pehkui.configgui.scale_limits.jump_height.minimum": {
+    "en": "Minimum value for the scale type pehkui:jump_height",
+    "ja": "スケールタイプ pehkui:jump_height（ジャンプの高さ）の最小値"
+  },
+  "pehkui.configgui.scale_limits.knockback.maximum": {
+    "en": "Maximum value for the scale type pehkui:knockback",
+    "ja": "スケールタイプ pehkui:knockback（ノックバック）の最大値"
+  },
+  "pehkui.configgui.scale_limits.knockback.minimum": {
+    "en": "Minimum value for the scale type pehkui:knockback",
+    "ja": "スケールタイプ pehkui:knockback（ノックバック）の最小値"
+  },
+  "pehkui.configgui.scale_limits.mining_speed.maximum": {
+    "en": "Maximum value for the scale type pehkui:mining_speed",
+    "ja": "スケールタイプ pehkui:mining_speed（採掘速度）の最大値"
+  },
+  "pehkui.configgui.scale_limits.mining_speed.minimum": {
+    "en": "Minimum value for the scale type pehkui:mining_speed",
+    "ja": "スケールタイプ pehkui:mining_speed（採掘速度）の最小値"
+  },
+  "pehkui.configgui.scale_limits.model_height.maximum": {
+    "en": "Maximum value for the scale type pehkui:model_height",
+    "ja": "スケールタイプ pehkui:model_height（モデルの高さ）の最大値"
+  },
+  "pehkui.configgui.scale_limits.model_height.minimum": {
+    "en": "Minimum value for the scale type pehkui:model_height",
+    "ja": "スケールタイプ pehkui:model_height（モデルの高さ）の最小値"
+  },
+  "pehkui.configgui.scale_limits.model_width.maximum": {
+    "en": "Maximum value for the scale type pehkui:model_width",
+    "ja": "スケールタイプ pehkui:model_width（モデルの幅）の最大値"
+  },
+  "pehkui.configgui.scale_limits.model_width.minimum": {
+    "en": "Minimum value for the scale type pehkui:model_width",
+    "ja": "スケールタイプ pehkui:model_width（モデルの幅）の最小値"
+  },
+  "pehkui.configgui.scale_limits.motion.maximum": {
+    "en": "Maximum value for the scale type pehkui:motion",
+    "ja": "スケールタイプ pehkui:motion（移動）の最大値"
+  },
+  "pehkui.configgui.scale_limits.motion.minimum": {
+    "en": "Minimum value for the scale type pehkui:motion",
+    "ja": "スケールタイプ pehkui:motion（移動）の最小値"
+  },
+  "pehkui.configgui.scale_limits.projectiles.maximum": {
+    "en": "Maximum value for the scale type pehkui:projectiles",
+    "ja": "スケールタイプ pehkui:projectiles（飛び道具）の最大値"
+  },
+  "pehkui.configgui.scale_limits.projectiles.minimum": {
+    "en": "Minimum value for the scale type pehkui:projectiles",
+    "ja": "スケールタイプ pehkui:projectiles（飛び道具）の最小値"
+  },
+  "pehkui.configgui.scale_limits.reach.maximum": {
+    "en": "Maximum value for the scale type pehkui:reach",
+    "ja": "スケールタイプ pehkui:reach（操作範囲）の最大値"
+  },
+  "pehkui.configgui.scale_limits.reach.minimum": {
+    "en": "Minimum value for the scale type pehkui:reach",
+    "ja": "スケールタイプ pehkui:reach（操作範囲）の最小値"
+  },
+  "pehkui.configgui.scale_limits.step_height.maximum": {
+    "en": "Maximum value for the scale type pehkui:step_height",
+    "ja": "スケールタイプ pehkui:step_height（段差の高さ）の最大値"
+  },
+  "pehkui.configgui.scale_limits.step_height.minimum": {
+    "en": "Minimum value for the scale type pehkui:step_height",
+    "ja": "スケールタイプ pehkui:step_height（段差の高さ）の最小値"
+  },
+  "pehkui.configgui.scale_limits.third_person.maximum": {
+    "en": "Maximum value for the scale type pehkui:third_person",
+    "ja": "スケールタイプ pehkui:third_person（三人称視点）の最大値"
+  },
+  "pehkui.configgui.scale_limits.third_person.minimum": {
+    "en": "Minimum value for the scale type pehkui:third_person",
+    "ja": "スケールタイプ pehkui:third_person（三人称視点）の最小値"
+  },
+  "pehkui.configgui.scale_limits.view_bobbing.maximum": {
+    "en": "Maximum value for the scale type pehkuiview_bobbing:",
+    "ja": "スケールタイプ pehkui:view_bobbing（視点の揺れ）の最大値"
+  },
+  "pehkui.configgui.scale_limits.view_bobbing.minimum": {
+    "en": "Minimum value for the scale type pehkui:view_bobbing",
+    "ja": "スケールタイプ pehkui:view_bobbing（視点の揺れ）の最小値"
+  },
+  "pehkui.configgui.scale_limits.visibility.maximum": {
+    "en": "Maximum value for the scale type pehkui:visibility",
+    "ja": "スケールタイプ pehkui:visibility（視認性）の最大値"
+  },
+  "pehkui.configgui.scale_limits.visibility.minimum": {
+    "en": "Minimum value for the scale type pehkui:visibility",
+    "ja": "スケールタイプ pehkui:visibility（視認性）の最小値"
+  },
+  "pehkui.configgui.scale_limits.width.maximum": {
+    "en": "Maximum value for the scale type pehkui:width",
+    "ja": "スケールタイプ pehkui:width（幅）の最大値"
+  },
+  "pehkui.configgui.scale_limits.width.minimum": {
+    "en": "Minimum value for the scale type pehkui:width",
+    "ja": "スケールタイプ pehkui:width（幅）の最小値"
+  },
+  "pehkui.configgui.scaledAttack": {
+    "en": "Whether the attack damage scales should be enabled",
+    "ja": "攻撃力スケールを有効にするか"
+  },
+  "pehkui.configgui.scaledDefense": {
+    "en": "Whether the defense scale should be enabled",
+    "ja": "防御力スケールを有効にするか"
+  },
+  "pehkui.configgui.scaledExplosions": {
+    "en": "Whether the explosion scale should be enabled",
+    "ja": "爆発スケールを有効にするか"
+  },
+  "pehkui.configgui.scaledFallDamage": {
+    "en": "Whether fall damage should scale based on the motion scale",
+    "ja": "移動スケールに基づいて落下ダメージをスケールさせるか"
+  },
+  "pehkui.configgui.scaledHealth": {
+    "en": "Whether the health scale should be enabled",
+    "ja": "体力スケールを有効にするか"
+  },
+  "pehkui.configgui.scaledItemDrops": {
+    "en": "Whether the item drop scale should be enabled",
+    "ja": "アイテムドロップスケールを有効にするか"
+  },
+  "pehkui.configgui.scaledMotion": {
+    "en": "Whether the motion scale should be enabled",
+    "ja": "移動スケールを有効にするか"
+  },
+  "pehkui.configgui.scaledProjectiles": {
+    "en": "Whether the shot projectile scale should be enabled",
+    "ja": "発射した飛び道具のスケールを有効にするか"
+  },
+  "pehkui.configgui.scaledReach": {
+    "en": "Whether the reach scales should be enabled",
+    "ja": "操作範囲スケールを有効にするか"
+  },
+  "pehkui.configgui.scalesKeptOnRespawn": {
+    "en": "A list of scale type IDs that should not be reset on respawn",
+    "ja": "リスポーン時にリセットされないスケールタイプIDのリスト"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "text.autoconfig.betterendisland-fabric-1_20.option.general.resummonedDragonDropsEgg": {
+    "en": "Resummoned Dragon Drops Egg",
+    "ja": "再召喚したドラゴンが卵をドロップする"
+  },
+  "text.autoconfig.betterendisland-fabric-1_20.option.general.resummonedDragonDropsEgg.@Tooltip": {
+    "en": "Whether the Ender Dragon drops an egg when every time it's defeated",
+    "ja": "エンダードラゴンを倒すたびに卵をドロップするかどうか"
+  },
+  "text.autoconfig.betterendisland-fabric-1_20.option.general.useVanillaSpawnPlatform": {
+    "en": "Spawn Vanilla Obsidian Platform",
+    "ja": "バニラの黒曜石プラットフォームを生成"
+  },
+  "text.autoconfig.betterendisland-fabric-1_20.option.general.useVanillaSpawnPlatform.@Tooltip": {
+    "en": "Whether the vanilla obsidian platform should spawn in the End instead of the revamped platform",
+    "ja": "刷新されたプラットフォームの代わりにバニラの黒曜石プラットフォームをエンドに生成するかどうか"
+  },
+  "text.autoconfig.betterendisland-fabric-1_20.title": {
+    "en": "YUNG's Better End Island",
+    "ja": "YUNG's Better End Island"
+  }
+}

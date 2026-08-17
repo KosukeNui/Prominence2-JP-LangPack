@@ -1,0 +1,86 @@
+{
+  "block.doapi.standard": {
+    "en": "Completionist Banner",
+    "ja": "コンプリート記念バナー"
+  },
+  "block.doapi.wall_standard": {
+    "en": "Completionist Wall Banner",
+    "ja": "コンプリート記念壁掛けバナー"
+  },
+  "pack.source.builtinMod": {
+    "en": "built-in: %s",
+    "ja": "内蔵: %s"
+  },
+  "sound.doapi.beer_elemental_ambient": {
+    "en": "Booze Ambient",
+    "ja": "ブーズの環境音"
+  },
+  "sound.doapi.beer_elemental_attack": {
+    "en": "Booze Attack",
+    "ja": "ブーズの攻撃音"
+  },
+  "sound.doapi.beer_elemental_death": {
+    "en": "Booze Dying",
+    "ja": "ブーズの断末魔"
+  },
+  "sound.doapi.beer_elemental_hurt": {
+    "en": "Booze Hurt",
+    "ja": "ブーズのダメージ音"
+  },
+  "sound.doapi.breath": {
+    "en": "Breath",
+    "ja": "呼吸音"
+  },
+  "sound.doapi.brewstation_ambient": {
+    "en": "Brewstation Hum",
+    "ja": "醸造ステーションのうなり音"
+  },
+  "sound.doapi.brewstation_kettle": {
+    "en": "Popping Bubbles",
+    "ja": "泡がはじける音"
+  },
+  "sound.doapi.brewstation_oven": {
+    "en": "Oven Crackling",
+    "ja": "オーブンのパチパチ音"
+  },
+  "sound.doapi.brewstation_timer": {
+    "en": "Ticking Timer",
+    "ja": "タイマーの音"
+  },
+  "sound.doapi.brewstation_whistle": {
+    "en": "Whistling Whistle",
+    "ja": "ホイッスルの音"
+  },
+  "sound.doapi.cabinet_close": {
+    "en": "Closing Cabinet",
+    "ja": "キャビネットを閉じる音"
+  },
+  "sound.doapi.cabinet_open": {
+    "en": "Opening Cabinet",
+    "ja": "キャビネットを開ける音"
+  },
+  "sound.doapi.cake_cut": {
+    "en": "Cutting Cake",
+    "ja": "ケーキを切る音"
+  },
+  "sound.doapi.dinner_bell": {
+    "en": "Ringing Dinner Bell",
+    "ja": "ディナーベルの音"
+  },
+  "sound.doapi.drawer_close": {
+    "en": "Closing Drawer",
+    "ja": "引き出しを閉じる音"
+  },
+  "sound.doapi.drawer_open": {
+    "en": "Opening Drawer",
+    "ja": "引き出しを開ける音"
+  },
+  "sound.doapi.timer_ticking": {
+    "en": "Ticking Timer",
+    "ja": "タイマーの音"
+  },
+  "sound.doapi.typewriter": {
+    "en": "Typing Typewriter",
+    "ja": "タイプライターの音"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "ae2-emi-crafting.category_attunement": {
+    "en": "P2P Tunnel Attunement",
+    "ja": "P2Pトンネルの同調"
+  },
+  "ae2-emi-crafting.category_charger": {
+    "en": "Charger",
+    "ja": "チャージャー"
+  },
+  "ae2-emi-crafting.category_condenser": {
+    "en": "Matter Condenser",
+    "ja": "物質コンデンサー"
+  },
+  "ae2-emi-crafting.category_entropy_manipulator": {
+    "en": "Entropy Manipulator",
+    "ja": "エントロピー操作機"
+  },
+  "ae2-emi-crafting.category_inscriber": {
+    "en": "Inscriber",
+    "ja": "インスクライバー"
+  },
+  "ae2-emi-crafting.category_transform": {
+    "en": "In-World Transformation",
+    "ja": "ワールド内での変化"
+  },
+  "ae2-emi-crafting.error.crafting.storage_terminal": {
+    "en": "Cannot craft using a ME Storage Terminal",
+    "ja": "MEストレージターミナルではクラフトできません"
+  },
+  "text.autoconfig.ae2-emi-crafting.category.emi": {
+    "en": "EMI",
+    "ja": "EMI"
+  },
+  "text.autoconfig.ae2-emi-crafting.category.integration": {
+    "en": "Mod Integration",
+    "ja": "MOD連携"
+  },
+  "text.autoconfig.ae2-emi-crafting.option.bomsync": {
+    "en": "Bill of Materials Sync",
+    "ja": "資材リストの同期"
+  },
+  "text.autoconfig.ae2-emi-crafting.option.bomsync.@Tooltip": {
+    "en": "Allows for EMI to read the contents of the ME system",
+    "ja": "EMIがMEシステムの中身を読み取れるようにします"
+  },
+  "text.autoconfig.ae2-emi-crafting.option.exmi": {
+    "en": "Extra Mod Integrations",
+    "ja": "追加MOD連携"
+  },
+  "text.autoconfig.ae2-emi-crafting.option.exmi.@Tooltip": {
+    "en": "Removes ExMI AE2 recipes from being registered",
+    "ja": "ExMIのAE2レシピの登録を無効化します"
+  },
+  "text.autoconfig.ae2-emi-crafting.title": {
+    "en": "AE2 EMI Crafting Integration",
+    "ja": "AE2 EMI クラフト連携"
+  }
+}

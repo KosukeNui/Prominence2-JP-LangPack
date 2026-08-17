@@ -1,0 +1,1174 @@
+{
+  "effect.xaeroworldmap.no_cave_maps": {
+    "en": "No WM Cave Maps",
+    "ja": "ワールドマップの洞窟マップ無効"
+  },
+  "effect.xaeroworldmap.no_cave_maps_harmful": {
+    "en": "No WM Cave Maps",
+    "ja": "ワールドマップの洞窟マップ無効"
+  },
+  "effect.xaeroworldmap.no_world_map": {
+    "en": "No World Map",
+    "ja": "ワールドマップ無効"
+  },
+  "effect.xaeroworldmap.no_world_map_beneficial": {
+    "en": "No World Map",
+    "ja": "ワールドマップ無効"
+  },
+  "effect.xaeroworldmap.no_world_map_harmful": {
+    "en": "No World Map",
+    "ja": "ワールドマップ無効"
+  },
+  "gui.xaero_accurate": {
+    "en": "Accurate",
+    "ja": "正確"
+  },
+  "gui.xaero_auto_cave_mode": {
+    "en": "Auto Cave Mode",
+    "ja": "自動洞窟モード"
+  },
+  "gui.xaero_auto_cave_mode_minimap": {
+    "en": "Minimap",
+    "ja": "ミニマップ"
+  },
+  "gui.xaero_biome_colors": {
+    "en": "Biomes In Vanilla Mode",
+    "ja": "バニラモードのバイオーム"
+  },
+  "gui.xaero_block_colours": {
+    "en": "Block Colours",
+    "ja": "ブロックの色"
+  },
+  "gui.xaero_box_auto_cave_mode": {
+    "en": "How the mod should determine the \"auto\" top Y when viewing the full screen map. The ceiling size refers to the size of a square ceiling of solid blocks that has to be detected above you to activate the cave mode. The solid blocks don't have to be on the same Y level. \n \n Minimap - if installed, match the minimap mod's cave mode, otherwise use the ceiling size 3x3",
+    "ja": "フルスクリーンマップ表示時に、MODが「自動」の上部Y座標をどう決定するかです。天井サイズとは、洞窟モードを起動させるために頭上で検出される正方形の天井状の頑丈なブロックのサイズを指します。頑丈なブロックは同じY座標にある必要はありません。\n\nミニマップ - ミニマップMODが導入されている場合はその洞窟モードに合わせ、そうでない場合は天井サイズ3x3を使用"
+  },
+  "gui.xaero_box_cave_mode": {
+    "en": "Cave Mode",
+    "ja": "洞窟モード"
+  },
+  "gui.xaero_box_cave_mode_not_allowed": {
+    "en": "Cave Mode (not allowed in settings)",
+    "ja": "洞窟モード（設定で許可されていません）"
+  },
+  "gui.xaero_box_claims_pac_required": {
+    "en": "The chunk claim feature requires the Open Parties and Claims mod!",
+    "ja": "チャンククレーム機能にはOpen Parties and Claims MODが必要です！"
+  },
+  "gui.xaero_box_close_players": {
+    "en": "Close Tracked Player Menu",
+    "ja": "追跡プレイヤーメニューを閉じる"
+  },
+  "gui.xaero_box_close_settings": {
+    "en": "§2%s§r Close Settings",
+    "ja": "§2%s§r 設定を閉じる"
+  },
+  "gui.xaero_box_close_waypoints": {
+    "en": "Close Waypoints",
+    "ja": "ウェイポイントを閉じる"
+  },
+  "gui.xaero_box_closing_menu_when_hopping": {
+    "en": "Closing the menu when hopping to a waypoint (left-clicking in the menu)",
+    "ja": "ウェイポイントへワープする際にメニューを閉じる（メニュー内で左クリック）"
+  },
+  "gui.xaero_box_controls": {
+    "en": "Controls \n \n Click and drag to scroll the map. \n Scroll the mouse wheel to zoom in and out (CTRL for precise). \n Right-click the map for some useful shortcuts. \n Some UI buttons have additional key bindings displayed in their tooltip. \n \n Right-click a map element (e.g. waypoint) for options. \n %1$sClick here to edit the key bindings.",
+    "ja": "操作方法\n\nクリック＆ドラッグでマップをスクロールします。\nマウスホイールでズームイン/アウトします（CTRLで精密操作）。\nマップを右クリックすると便利なショートカットが表示されます。\n一部のUIボタンには、ツールチップに追加のキーバインドが表示されます。\n\nマップ要素（ウェイポイント等）を右クリックするとオプションが表示されます。\n%1$sここをクリックしてキーバインドを編集できます。"
+  },
+  "gui.xaero_box_controls_minimap": {
+    "en": "§2%s§r to create a new waypoint. \n §2%s§r to create a quick temporary waypoint. \n §2%s§r to switch the waypoint set. \n §2%s§r to toggle rendering all waypoint sets. \n §2%s§r to open the full waypoint menu. \n \n ",
+    "ja": "§2%s§r で新しいウェイポイントを作成。\n§2%s§r でクイック一時ウェイポイントを作成。\n§2%s§r でウェイポイントセットを切替。\n§2%s§r で全ウェイポイントセットの描画を切替。\n§2%s§r で完全なウェイポイントメニューを開く。\n\n"
+  },
+  "gui.xaero_box_controls_pac": {
+    "en": "§2%s§r to open the Parties and Claims menu. \n \n ",
+    "ja": "§2%s§r でParties and Claimsメニューを開く。\n\n"
+  },
+  "gui.xaero_box_export": {
+    "en": "Export the map as a PNG file.",
+    "ja": "マップをPNGファイルとしてエクスポートします。"
+  },
+  "gui.xaero_box_export_option_full": {
+    "en": "Export the whole map even if you've made a map selection.",
+    "ja": "マップの選択範囲を作成していても、マップ全体をエクスポートします。"
+  },
+  "gui.xaero_box_export_option_highlights": {
+    "en": "Export the map with all currently enabled highlights (e.g. claims) applied to the map. When exporting the full map, highlights very far from your discovered map won't be included.",
+    "ja": "現在有効な全てのハイライト（クレーム等）を適用した状態でマップをエクスポートします。全体マップをエクスポートする際、探索済みマップから非常に離れたハイライトは含まれません。"
+  },
+  "gui.xaero_box_export_option_multiple_images": {
+    "en": "Export the map as multiple unscaled images no matter how big it is. This does not have the same memory limitations as a single image.",
+    "ja": "マップのサイズに関わらず、拡大縮小なしの複数画像としてエクスポートします。これは単一画像のようなメモリ制限を受けません。"
+  },
+  "gui.xaero_box_export_option_nighttime": {
+    "en": "Export the map with nighttime lighting. This doesn't affect cave mode maps.",
+    "ja": "夜間の明るさでマップをエクスポートします。これは洞窟モードマップには影響しません。"
+  },
+  "gui.xaero_box_export_option_scale_down_square": {
+    "en": "The size, in regions, of a square image equivalent to the resolution that a large exported map will be scaled down to if necessary. For example, 20x20 stands for 400 regions, 512x512 blocks/pixels each. The resulting image doesn't have to be a square. 10x40 is also 400 regions. \n \n Your computer or the Java heap size might not be able to handle higher export resolutions.",
+    "ja": "必要に応じて大きなエクスポートマップが縮小される際の、正方形画像に相当する解像度のリージョン単位のサイズです。例えば20x20は400リージョン、それぞれ512x512ブロック/ピクセルを意味します。結果の画像は正方形である必要はありません。10x40も同じく400リージョンです。\n\nお使いのコンピューターやJavaヒープサイズによっては、より高いエクスポート解像度を扱えない場合があります。"
+  },
+  "gui.xaero_box_full_reload": {
+    "en": "Reload all regions on the map without having to manually view them. The reloading process will work in the background and turn off when it's done. It is important to note that going to another dimension will pause it until you come back and changing maps will fully cancel it.",
+    "ja": "手動で表示することなく、マップ上の全リージョンを再読み込みします。再読み込み処理はバックグラウンドで実行され、完了すると自動的に停止します。他のディメンションに移動すると一時停止し、戻ると再開しますが、マップを切り替えると完全にキャンセルされる点に注意してください。"
+  },
+  "gui.xaero_box_full_resave": {
+    "en": "Reload and resave all regions on the map without having to manually visit them. World save maps will be converted into normal map data saved to a separate map instance \"Converted World Save\", stored in the folder \"cm$converted\", which can be transferred to multiplayer map instances for the same world, using file manager. The reloading process will work in the background and turn off when it's done. It is important to note that going to another dimension will pause it until you come back and changing maps will fully cancel it.",
+    "ja": "手動で訪れることなく、マップ上の全リージョンを再読み込みして再保存します。ワールドセーブマップは「Converted World Save」という別のマップインスタンスに変換され、「cm$converted」フォルダに保存されます。これはファイルマネージャーを使って同じワールドのマルチプレイヤーマップインスタンスに転送できます。再読み込み処理はバックグラウンドで実行され、完了すると自動的に停止します。他のディメンションに移動すると一時停止し、戻ると再開しますが、マップを切り替えると完全にキャンセルされる点に注意してください。"
+  },
+  "gui.xaero_box_full_waypoints_menu": {
+    "en": "%s Open Full Waypoint Menu",
+    "ja": "%s 完全なウェイポイントメニューを開く"
+  },
+  "gui.xaero_box_hiding_disabled": {
+    "en": "Hiding disabled waypoints",
+    "ja": "無効なウェイポイントを非表示"
+  },
+  "gui.xaero_box_hiding_tracked_players": {
+    "en": "%s Not rendering players",
+    "ja": "%s プレイヤーを描画しない"
+  },
+  "gui.xaero_box_load_chunks": {
+    "en": "Add new chunks to the non-world-save maps (multiplayer).",
+    "ja": "非ワールドセーブマップ（マルチプレイヤー）に新しいチャンクを追加します。"
+  },
+  "gui.xaero_box_map_item": {
+    "en": "The ID of an item required in the hotbar for the fullscreen world map to function. Set it to \"-\" to have no item requirement.",
+    "ja": "フルスクリーンワールドマップを機能させるためにホットバーに必要なアイテムのIDです。アイテムを不要にするには「-」に設定してください。"
+  },
+  "gui.xaero_box_map_switching": {
+    "en": "Map Switching Options",
+    "ja": "マップ切り替えオプション"
+  },
+  "gui.xaero_box_map_writing_distance": {
+    "en": "The maximum X and Z distance in chunks at which chunks can be loaded or updated on a non-world-save map. For the \"Unlimited\" option, go all the way to the left. World save maps always generate within your render distance",
+    "ja": "非ワールドセーブマップでチャンクを読み込み・更新できる最大のX/Z距離（チャンク単位）です。「無制限」オプションにするには、一番左まで動かしてください。ワールドセーブマップは常に自分の描画距離内で生成されます"
+  },
+  "gui.xaero_box_minimap_radar": {
+    "en": "%s Minimap entity radar is displayed (requires Xaero's Minimap)",
+    "ja": "%s ミニマップのエンティティレーダーを表示（Xaero's Minimapが必要）"
+  },
+  "gui.xaero_box_no_minimap_radar": {
+    "en": "%s Minimap entity radar is not displayed",
+    "ja": "%s ミニマップのエンティティレーダーを表示しない"
+  },
+  "gui.xaero_box_not_closing_menu_when_hopping": {
+    "en": "Not closing the menu when hopping to a waypoint (left-clicking in the menu)",
+    "ja": "ウェイポイントへワープする際にメニューを閉じない（メニュー内で左クリック）"
+  },
+  "gui.xaero_box_not_rendering_waypoints": {
+    "en": "%s Not rendering waypoints",
+    "ja": "%s ウェイポイントを描画しない"
+  },
+  "gui.xaero_box_only_current_map_waypoints": {
+    "en": "Displaying only the waypoints bound to the current world map, even if another waypoint sub-world is selected for the minimap using the full waypoint menu.",
+    "ja": "完全なウェイポイントメニューでミニマップに別のウェイポイントサブワールドが選択されていても、現在のワールドマップに紐づいたウェイポイントのみを表示します。"
+  },
+  "gui.xaero_box_open_players": {
+    "en": "Tracked Player Menu",
+    "ja": "追跡プレイヤーメニュー"
+  },
+  "gui.xaero_box_open_settings": {
+    "en": "§2%s§r Open Settings",
+    "ja": "§2%s§r 設定を開く"
+  },
+  "gui.xaero_box_open_waypoints": {
+    "en": "Waypoints",
+    "ja": "ウェイポイント"
+  },
+  "gui.xaero_box_pac_displaying_claims": {
+    "en": "%s Displaying chunk claims",
+    "ja": "%s チャンククレームを表示"
+  },
+  "gui.xaero_box_pac_not_displaying_claims": {
+    "en": "%s Not displaying chunk claims",
+    "ja": "%s チャンククレームを表示しない"
+  },
+  "gui.xaero_box_players_pac_required": {
+    "en": "The party player menu feature requires the Open Parties and Claims mod!",
+    "ja": "パーティプレイヤーメニュー機能にはOpen Parties and Claims MODが必要です！"
+  },
+  "gui.xaero_box_reload_viewed_regions": {
+    "en": "Reload every region that is displayed on your screen once.",
+    "ja": "画面に表示されている全てのリージョンを一度だけ再読み込みします。"
+  },
+  "gui.xaero_box_rendering_all_sets": {
+    "en": "%s Rendering all waypoint sets",
+    "ja": "%s 全ウェイポイントセットを描画"
+  },
+  "gui.xaero_box_rendering_current_set": {
+    "en": "%s Rendering only the current set",
+    "ja": "%s 現在のセットのみ描画"
+  },
+  "gui.xaero_box_rendering_waypoints": {
+    "en": "%s Rendering waypoints",
+    "ja": "%s ウェイポイントを描画"
+  },
+  "gui.xaero_box_showing_disabled": {
+    "en": "Showing disabled waypoints",
+    "ja": "無効なウェイポイントを表示"
+  },
+  "gui.xaero_box_showing_tracked_players": {
+    "en": "%s Rendering players",
+    "ja": "%s プレイヤーを描画"
+  },
+  "gui.xaero_box_update_chunks": {
+    "en": "Update chunks on the non-world-save maps (multiplayer).",
+    "ja": "非ワールドセーブマップ（マルチプレイヤー）のチャンクを更新します。"
+  },
+  "gui.xaero_box_waypoints_disabled": {
+    "en": "Waypoints are disabled in the world map settings!",
+    "ja": "ウェイポイントはワールドマップ設定で無効になっています！"
+  },
+  "gui.xaero_box_waypoints_minimap_required": {
+    "en": "The waypoint feature requires the Xaero's Minimap mod!",
+    "ja": "ウェイポイント機能にはXaero's Minimap MODが必要です！"
+  },
+  "gui.xaero_box_waypoints_selected_by_minimap": {
+    "en": "Displaying waypoints from the same waypoint sub-world as you are viewing in game and on the minimap. The sub-world can be switched in the full waypoint menu.",
+    "ja": "ゲーム内とミニマップで表示しているのと同じウェイポイントサブワールドのウェイポイントを表示します。サブワールドは完全なウェイポイントメニューで切り替えられます。"
+  },
+  "gui.xaero_box_zoom_in": {
+    "en": "%s Zoom In \n (or mouse wheel)",
+    "ja": "%s ズームイン\n（またはマウスホイール）"
+  },
+  "gui.xaero_box_zoom_out": {
+    "en": "%s Zoom Out \n (or mouse wheel)",
+    "ja": "%s ズームアウト\n（またはマウスホイール）"
+  },
+  "gui.xaero_cancel": {
+    "en": "Cancel",
+    "ja": "キャンセル"
+  },
+  "gui.xaero_confirm": {
+    "en": "Confirm",
+    "ja": "確定"
+  },
+  "gui.xaero_connect_map": {
+    "en": "Connect",
+    "ja": "接続"
+  },
+  "gui.xaero_converted_world_save": {
+    "en": "Converted World Save",
+    "ja": "変換されたワールドセーブ"
+  },
+  "gui.xaero_create_new_map": {
+    "en": "Create New Map",
+    "ja": "新しいマップを作成"
+  },
+  "gui.xaero_current_map_locked1": {
+    "en": "The currently selected map is used by another process (Minecraft client).",
+    "ja": "現在選択されているマップは別のプロセス（Minecraftクライアント）が使用中です。"
+  },
+  "gui.xaero_current_map_locked2": {
+    "en": "Please select a different map of this server (bottom left icon).",
+    "ja": "このサーバーの別のマップを選択してください（左下のアイコン）。"
+  },
+  "gui.xaero_debug": {
+    "en": "Debug",
+    "ja": "デバッグ"
+  },
+  "gui.xaero_default": {
+    "en": "Default",
+    "ja": "デフォルト"
+  },
+  "gui.xaero_delete": {
+    "en": "Delete",
+    "ja": "削除"
+  },
+  "gui.xaero_delete_map_msg1": {
+    "en": "Are you sure you would like to delete the selected map?",
+    "ja": "選択したマップを削除してよろしいですか？"
+  },
+  "gui.xaero_delete_map_msg2": {
+    "en": "Only the latest deleted map is backed up.",
+    "ja": "最後に削除されたマップのみがバックアップされます。"
+  },
+  "gui.xaero_delete_map_msg3": {
+    "en": "Please confirm deletion by pressing Yes again.",
+    "ja": "もう一度「はい」を押して削除を確定してください。"
+  },
+  "gui.xaero_delete_map_msg4": {
+    "en": "Map",
+    "ja": "マップ"
+  },
+  "gui.xaero_dimension_toggle_button": {
+    "en": "§2%s§r Toggle Dimension (hold shift to reverse)",
+    "ja": "§2%s§r ディメンションを切替（シフトで逆順）"
+  },
+  "gui.xaero_disconnect_map": {
+    "en": "Disconnect",
+    "ja": "切断"
+  },
+  "gui.xaero_display_zoom": {
+    "en": "Display Zoom Level",
+    "ja": "ズームレベルを表示"
+  },
+  "gui.xaero_export_confirm_1": {
+    "en": "Do you want to export the map as a PNG file?",
+    "ja": "マップをPNGファイルとしてエクスポートしますか？"
+  },
+  "gui.xaero_export_confirm_2": {
+    "en": "The game will temporarily appear frozen while it's working.",
+    "ja": "処理中はゲームが一時的にフリーズしたように見えます。"
+  },
+  "gui.xaero_export_option_full": {
+    "en": "Force Full Map",
+    "ja": "マップ全体を強制"
+  },
+  "gui.xaero_export_option_highlights": {
+    "en": "Include Active Highlights",
+    "ja": "有効なハイライトを含める"
+  },
+  "gui.xaero_export_option_multiple_images": {
+    "en": "Multiple Unscaled Images",
+    "ja": "拡大縮小なしの複数画像"
+  },
+  "gui.xaero_export_option_nighttime": {
+    "en": "Nighttime",
+    "ja": "夜間"
+  },
+  "gui.xaero_export_option_scale_down_square": {
+    "en": "Max Single Image Size",
+    "ja": "単一画像の最大サイズ"
+  },
+  "gui.xaero_export_option_scale_down_square_unscaled": {
+    "en": "Unscaled",
+    "ja": "拡大縮小なし"
+  },
+  "gui.xaero_export_option_scale_down_square_value": {
+    "en": "%1$dx%1$d reg",
+    "ja": "%1$dx%1$d リージョン"
+  },
+  "gui.xaero_export_screen": {
+    "en": "World Map PNG Export",
+    "ja": "ワールドマップPNGエクスポート"
+  },
+  "gui.xaero_export_screen_exporting": {
+    "en": "Exporting... Will temporarily appear frozen. Might take a while!",
+    "ja": "エクスポート中... 一時的にフリーズしたように見えます。時間がかかる場合があります！"
+  },
+  "gui.xaero_filter_players_by_name": {
+    "en": "Filter Players...",
+    "ja": "プレイヤーを絞り込み..."
+  },
+  "gui.xaero_filter_waypoints_by_name": {
+    "en": "Filter Waypoints...",
+    "ja": "ウェイポイントを絞り込み..."
+  },
+  "gui.xaero_flowers": {
+    "en": "Load Flowers",
+    "ja": "花を読み込む"
+  },
+  "gui.xaero_footsteps": {
+    "en": "Footsteps",
+    "ja": "足跡"
+  },
+  "gui.xaero_full_reload": {
+    "en": "Reload All Regions",
+    "ja": "全リージョンを再読み込み"
+  },
+  "gui.xaero_full_reload_in_progress": {
+    "en": "Full map reload is in progress...",
+    "ja": "マップ全体の再読み込み中..."
+  },
+  "gui.xaero_full_resave": {
+    "en": "Convert All Regions",
+    "ja": "全リージョンを変換"
+  },
+  "gui.xaero_light_levels": {
+    "en": "Light Levels",
+    "ja": "明るさレベル"
+  },
+  "gui.xaero_lighting": {
+    "en": "Lighting",
+    "ja": "光"
+  },
+  "gui.xaero_load_chunks": {
+    "en": "Load New Chunks",
+    "ja": "新しいチャンクを読み込む"
+  },
+  "gui.xaero_map_item": {
+    "en": "Fullscreen Map Item",
+    "ja": "フルスクリーンマップアイテム"
+  },
+  "gui.xaero_map_menu_please_wait": {
+    "en": "Please wait...",
+    "ja": "お待ちください..."
+  },
+  "gui.xaero_map_name": {
+    "en": "World Map Name",
+    "ja": "ワールドマップ名"
+  },
+  "gui.xaero_map_selection": {
+    "en": "Map Selection",
+    "ja": "マップ選択"
+  },
+  "gui.xaero_map_selection_box": {
+    "en": "Manual - you are asked to select and confirm the world map every time you switch worlds or dimensions. \n \n World Spawn - the world map is selected and confirmed automatically based on the world spawn point that the game client is aware of. Can break if the server is using the vanilla compass item for a custom function. \n \n Single - each dimension has a single world map that is automatically confirmed. Useful for simple servers with a single world. \n \n Server - install the world map mod on the server side to use this automatic mode.",
+    "ja": "手動 - ワールドやディメンションを切り替えるたびに、ワールドマップの選択と確定を求められます。\n\nワールドスポーン - ゲームクライアントが把握しているワールドスポーン地点に基づいて、ワールドマップが自動的に選択・確定されます。サーバーがバニラのコンパスアイテムをカスタム機能に使用している場合は動作しない可能性があります。\n\n単一 - 各ディメンションに自動的に確定される単一のワールドマップを持ちます。単一ワールドのシンプルなサーバーに便利です。\n\nサーバー - この自動モードを使用するには、サーバー側にワールドマップMODを導入してください。"
+  },
+  "gui.xaero_map_unconfirmed": {
+    "en": "World map needs confirmation!",
+    "ja": "ワールドマップの確認が必要です！"
+  },
+  "gui.xaero_map_writing_distance": {
+    "en": "Map Writing Distance",
+    "ja": "マップ書き込み距離"
+  },
+  "gui.xaero_map_writing_distance_unlimited": {
+    "en": "Unlimited",
+    "ja": "無制限"
+  },
+  "gui.xaero_map_zoom_in": {
+    "en": "Zoom In (alternative)",
+    "ja": "ズームイン（代替）"
+  },
+  "gui.xaero_map_zoom_out": {
+    "en": "Zoom Out (alternative)",
+    "ja": "ズームアウト（代替）"
+  },
+  "gui.xaero_mw_manual": {
+    "en": "Manual",
+    "ja": "手動"
+  },
+  "gui.xaero_mw_server": {
+    "en": "Server",
+    "ja": "サーバー"
+  },
+  "gui.xaero_mw_server_box": {
+    "en": "Map selection is automatically controlled by the server. You can turn this off with \"ignoreServerLevelId\" in the server-specific config in the XaeroWorldMap directory.",
+    "ja": "マップ選択はサーバーによって自動的に制御されます。XaeroWorldMapディレクトリ内のサーバー固有設定で「ignoreServerLevelId」を使うとこれを無効化できます。"
+  },
+  "gui.xaero_mw_single": {
+    "en": "Single",
+    "ja": "単一"
+  },
+  "gui.xaero_mw_spawn": {
+    "en": "World Spawn",
+    "ja": "ワールドスポーン"
+  },
+  "gui.xaero_no_world_map_item_message": {
+    "en": "The mod is configured to require the following item in your hotbar or equipped:",
+    "ja": "このMODは、ホットバーまたは装備に以下のアイテムを必要とするよう設定されています："
+  },
+  "gui.xaero_no_world_map_message": {
+    "en": "The map is disabled with a potion effect.",
+    "ja": "マップはポーション効果によって無効化されています。"
+  },
+  "gui.xaero_open_map": {
+    "en": "Open World Map",
+    "ja": "ワールドマップを開く"
+  },
+  "gui.xaero_open_map_animation": {
+    "en": "Animation On Open",
+    "ja": "開いたときのアニメーション"
+  },
+  "gui.xaero_open_settings": {
+    "en": "Open Settings",
+    "ja": "設定を開く"
+  },
+  "gui.xaero_pac_claim_chunks": {
+    "en": "Claim Selected",
+    "ja": "選択範囲をクレーム"
+  },
+  "gui.xaero_pac_claim_selection_out_of_dimension": {
+    "en": "§8(Claims) Out of Dimension...",
+    "ja": "§8（クレーム）ディメンション外..."
+  },
+  "gui.xaero_pac_claim_selection_out_of_range": {
+    "en": "§8(Claims) Out of Range...",
+    "ja": "§8（クレーム）範囲外..."
+  },
+  "gui.xaero_pac_forceload_chunks": {
+    "en": "Forceload Selected",
+    "ja": "選択範囲を強制ロード"
+  },
+  "gui.xaero_pac_unclaim_chunks": {
+    "en": "Unclaim Selected",
+    "ja": "選択範囲のクレームを解除"
+  },
+  "gui.xaero_pac_unforceload_chunks": {
+    "en": "Unforceload Selected",
+    "ja": "選択範囲の強制ロードを解除"
+  },
+  "gui.xaero_png_result_bad_fbo": {
+    "en": "The export failed because the mod failed to create an OpenGL framebuffer.",
+    "ja": "MODがOpenGLフレームバッファの作成に失敗したため、エクスポートに失敗しました。"
+  },
+  "gui.xaero_png_result_empty": {
+    "en": "The exported area is empty!",
+    "ja": "エクスポートした範囲が空です！"
+  },
+  "gui.xaero_png_result_image_too_big": {
+    "en": "The image size is beyond what's possible to store in a BufferedImage!",
+    "ja": "画像サイズがBufferedImageに保存可能な限界を超えています！"
+  },
+  "gui.xaero_png_result_io_exception": {
+    "en": "The export failed because of an IO exception! Please try again. The full exception has been logged.",
+    "ja": "IO例外のためエクスポートに失敗しました！もう一度お試しください。完全な例外情報がログに記録されました。"
+  },
+  "gui.xaero_png_result_not_prepared": {
+    "en": "Can't export just yet! The world map has not been prepared yet.",
+    "ja": "まだエクスポートできません！ワールドマップの準備がまだ完了していません。"
+  },
+  "gui.xaero_png_result_out_of_memory": {
+    "en": "The export failed because the Java heap ran out of memory! Please try again or allocate more memory.",
+    "ja": "Javaヒープのメモリ不足のためエクスポートに失敗しました！もう一度試すか、メモリ割り当てを増やしてください。"
+  },
+  "gui.xaero_png_result_success": {
+    "en": "Successfully exported the map!",
+    "ja": "マップのエクスポートに成功しました！"
+  },
+  "gui.xaero_png_result_too_big": {
+    "en": "The exported area is way too big to scale down! Please make a smaller selection.",
+    "ja": "エクスポートした範囲が大きすぎて縮小できません！もっと小さい範囲を選択してください。"
+  },
+  "gui.xaero_quick_confirm": {
+    "en": "Quick Manual Confirmation",
+    "ja": "クイック手動確定"
+  },
+  "gui.xaero_reload_viewed_regions": {
+    "en": "Reload Viewed Regions",
+    "ja": "表示中のリージョンを再読み込み"
+  },
+  "gui.xaero_rename": {
+    "en": "Rename",
+    "ja": "名前を変更"
+  },
+  "gui.xaero_render_arrow": {
+    "en": "Render Player Arrow",
+    "ja": "プレイヤーの矢印を描画"
+  },
+  "gui.xaero_render_worldmap_waypoints": {
+    "en": "Render World Map Waypoints",
+    "ja": "ワールドマップのウェイポイントを描画"
+  },
+  "gui.xaero_requires_reload": {
+    "en": "Requires reloading the world to take effect! Lower ",
+    "ja": "反映するにはワールドの再読み込みが必要です！下げると"
+  },
+  "gui.xaero_right_click_box_map_export": {
+    "en": "Export Map as PNG",
+    "ja": "マップをPNGとしてエクスポート"
+  },
+  "gui.xaero_right_click_box_map_settings": {
+    "en": "§2%s§r Open Settings",
+    "ja": "§2%s§r 設定を開く"
+  },
+  "gui.xaero_right_click_map_cant_create_waypoint": {
+    "en": "§8Can't Set A Waypoint Here...",
+    "ja": "§8ここにはウェイポイントを設定できません..."
+  },
+  "gui.xaero_right_click_map_cant_share_location": {
+    "en": "§8Can't Share This Location...",
+    "ja": "§8この場所は共有できません..."
+  },
+  "gui.xaero_right_click_map_cant_teleport": {
+    "en": "§8(Teleport) Ambiguous Y...",
+    "ja": "§8（テレポート）Y座標が曖昧です..."
+  },
+  "gui.xaero_right_click_map_cant_teleport_world": {
+    "en": "§8(Teleport) Unconfirmed...",
+    "ja": "§8（テレポート）未確定です..."
+  },
+  "gui.xaero_right_click_map_create_temporary_waypoint": {
+    "en": "§2%s§r Set Temporary Waypoint",
+    "ja": "§2%s§r 一時ウェイポイントを設定"
+  },
+  "gui.xaero_right_click_map_create_waypoint": {
+    "en": "§2%s§r Create Waypoint",
+    "ja": "§2%s§r ウェイポイントを作成"
+  },
+  "gui.xaero_right_click_map_share_location": {
+    "en": "Share Location In Chat",
+    "ja": "この場所をチャットで共有"
+  },
+  "gui.xaero_right_click_map_teleport": {
+    "en": "Teleport Here",
+    "ja": "ここへテレポート"
+  },
+  "gui.xaero_right_click_map_title": {
+    "en": "Choose an Option",
+    "ja": "オプションを選択"
+  },
+  "gui.xaero_right_click_map_waypoints_menu": {
+    "en": "§2%s§r Open Waypoint Menu",
+    "ja": "§2%s§r ウェイポイントメニューを開く"
+  },
+  "gui.xaero_right_click_player_config": {
+    "en": "§2%s§r Edit Player Config",
+    "ja": "§2%s§r プレイヤー設定を編集"
+  },
+  "gui.xaero_right_click_player_teleport": {
+    "en": "§2%s§r Teleport to Player",
+    "ja": "§2%s§r プレイヤーへテレポート"
+  },
+  "gui.xaero_right_click_waypoint_delete": {
+    "en": "§2%s§r Delete Waypoint",
+    "ja": "§2%s§r ウェイポイントを削除"
+  },
+  "gui.xaero_right_click_waypoint_delete_confirm": {
+    "en": "§2%s§r Confirm Deletion",
+    "ja": "§2%s§r 削除を確定"
+  },
+  "gui.xaero_right_click_waypoint_disable": {
+    "en": "§2%s§r Disable Waypoint",
+    "ja": "§2%s§r ウェイポイントを無効化"
+  },
+  "gui.xaero_right_click_waypoint_edit": {
+    "en": "§2%s§r Edit Waypoint",
+    "ja": "§2%s§r ウェイポイントを編集"
+  },
+  "gui.xaero_right_click_waypoint_enable": {
+    "en": "§2%s§r Enable Waypoint",
+    "ja": "§2%s§r ウェイポイントを有効化"
+  },
+  "gui.xaero_right_click_waypoint_restore": {
+    "en": "Restore Waypoint",
+    "ja": "ウェイポイントを復元"
+  },
+  "gui.xaero_right_click_waypoint_share": {
+    "en": "Share Waypoint In Chat",
+    "ja": "ウェイポイントをチャットで共有"
+  },
+  "gui.xaero_right_click_waypoint_teleport": {
+    "en": "§2%s§r Teleport to Waypoint",
+    "ja": "§2%s§r ウェイポイントへテレポート"
+  },
+  "gui.xaero_select_map": {
+    "en": "Select Map",
+    "ja": "マップを選択"
+  },
+  "gui.xaero_switched_to_current_dimension": {
+    "en": "Switched to §2%s§r (current)",
+    "ja": "§2%s§r （現在）に切り替えました"
+  },
+  "gui.xaero_switched_to_dimension": {
+    "en": "Switched to §2%s§r",
+    "ja": "§2%s§r に切り替えました"
+  },
+  "gui.xaero_terrain_depth": {
+    "en": "Terrain Depth",
+    "ja": "地形の深さ"
+  },
+  "gui.xaero_terrain_slopes": {
+    "en": "Terrain Slopes",
+    "ja": "地形の傾斜"
+  },
+  "gui.xaero_texture_compression": {
+    "en": "Texture Compression",
+    "ja": "テクスチャ圧縮"
+  },
+  "gui.xaero_toggle_dimension": {
+    "en": "Toggle Dimension",
+    "ja": "ディメンションを切替"
+  },
+  "gui.xaero_toggle_pac_chunk_claims": {
+    "en": "Toggle Chunk Claims",
+    "ja": "チャンククレームを切替"
+  },
+  "gui.xaero_toggle_tracked_players": {
+    "en": "Toggle Tracked Players",
+    "ja": "追跡プレイヤーを切替"
+  },
+  "gui.xaero_unknown_dimension_type1": {
+    "en": "Currently unknown dimension type!",
+    "ja": "現在不明なディメンションタイプです！"
+  },
+  "gui.xaero_unknown_dimension_type2": {
+    "en": "The map functions are limited. Visiting the dimension once might help.",
+    "ja": "マップ機能が制限されています。一度そのディメンションを訪れると改善する場合があります。"
+  },
+  "gui.xaero_update_chunks": {
+    "en": "Update Chunks",
+    "ja": "チャンクを更新"
+  },
+  "gui.xaero_vanilla": {
+    "en": "Vanilla",
+    "ja": "バニラ"
+  },
+  "gui.xaero_waypoint_backgrounds": {
+    "en": "Render Waypoint Backgrounds",
+    "ja": "ウェイポイントの背景を描画"
+  },
+  "gui.xaero_wm_adjust_height_for_carpetlike_blocks": {
+    "en": "Adjust Y For Short Blocks",
+    "ja": "低い高さのブロックのY調整"
+  },
+  "gui.xaero_wm_arrow_colour": {
+    "en": "Arrow Color",
+    "ja": "矢印の色"
+  },
+  "gui.xaero_wm_biome_blending": {
+    "en": "Biome Blending",
+    "ja": "バイオームブレンディング"
+  },
+  "gui.xaero_wm_black": {
+    "en": "Black",
+    "ja": "黒"
+  },
+  "gui.xaero_wm_blue": {
+    "en": "Blue",
+    "ja": "青"
+  },
+  "gui.xaero_wm_box_adjust_height_for_carpetlike_blocks": {
+    "en": "Subtract 1 from the height value for short carpetlike blocks, e.g. carpet, 1-layer snow, lilypad etc. This prevents such blocks from causing harsh shading on the map like a full block. Waypoints and teleportation over these blocks should make more sense too.",
+    "ja": "カーペット状の低いブロック（カーペット、1層の雪、スイレンの葉など）の高さ値から1を引きます。これにより、こうしたブロックがフルブロックのようにマップ上で強い陰影を作ってしまうのを防ぎます。これらのブロック上でのウェイポイントやテレポートもより自然になります。"
+  },
+  "gui.xaero_wm_box_arrow_color": {
+    "en": "Color of the arrow that indicates the position and the rotation of the player.",
+    "ja": "プレイヤーの位置と向きを示す矢印の色。"
+  },
+  "gui.xaero_wm_box_biome_blending": {
+    "en": "Smooth out biome color edges by sampling biome colors for multiple blocks for every block on the map. Turning this off can significantly improve performance when biome color calculation is modded to be much more heavyweight than vanilla.",
+    "ja": "マップ上の各ブロックについて複数ブロック分のバイオーム色をサンプリングし、バイオームの色の境界を滑らかにします。バイオーム色の計算がMODによってバニラより大幅に重くなっている場合、これをオフにするとパフォーマンスが大きく改善することがあります。"
+  },
+  "gui.xaero_wm_box_cave_mode_allowed": {
+    "en": "Cave mode on the full screen world map. It's a mapping mode that can go deeper than the surface blocks, mainly to display underground caves and interiors of buildings. Cave mode is usually enabled automatically (see \"Auto Cave Mode\"), but can also be enabled manually on the world map screen.",
+    "ja": "フルスクリーンワールドマップの洞窟モードです。地表より深い場所までマッピングできるモードで、主に地下洞窟や建物内部を表示するために使います。洞窟モードは通常自動で有効になりますが（「自動洞窟モード」参照）、ワールドマップ画面で手動で有効にすることもできます。"
+  },
+  "gui.xaero_wm_box_cave_mode_allowed_dimensions": {
+    "en": "A list of dimension IDs, separated by comas, where cave mode should work on the full screen world map. If the list is empty (just []), cave mode works in every dimension.",
+    "ja": "フルスクリーンワールドマップで洞窟モードを機能させるディメンションIDのリスト（カンマ区切り）です。リストが空（[]のみ）の場合、すべてのディメンションで機能します。"
+  },
+  "gui.xaero_wm_box_cave_mode_toggle_timer": {
+    "en": "The minimum time to wait between toggles of cave mode to prevent flickering when quickly switching between being under blocks and not. This only applies when \"Auto Cave Mode\" isn't redirecting to the minimap mod. The latest minimap mod has a separate setting for this as well.",
+    "ja": "ブロックの下に出入りする際にすばやく切り替わってちらつくのを防ぐため、洞窟モードの切り替え間に待機する最小時間です。これは「自動洞窟モード」がミニマップMODにリダイレクトしていない場合にのみ適用されます。最新のミニマップMODにも別途この設定があります。"
+  },
+  "gui.xaero_wm_box_cave_mode_type": {
+    "en": "The cave mode type to use when cave mode is enabled. \n \n OFF - display above ground even when cave mode is automatically or manually enabled (same as old world map versions without cave mode) \n Layered - separate cave maps into multiple layers depending on the used top Y \n Full - ignore the used top Y, use a single layer for cave maps and map everything from the world top to the world bottom",
+    "ja": "洞窟モードが有効なときに使用する洞窟モードのタイプです。\n\nオフ - 洞窟モードが自動または手動で有効な場合でも地上を表示する（洞窟モードのない旧バージョンのワールドマップと同じ）\nレイヤー式 - 使用中の上部Y座標に応じて洞窟マップを複数レイヤーに分ける\nフル - 使用中の上部Y座標を無視し、洞窟マップを単一レイヤーとしてワールドの最上部から最下部までマッピングする"
+  },
+  "gui.xaero_wm_box_default_cave_mode_type": {
+    "en": "The default cave mode type assigned to dimensions visited for the first time in a world/server. You can read more about cave mode types by clicking the cave mode icon on the map screen.",
+    "ja": "ワールド/サーバーで初めて訪れるディメンションに割り当てられるデフォルトの洞窟モードタイプです。マップ画面の洞窟モードアイコンをクリックすると洞窟モードタイプの詳細を確認できます。"
+  },
+  "gui.xaero_wm_box_detect_ambiguous_y": {
+    "en": "A single pixel on the map can contain multiple transparent layers and an opaque block under them. In older non-cache map data files, only the Y level (height) of the opaque block is stored in such cases, which often makes it unsafe to blindly teleport to the stored Y coordinate. When this setting is ON, the mod treats such map pixels as it would undiscovered chunks. It defaults to 2D waypoints and disables direct teleportation to such pixels. Disable this at your own risk!",
+    "ja": "マップ上の1ピクセルには複数の透明レイヤーとその下の不透明なブロックが含まれることがあります。古い非キャッシュのマップデータファイルでは、こうした場合に不透明ブロックのY座標（高さ）のみが保存されており、保存されたY座標に何も考えずテレポートするのは危険な場合が多いです。この設定がオンのとき、MODはこうしたマップピクセルを未探索のチャンクと同様に扱います。デフォルトでは2Dウェイポイントとなり、こうしたピクセルへの直接テレポートは無効化されます。無効化は自己責任で行ってください！"
+  },
+  "gui.xaero_wm_box_display_minimap_radar": {
+    "en": "Display minimap radar on the fullscreen map. Only works when the Xaero's Minimap mod is installed.",
+    "ja": "フルスクリーンマップにミニマップのレーダーを表示します。Xaero's Minimap MODが導入されている場合のみ機能します。"
+  },
+  "gui.xaero_wm_box_ignore_heightmaps": {
+    "en": "Some servers put custom values in the world heightmaps, which can cause incorrectly rendered maps. Sometimes it can even happen in heavily modded singleplayer worlds. This option should fix such issues at the expense of a bit of performance. Do not use unless you need to. Reenter the world after toggling the option! Stored per world/server, not part of the config profile.",
+    "ja": "一部のサーバーはワールドの高さマップに独自の値を設定しており、これによりマップが正しく描画されないことがあります。まれに、大規模にMOD化されたシングルプレイヤーワールドでも発生します。このオプションはこうした問題を、多少のパフォーマンスと引き換えに修正します。必要な場合以外は使用しないでください。このオプションを切り替えた後はワールドに再入場してください！この設定はワールド/サーバーごとに保存され、設定プロファイルの一部ではありません。"
+  },
+  "gui.xaero_wm_box_legible_cave_maps": {
+    "en": "Use depth-based lighting in cave mode instead of actual block lighting, making it easier to mentally separate the different cave layers.",
+    "ja": "洞窟モードで実際のブロックの明るさの代わりに深度ベースの光を使用し、異なる洞窟の階層を頭の中で区別しやすくします。"
+  },
+  "gui.xaero_wm_box_map_teleport_command": {
+    "en": "The chat commands used on this world/server to teleport you to positions on the map. Stored per world/server, not part of the config profile.",
+    "ja": "このワールド/サーバーで、マップ上の位置へテレポートするために使用されるチャットコマンドです。ワールド/サーバーごとに保存され、設定プロファイルの一部ではありません。"
+  },
+  "gui.xaero_wm_box_pac_claims": {
+    "en": "Display chunk claims from the Open Parties and Claims mod as a colored overlay.",
+    "ja": "Open Parties and Claims MODのチャンククレームを色付きオーバーレイとして表示します。"
+  },
+  "gui.xaero_wm_box_pac_claims_border_opacity": {
+    "en": "The opacity of the chunk claims overlay border color. Chunk claims require the Open Parties and Claims mod.",
+    "ja": "チャンククレームオーバーレイの境界線の色の不透明度です。チャンククレームにはOpen Parties and Claims MODが必要です。"
+  },
+  "gui.xaero_wm_box_pac_claims_fill_opacity": {
+    "en": "The opacity of the chunk claims overlay fill color. Chunk claims require the Open Parties and Claims mod.",
+    "ja": "チャンククレームオーバーレイの塗りつぶし色の不透明度です。チャンククレームにはOpen Parties and Claims MODが必要です。"
+  },
+  "gui.xaero_wm_box_pac_player_teleport_command": {
+    "en": "The chat command used on this world/server to teleport you to other players on the map when Open Parties and Claims is installed.",
+    "ja": "Open Parties and Claimsが導入されている場合に、マップ上の他のプレイヤーへテレポートするために、このワールド/サーバーで使用されるチャットコマンドです。"
+  },
+  "gui.xaero_wm_box_partial_y_teleportation": {
+    "en": "When teleporting to a map location, offset the Y coordinate by 0.5 to avoid falling through carpet-like blocks into the void. Otherwise, the integer Y coordinate is used.",
+    "ja": "マップ上の位置へテレポートする際、カーペット状のブロックをすり抜けて虚空に落ちないよう、Y座標を0.5オフセットします。無効の場合は整数のY座標が使われます。"
+  },
+  "gui.xaero_wm_box_player_teleport_command": {
+    "en": "The chat command used on this world/server to teleport you to tracked players on the map (not regular radar). Stored per world/server, not part of the config profile.",
+    "ja": "マップ上の追跡プレイヤー（通常のレーダーではない）へテレポートするために、このワールド/サーバーで使用されるチャットコマンドです。ワールド/サーバーごとに保存され、設定プロファイルの一部ではありません。"
+  },
+  "gui.xaero_wm_cave_mode_allowed": {
+    "en": "Full Screen Cave Mode",
+    "ja": "フルスクリーン洞窟モード"
+  },
+  "gui.xaero_wm_cave_mode_allowed_dimensions": {
+    "en": "Full Screen Cave Mode Dimensions",
+    "ja": "フルスクリーン洞窟モード対象ディメンション"
+  },
+  "gui.xaero_wm_cave_mode_depth": {
+    "en": "Cave Mode Depth",
+    "ja": "洞窟モードの深さ"
+  },
+  "gui.xaero_wm_cave_mode_start": {
+    "en": "Cave Mode Top Y",
+    "ja": "洞窟モードの上部Y座標"
+  },
+  "gui.xaero_wm_cave_mode_start_auto": {
+    "en": "auto",
+    "ja": "自動"
+  },
+  "gui.xaero_wm_cave_mode_start_display": {
+    "en": "Top Y: %d",
+    "ja": "上部Y: %d"
+  },
+  "gui.xaero_wm_cave_mode_toggle_timer": {
+    "en": "Cave Mode Toggle Timer",
+    "ja": "洞窟モード切替タイマー"
+  },
+  "gui.xaero_wm_cave_mode_type": {
+    "en": "Cave Mode Type",
+    "ja": "洞窟モードのタイプ"
+  },
+  "gui.xaero_wm_cave_mode_type_full": {
+    "en": "Full",
+    "ja": "フル"
+  },
+  "gui.xaero_wm_cave_mode_type_layered": {
+    "en": "Layered",
+    "ja": "レイヤー式"
+  },
+  "gui.xaero_wm_ceiling": {
+    "en": "%1$s Ceiling",
+    "ja": "%1$s 天井"
+  },
+  "gui.xaero_wm_color_minimap": {
+    "en": "Minimap",
+    "ja": "ミニマップ"
+  },
+  "gui.xaero_wm_connect_with_auto_msg": {
+    "en": "Would you like to create the following connection between maps?",
+    "ja": "マップ間に以下の接続を作成しますか？"
+  },
+  "gui.xaero_wm_coordinates": {
+    "en": "Cursor Coordinates",
+    "ja": "カーソル座標"
+  },
+  "gui.xaero_wm_default_cave_mode_type": {
+    "en": "Default Cave Mode Type",
+    "ja": "デフォルトの洞窟モードタイプ"
+  },
+  "gui.xaero_wm_default_player_teleport_command": {
+    "en": "Default Player Teleport Command",
+    "ja": "デフォルトのプレイヤーテレポートコマンド"
+  },
+  "gui.xaero_wm_default_teleport_command": {
+    "en": "Default Map Teleport Command",
+    "ja": "デフォルトのマップテレポートコマンド"
+  },
+  "gui.xaero_wm_default_teleport_command_dimension": {
+    "en": "Default Cross-Dim Teleport Command",
+    "ja": "デフォルトのディメンション間テレポートコマンド"
+  },
+  "gui.xaero_wm_detect_ambiguous_y": {
+    "en": "Detect Ambiguous Y In Discovered",
+    "ja": "探索済みマップの曖昧なYを検出"
+  },
+  "gui.xaero_wm_dimension_teleport_command": {
+    "en": "Map Cross-Dimension Teleport Command",
+    "ja": "マップのディメンション間テレポートコマンド"
+  },
+  "gui.xaero_wm_disconnect_from_auto_msg": {
+    "en": "Would you like to delete the following connection between maps?",
+    "ja": "マップ間の以下の接続を削除しますか？"
+  },
+  "gui.xaero_wm_display_cave_mode_start": {
+    "en": "Display Cave Mode Top Y",
+    "ja": "洞窟モードの上部Yを表示"
+  },
+  "gui.xaero_wm_display_minimap_radar": {
+    "en": "Minimap Radar",
+    "ja": "ミニマップレーダー"
+  },
+  "gui.xaero_wm_display_stained_glass": {
+    "en": "Display Stained Glass",
+    "ja": "ステンドグラスを表示"
+  },
+  "gui.xaero_wm_display_tracked_players": {
+    "en": "Display Tracked Players",
+    "ja": "追跡プレイヤーを表示"
+  },
+  "gui.xaero_wm_down": {
+    "en": "[Go Down]",
+    "ja": "【下へ】"
+  },
+  "gui.xaero_wm_error_loading_properties": {
+    "en": "Error loading server world map properties. Please retry.",
+    "ja": "サーバーワールドマッププロパティの読み込みエラーです。再試行してください。"
+  },
+  "gui.xaero_wm_green": {
+    "en": "Green",
+    "ja": "緑"
+  },
+  "gui.xaero_wm_hovered_biome": {
+    "en": "Cursor Biome",
+    "ja": "カーソルのバイオーム"
+  },
+  "gui.xaero_wm_ignore_heightmaps": {
+    "en": "Ignore Server Heightmaps",
+    "ja": "サーバーの高さマップを無視"
+  },
+  "gui.xaero_wm_legacy_color": {
+    "en": "Legacy",
+    "ja": "レガシー"
+  },
+  "gui.xaero_wm_legible_cave_maps": {
+    "en": "Legible Cave Maps",
+    "ja": "見やすい洞窟マップ"
+  },
+  "gui.xaero_wm_min_zoom_local_waypoints": {
+    "en": "Min Zoom For Local Waypoints",
+    "ja": "ローカルウェイポイントの最小ズーム"
+  },
+  "gui.xaero_wm_minimap_settings": {
+    "en": "Minimap Settings",
+    "ja": "ミニマップ設定"
+  },
+  "gui.xaero_wm_next": {
+    "en": "Next >>",
+    "ja": "次へ >>"
+  },
+  "gui.xaero_wm_option_requires_ingame": {
+    "en": "This option requires you to be in game.",
+    "ja": "この設定はゲーム内でのみ有効です。"
+  },
+  "gui.xaero_wm_option_requires_minimap": {
+    "en": "This option requires the Xaero's Minimap mod.",
+    "ja": "この設定にはXaero's Minimap MODが必要です。"
+  },
+  "gui.xaero_wm_pac_claim_tooltip": {
+    "en": "%1$s's Claim%2$s",
+    "ja": "%1$s のクレーム%2$s"
+  },
+  "gui.xaero_wm_pac_claims": {
+    "en": "Display Chunk Claims",
+    "ja": "チャンククレームを表示"
+  },
+  "gui.xaero_wm_pac_claims_border_opacity": {
+    "en": "Chunk Claims Border Opacity",
+    "ja": "チャンククレーム境界線の不透明度"
+  },
+  "gui.xaero_wm_pac_claims_fill_opacity": {
+    "en": "Chunk Claims Fill Opacity",
+    "ja": "チャンククレーム塗りつぶしの不透明度"
+  },
+  "gui.xaero_wm_pac_expired_claim_tooltip": {
+    "en": "Expired Claim%1$s",
+    "ja": "期限切れのクレーム%1$s"
+  },
+  "gui.xaero_wm_pac_marked_for_forceload": {
+    "en": " (Forceloadable)",
+    "ja": "（強制ロード対象）"
+  },
+  "gui.xaero_wm_pac_player_teleport_command": {
+    "en": "Player Teleport Command",
+    "ja": "プレイヤーテレポートコマンド"
+  },
+  "gui.xaero_wm_pac_server_claim_tooltip": {
+    "en": "Server Claim%1$s",
+    "ja": "サーバークレーム%1$s"
+  },
+  "gui.xaero_wm_partial_y_teleportation": {
+    "en": "Use Y With Partial When TP",
+    "ja": "部分TP時にYを使用"
+  },
+  "gui.xaero_wm_player_ally_party": {
+    "en": "Ally Party",
+    "ja": "仲間パーティ"
+  },
+  "gui.xaero_wm_player_same_party": {
+    "en": "Same Party",
+    "ja": "同じパーティ"
+  },
+  "gui.xaero_wm_player_teleport_command": {
+    "en": "Player Teleport Command",
+    "ja": "プレイヤーテレポートコマンド"
+  },
+  "gui.xaero_wm_previous": {
+    "en": "<< Prev",
+    "ja": "<< 前へ"
+  },
+  "gui.xaero_wm_purple": {
+    "en": "Purple",
+    "ja": "紫"
+  },
+  "gui.xaero_wm_red": {
+    "en": "Red",
+    "ja": "赤"
+  },
+  "gui.xaero_wm_reset_config_profile_default": {
+    "en": "Reset Profile Defaults",
+    "ja": "プロファイルをデフォルトに戻す"
+  },
+  "gui.xaero_wm_reset_config_profile_default_message": {
+    "en": "Are you sure you want to restore the default values in the config profile?",
+    "ja": "設定プロファイルの値をデフォルトに戻してもよろしいですか？"
+  },
+  "gui.xaero_wm_reset_config_profile_default_message2": {
+    "en": "This action cannot be undone! Non-profile options aren't affected.",
+    "ja": "この操作は元に戻せません！プロファイル以外のオプションには影響しません。"
+  },
+  "gui.xaero_wm_reset_defaults": {
+    "en": "Restore Default Settings",
+    "ja": "デフォルト設定に戻す"
+  },
+  "gui.xaero_wm_reset_message": {
+    "en": "Are you sure you would like to restore the default settings?",
+    "ja": "デフォルト設定に戻してもよろしいですか？"
+  },
+  "gui.xaero_wm_reset_message2": {
+    "en": "This action cannot be undone!",
+    "ja": "この操作は元に戻せません！"
+  },
+  "gui.xaero_wm_right_click_map_teleport_not_allowed": {
+    "en": "§8(Teleport) Disabled",
+    "ja": "§8（テレポート）無効"
+  },
+  "gui.xaero_wm_search_invalid_regex": {
+    "en": "Invalid Regex syntax!",
+    "ja": "無効な正規表現構文です！"
+  },
+  "gui.xaero_wm_settings_not_found": {
+    "en": "No matching entries found for your input!",
+    "ja": "入力に一致する項目が見つかりませんでした！"
+  },
+  "gui.xaero_wm_settings_search": {
+    "en": "Settings Search",
+    "ja": "設定検索"
+  },
+  "gui.xaero_wm_settings_search_placeholder": {
+    "en": "Search...",
+    "ja": "検索..."
+  },
+  "gui.xaero_wm_slopes_default_2d": {
+    "en": "Default 2D",
+    "ja": "デフォルト2D"
+  },
+  "gui.xaero_wm_slopes_default_3d": {
+    "en": "Default 3D",
+    "ja": "デフォルト3D"
+  },
+  "gui.xaero_wm_slopes_legacy": {
+    "en": "Legacy",
+    "ja": "レガシー"
+  },
+  "gui.xaero_wm_team_color": {
+    "en": "Team",
+    "ja": "チーム"
+  },
+  "gui.xaero_wm_teleport_allowed": {
+    "en": "Map Teleportation",
+    "ja": "マップテレポート"
+  },
+  "gui.xaero_wm_teleport_allowed_tooltip": {
+    "en": "Whether right-click map teleportation is allowed. Waypoint teleportation is configured separately in the full waypoint menu options.",
+    "ja": "マップの右クリックテレポートを許可するかどうかです。ウェイポイントのテレポートは完全なウェイポイントメニューのオプションで別途設定します。"
+  },
+  "gui.xaero_wm_teleport_command": {
+    "en": "Map Teleport Command",
+    "ja": "マップテレポートコマンド"
+  },
+  "gui.xaero_wm_teleport_command_waypoints": {
+    "en": "Waypoint Command",
+    "ja": "ウェイポイントコマンド"
+  },
+  "gui.xaero_wm_teleport_command_waypoints_hint": {
+    "en": "Waypoint teleportation is configured by the minimap.",
+    "ja": "ウェイポイントのテレポートはミニマップで設定されます。"
+  },
+  "gui.xaero_wm_teleport_never_confirmed": {
+    "en": "You cannot teleport yet because you have not yet confirmed a single map in your current dimension. Please confirm a map in your current dimension or change map selection type to an automatic one.",
+    "ja": "現在のディメンションでまだ1つもマップを確定していないため、テレポートできません。現在のディメンションでマップを確定するか、マップ選択タイプを自動のものに変更してください。"
+  },
+  "gui.xaero_wm_teleport_not_connected": {
+    "en": "You are trying to teleport to a map that is not connected to the current confirmed/auto one. If you are sure that this map is from your current sub-server/world save, then you can enable teleportation by adding a connection in the map selection screen -> Connect. But beware, if you connect unrelated maps and teleport, then there is a good chance you will suffocate in a block or die from fall damage, so be careful and connect only the right ones.",
+    "ja": "現在確定/自動になっているマップに接続されていないマップへテレポートしようとしています。このマップが現在のサブサーバー/ワールドセーブのものだと確信がある場合は、マップ選択画面 → 接続、で接続を追加することでテレポートを有効にできます。ただし、関係のないマップ同士を接続してテレポートすると、ブロックの中で窒息したり落下ダメージで死亡したりする可能性が高いため、正しいもの同士のみを接続するよう注意してください。"
+  },
+  "gui.xaero_wm_toggle_minimap_radar": {
+    "en": "Toggle Minimap Radar On World Map",
+    "ja": "ワールドマップ上のミニマップレーダーを切替"
+  },
+  "gui.xaero_wm_unit_ms": {
+    "en": "ms",
+    "ja": "ms"
+  },
+  "gui.xaero_wm_unit_s": {
+    "en": "s",
+    "ja": "秒"
+  },
+  "gui.xaero_wm_unknown_biome": {
+    "en": "Unknown Biome",
+    "ja": "不明なバイオーム"
+  },
+  "gui.xaero_wm_up": {
+    "en": "[Go Up]",
+    "ja": "【上へ】"
+  },
+  "gui.xaero_wm_update_notification": {
+    "en": "Update Notifications",
+    "ja": "アップデート通知"
+  },
+  "gui.xaero_wm_use_default": {
+    "en": "Use Default",
+    "ja": "デフォルトを使用"
+  },
+  "gui.xaero_wm_using_custom_subworld": {
+    "en": "Waypoints: %1$s",
+    "ja": "ウェイポイント: %1$s"
+  },
+  "gui.xaero_wm_waypoint_scale": {
+    "en": "Waypoint Scale",
+    "ja": "ウェイポイントの拡大率"
+  },
+  "gui.xaero_wm_white": {
+    "en": "White",
+    "ja": "白"
+  },
+  "gui.xaero_wm_yellow": {
+    "en": "Yellow",
+    "ja": "黄"
+  },
+  "gui.xaero_world_map_config_redirect_effect": {
+    "en": "Disabled by a status effect!",
+    "ja": "ステータス効果により無効化されています！"
+  },
+  "gui.xaero_world_map_config_redirect_fairplay": {
+    "en": "Disabled by fair-play mode enforced by the server!",
+    "ja": "サーバーが強制するフェアプレイモードにより無効化されています！"
+  },
+  "gui.xaero_world_map_redirect_legacy": {
+    "en": "Disabled by a server plugin!",
+    "ja": "サーバープラグインにより無効化されています！"
+  },
+  "gui.xaero_world_map_screen": {
+    "en": "World Map Screen",
+    "ja": "ワールドマップ画面"
+  },
+  "gui.xaero_world_map_server_settings": {
+    "en": "Open Server Settings",
+    "ja": "サーバー設定を開く"
+  },
+  "gui.xaero_world_map_settings": {
+    "en": "Xaero's World Map Settings",
+    "ja": "Xaero's World Map 設定"
+  },
+  "gui.xaero_world_save": {
+    "en": "World Save",
+    "ja": "ワールドセーブ"
+  },
+  "gui.xaero_worldmap_waypoints": {
+    "en": "World Map Waypoints",
+    "ja": "ワールドマップのウェイポイント"
+  },
+  "gui.xaero_zoom_buttons": {
+    "en": "Zoom Buttons",
+    "ja": "ズームボタン"
+  },
+  "gui_xaero_wm_dropdown_dimension_select": {
+    "en": "Dimension Selection",
+    "ja": "ディメンション選択"
+  },
+  "gui_xaero_wm_dropdown_map_select": {
+    "en": "Map Selection",
+    "ja": "マップ選択"
+  }
+}

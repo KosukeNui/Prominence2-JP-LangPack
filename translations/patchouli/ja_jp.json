@@ -1,0 +1,452 @@
+{
+  "item.patchouli.comprehensive_test_book.landing": {
+    "en": "What will hopefully become a comprehensive test book for all of Patchouli, instead of the mishmash of random spaghetti we have right now.",
+    "en_changed": false,
+    "ja": "Patchouliの全機能をカバーする総合テストブックになることを目指したもの。現状はランダムなスパゲッティの寄せ集めです。"
+  },
+  "item.patchouli.comprehensive_test_book.name": {
+    "en": "Comprehensive Test Book",
+    "en_changed": false,
+    "ja": "総合テストブック"
+  },
+  "item.patchouli.guide_book": {
+    "en": "Guide Book",
+    "en_changed": false,
+    "ja": "ガイドブック"
+  },
+  "item.patchouli.guide_book.invalid": {
+    "en": "Invalid book: %s",
+    "en_changed": false,
+    "ja": "無効なブック: %s"
+  },
+  "item.patchouli.guide_book.undefined": {
+    "en": "Invalid book: no ID defined",
+    "en_changed": false,
+    "ja": "無効なブック: IDが定義されていません"
+  },
+  "item.patchouli:intro_book.landing": {
+    "en": "With $(item)Patchouli$(), you can make easy to read, advancement unlockable $(thing)books$() for mods and modpacks!",
+    "en_changed": false,
+    "ja": "$(item)Patchouli$()を使えば、MODやModPackのための読みやすく、実績でアンロック可能な$(thing)ブック$()を簡単に作れます！"
+  },
+  "item.patchouli:intro_book.name": {
+    "en": "Patchouli",
+    "en_changed": false,
+    "ja": "Patchouli"
+  },
+  "item.patchouli:intro_book.subtitle": {
+    "en": "Documentation for everyone",
+    "en_changed": false,
+    "ja": "みんなのためのドキュメント"
+  },
+  "item.patchouli:pamphlet.landing": {
+    "en": "A test pamphlet, which is a book with only one category.",
+    "en_changed": false,
+    "ja": "1つのカテゴリしか持たないブック、パンフレットのテストです。"
+  },
+  "item.patchouli:pamphlet.name": {
+    "en": "Test Pamphlet",
+    "en_changed": false,
+    "ja": "テストパンフレット"
+  },
+  "item.patchouli:test_book_1.landing": {
+    "en": "Not as fun landing text but still here.",
+    "en_changed": false,
+    "ja": "そこまで楽しいランディングテキストではないが、ここにある。"
+  },
+  "item.patchouli:test_book_1.name": {
+    "en": "Test Book 1",
+    "en_changed": false,
+    "ja": "テストブック1"
+  },
+  "item.patchouli:test_book_2.landing": {
+    "en": "Landing text! It even supports $(2)colors$() and $(4)the $(bold)like$()!",
+    "en_changed": false,
+    "ja": "ランディングテキスト！$(2)カラー$()や$(4)$(bold)太字$()などもサポート！"
+  },
+  "item.patchouli:test_book_2.name": {
+    "en": "Test Book 2",
+    "en_changed": false,
+    "ja": "テストブック2"
+  },
+  "item.patchouli:test_completion.landing": {
+    "en": "This book changes colors when you unlock entries!",
+    "en_changed": false,
+    "ja": "このブックはエントリを解除すると色が変わります！"
+  },
+  "item.patchouli:test_completion.name": {
+    "en": "Test Advancement-Driven Book",
+    "en_changed": false,
+    "ja": "実績解除式テストブック"
+  },
+  "patchouli.gui.lexicon.add_bookmark": {
+    "en": "Add Bookmark",
+    "en_changed": false,
+    "ja": "ブックマークを追加"
+  },
+  "patchouli.gui.lexicon.added_by": {
+    "en": "Added by %s",
+    "en_changed": false,
+    "ja": "%s により追加"
+  },
+  "patchouli.gui.lexicon.button.advancements": {
+    "en": "Advancements",
+    "en_changed": false,
+    "ja": "実績"
+  },
+  "patchouli.gui.lexicon.button.back": {
+    "en": "Back",
+    "en_changed": false,
+    "ja": "戻る"
+  },
+  "patchouli.gui.lexicon.button.back.info": {
+    "en": "Shift-Click to return to Home",
+    "en_changed": false,
+    "ja": "Shiftクリックでホームに戻る"
+  },
+  "patchouli.gui.lexicon.button.config": {
+    "en": "Configuration",
+    "en_changed": false,
+    "ja": "設定"
+  },
+  "patchouli.gui.lexicon.button.editor": {
+    "en": "Editor",
+    "en_changed": false,
+    "ja": "エディター"
+  },
+  "patchouli.gui.lexicon.button.editor.info": {
+    "en": "(Shift-Click to Reload)",
+    "en_changed": false,
+    "ja": "（Shiftクリックでリロード）"
+  },
+  "patchouli.gui.lexicon.button.history": {
+    "en": "History",
+    "en_changed": false,
+    "ja": "履歴"
+  },
+  "patchouli.gui.lexicon.button.mark_all_read": {
+    "en": "Mark all as read",
+    "en_changed": false,
+    "ja": "すべて既読にする"
+  },
+  "patchouli.gui.lexicon.button.mark_category_read": {
+    "en": "Mark this category as read",
+    "en_changed": false,
+    "ja": "このカテゴリを既読にする"
+  },
+  "patchouli.gui.lexicon.button.next_page": {
+    "en": "Next",
+    "en_changed": false,
+    "ja": "次へ"
+  },
+  "patchouli.gui.lexicon.button.prev_page": {
+    "en": "Previous",
+    "en_changed": false,
+    "ja": "前へ"
+  },
+  "patchouli.gui.lexicon.button.resize": {
+    "en": "Resize UI",
+    "en_changed": false,
+    "ja": "UIサイズ変更"
+  },
+  "patchouli.gui.lexicon.button.resize.size0": {
+    "en": "Default",
+    "en_changed": false,
+    "ja": "デフォルト"
+  },
+  "patchouli.gui.lexicon.button.resize.size1": {
+    "en": "Small",
+    "en_changed": false,
+    "ja": "小"
+  },
+  "patchouli.gui.lexicon.button.resize.size2": {
+    "en": "Medium",
+    "en_changed": false,
+    "ja": "中"
+  },
+  "patchouli.gui.lexicon.button.resize.size3": {
+    "en": "Medium-Large",
+    "en_changed": false,
+    "ja": "中大"
+  },
+  "patchouli.gui.lexicon.button.resize.size4": {
+    "en": "Large",
+    "en_changed": false,
+    "ja": "大"
+  },
+  "patchouli.gui.lexicon.button.resize.size5": {
+    "en": "Huge",
+    "en_changed": false,
+    "ja": "特大"
+  },
+  "patchouli.gui.lexicon.button.resize.verybig.container": {
+    "en": "%s?",
+    "en_changed": false,
+    "ja": "%s？"
+  },
+  "patchouli.gui.lexicon.button.resize.verybig.message": {
+    "en": "How large is your monitor even",
+    "en_changed": false,
+    "ja": "そのモニター、一体どれだけ大きいんですか"
+  },
+  "patchouli.gui.lexicon.button.toggle_mock_header": {
+    "en": "Toggle Mock Header",
+    "en_changed": false,
+    "ja": "モックヘッダーを切り替え"
+  },
+  "patchouli.gui.lexicon.button.visualize": {
+    "en": "Visualize",
+    "en_changed": false,
+    "ja": "視覚化"
+  },
+  "patchouli.gui.lexicon.button.visualize.info": {
+    "en": "(Click again to clear)",
+    "en_changed": false,
+    "ja": "（もう一度クリックでクリア）"
+  },
+  "patchouli.gui.lexicon.categories": {
+    "en": "Categories",
+    "en_changed": false,
+    "ja": "カテゴリ"
+  },
+  "patchouli.gui.lexicon.chapters": {
+    "en": "Chapters",
+    "en_changed": false,
+    "ja": "チャプター"
+  },
+  "patchouli.gui.lexicon.complete": {
+    "en": "Complete!",
+    "en_changed": false,
+    "ja": "完了！"
+  },
+  "patchouli.gui.lexicon.dev_edition": {
+    "en": "Writer's",
+    "en_changed": false,
+    "ja": "ライター版"
+  },
+  "patchouli.gui.lexicon.edition_str": {
+    "en": "%s Edition",
+    "en_changed": false,
+    "ja": "%s エディション"
+  },
+  "patchouli.gui.lexicon.editor": {
+    "en": "Book Editor",
+    "en_changed": false,
+    "ja": "ブックエディター"
+  },
+  "patchouli.gui.lexicon.editor.info": {
+    "en": "This is an editor for Patchouli book entries. It's meant to be used for development or translation. There's no use for it if you're a player.$(br2)Please reference the $(l:https://github.com/Vazkii/Patchouli/wiki/Text-Formatting-101)Patchouli wiki$() for usable control codes.",
+    "en_changed": false,
+    "ja": "これはPatchouliブックのエントリ用エディターです。開発や翻訳作業向けです。プレイヤーには関係ありません。$(br2)使用できる制御コードについては$(l:https://github.com/Vazkii/Patchouli/wiki/Text-Formatting-101)Patchouli wiki$()を参照してください。"
+  },
+  "patchouli.gui.lexicon.editor.mock_header": {
+    "en": "Mock Header",
+    "en_changed": false,
+    "ja": "モックヘッダー"
+  },
+  "patchouli.gui.lexicon.external_link": {
+    "en": "(External Link)",
+    "en_changed": false,
+    "ja": "（外部リンク）"
+  },
+  "patchouli.gui.lexicon.history": {
+    "en": "Reading History",
+    "en_changed": false,
+    "ja": "閲覧履歴"
+  },
+  "patchouli.gui.lexicon.history.info": {
+    "en": "This section stores the previous few chapters you've visited.$(br2)Chapters are automatically added and removed as you browse through the book. Should you wish to keep them referenced for longer, you may bookmark them. $(br2)$(o)Tip: Try shift-clicking a chapter button!$()",
+    "en_changed": false,
+    "ja": "このセクションには直近に閲覧したチャプターが保存されます。$(br2)チャプターはブックを閲覧するにつれて自動的に追加・削除されます。長くとっておきたい場合はブックマークできます。$(br2)$(o)ヒント: チャプターボタンをShiftクリックしてみよう！$()"
+  },
+  "patchouli.gui.lexicon.incomplete": {
+    "en": "Incomplete",
+    "en_changed": false,
+    "ja": "未完了"
+  },
+  "patchouli.gui.lexicon.index": {
+    "en": "Entry Index",
+    "en_changed": false,
+    "ja": "エントリ索引"
+  },
+  "patchouli.gui.lexicon.index.info": {
+    "en": "An index of every chapter available in this book.$(br2)You may search through the index, or any other category, by simply typing in your query. A search bar will then appear to assist you.",
+    "en_changed": false,
+    "ja": "このブックで利用可能なすべてのチャプターの索引です。$(br2)検索語を入力して索引やその他のカテゴリを検索できます。検索バーが表示されてサポートします。"
+  },
+  "patchouli.gui.lexicon.keybind": {
+    "en": "Keybind: %s",
+    "en_changed": false,
+    "ja": "キーバインド: %s"
+  },
+  "patchouli.gui.lexicon.keybind_missing": {
+    "en": "No such keybind: %s",
+    "en_changed": false,
+    "ja": "そのキーバインドは存在しません: %s"
+  },
+  "patchouli.gui.lexicon.landing_info": {
+    "en": "(Placeholder landing text, define your own in your book json file!)",
+    "en_changed": false,
+    "ja": "（プレースホルダーのランディングテキストです。ブックのJSONファイルで独自のテキストを定義してください！）"
+  },
+  "patchouli.gui.lexicon.loading_error": {
+    "en": "Loading error!",
+    "en_changed": false,
+    "ja": "読み込みエラー！"
+  },
+  "patchouli.gui.lexicon.loading_error_hover": {
+    "en": "(Hover for info)",
+    "en_changed": false,
+    "ja": "（カーソルを合わせると詳細を表示）"
+  },
+  "patchouli.gui.lexicon.loading_error_log": {
+    "en": "Check your log for more",
+    "en_changed": false,
+    "ja": "詳細はログを確認してください"
+  },
+  "patchouli.gui.lexicon.locked": {
+    "en": "(Locked)",
+    "en_changed": false,
+    "ja": "（ロック中）"
+  },
+  "patchouli.gui.lexicon.mark_complete": {
+    "en": "Mark Complete",
+    "en_changed": false,
+    "ja": "完了にする"
+  },
+  "patchouli.gui.lexicon.mark_incomplete": {
+    "en": "Mark Incomplete",
+    "en_changed": false,
+    "ja": "未完了にする"
+  },
+  "patchouli.gui.lexicon.multiblock_bookmark": {
+    "en": "Visualized Structure",
+    "en_changed": false,
+    "ja": "視覚化された構造物"
+  },
+  "patchouli.gui.lexicon.needs_air": {
+    "en": "(Clear blocks marked in red)",
+    "en_changed": false,
+    "ja": "（赤でマークされたブロックを取り除いてください）"
+  },
+  "patchouli.gui.lexicon.no_entries": {
+    "en": "No Entries",
+    "en_changed": false,
+    "ja": "エントリなし"
+  },
+  "patchouli.gui.lexicon.no_results": {
+    "en": "No Results",
+    "en_changed": false,
+    "ja": "結果なし"
+  },
+  "patchouli.gui.lexicon.not_anchored": {
+    "en": "Right-Click a Block to anchor the Structure",
+    "en_changed": false,
+    "ja": "ブロックを右クリックして構造物をアンカーしてください"
+  },
+  "patchouli.gui.lexicon.objective": {
+    "en": "Objective",
+    "en_changed": false,
+    "ja": "目標"
+  },
+  "patchouli.gui.lexicon.progress_meter": {
+    "en": "Unlock Progress:",
+    "en_changed": false,
+    "ja": "解除の進捗:"
+  },
+  "patchouli.gui.lexicon.progress_tooltip": {
+    "en": "%d/%d Unlocked",
+    "en_changed": false,
+    "ja": "%d/%d 解除済み"
+  },
+  "patchouli.gui.lexicon.progress_tooltip.info": {
+    "en": "Complete Advancements to unlock more!",
+    "en_changed": false,
+    "ja": "実績を達成してさらに解除しよう！"
+  },
+  "patchouli.gui.lexicon.progress_tooltip.secret": {
+    "en": "Plus %d Secrets",
+    "en_changed": false,
+    "ja": "さらに%dつのシークレット"
+  },
+  "patchouli.gui.lexicon.progress_tooltip.secret1": {
+    "en": "Plus 1 Secret",
+    "en_changed": false,
+    "ja": "さらに1つのシークレット"
+  },
+  "patchouli.gui.lexicon.relations": {
+    "en": "Related Chapters",
+    "en_changed": false,
+    "ja": "関連チャプター"
+  },
+  "patchouli.gui.lexicon.reloaded": {
+    "en": "Books reloaded in %d ms.",
+    "en_changed": false,
+    "ja": "%d ミリ秒でブックをリロードしました。"
+  },
+  "patchouli.gui.lexicon.remove_bookmark": {
+    "en": "(Shift-Click to Remove)",
+    "en_changed": false,
+    "ja": "（Shiftクリックで削除）"
+  },
+  "patchouli.gui.lexicon.sad": {
+    "en": ":(",
+    "en_changed": false,
+    "ja": ":("
+  },
+  "patchouli.gui.lexicon.seconds": {
+    "en": "%ss",
+    "en_changed": false,
+    "ja": "%ss"
+  },
+  "patchouli.gui.lexicon.shapeless": {
+    "en": "Shapeless",
+    "en_changed": false,
+    "ja": "形なし"
+  },
+  "patchouli.gui.lexicon.shift_for_recipe": {
+    "en": "Shift-Click for Recipe",
+    "en_changed": false,
+    "ja": "Shiftクリックでレシピ表示"
+  },
+  "patchouli.gui.lexicon.sneak": {
+    "en": "Sneak to view",
+    "en_changed": false,
+    "ja": "スニークで表示"
+  },
+  "patchouli.gui.lexicon.structure_complete": {
+    "en": "Complete!",
+    "en_changed": false,
+    "ja": "完成！"
+  },
+  "patchouli.gui.lexicon.toast": {
+    "en": "New Chapters",
+    "en_changed": false,
+    "ja": "新しいチャプター"
+  },
+  "patchouli.gui.lexicon.toast.info": {
+    "en": "New Chapters Unlocked",
+    "en_changed": false,
+    "ja": "新しいチャプターが解除されました"
+  },
+  "patchouli.gui.lexicon.view": {
+    "en": "View entry",
+    "en_changed": false,
+    "ja": "エントリを表示"
+  },
+  "patchouli.gui.lexicon.visualize_letter": {
+    "en": "V",
+    "en_changed": false,
+    "ja": "V"
+  },
+  "patchouli.subtitle.book_flip": {
+    "en": "Page Turns",
+    "en_changed": false,
+    "ja": "ページをめくる"
+  },
+  "patchouli.subtitle.book_open": {
+    "en": "Book Opens",
+    "en_changed": false,
+    "ja": "ブックを開く"
+  }
+}

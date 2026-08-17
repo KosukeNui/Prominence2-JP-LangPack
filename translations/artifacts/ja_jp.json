@@ -1,0 +1,1276 @@
+{
+  "artifacts.advancements.adventurous_eater.description": {
+    "en": "Eat an Artifact",
+    "ja": "アーティファクトを食べる"
+  },
+  "artifacts.advancements.adventurous_eater.title": {
+    "en": "Adventurous Eater",
+    "ja": "冒険心旺盛な食いしん坊"
+  },
+  "artifacts.advancements.amateur_archaeologist.description": {
+    "en": "Find an Artifact",
+    "en_changed": false,
+    "ja": "アーティファクトを探す"
+  },
+  "artifacts.advancements.amateur_archaeologist.title": {
+    "en": "Amateur Archaeologist",
+    "en_changed": false,
+    "ja": "アマチュア考古学者"
+  },
+  "artifacts.advancements.chest_slayer.description": {
+    "en": "Kill a Mimic",
+    "en_changed": false,
+    "ja": "ミミックを倒す"
+  },
+  "artifacts.advancements.chest_slayer.title": {
+    "en": "Chest Slayer",
+    "en_changed": false,
+    "ja": "チェストスレイヤー"
+  },
+  "artifacts.creative_tab": {
+    "en": "Artifacts",
+    "en_changed": false,
+    "ja": "アーティファクト"
+  },
+  "artifacts.key.helium_flamingo.activate": {
+    "en": "Activate Helium Flamingo",
+    "en_changed": false,
+    "ja": "ヘリウムフラミンゴをアクティブ化"
+  },
+  "artifacts.key.night_vision_goggles.toggle": {
+    "en": "Toggle Night Vision Goggles",
+    "en_changed": false,
+    "ja": "暗視ゴーグルの切り替え"
+  },
+  "artifacts.key.universal_attractor.toggle": {
+    "en": "Toggle Universal Attractor",
+    "en_changed": false,
+    "ja": "ユニバーサルアトラクターの切り替え"
+  },
+  "artifacts.key_category": {
+    "en": "Artifacts",
+    "en_changed": false,
+    "ja": "アーティファクト"
+  },
+  "artifacts.subtitles.entity.mimic.close": {
+    "en": "Mimic closes",
+    "en_changed": false,
+    "ja": "ミミックが閉じる"
+  },
+  "artifacts.subtitles.entity.mimic.death": {
+    "en": "Mimic dies",
+    "en_changed": false,
+    "ja": "ミミックが死ぬ"
+  },
+  "artifacts.subtitles.entity.mimic.hurt": {
+    "en": "Mimic hurts",
+    "en_changed": false,
+    "ja": "ミミックがダメージを受ける"
+  },
+  "artifacts.subtitles.entity.mimic.open": {
+    "en": "Mimic hops",
+    "en_changed": false,
+    "ja": "ミミックが開く"
+  },
+  "artifacts.subtitles.item.whoopee_cushion.fart": {
+    "en": "Fart",
+    "en_changed": false,
+    "ja": "おなら"
+  },
+  "artifacts.tooltip.cosmetic": {
+    "en": "Cosmetic",
+    "en_changed": false,
+    "ja": "化粧品"
+  },
+  "artifacts.tooltip.cosmetics_disabled": {
+    "en": "Cosmetics disabled (right-click to toggle)",
+    "en_changed": false,
+    "ja": "化粧品が無効になっている (右クリックして切り替え)"
+  },
+  "artifacts.tooltip.cosmetics_enabled": {
+    "en": "Cosmetics enabled (right-click to toggle)",
+    "ja": "コスメティック表示: 有効（右クリックで切替）"
+  },
+  "artifacts.tooltip.item.anglers_hat.luck_of_the_sea.multiple_levels": {
+    "en": "Applies %s extra levels of Luck of the Sea when fishing",
+    "ja": "釣りの際、幸運の海のレベルが%s段階分追加される"
+  },
+  "artifacts.tooltip.item.anglers_hat.luck_of_the_sea.single_level": {
+    "en": "Applies an extra Luck of the Sea when fishing",
+    "ja": "釣りの際、幸運の海が1段階追加される"
+  },
+  "artifacts.tooltip.item.anglers_hat.lure.multiple_levels": {
+    "en": "Applies %s extra levels of Lure when fishing",
+    "ja": "釣りの際、誘惑のレベルが%s段階分追加される"
+  },
+  "artifacts.tooltip.item.anglers_hat.lure.single_level": {
+    "en": "Applies an extra level of Lure when fishing",
+    "ja": "釣りの際、誘惑が1段階追加される"
+  },
+  "artifacts.tooltip.item.antidote_vessel": {
+    "en": "Greatly reduces the duration of negative effects",
+    "en_changed": false,
+    "ja": "マイナス効果の持続時間を大幅に短縮"
+  },
+  "artifacts.tooltip.item.aqua_dashers": {
+    "en": "Allows the wearer to walk on fluids while sprinting",
+    "en_changed": false,
+    "ja": "着用者はダッシュ中に液体の上を歩くことができる"
+  },
+  "artifacts.tooltip.item.bunny_hoppers.fall_damage": {
+    "en": "Grants immunity to fall damage",
+    "en_changed": false,
+    "ja": "落下ダメージに対する耐性を与える"
+  },
+  "artifacts.tooltip.item.bunny_hoppers.jump_height": {
+    "en": "Increases the wearer's jump height",
+    "en_changed": false,
+    "ja": "着用者のジャンプの高さを増加させる"
+  },
+  "artifacts.tooltip.item.charm_of_sinking": {
+    "en": "Allows the wearer to move freely in water",
+    "en_changed": false,
+    "ja": "着用者が水中で自由に動けるようにする"
+  },
+  "artifacts.tooltip.item.chorus_totem.chance": {
+    "en": "A fatal hit has a chance to teleport you somewhere else instead",
+    "ja": "致命的な一撃を受けた際、代わりに別の場所へテレポートすることがある"
+  },
+  "artifacts.tooltip.item.chorus_totem.constant": {
+    "en": "A fatal hit teleports you somewhere else instead",
+    "ja": "致命的な一撃を受けた際、代わりに別の場所へテレポートする"
+  },
+  "artifacts.tooltip.item.chorus_totem.not_consumed": {
+    "en": "Not consumed on use",
+    "ja": "使用しても消費されない"
+  },
+  "artifacts.tooltip.item.cloud_in_a_bottle": {
+    "en": "Allows the wearer to double jump",
+    "en_changed": false,
+    "ja": "着用者は二段ジャンプが可能になる"
+  },
+  "artifacts.tooltip.item.cowboy_hat": {
+    "en": "Increases the speed of ridden mounts",
+    "ja": "騎乗した乗り物の速度を上げる"
+  },
+  "artifacts.tooltip.item.cross_necklace": {
+    "en": "Increases the length of invincibility after taking damage",
+    "en_changed": false,
+    "ja": "ダメージを受けた後の無敵時間が延長される"
+  },
+  "artifacts.tooltip.item.crystal_heart": {
+    "en": "Increases the wearer's maximum health",
+    "en_changed": false,
+    "ja": "着用者の最大体力を増加させる"
+  },
+  "artifacts.tooltip.item.digging_claws.mining_level": {
+    "en": "Increases the wearer's base mining level to %s",
+    "en_changed": false,
+    "ja": "着用者の基本採掘レベルを%sに増加する"
+  },
+  "artifacts.tooltip.item.digging_claws.mining_speed": {
+    "en": "Increases the wearer's mining speed",
+    "en_changed": false,
+    "ja": "着用者の採掘速度を増加する"
+  },
+  "artifacts.tooltip.item.drinking_hat.drinking": {
+    "en": "Decreases the time it takes to drink items",
+    "en_changed": false,
+    "ja": "アイテムを飲むまでの時間が短縮される"
+  },
+  "artifacts.tooltip.item.drinking_hat.eating": {
+    "en": "Decreases the time it takes to eat items",
+    "en_changed": false,
+    "ja": "アイテムを食べるまでの時間が短縮される"
+  },
+  "artifacts.tooltip.item.drinking_hat.special": {
+    "en": "'Hey! I'm #1, and I let gravity do my drinking!'",
+    "en_changed": false,
+    "ja": "'やあ！ 私はナンバー 1 だ。重力に任せてお酒を飲むぜ!'"
+  },
+  "artifacts.tooltip.item.everlasting_food": {
+    "en": "Not consumed when eaten",
+    "en_changed": false,
+    "ja": "食べても消費されない"
+  },
+  "artifacts.tooltip.item.feral_claws": {
+    "en": "Increases the wearer's attack speed",
+    "en_changed": false,
+    "ja": "着用者の攻撃速度を上昇させる"
+  },
+  "artifacts.tooltip.item.fire_gauntlet": {
+    "en": "Causes the wearer's melee attacks to deal fire damage",
+    "en_changed": false,
+    "ja": "着用者の近接攻撃に火ダメージを付与する"
+  },
+  "artifacts.tooltip.item.flame_pendant.fire_resistance": {
+    "en": "Grants fire resistance after lighting an attacker on fire",
+    "en_changed": false,
+    "ja": "攻撃者に火をつけた後、火炎耐性を与える"
+  },
+  "artifacts.tooltip.item.flame_pendant.strike_chance": {
+    "en": "Has a chance to light attackers on fire",
+    "en_changed": false,
+    "ja": "攻撃者に火をつけるチャンスがある"
+  },
+  "artifacts.tooltip.item.flippers": {
+    "en": "Improves agility in water",
+    "en_changed": false,
+    "ja": "水中での敏捷性を向上させる"
+  },
+  "artifacts.tooltip.item.golden_hook": {
+    "en": "Increases experience dropped by creatures",
+    "en_changed": false,
+    "ja": "敵がが落とす経験値が増加する"
+  },
+  "artifacts.tooltip.item.helium_flamingo.keymapping": {
+    "en": "Press %s while in the air to start swimming",
+    "en_changed": false,
+    "ja": "空中で %s を押すと泳げる"
+  },
+  "artifacts.tooltip.item.helium_flamingo.swimming": {
+    "en": "Allows the wearer to swim in the air for a limited period of time",
+    "en_changed": false,
+    "ja": "着用者は一定時間空中を泳ぐことができる。"
+  },
+  "artifacts.tooltip.item.kitty_slippers": {
+    "en": "Creepers avoid the wearer",
+    "en_changed": false,
+    "ja": "クリーパーは着用者を避ける"
+  },
+  "artifacts.tooltip.item.lucky_scarf.multiple_levels": {
+    "en": "Applies %s extra levels of fortune to mined blocks",
+    "en_changed": false,
+    "ja": "%s の追加レベルの幸運を採掘されたブロックに適用する"
+  },
+  "artifacts.tooltip.item.lucky_scarf.single_level": {
+    "en": "Applies an extra level of fortune to mined blocks",
+    "en_changed": false,
+    "ja": "採掘されたブロックに追加レベルの幸運を適用する"
+  },
+  "artifacts.tooltip.item.night_vision_goggles.full": {
+    "en": "Allows the wearer to see in the dark",
+    "en_changed": false,
+    "ja": "着用者が暗闇でも見えるようにする"
+  },
+  "artifacts.tooltip.item.night_vision_goggles.partial": {
+    "en": "Allows the wearer to see in the dark slightly",
+    "ja": "装着者は暗闇でわずかに見えるようになる"
+  },
+  "artifacts.tooltip.item.obsidian_skull": {
+    "en": "The wearer becomes temporarily immune to fire damage when hurt by fire",
+    "en_changed": false,
+    "ja": "着用者は火で傷ついた場合、一時的に火によるダメージを受けなくなる"
+  },
+  "artifacts.tooltip.item.onion_ring": {
+    "en": "Grants a temporary boost to mining speed after eating food",
+    "ja": "食料を食べた後、一時的に採掘速度が上昇する"
+  },
+  "artifacts.tooltip.item.panic_necklace": {
+    "en": "Increases the wearer's movement speed after taking damage",
+    "en_changed": false,
+    "ja": "ダメージを受けた後の着用者の移動速度が増加する"
+  },
+  "artifacts.tooltip.item.pickaxe_heater": {
+    "en": "Automatically smelts mined ores",
+    "ja": "採掘した鉱石を自動で製錬する"
+  },
+  "artifacts.tooltip.item.pocket_piston": {
+    "en": "Increases knockback dealt by the wearer",
+    "en_changed": false,
+    "ja": "着用者が与えるノックバック量が増加する"
+  },
+  "artifacts.tooltip.item.power_glove": {
+    "en": "Increases damage dealt by the wearer",
+    "en_changed": false,
+    "ja": "着用者が与えるダメージが増加する"
+  },
+  "artifacts.tooltip.item.rooted_boots": {
+    "en": "Slowly replenishes hunger while walking on grass",
+    "ja": "草の上を歩いている間、ゆっくりと満腹度を回復する"
+  },
+  "artifacts.tooltip.item.running_shoes.movement_speed": {
+    "en": "Increases the wearer's movement speed while sprinting",
+    "en_changed": false,
+    "ja": "ダッシュ中の着用者の移動速度が増加する"
+  },
+  "artifacts.tooltip.item.running_shoes.step_height": {
+    "en": "Increases the wearer's step height while sprinting",
+    "en_changed": false,
+    "ja": "ダッシュの着用者の歩幅を増加させる"
+  },
+  "artifacts.tooltip.item.scarf_of_invisibility": {
+    "en": "Turns the wearer invisible",
+    "en_changed": false,
+    "ja": "着用者を透明化する"
+  },
+  "artifacts.tooltip.item.shock_pendant.lightning_damage": {
+    "en": "Grants protection against lightning strikes",
+    "en_changed": false,
+    "ja": "落雷に対する保護を付与"
+  },
+  "artifacts.tooltip.item.shock_pendant.strike_chance": {
+    "en": "Has a chance to strike attackers with lightning",
+    "en_changed": false,
+    "ja": "雷で攻撃者を攻撃するチャンスがある"
+  },
+  "artifacts.tooltip.item.snorkel.infinite": {
+    "en": "Allows the wearer to breathe underwater",
+    "en_changed": false,
+    "ja": "着用者が水中で呼吸できるようにする"
+  },
+  "artifacts.tooltip.item.snorkel.limited": {
+    "en": "Allows the wearer to breathe underwater for a limited amount of time",
+    "en_changed": false,
+    "ja": "着用者が水中で呼吸できるようにする"
+  },
+  "artifacts.tooltip.item.snowshoes.powder_snow": {
+    "en": "Allows the wearer to walk on Powder Snow",
+    "ja": "装着者は粉雪の上を歩けるようになる"
+  },
+  "artifacts.tooltip.item.snowshoes.slipperiness": {
+    "en": "Makes ice less slippery to walk on",
+    "ja": "氷の上を歩いたときの滑りやすさを軽減する"
+  },
+  "artifacts.tooltip.item.steadfast_spikes": {
+    "en": "Grants immunity to knockback",
+    "en_changed": false,
+    "ja": "ノックバックに対する耐性を与える"
+  },
+  "artifacts.tooltip.item.superstitious_hat.multiple_levels": {
+    "en": "Applies %s extra levels of looting to killed entities",
+    "en_changed": false,
+    "ja": "%s の追加レベルのドロップ増加を殺されたエンティティに適用する"
+  },
+  "artifacts.tooltip.item.superstitious_hat.single_level": {
+    "en": "Applies an extra level of looting to killed entities",
+    "en_changed": false,
+    "ja": "殺されたエンティティに追加レベルのロップ増加を適用する"
+  },
+  "artifacts.tooltip.item.thorn_pendant": {
+    "en": "Has a chance to damage attackers",
+    "en_changed": false,
+    "ja": "攻撃者にダメージを与える可能性がある"
+  },
+  "artifacts.tooltip.item.umbrella.glider": {
+    "en": "Slows your fall when held",
+    "en_changed": false,
+    "ja": "持っていると落下が遅くなる"
+  },
+  "artifacts.tooltip.item.umbrella.shield": {
+    "en": "Can be used as a shield",
+    "en_changed": false,
+    "ja": "盾としても使える"
+  },
+  "artifacts.tooltip.item.universal_attractor": {
+    "en": "Attracts nearby items",
+    "en_changed": false,
+    "ja": "近くのアイテムを引き寄せる"
+  },
+  "artifacts.tooltip.item.vampiric_glove.chance": {
+    "en": "Melee attacks have a chance to absorb health",
+    "ja": "近接攻撃時、体力を吸収することがある"
+  },
+  "artifacts.tooltip.item.vampiric_glove.constant": {
+    "en": "Causes the wearer's melee attacks to absorb health",
+    "en_changed": false,
+    "ja": "着用者の近接攻撃で体力を吸収する"
+  },
+  "artifacts.tooltip.item.villager_hat": {
+    "en": "Decreases the trading prices of villagers",
+    "en_changed": false,
+    "ja": "村人の取引価格を下げる"
+  },
+  "artifacts.tooltip.item.whoopee_cushion": {
+    "en": "Increases the wearer's flatulence",
+    "en_changed": false,
+    "ja": "着用者の鼓腸を増加させる"
+  },
+  "artifacts.tooltip.toggle_keymapping": {
+    "en": "Press %s to toggle",
+    "en_changed": false,
+    "ja": "%s を押して切り替える"
+  },
+  "artifacts.tooltip.tool_tier.1": {
+    "en": "wood",
+    "en_changed": false,
+    "ja": "木"
+  },
+  "artifacts.tooltip.tool_tier.2": {
+    "en": "stone",
+    "en_changed": false,
+    "ja": "石"
+  },
+  "artifacts.tooltip.tool_tier.3": {
+    "en": "iron",
+    "en_changed": false,
+    "ja": "鉄"
+  },
+  "artifacts.tooltip.tool_tier.4": {
+    "en": "diamond",
+    "en_changed": false,
+    "ja": "ダイヤモンド"
+  },
+  "artifacts.tooltip.tool_tier.5": {
+    "en": "netherite",
+    "en_changed": false,
+    "ja": "ネザライト"
+  },
+  "curios.identifier.feet": {
+    "en": "Feet",
+    "en_changed": false,
+    "ja": "足"
+  },
+  "curios.modifiers.feet": {
+    "en": "When on feet:",
+    "en_changed": false,
+    "ja": "足に装備した時:"
+  },
+  "entity.artifacts.mimic": {
+    "en": "Mimic",
+    "en_changed": false,
+    "ja": "ミシック"
+  },
+  "gamerule.artifacts.anglersHat.luckOfTheSeaLevelBonus": {
+    "en": "Artifacts: Angler's Hat Luck of the Sea level bonus",
+    "ja": "Artifacts: アングラーハットの幸運の海レベルボーナス"
+  },
+  "gamerule.artifacts.anglersHat.lureLevelBonus": {
+    "en": "Artifacts: Angler's Hat Lure level bonus",
+    "ja": "Artifacts: アングラーハットの誘惑レベルボーナス"
+  },
+  "gamerule.artifacts.antidoteVessel.enabled": {
+    "en": "Artifacts: Antidote Vessel enabled",
+    "en_changed": false,
+    "ja": "アーティファクト: 解毒剤の容器の有効化"
+  },
+  "gamerule.artifacts.antidoteVessel.maxEffectDuration": {
+    "en": "Artifacts: Antidote Vessel maximum negative effect duration",
+    "en_changed": false,
+    "ja": "アーティファクト: 解毒剤の容器の最大悪影響持続時間"
+  },
+  "gamerule.artifacts.aquaDashers.enabled": {
+    "en": "Artifacts: Aqua Dashers enabled",
+    "en_changed": false,
+    "ja": "アーティファクト: アクア ダッシャーが有効化"
+  },
+  "gamerule.artifacts.bunnyHoppers.doCancelFallDamage": {
+    "en": "Artifacts: Bunny Hoppers cancel fall damage",
+    "en_changed": false,
+    "ja": "アーティファクト: バニーホッパーズは落下ダメージをキャンセルします"
+  },
+  "gamerule.artifacts.bunnyHoppers.jumpBoostLevel": {
+    "en": "Artifacts: Bunny Hoppers jump boost level",
+    "en_changed": false,
+    "ja": "アーティファクト: バニーホッパーズの跳躍力上昇力"
+  },
+  "gamerule.artifacts.charmOfSinking.enabled": {
+    "en": "Artifacts: Charm of Sinking enabled",
+    "en_changed": false,
+    "ja": "アーティファクト: 沈没の魅力が有効化"
+  },
+  "gamerule.artifacts.chorusTotem.cooldown": {
+    "en": "Artifacts: Chorus Totem cooldown",
+    "ja": "Artifacts: コーラストーテムのクールダウン"
+  },
+  "gamerule.artifacts.chorusTotem.doConsumeOnUse": {
+    "en": "Artifacts: Chorus Totem consumed on use",
+    "ja": "Artifacts: コーラストーテムが使用時に消費されるか"
+  },
+  "gamerule.artifacts.chorusTotem.healthRestored": {
+    "en": "Artifacts: Chorus Totem health restored",
+    "ja": "Artifacts: コーラストーテムの回復体力量"
+  },
+  "gamerule.artifacts.chorusTotem.teleportationChance": {
+    "en": "Artifacts: Chorus Totem teleportation chance",
+    "ja": "Artifacts: コーラストーテムのテレポート確率"
+  },
+  "gamerule.artifacts.cloudInABottle.enabled": {
+    "en": "Artifacts: Cloud in a Bottle enabled",
+    "en_changed": false,
+    "ja": "アーティファクト: 雲入りの瓶が有効化"
+  },
+  "gamerule.artifacts.cloudInABottle.sprintJumpHorizontalVelocity": {
+    "en": "Artifacts: Cloud in a Bottle sprint jump horizontal velocity",
+    "en_changed": false,
+    "ja": "アーティファクト: 雲入りの瓶のスプリント ジャンプの水平速度"
+  },
+  "gamerule.artifacts.cloudInABottle.sprintJumpVerticalVelocity": {
+    "en": "Artifacts: Cloud in a Bottle sprint jump vertical velocity",
+    "en_changed": false,
+    "ja": "アーティファクト: 雲入りの瓶のスプリント ジャンプの垂直速度"
+  },
+  "gamerule.artifacts.cowboyHat.speedLevel": {
+    "en": "Artifacts: Cowboy Hat speed level",
+    "ja": "Artifacts: カウボーイハットの速度レベル"
+  },
+  "gamerule.artifacts.crossNecklace.bonusInvincibilityTicks": {
+    "en": "Artifacts: Cross Necklace bonus invincibility ticks",
+    "en_changed": false,
+    "ja": "アーティファクト: 十字架のネックレスの無敵時間"
+  },
+  "gamerule.artifacts.crossNecklace.cooldown": {
+    "en": "Artifacts: Cross Necklace cooldown",
+    "en_changed": false,
+    "ja": "アーティファクト: 十字架のネックレスのクールダウン"
+  },
+  "gamerule.artifacts.crystalHeart.healthBonus": {
+    "en": "Artifacts: Crystal Heart health bonus",
+    "en_changed": false,
+    "ja": "アーティファクト: クリスタルハートの体力ボーナス"
+  },
+  "gamerule.artifacts.diggingClaws.digSpeedBonus": {
+    "en": "Artifacts: Digging Claws dig speed bonus",
+    "en_changed": false,
+    "ja": "アーティファクト: 掘削爪掘削速度の値"
+  },
+  "gamerule.artifacts.diggingClaws.toolTier": {
+    "en": "Artifacts: Digging Claws tool tier",
+    "en_changed": false,
+    "ja": "アーティファクト: 掘削爪ツール層"
+  },
+  "gamerule.artifacts.eternalSteak.cooldown": {
+    "en": "Artifacts: Eternal Steak eating cooldown",
+    "en_changed": false,
+    "ja": "アーティファクト: 永遠のステーキを食べる際ののクールダウン"
+  },
+  "gamerule.artifacts.eternalSteak.enabled": {
+    "en": "Artifacts: Eternal Steak enabled",
+    "en_changed": false,
+    "ja": "アーティファクト: 永遠のステーキが有効化"
+  },
+  "gamerule.artifacts.everlastingBeef.cooldown": {
+    "en": "Artifacts: Everlasting Beef eating cooldown",
+    "en_changed": false,
+    "ja": "アーティファクト: 永遠なる牛肉のクールダウン"
+  },
+  "gamerule.artifacts.everlastingBeef.enabled": {
+    "en": "Artifacts: Everlasting Beef enabled",
+    "en_changed": false,
+    "ja": "アーティファクト: 永遠なる牛肉のが有効化"
+  },
+  "gamerule.artifacts.feralClaws.attackSpeedBonus": {
+    "en": "Artifacts: Feral Claws attack speed bonus",
+    "en_changed": false,
+    "ja": "アーティファクト: フェラルクローの攻撃速度ボーナス"
+  },
+  "gamerule.artifacts.fireGauntlet.fireDuration": {
+    "en": "Artifacts: Fire Gauntlet fire duration",
+    "en_changed": false,
+    "ja": "アーティファクト: 炎のガントレットの発射持続時間"
+  },
+  "gamerule.artifacts.flamePendant.cooldown": {
+    "en": "Artifacts: Flame Pendant cooldown",
+    "en_changed": false,
+    "ja": "アーティファクト: 炎のガントレットのクールダウン"
+  },
+  "gamerule.artifacts.flamePendant.doGrantFireResistance": {
+    "en": "Artifacts: Flame Pendant grants fire resistance",
+    "en_changed": false,
+    "ja": "アーティファクト: 炎のペンダントは耐火性を付与する"
+  },
+  "gamerule.artifacts.flamePendant.fireDuration": {
+    "en": "Artifacts: Flame Pendant fire duration",
+    "en_changed": false,
+    "ja": "アーティファクト: 炎のペンダントの発火時間"
+  },
+  "gamerule.artifacts.flamePendant.strikeChance": {
+    "en": "Artifacts: Flame Pendant strike chance",
+    "en_changed": false,
+    "ja": "アーティファクト: 炎のペンダントのストライクチャンス"
+  },
+  "gamerule.artifacts.flippers.swimSpeedBonus": {
+    "en": "Artifacts: Flippers swim speed bonus",
+    "en_changed": false,
+    "ja": "アーティファクト: 足ひれの水泳速度ボーナス"
+  },
+  "gamerule.artifacts.goldenHook.experienceBonus": {
+    "en": "Artifacts: Golden Hook experience bonus",
+    "en_changed": false,
+    "ja": "アーティファクト: 金のフックの経験値ボーナス"
+  },
+  "gamerule.artifacts.heliumFlamingo.flightDuration": {
+    "en": "Artifacts: Helium Flamingo maximum flight duration",
+    "en_changed": false,
+    "ja": "アーティファクト: ヘリウムフラミンゴの最大飛行時間"
+  },
+  "gamerule.artifacts.heliumFlamingo.rechargeDuration": {
+    "en": "Artifacts: Helium Flamingo recharge duration",
+    "en_changed": false,
+    "ja": "アーティファクト: ヘリウムフラミンゴのリチャージ時間"
+  },
+  "gamerule.artifacts.kittySlippers.enabled": {
+    "en": "Artifacts: Kitty Slippers enabled",
+    "en_changed": false,
+    "ja": "アーティファクト:猫のスリッパ有効化"
+  },
+  "gamerule.artifacts.luckyScarf.fortuneBonus": {
+    "en": "Artifacts: Lucky Scarf fortune bonus",
+    "en_changed": false,
+    "ja": "アーティファクト: ラッキースカーフの幸運ボーナス"
+  },
+  "gamerule.artifacts.nightVisionGoggles.enabled": {
+    "en": "Artifacts: Night Vision Goggles enabled",
+    "en_changed": false,
+    "ja": "アーティファクト: 暗視ゴーグルの有効化"
+  },
+  "gamerule.artifacts.nightVisionGoggles.strength": {
+    "en": "Artifacts: Night Vision Goggles strength",
+    "ja": "Artifacts: ナイトビジョンゴーグルの強度"
+  },
+  "gamerule.artifacts.noveltyDrinkingHat.drinkingDurationMultiplier": {
+    "en": "Artifacts: Novelty Drinking Hat drinking duration multiplier",
+    "en_changed": false,
+    "ja": "アーティファクト: 目新しい水飲み帽子の飲用時間乗数"
+  },
+  "gamerule.artifacts.noveltyDrinkingHat.eatingDurationMultiplier": {
+    "en": "Artifacts: Novelty Drinking Hat eating duration multiplier",
+    "en_changed": false,
+    "ja": "アーティファクト: 目新しい水飲み帽子の食事時間乗数"
+  },
+  "gamerule.artifacts.obsidianSkull.fireResistanceCooldown": {
+    "en": "Artifacts: Obsidian Skull fire resistance cooldown",
+    "en_changed": false,
+    "ja": "アーティファクト: 黒曜石の頭蓋骨のクールダウン"
+  },
+  "gamerule.artifacts.obsidianSkull.fireResistanceDuration": {
+    "en": "Artifacts: Obsidian Skull fire resistance duration",
+    "en_changed": false,
+    "ja": "アーティファクト: 黒曜石の頭蓋骨の耐火持続時間"
+  },
+  "gamerule.artifacts.onionRing.hasteDurationPerFoodPoint": {
+    "en": "Artifacts: Onion Ring haste duration per food point eaten",
+    "ja": "Artifacts: 満腹度1点あたりのオニオンリング加速時間"
+  },
+  "gamerule.artifacts.onionRing.hasteLevel": {
+    "en": "Artifacts: Onion Ring haste level",
+    "ja": "Artifacts: オニオンリングの加速レベル"
+  },
+  "gamerule.artifacts.panicNecklace.cooldown": {
+    "en": "Artifacts: Panic Necklace cooldown",
+    "en_changed": false,
+    "ja": "アーティファクト: パニックのネックレスのクールダウン"
+  },
+  "gamerule.artifacts.panicNecklace.speedDuration": {
+    "en": "Artifacts: Panic Necklace speed duration",
+    "en_changed": false,
+    "ja": "アーティファクト: パニックのネックレスの速度持続時間"
+  },
+  "gamerule.artifacts.panicNecklace.speedLevel": {
+    "en": "Artifacts: Panic Necklace speed level",
+    "en_changed": false,
+    "ja": "アーティファクト: パニックネックレスの速度レベル"
+  },
+  "gamerule.artifacts.pickaxeHeater.enabled": {
+    "en": "Artifacts: Pickaxe Heater enabled",
+    "ja": "Artifacts: ピッケルヒーターの有効化"
+  },
+  "gamerule.artifacts.plasticDrinkingHat.drinkingDurationMultiplier": {
+    "en": "Artifacts: Plastic Drinking Hat drinking duration multiplier",
+    "en_changed": false,
+    "ja": "アーティファクト: プラスチック製の水飲み帽子の飲用時間乗数"
+  },
+  "gamerule.artifacts.plasticDrinkingHat.eatingDurationMultiplier": {
+    "en": "Artifacts: Plastic Drinking Hat eating duration multiplier",
+    "en_changed": false,
+    "ja": "アーティファクト: プラスチック製の水飲み帽子の食事時間の乗数"
+  },
+  "gamerule.artifacts.pocketPiston.knockbackStrength": {
+    "en": "Artifacts: Pocket Piston knockback strength",
+    "en_changed": false,
+    "ja": "アーティファクト: ポケットピストンのノックバック強度"
+  },
+  "gamerule.artifacts.powerGlove.attackDamageBonus": {
+    "en": "Artifacts: Power Glove attack damage bonus",
+    "en_changed": false,
+    "ja": "アーティファクト: パワーグローブの攻撃ダメージボーナス"
+  },
+  "gamerule.artifacts.rootedBoots.doGrowPlantsAfterEating": {
+    "en": "Artifacts: Rooted Boots grows plants after eating",
+    "ja": "Artifacts: ルーテッドブーツが食事後に植物を成長させるか"
+  },
+  "gamerule.artifacts.rootedBoots.enabled": {
+    "en": "Artifacts: Rooted Boots enabled",
+    "ja": "Artifacts: ルーテッドブーツの有効化"
+  },
+  "gamerule.artifacts.rootedBoots.hungerReplenishingDuration": {
+    "en": "Artifacts: Rooted Boots hunger replenishing duration",
+    "ja": "Artifacts: ルーテッドブーツの満腹度回復間隔"
+  },
+  "gamerule.artifacts.runningShoes.doIncreaseStepHeight": {
+    "en": "Artifacts: Running Shoes increase step height",
+    "en_changed": false,
+    "ja": "アーティファクト: ランニングシューズで段差を増やす"
+  },
+  "gamerule.artifacts.runningShoes.speedBonus": {
+    "en": "Artifacts: Running Shoes speed bonus",
+    "en_changed": false,
+    "ja": "アーティファクト: ランニングシューズのスピードボーナス"
+  },
+  "gamerule.artifacts.scarfOfInvisibility.enabled": {
+    "en": "Artifacts: Scarf of Invisibility enabled",
+    "en_changed": false,
+    "ja": "アーティファクト: 透明のスカーフの有効化"
+  },
+  "gamerule.artifacts.shockPendant.cooldown": {
+    "en": "Artifacts: Shock Pendant cooldown",
+    "en_changed": false,
+    "ja": "アーティファクト: 衝撃のペンダントのクールダウン"
+  },
+  "gamerule.artifacts.shockPendant.doCancelLightningDamage": {
+    "en": "Artifacts: Shock Pendant cancels lightning damage",
+    "en_changed": false,
+    "ja": "アーティファクト:衝撃のペンダントは雷ダメージをキャンセルする"
+  },
+  "gamerule.artifacts.shockPendant.strikeChance": {
+    "en": "Artifacts: Shock Pendant strike chance",
+    "en_changed": false,
+    "ja": "アーティファクト: 衝撃のペンダントのストライクチャンス"
+  },
+  "gamerule.artifacts.snorkel.enabled": {
+    "en": "Artifacts: Snorkel enabled",
+    "en_changed": false,
+    "ja": "アーティファクト: シュノーケルが有効化"
+  },
+  "gamerule.artifacts.snorkel.isInfinite": {
+    "en": "Artifacts: Snorkel is infinite",
+    "ja": "Artifacts: シュノーケルが無限か"
+  },
+  "gamerule.artifacts.snorkel.waterBreathingDuration": {
+    "en": "Artifacts: Snorkel water breathing duration",
+    "ja": "Artifacts: シュノーケルの水中呼吸時間"
+  },
+  "gamerule.artifacts.snowshoes.allowWalkingOnPowderSnow": {
+    "en": "Artifacts: Snowshoes allow walking on Powder Snow",
+    "ja": "Artifacts: スノーシューで粉雪の上を歩けるか"
+  },
+  "gamerule.artifacts.snowshoes.slipperinessReduction": {
+    "en": "Artifacts: Snowshoe slipperiness reduction",
+    "ja": "Artifacts: スノーシューの滑りやすさ軽減"
+  },
+  "gamerule.artifacts.steadfastSpikes.enabled": {
+    "en": "Artifacts: Steadfast Spikes enabled",
+    "en_changed": false,
+    "ja": "アーティファクト: しっかりとしたスパイクが有効化"
+  },
+  "gamerule.artifacts.steadfastSpikes.knockbackResistance": {
+    "en": "Artifacts: Steadfast Spikes knockback resistance",
+    "ja": "Artifacts: 不屈のスパイクのノックバック耐性"
+  },
+  "gamerule.artifacts.superstitiousHat.lootingLevelBonus": {
+    "en": "Artifacts: Superstitious Hat looting level bonus",
+    "en_changed": false,
+    "ja": "アーティファクト: 迷信深い帽子の略奪レベルボーナス"
+  },
+  "gamerule.artifacts.thornPendant.cooldown": {
+    "en": "Artifacts: Thorn Pendant cooldown",
+    "en_changed": false,
+    "ja": "アーティファクト: とげのペンダントのクールダウン"
+  },
+  "gamerule.artifacts.thornPendant.maxDamage": {
+    "en": "Artifacts: Thorn Pendant maximum damage",
+    "en_changed": false,
+    "ja": "アーティファクト: とげのペンダントの最大ダメージ"
+  },
+  "gamerule.artifacts.thornPendant.minDamage": {
+    "en": "Artifacts: Thorn Pendant minimum damage",
+    "en_changed": false,
+    "ja": "アーティファクト: とげのペンダントの最小ダメージ"
+  },
+  "gamerule.artifacts.thornPendant.strikeChance": {
+    "en": "Artifacts: Thorn Pendant strike chance",
+    "en_changed": false,
+    "ja": "アーティファクト: とげのペンダントのストライクチャンス"
+  },
+  "gamerule.artifacts.umbrella.isGlider": {
+    "en": "Artifacts: Umbrella slows falling",
+    "en_changed": false,
+    "ja": "アーティファクト: 傘が落ちるのが遅くなる"
+  },
+  "gamerule.artifacts.umbrella.isShield": {
+    "en": "Artifacts: Umbrella can block",
+    "en_changed": false,
+    "ja": "アーティファクト: 傘で遮られる可能性がある"
+  },
+  "gamerule.artifacts.universalAttractor.enabled": {
+    "en": "Artifacts: Universal Attractor enabled",
+    "en_changed": false,
+    "ja": "アーティファクト: ユニバーサルアトラクターの有効化"
+  },
+  "gamerule.artifacts.vampiricGlove.absorptionChance": {
+    "en": "Artifacts: Vampiric Glove absorption chance",
+    "ja": "Artifacts: ヴァンパイアグローブの吸収確率"
+  },
+  "gamerule.artifacts.vampiricGlove.absorptionRatio": {
+    "en": "Artifacts: Vampiric Glove health absorption ratio",
+    "en_changed": false,
+    "ja": "アーティファクト: 吸血鬼のグローブの体力吸収率"
+  },
+  "gamerule.artifacts.vampiricGlove.maxHealingPerHit": {
+    "en": "Artifacts: Vampiric Glove maximum healing per hit",
+    "en_changed": false,
+    "ja": "アーティファクト: 吸血鬼のグローブのヒットあたりの最大回復量"
+  },
+  "gamerule.artifacts.villagerHat.reputationBonus": {
+    "en": "Artifacts: Villager Hat reputation bonus",
+    "en_changed": false,
+    "ja": "アーティファクト: 村人の帽子の評判ボーナス"
+  },
+  "gamerule.artifacts.whoopeeCushion.fartChance": {
+    "en": "Artifacts: Whoopee Cushion fart chance",
+    "en_changed": false,
+    "ja": "アーティファクト: ブーブークッションのおならチャンス"
+  },
+  "item.artifacts.anglers_hat": {
+    "en": "Angler's Hat",
+    "ja": "アングラーハット"
+  },
+  "item.artifacts.antidote_vessel": {
+    "en": "Antidote Vessel",
+    "en_changed": false,
+    "ja": "解毒剤の容器"
+  },
+  "item.artifacts.aqua_dashers": {
+    "en": "Aqua-Dashers",
+    "en_changed": false,
+    "ja": "アクアダッシャー"
+  },
+  "item.artifacts.bunny_hoppers": {
+    "en": "Bunny Hoppers",
+    "en_changed": false,
+    "ja": "バニーホッパーズ"
+  },
+  "item.artifacts.charm_of_sinking": {
+    "en": "Charm of Sinking",
+    "en_changed": false,
+    "ja": "沈没の魅力"
+  },
+  "item.artifacts.chorus_totem": {
+    "en": "Chorus Totem",
+    "ja": "コーラストーテム"
+  },
+  "item.artifacts.cloud_in_a_bottle": {
+    "en": "Cloud in a Bottle",
+    "en_changed": false,
+    "ja": "雲入りの瓶"
+  },
+  "item.artifacts.cowboy_hat": {
+    "en": "Cowboy Hat",
+    "ja": "カウボーイハット"
+  },
+  "item.artifacts.cross_necklace": {
+    "en": "Cross Necklace",
+    "en_changed": false,
+    "ja": "十字架のネックレス"
+  },
+  "item.artifacts.crystal_heart": {
+    "en": "Crystal Heart",
+    "en_changed": false,
+    "ja": "クリスタルハート"
+  },
+  "item.artifacts.digging_claws": {
+    "en": "Digging Claws",
+    "en_changed": false,
+    "ja": "掘削爪"
+  },
+  "item.artifacts.eternal_steak": {
+    "en": "Eternal Steak",
+    "en_changed": false,
+    "ja": "永遠なるステーキ"
+  },
+  "item.artifacts.everlasting_beef": {
+    "en": "Everlasting Beef",
+    "en_changed": false,
+    "ja": "永遠なる牛肉"
+  },
+  "item.artifacts.feral_claws": {
+    "en": "Feral Claws",
+    "en_changed": false,
+    "ja": "野生の爪"
+  },
+  "item.artifacts.fire_gauntlet": {
+    "en": "Fire Gauntlet",
+    "en_changed": false,
+    "ja": "炎のガントレット"
+  },
+  "item.artifacts.flame_pendant": {
+    "en": "Flame Pendant",
+    "en_changed": false,
+    "ja": "炎のペンダント"
+  },
+  "item.artifacts.flippers": {
+    "en": "Flippers",
+    "en_changed": false,
+    "ja": "足ひれ"
+  },
+  "item.artifacts.golden_hook": {
+    "en": "Golden Hook",
+    "en_changed": false,
+    "ja": "黄金のフック"
+  },
+  "item.artifacts.helium_flamingo": {
+    "en": "Helium Flamingo",
+    "en_changed": false,
+    "ja": "ヘリウムフラミンゴ"
+  },
+  "item.artifacts.kitty_slippers": {
+    "en": "Kitty Slippers",
+    "en_changed": false,
+    "ja": "猫のスリッパ"
+  },
+  "item.artifacts.lucky_scarf": {
+    "en": "Lucky Scarf",
+    "en_changed": false,
+    "ja": "ラッキースカーフ"
+  },
+  "item.artifacts.mimic_spawn_egg": {
+    "en": "Mimic Spawn Egg",
+    "en_changed": false,
+    "ja": "ミミックのスポーンエッグ"
+  },
+  "item.artifacts.night_vision_goggles": {
+    "en": "Night Vision Goggles",
+    "en_changed": false,
+    "ja": "暗視ゴーグル"
+  },
+  "item.artifacts.novelty_drinking_hat": {
+    "en": "Novelty Drinking Hat",
+    "en_changed": false,
+    "ja": "目新しい水飲み帽子"
+  },
+  "item.artifacts.obsidian_skull": {
+    "en": "Obsidian Skull",
+    "en_changed": false,
+    "ja": "黒曜石の頭蓋骨"
+  },
+  "item.artifacts.onion_ring": {
+    "en": "Onion Ring",
+    "ja": "オニオンリング"
+  },
+  "item.artifacts.panic_necklace": {
+    "en": "Panic Necklace",
+    "en_changed": false,
+    "ja": "パニックのネックレス"
+  },
+  "item.artifacts.pickaxe_heater": {
+    "en": "Pickaxe Heater",
+    "ja": "ピッケルヒーター"
+  },
+  "item.artifacts.plastic_drinking_hat": {
+    "en": "Plastic Drinking Hat",
+    "en_changed": false,
+    "ja": "プラスチック製の水飲み帽子"
+  },
+  "item.artifacts.pocket_piston": {
+    "en": "Pocket Piston",
+    "en_changed": false,
+    "ja": "ポケットピストン"
+  },
+  "item.artifacts.power_glove": {
+    "en": "Power Glove",
+    "en_changed": false,
+    "ja": "パワーグローブ"
+  },
+  "item.artifacts.rooted_boots": {
+    "en": "Rooted Boots",
+    "ja": "ルーテッドブーツ"
+  },
+  "item.artifacts.running_shoes": {
+    "en": "Running Shoes",
+    "en_changed": false,
+    "ja": "ランニングシューズ"
+  },
+  "item.artifacts.scarf_of_invisibility": {
+    "en": "Scarf of Invisibility",
+    "en_changed": false,
+    "ja": "透明のスカーフ"
+  },
+  "item.artifacts.shock_pendant": {
+    "en": "Shock Pendant",
+    "en_changed": false,
+    "ja": "衝撃のペンダント"
+  },
+  "item.artifacts.snorkel": {
+    "en": "Snorkel",
+    "en_changed": false,
+    "ja": "シュノーケル"
+  },
+  "item.artifacts.snowshoes": {
+    "en": "Snowshoes",
+    "ja": "スノーシュー"
+  },
+  "item.artifacts.steadfast_spikes": {
+    "en": "Steadfast Spikes",
+    "en_changed": false,
+    "ja": "しっかりとしたスパイク"
+  },
+  "item.artifacts.superstitious_hat": {
+    "en": "Superstitious Hat",
+    "en_changed": false,
+    "ja": "迷信深い帽子"
+  },
+  "item.artifacts.thorn_pendant": {
+    "en": "Thorn Pendant",
+    "en_changed": false,
+    "ja": "とげのペンダント"
+  },
+  "item.artifacts.umbrella": {
+    "en": "Umbrella",
+    "en_changed": false,
+    "ja": "傘"
+  },
+  "item.artifacts.universal_attractor": {
+    "en": "Universal Attractor",
+    "en_changed": false,
+    "ja": "ユニバーサルアトラクター"
+  },
+  "item.artifacts.vampiric_glove": {
+    "en": "Vampiric Glove",
+    "en_changed": false,
+    "ja": "吸血鬼の手袋"
+  },
+  "item.artifacts.villager_hat": {
+    "en": "Villager Hat",
+    "en_changed": false,
+    "ja": "村人の帽子"
+  },
+  "item.artifacts.whoopee_cushion": {
+    "en": "Whoopee Cushion",
+    "en_changed": false,
+    "ja": "ブーブークッション"
+  },
+  "text.autoconfig.artifacts.category.client": {
+    "en": "Client",
+    "en_changed": false,
+    "ja": "クライアント"
+  },
+  "text.autoconfig.artifacts.category.common": {
+    "en": "Common",
+    "en_changed": false,
+    "ja": "コモン"
+  },
+  "text.autoconfig.artifacts.option.client.alwaysShowCosmeticsToggleTooltip": {
+    "en": "Always show cosmetics toggle tooltip",
+    "ja": "常にコスメティック切替のツールチップを表示"
+  },
+  "text.autoconfig.artifacts.option.client.alwaysShowCosmeticsToggleTooltip.@Tooltip[0]": {
+    "en": "Whether the cosmetics toggle tooltip should",
+    "ja": "コスメティックがオンになっている場合でも"
+  },
+  "text.autoconfig.artifacts.option.client.alwaysShowCosmeticsToggleTooltip.@Tooltip[1]": {
+    "en": "be shown even when cosmetics are toggled on",
+    "ja": "コスメティック切替のツールチップを表示するか"
+  },
+  "text.autoconfig.artifacts.option.client.cooldownOverlayOffset": {
+    "en": "Cooldown overlay offset",
+    "en_changed": false,
+    "ja": "クールダウンオーバーレイのオフセット"
+  },
+  "text.autoconfig.artifacts.option.client.cooldownOverlayOffset.@Tooltip[0]": {
+    "en": "Location of the artifact cooldown gui element",
+    "en_changed": false,
+    "ja": "アーティファクトのクールダウン GUI 要素の場所"
+  },
+  "text.autoconfig.artifacts.option.client.cooldownOverlayOffset.@Tooltip[1]": {
+    "en": "Distance from the hotbar measured in pixels",
+    "en_changed": false,
+    "ja": "ホットバーからの距離 (ピクセル単位)"
+  },
+  "text.autoconfig.artifacts.option.client.cooldownOverlayOffset.@Tooltip[2]": {
+    "en": "Negative values place the element left of the hotbar",
+    "en_changed": false,
+    "ja": "負の値を指定すると、要素がホットバーの左側に配置されます。"
+  },
+  "text.autoconfig.artifacts.option.client.enableCooldownOverlay": {
+    "en": "Enable cooldown overlay",
+    "en_changed": false,
+    "ja": "クールダウンオーバーレイを有効にする"
+  },
+  "text.autoconfig.artifacts.option.client.enableCooldownOverlay.@Tooltip": {
+    "en": "Display artifacts on cooldown next to the hotbar",
+    "en_changed": false,
+    "ja": "ホットバーの隣にアーティファクトを表示する際のクールダウン"
+  },
+  "text.autoconfig.artifacts.option.client.showFirstPersonGloves": {
+    "en": "Show first person gloves",
+    "en_changed": false,
+    "ja": "一人称視点の手袋を表示"
+  },
+  "text.autoconfig.artifacts.option.client.showFirstPersonGloves.@Tooltip": {
+    "en": "Whether models for gloves are shown in first person",
+    "en_changed": false,
+    "ja": "手袋のモデルが一人称視点で表示されるかどうか"
+  },
+  "text.autoconfig.artifacts.option.client.showTooltips": {
+    "en": "Show item tooltips",
+    "en_changed": false,
+    "ja": "アイテムのツールチップを表示する"
+  },
+  "text.autoconfig.artifacts.option.client.showTooltips.@Tooltip": {
+    "en": "Whether artifacts have tooltips explaining their effects",
+    "en_changed": false,
+    "ja": "アーティファクトにその効果を説明するツールチップがあるかどうか"
+  },
+  "text.autoconfig.artifacts.option.client.useModdedMimicTextures": {
+    "en": "Use modded chest textures for Mimics",
+    "en_changed": false,
+    "ja": "ミミックに改造されたチェストのテクスチャを使用す"
+  },
+  "text.autoconfig.artifacts.option.client.useModdedMimicTextures.@Tooltip": {
+    "en": "Whether mimics can use textures from Lootr or Quark",
+    "en_changed": false,
+    "ja": "ミミックが Lootr または Quark のテクスチャを使用できるかどうか"
+  },
+  "text.autoconfig.artifacts.option.common.archaeologyChance": {
+    "en": "Archaeology chance",
+    "ja": "考古学の確率"
+  },
+  "text.autoconfig.artifacts.option.common.archaeologyChance.@Tooltip": {
+    "en": "The chance that an artifact generates in suspicious sand or gravel",
+    "ja": "怪しい砂や砂利からアーティファクトが生成される確率"
+  },
+  "text.autoconfig.artifacts.option.common.artifactRarity": {
+    "en": "Artifact rarity",
+    "en_changed": false,
+    "ja": "アーティファクトのレア度"
+  },
+  "text.autoconfig.artifacts.option.common.artifactRarity.@PrefixText": {
+    "en": "To disable or change the effects of specific items, the /gamerule command can be used. A list of available game rules and their effects can be found on the wiki on GitHub.",
+    "ja": "特定のアイテムを無効化したり効果を変更したりするには、/gamerule コマンドを使用できます。利用可能なゲームルールとその効果の一覧はGitHubのWikiで確認できます。"
+  },
+  "text.autoconfig.artifacts.option.common.artifactRarity.@Tooltip[0]": {
+    "en": "Affects how common artifacts are in chests",
+    "en_changed": false,
+    "ja": "チェスト内のアーティファクトの一般的な頻度に影響します"
+  },
+  "text.autoconfig.artifacts.option.common.artifactRarity.@Tooltip[1]": {
+    "en": "Values above 1 will make artifacts rarer",
+    "en_changed": false,
+    "ja": "1 を超える値はアーティファクトのレア度を高めます"
+  },
+  "text.autoconfig.artifacts.option.common.artifactRarity.@Tooltip[2]": {
+    "en": "Values between 0 and 1 will make artifacts more common",
+    "en_changed": false,
+    "ja": "0 から 1 までの値を指定すると、アーティファクトがより一般的になります"
+  },
+  "text.autoconfig.artifacts.option.common.artifactRarity.@Tooltip[3]": {
+    "en": "Set this to 10000 to remove all artifacts from chest loot",
+    "en_changed": false,
+    "ja": "これを 10000 に設定すると、チェスト戦利品からすべてのアーティファクトが削除されます"
+  },
+  "text.autoconfig.artifacts.option.common.campsite": {
+    "en": "Campsite",
+    "en_changed": false,
+    "ja": "キャンプ場"
+  },
+  "text.autoconfig.artifacts.option.common.campsite.allowLightSources": {
+    "en": "Allow light sources",
+    "ja": "光源を許可"
+  },
+  "text.autoconfig.artifacts.option.common.campsite.allowLightSources.@Tooltip": {
+    "en": "Whether campsites can contain blocks that emit lights",
+    "ja": "キャンプ地に発光するブロックを含めるかどうか"
+  },
+  "text.autoconfig.artifacts.option.common.campsite.count": {
+    "en": "Campsite count",
+    "en_changed": false,
+    "ja": "キャンプサイト数"
+  },
+  "text.autoconfig.artifacts.option.common.campsite.count.@Tooltip[0]": {
+    "en": "Amount of campsite generation attempts per chunk",
+    "en_changed": false,
+    "ja": "チャンクごとのキャンプサイト生成試行回数"
+  },
+  "text.autoconfig.artifacts.option.common.campsite.count.@Tooltip[1]": {
+    "en": "Set this to 0 to prevent campsites from generating",
+    "en_changed": false,
+    "ja": "キャンプ場が生成しないようにするには、これを 0 に設定します。"
+  },
+  "text.autoconfig.artifacts.option.common.campsite.maxY": {
+    "en": "Maximum Y-level",
+    "en_changed": false,
+    "ja": "最大Yレベル"
+  },
+  "text.autoconfig.artifacts.option.common.campsite.maxY.@Tooltip": {
+    "en": "The maximum height campsites can spawn at",
+    "en_changed": false,
+    "ja": "キャンプ場が出現できる最大の高さは次のとおりです。"
+  },
+  "text.autoconfig.artifacts.option.common.campsite.mimicChance": {
+    "en": "Mimic chance",
+    "en_changed": false,
+    "ja": "ミミックチャンス"
+  },
+  "text.autoconfig.artifacts.option.common.campsite.mimicChance.@Tooltip": {
+    "en": "Probability that a campsite contains a mimic",
+    "en_changed": false,
+    "ja": "キャンプ場にミミックがいる確率"
+  },
+  "text.autoconfig.artifacts.option.common.campsite.minY": {
+    "en": "Minimum Y-level",
+    "en_changed": false,
+    "ja": "最小 Y レベル"
+  },
+  "text.autoconfig.artifacts.option.common.campsite.minY.@Tooltip": {
+    "en": "The minimum height campsites can spawn at",
+    "en_changed": false,
+    "ja": "キャンプ場が出現できる最小の高さは次のとおりです。"
+  },
+  "text.autoconfig.artifacts.option.common.campsite.useModdedChests": {
+    "en": "Use modded chests",
+    "en_changed": false,
+    "ja": "改造されたチェストを使用する"
+  },
+  "text.autoconfig.artifacts.option.common.campsite.useModdedChests.@Tooltip": {
+    "en": "Whether chests from other mods generate in campsites",
+    "en_changed": false,
+    "ja": "他の MOD のチェストがキャンプ場で生成されるかどうか"
+  },
+  "text.autoconfig.artifacts.option.common.entityEquipmentChance": {
+    "en": "Entity Equipment Chance",
+    "ja": "エンティティ装備確率"
+  },
+  "text.autoconfig.artifacts.option.common.entityEquipmentChance.@Tooltip[0]": {
+    "en": "The chance that a skeleton, zombie or piglin",
+    "ja": "スケルトン、ゾンビ、ピグリンが"
+  },
+  "text.autoconfig.artifacts.option.common.entityEquipmentChance.@Tooltip[1]": {
+    "en": "spawns with an artifact equipped",
+    "ja": "アーティファクトを装備してスポーンする確率"
+  },
+  "text.autoconfig.artifacts.option.common.everlastingBeefChance": {
+    "en": "Everlasting Beef chance",
+    "en_changed": false,
+    "ja": "永遠なる牛肉チャンス"
+  },
+  "text.autoconfig.artifacts.option.common.everlastingBeefChance.@Tooltip[0]": {
+    "en": "The chance everlasting beef drops when a cow",
+    "en_changed": false,
+    "ja": "牛が出現すると永遠なる牛肉がドロップするチャンス"
+  },
+  "text.autoconfig.artifacts.option.common.everlastingBeefChance.@Tooltip[1]": {
+    "en": "or mooshroom is killed by a player",
+    "en_changed": false,
+    "ja": "またはムーシュルームがプレイヤーによって殺される"
+  },
+  "text.autoconfig.artifacts.option.common.modifyHurtSounds": {
+    "en": "Modify player hurt sounds",
+    "en_changed": false,
+    "ja": "プレイヤーのダメージ音を変更する"
+  },
+  "text.autoconfig.artifacts.option.common.modifyHurtSounds.@Tooltip[0]": {
+    "en": "Whether the Kitty Slippers and Bunny Hoppers",
+    "en_changed": false,
+    "ja": "ネコのスリッパとバニーホッパーかどうか"
+  },
+  "text.autoconfig.artifacts.option.common.modifyHurtSounds.@Tooltip[1]": {
+    "en": "change the player's hurt sounds",
+    "en_changed": false,
+    "ja": "プレイヤーの傷ついた音を変更する"
+  },
+  "text.autoconfig.artifacts.title": {
+    "en": "Artifacts Config",
+    "en_changed": false,
+    "ja": "アーティファクトのコンフィグ"
+  }
+}

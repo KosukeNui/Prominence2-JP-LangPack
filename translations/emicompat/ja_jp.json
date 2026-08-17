@@ -1,0 +1,86 @@
+{
+  "emi.category.ad_astra.nasa_workbench": {
+    "en": "NASA Workbench",
+    "ja": "NASAワークベンチ"
+  },
+  "emi.category.ad_astra_giselle_addon.automation_nasa_workbench": {
+    "en": "Automated NASA Workbench",
+    "ja": "オートメーションNASAワークベンチ"
+  },
+  "emi.category.chipped.alchemy_bench": {
+    "en": "Alchemy Bench",
+    "ja": "錬金台"
+  },
+  "emi.category.chipped.botanist_workbench": {
+    "en": "Botanist's Workbench",
+    "ja": "植物学者の作業台"
+  },
+  "emi.category.chipped.carpenters_table": {
+    "en": "Carpenter's Table",
+    "ja": "大工の作業台"
+  },
+  "emi.category.chipped.glassblower": {
+    "en": "Glassblower",
+    "ja": "ガラス吹き職人"
+  },
+  "emi.category.chipped.loom_table": {
+    "en": "Loom Table",
+    "ja": "織機テーブル"
+  },
+  "emi.category.chipped.mason_table": {
+    "en": "Mason Table",
+    "ja": "石工の作業台"
+  },
+  "emi.category.chipped.mechanist_workbench": {
+    "en": "Mechanist's Workbench",
+    "ja": "機械技師の作業台"
+  },
+  "emi.category.chipped.tinkering_table": {
+    "en": "Tinkering Table",
+    "ja": "細工の作業台"
+  },
+  "emi.category.emicompat.spell_binding": {
+    "en": "Spell Binding Table",
+    "ja": "スペルバインディングテーブル"
+  },
+  "emi.category.enchanted.byproduct": {
+    "en": "Witch's Oven",
+    "ja": "魔女のオーブン"
+  },
+  "emi.category.enchanted.distilling": {
+    "en": "Distillery",
+    "ja": "蒸留器"
+  },
+  "emi.category.enchanted.kettle": {
+    "en": "Kettle",
+    "ja": "ケトル"
+  },
+  "emi.category.enchanted.mutandis": {
+    "en": "Mutandis",
+    "ja": "ムタンディス"
+  },
+  "emi.category.enchanted.mutandis_extremis": {
+    "en": "Mutandis Extremis",
+    "ja": "ムタンディス・エクストレミス"
+  },
+  "emi.category.enchanted.rite": {
+    "en": "Circle Magic",
+    "ja": "サークルマジック"
+  },
+  "emi.category.enchanted.spinning_": {
+    "en": "Spinning Wheel",
+    "ja": "糸車"
+  },
+  "emi.category.enchanted.witch_cauldron": {
+    "en": "Witch's Cauldron",
+    "ja": "魔女の大釜"
+  },
+  "emi.compat.enchanted.altar_power": {
+    "en": "Power: %s",
+    "ja": "力: %s"
+  },
+  "emi.compat.enchanted.required_altar_power": {
+    "en": "Required Altar Power: %s",
+    "ja": "必要な祭壇の力: %s"
+  }
+}

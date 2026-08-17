@@ -1,0 +1,130 @@
+{
+  "item.justhammers.destructor_core": {
+    "en": "Destruction Core",
+    "ja": "デストラクションコア"
+  },
+  "item.justhammers.diamond_destructor_hammer": {
+    "en": "Diamond Destructor Hammer",
+    "ja": "ダイヤモンドのデストラクターハンマー"
+  },
+  "item.justhammers.diamond_hammer": {
+    "en": "Diamond Hammer",
+    "ja": "ダイヤモンドのハンマー"
+  },
+  "item.justhammers.diamond_impact_hammer": {
+    "en": "Diamond Impact Hammer",
+    "ja": "ダイヤモンドのインパクトハンマー"
+  },
+  "item.justhammers.diamond_reinforced_hammer": {
+    "en": "Diamond Reinforced Hammer",
+    "ja": "ダイヤモンドの強化ハンマー"
+  },
+  "item.justhammers.diamond_reinforced_impact_hammer": {
+    "en": "Diamond Reinforced Impact Hammer",
+    "ja": "ダイヤモンドの強化インパクトハンマー"
+  },
+  "item.justhammers.gold_destructor_hammer": {
+    "en": "Gold Destructor Hammer",
+    "ja": "金のデストラクターハンマー"
+  },
+  "item.justhammers.gold_hammer": {
+    "en": "Gold Hammer",
+    "ja": "金のハンマー"
+  },
+  "item.justhammers.gold_impact_hammer": {
+    "en": "Gold Impact Hammer",
+    "ja": "金のインパクトハンマー"
+  },
+  "item.justhammers.gold_reinforced_hammer": {
+    "en": "Gold Reinforced Hammer",
+    "ja": "金の強化ハンマー"
+  },
+  "item.justhammers.gold_reinforced_impact_hammer": {
+    "en": "Gold Reinforced Impact Hammer",
+    "ja": "金の強化インパクトハンマー"
+  },
+  "item.justhammers.impact_core": {
+    "en": "Impact Core",
+    "ja": "インパクトコア"
+  },
+  "item.justhammers.iron_destructor_hammer": {
+    "en": "Iron Destructor Hammer",
+    "ja": "鉄のデストラクターハンマー"
+  },
+  "item.justhammers.iron_hammer": {
+    "en": "Iron Hammer",
+    "ja": "鉄のハンマー"
+  },
+  "item.justhammers.iron_impact_hammer": {
+    "en": "Iron Impact Hammer",
+    "ja": "鉄のインパクトハンマー"
+  },
+  "item.justhammers.iron_reinforced_hammer": {
+    "en": "Iron Reinforced Hammer",
+    "ja": "鉄の強化ハンマー"
+  },
+  "item.justhammers.iron_reinforced_impact_hammer": {
+    "en": "Iron Reinforced Impact Hammer",
+    "ja": "鉄の強化インパクトハンマー"
+  },
+  "item.justhammers.netherite_destructor_hammer": {
+    "en": "Netherite Destructor Hammer",
+    "ja": "ネザライトのデストラクターハンマー"
+  },
+  "item.justhammers.netherite_hammer": {
+    "en": "Netherite Hammer",
+    "ja": "ネザライトのハンマー"
+  },
+  "item.justhammers.netherite_impact_hammer": {
+    "en": "Netherite Impact Hammer",
+    "ja": "ネザライトのインパクトハンマー"
+  },
+  "item.justhammers.netherite_reinforced_hammer": {
+    "en": "Netherite Reinforced Hammer",
+    "ja": "ネザライトの強化ハンマー"
+  },
+  "item.justhammers.netherite_reinforced_impact_hammer": {
+    "en": "Netherite Reinforced Impact Hammer",
+    "ja": "ネザライトの強化インパクトハンマー"
+  },
+  "item.justhammers.reinforced_core": {
+    "en": "Reinforced Core",
+    "ja": "強化コア"
+  },
+  "item.justhammers.reinforced_impact_core": {
+    "en": "Reinforced Impact Core",
+    "ja": "強化インパクトコア"
+  },
+  "item.justhammers.stone_destructor_hammer": {
+    "en": "Stone Destructor Hammer",
+    "ja": "石のデストラクターハンマー"
+  },
+  "item.justhammers.stone_hammer": {
+    "en": "Stone Hammer",
+    "ja": "石のハンマー"
+  },
+  "item.justhammers.stone_impact_hammer": {
+    "en": "Stone Impact Hammer",
+    "ja": "石のインパクトハンマー"
+  },
+  "item.justhammers.stone_reinforced_hammer": {
+    "en": "Stone Reinforced Hammer",
+    "ja": "石の強化ハンマー"
+  },
+  "item.justhammers.stone_reinforced_impact_hammer": {
+    "en": "Stone Reinforced Impact Hammer",
+    "ja": "石の強化インパクトハンマー"
+  },
+  "itemGroup.justhammers.justhammers_tab": {
+    "en": "Just Hammers",
+    "ja": "Just Hammers"
+  },
+  "justhammers.tooltip.durability_warning": {
+    "en": "Hammer durability nearing 0%!",
+    "ja": "ハンマーの耐久度が0%%に近づいています！"
+  },
+  "justhammers.tooltip.size": {
+    "en": "Mines a %sx%sx%s area",
+    "ja": "%sx%sx%sの範囲を採掘する"
+  }
+}

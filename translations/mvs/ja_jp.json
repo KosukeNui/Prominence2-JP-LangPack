@@ -1,0 +1,30 @@
+{
+  "modmenu.descriptionTranslation.mvs": {
+    "en": "Moogs Voyager Structures transforms your Minecraft experience with dynamic and engaging new structures. Crafted using vanilla blocks and entities, these structures seamlessly integrate into the game, offering exciting loot, challenging enemies, and friendly villagers. Compatible with any modpack, this mod enhances your world while preserving the classic Minecraft feel. Dive into a world of adventure and discovery with Moogs Voyager Structures!",
+    "ja": "Moog's Voyager Structuresは、ダイナミックで魅力的な新しい建造物によってMinecraft体験を一変させます。バニラのブロックとエンティティで作られたこれらの建造物はゲームにシームレスに溶け込み、刺激的なお宝、手強い敵、フレンドリーな村人を提供します。どんなMODパックとも互換性があり、クラシックなMinecraftの雰囲気を保ちながらワールドを豊かにします。Moog's Voyager Structuresで冒険と発見の世界に飛び込みましょう！"
+  },
+  "modmenu.nameTranslation.mvs": {
+    "en": "Moog's Voyager Structures",
+    "ja": "Moog's Voyager Structures"
+  },
+  "modmenu.summaryTranslation.mvs": {
+    "en": "160+ structures made with vanilla blocks and entities bringing life to your world! Discover loot, enemies, & villagers along the way!",
+    "ja": "バニラのブロックとエンティティで作られた160以上の建造物がワールドに命を吹き込みます！道中でお宝・敵・村人を発見しましょう！"
+  },
+  "mvs.curseforge": {
+    "en": "CurseForge",
+    "ja": "CurseForge"
+  },
+  "mvs.kofi": {
+    "en": "Ko-fi",
+    "ja": "Ko-fi"
+  },
+  "mvs.modrinth": {
+    "en": "Modrinth",
+    "ja": "Modrinth"
+  },
+  "mvs.releases": {
+    "en": "GitHub Releases",
+    "ja": "GitHub Releases"
+  }
+}

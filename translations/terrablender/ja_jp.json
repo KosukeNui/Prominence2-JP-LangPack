@@ -1,0 +1,10 @@
+{
+  "commands.terrablender.biomeparams.failed": {
+    "en": "Could not determine parameters",
+    "ja": "パラメーターを特定できませんでした"
+  },
+  "commands.terrablender.biomeparams.success": {
+    "en": "Parameters at position %s %s %s: %s",
+    "ja": "座標 %s %s %s のパラメーター: %s"
+  }
+}

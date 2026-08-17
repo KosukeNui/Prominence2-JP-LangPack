@@ -1,0 +1,978 @@
+{
+  "block.enchanted.alder_button": {
+    "en": "Alder Button",
+    "ja": "ハンノキのボタン"
+  },
+  "block.enchanted.alder_fence": {
+    "en": "Alder Fence",
+    "ja": "ハンノキのフェンス"
+  },
+  "block.enchanted.alder_fence_gate": {
+    "en": "Alder Fence Gate",
+    "ja": "ハンノキのフェンスゲート"
+  },
+  "block.enchanted.alder_leaves": {
+    "en": "Alder Leaves",
+    "ja": "ハンノキの葉"
+  },
+  "block.enchanted.alder_log": {
+    "en": "Alder Log",
+    "ja": "ハンノキの原木"
+  },
+  "block.enchanted.alder_planks": {
+    "en": "Alder Planks",
+    "ja": "ハンノキの板材"
+  },
+  "block.enchanted.alder_pressure_plate": {
+    "en": "Alder Pressure Plate",
+    "ja": "ハンノキの感圧板"
+  },
+  "block.enchanted.alder_sapling": {
+    "en": "Alder Sapling",
+    "ja": "ハンノキの苗木"
+  },
+  "block.enchanted.alder_slab": {
+    "en": "Alder Slab",
+    "ja": "ハンノキのハーフブロック"
+  },
+  "block.enchanted.alder_stairs": {
+    "en": "Alder Stairs",
+    "ja": "ハンノキの階段"
+  },
+  "block.enchanted.altar": {
+    "en": "Altar",
+    "ja": "祭壇"
+  },
+  "block.enchanted.belladonna": {
+    "en": "Belladonna",
+    "ja": "ベラドンナ"
+  },
+  "block.enchanted.blood_poppy": {
+    "en": "Blood Poppy",
+    "ja": "血のケシ"
+  },
+  "block.enchanted.candelabra": {
+    "en": "Candelabra",
+    "ja": "燭台"
+  },
+  "block.enchanted.chalice": {
+    "en": "Chalice",
+    "ja": "聖杯"
+  },
+  "block.enchanted.chalice_filled": {
+    "en": "Chalice (Filled)",
+    "ja": "聖杯（満）"
+  },
+  "block.enchanted.distillery": {
+    "en": "Distillery",
+    "ja": "蒸留器"
+  },
+  "block.enchanted.ember_moss": {
+    "en": "Ember Moss",
+    "ja": "残り火のコケ"
+  },
+  "block.enchanted.fume_funnel": {
+    "en": "Fume Funnel",
+    "ja": "煙の漏斗"
+  },
+  "block.enchanted.fume_funnel_filtered": {
+    "en": "Fume Funnel (Filtered)",
+    "ja": "煙の漏斗（フィルター付き）"
+  },
+  "block.enchanted.garlic": {
+    "en": "Garlic",
+    "ja": "ニンニク"
+  },
+  "block.enchanted.glint_weed": {
+    "en": "Glint Weed",
+    "ja": "輝きの草"
+  },
+  "block.enchanted.golden_chalk": {
+    "en": "Golden Chalk",
+    "ja": "金色のチョーク"
+  },
+  "block.enchanted.hawthorn_button": {
+    "en": "Hawthorn Button",
+    "ja": "サンザシのボタン"
+  },
+  "block.enchanted.hawthorn_fence": {
+    "en": "Hawthorn Fence",
+    "ja": "サンザシのフェンス"
+  },
+  "block.enchanted.hawthorn_fence_gate": {
+    "en": "Hawthorn Fence Gate",
+    "ja": "サンザシのフェンスゲート"
+  },
+  "block.enchanted.hawthorn_leaves": {
+    "en": "Hawthorn Leaves",
+    "ja": "サンザシの葉"
+  },
+  "block.enchanted.hawthorn_log": {
+    "en": "Hawthorn Log",
+    "ja": "サンザシの原木"
+  },
+  "block.enchanted.hawthorn_planks": {
+    "en": "Hawthorn Planks",
+    "ja": "サンザシの板材"
+  },
+  "block.enchanted.hawthorn_pressure_plate": {
+    "en": "Hawthorn Pressure Plate",
+    "ja": "サンザシの感圧板"
+  },
+  "block.enchanted.hawthorn_sapling": {
+    "en": "Hawthorn Sapling",
+    "ja": "サンザシの苗木"
+  },
+  "block.enchanted.hawthorn_slab": {
+    "en": "Hawthorn Slab",
+    "ja": "サンザシのハーフブロック"
+  },
+  "block.enchanted.hawthorn_stairs": {
+    "en": "Hawthorn Stairs",
+    "ja": "サンザシの階段"
+  },
+  "block.enchanted.infinity_egg": {
+    "en": "Infinity Egg",
+    "ja": "無限の卵"
+  },
+  "block.enchanted.kettle": {
+    "en": "Kettle",
+    "ja": "鍋"
+  },
+  "block.enchanted.mandrake": {
+    "en": "Mandrake",
+    "ja": "マンドレイク"
+  },
+  "block.enchanted.nether_chalk": {
+    "en": "Nether Chalk",
+    "ja": "ネザーのチョーク"
+  },
+  "block.enchanted.otherwhere_chalk": {
+    "en": "Otherwhere Chalk",
+    "ja": "彼方のチョーク"
+  },
+  "block.enchanted.poppet_shelf": {
+    "en": "Poppet Shelf",
+    "ja": "人形棚"
+  },
+  "block.enchanted.protection_barrier": {
+    "en": "Protection Barrier",
+    "ja": "防護結界"
+  },
+  "block.enchanted.protection_barrier_temporary": {
+    "en": "Protection Barrier Temporary",
+    "ja": "一時的な防護結界"
+  },
+  "block.enchanted.ritual_chalk": {
+    "en": "Ritual Chalk",
+    "ja": "儀式のチョーク"
+  },
+  "block.enchanted.rowan_button": {
+    "en": "Rowan Button",
+    "ja": "ナナカマドのボタン"
+  },
+  "block.enchanted.rowan_fence": {
+    "en": "Rowan Fence",
+    "ja": "ナナカマドのフェンス"
+  },
+  "block.enchanted.rowan_fence_gate": {
+    "en": "Rowan Fence Gate",
+    "ja": "ナナカマドのフェンスゲート"
+  },
+  "block.enchanted.rowan_leaves": {
+    "en": "Rowan Leaves",
+    "ja": "ナナカマドの葉"
+  },
+  "block.enchanted.rowan_log": {
+    "en": "Rowan Log",
+    "ja": "ナナカマドの原木"
+  },
+  "block.enchanted.rowan_planks": {
+    "en": "Rowan Planks",
+    "ja": "ナナカマドの板材"
+  },
+  "block.enchanted.rowan_pressure_plate": {
+    "en": "Rowan Pressure Plate",
+    "ja": "ナナカマドの感圧板"
+  },
+  "block.enchanted.rowan_sapling": {
+    "en": "Rowan Sapling",
+    "ja": "ナナカマドの苗木"
+  },
+  "block.enchanted.rowan_slab": {
+    "en": "Rowan Slab",
+    "ja": "ナナカマドのハーフブロック"
+  },
+  "block.enchanted.rowan_stairs": {
+    "en": "Rowan Stairs",
+    "ja": "ナナカマドの階段"
+  },
+  "block.enchanted.snowbell": {
+    "en": "Snowbell",
+    "ja": "スノーベル"
+  },
+  "block.enchanted.spanish_moss": {
+    "en": "Spanish Moss",
+    "ja": "サガリゴケ"
+  },
+  "block.enchanted.spinning_wheel": {
+    "en": "Spinning Wheel",
+    "ja": "糸車"
+  },
+  "block.enchanted.stripped_alder_log": {
+    "en": "Stripped Alder Log",
+    "ja": "樹皮を剥いだハンノキの原木"
+  },
+  "block.enchanted.stripped_hawthorn_log": {
+    "en": "Stripped Hawthorn Log",
+    "ja": "樹皮を剥いだサンザシの原木"
+  },
+  "block.enchanted.stripped_rowan_log": {
+    "en": "Stripped Rowan Log",
+    "ja": "樹皮を剥いだナナカマドの原木"
+  },
+  "block.enchanted.water_artichoke": {
+    "en": "Water Artichoke",
+    "ja": "水アーティチョーク"
+  },
+  "block.enchanted.wicker_bundle": {
+    "en": "Wicker Bundle",
+    "ja": "柳細工の束"
+  },
+  "block.enchanted.witch_cauldron": {
+    "en": "Witch's Cauldron",
+    "ja": "魔女の大釜"
+  },
+  "block.enchanted.witch_oven": {
+    "en": "Witch's Oven",
+    "ja": "魔女のかまど"
+  },
+  "block.enchanted.wolfsbane": {
+    "en": "Wolfsbane",
+    "ja": "トリカブト"
+  },
+  "container.enchanted.altar": {
+    "en": "Altar",
+    "ja": "祭壇"
+  },
+  "container.enchanted.distillery": {
+    "en": "Distillery",
+    "ja": "蒸留器"
+  },
+  "container.enchanted.kettle": {
+    "en": "Kettle",
+    "ja": "鍋"
+  },
+  "container.enchanted.poppet_shelf": {
+    "en": "Poppet Shelf",
+    "ja": "人形棚"
+  },
+  "container.enchanted.spinning_wheel": {
+    "en": "Spinning Wheel",
+    "ja": "糸車"
+  },
+  "container.enchanted.witch_cauldron": {
+    "en": "Witch's Cauldron",
+    "ja": "魔女の大釜"
+  },
+  "container.enchanted.witch_oven": {
+    "en": "Witch's Oven",
+    "ja": "魔女のかまど"
+  },
+  "death.attack.enchanted.sacrifice": {
+    "en": "%1$s was sacrificed.",
+    "ja": "%1$s は生贄に捧げられた。"
+  },
+  "death.attack.enchanted.sound": {
+    "en": "%1$s had their eardrums pierced.",
+    "ja": "%1$s の鼓膜が突き破られた。"
+  },
+  "death.attack.enchanted.voodoo": {
+    "en": "%1$s died mysteriously.",
+    "ja": "%1$s は不可解な死を遂げた。"
+  },
+  "effect.enchanted.drown_resistance": {
+    "en": "Drown Resistance",
+    "ja": "溺れ耐性"
+  },
+  "effect.enchanted.fall_resistance": {
+    "en": "Fall Resistance",
+    "ja": "落下耐性"
+  },
+  "effect.enchanted.magic_resistance": {
+    "en": "Magic Resistance",
+    "ja": "魔法耐性"
+  },
+  "entity.enchanted.broomstick": {
+    "en": "Broomstick",
+    "ja": "ほうき"
+  },
+  "entity.enchanted.familiar_cat": {
+    "en": "Cat (Familiar)",
+    "ja": "ネコ（使い魔）"
+  },
+  "entity.enchanted.mandrake": {
+    "en": "Mandrake",
+    "ja": "マンドレイク"
+  },
+  "entity.enchanted.throwable_brew": {
+    "en": "Throwable Brew",
+    "ja": "投げられる調合薬"
+  },
+  "entity.enchanted.voodoo_item": {
+    "en": "Voodoo Item",
+    "ja": "ブードゥーアイテム"
+  },
+  "item.enchanted.anointing_paste": {
+    "en": "Anointing Paste",
+    "ja": "塗油のペースト"
+  },
+  "item.enchanted.armour_poppet": {
+    "en": "Armour Poppet",
+    "ja": "防具の人形"
+  },
+  "item.enchanted.arthana": {
+    "en": "Arthana",
+    "ja": "アルタナ"
+  },
+  "item.enchanted.attuned_stone": {
+    "en": "Attuned Stone",
+    "ja": "調和した石"
+  },
+  "item.enchanted.attuned_stone_charged": {
+    "en": "Attuned Stone Charged",
+    "ja": "充填された調和した石"
+  },
+  "item.enchanted.belladonna_flower": {
+    "en": "Belladonna Flower",
+    "ja": "ベラドンナの花"
+  },
+  "item.enchanted.belladonna_seeds": {
+    "en": "Belladonna Seeds",
+    "ja": "ベラドンナの種"
+  },
+  "item.enchanted.blooded_waystone": {
+    "en": "Blooded Waystone",
+    "ja": "血塗られたウェイストーン"
+  },
+  "item.enchanted.bone_needle": {
+    "en": "Bone Needle",
+    "ja": "骨の針"
+  },
+  "item.enchanted.bound_waystone": {
+    "en": "Bound Waystone",
+    "ja": "束縛されたウェイストーン"
+  },
+  "item.enchanted.bound_waystone.not_bound": {
+    "en": "Not bound",
+    "ja": "未束縛"
+  },
+  "item.enchanted.breath_of_the_goddess": {
+    "en": "Breath of the Goddess",
+    "ja": "女神の吐息"
+  },
+  "item.enchanted.brew_of_love": {
+    "en": "Brew of Love",
+    "ja": "愛の調合薬"
+  },
+  "item.enchanted.brew_of_sprouting": {
+    "en": "Brew of Sprouting",
+    "ja": "発芽の調合薬"
+  },
+  "item.enchanted.brew_of_the_depths": {
+    "en": "Brew of the Depths",
+    "ja": "深淵の調合薬"
+  },
+  "item.enchanted.brew_of_the_grotesque": {
+    "en": "Brew of the Grotesque",
+    "ja": "グロテスクの調合薬"
+  },
+  "item.enchanted.broom": {
+    "en": "Broom",
+    "ja": "ほうき"
+  },
+  "item.enchanted.circle_talisman": {
+    "en": "Circle Talisman",
+    "ja": "サークルのお守り"
+  },
+  "item.enchanted.clay_jar": {
+    "en": "Clay Jar",
+    "ja": "粘土の壺"
+  },
+  "item.enchanted.condensed_fear": {
+    "en": "Condensed Fear",
+    "ja": "凝縮された恐怖"
+  },
+  "item.enchanted.creeper_heart": {
+    "en": "Creeper Heart",
+    "ja": "クリーパーの心臓"
+  },
+  "item.enchanted.demon_heart": {
+    "en": "Demon Heart",
+    "ja": "悪魔の心臓"
+  },
+  "item.enchanted.demonic_blood": {
+    "en": "Demonic Blood",
+    "ja": "悪魔の血"
+  },
+  "item.enchanted.diamond_vapour": {
+    "en": "Diamond Vapour",
+    "ja": "ダイヤモンドの蒸気"
+  },
+  "item.enchanted.drop_of_luck": {
+    "en": "Drop of Luck",
+    "ja": "幸運のしずく"
+  },
+  "item.enchanted.earmuffs": {
+    "en": "Earmuffs",
+    "ja": "耳あて"
+  },
+  "item.enchanted.earth_poppet": {
+    "en": "Earth Poppet",
+    "ja": "大地の人形"
+  },
+  "item.enchanted.enchanted_broomstick": {
+    "en": "Enchanted Broomstick",
+    "ja": "エンチャントされたほうき"
+  },
+  "item.enchanted.ender_dew": {
+    "en": "Ender Dew",
+    "ja": "エンダーの露"
+  },
+  "item.enchanted.ent_twig": {
+    "en": "Ent Twig",
+    "ja": "エントの小枝"
+  },
+  "item.enchanted.exhale_of_the_horned_one": {
+    "en": "Exhale of the Horned One",
+    "ja": "角の生えし者の吐息"
+  },
+  "item.enchanted.fire_poppet": {
+    "en": "Fire Poppet",
+    "ja": "炎の人形"
+  },
+  "item.enchanted.flying_ointment": {
+    "en": "Flying Ointment",
+    "ja": "飛行の軟膏"
+  },
+  "item.enchanted.focused_will": {
+    "en": "Focused Will",
+    "ja": "集中された意志"
+  },
+  "item.enchanted.foul_fume": {
+    "en": "Foul Fume",
+    "ja": "不快な煙霧"
+  },
+  "item.enchanted.fume_filter": {
+    "en": "Fume Filter",
+    "ja": "煙霧フィルター"
+  },
+  "item.enchanted.garlic": {
+    "en": "Garlic",
+    "ja": "ニンニク"
+  },
+  "item.enchanted.ghost_of_the_light": {
+    "en": "Ghost of the Light",
+    "ja": "光の亡霊"
+  },
+  "item.enchanted.gypsum": {
+    "en": "Gypsum",
+    "ja": "石膏"
+  },
+  "item.enchanted.happenstance_oil": {
+    "en": "Happenstance Oil",
+    "ja": "偶然のオイル"
+  },
+  "item.enchanted.hint_of_rebirth": {
+    "en": "Hint of Rebirth",
+    "ja": "再生の兆し"
+  },
+  "item.enchanted.hunger_poppet": {
+    "en": "Hunger Poppet",
+    "ja": "空腹の人形"
+  },
+  "item.enchanted.icy_needle": {
+    "en": "Icy Needle",
+    "ja": "氷の針"
+  },
+  "item.enchanted.infernal_animus": {
+    "en": "Infernal Animus",
+    "ja": "地獄のアニムス"
+  },
+  "item.enchanted.infused_armour_poppet": {
+    "en": "Infused Armour Poppet",
+    "ja": "注入された防具の人形"
+  },
+  "item.enchanted.infused_earth_poppet": {
+    "en": "Infused Earth Poppet",
+    "ja": "注入された大地の人形"
+  },
+  "item.enchanted.infused_fire_poppet": {
+    "en": "Infused Fire Poppet",
+    "ja": "注入された炎の人形"
+  },
+  "item.enchanted.infused_hunger_poppet": {
+    "en": "Infused Hunger Poppet",
+    "ja": "注入された空腹の人形"
+  },
+  "item.enchanted.infused_magic_poppet": {
+    "en": "Infused Magic Poppet",
+    "ja": "注入された魔法の人形"
+  },
+  "item.enchanted.infused_poppet": {
+    "en": "Infused Poppet",
+    "ja": "注入された人形"
+  },
+  "item.enchanted.infused_tool_poppet": {
+    "en": "Infused Tool Poppet",
+    "ja": "注入された道具の人形"
+  },
+  "item.enchanted.infused_void_poppet": {
+    "en": "Infused Void Poppet",
+    "ja": "注入されたヴォイドの人形"
+  },
+  "item.enchanted.infused_voodoo_protection_poppet": {
+    "en": "Infused Voodoo Protection Poppet",
+    "ja": "注入されたブードゥー防護の人形"
+  },
+  "item.enchanted.infused_water_poppet": {
+    "en": "Infused Water Poppet",
+    "ja": "注入された水の人形"
+  },
+  "item.enchanted.magic_poppet": {
+    "en": "Magic Poppet",
+    "ja": "魔法の人形"
+  },
+  "item.enchanted.mandrake_root": {
+    "en": "Mandrake Root",
+    "ja": "マンドレイクの根"
+  },
+  "item.enchanted.mandrake_seeds": {
+    "en": "Mandrake Seeds",
+    "ja": "マンドレイクの種"
+  },
+  "item.enchanted.mellifluous_hunger": {
+    "en": "Mellifluous Hunger",
+    "ja": "甘美な飢え"
+  },
+  "item.enchanted.mutandis": {
+    "en": "Mutandis",
+    "ja": "ムタンディス"
+  },
+  "item.enchanted.mutandis_extremis": {
+    "en": "Mutandis Extremis",
+    "ja": "ムタンディス・エクストレミス"
+  },
+  "item.enchanted.mystic_unguent": {
+    "en": "Mystic Unguent",
+    "ja": "神秘の軟膏"
+  },
+  "item.enchanted.odour_of_purity": {
+    "en": "Odour of Purity",
+    "ja": "純粋の香り"
+  },
+  "item.enchanted.oil_of_vitriol": {
+    "en": "Oil of Vitriol",
+    "ja": "硫酸の油"
+  },
+  "item.enchanted.poppet": {
+    "en": "Poppet",
+    "ja": "人形"
+  },
+  "item.enchanted.purified_milk": {
+    "en": "Purified Milk",
+    "ja": "精製されたミルク"
+  },
+  "item.enchanted.quicklime": {
+    "en": "Quicklime",
+    "ja": "生石灰"
+  },
+  "item.enchanted.redstone_soup": {
+    "en": "Redstone Soup",
+    "ja": "レッドストーンスープ"
+  },
+  "item.enchanted.reek_of_misfortune": {
+    "en": "Reek of Misfortune",
+    "ja": "不運の悪臭"
+  },
+  "item.enchanted.refined_evil": {
+    "en": "Refined Evil",
+    "ja": "精製された悪"
+  },
+  "item.enchanted.rowan_berries": {
+    "en": "Rowan Berries",
+    "ja": "ナナカマドの実"
+  },
+  "item.enchanted.snowbell_seeds": {
+    "en": "Snowbell Seeds",
+    "ja": "スノーベルの種"
+  },
+  "item.enchanted.soft_clay_jar": {
+    "en": "Soft Clay Jar",
+    "ja": "柔らかい粘土の壺"
+  },
+  "item.enchanted.soul_of_the_world": {
+    "en": "Soul of the World",
+    "ja": "世界の魂"
+  },
+  "item.enchanted.spirit_of_otherwhere": {
+    "en": "Spirit of Otherwhere",
+    "ja": "彼方の精霊"
+  },
+  "item.enchanted.sturdy_armour_poppet": {
+    "en": "Sturdy Armour Poppet",
+    "ja": "頑丈な防具の人形"
+  },
+  "item.enchanted.sturdy_earth_poppet": {
+    "en": "Sturdy Earth Poppet",
+    "ja": "頑丈な大地の人形"
+  },
+  "item.enchanted.sturdy_fire_poppet": {
+    "en": "Sturdy Fire Poppet",
+    "ja": "頑丈な炎の人形"
+  },
+  "item.enchanted.sturdy_hunger_poppet": {
+    "en": "Sturdy Hunger Poppet",
+    "ja": "頑丈な空腹の人形"
+  },
+  "item.enchanted.sturdy_magic_poppet": {
+    "en": "Sturdy Magic Poppet",
+    "ja": "頑丈な魔法の人形"
+  },
+  "item.enchanted.sturdy_poppet": {
+    "en": "Sturdy Poppet",
+    "ja": "頑丈な人形"
+  },
+  "item.enchanted.sturdy_tool_poppet": {
+    "en": "Sturdy Tool Poppet",
+    "ja": "頑丈な道具の人形"
+  },
+  "item.enchanted.sturdy_void_poppet": {
+    "en": "Sturdy Void Poppet",
+    "ja": "頑丈なヴォイドの人形"
+  },
+  "item.enchanted.sturdy_voodoo_protection_poppet": {
+    "en": "Sturdy Voodoo Protection Poppet",
+    "ja": "頑丈なブードゥー防護の人形"
+  },
+  "item.enchanted.sturdy_water_poppet": {
+    "en": "Sturdy Water Poppet",
+    "ja": "頑丈な水の人形"
+  },
+  "item.enchanted.taglock": {
+    "en": "Taglock",
+    "ja": "タグロック"
+  },
+  "item.enchanted.taglock_kit": {
+    "en": "Taglock Kit",
+    "ja": "タグロックキット"
+  },
+  "item.enchanted.tear_of_the_goddess": {
+    "en": "Tear of the Goddess",
+    "ja": "女神の涙"
+  },
+  "item.enchanted.tongue_of_dog": {
+    "en": "Tongue of Dog",
+    "ja": "犬の舌"
+  },
+  "item.enchanted.tool_poppet": {
+    "en": "Tool Poppet",
+    "ja": "道具の人形"
+  },
+  "item.enchanted.void_poppet": {
+    "en": "Void Poppet",
+    "ja": "ヴォイドの人形"
+  },
+  "item.enchanted.voodoo_poppet": {
+    "en": "Voodoo Poppet",
+    "ja": "ブードゥー人形"
+  },
+  "item.enchanted.voodoo_protection_poppet": {
+    "en": "Voodoo Protection Poppet",
+    "ja": "ブードゥー防護の人形"
+  },
+  "item.enchanted.water_artichoke": {
+    "en": "Water Artichoke",
+    "ja": "水アーティチョーク"
+  },
+  "item.enchanted.water_artichoke_seeds": {
+    "en": "Water Artichoke Seeds",
+    "ja": "水アーティチョークの種"
+  },
+  "item.enchanted.water_poppet": {
+    "en": "Water Poppet",
+    "ja": "水の人形"
+  },
+  "item.enchanted.waystone": {
+    "en": "Waystone",
+    "ja": "ウェイストーン"
+  },
+  "item.enchanted.whiff_of_magic": {
+    "en": "Whiff of Magic",
+    "ja": "魔法の香り"
+  },
+  "item.enchanted.wolfsbane_flower": {
+    "en": "Wolfsbane Flower",
+    "ja": "トリカブトの花"
+  },
+  "item.enchanted.wolfsbane_seeds": {
+    "en": "Wolfsbane Seeds",
+    "ja": "トリカブトの種"
+  },
+  "item.enchanted.wood_ash": {
+    "en": "Wood Ash",
+    "ja": "木灰"
+  },
+  "item.enchanted.wool_of_bat": {
+    "en": "Wool of Bat",
+    "ja": "コウモリの毛"
+  },
+  "jei.enchanted.chalice_filled": {
+    "en": "Right click on a Chalice using redstone soup.",
+    "ja": "レッドストーンスープを持って聖杯を右クリックしてください。"
+  },
+  "jei.enchanted.circle_magic": {
+    "en": "Circle Magic",
+    "ja": "サークルマジック"
+  },
+  "jei.enchanted.kettle": {
+    "en": "Kettle",
+    "ja": "鍋"
+  },
+  "jei.enchanted.mutandis": {
+    "en": "Mutandis",
+    "ja": "ムタンディス"
+  },
+  "jei.enchanted.mutandis.description": {
+    "en": "Use mutandis to transmute plants.",
+    "ja": "ムタンディスを使って植物を変質させます。"
+  },
+  "jei.enchanted.mutandis_extremis": {
+    "en": "Mutandis Extremis",
+    "ja": "ムタンディス・エクストレミス"
+  },
+  "jei.enchanted.witch_cauldron": {
+    "en": "Witch's Cauldron",
+    "ja": "魔女の大釜"
+  },
+  "key.enchanted.broom_aim_down": {
+    "en": "Point Down",
+    "ja": "下を向く"
+  },
+  "key.enchanted.broom_aim_up": {
+    "en": "Point Up",
+    "ja": "上を向く"
+  },
+  "key.enchanted.broom_backward": {
+    "en": "Fly Backwards",
+    "ja": "後方へ飛ぶ"
+  },
+  "key.enchanted.broom_down": {
+    "en": "Fly Down",
+    "ja": "下降する"
+  },
+  "key.enchanted.broom_forward": {
+    "en": "Fly Forwards",
+    "ja": "前方へ飛ぶ"
+  },
+  "key.enchanted.broom_turn_left": {
+    "en": "Turn Left",
+    "ja": "左に旋回"
+  },
+  "key.enchanted.broom_turn_right": {
+    "en": "Turn Right",
+    "ja": "右に旋回"
+  },
+  "key.enchanted.broom_up": {
+    "en": "Fly Up",
+    "ja": "上昇する"
+  },
+  "key.enchanted.categories.broomstick": {
+    "en": "Broomsticks",
+    "ja": "ほうき"
+  },
+  "rite.enchanted.bind_familiar": {
+    "en": "Rite of Binding",
+    "ja": "束縛の儀式"
+  },
+  "rite.enchanted.bind_talisman": {
+    "en": "Rite of Binding",
+    "ja": "束縛の儀式"
+  },
+  "rite.enchanted.bind_talisman_charged": {
+    "en": "Rite of Binding",
+    "ja": "束縛の儀式"
+  },
+  "rite.enchanted.blight": {
+    "en": "Curse of Blight",
+    "ja": "疫病の呪い"
+  },
+  "rite.enchanted.broiling": {
+    "en": "Rite of Broiling",
+    "ja": "灼熱の儀式"
+  },
+  "rite.enchanted.broiling_charged": {
+    "en": "Rite of Broiling",
+    "ja": "灼熱の儀式"
+  },
+  "rite.enchanted.charging_stone": {
+    "en": "Rite of Charging",
+    "ja": "充填の儀式"
+  },
+  "rite.enchanted.curse_misfortune": {
+    "en": "Curse of Misfortune",
+    "ja": "不運の呪い"
+  },
+  "rite.enchanted.curse_overheating": {
+    "en": "Curse of Overheating",
+    "ja": "過熱の呪い"
+  },
+  "rite.enchanted.curse_sinking": {
+    "en": "Curse of Sinking",
+    "ja": "沈没の呪い"
+  },
+  "rite.enchanted.duplicate_waystone": {
+    "en": "Rite of Binding",
+    "ja": "束縛の儀式"
+  },
+  "rite.enchanted.duplicate_waystone_charged": {
+    "en": "Rite of Binding",
+    "ja": "束縛の儀式"
+  },
+  "rite.enchanted.fertility": {
+    "en": "Rite of Fertility",
+    "ja": "豊穣の儀式"
+  },
+  "rite.enchanted.fertility_charged": {
+    "en": "Rite of Fertility",
+    "ja": "豊穣の儀式"
+  },
+  "rite.enchanted.forest": {
+    "en": "Rite of Forest",
+    "ja": "森の儀式"
+  },
+  "rite.enchanted.imprisonment": {
+    "en": "Rite of Imprisonment",
+    "ja": "幽閉の儀式"
+  },
+  "rite.enchanted.infusion_broom": {
+    "en": "Rite of Infusion",
+    "ja": "注入の儀式"
+  },
+  "rite.enchanted.protection": {
+    "en": "Rite of Protection",
+    "ja": "防護の儀式"
+  },
+  "rite.enchanted.protection_large": {
+    "en": "Rite of Protection",
+    "ja": "防護の儀式"
+  },
+  "rite.enchanted.protection_large_waystone": {
+    "en": "Rite of Protection",
+    "ja": "防護の儀式"
+  },
+  "rite.enchanted.protection_temporary": {
+    "en": "Rite of Protection",
+    "ja": "防護の儀式"
+  },
+  "rite.enchanted.protection_temporary_blooded": {
+    "en": "Rite of Protection",
+    "ja": "防護の儀式"
+  },
+  "rite.enchanted.protection_temporary_waystone": {
+    "en": "Rite of Protection",
+    "ja": "防護の儀式"
+  },
+  "rite.enchanted.protection_waystone": {
+    "en": "Rite of Protection",
+    "ja": "防護の儀式"
+  },
+  "rite.enchanted.remove_misfortune": {
+    "en": "Rite of Curse Removal",
+    "ja": "呪い解除の儀式"
+  },
+  "rite.enchanted.remove_overheating": {
+    "en": "Rite of Curse Removal",
+    "ja": "呪い解除の儀式"
+  },
+  "rite.enchanted.remove_sinking": {
+    "en": "Rite of Curse Removal",
+    "ja": "呪い解除の儀式"
+  },
+  "rite.enchanted.sanctity": {
+    "en": "Rite of Sanctity",
+    "ja": "神聖の儀式"
+  },
+  "rite.enchanted.sky_wrath": {
+    "en": "Rite of Sky's Wrath",
+    "ja": "天の怒りの儀式"
+  },
+  "rite.enchanted.sky_wrath_blooded": {
+    "en": "Rite of Sky's Wrath",
+    "ja": "天の怒りの儀式"
+  },
+  "rite.enchanted.sky_wrath_blooded_charged": {
+    "en": "Rite of Sky's Wrath",
+    "ja": "天の怒りの儀式"
+  },
+  "rite.enchanted.sky_wrath_charged": {
+    "en": "Rite of Sky's Wrath",
+    "ja": "天の怒りの儀式"
+  },
+  "rite.enchanted.sky_wrath_waystone": {
+    "en": "Rite of Sky's Wrath",
+    "ja": "天の怒りの儀式"
+  },
+  "rite.enchanted.sky_wrath_waystone_charged": {
+    "en": "Rite of Sky's Wrath",
+    "ja": "天の怒りの儀式"
+  },
+  "rite.enchanted.summon_entity": {
+    "en": "Rite of Summoning",
+    "ja": "召喚の儀式"
+  },
+  "rite.enchanted.summon_familiar": {
+    "en": "Rite of Summoning",
+    "ja": "召喚の儀式"
+  },
+  "rite.enchanted.total_eclipse": {
+    "en": "Rite of Total Eclipse",
+    "ja": "皆既日食の儀式"
+  },
+  "rite.enchanted.total_eclipse_charged": {
+    "en": "Rite of Total Eclipse",
+    "ja": "皆既日食の儀式"
+  },
+  "rite.enchanted.transpose_caster_blooded": {
+    "en": "Rite of Transposition",
+    "ja": "転置の儀式"
+  },
+  "rite.enchanted.transpose_caster_waystone": {
+    "en": "Rite of Transposition",
+    "ja": "転置の儀式"
+  },
+  "rite.enchanted.transpose_iron": {
+    "en": "Rite of Transposition",
+    "ja": "転置の儀式"
+  },
+  "rite.enchanted.waystone": {
+    "en": "Rite of Binding",
+    "ja": "束縛の儀式"
+  },
+  "rite.enchanted.waystone_blooded": {
+    "en": "Rite of Binding",
+    "ja": "束縛の儀式"
+  },
+  "rite.enchanted.waystone_blooded_charged": {
+    "en": "Rite of Binding",
+    "ja": "束縛の儀式"
+  },
+  "rite.enchanted.waystone_charged": {
+    "en": "Rite of Binding",
+    "ja": "束縛の儀式"
+  },
+  "tab.enchanted.main": {
+    "en": "Enchanted",
+    "ja": "Enchanted"
+  }
+}

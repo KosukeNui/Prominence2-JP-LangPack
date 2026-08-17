@@ -1,0 +1,209 @@
+{
+  "lambdynlights": {
+    "en": "LambDynamicLights",
+    "ja": "LambDynamicLights"
+  },
+  "lambdynlights.key.toggle_fps_dynamic_lighting": {
+    "en": "Toggle First-Person Lighting",
+    "ja": "一人称視点の光源表示を切り替え"
+  },
+  "lambdynlights.key.toggle_fps_dynamic_lighting.info": {
+    "en": "First-Person Dynamic Lighting: %s",
+    "ja": "一人称視点の動的光源: %s"
+  },
+  "lambdynlights.menu.canvas.1": {
+    "en": "Disabling entities dynamic lighting is recommended with Canvas!",
+    "en_changed": false,
+    "ja": "Canvasを使用する場合、エンティティの動的照明を無効化することをお勧めします！"
+  },
+  "lambdynlights.menu.canvas.2": {
+    "en": "Dynamic lighting with Canvas is currently performance heavy!",
+    "en_changed": false,
+    "ja": "CanvasでのDynamic lightingは現在、パフォーマンスに負担がかかります！"
+  },
+  "lambdynlights.menu.light_sources": {
+    "en": "Dynamic Light Sources",
+    "en_changed": false,
+    "ja": "動的光源"
+  },
+  "lambdynlights.menu.light_sources.special": {
+    "en": "Special Dynamic Light Sources",
+    "ja": "特殊な動的光源"
+  },
+  "lambdynlights.menu.search": {
+    "en": "Search:",
+    "ja": "検索:"
+  },
+  "lambdynlights.menu.sodium.tab": {
+    "en": "%s",
+    "ja": "%s"
+  },
+  "lambdynlights.menu.tabs.advanced": {
+    "en": "Advanced",
+    "ja": "詳細設定"
+  },
+  "lambdynlights.menu.tabs.debug": {
+    "en": "Debugging",
+    "ja": "デバッグ"
+  },
+  "lambdynlights.menu.tabs.debug.description": {
+    "en": "For modders, in case of tricky bugs.",
+    "ja": "MOD開発者向け、厄介なバグの調査用。"
+  },
+  "lambdynlights.menu.tabs.general": {
+    "en": "General",
+    "en_changed": false,
+    "ja": "一般"
+  },
+  "lambdynlights.menu.title": {
+    "en": "%s Settings",
+    "en_changed": false,
+    "ja": "%s 設定"
+  },
+  "lambdynlights.option.debug.active_dynamic_lighting_cells": {
+    "en": "Show Active Dynamic Lighting Cells",
+    "ja": "有効な動的光源セルを表示"
+  },
+  "lambdynlights.option.debug.active_dynamic_lighting_cells.tooltip": {
+    "en": "Show in the world every currently active cells in the dynamic lighting engine.",
+    "ja": "動的照明エンジンで現在有効な全てのセルをワールド内に表示します。"
+  },
+  "lambdynlights.option.debug.cell_display_radius": {
+    "en": "Display Radius of Dynamic Lighting Cells",
+    "ja": "動的光源セルの表示半径"
+  },
+  "lambdynlights.option.debug.display_behavior_bounding_box": {
+    "en": "Display Dynamic Light Behavior Bounding Box",
+    "ja": "動的光源挙動のバウンディングボックスを表示"
+  },
+  "lambdynlights.option.debug.display_behavior_bounding_box.tooltip": {
+    "en": "Show in the world the bounding box of dynamic light behaviors.",
+    "ja": "動的光源の挙動のバウンディングボックスをワールド内に表示します。"
+  },
+  "lambdynlights.option.debug.display_dynamic_lighting_chunk_rebuild": {
+    "en": "Display Dynamic Lighting Chunk Rebuilds",
+    "ja": "動的照明のチャンク再構築を表示"
+  },
+  "lambdynlights.option.debug.display_dynamic_lighting_chunk_rebuild.tooltip": {
+    "en": "Show in the world every chunk rebuilds caused by dynamic lighting updates.",
+    "ja": "動的照明の更新によって発生した全てのチャンク再構築をワールド内に表示します。"
+  },
+  "lambdynlights.option.debug.light_level_radius": {
+    "en": "Display Radius of Dynamic Light Level",
+    "ja": "動的光源レベルの表示半径"
+  },
+  "lambdynlights.option.light_sources.beam": {
+    "en": "Beacon Beams",
+    "ja": "ビーコンの光線"
+  },
+  "lambdynlights.option.light_sources.beam.tooltip": {
+    "en": "Enables the dynamic lighting of Beacon or End Gateway beams. They should rarely update.",
+    "ja": "ビーコンやエンドゲートウェイの光線の動的照明を有効にします。更新頻度は稀です。"
+  },
+  "lambdynlights.option.light_sources.block_entities": {
+    "en": "Block Entities",
+    "en_changed": false,
+    "ja": "ブロックエンティティ"
+  },
+  "lambdynlights.option.light_sources.entities": {
+    "en": "Entities",
+    "en_changed": false,
+    "ja": "エンティティ"
+  },
+  "lambdynlights.option.light_sources.firefly": {
+    "en": "Fireflies",
+    "ja": "ホタル"
+  },
+  "lambdynlights.option.light_sources.firefly.tooltip": {
+    "en": "Enables the dynamic lighting of firefly particles emitted by Firefly Bushes.",
+    "ja": "ホタルの茂みが放つホタルの粒子の動的照明を有効にします。"
+  },
+  "lambdynlights.option.light_sources.glowing_effect": {
+    "en": "Glowing Effect",
+    "ja": "発光効果"
+  },
+  "lambdynlights.option.light_sources.glowing_effect.tooltip": {
+    "en": "Enables the dynamic lighting of entities that have the Glowing effect.",
+    "ja": "発光効果を持つエンティティの動的照明を有効にします。"
+  },
+  "lambdynlights.option.light_sources.guardian_laser": {
+    "en": "Guardian Lasers",
+    "ja": "ガーディアンのレーザー"
+  },
+  "lambdynlights.option.light_sources.guardian_laser.tooltip": {
+    "en": "Enables the dynamic lighting of the lasers shot by Guardians.",
+    "ja": "ガーディアンが放つレーザーの動的照明を有効にします。"
+  },
+  "lambdynlights.option.light_sources.self": {
+    "en": "First-Person",
+    "en_changed": false,
+    "ja": "一人称視点"
+  },
+  "lambdynlights.option.light_sources.sonic_boom": {
+    "en": "Warden Sonic Boom",
+    "ja": "ウォーデンのソニックブーム"
+  },
+  "lambdynlights.option.light_sources.sonic_boom.tooltip": {
+    "en": "Enables the dynamic lighting of the Warden's sonic boom attack particles.",
+    "ja": "ウォーデンのソニックブーム攻撃の粒子の動的照明を有効にします。"
+  },
+  "lambdynlights.option.light_sources.water_sensitive_check": {
+    "en": "Water Sensitivity Check",
+    "en_changed": false,
+    "ja": "水感知チェック"
+  },
+  "lambdynlights.option.mode": {
+    "en": "Dynamic Lights",
+    "en_changed": false,
+    "ja": "動的照明"
+  },
+  "lambdynlights.tooltip.block_entities": {
+    "en": "Enables block entities dynamic lighting.",
+    "en_changed": false,
+    "ja": "ブロックエンティティの動的照明を有効にします。"
+  },
+  "lambdynlights.tooltip.creeper_lighting": {
+    "en": "Sets the dynamic lighting mode for Creepers.\n- %s disables Creeper dynamic lighting.\n- %s sets a constant luminance.\n- %s sets a dynamic luminance.",
+    "en_changed": false,
+    "ja": "クリーパーの発光モードを設定します．\n- %s 臨場感ある光源を適用しません．\n- %s 一定の明るさで発光します．\n- %s 点滅も再現します．"
+  },
+  "lambdynlights.tooltip.entities": {
+    "en": "Enables entities dynamic lighting. Note: it's always active for players.",
+    "en_changed": false,
+    "ja": "エンティティに臨場感ある光源を適用します．\n注意: プレイヤーには常に適用されます．"
+  },
+  "lambdynlights.tooltip.mode.1": {
+    "en": "Enables dynamic lights. For example, if enabled, a torch held by a player will light up the area.",
+    "en_changed": false,
+    "ja": "臨場感ある光源を有効にします．有効にすると，例えば松明を手に持ったプレイヤーの周辺が明るくなります．"
+  },
+  "lambdynlights.tooltip.mode.2": {
+    "en": "%s and %s will lag a bit behind but minimizes light updates.",
+    "en_changed": false,
+    "ja": "%sと%sは少し遅れますが、光の更新を最小化します。"
+  },
+  "lambdynlights.tooltip.mode.3": {
+    "en": "%s is smooth dynamic lighting.",
+    "en_changed": false,
+    "ja": "%sはスムーズな動的照明です。"
+  },
+  "lambdynlights.tooltip.self_light_source": {
+    "en": "Enables first-person dynamic lighting. It's recommended to disable this if you're using shaders that has their own dynamic lighting.",
+    "en_changed": false,
+    "ja": "一人称視点で手持ちのアイテムに臨場感ある光源を適用します．独自にこの光源描写を行うシェーダーを使用している場合は，このオプションをオフにすることを推奨します．"
+  },
+  "lambdynlights.tooltip.tnt_lighting": {
+    "en": "Sets the dynamic lighting mode for TNT.\n- %s disables TNT dynamic lighting.\n- %s sets a constant luminance.\n- %s sets a dynamic luminance.",
+    "en_changed": false,
+    "ja": "TNTの発光モードを設定します．\n- %s 臨場感ある光源を適用しません．\n- %s 一定の明るさで発光します．\n- %s 点滅も再現します．"
+  },
+  "lambdynlights.tooltip.water_sensitive": {
+    "en": "Enables the check for water-sensitive light sources. This means that some items will not emit light while being submerged in water.",
+    "en_changed": false,
+    "ja": "光源の耐水性チェックを行います．有効にすると，一部のアイテムは水に浸かっている状態では発光しません．"
+  },
+  "modmenu.bluesky": {
+    "en": "Bluesky",
+    "ja": "Bluesky"
+  }
+}

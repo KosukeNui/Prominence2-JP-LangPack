@@ -1,0 +1,17 @@
+{
+  "attribute.name.projectile_damage.generic": {
+    "en": "Projectile Damage",
+    "en_changed": false,
+    "ja": "飛翔体ダメージ"
+  },
+  "effect.projectile_damage.impact": {
+    "en": "Impact",
+    "en_changed": false,
+    "ja": "衝撃"
+  },
+  "item.modifiers.both_hands": {
+    "en": "When Held:",
+    "en_changed": false,
+    "ja": "装備時:"
+  }
+}

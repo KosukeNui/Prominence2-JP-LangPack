@@ -1,0 +1,44 @@
+{
+  "fluid.moonlight.generic_fluid": {
+    "en": "Unnamed Fluid",
+    "en_changed": false,
+    "ja": "不明な液体"
+  },
+  "gui.moonlight.open_mod_page": {
+    "en": "Open %s CurseForge page",
+    "en_changed": false,
+    "ja": "%sをCurseForgeで開く"
+  },
+  "item.minecraft.potion_lingering": {
+    "en": "Lingering Potion",
+    "en_changed": false,
+    "ja": "残留ポーション"
+  },
+  "item.minecraft.potion_splash": {
+    "en": "Splash Potion",
+    "en_changed": false,
+    "ja": "スプラッシュポーション"
+  },
+  "leaves_type.twilightforest.dark": {
+    "en": "Darkwood",
+    "ja": "ダークウッド"
+  },
+  "leaves_type.ulterlands.souldrained": {
+    "en": "Petrified",
+    "ja": "石化"
+  },
+  "message.moonlight.anti_repost": {
+    "en": "You seem to have downloaded %1$s from a malicious site :( Get the real version %2$s.",
+    "en_changed": false,
+    "ja": "%1$sを非公式のサイトでダウンロードしたようです :( 正しいサイトでダウンロードしてください。"
+  },
+  "message.moonlight.anti_repost_link": {
+    "en": "here",
+    "en_changed": false,
+    "ja": "こちら"
+  },
+  "wood_type.twilightforest.dark": {
+    "en": "Darkwood",
+    "ja": "ダークウッド"
+  }
+}

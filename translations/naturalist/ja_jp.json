@@ -1,0 +1,2189 @@
+{
+  "advancements.husbandry.feed_bear_honeycomb.description": {
+    "en": "Feed a Honeycomb to a Bear",
+    "en_changed": false,
+    "ja": "ヒグマにハニカムを与える"
+  },
+  "advancements.husbandry.feed_bear_honeycomb.title": {
+    "en": "Oh Bother",
+    "en_changed": false,
+    "ja": "クマのPさん"
+  },
+  "advancements.husbandry.feed_hippo_melon.description": {
+    "en": "Feed a Melon to a Hippo",
+    "en_changed": false,
+    "ja": "水中でカバにスイカブロックを与えて繁殖させる"
+  },
+  "advancements.husbandry.feed_hippo_melon.title": {
+    "en": "Hungry Hungry Hippos",
+    "en_changed": false,
+    "ja": "ハングリー・ハングリー・ヒッポス"
+  },
+  "advancements.husbandry.ride_giraffe_with_map.description": {
+    "en": "Use a Map while riding a Giraffe",
+    "en_changed": false,
+    "ja": "キリンに乗りながら地図を使い、その視界範囲を広げる"
+  },
+  "advancements.husbandry.ride_giraffe_with_map.title": {
+    "en": "A Whole New World",
+    "en_changed": false,
+    "ja": "見せてあげよう、この世界を！"
+  },
+  "block.naturalist.alligator_egg": {
+    "en": "Alligator Egg",
+    "en_changed": false,
+    "ja": "アリゲーターの卵"
+  },
+  "block.naturalist.azure_froglass": {
+    "en": "Azure Froglass",
+    "en_changed": false,
+    "ja": "紺碧色のフロッグガラス"
+  },
+  "block.naturalist.azure_froglass_pane": {
+    "en": "Azure Froglass Pane",
+    "en_changed": false,
+    "ja": "紺碧色のフロッグガラス板"
+  },
+  "block.naturalist.cattail": {
+    "en": "Cattail",
+    "en_changed": false,
+    "ja": "ガマ"
+  },
+  "block.naturalist.chrysalis": {
+    "en": "Chrysalis",
+    "en_changed": false,
+    "ja": "蛹"
+  },
+  "block.naturalist.crimson_froglass": {
+    "en": "Crimson Froglass",
+    "en_changed": false,
+    "ja": "真紅のフロッグガラス"
+  },
+  "block.naturalist.crimson_froglass_pane": {
+    "en": "Crimson Froglass Pane",
+    "en_changed": false,
+    "ja": "真紅のフロッグガラス板"
+  },
+  "block.naturalist.cut_shellstone": {
+    "en": "Cut Shellstone",
+    "en_changed": false,
+    "ja": "切り込み入りのシェルストーン"
+  },
+  "block.naturalist.cut_shellstone_slab": {
+    "en": "Cut Shellstone Slab",
+    "en_changed": false,
+    "ja": "切り込み入りのシェルストーンのハーフブロック"
+  },
+  "block.naturalist.cut_shellstone_stairs": {
+    "en": "Cut Shellstone Stairs",
+    "en_changed": false,
+    "ja": "切り込み入りのシェルストーンの階段"
+  },
+  "block.naturalist.cut_shellstone_wall": {
+    "en": "Cut Shellstone Wall",
+    "en_changed": false,
+    "ja": "切り込み入りのシェルストーンの塀"
+  },
+  "block.naturalist.duckweed": {
+    "en": "Duckweed",
+    "en_changed": false,
+    "ja": "ウキクサ"
+  },
+  "block.naturalist.ostrich_egg": {
+    "en": "Ostrich Egg",
+    "en_changed": false,
+    "ja": "ダチョウの卵"
+  },
+  "block.naturalist.shellstone": {
+    "en": "Shellstone",
+    "en_changed": false,
+    "ja": "シェルストーン"
+  },
+  "block.naturalist.shellstone_brick_slab": {
+    "en": "Shellstone Brick Slab",
+    "en_changed": false,
+    "ja": "シェルストーンレンガのハーフブロック"
+  },
+  "block.naturalist.shellstone_brick_stairs": {
+    "en": "Shellstone Brick Stairs",
+    "en_changed": false,
+    "ja": "シェルストーンレンガの階段"
+  },
+  "block.naturalist.shellstone_brick_wall": {
+    "en": "Shellstone Brick Wall",
+    "en_changed": false,
+    "ja": "シェルストーンレンガの塀"
+  },
+  "block.naturalist.shellstone_bricks": {
+    "en": "Shellstone Bricks",
+    "en_changed": false,
+    "ja": "シェルストーンレンガ"
+  },
+  "block.naturalist.shellstone_slab": {
+    "en": "Shellstone Slab",
+    "en_changed": false,
+    "ja": "シェルストーンのハーフブロック"
+  },
+  "block.naturalist.shellstone_stairs": {
+    "en": "Shellstone Stairs",
+    "en_changed": false,
+    "ja": "シェルストーンの階段"
+  },
+  "block.naturalist.shellstone_wall": {
+    "en": "Shellstone Wall",
+    "en_changed": false,
+    "ja": "シェルストーンの塀"
+  },
+  "block.naturalist.smooth_shellstone": {
+    "en": "Smooth Shellstone",
+    "en_changed": false,
+    "ja": "滑らかなシェルストーン"
+  },
+  "block.naturalist.smooth_shellstone_slab": {
+    "en": "Smooth Shellstone Slab",
+    "en_changed": false,
+    "ja": "滑らかなシェルストーンのハーフブロック"
+  },
+  "block.naturalist.smooth_shellstone_stairs": {
+    "en": "Smooth Shellstone Stairs",
+    "en_changed": false,
+    "ja": "滑らかなシェルストーンの階段"
+  },
+  "block.naturalist.smooth_shellstone_wall": {
+    "en": "Smooth Shellstone Wall",
+    "en_changed": false,
+    "ja": "滑らかなシェルストーンの塀"
+  },
+  "block.naturalist.snail_eggs": {
+    "en": "Snail Eggs",
+    "en_changed": false,
+    "ja": "カタツムリの卵"
+  },
+  "block.naturalist.teddy_bear": {
+    "en": "Teddy Bear",
+    "en_changed": false,
+    "ja": "テディベア"
+  },
+  "block.naturalist.tortoise_egg": {
+    "en": "Tortoise Egg",
+    "en_changed": false,
+    "ja": "リクガメの卵"
+  },
+  "block.naturalist.verdant_froglass": {
+    "en": "Verdant Froglass",
+    "en_changed": false,
+    "ja": "新緑色のフロッグガラス"
+  },
+  "block.naturalist.verdant_froglass_pane": {
+    "en": "Verdant Froglass Pane",
+    "en_changed": false,
+    "ja": "新緑色のフロッグガラス板"
+  },
+  "entity.naturalist.alligator": {
+    "en": "Alligator",
+    "en_changed": false,
+    "ja": "アリゲーター"
+  },
+  "entity.naturalist.bass": {
+    "en": "Bass",
+    "en_changed": false,
+    "ja": "バス"
+  },
+  "entity.naturalist.bear": {
+    "en": "Bear",
+    "en_changed": false,
+    "ja": "ハイイログマ"
+  },
+  "entity.naturalist.bluejay": {
+    "en": "Bluejay",
+    "en_changed": false,
+    "ja": "アオカケス"
+  },
+  "entity.naturalist.boar": {
+    "en": "Boar",
+    "en_changed": false,
+    "ja": "イノシシ"
+  },
+  "entity.naturalist.butterfly": {
+    "en": "Butterfly",
+    "en_changed": false,
+    "ja": "チョウ"
+  },
+  "entity.naturalist.canary": {
+    "en": "Canary",
+    "en_changed": false,
+    "ja": "カナリア"
+  },
+  "entity.naturalist.cardinal": {
+    "en": "Cardinal",
+    "en_changed": false,
+    "ja": "ショウジョウコウカンチョウ"
+  },
+  "entity.naturalist.caterpillar": {
+    "en": "Caterpillar",
+    "en_changed": false,
+    "ja": "キャタピラ"
+  },
+  "entity.naturalist.catfish": {
+    "en": "Catfish",
+    "en_changed": false,
+    "ja": "ナマズ"
+  },
+  "entity.naturalist.coral_snake": {
+    "en": "Coral Snake",
+    "en_changed": false,
+    "ja": "サンゴヘビ"
+  },
+  "entity.naturalist.deer": {
+    "en": "Deer",
+    "en_changed": false,
+    "ja": "シカ"
+  },
+  "entity.naturalist.dragonfly": {
+    "en": "Dragonfly",
+    "en_changed": false,
+    "ja": "トンボ"
+  },
+  "entity.naturalist.duck": {
+    "en": "Duck",
+    "en_changed": false,
+    "ja": "カモ"
+  },
+  "entity.naturalist.elephant": {
+    "en": "Elephant",
+    "en_changed": false,
+    "ja": "ゾウ"
+  },
+  "entity.naturalist.finch": {
+    "en": "Finch",
+    "en_changed": false,
+    "ja": "フィンチ"
+  },
+  "entity.naturalist.firefly": {
+    "en": "Firefly",
+    "en_changed": false,
+    "ja": "ホタル"
+  },
+  "entity.naturalist.giraffe": {
+    "en": "Giraffe",
+    "en_changed": false,
+    "ja": "キリン"
+  },
+  "entity.naturalist.hippo": {
+    "en": "Hippo",
+    "en_changed": false,
+    "ja": "カバ"
+  },
+  "entity.naturalist.lion": {
+    "en": "Lion",
+    "en_changed": false,
+    "ja": "ライオン"
+  },
+  "entity.naturalist.lizard": {
+    "en": "Lizard",
+    "en_changed": false,
+    "ja": "トカゲ"
+  },
+  "entity.naturalist.lizard_tail": {
+    "en": "Lizard Tail",
+    "en_changed": false,
+    "ja": "トカゲの尻尾"
+  },
+  "entity.naturalist.ostrich": {
+    "en": "Ostrich",
+    "en_changed": false,
+    "ja": "ダチョウ"
+  },
+  "entity.naturalist.rattlesnake": {
+    "en": "Rattlesnake",
+    "en_changed": false,
+    "ja": "ガラガラヘビ"
+  },
+  "entity.naturalist.rhino": {
+    "en": "Rhino",
+    "en_changed": false,
+    "ja": "サイ"
+  },
+  "entity.naturalist.robin": {
+    "en": "Robin",
+    "en_changed": false,
+    "ja": "コマツグミ"
+  },
+  "entity.naturalist.snail": {
+    "en": "Snail",
+    "en_changed": false,
+    "ja": "カタツムリ"
+  },
+  "entity.naturalist.snake": {
+    "en": "Snake",
+    "en_changed": false,
+    "ja": "ヘビ"
+  },
+  "entity.naturalist.sparrow": {
+    "en": "Sparrow",
+    "en_changed": false,
+    "ja": "スズメ"
+  },
+  "entity.naturalist.tortoise": {
+    "en": "Tortoise",
+    "en_changed": false,
+    "ja": "リクガメ"
+  },
+  "entity.naturalist.vulture": {
+    "en": "Vulture",
+    "en_changed": false,
+    "ja": "ハゲワシ"
+  },
+  "entity.naturalist.zebra": {
+    "en": "Zebra",
+    "en_changed": false,
+    "ja": "シマウマ"
+  },
+  "item.minecraft.lingering_potion.effect.forest_dasher": {
+    "en": "Lingering Potion of the Forest Dasher",
+    "en_changed": false,
+    "ja": "フォレストダッシュの残留ポーション"
+  },
+  "item.minecraft.lingering_potion.effect.glowing": {
+    "en": "Lingering Potion of Glowing",
+    "en_changed": false,
+    "ja": "発光の残留ポーション"
+  },
+  "item.minecraft.potion.effect.forest_dasher": {
+    "en": "Potion of the Forest Dasher",
+    "en_changed": false,
+    "ja": "フォレストダッシュのポーション"
+  },
+  "item.minecraft.potion.effect.glowing": {
+    "en": "Potion of Glowing",
+    "en_changed": false,
+    "ja": "発光のポーション"
+  },
+  "item.minecraft.splash_potion.effect.forest_dasher": {
+    "en": "Splash Potion of the Forest Dasher",
+    "en_changed": false,
+    "ja": "フォレストダッシュのスプラッシュポーション"
+  },
+  "item.minecraft.splash_potion.effect.glowing": {
+    "en": "Splash Potion of Glowing",
+    "en_changed": false,
+    "ja": "発光のスプラッシュポーション"
+  },
+  "item.minecraft.tipped_arrow.effect.forest_dasher": {
+    "en": "Arrow of the Forest Dasher",
+    "en_changed": false,
+    "ja": "フォレストダッシュの矢"
+  },
+  "item.minecraft.tipped_arrow.effect.glowing": {
+    "en": "Arrow of Glowing",
+    "en_changed": false,
+    "ja": "発光の矢"
+  },
+  "item.naturalist.alligator_spawn_egg": {
+    "en": "Alligator Spawn Egg",
+    "en_changed": false,
+    "ja": "アリゲーターのスポーンエッグ"
+  },
+  "item.naturalist.antler": {
+    "en": "Antler",
+    "en_changed": false,
+    "ja": "シカの角"
+  },
+  "item.naturalist.bass": {
+    "en": "Raw Bass",
+    "en_changed": false,
+    "ja": "バス"
+  },
+  "item.naturalist.bass_bucket": {
+    "en": "Bucket of Bass",
+    "en_changed": false,
+    "ja": "バス入りバケツ"
+  },
+  "item.naturalist.bass_spawn_egg": {
+    "en": "Bass Spawn Egg",
+    "en_changed": false,
+    "ja": "バスのスポーンエッグ"
+  },
+  "item.naturalist.bear_spawn_egg": {
+    "en": "Brown Bear Spawn Egg",
+    "en_changed": false,
+    "ja": "ハイイログマのスポーンエッグ"
+  },
+  "item.naturalist.bluejay_spawn_egg": {
+    "en": "Bluejay Spawn Egg",
+    "en_changed": false,
+    "ja": "アオカケスのスポーンエッグ"
+  },
+  "item.naturalist.boar_spawn_egg": {
+    "en": "Boar Spawn Egg",
+    "en_changed": false,
+    "ja": "イノシシのスポーンエッグ"
+  },
+  "item.naturalist.bug_net": {
+    "en": "Bug Net",
+    "en_changed": false,
+    "ja": "虫取り網"
+  },
+  "item.naturalist.bushmeat": {
+    "en": "Bushmeat",
+    "ja": "野生の肉"
+  },
+  "item.naturalist.butterfly": {
+    "en": "Butterfly",
+    "en_changed": false,
+    "ja": "チョウ"
+  },
+  "item.naturalist.butterfly_spawn_egg": {
+    "en": "Butterfly Spawn Egg",
+    "en_changed": false,
+    "ja": "チョウのスポーンエッグ"
+  },
+  "item.naturalist.canary_spawn_egg": {
+    "en": "Canary Spawn Egg",
+    "en_changed": false,
+    "ja": "カナリアのスポーンエッグ"
+  },
+  "item.naturalist.cardinal_spawn_egg": {
+    "en": "Cardinal Spawn Egg",
+    "en_changed": false,
+    "ja": "ショウジョウコウカンチョウのスポーンエッグ"
+  },
+  "item.naturalist.caterpillar": {
+    "en": "Caterpillar",
+    "en_changed": false,
+    "ja": "キャタピラ"
+  },
+  "item.naturalist.caterpillar_spawn_egg": {
+    "en": "Caterpillar Spawn Egg",
+    "en_changed": false,
+    "ja": "キャタピラのスポーンエッグ"
+  },
+  "item.naturalist.catfish": {
+    "en": "Raw Catfish",
+    "en_changed": false,
+    "ja": "ナマズ"
+  },
+  "item.naturalist.catfish_bucket": {
+    "en": "Bucket of Catfish",
+    "en_changed": false,
+    "ja": "ナマズ入りバケツ"
+  },
+  "item.naturalist.catfish_spawn_egg": {
+    "en": "Catfish Spawn Egg",
+    "en_changed": false,
+    "ja": "ナマズのスポーンエッグ"
+  },
+  "item.naturalist.cattail_fluff": {
+    "en": "Cattail Fluff",
+    "en_changed": false,
+    "ja": "ガマの綿毛"
+  },
+  "item.naturalist.cooked_bass": {
+    "en": "Cooked Bass",
+    "en_changed": false,
+    "ja": "焼きバス"
+  },
+  "item.naturalist.cooked_bushmeat": {
+    "en": "Cooked Bushmeat",
+    "ja": "焼いた野生の肉"
+  },
+  "item.naturalist.cooked_catfish": {
+    "en": "Cooked Catfish",
+    "en_changed": false,
+    "ja": "焼きナマズ"
+  },
+  "item.naturalist.cooked_duck": {
+    "en": "Cooked Duck",
+    "en_changed": false,
+    "ja": "焼き鴨肉"
+  },
+  "item.naturalist.cooked_egg": {
+    "en": "Cooked Egg",
+    "en_changed": false,
+    "ja": "目玉焼き"
+  },
+  "item.naturalist.cooked_fish_fillet": {
+    "en": "Cooked Fish Fillet",
+    "en_changed": false,
+    "ja": "焼き魚の切り身"
+  },
+  "item.naturalist.cooked_lizard_tail": {
+    "en": "Cooked Lizard Tail",
+    "en_changed": false,
+    "ja": "焼きトカゲの尻尾"
+  },
+  "item.naturalist.cooked_venison": {
+    "en": "Cooked Venison",
+    "en_changed": false,
+    "ja": "焼き鹿肉"
+  },
+  "item.naturalist.coral_snake_spawn_egg": {
+    "en": "Coral Snake Spawn Egg",
+    "en_changed": false,
+    "ja": "サンゴヘビのスポーンエッグ"
+  },
+  "item.naturalist.deer_spawn_egg": {
+    "en": "Deer Spawn Egg",
+    "en_changed": false,
+    "ja": "シカのスポーンエッグ"
+  },
+  "item.naturalist.dragonfly_spawn_egg": {
+    "en": "Dragonfly Spawn Egg",
+    "en_changed": false,
+    "ja": "トンボのスポーンエッグ"
+  },
+  "item.naturalist.duck": {
+    "en": "Raw Duck",
+    "en_changed": false,
+    "ja": "生の鴨肉"
+  },
+  "item.naturalist.duck_egg": {
+    "en": "Duck Egg",
+    "en_changed": false,
+    "ja": "カモの卵"
+  },
+  "item.naturalist.duck_spawn_egg": {
+    "en": "Duck Spawn Egg",
+    "en_changed": false,
+    "ja": "カモのスポーンエッグ"
+  },
+  "item.naturalist.elephant_spawn_egg": {
+    "en": "Elephant Spawn Egg",
+    "en_changed": false,
+    "ja": "ゾウのスポーンエッグ"
+  },
+  "item.naturalist.finch_spawn_egg": {
+    "en": "Finch Spawn Egg",
+    "en_changed": false,
+    "ja": "フィンチのスポーンエッグ"
+  },
+  "item.naturalist.firefly_spawn_egg": {
+    "en": "Firefly Spawn Egg",
+    "en_changed": false,
+    "ja": "ホタルのスポーンエッグ"
+  },
+  "item.naturalist.fur": {
+    "en": "Fur",
+    "ja": "毛皮"
+  },
+  "item.naturalist.giraffe_spawn_egg": {
+    "en": "Giraffe Spawn Egg",
+    "en_changed": false,
+    "ja": "キリンのスポーンエッグ"
+  },
+  "item.naturalist.glow_goop": {
+    "en": "Glow Goop",
+    "en_changed": false,
+    "ja": "グロウグープ"
+  },
+  "item.naturalist.hippo_spawn_egg": {
+    "en": "Hippo Spawn Egg",
+    "en_changed": false,
+    "ja": "カバのスポーンエッグ"
+  },
+  "item.naturalist.lion_spawn_egg": {
+    "en": "Lion Spawn Egg",
+    "en_changed": false,
+    "ja": "ライオンのスポーンエッグ"
+  },
+  "item.naturalist.lizard_spawn_egg": {
+    "en": "Lizard Spawn Egg",
+    "en_changed": false,
+    "ja": "トカゲのスポーンエッグ"
+  },
+  "item.naturalist.lizard_tail": {
+    "en": "Lizard Tail",
+    "en_changed": false,
+    "ja": "トカゲの尻尾"
+  },
+  "item.naturalist.rattlesnake_spawn_egg": {
+    "en": "Rattlesnake Spawn Egg",
+    "en_changed": false,
+    "ja": "ガラガラヘビのスポーンエッグ"
+  },
+  "item.naturalist.rhino_spawn_egg": {
+    "en": "Rhino Spawn Egg",
+    "en_changed": false,
+    "ja": "サイのスポーンエッグ"
+  },
+  "item.naturalist.robin_spawn_egg": {
+    "en": "Robin Spawn Egg",
+    "en_changed": false,
+    "ja": "コマツグミのスポーンエッグ"
+  },
+  "item.naturalist.snail_bucket": {
+    "en": "Bucket of Snail",
+    "en_changed": false,
+    "ja": "カタツムリ入りバケツ"
+  },
+  "item.naturalist.snail_shell": {
+    "en": "Snail Shell",
+    "en_changed": false,
+    "ja": "カタツムリの殻"
+  },
+  "item.naturalist.snail_spawn_egg": {
+    "en": "Snail Spawn Egg",
+    "en_changed": false,
+    "ja": "カタツムリのスポーンエッグ"
+  },
+  "item.naturalist.snake_spawn_egg": {
+    "en": "Snake Spawn Egg",
+    "en_changed": false,
+    "ja": "ヘビのスポーンエッグ"
+  },
+  "item.naturalist.sparrow_spawn_egg": {
+    "en": "Sparrow Spawn Egg",
+    "en_changed": false,
+    "ja": "スズメのスポーンエッグ"
+  },
+  "item.naturalist.tortoise_spawn_egg": {
+    "en": "Tortoise Spawn Egg",
+    "en_changed": false,
+    "ja": "リクガメのスポーンエッグ"
+  },
+  "item.naturalist.venison": {
+    "en": "Venison",
+    "en_changed": false,
+    "ja": "鹿肉"
+  },
+  "item.naturalist.vulture_spawn_egg": {
+    "en": "Vulture Spawn Egg",
+    "en_changed": false,
+    "ja": "ハゲワシのスポーンエッグ"
+  },
+  "item.naturalist.zebra_spawn_egg": {
+    "en": "Zebra Spawn Egg",
+    "en_changed": false,
+    "ja": "シマウマのスポーンエッグ"
+  },
+  "itemGroup.naturalist.tab": {
+    "en": "Naturalist",
+    "en_changed": false,
+    "ja": "Naturalist"
+  },
+  "naturalist.midnightconfig.alligatorRemoved": {
+    "en": "§7Remove Alligator",
+    "ja": "§7アリゲーターを削除"
+  },
+  "naturalist.midnightconfig.alligatorRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Alligators will not spawn, and existing Alligators will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとアリゲーターはスポーンしなくなり、既存のアリゲーターも除去されます。"
+  },
+  "naturalist.midnightconfig.alligatorSpawnMaxGroupSize": {
+    "en": "§7§oAlligator Maximum Group Size",
+    "ja": "§7§oアリゲーターの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.alligatorSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Alligators that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるアリゲーターの最大数。"
+  },
+  "naturalist.midnightconfig.alligatorSpawnMinGroupSize": {
+    "en": "§7§oAlligator Minimum Group Size",
+    "ja": "§7§oアリゲーターの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.alligatorSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Alligators that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるアリゲーターの最小数。"
+  },
+  "naturalist.midnightconfig.alligatorSpawnWeight": {
+    "en": "§9Alligator Spawn Weight",
+    "ja": "§9アリゲーターのスポーン重み"
+  },
+  "naturalist.midnightconfig.alligatorSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Alligators spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにアリゲーターがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.bassRemoved": {
+    "en": "§7Remove Bass",
+    "ja": "§7ブラックバスを削除"
+  },
+  "naturalist.midnightconfig.bassRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Bass will not spawn, and existing Bass will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとブラックバスはスポーンしなくなり、既存のブラックバスも除去されます。"
+  },
+  "naturalist.midnightconfig.bassSpawnMaxGroupSize": {
+    "en": "§7§oBass Maximum Group Size",
+    "ja": "§7§oブラックバスの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.bassSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Bass that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるブラックバスの最大数。"
+  },
+  "naturalist.midnightconfig.bassSpawnMinGroupSize": {
+    "en": "§7§oBass Minimum Group Size",
+    "ja": "§7§oブラックバスの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.bassSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Bass that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるブラックバスの最小数。"
+  },
+  "naturalist.midnightconfig.bassSpawnWeight": {
+    "en": "§9Bass Spawn Weight",
+    "ja": "§9ブラックバスのスポーン重み"
+  },
+  "naturalist.midnightconfig.bassSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Bass spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにブラックバスがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.bearRemoved": {
+    "en": "§7Remove Bear",
+    "ja": "§7クマを削除"
+  },
+  "naturalist.midnightconfig.bearRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Bears will not spawn, and existing Bears will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとクマはスポーンしなくなり、既存のクマも除去されます。"
+  },
+  "naturalist.midnightconfig.bearSpawnMaxGroupSize": {
+    "en": "§7§oBear Maximum Group Size",
+    "ja": "§7§oクマの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.bearSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Bears that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるクマの最大数。"
+  },
+  "naturalist.midnightconfig.bearSpawnMinGroupSize": {
+    "en": "§7§oBear Minimum Group Size",
+    "ja": "§7§oクマの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.bearSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Bears that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるクマの最小数。"
+  },
+  "naturalist.midnightconfig.bearSpawnWeight": {
+    "en": "§9Bear Spawn Weight",
+    "ja": "§9クマのスポーン重み"
+  },
+  "naturalist.midnightconfig.bearSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Bears spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにクマがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.biomeConfig": {
+    "en": "§c§l§n[!]§7§o If you want to change the biomes mobs are in, you must do so with a §c§l§nDATA PACK.§7§o Their files are located under §9§o'naturalist:tags/worldgen/biome/has_<animal>.json'",
+    "ja": "§c§l§n[!]§7§o Mobが生息するバイオームを変更したい場合は§c§l§nデータパック§7§oで行う必要があります。ファイルは §9§o'naturalist:tags/worldgen/biome/has_<animal>.json' にあります"
+  },
+  "naturalist.midnightconfig.birdRemoved": {
+    "en": "§7Remove Bird",
+    "ja": "§7鳥を削除"
+  },
+  "naturalist.midnightconfig.birdRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Birds will not spawn, and existing Birds will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定すると鳥はスポーンしなくなり、既存の鳥も除去されます。"
+  },
+  "naturalist.midnightconfig.birdSpawnMaxGroupSize": {
+    "en": "§7§oBird Maximum Group Size",
+    "ja": "§7§o鳥の最大グループサイズ"
+  },
+  "naturalist.midnightconfig.birdSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Birds that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできる鳥の最大数。"
+  },
+  "naturalist.midnightconfig.birdSpawnMinGroupSize": {
+    "en": "§7§oBird Minimum Group Size",
+    "ja": "§7§o鳥の最小グループサイズ"
+  },
+  "naturalist.midnightconfig.birdSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Birds that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできる鳥の最小数。"
+  },
+  "naturalist.midnightconfig.birdSpawnWeight": {
+    "en": "§9Bird Spawn Weight",
+    "ja": "§9鳥のスポーン重み"
+  },
+  "naturalist.midnightconfig.birdSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Birds spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドに鳥がスポーンする確率。"
+  },
+  "naturalist.midnightconfig.blacklistConfig": {
+    "en": "§7§oTo §c§l§nREMOVE§7§o mobs from spawning in certain biomes, add biomes to §9§o'naturalist:tags/worldgen/biome/blacklist/<animal>_blacklist.json'",
+    "ja": "§7§o特定のバイオームでMobが§c§l§n出現しないようにする§7§oには、§9§o'naturalist:tags/worldgen/biome/blacklist/<animal>_blacklist.json' にバイオームを追加してください"
+  },
+  "naturalist.midnightconfig.bluejayRemoved": {
+    "en": "§7Remove Bluejay",
+    "ja": "§7アオカケスを削除"
+  },
+  "naturalist.midnightconfig.bluejayRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Bluejays will not spawn, and existing Bluejays will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとアオカケスはスポーンしなくなり、既存のアオカケスも除去されます。"
+  },
+  "naturalist.midnightconfig.bluejaySpawnMinGroupSize": {
+    "en": "§7§oBluejay Minimum Group Size",
+    "ja": "§7§oアオカケスの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.bluejaySpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Bluejays that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるアオカケスの最小数。"
+  },
+  "naturalist.midnightconfig.bluejaySpawnWeight": {
+    "en": "§9Bluejay Spawn Weight",
+    "ja": "§9アオカケスのスポーン重み"
+  },
+  "naturalist.midnightconfig.bluejaySpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Bluejays spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにアオカケスがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.boarRemoved": {
+    "en": "§7Remove Boar",
+    "ja": "§7イノシシを削除"
+  },
+  "naturalist.midnightconfig.boarRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Boars will not spawn, and existing Boars will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとイノシシはスポーンしなくなり、既存のイノシシも除去されます。"
+  },
+  "naturalist.midnightconfig.boarSpawnMaxGroupSize": {
+    "en": "§7§oBoar Maximum Group Size",
+    "ja": "§7§oイノシシの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.boarSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Boars that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるイノシシの最大数。"
+  },
+  "naturalist.midnightconfig.boarSpawnMinGroupSize": {
+    "en": "§7§oBoar Minimum Group Size",
+    "ja": "§7§oイノシシの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.boarSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Boars that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるイノシシの最小数。"
+  },
+  "naturalist.midnightconfig.boarSpawnWeight": {
+    "en": "§9Boar Spawn Weight",
+    "ja": "§9イノシシのスポーン重み"
+  },
+  "naturalist.midnightconfig.boarSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Boars spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにイノシシがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.butterflyRemoved": {
+    "en": "§7Remove Butterfly",
+    "ja": "§7チョウを削除"
+  },
+  "naturalist.midnightconfig.butterflyRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Butterflies will not spawn, and existing Butterflies will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとチョウはスポーンしなくなり、既存のチョウも除去されます。"
+  },
+  "naturalist.midnightconfig.butterflySpawnMaxGroupSize": {
+    "en": "§7§oButterfly Maximum Group Size",
+    "ja": "§7§oチョウの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.butterflySpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Butterflies that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるチョウの最大数。"
+  },
+  "naturalist.midnightconfig.butterflySpawnMinGroupSize": {
+    "en": "§7§oButterfly Minimum Group Size",
+    "ja": "§7§oチョウの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.butterflySpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Butterflies that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるチョウの最小数。"
+  },
+  "naturalist.midnightconfig.butterflySpawnWeight": {
+    "en": "§9Butterfly Spawn Weight",
+    "ja": "§9チョウのスポーン重み"
+  },
+  "naturalist.midnightconfig.butterflySpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Butterflies spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにチョウがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.canaryRemoved": {
+    "en": "§7Remove Canary",
+    "ja": "§7カナリアを削除"
+  },
+  "naturalist.midnightconfig.canaryRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Canaries will not spawn, and existing Canaries will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとカナリアはスポーンしなくなり、既存のカナリアも除去されます。"
+  },
+  "naturalist.midnightconfig.canarySpawnMaxGroupSize": {
+    "en": "§7§oCanary Maximum Group Size",
+    "ja": "§7§oカナリアの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.canarySpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Canaries that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるカナリアの最大数。"
+  },
+  "naturalist.midnightconfig.canarySpawnMinGroupSize": {
+    "en": "§7§oCanary Minimum Group Size",
+    "ja": "§7§oカナリアの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.canarySpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Canaries that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるカナリアの最小数。"
+  },
+  "naturalist.midnightconfig.canarySpawnWeight": {
+    "en": "§9Canary Spawn Weight",
+    "ja": "§9カナリアのスポーン重み"
+  },
+  "naturalist.midnightconfig.canarySpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Canaries spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにカナリアがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.cardinalRemoved": {
+    "en": "§7Remove Cardinal",
+    "ja": "§7ショウジョウコウカンチョウを削除"
+  },
+  "naturalist.midnightconfig.cardinalRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Cardinals will not spawn, and existing Cardinals will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとショウジョウコウカンチョウはスポーンしなくなり、既存のショウジョウコウカンチョウも除去されます。"
+  },
+  "naturalist.midnightconfig.cardinalSpawnMaxGroupSize": {
+    "en": "§7§oCardinal Maximum Group Size",
+    "ja": "§7§oショウジョウコウカンチョウの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.cardinalSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Cardinals that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるショウジョウコウカンチョウの最大数。"
+  },
+  "naturalist.midnightconfig.cardinalSpawnMinGroupSize": {
+    "en": "§7§oCardinal Minimum Group Size",
+    "ja": "§7§oショウジョウコウカンチョウの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.cardinalSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Cardinals that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるショウジョウコウカンチョウの最小数。"
+  },
+  "naturalist.midnightconfig.cardinalSpawnWeight": {
+    "en": "§9Cardinal Spawn Weight",
+    "ja": "§9ショウジョウコウカンチョウのスポーン重み"
+  },
+  "naturalist.midnightconfig.cardinalSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Cardinals spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにショウジョウコウカンチョウがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.category.client": {
+    "en": "Client",
+    "ja": "クライアント"
+  },
+  "naturalist.midnightconfig.category.mobConfig": {
+    "en": "Mob Config",
+    "ja": "Mob設定"
+  },
+  "naturalist.midnightconfig.category.mobRemoval": {
+    "en": "Disable Mobs",
+    "ja": "Mobの無効化"
+  },
+  "naturalist.midnightconfig.category.server": {
+    "en": "Server",
+    "ja": "サーバー"
+  },
+  "naturalist.midnightconfig.catfishRemoved": {
+    "en": "§7Remove Catfish",
+    "ja": "§7ナマズを削除"
+  },
+  "naturalist.midnightconfig.catfishRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Catfish will not spawn, and existing Catfish will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとナマズはスポーンしなくなり、既存のナマズも除去されます。"
+  },
+  "naturalist.midnightconfig.catfishSpawnMaxGroupSize": {
+    "en": "§7§oCatfish Maximum Group Size",
+    "ja": "§7§oナマズの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.catfishSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Catfish that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるナマズの最大数。"
+  },
+  "naturalist.midnightconfig.catfishSpawnMinGroupSize": {
+    "en": "§7§oCatfish Minimum Group Size",
+    "ja": "§7§oナマズの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.catfishSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Catfish that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるナマズの最小数。"
+  },
+  "naturalist.midnightconfig.catfishSpawnWeight": {
+    "en": "§9Catfish Spawn Weight",
+    "ja": "§9ナマズのスポーン重み"
+  },
+  "naturalist.midnightconfig.catfishSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Catfish spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにナマズがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.coralSnakeRemoved": {
+    "en": "§7Remove Coral Snake",
+    "ja": "§7サンゴヘビを削除"
+  },
+  "naturalist.midnightconfig.coralSnakeRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Coral Snakes will not spawn, and existing Coral Snakes will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとサンゴヘビはスポーンしなくなり、既存のサンゴヘビも除去されます。"
+  },
+  "naturalist.midnightconfig.coralSnakeSpawnMaxGroupSize": {
+    "en": "§7§oCoral Snake Maximum Group Size",
+    "ja": "§7§oサンゴヘビの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.coralSnakeSpawnMinGroupSize": {
+    "en": "§7§oCoral Snake Minimum Group Size",
+    "ja": "§7§oサンゴヘビの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.coralSnakeSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Coral Snakes that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるサンゴヘビの最小数。"
+  },
+  "naturalist.midnightconfig.coralSnakeSpawnWeight": {
+    "en": "§9Coral Snake Spawn Weight",
+    "ja": "§9サンゴヘビのスポーン重み"
+  },
+  "naturalist.midnightconfig.coralSnakeSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Coral Snakes spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにサンゴヘビがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.deerRemoved": {
+    "en": "§7Remove Deer",
+    "ja": "§7シカを削除"
+  },
+  "naturalist.midnightconfig.deerRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Deer will not spawn, and existing Deer will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとシカはスポーンしなくなり、既存のシカも除去されます。"
+  },
+  "naturalist.midnightconfig.deerSpawnMaxGroupSize": {
+    "en": "§7§oDeer Maximum Group Size",
+    "ja": "§7§oシカの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.deerSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Deer that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるシカの最大数。"
+  },
+  "naturalist.midnightconfig.deerSpawnMinGroupSize": {
+    "en": "§7§oDeer Minimum Group Size",
+    "ja": "§7§oシカの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.deerSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Deer that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるシカの最小数。"
+  },
+  "naturalist.midnightconfig.deerSpawnWeight": {
+    "en": "§9Deer Spawn Weight",
+    "ja": "§9シカのスポーン重み"
+  },
+  "naturalist.midnightconfig.deerSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Deer spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにシカがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.disableFireflyParticles": {
+    "en": "Disable Firefly particles",
+    "ja": "ホタルのパーティクルを無効化"
+  },
+  "naturalist.midnightconfig.disableFireflyParticles.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'yes', Fireflies will no longer give off particles.",
+    "ja": "§8§o[?]§7§o「はい」に設定すると、ホタルはパーティクルを発しなくなります。"
+  },
+  "naturalist.midnightconfig.dragonflyRemoved": {
+    "en": "§7Remove Dragonfly",
+    "ja": "§7トンボを削除"
+  },
+  "naturalist.midnightconfig.dragonflyRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Dragonflies will not spawn, and existing Dragonflies will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとトンボはスポーンしなくなり、既存のトンボも除去されます。"
+  },
+  "naturalist.midnightconfig.dragonflySpawnMaxGroupSize": {
+    "en": "§7§oDragonfly Maximum Group Size",
+    "ja": "§7§oトンボの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.dragonflySpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Dragonflies that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるトンボの最大数。"
+  },
+  "naturalist.midnightconfig.dragonflySpawnMinGroupSize": {
+    "en": "§7§oDragonfly Minimum Group Size",
+    "ja": "§7§oトンボの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.dragonflySpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Dragonflies that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるトンボの最小数。"
+  },
+  "naturalist.midnightconfig.dragonflySpawnWeight": {
+    "en": "§9Dragonfly Spawn Weight",
+    "ja": "§9トンボのスポーン重み"
+  },
+  "naturalist.midnightconfig.dragonflySpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Dragonflies spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにトンボがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.duckRemoved": {
+    "en": "§7Remove Duck",
+    "ja": "§7カモを削除"
+  },
+  "naturalist.midnightconfig.duckRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Ducks will not spawn, and existing Ducks will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとカモはスポーンしなくなり、既存のカモも除去されます。"
+  },
+  "naturalist.midnightconfig.duckSpawnMaxGroupSize": {
+    "en": "§7§oDuck Maximum Group Size",
+    "ja": "§7§oカモの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.duckSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Ducks that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるカモの最大数。"
+  },
+  "naturalist.midnightconfig.duckSpawnMinGroupSize": {
+    "en": "§7§oDuck Minimum Group Size",
+    "ja": "§7§oカモの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.duckSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Ducks that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるカモの最小数。"
+  },
+  "naturalist.midnightconfig.duckSpawnWeight": {
+    "en": "§9Duck Spawn Weight",
+    "ja": "§9カモのスポーン重み"
+  },
+  "naturalist.midnightconfig.duckSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Ducks spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにカモがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.elephantRemoved": {
+    "en": "§7Remove Elephant",
+    "ja": "§7ゾウを削除"
+  },
+  "naturalist.midnightconfig.elephantRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Elephants will not spawn, and existing Elephants will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとゾウはスポーンしなくなり、既存のゾウも除去されます。"
+  },
+  "naturalist.midnightconfig.elephantSpawnMaxGroupSize": {
+    "en": "§7§oElephant Maximum Group Size",
+    "ja": "§7§oゾウの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.elephantSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Elephants that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるゾウの最大数。"
+  },
+  "naturalist.midnightconfig.elephantSpawnMinGroupSize": {
+    "en": "§7§oElephant Minimum Group Size",
+    "ja": "§7§oゾウの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.elephantSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Elephants that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるゾウの最小数。"
+  },
+  "naturalist.midnightconfig.elephantSpawnWeight": {
+    "en": "§9Elephant Spawn Weight",
+    "ja": "§9ゾウのスポーン重み"
+  },
+  "naturalist.midnightconfig.elephantSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Elephants spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにゾウがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.finchRemoved": {
+    "en": "§7Remove Finch",
+    "ja": "§7アトリを削除"
+  },
+  "naturalist.midnightconfig.finchRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Finches will not spawn, and existing Finches will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとアトリはスポーンしなくなり、既存のアトリも除去されます。"
+  },
+  "naturalist.midnightconfig.finchSpawnMaxGroupSize": {
+    "en": "§7§oFinch Maximum Group Size",
+    "ja": "§7§oアトリの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.finchSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Finches that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるアトリの最大数。"
+  },
+  "naturalist.midnightconfig.finchSpawnMinGroupSize": {
+    "en": "§7§oFinch Minimum Group Size",
+    "ja": "§7§oアトリの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.finchSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Finches that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるアトリの最小数。"
+  },
+  "naturalist.midnightconfig.finchSpawnWeight": {
+    "en": "§9Finch Spawn Weight",
+    "ja": "§9アトリのスポーン重み"
+  },
+  "naturalist.midnightconfig.finchSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Finches spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにアトリがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.fireflyRemoved": {
+    "en": "§7Remove Firefly",
+    "ja": "§7ホタルを削除"
+  },
+  "naturalist.midnightconfig.fireflyRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Fireflies will not spawn, and existing Fireflies will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとホタルはスポーンしなくなり、既存のホタルも除去されます。"
+  },
+  "naturalist.midnightconfig.fireflySpawnMaxGroupSize": {
+    "en": "§7§oFirefly Maximum Group Size",
+    "ja": "§7§oホタルの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.fireflySpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Fireflies that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるホタルの最大数。"
+  },
+  "naturalist.midnightconfig.fireflySpawnMinGroupSize": {
+    "en": "§7§oFirefly Minimum Group Size",
+    "ja": "§7§oホタルの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.fireflySpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Fireflies that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるホタルの最小数。"
+  },
+  "naturalist.midnightconfig.fireflySpawnWeight": {
+    "en": "§9Firefly Spawn Weight",
+    "ja": "§9ホタルのスポーン重み"
+  },
+  "naturalist.midnightconfig.fireflySpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Fireflies spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにホタルがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.forestFoxRemoved": {
+    "en": "§7Remove Forest Foxes",
+    "ja": "§7森のキツネを削除"
+  },
+  "naturalist.midnightconfig.forestFoxSpawnMaxGroupSize": {
+    "en": "§7§oForest Fox Maximum Group Size",
+    "ja": "§7§o森のキツネの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.forestFoxSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Forest Foxes that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできる森のキツネの最大数。"
+  },
+  "naturalist.midnightconfig.forestFoxSpawnMinGroupSize": {
+    "en": "§7§oForest Fox Minimum Group Size",
+    "ja": "§7§o森のキツネの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.forestFoxSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Forest Foxes that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできる森のキツネの最小数。"
+  },
+  "naturalist.midnightconfig.forestFoxSpawnWeight": {
+    "en": "§9Forest Fox Spawn Weight",
+    "ja": "§9森のキツネのスポーン重み"
+  },
+  "naturalist.midnightconfig.forestFoxSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Forest Foxes spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドに森のキツネがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.forestRabbitRemoved": {
+    "en": "§7Remove Forest Rabbits",
+    "ja": "§7森のウサギを削除"
+  },
+  "naturalist.midnightconfig.forestRabbitSpawnMaxGroupSize": {
+    "en": "§7§oForest Rabbit Maximum Group Size",
+    "ja": "§7§o森のウサギの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.forestRabbitSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Forest Rabbits that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできる森のウサギの最大数。"
+  },
+  "naturalist.midnightconfig.forestRabbitSpawnMinGroupSize": {
+    "en": "§7§oForest Rabbit Minimum Group Size",
+    "ja": "§7§o森のウサギの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.forestRabbitSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Forest Rabbits that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできる森のウサギの最小数。"
+  },
+  "naturalist.midnightconfig.forestRabbitSpawnWeight": {
+    "en": "§9Forest Rabbit Spawn Weight",
+    "ja": "§9森のウサギのスポーン重み"
+  },
+  "naturalist.midnightconfig.forestRabbitSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Forest Rabbits spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドに森のウサギがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.giraffeRemoved": {
+    "en": "§7Remove Giraffe",
+    "ja": "§7キリンを削除"
+  },
+  "naturalist.midnightconfig.giraffeRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Giraffes will not spawn, and existing Giraffes will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとキリンはスポーンしなくなり、既存のキリンも除去されます。"
+  },
+  "naturalist.midnightconfig.giraffeSpawnMaxGroupSize": {
+    "en": "§7§oGiraffe Maximum Group Size",
+    "ja": "§7§oキリンの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.giraffeSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Giraffes that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるキリンの最大数。"
+  },
+  "naturalist.midnightconfig.giraffeSpawnMinGroupSize": {
+    "en": "§7§oGiraffe Minimum Group Size",
+    "ja": "§7§oキリンの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.giraffeSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Giraffes that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるキリンの最小数。"
+  },
+  "naturalist.midnightconfig.giraffeSpawnWeight": {
+    "en": "§9Giraffe Spawn Weight",
+    "ja": "§9キリンのスポーン重み"
+  },
+  "naturalist.midnightconfig.giraffeSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Giraffes spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにキリンがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.hippoRemoved": {
+    "en": "§7Remove Hippo",
+    "ja": "§7カバを削除"
+  },
+  "naturalist.midnightconfig.hippoRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Hippos will not spawn, and existing Hippos will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとカバはスポーンしなくなり、既存のカバも除去されます。"
+  },
+  "naturalist.midnightconfig.hippoSpawnMaxGroupSize": {
+    "en": "§7§oHippo Maximum Group Size",
+    "ja": "§7§oカバの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.hippoSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Hippos that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるカバの最大数。"
+  },
+  "naturalist.midnightconfig.hippoSpawnMinGroupSize": {
+    "en": "§7§oHippo Minimum Group Size",
+    "ja": "§7§oカバの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.hippoSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Hippos that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるカバの最小数。"
+  },
+  "naturalist.midnightconfig.hippoSpawnWeight": {
+    "en": "§9Hippo Spawn Weight",
+    "ja": "§9カバのスポーン重み"
+  },
+  "naturalist.midnightconfig.hippoSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Hippos spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにカバがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.lionRemoved": {
+    "en": "§7Remove Lion",
+    "ja": "§7ライオンを削除"
+  },
+  "naturalist.midnightconfig.lionRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Lions will not spawn, and existing Lions will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとライオンはスポーンしなくなり、既存のライオンも除去されます。"
+  },
+  "naturalist.midnightconfig.lionSpawnMaxGroupSize": {
+    "en": "§7§oLion Maximum Group Size",
+    "ja": "§7§oライオンの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.lionSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Lions that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるライオンの最大数。"
+  },
+  "naturalist.midnightconfig.lionSpawnMinGroupSize": {
+    "en": "§7§oLion Minimum Group Size",
+    "ja": "§7§oライオンの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.lionSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Lions that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるライオンの最小数。"
+  },
+  "naturalist.midnightconfig.lionSpawnWeight": {
+    "en": "§9Lion Spawn Weight",
+    "ja": "§9ライオンのスポーン重み"
+  },
+  "naturalist.midnightconfig.lionSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Lions spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにライオンがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.lizardRemoved": {
+    "en": "§7Remove Lizard",
+    "ja": "§7トカゲを削除"
+  },
+  "naturalist.midnightconfig.lizardRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Lizards will not spawn, and existing Lizards will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとトカゲはスポーンしなくなり、既存のトカゲも除去されます。"
+  },
+  "naturalist.midnightconfig.lizardSpawnMaxGroupSize": {
+    "en": "§7§oLizard Maximum Group Size",
+    "ja": "§7§oトカゲの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.lizardSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Lizards that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるトカゲの最大数。"
+  },
+  "naturalist.midnightconfig.lizardSpawnMinGroupSize": {
+    "en": "§7§oLizard Minimum Group Size",
+    "ja": "§7§oトカゲの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.lizardSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Lizards that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるトカゲの最小数。"
+  },
+  "naturalist.midnightconfig.lizardSpawnWeight": {
+    "en": "§9Lizard Spawn Weight",
+    "ja": "§9トカゲのスポーン重み"
+  },
+  "naturalist.midnightconfig.lizardSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Lizards spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにトカゲがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.mobRemoval": {
+    "en": "§c§l§n[!]§7§o Setting these to 'No' will remove any existing mobs of that type in your world, as well as prevent them from spawning §c§l§nentirely.§7§o It works similarly to hostile mobs despawning in Peaceful mode.",
+    "ja": "§c§l§n[!]§7§o これらを「いいえ」に設定すると、その種類の既存のMobがワールドから除去され、§c§l§n完全に§7§oスポーンしなくなります。ピースフルモードで敵対Mobが消滅するのと似た仕組みです。"
+  },
+  "naturalist.midnightconfig.rattlesnakeRemoved": {
+    "en": "§7Remove Rattlesnake",
+    "ja": "§7ガラガラヘビを削除"
+  },
+  "naturalist.midnightconfig.rattlesnakeRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Rattlesnakes will not spawn, and existing Rattlesnakes will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとガラガラヘビはスポーンしなくなり、既存のガラガラヘビも除去されます。"
+  },
+  "naturalist.midnightconfig.rattlesnakeSpawnMaxGroupSize": {
+    "en": "§7§oRattlesnake Maximum Group Size",
+    "ja": "§7§oガラガラヘビの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.rattlesnakeSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Rattlesnakes that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるガラガラヘビの最大数。"
+  },
+  "naturalist.midnightconfig.rattlesnakeSpawnMinGroupSize": {
+    "en": "§7§oRattlesnake Minimum Group Size",
+    "ja": "§7§oガラガラヘビの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.rattlesnakeSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Rattlesnakes that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるガラガラヘビの最小数。"
+  },
+  "naturalist.midnightconfig.rattlesnakeSpawnWeight": {
+    "en": "§9Rattlesnake Spawn Weight",
+    "ja": "§9ガラガラヘビのスポーン重み"
+  },
+  "naturalist.midnightconfig.rattlesnakeSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Rattlesnakes spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにガラガラヘビがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.rhinoRemoved": {
+    "en": "§7Remove Rhino",
+    "ja": "§7サイを削除"
+  },
+  "naturalist.midnightconfig.rhinoRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Rhinos will not spawn, and existing Rhinos will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとサイはスポーンしなくなり、既存のサイも除去されます。"
+  },
+  "naturalist.midnightconfig.rhinoSpawnMaxGroupSize": {
+    "en": "§7§oRhino Maximum Group Size",
+    "ja": "§7§oサイの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.rhinoSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Rhinos that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるサイの最大数。"
+  },
+  "naturalist.midnightconfig.rhinoSpawnMinGroupSize": {
+    "en": "§7§oRhino Minimum Group Size",
+    "ja": "§7§oサイの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.rhinoSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Rhinos that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるサイの最小数。"
+  },
+  "naturalist.midnightconfig.rhinoSpawnWeight": {
+    "en": "§9Rhino Spawn Weight",
+    "ja": "§9サイのスポーン重み"
+  },
+  "naturalist.midnightconfig.rhinoSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Rhinos spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにサイがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.robinRemoved": {
+    "en": "§7Remove Robin",
+    "ja": "§7コマドリを削除"
+  },
+  "naturalist.midnightconfig.robinRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Robins will not spawn, and existing Robins will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとコマドリはスポーンしなくなり、既存のコマドリも除去されます。"
+  },
+  "naturalist.midnightconfig.robinSpawnMaxGroupSize": {
+    "en": "§7§oRobin Maximum Group Size",
+    "ja": "§7§oコマドリの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.robinSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Robins that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるコマドリの最大数。"
+  },
+  "naturalist.midnightconfig.robinSpawnMinGroupSize": {
+    "en": "§7§oRobin Minimum Group Size",
+    "ja": "§7§oコマドリの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.robinSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Robins that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるコマドリの最小数。"
+  },
+  "naturalist.midnightconfig.robinSpawnWeight": {
+    "en": "§9Robin Spawn Weight",
+    "ja": "§9コマドリのスポーン重み"
+  },
+  "naturalist.midnightconfig.robinSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Robins spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにコマドリがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.snailRemoved": {
+    "en": "§7Remove Snail",
+    "ja": "§7カタツムリを削除"
+  },
+  "naturalist.midnightconfig.snailRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Snails will not spawn, and existing Snails will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとカタツムリはスポーンしなくなり、既存のカタツムリも除去されます。"
+  },
+  "naturalist.midnightconfig.snailSpawnMaxGroupSize": {
+    "en": "§7§oSnail Maximum Group Size",
+    "ja": "§7§oカタツムリの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.snailSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Snails that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるカタツムリの最大数。"
+  },
+  "naturalist.midnightconfig.snailSpawnMinGroupSize": {
+    "en": "§7§oSnail Minimum Group Size",
+    "ja": "§7§oカタツムリの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.snailSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Snails that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるカタツムリの最小数。"
+  },
+  "naturalist.midnightconfig.snailSpawnWeight": {
+    "en": "§9Snail Spawn Weight",
+    "ja": "§9カタツムリのスポーン重み"
+  },
+  "naturalist.midnightconfig.snailSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Snails spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにカタツムリがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.snakeRemoved": {
+    "en": "§7Remove Snake",
+    "ja": "§7ヘビを削除"
+  },
+  "naturalist.midnightconfig.snakeRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Snakes will not spawn, and existing Snakes will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとヘビはスポーンしなくなり、既存のヘビも除去されます。"
+  },
+  "naturalist.midnightconfig.snakeSpawnMaxGroupSize": {
+    "en": "§7§oSnake Maximum Group Size",
+    "ja": "§7§oヘビの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.snakeSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Snakes that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるヘビの最大数。"
+  },
+  "naturalist.midnightconfig.snakeSpawnMinGroupSize": {
+    "en": "§7§oSnake Minimum Group Size",
+    "ja": "§7§oヘビの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.snakeSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Snakes that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるヘビの最小数。"
+  },
+  "naturalist.midnightconfig.snakeSpawnWeight": {
+    "en": "§9Snake Spawn Weight",
+    "ja": "§9ヘビのスポーン重み"
+  },
+  "naturalist.midnightconfig.snakeSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Snakes spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにヘビがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.sparrowRemoved": {
+    "en": "§7Remove Sparrow",
+    "ja": "§7スズメを削除"
+  },
+  "naturalist.midnightconfig.sparrowRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Sparrows will not spawn, and existing Sparrows will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとスズメはスポーンしなくなり、既存のスズメも除去されます。"
+  },
+  "naturalist.midnightconfig.sparrowSpawnMaxGroupSize": {
+    "en": "§7§oSparrow Maximum Group Size",
+    "ja": "§7§oスズメの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.sparrowSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Sparrows that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるスズメの最大数。"
+  },
+  "naturalist.midnightconfig.sparrowSpawnMinGroupSize": {
+    "en": "§7§oSparrow Minimum Group Size",
+    "ja": "§7§oスズメの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.sparrowSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Sparrows that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるスズメの最小数。"
+  },
+  "naturalist.midnightconfig.sparrowSpawnWeight": {
+    "en": "§9Sparrow Spawn Weight",
+    "ja": "§9スズメのスポーン重み"
+  },
+  "naturalist.midnightconfig.sparrowSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Sparrows spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにスズメがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.tortoiseRemoved": {
+    "en": "§7Remove Tortoise",
+    "ja": "§7リクガメを削除"
+  },
+  "naturalist.midnightconfig.tortoiseRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Tortoises will not spawn, and existing Tortoises will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとリクガメはスポーンしなくなり、既存のリクガメも除去されます。"
+  },
+  "naturalist.midnightconfig.tortoiseSpawnMaxGroupSize": {
+    "en": "§7§oTortoise Maximum Group Size",
+    "ja": "§7§oリクガメの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.tortoiseSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Tortoises that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるリクガメの最大数。"
+  },
+  "naturalist.midnightconfig.tortoiseSpawnMinGroupSize": {
+    "en": "§7§oTortoise Minimum Group Size",
+    "ja": "§7§oリクガメの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.tortoiseSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Tortoises that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるリクガメの最小数。"
+  },
+  "naturalist.midnightconfig.tortoiseSpawnWeight": {
+    "en": "§9Tortoise Spawn Weight",
+    "ja": "§9リクガメのスポーン重み"
+  },
+  "naturalist.midnightconfig.tortoiseSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Tortoises spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにリクガメがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.vultureRemoved": {
+    "en": "§7Remove Vulture",
+    "ja": "§7ハゲワシを削除"
+  },
+  "naturalist.midnightconfig.vultureRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Vultures will not spawn, and existing Vultures will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとハゲワシはスポーンしなくなり、既存のハゲワシも除去されます。"
+  },
+  "naturalist.midnightconfig.vultureSpawnMaxGroupSize": {
+    "en": "§7§oVulture Maximum Group Size",
+    "ja": "§7§oハゲワシの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.vultureSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Vultures that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるハゲワシの最大数。"
+  },
+  "naturalist.midnightconfig.vultureSpawnMinGroupSize": {
+    "en": "§7§oVulture Minimum Group Size",
+    "ja": "§7§oハゲワシの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.vultureSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Vultures that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるハゲワシの最小数。"
+  },
+  "naturalist.midnightconfig.vultureSpawnWeight": {
+    "en": "§9Vulture Spawn Weight",
+    "ja": "§9ハゲワシのスポーン重み"
+  },
+  "naturalist.midnightconfig.vultureSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Vultures spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにハゲワシがスポーンする確率。"
+  },
+  "naturalist.midnightconfig.zebraRemoved": {
+    "en": "§7Remove Zebra",
+    "ja": "§7シマウマを削除"
+  },
+  "naturalist.midnightconfig.zebraRemoved.tooltip": {
+    "en": "§8§o[?]§7§o If set to 'Yes', Zebras will not spawn, and existing Zebras will be removed.",
+    "ja": "§8§o[?]§7§o「はい」に設定するとシマウマはスポーンしなくなり、既存のシマウマも除去されます。"
+  },
+  "naturalist.midnightconfig.zebraSpawnMaxGroupSize": {
+    "en": "§7§oZebra Maximum Group Size",
+    "ja": "§7§oシマウマの最大グループサイズ"
+  },
+  "naturalist.midnightconfig.zebraSpawnMaxGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The maximum number of Zebras that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるシマウマの最大数。"
+  },
+  "naturalist.midnightconfig.zebraSpawnMinGroupSize": {
+    "en": "§7§oZebra Minimum Group Size",
+    "ja": "§7§oシマウマの最小グループサイズ"
+  },
+  "naturalist.midnightconfig.zebraSpawnMinGroupSize.tooltip": {
+    "en": "§8§o[?]§7§o The minimum number of Zebras that can spawn in a group.",
+    "ja": "§8§o[?]§7§o 1グループでスポーンできるシマウマの最小数。"
+  },
+  "naturalist.midnightconfig.zebraSpawnWeight": {
+    "en": "§9Zebra Spawn Weight",
+    "ja": "§9シマウマのスポーン重み"
+  },
+  "naturalist.midnightconfig.zebraSpawnWeight.tooltip": {
+    "en": "§8§o[?]§7§o The chance of Zebras spawning in the world.",
+    "ja": "§8§o[?]§7§o ワールドにシマウマがスポーンする確率。"
+  },
+  "naturalist.subtitles.entity.alligator.ambient": {
+    "en": "Alligator bellows",
+    "en_changed": false,
+    "ja": "アリゲーターが鳴く"
+  },
+  "naturalist.subtitles.entity.alligator.ambient_baby": {
+    "en": "Alligator baby chirps",
+    "en_changed": false,
+    "ja": "アリゲーターの子供が鳴く"
+  },
+  "naturalist.subtitles.entity.alligator.death": {
+    "en": "Alligator dies",
+    "en_changed": false,
+    "ja": "アリゲーターが死ぬ"
+  },
+  "naturalist.subtitles.entity.alligator.egg_break": {
+    "en": "Alligator egg breaks",
+    "en_changed": false,
+    "ja": "アリゲーターの卵が割れる"
+  },
+  "naturalist.subtitles.entity.alligator.egg_crack": {
+    "en": "Alligator egg cracks",
+    "en_changed": false,
+    "ja": "アリゲーターの卵にひびが入る"
+  },
+  "naturalist.subtitles.entity.alligator.egg_hatch": {
+    "en": "Alligator egg hatches",
+    "en_changed": false,
+    "ja": "アリゲーターの卵が孵化する"
+  },
+  "naturalist.subtitles.entity.alligator.hurt": {
+    "en": "Alligator hurts",
+    "en_changed": false,
+    "ja": "アリゲーターがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.bass.flop": {
+    "en": "Bass flops",
+    "en_changed": false,
+    "ja": "バスが跳ねる"
+  },
+  "naturalist.subtitles.entity.bear.ambient": {
+    "en": "Brown Bear groans",
+    "en_changed": false,
+    "ja": "ハイイログマがうなる"
+  },
+  "naturalist.subtitles.entity.bear.ambient_baby": {
+    "en": "Brown Bear cub hums",
+    "en_changed": false,
+    "ja": "子グマがうなる"
+  },
+  "naturalist.subtitles.entity.bear.death": {
+    "en": "Brown Bear dies",
+    "en_changed": false,
+    "ja": "ハイイログマが死ぬ"
+  },
+  "naturalist.subtitles.entity.bear.eat": {
+    "en": "Brown Bear eats",
+    "en_changed": false,
+    "ja": "ハイイログマが食べる"
+  },
+  "naturalist.subtitles.entity.bear.hurt": {
+    "en": "Brown Bear hurts",
+    "en_changed": false,
+    "ja": "ハイイログマが傷つく"
+  },
+  "naturalist.subtitles.entity.bear.hurt_baby": {
+    "en": "Brown Bear cub hurts",
+    "en_changed": false,
+    "ja": "子グマが傷つく"
+  },
+  "naturalist.subtitles.entity.bear.sleep": {
+    "en": "Brown Bear snores",
+    "en_changed": false,
+    "ja": "ハイイログマがいびきをかく"
+  },
+  "naturalist.subtitles.entity.bear.sniff": {
+    "en": "Brown Bear sniffs",
+    "en_changed": false,
+    "ja": "ハイイログマがにおいを嗅ぐ"
+  },
+  "naturalist.subtitles.entity.bear.spit": {
+    "en": "Brown Bear spits",
+    "en_changed": false,
+    "ja": "ハイイログマが吐き出す"
+  },
+  "naturalist.subtitles.entity.bird.ambient_bluejay": {
+    "en": "Bluejay chirps",
+    "en_changed": false,
+    "ja": "アオカケスが鳴く"
+  },
+  "naturalist.subtitles.entity.bird.ambient_canary": {
+    "en": "Canary chirps",
+    "en_changed": false,
+    "ja": "カナリアが鳴く"
+  },
+  "naturalist.subtitles.entity.bird.ambient_cardinal": {
+    "en": "Cardinal chirps",
+    "en_changed": false,
+    "ja": "カーディナルが鳴く"
+  },
+  "naturalist.subtitles.entity.bird.ambient_finch": {
+    "en": "Finch chirps",
+    "en_changed": false,
+    "ja": "フィンチが鳴く"
+  },
+  "naturalist.subtitles.entity.bird.ambient_robin": {
+    "en": "Robin chirps",
+    "en_changed": false,
+    "ja": "ロビンが鳴く"
+  },
+  "naturalist.subtitles.entity.bird.ambient_sparrow": {
+    "en": "Sparrow chirps",
+    "en_changed": false,
+    "ja": "スズメが鳴く"
+  },
+  "naturalist.subtitles.entity.bird.death": {
+    "en": "Bird dies",
+    "en_changed": false,
+    "ja": "鳥が死ぬ"
+  },
+  "naturalist.subtitles.entity.bird.eat": {
+    "en": "Bird eats",
+    "en_changed": false,
+    "ja": "鳥が食べる"
+  },
+  "naturalist.subtitles.entity.bird.fly": {
+    "en": "Bird flutters",
+    "en_changed": false,
+    "ja": "鳥が羽ばたく"
+  },
+  "naturalist.subtitles.entity.bird.hurt": {
+    "en": "Bird hurts",
+    "en_changed": false,
+    "ja": "鳥がダメージを受ける"
+  },
+  "naturalist.subtitles.entity.boar.ambient": {
+    "en": "Boar grunts",
+    "en_changed": false,
+    "ja": "イノシシが鳴く"
+  },
+  "naturalist.subtitles.entity.boar.death": {
+    "en": "Boar dies",
+    "en_changed": false,
+    "ja": "イノシシが死ぬ"
+  },
+  "naturalist.subtitles.entity.boar.hurt": {
+    "en": "Boar hurts",
+    "en_changed": false,
+    "ja": "イノシシがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.catfish.flop": {
+    "en": "Catfish flops",
+    "en_changed": false,
+    "ja": "ナマズが跳ねる"
+  },
+  "naturalist.subtitles.entity.deer.ambient": {
+    "en": "Deer grunts",
+    "en_changed": false,
+    "ja": "シカが鳴く"
+  },
+  "naturalist.subtitles.entity.deer.ambient_baby": {
+    "en": "Fawn bleats",
+    "en_changed": false,
+    "ja": "子ジカが鳴く"
+  },
+  "naturalist.subtitles.entity.deer.hurt": {
+    "en": "Deer hurts",
+    "en_changed": false,
+    "ja": "シカがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.deer.hurt_baby": {
+    "en": "Fawn hurts",
+    "en_changed": false,
+    "ja": "子ジカが傷つく"
+  },
+  "naturalist.subtitles.entity.dragonfly.loop": {
+    "en": "Dragonfly buzzes",
+    "en_changed": false,
+    "ja": "トンボが飛ぶ"
+  },
+  "naturalist.subtitles.entity.duck.ambient": {
+    "en": "Duck quacks",
+    "en_changed": false,
+    "ja": "カモが鳴く"
+  },
+  "naturalist.subtitles.entity.duck.ambient_baby": {
+    "en": "Duckling quacks",
+    "en_changed": false,
+    "ja": "カモのヒナが鳴く"
+  },
+  "naturalist.subtitles.entity.duck.death": {
+    "en": "Duck dies",
+    "en_changed": false,
+    "ja": "カモが死ぬ"
+  },
+  "naturalist.subtitles.entity.duck.death_baby": {
+    "en": "Duckling dies",
+    "en_changed": false,
+    "ja": "カモのヒナが死ぬ"
+  },
+  "naturalist.subtitles.entity.duck.hurt": {
+    "en": "Duck hurts",
+    "en_changed": false,
+    "ja": "カモがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.duck.hurt_baby": {
+    "en": "Duckling hurts",
+    "en_changed": false,
+    "ja": "カモのヒナがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.duck.step": {
+    "en": "Duck steps",
+    "en_changed": false,
+    "ja": "カモが歩く"
+  },
+  "naturalist.subtitles.entity.elephant.ambient": {
+    "en": "Elephant trumpets",
+    "en_changed": false,
+    "ja": "ゾウが鳴く"
+  },
+  "naturalist.subtitles.entity.elephant.hurt": {
+    "en": "Elephant hurts",
+    "en_changed": false,
+    "ja": "ゾウがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.firefly.death": {
+    "en": "Firefly dies",
+    "en_changed": false,
+    "ja": "ホタルが死ぬ"
+  },
+  "naturalist.subtitles.entity.firefly.hide": {
+    "en": "Firefly hides",
+    "en_changed": false,
+    "ja": "ホタルが隠れる"
+  },
+  "naturalist.subtitles.entity.firefly.hurt": {
+    "en": "Firefly hurts",
+    "en_changed": false,
+    "ja": "ホタルがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.giraffe.ambient": {
+    "en": "Giraffe breathes",
+    "en_changed": false,
+    "ja": "キリンが呼吸する"
+  },
+  "naturalist.subtitles.entity.hippo.ambient": {
+    "en": "Hippo growls",
+    "en_changed": false,
+    "ja": "カバがうなる"
+  },
+  "naturalist.subtitles.entity.hippo.hurt": {
+    "en": "Hippo hurts",
+    "en_changed": false,
+    "ja": "カバがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.hyena.ambient": {
+    "en": "Hyena laughs",
+    "en_changed": false,
+    "ja": "ハイエナが笑う"
+  },
+  "naturalist.subtitles.entity.hyena.death": {
+    "en": "Hyena dies",
+    "en_changed": false,
+    "ja": "ハイエナが死ぬ"
+  },
+  "naturalist.subtitles.entity.hyena.hurt": {
+    "en": "Hyena hurts",
+    "en_changed": false,
+    "ja": "ハイエナがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.lion.ambient": {
+    "en": "Lion growls",
+    "en_changed": false,
+    "ja": "ライオンが唸る"
+  },
+  "naturalist.subtitles.entity.lion.hurt": {
+    "en": "Lion hurts",
+    "en_changed": false,
+    "ja": "ライオンがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.lion.roar": {
+    "en": "Lion roars",
+    "en_changed": false,
+    "ja": "ライオンが吠える"
+  },
+  "naturalist.subtitles.entity.ostrich.ambient": {
+    "en": "Ostrich warbles",
+    "en_changed": false,
+    "ja": "ダチョウが鳴く"
+  },
+  "naturalist.subtitles.entity.ostrich.death": {
+    "en": "Ostrich dies",
+    "en_changed": false,
+    "ja": "ダチョウが死ぬ"
+  },
+  "naturalist.subtitles.entity.ostrich.egg_break": {
+    "en": "Ostrich Egg breaks",
+    "en_changed": false,
+    "ja": "ダチョウの卵が割れる"
+  },
+  "naturalist.subtitles.entity.ostrich.egg_crack": {
+    "en": "Ostrich Egg cracks",
+    "en_changed": false,
+    "ja": "ダチョウの卵にひびが入る"
+  },
+  "naturalist.subtitles.entity.ostrich.egg_hatch": {
+    "en": "Ostrich Egg hatches",
+    "en_changed": false,
+    "ja": "ダチョウの卵が孵化する"
+  },
+  "naturalist.subtitles.entity.ostrich.hurt": {
+    "en": "Ostrich hurts",
+    "en_changed": false,
+    "ja": "ダチョウがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.rhino.ambient": {
+    "en": "Rhino growls",
+    "en_changed": false,
+    "ja": "サイが唸る"
+  },
+  "naturalist.subtitles.entity.rhino.ambient_baby": {
+    "en": "Rhino baby coos",
+    "en_changed": false,
+    "ja": "サイの子供が鳴く"
+  },
+  "naturalist.subtitles.entity.rhino.scrape": {
+    "en": "Rhino scrapes foot",
+    "en_changed": false,
+    "ja": "サイが足をこする"
+  },
+  "naturalist.subtitles.entity.snail.crush": {
+    "en": "Snail crushes",
+    "en_changed": false,
+    "ja": "カタツムリが死ぬ"
+  },
+  "naturalist.subtitles.entity.snail.move": {
+    "en": "Snail inches",
+    "en_changed": false,
+    "ja": "カタツムリがはいずる"
+  },
+  "naturalist.subtitles.entity.snake.hiss": {
+    "en": "Snake hisses",
+    "en_changed": false,
+    "ja": "ヘビが鳴く"
+  },
+  "naturalist.subtitles.entity.snake.hurt": {
+    "en": "Snake hurts",
+    "en_changed": false,
+    "ja": "ヘビがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.snake.rattle": {
+    "en": "Snake rattles",
+    "en_changed": false,
+    "ja": "ヘビがガラガラ音を立てる"
+  },
+  "naturalist.subtitles.entity.tortoise.death": {
+    "en": "Tortoise dies",
+    "ja": "リクガメが死ぬ"
+  },
+  "naturalist.subtitles.entity.tortoise.egg_break": {
+    "en": "Tortoise egg breaks",
+    "en_changed": false,
+    "ja": "リグガメの卵が割れる"
+  },
+  "naturalist.subtitles.entity.tortoise.egg_crack": {
+    "en": "Tortoise egg cracks",
+    "en_changed": false,
+    "ja": "リグガメの卵にひびが入る"
+  },
+  "naturalist.subtitles.entity.tortoise.egg_hatch": {
+    "en": "Tortoise egg hatches",
+    "en_changed": false,
+    "ja": "リグガメの卵が孵化する"
+  },
+  "naturalist.subtitles.entity.tortoise.hide": {
+    "en": "Tortoise hides",
+    "ja": "リクガメが甲羅に隠れる"
+  },
+  "naturalist.subtitles.entity.tortoise.hurt": {
+    "en": "Tortoise hurts",
+    "ja": "リクガメがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.tortoise.shell_block": {
+    "en": "Tortoise shell blocks",
+    "ja": "リクガメが甲羅で防ぐ"
+  },
+  "naturalist.subtitles.entity.tortoise.thud": {
+    "en": "Tortoise thuds",
+    "ja": "リクガメがドスンと音を立てる"
+  },
+  "naturalist.subtitles.entity.vulture.ambient": {
+    "en": "Vulture squawks",
+    "en_changed": false,
+    "ja": "ハゲワシが鳴く"
+  },
+  "naturalist.subtitles.entity.vulture.death": {
+    "en": "Vulture dies",
+    "en_changed": false,
+    "ja": "ハゲワシが死ぬ"
+  },
+  "naturalist.subtitles.entity.vulture.hurt": {
+    "en": "Vulture hurts",
+    "en_changed": false,
+    "ja": "ハゲワシがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.zebra.ambient": {
+    "en": "Zebra brays",
+    "en_changed": false,
+    "ja": "シマウマが鳴く"
+  },
+  "naturalist.subtitles.entity.zebra.angry": {
+    "en": "Zebra whinnies",
+    "en_changed": false,
+    "ja": "シマウマがいななく"
+  },
+  "naturalist.subtitles.entity.zebra.breathe": {
+    "en": "Zebra breathes",
+    "en_changed": false,
+    "ja": "シマウマが鳴く"
+  },
+  "naturalist.subtitles.entity.zebra.death": {
+    "en": "Zebra dies",
+    "en_changed": false,
+    "ja": "シマウマが死ぬ"
+  },
+  "naturalist.subtitles.entity.zebra.eat": {
+    "en": "Zebra eats",
+    "en_changed": false,
+    "ja": "シマウマが食べる"
+  },
+  "naturalist.subtitles.entity.zebra.hurt": {
+    "en": "Zebra hurts",
+    "en_changed": false,
+    "ja": "シマウマがダメージを受ける"
+  },
+  "naturalist.subtitles.entity.zebra.jump": {
+    "en": "Zebra jumps",
+    "en_changed": false,
+    "ja": "シマウマが跳ぶ"
+  },
+  "naturalist.subtitles.item.bucket.empty_snail": {
+    "en": "Bucket empties snail",
+    "en_changed": false,
+    "ja": "バケツからカタツムリが出る"
+  },
+  "naturalist.subtitles.item.bucket.fill_snail": {
+    "en": "Snail scooped",
+    "en_changed": false,
+    "ja": "カタツムリをすくう"
+  },
+  "tooltip.naturalist.blue_morpho": {
+    "en": "Blue Morpho",
+    "en_changed": false,
+    "ja": "モルフォチョウ"
+  },
+  "tooltip.naturalist.cabbage_white": {
+    "en": "Cabbage White",
+    "en_changed": false,
+    "ja": "モンシロチョウ"
+  },
+  "tooltip.naturalist.clouded_yellow": {
+    "en": "Clouded Yellow",
+    "en_changed": false,
+    "ja": "モンキチョウ"
+  },
+  "tooltip.naturalist.domestic_silk": {
+    "en": "Domestic Silk",
+    "en_changed": false,
+    "ja": "カイコ"
+  },
+  "tooltip.naturalist.monarch": {
+    "en": "Monarch",
+    "en_changed": false,
+    "ja": "オオカバマダラ"
+  },
+  "tooltip.naturalist.polyphemus": {
+    "en": "Polyphemus",
+    "en_changed": false,
+    "ja": "ヤママユガ"
+  },
+  "tooltip.naturalist.swallowtail": {
+    "en": "Swallowtail",
+    "en_changed": false,
+    "ja": "アゲハチョウ"
+  }
+}

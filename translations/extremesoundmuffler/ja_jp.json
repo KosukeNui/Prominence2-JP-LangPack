@@ -1,0 +1,273 @@
+{
+  "inventory.btn": {
+    "en": "Muffler",
+    "en_changed": false,
+    "ja": "SEを消音"
+  },
+  "key.open_muffler_gui": {
+    "en": "Open sound muffler screen",
+    "en_changed": false,
+    "ja": "サウンド消音メニューを開く"
+  },
+  "log.error.loadAnchorList": {
+    "en": "ESM: Error loading Anchor list:\\n %s",
+    "ja": "ESM: アンカーリストの読み込みエラー:\\n %s"
+  },
+  "log.error.loadMuffledList": {
+    "en": "ESM: Error loading the muffled sounds list:\\n %s",
+    "ja": "ESM: 消音サウンドリストの読み込みエラー:\\n %s"
+  },
+  "log.error.saveAnchorList": {
+    "en": "ESM: Error saving the Anchor list\\n %s",
+    "ja": "ESM: アンカーリストの保存エラー\\n %s"
+  },
+  "log.error.saveMuffledList": {
+    "en": "ESM: Error saving the muffled sounds list:\\n %s",
+    "ja": "ESM: 消音サウンドリストの保存エラー:\\n %s"
+  },
+  "log.warn.loadAnchorList": {
+    "en": "ESM: Anchor list not found; Creating empty Anchor list",
+    "ja": "ESM: アンカーリストが見つかりません。空のアンカーリストを作成します"
+  },
+  "log.warn.loadMuffledList": {
+    "en": "ESM: Muffled list not found; Creating empty Muffled list",
+    "ja": "ESM: 消音リストが見つかりません。空の消音リストを作成します"
+  },
+  "main_screen.btn.accept": {
+    "en": "Accept",
+    "en_changed": false,
+    "ja": "決定"
+  },
+  "main_screen.btn.anchors.disabled": {
+    "en": "Anchors are disabled!",
+    "en_changed": false,
+    "ja": "アンカーは無効化されています"
+  },
+  "main_screen.btn.anchors.edit": {
+    "en": "Edit Anchor",
+    "en_changed": false,
+    "ja": "アンカーを編集"
+  },
+  "main_screen.btn.anchors.set": {
+    "en": "Set Anchor",
+    "en_changed": false,
+    "ja": "アンカーをセット"
+  },
+  "main_screen.btn.anchors.set_message": {
+    "en": "Set the anchor first",
+    "en_changed": false,
+    "ja": "先にアンカーをセットしてください"
+  },
+  "main_screen.btn.anchors.set_range": {
+    "en": "Range: 1 - %s",
+    "en_changed": false,
+    "ja": "半径: 1 - %s"
+  },
+  "main_screen.btn.anchors.set_title": {
+    "en": "Change Anchor title",
+    "en_changed": false,
+    "ja": "アンカーの名前を変更"
+  },
+  "main_screen.btn.cancel": {
+    "en": "Cancel",
+    "en_changed": false,
+    "ja": "ｷｬﾝｾﾙ"
+  },
+  "main_screen.btn.csl.all": {
+    "en": "All",
+    "en_changed": false,
+    "ja": "すべて"
+  },
+  "main_screen.btn.csl.muffled": {
+    "en": "Muffled",
+    "en_changed": false,
+    "ja": "消音中"
+  },
+  "main_screen.btn.csl.recent": {
+    "en": "Recent",
+    "en_changed": false,
+    "ja": "最近"
+  },
+  "main_screen.btn.csl.tooltip": {
+    "en": "Showing %s sounds",
+    "en_changed": false,
+    "ja": "%sのサウンドを表示中"
+  },
+  "main_screen.btn.delete.anchor": {
+    "en": "Delete Anchor",
+    "en_changed": false,
+    "ja": "アンカーを削除"
+  },
+  "main_screen.btn.delete.list": {
+    "en": "Delete Muffled List",
+    "en_changed": false,
+    "ja": "サウンド履歴を削除"
+  },
+  "main_screen.btn.delete.sounds": {
+    "en": "Delete muffled sounds",
+    "en_changed": false,
+    "ja": "全ての消音を削除"
+  },
+  "main_screen.btn.next_sounds": {
+    "en": "Next Sounds",
+    "en_changed": false,
+    "ja": "次のサウンドへ"
+  },
+  "main_screen.btn.previous_sounds": {
+    "en": "Previous Sounds",
+    "en_changed": false,
+    "ja": "前のサウンドへ"
+  },
+  "main_screen.btn.tms.start": {
+    "en": "Start muffling",
+    "en_changed": false,
+    "ja": "消音を開始"
+  },
+  "main_screen.btn.tms.stop": {
+    "en": "Stop muffling",
+    "en_changed": false,
+    "ja": "消音を停止"
+  },
+  "main_screen.empty": {
+    "en": "Nothing to show here yet..",
+    "en_changed": false,
+    "ja": "項目なし"
+  },
+  "main_screen.main_title": {
+    "en": "ESM - Main Screen",
+    "en_changed": false,
+    "ja": "ESM - 全体"
+  },
+  "main_screen.side_screen.dimension": {
+    "en": "Dimension: %s",
+    "en_changed": false,
+    "ja": "世界: %s"
+  },
+  "main_screen.side_screen.radius": {
+    "en": "Radius: %s",
+    "en_changed": false,
+    "ja": "半径: %s"
+  },
+  "main_screen.side_screen.radius_edit": {
+    "en": "Radius: ",
+    "en_changed": false,
+    "ja": "半径: "
+  },
+  "main_screen.side_screen.title": {
+    "en": "Title: ",
+    "en_changed": false,
+    "ja": "名前: "
+  },
+  "main_screen.side_screen.x": {
+    "en": "X: %s",
+    "ja": "X: %s"
+  },
+  "main_screen.side_screen.y": {
+    "en": "Y: %s",
+    "ja": "Y: %s"
+  },
+  "main_screen.side_screen.z": {
+    "en": "Z: %s",
+    "ja": "Z: %s"
+  },
+  "main_screen.tip": {
+    "en": "Tip: %s",
+    "en_changed": false,
+    "ja": "ヒント: %s"
+  },
+  "slider.btn.muffler.muffle": {
+    "en": "Muffle sound",
+    "en_changed": false,
+    "ja": "サウンドを消音"
+  },
+  "slider.btn.muffler.unmuffle": {
+    "en": "Unmuffle sound",
+    "en_changed": false,
+    "ja": "消音を解除"
+  },
+  "slider.btn.play.play_sound": {
+    "en": "Play/Stop sound",
+    "en_changed": false,
+    "ja": "サウンドを再生／停止"
+  },
+  "slider.btn.volume": {
+    "en": "Volume: %s",
+    "en_changed": false,
+    "ja": "音量: %s"
+  },
+  "tip.change_volume": {
+    "en": "You can change the volume of muffled sounds by dragging the slider",
+    "en_changed": false,
+    "ja": "消音したサウンドのスライダーをドラッグすると、 個別に音量を調節できます。"
+  },
+  "tip.dark_theme": {
+    "en": "You can set the dark theme in the config",
+    "en_changed": false,
+    "ja": "設定からダークテーマに変更できます。"
+  },
+  "tip.disable": {
+    "en": "You can disable these tips in the config",
+    "en_changed": false,
+    "ja": "このヒントは設定で非表示にできます。"
+  },
+  "tip.inv_button": {
+    "en": "You can move the inventory button by holding the RMB over the button and dragging it around",
+    "en_changed": false,
+    "ja": "インベントリの消音ボタンは 右クリックでドラッグして動かせます。"
+  },
+  "tip.inv_button_disable": {
+    "en": "You can disable and enable the muffler button on your inventory screen in the config",
+    "en_changed": false,
+    "ja": "インベントリの消音ボタンは設定で非表示にできます。"
+  },
+  "tip.left_buttons": {
+    "en": "You can change the side of the Muffler and Play buttons to the left in the config",
+    "en_changed": false,
+    "ja": "設定で消音と再生ボタンの位置を左側に変更できます。"
+  },
+  "tip.modify_anchors": {
+    "en": "Once you've set the Anchors, you can click the marker button to move the position at any time.",
+    "en_changed": false,
+    "ja": "アンカーを設定したあとでも、マーカーボタンを クリックするとアンカーの場所を変更できます。"
+  },
+  "tip.modify_anchors_2": {
+    "en": "You can change the name and range of the Anchors once you've set the position",
+    "en_changed": false,
+    "ja": "「アンカーを編集」ボタンから、 アンカーの名前と範囲を変更できます。"
+  },
+  "tip.no_anchors": {
+    "en": "You can disable the Anchors in the config",
+    "en_changed": false,
+    "ja": "設定でアンカー機能を無効にできます。"
+  },
+  "tip.play_sound": {
+    "en": "You can play any sound by pressing the corresponding Play sound button",
+    "en_changed": false,
+    "ja": "どのサウンドも再生ボタンを押すと試聴できます。"
+  },
+  "tip.reset_recent_sounds": {
+    "en": "Hold Shift on the \"Recent\" sounds screen and click the trash button to clear the recent sounds list",
+    "en_changed": false,
+    "ja": "「最近」の画面でShiftキーを押しながらゴミ箱ボタンを クリックすると、最近のサウンド履歴が消去されます。"
+  },
+  "tip.set_anchors": {
+    "en": "Click any of the Anchor buttons (the numbered ones) and then click the marker like button (in the right) to set the Anchor position",
+    "en_changed": false,
+    "ja": "アンカーボタン（上部の番号付きボタン）を クリックし、右側のマーカーボタンをクリックすると アンカーを設定できます。"
+  },
+  "tip.sound_blacklist": {
+    "en": "You can blacklist sounds in the config",
+    "en_changed": false,
+    "ja": "設定からサウンド一覧のブラックリストを設定できます。"
+  },
+  "tip.unmuffle": {
+    "en": "You can stop muffling all the selected sounds by pressing the Stop muffling sounds button, press it again to resume the muffling",
+    "en_changed": false,
+    "ja": "「消音を停止」ボタンを押すと、選択したサウンドの消音を停止できます。もう一度押すと消音を再開します。"
+  },
+  "tip.use_anchors": {
+    "en": "Anchors (the top 10 buttons) are used to muffle sounds in a selected area",
+    "en_changed": false,
+    "ja": "アンカー（上部の番号付きボタン）は、 指定した範囲のサウンドを消音することができます。"
+  }
+}

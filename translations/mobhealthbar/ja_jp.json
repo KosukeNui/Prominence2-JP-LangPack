@@ -1,0 +1,32 @@
+{
+  "key.mobhealthbar.category": {
+    "en": "YDM's Mob Health Bar",
+    "en_changed": false,
+    "ja": "YDM's Mob Health Bar"
+  },
+  "key.mobhealthbar.chooser": {
+    "en": "Health Bar Selector",
+    "en_changed": false,
+    "ja": "HPバーセレクター"
+  },
+  "mobhealthbar.hpbarchooser": {
+    "en": "Choose Health Bar",
+    "en_changed": false,
+    "ja": "HPバーを選択"
+  },
+  "mobhealthbar.menu.next": {
+    "en": "",
+    "en_changed": false,
+    "ja": ""
+  },
+  "mobhealthbar.menu.previous": {
+    "en": "",
+    "en_changed": false,
+    "ja": ""
+  },
+  "mobhealthbar.menu.toggle_hb_bars": {
+    "en": "",
+    "en_changed": false,
+    "ja": ""
+  }
+}

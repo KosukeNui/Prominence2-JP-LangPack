@@ -1,0 +1,23 @@
+# Steam 'n' Rails (railways) 専用翻訳システム
+#
+# Chippedと同様、「色×素材(ロコメタル)×装飾バリエーション」の組み合わせ生成MOD
+# （ボイラー・ドア・窓・トラップドア等の列車部品を色/素材違いで大量生成）。
+# 加えて、他MOD由来の木材種（線路の枕木等に使用、フィクション樹種を含む）も
+# 単語集として収録している。
+#
+# 翻訳方式: phase1/translate_steamrails.py の WORD辞書（単語対訳）+
+# TOOLTIP_OVERRIDE辞書（tooltip等の完成文）でphase3/railways/ja_jp.jsonを生成。
+#
+# ============================================================
+# レビュー対象ファイル（未レビュー、status: pending）
+# ============================================================
+# - glossary-railways-word.yaml （239語、色・ロコメタル部品名・木材種等の単語対訳）
+# - phase3/railways/review.yaml （95件、tooltip/advancement/GUI文言の完成訳）
+#
+# 既知の限界:
+# - フィクション樹種（Bulbis, Cika, Embur, Skyris, Sythian等、由来MOD不明）は
+#   カタカナ音訳で仮対応。由来MODが判明・翻訳され次第、そちらの訳語に統一する。
+# - 拡張塗装カラー（Chartreuse, Ochrum, Scorchia等）はCreate系mod共通の可能性が
+#   あるため、他のCreate系アドオン翻訳時にも同じ訳語を使うこと。
+#
+# レビュー後、revised_ja に修正案があれば記入しstatus: approved/rejectedに更新してください。

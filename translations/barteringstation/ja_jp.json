@@ -1,0 +1,14 @@
+{
+  "block.barteringstation.bartering_station": {
+    "en": "Bartering Station",
+    "ja": "物々交換所"
+  },
+  "container.barteringstation.bartering_station": {
+    "en": "Bartering Station",
+    "ja": "物々交換所"
+  },
+  "gui.barteringstation.bartering_station.piglins": {
+    "en": "Found %s piglin(s) nearby for bartering",
+    "ja": "近くに物々交換可能なピグリンが%s体見つかりました"
+  }
+}

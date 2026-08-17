@@ -1,0 +1,1070 @@
+{
+  "block.yigd.grave": {
+    "en": "Grave",
+    "en_changed": false,
+    "ja": "墓"
+  },
+  "button.yigd.gui.delete": {
+    "en": "Delete",
+    "ja": "削除"
+  },
+  "button.yigd.gui.hide_deleted_items": {
+    "en": "Hiding Destroyed Items",
+    "ja": "破壊済みアイテムを隠す"
+  },
+  "button.yigd.gui.hide_dropped_items": {
+    "en": "Hiding Dropped Items",
+    "ja": "ドロップ済みアイテムを隠す"
+  },
+  "button.yigd.gui.hide_grave_items": {
+    "en": "Hiding Grave Items",
+    "ja": "墓のアイテムを隠す"
+  },
+  "button.yigd.gui.hide_soulbound_items": {
+    "en": "Hiding Soulbound Items",
+    "ja": "ソウルバウンドアイテムを隠す"
+  },
+  "button.yigd.gui.hiding_claimed": {
+    "en": "Hiding claimed graves",
+    "ja": "回収済みの墓を隠す"
+  },
+  "button.yigd.gui.hiding_destroyed": {
+    "en": "Hiding destroyed graves",
+    "ja": "破壊済みの墓を隠す"
+  },
+  "button.yigd.gui.hiding_status": {
+    "en": "Hiding grave statuses",
+    "ja": "墓の状態を隠す"
+  },
+  "button.yigd.gui.hiding_unclaimed": {
+    "en": "Hiding unclaimed graves",
+    "ja": "未回収の墓を隠す"
+  },
+  "button.yigd.gui.locked": {
+    "en": "Locked",
+    "ja": "ロック中"
+  },
+  "button.yigd.gui.obtain_compass": {
+    "en": "Create Grave Compass",
+    "ja": "墓のコンパスを作成"
+  },
+  "button.yigd.gui.obtain_keys": {
+    "en": "Create Grave Key",
+    "ja": "墓の鍵を作成"
+  },
+  "button.yigd.gui.restore": {
+    "en": "Restore",
+    "ja": "復元"
+  },
+  "button.yigd.gui.rob": {
+    "en": "Rob",
+    "ja": "略奪"
+  },
+  "button.yigd.gui.showing_status": {
+    "en": "Showing grave statuses",
+    "ja": "墓の状態を表示"
+  },
+  "button.yigd.gui.showing_with_claimed": {
+    "en": "Showing players with claimed graves",
+    "ja": "回収済みの墓を持つプレイヤーを表示"
+  },
+  "button.yigd.gui.showing_with_data": {
+    "en": "Showing players with stored grave data",
+    "ja": "墓データを保持するプレイヤーを表示"
+  },
+  "button.yigd.gui.showing_with_destroyed": {
+    "en": "Showing players with destroyed graves",
+    "ja": "破壊済みの墓を持つプレイヤーを表示"
+  },
+  "button.yigd.gui.showing_with_unclaimed": {
+    "en": "Showing players with unclaimed graves",
+    "ja": "未回収の墓を持つプレイヤーを表示"
+  },
+  "button.yigd.gui.unlocked": {
+    "en": "Unlocked",
+    "ja": "ロック解除中"
+  },
+  "button.yigd.gui.view_deleted_items": {
+    "en": "Viewing Destroyed Items",
+    "ja": "破壊済みアイテムを表示"
+  },
+  "button.yigd.gui.view_dropped_items": {
+    "en": "Viewing Dropped Items",
+    "ja": "ドロップ済みアイテムを表示"
+  },
+  "button.yigd.gui.view_grave_items": {
+    "en": "Viewing Grave Items",
+    "ja": "墓のアイテムを表示"
+  },
+  "button.yigd.gui.view_soulbound_items": {
+    "en": "Viewing Soulbound Items",
+    "ja": "ソウルバウンドアイテムを表示"
+  },
+  "button.yigd.gui.viewing_claimed": {
+    "en": "Viewing claimed graves",
+    "ja": "回収済みの墓を表示中"
+  },
+  "button.yigd.gui.viewing_destroyed": {
+    "en": "Viewing destroyed graves",
+    "ja": "破壊済みの墓を表示中"
+  },
+  "button.yigd.gui.viewing_unclaimed": {
+    "en": "Viewing unclaimed graves",
+    "ja": "未回収の墓を表示中"
+  },
+  "enchantment.yigd.death_sight": {
+    "en": "Death Sight",
+    "en_changed": false,
+    "ja": "死の視"
+  },
+  "enchantment.yigd.death_sight.desc": {
+    "en": "Graves will be highlighted to you",
+    "en_changed": false,
+    "ja": "墓の透視を発動する"
+  },
+  "enchantment.yigd.soulbound": {
+    "en": "Soulbound",
+    "en_changed": false,
+    "ja": "ソウルバウンド"
+  },
+  "enchantment.yigd.soulbound.desc": {
+    "en": "Keep your items when you die and respawn",
+    "en_changed": false,
+    "ja": "死を超えてアイテムを保持する"
+  },
+  "item.yigd.death_scroll": {
+    "en": "Death Scroll",
+    "en_changed": false,
+    "ja": "死の巻物"
+  },
+  "item.yigd.grave_compass": {
+    "en": "Grave Compass",
+    "en_changed": false,
+    "ja": "墓のコンパス"
+  },
+  "item.yigd.grave_key": {
+    "en": "Grave Key",
+    "en_changed": false,
+    "ja": "墓の鍵"
+  },
+  "text.autoconfig.yigd.option.EffectConfig": {
+    "en": "Effect",
+    "ja": "効果"
+  },
+  "text.autoconfig.yigd.option.EffectConfig.effectLevel": {
+    "en": "Level",
+    "ja": "レベル"
+  },
+  "text.autoconfig.yigd.option.EffectConfig.effectName": {
+    "en": "Effect Name",
+    "ja": "効果名"
+  },
+  "text.autoconfig.yigd.option.EffectConfig.effectTime": {
+    "en": "Duration",
+    "ja": "持続時間"
+  },
+  "text.autoconfig.yigd.option.EffectConfig.showBubbles": {
+    "en": "Show Bubbles",
+    "ja": "泡を表示"
+  },
+  "text.autoconfig.yigd.option.ExtraItemDrop": {
+    "en": "Item",
+    "ja": "アイテム"
+  },
+  "text.autoconfig.yigd.option.ExtraItemDrop.count": {
+    "en": "Amount",
+    "ja": "個数"
+  },
+  "text.autoconfig.yigd.option.ExtraItemDrop.itemId": {
+    "en": "Item ID",
+    "ja": "アイテムID"
+  },
+  "text.autoconfig.yigd.option.ExtraItemDrop.itemNbt": {
+    "en": "Item NBT",
+    "ja": "アイテムNBT"
+  },
+  "text.autoconfig.yigd.option.MapEntry": {
+    "en": "Element",
+    "ja": "要素"
+  },
+  "text.autoconfig.yigd.option.MapEntry.key": {
+    "en": "World ID",
+    "ja": "ワールドID"
+  },
+  "text.autoconfig.yigd.option.MapEntry.value": {
+    "en": "Block ID",
+    "ja": "ブロックID"
+  },
+  "text.autoconfig.yigd.option.commandConfig": {
+    "en": "Command Config",
+    "ja": "コマンド設定"
+  },
+  "text.autoconfig.yigd.option.commandConfig.basePermissionLevel": {
+    "en": "Base Permission Level",
+    "ja": "基本権限レベル"
+  },
+  "text.autoconfig.yigd.option.commandConfig.deletePermissionLevel": {
+    "en": "Delete Permission Level",
+    "ja": "削除権限レベル"
+  },
+  "text.autoconfig.yigd.option.commandConfig.mainCommand": {
+    "en": "Mod Core Command",
+    "ja": "MOD本体のコマンド"
+  },
+  "text.autoconfig.yigd.option.commandConfig.restorePermissionLevel": {
+    "en": "Restore Permission Level",
+    "ja": "復元権限レベル"
+  },
+  "text.autoconfig.yigd.option.commandConfig.robPermissionLevel": {
+    "en": "Rob Permission Level",
+    "ja": "略奪権限レベル"
+  },
+  "text.autoconfig.yigd.option.commandConfig.unlockPermissionLevel": {
+    "en": "Unlock Permission Level",
+    "ja": "ロック解除権限レベル"
+  },
+  "text.autoconfig.yigd.option.commandConfig.viewAllPermissionLevel": {
+    "en": "View All (Moderate) Permission Level",
+    "ja": "全表示（中）権限レベル"
+  },
+  "text.autoconfig.yigd.option.commandConfig.viewLatestPermissionLevel": {
+    "en": "View Latest Permission Level",
+    "ja": "最新表示権限レベル"
+  },
+  "text.autoconfig.yigd.option.commandConfig.viewSelfPermissionLevel": {
+    "en": "View Self Permission Level",
+    "ja": "自己表示権限レベル"
+  },
+  "text.autoconfig.yigd.option.commandConfig.viewUserPermissionLevel": {
+    "en": "View User Permission Level",
+    "ja": "他者表示権限レベル"
+  },
+  "text.autoconfig.yigd.option.commandConfig.whitelistPermissionLevel": {
+    "en": "Whitelist Permission Level",
+    "ja": "ホワイトリスト権限レベル"
+  },
+  "text.autoconfig.yigd.option.compatConfig": {
+    "en": "Mod Compatibility Config",
+    "ja": "MOD互換性設定"
+  },
+  "text.autoconfig.yigd.option.compatConfig.defaultAccessoriesDropRule": {
+    "en": "Default Drop Rule for Items in Accessories Slots",
+    "ja": "アクセサリースロットのアイテムのデフォルトドロップルール"
+  },
+  "text.autoconfig.yigd.option.compatConfig.defaultBeansBackpacksDropRule": {
+    "en": "Default Drop Rule for All Beans Backpacks Items",
+    "ja": "全Beans Backpacksアイテムのデフォルトドロップルール"
+  },
+  "text.autoconfig.yigd.option.compatConfig.defaultInventorioDropRule": {
+    "en": "Default Drop Rule for Items in Inventorio Inventory",
+    "ja": "Inventorioインベントリのアイテムのデフォルトドロップルール"
+  },
+  "text.autoconfig.yigd.option.compatConfig.defaultLevelzDropRule": {
+    "en": "Default Drop Rule for LevelZ EXP",
+    "ja": "LevelZ経験値のデフォルトドロップルール"
+  },
+  "text.autoconfig.yigd.option.compatConfig.defaultNumismaticDropRule": {
+    "en": "Default Drop Rule for Numismatic Overhaul Coins",
+    "ja": "Numismatic Overhaulコインのデフォルトドロップルール"
+  },
+  "text.autoconfig.yigd.option.compatConfig.defaultOriginsDropRule": {
+    "en": "Default Drop Rule for Items in Origins Inventory",
+    "ja": "Originsインベントリのアイテムのデフォルトドロップルール"
+  },
+  "text.autoconfig.yigd.option.compatConfig.defaultTravelersBackpackDropRule": {
+    "en": "Default Drop Rule for Travelers Backpack's Backpack",
+    "ja": "Traveler's Backpackのバックパックのデフォルトドロップルール"
+  },
+  "text.autoconfig.yigd.option.compatConfig.defaultTrinketsDropRule": {
+    "en": "Default Drop Rule for All Trinkets",
+    "ja": "全Trinketsのデフォルトドロップルール"
+  },
+  "text.autoconfig.yigd.option.compatConfig.enableAccessoriesCompat": {
+    "en": "Load Accessories Compat?",
+    "ja": "Accessories互換性を読み込む？"
+  },
+  "text.autoconfig.yigd.option.compatConfig.enableBeansBackpacksCompat": {
+    "en": "Load Beans Backpacks Compat?",
+    "ja": "Beans Backpacks互換性を読み込む？"
+  },
+  "text.autoconfig.yigd.option.compatConfig.enableInventorioCompat": {
+    "en": "Load Inventorio Compat?",
+    "ja": "Inventorio互換性を読み込む？"
+  },
+  "text.autoconfig.yigd.option.compatConfig.enableLevelzCompat": {
+    "en": "Load LevelZ Compat?",
+    "ja": "LevelZ互換性を読み込む？"
+  },
+  "text.autoconfig.yigd.option.compatConfig.enableNumismaticOverhaulCompat": {
+    "en": "Load Numismatic Overhaul Compat?",
+    "ja": "Numismatic Overhaul互換性を読み込む？"
+  },
+  "text.autoconfig.yigd.option.compatConfig.enableOriginsInventoryCompat": {
+    "en": "Load Origins Inventory Compat?",
+    "ja": "Originsインベントリ互換性を読み込む？"
+  },
+  "text.autoconfig.yigd.option.compatConfig.enableProtectionApiCompat": {
+    "en": "Load Common Protection Api Compat?",
+    "ja": "Common Protection API互換性を読み込む？"
+  },
+  "text.autoconfig.yigd.option.compatConfig.enableRespawnObelisksCompat": {
+    "en": "Load Respawn Obelisks Compat?",
+    "ja": "Respawn Obelisks互換性を読み込む？"
+  },
+  "text.autoconfig.yigd.option.compatConfig.enableTravelersBackpackCompat": {
+    "en": "Load Travelers Backpack Compat?",
+    "ja": "Traveler's Backpack互換性を読み込む？"
+  },
+  "text.autoconfig.yigd.option.compatConfig.enableTrinketsCompat": {
+    "en": "Load Trinkets Compat?",
+    "ja": "Trinkets互換性を読み込む？"
+  },
+  "text.autoconfig.yigd.option.compatConfig.standardDropRuleInClaim": {
+    "en": "Default Drop Rule While on Claimed Land",
+    "ja": "クレーム地でのデフォルトドロップルール"
+  },
+  "text.autoconfig.yigd.option.compatConfig.standardDropRuleInOwnClaim": {
+    "en": "Default Drop Rule While on Claimed Land",
+    "ja": "クレーム地でのデフォルトドロップルール"
+  },
+  "text.autoconfig.yigd.option.expConfig": {
+    "en": "EXP Component Config",
+    "ja": "経験値コンポーネント設定"
+  },
+  "text.autoconfig.yigd.option.expConfig.dropBehaviour": {
+    "en": "Drop Behaviour",
+    "ja": "ドロップの挙動"
+  },
+  "text.autoconfig.yigd.option.expConfig.dropPercentage": {
+    "en": "Drop Percentage",
+    "ja": "ドロップ割合"
+  },
+  "text.autoconfig.yigd.option.expConfig.keepPercentage": {
+    "en": "Keep Percentage",
+    "ja": "保持割合"
+  },
+  "text.autoconfig.yigd.option.extraFeatures": {
+    "en": "Extra Features",
+    "ja": "追加機能"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathScroll": {
+    "en": "Death Scroll",
+    "ja": "デススクロール"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathScroll.clickFunction": {
+    "en": "Executed When Used",
+    "ja": "使用時に実行される動作"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathScroll.consumeOnUse": {
+    "en": "Consume When Use",
+    "ja": "使用時に消費"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathScroll.enabled": {
+    "en": "Should Load?",
+    "ja": "読み込むか？"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathScroll.rebindable": {
+    "en": "Rebindable",
+    "ja": "再バインド可能"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathScroll.receiveOnRespawn": {
+    "en": "Receive on Respawn",
+    "ja": "リスポーン時に受け取る"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathScroll.useCooldown": {
+    "en": "Cooldown",
+    "ja": "クールダウン"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathScroll.useTime": {
+    "en": "Charge Time",
+    "ja": "チャージ時間"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathSightEnchant": {
+    "en": "Death Sight Enchant",
+    "ja": "死視のエンチャント"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathSightEnchant.enabled": {
+    "en": "Should Load?",
+    "ja": "読み込むか？"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathSightEnchant.isAvailableForEnchantedBookOffer": {
+    "en": "Possible trade offer?",
+    "ja": "取引で提供される可能性を持たせるか？"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathSightEnchant.isAvailableForRandomSelection": {
+    "en": "Find in enchantment table + on loot items?",
+    "ja": "エンチャント台やお宝アイテムから見つかるようにするか？"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathSightEnchant.isTreasure": {
+    "en": "Generate on loot?",
+    "ja": "お宝として生成されるか？"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathSightEnchant.range": {
+    "en": "Range",
+    "ja": "範囲"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.deathSightEnchant.targets": {
+    "en": "Affected Graves",
+    "ja": "対象となる墓"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.graveCompass": {
+    "en": "Grave Compass",
+    "ja": "墓のコンパス"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.graveCompass.cloneRecoveryCompassWithGUI": {
+    "en": "Clone Recovery Compass with GUI",
+    "ja": "GUIで回収コンパスを複製"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.graveCompass.consumeOnUse": {
+    "en": "Consume on Use",
+    "ja": "使用時に消費"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.graveCompass.deleteWhenUnlinked": {
+    "en": "Delete when Unlinked",
+    "ja": "リンク解除時に削除"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.graveCompass.pointToClosest": {
+    "en": "Point towards closest grave",
+    "ja": "最も近い墓を指す"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.graveCompass.receiveOnRespawn": {
+    "en": "Receive on Respawn",
+    "ja": "リスポーン時に受け取る"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.graveKeys": {
+    "en": "Grave Keys",
+    "ja": "墓の鍵"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.graveKeys.enabled": {
+    "en": "Should Load?",
+    "ja": "読み込むか？"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.graveKeys.obtainableFromGui": {
+    "en": "Obtainable from GUI",
+    "ja": "GUIから入手可能"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.graveKeys.rebindable": {
+    "en": "Rebindable",
+    "ja": "再バインド可能"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.graveKeys.receiveOnRespawn": {
+    "en": "Receive on Respawn",
+    "ja": "リスポーン時に受け取る"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.graveKeys.required": {
+    "en": "Require to Open Graves",
+    "ja": "墓を開くのに必要にする"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.graveKeys.targeting": {
+    "en": "Key Works For",
+    "ja": "鍵が機能する対象"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.soulboundEnchant": {
+    "en": "YiGD Soulbound Enchant",
+    "ja": "YiGD ソウルバウンドのエンチャント"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.soulboundEnchant.enabled": {
+    "en": "Should load?",
+    "ja": "読み込むか？"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.soulboundEnchant.isAvailableForEnchantedBookOffer": {
+    "en": "Possible trade offer?",
+    "ja": "取引で提供される可能性を持たせるか？"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.soulboundEnchant.isAvailableForRandomSelection": {
+    "en": "Find in enchantment table + on loot items?",
+    "ja": "エンチャント台やお宝アイテムから見つかるようにするか？"
+  },
+  "text.autoconfig.yigd.option.extraFeatures.soulboundEnchant.isTreasure": {
+    "en": "Generate on loot?",
+    "ja": "お宝として生成されるか？"
+  },
+  "text.autoconfig.yigd.option.graveConfig": {
+    "en": "Grave Component Config",
+    "ja": "墓コンポーネント設定"
+  },
+  "text.autoconfig.yigd.option.graveConfig.blockUnderGrave": {
+    "en": "Block Under Grave",
+    "ja": "墓の下のブロック"
+  },
+  "text.autoconfig.yigd.option.graveConfig.blockUnderGrave.blockInDimensions": {
+    "en": "Block in Dimensions",
+    "ja": "対象ディメンションのブロック"
+  },
+  "text.autoconfig.yigd.option.graveConfig.blockUnderGrave.enabled": {
+    "en": "Enabled",
+    "ja": "有効"
+  },
+  "text.autoconfig.yigd.option.graveConfig.blockUnderGrave.generateInOwnClaim": {
+    "en": "Generate In Own Claim",
+    "ja": "自分のクレーム地に生成"
+  },
+  "text.autoconfig.yigd.option.graveConfig.blockUnderGrave.generateOnProtectedLand": {
+    "en": "Generate On Protected Land",
+    "ja": "保護された土地に生成"
+  },
+  "text.autoconfig.yigd.option.graveConfig.claimPriority": {
+    "en": "Claim Priority",
+    "ja": "クレームの優先度"
+  },
+  "text.autoconfig.yigd.option.graveConfig.dimensionBlacklist": {
+    "en": "Dimension Blacklist",
+    "ja": "ディメンション除外リスト"
+  },
+  "text.autoconfig.yigd.option.graveConfig.dropFromOldestWhenDeleted": {
+    "en": "Drop Items From Oldest Deleted",
+    "ja": "削除時に最古のものからアイテムをドロップ"
+  },
+  "text.autoconfig.yigd.option.graveConfig.dropGraveBlock": {
+    "en": "Drop Grave Block",
+    "ja": "墓ブロックをドロップ"
+  },
+  "text.autoconfig.yigd.option.graveConfig.dropItemsIfDestroyed": {
+    "en": "Drop Contents of Grave When Destroyed",
+    "ja": "破壊時に墓の中身をドロップ"
+  },
+  "text.autoconfig.yigd.option.graveConfig.dropOnRetrieve": {
+    "en": "Where to Drop Items",
+    "ja": "アイテムをドロップする場所"
+  },
+  "text.autoconfig.yigd.option.graveConfig.enabled": {
+    "en": "Enabled",
+    "ja": "有効"
+  },
+  "text.autoconfig.yigd.option.graveConfig.generateEmptyGraves": {
+    "en": "Generate Empty Graves",
+    "ja": "空の墓を生成"
+  },
+  "text.autoconfig.yigd.option.graveConfig.generateGraveInVoid": {
+    "en": "Generate Grave in Void",
+    "ja": "虚空に墓を生成"
+  },
+  "text.autoconfig.yigd.option.graveConfig.generateOnLastGroundPos": {
+    "en": "Generate Where Last on Ground",
+    "ja": "最後に地面にいた場所に生成"
+  },
+  "text.autoconfig.yigd.option.graveConfig.generateOnlyWithinBorder": {
+    "en": "Generate Only Within World-Border",
+    "ja": "ワールドボーダー内のみ生成"
+  },
+  "text.autoconfig.yigd.option.graveConfig.generationMaxDistance": {
+    "en": "Max Distance Generated From Death Location",
+    "ja": "死亡地点から生成される最大距離"
+  },
+  "text.autoconfig.yigd.option.graveConfig.generationMaxDistance.x": {
+    "en": "X",
+    "ja": "X"
+  },
+  "text.autoconfig.yigd.option.graveConfig.generationMaxDistance.y": {
+    "en": "Y",
+    "ja": "Y"
+  },
+  "text.autoconfig.yigd.option.graveConfig.generationMaxDistance.z": {
+    "en": "Z",
+    "ja": "Z"
+  },
+  "text.autoconfig.yigd.option.graveConfig.graveRobbing": {
+    "en": "Grave Robbing",
+    "ja": "墓の略奪"
+  },
+  "text.autoconfig.yigd.option.graveConfig.graveRobbing.afterTime": {
+    "en": "Can Rob After Time",
+    "ja": "略奪可能になるまでの時間"
+  },
+  "text.autoconfig.yigd.option.graveConfig.graveRobbing.enabled": {
+    "en": "Enabled",
+    "ja": "有効"
+  },
+  "text.autoconfig.yigd.option.graveConfig.graveRobbing.notifyWhenRobbed": {
+    "en": "Notify When Robbed",
+    "ja": "略奪時に通知"
+  },
+  "text.autoconfig.yigd.option.graveConfig.graveRobbing.onlyMurderer": {
+    "en": "Only Allow Killer",
+    "ja": "殺害者のみ許可"
+  },
+  "text.autoconfig.yigd.option.graveConfig.graveRobbing.robPriority": {
+    "en": "Rob Priority",
+    "ja": "略奪の優先度"
+  },
+  "text.autoconfig.yigd.option.graveConfig.graveRobbing.tellWhoRobbed": {
+    "en": "Tell Who Robbed",
+    "ja": "略奪者を知らせる"
+  },
+  "text.autoconfig.yigd.option.graveConfig.graveRobbing.timeUnit": {
+    "en": "Time Unit",
+    "ja": "時間単位"
+  },
+  "text.autoconfig.yigd.option.graveConfig.graveTimeout": {
+    "en": "Grave Timeout",
+    "ja": "墓のタイムアウト"
+  },
+  "text.autoconfig.yigd.option.graveConfig.graveTimeout.afterTime": {
+    "en": "Will Disappear After Time",
+    "ja": "この時間後に消滅する"
+  },
+  "text.autoconfig.yigd.option.graveConfig.graveTimeout.dropContentsOnTimeout": {
+    "en": "Drop Contents on Timeout",
+    "ja": "タイムアウト時に中身をドロップ"
+  },
+  "text.autoconfig.yigd.option.graveConfig.graveTimeout.enabled": {
+    "en": "Enabled",
+    "ja": "有効"
+  },
+  "text.autoconfig.yigd.option.graveConfig.graveTimeout.timeUnit": {
+    "en": "Time Unit",
+    "ja": "時間単位"
+  },
+  "text.autoconfig.yigd.option.graveConfig.ignoredDeathTypes": {
+    "en": "Ignored Death Types",
+    "ja": "無視する死因の種類"
+  },
+  "text.autoconfig.yigd.option.graveConfig.informGraveLocation": {
+    "en": "Inform Grave Location",
+    "ja": "墓の場所を知らせる"
+  },
+  "text.autoconfig.yigd.option.graveConfig.maxBackupsPerPerson": {
+    "en": "Max Backups Per Person",
+    "ja": "1人あたりの最大バックアップ数"
+  },
+  "text.autoconfig.yigd.option.graveConfig.mergeStacksOnRetrieve": {
+    "en": "Merge Retrieved Stacks",
+    "ja": "回収時にスタックをまとめる"
+  },
+  "text.autoconfig.yigd.option.graveConfig.minimumGraveYLevel": {
+    "en": "Minimum Grave Y-Coordinate",
+    "ja": "墓の最小Y座標"
+  },
+  "text.autoconfig.yigd.option.graveConfig.notifyOwnerIfDestroyed": {
+    "en": "Notify Owner If Destroyed",
+    "ja": "破壊時に所有者へ通知"
+  },
+  "text.autoconfig.yigd.option.graveConfig.overrideSpawnProtection": {
+    "en": "Override Spawn Protection",
+    "ja": "スポーン保護を上書き"
+  },
+  "text.autoconfig.yigd.option.graveConfig.persistentGraves": {
+    "en": "Persistent Graves",
+    "ja": "永続的な墓"
+  },
+  "text.autoconfig.yigd.option.graveConfig.persistentGraves.enabled": {
+    "en": "Persistent Graves",
+    "ja": "永続的な墓"
+  },
+  "text.autoconfig.yigd.option.graveConfig.persistentGraves.showDeathDay": {
+    "en": "Show Death Day",
+    "ja": "死亡日を表示"
+  },
+  "text.autoconfig.yigd.option.graveConfig.persistentGraves.showDeathIrlTime": {
+    "en": "Show IRL Death Time",
+    "ja": "現実の死亡時刻を表示"
+  },
+  "text.autoconfig.yigd.option.graveConfig.persistentGraves.useAmPm": {
+    "en": "Use AM and PM",
+    "ja": "AM/PM表記を使用"
+  },
+  "text.autoconfig.yigd.option.graveConfig.randomSpawn": {
+    "en": "Random Spawn",
+    "ja": "ランダムスポーン"
+  },
+  "text.autoconfig.yigd.option.graveConfig.randomSpawn.percentSpawnChance": {
+    "en": "% Spawn Chance",
+    "ja": "スポーン確率（%）"
+  },
+  "text.autoconfig.yigd.option.graveConfig.randomSpawn.spawnEntity": {
+    "en": "Entity",
+    "ja": "エンティティ"
+  },
+  "text.autoconfig.yigd.option.graveConfig.randomSpawn.spawnNbt": {
+    "en": "Entity NBT",
+    "ja": "エンティティNBT"
+  },
+  "text.autoconfig.yigd.option.graveConfig.replaceOldWhenClaimed": {
+    "en": "Replace Previously Occupied Block When Claimed",
+    "ja": "回収時に以前占有していたブロックを置換"
+  },
+  "text.autoconfig.yigd.option.graveConfig.requireItem": {
+    "en": "Require Item",
+    "ja": "アイテムを必要とする"
+  },
+  "text.autoconfig.yigd.option.graveConfig.requireShovelToLoot": {
+    "en": "Require Shovel to Loot",
+    "ja": "略奪にシャベルを必要とする"
+  },
+  "text.autoconfig.yigd.option.graveConfig.requiredItem": {
+    "en": "Required Item",
+    "ja": "必要なアイテム"
+  },
+  "text.autoconfig.yigd.option.graveConfig.requiredItemCount": {
+    "en": "Required Item Count",
+    "ja": "必要なアイテム数"
+  },
+  "text.autoconfig.yigd.option.graveConfig.retrieveMethods": {
+    "en": "Retrieve-Methods",
+    "ja": "回収方法"
+  },
+  "text.autoconfig.yigd.option.graveConfig.retrieveMethods.onBreak": {
+    "en": "On Break",
+    "ja": "破壊時"
+  },
+  "text.autoconfig.yigd.option.graveConfig.retrieveMethods.onClick": {
+    "en": "On Click",
+    "ja": "クリック時"
+  },
+  "text.autoconfig.yigd.option.graveConfig.retrieveMethods.onSneak": {
+    "en": "On Sneak Upon",
+    "ja": "スニーク時"
+  },
+  "text.autoconfig.yigd.option.graveConfig.retrieveMethods.onStand": {
+    "en": "On Stand Upon",
+    "ja": "上に乗った時"
+  },
+  "text.autoconfig.yigd.option.graveConfig.sellOutOfflinePeople": {
+    "en": "Sell Out Offline People",
+    "ja": "オフラインの人を通報する"
+  },
+  "text.autoconfig.yigd.option.graveConfig.storeItems": {
+    "en": "Store Items",
+    "ja": "アイテムを保存"
+  },
+  "text.autoconfig.yigd.option.graveConfig.storeXp": {
+    "en": "Store EXP",
+    "ja": "経験値を保存"
+  },
+  "text.autoconfig.yigd.option.graveConfig.treatBindingCurse": {
+    "en": "Handle Curse of Binding",
+    "ja": "束縛の呪いを扱う"
+  },
+  "text.autoconfig.yigd.option.graveConfig.tryGenerateOnGround": {
+    "en": "Try Generate On Ground",
+    "ja": "地面への生成を試みる"
+  },
+  "text.autoconfig.yigd.option.graveConfig.unlockable": {
+    "en": "Unlockable",
+    "ja": "ロック解除可能"
+  },
+  "text.autoconfig.yigd.option.graveConfig.useSoftBlockWhitelist": {
+    "en": "Use Replacement Whitelist (soft)",
+    "ja": "置換許可リストを使用（緩やか）"
+  },
+  "text.autoconfig.yigd.option.graveConfig.useStrictBlockBlacklist": {
+    "en": "Use Replacement Blacklist (strict)",
+    "ja": "置換禁止リストを使用（厳格）"
+  },
+  "text.autoconfig.yigd.option.graveRendering": {
+    "en": "Rendering Config",
+    "ja": "描画設定"
+  },
+  "text.autoconfig.yigd.option.graveRendering.adaptRenderer": {
+    "en": "Adapt to Block Under Grave",
+    "ja": "墓の下のブロックに適応"
+  },
+  "text.autoconfig.yigd.option.graveRendering.glowingDistance": {
+    "en": "Glowing Outline Distance",
+    "ja": "発光アウトラインの距離"
+  },
+  "text.autoconfig.yigd.option.graveRendering.useCustomFeatureRenderer": {
+    "en": "Use Block Entity Custom Renderer",
+    "ja": "ブロックエンティティのカスタムレンダラーを使用"
+  },
+  "text.autoconfig.yigd.option.graveRendering.useGlowingEffect": {
+    "en": "Glowing Outline Enabled?",
+    "ja": "発光アウトラインを有効化？"
+  },
+  "text.autoconfig.yigd.option.graveRendering.useSkullRenderer": {
+    "en": "Render Grave Skulls",
+    "ja": "墓の頭蓋骨を描画"
+  },
+  "text.autoconfig.yigd.option.graveRendering.useTextRenderer": {
+    "en": "Render Grave Text",
+    "ja": "墓のテキストを描画"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig": {
+    "en": "Inventory Component Config",
+    "ja": "インベントリコンポーネント設定"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.dropOnGroundSlots": {
+    "en": "Drop on Ground Slots",
+    "ja": "地面にドロップするスロット"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.dropPlayerHead": {
+    "en": "Drop Player Head",
+    "ja": "プレイヤーの頭をドロップ"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.itemLoss": {
+    "en": "Item Loss",
+    "ja": "アイテムロスト"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.itemLoss.affectStacks": {
+    "en": "Affect Stacks",
+    "ja": "スタックに影響"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.itemLoss.canLoseSoulbound": {
+    "en": "Can Affect Soulbound",
+    "ja": "ソウルバウンドに影響可能"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.itemLoss.enabled": {
+    "en": "Enabled",
+    "ja": "有効"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.itemLoss.includeModdedInventories": {
+    "en": "Enable Loss from Modded Inventories",
+    "ja": "MOD追加インベントリのロストを有効化"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.itemLoss.lossDropRule": {
+    "en": "Drop Rule Applied to Items",
+    "ja": "アイテムに適用するドロップルール"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.itemLoss.lossRangeFrom": {
+    "en": "Range From",
+    "ja": "範囲（開始）"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.itemLoss.lossRangeTo": {
+    "en": "Range To",
+    "ja": "範囲（終了）"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.itemLoss.percentChanceOfLoss": {
+    "en": "% Chance of Loss Per Item",
+    "ja": "アイテムごとのロスト確率（%）"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.itemLoss.usePercentageRange": {
+    "en": "Use Percentage Range",
+    "ja": "パーセント範囲を使用"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.itemLoss.weightedSelection": {
+    "en": "Weighted Selection",
+    "ja": "重み付き選択"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.loseSoulboundLevelOnDeath": {
+    "en": "Lose Soulbound Level on Death",
+    "ja": "死亡時にソウルバウンドレベルを失う"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.soulboundEnchantments": {
+    "en": "Soulbound Enchantments",
+    "ja": "ソウルバウンドのエンチャント"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.soulboundSlots": {
+    "en": "Soulbound Slots",
+    "ja": "ソウルバウンドスロット"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.vanishingEnchantments": {
+    "en": "Vanishing Enchantments",
+    "ja": "消滅のエンチャント"
+  },
+  "text.autoconfig.yigd.option.inventoryConfig.vanishingSlots": {
+    "en": "\"Trash Slots\"",
+    "ja": "「ゴミ箱スロット」"
+  },
+  "text.autoconfig.yigd.option.respawnConfig": {
+    "en": "Respawn Component Config",
+    "ja": "リスポーンコンポーネント設定"
+  },
+  "text.autoconfig.yigd.option.respawnConfig.extraItemDrops": {
+    "en": "Extra Items Received",
+    "ja": "追加で受け取るアイテム"
+  },
+  "text.autoconfig.yigd.option.respawnConfig.resetHunger": {
+    "en": "Reset Hunger?",
+    "ja": "満腹度をリセット？"
+  },
+  "text.autoconfig.yigd.option.respawnConfig.resetSaturation": {
+    "en": "Reset Saturation?",
+    "ja": "隠し満腹度をリセット？"
+  },
+  "text.autoconfig.yigd.option.respawnConfig.respawnEffects": {
+    "en": "Respawn Status Effects",
+    "ja": "リスポーン時のステータス効果"
+  },
+  "text.autoconfig.yigd.option.respawnConfig.respawnHealth": {
+    "en": "Health on Respawn",
+    "ja": "リスポーン時の体力"
+  },
+  "text.autoconfig.yigd.option.respawnConfig.respawnHunger": {
+    "en": "Hunger on Respawn",
+    "ja": "リスポーン時の満腹度"
+  },
+  "text.autoconfig.yigd.option.respawnConfig.respawnSaturation": {
+    "en": "Saturation on Respawn",
+    "ja": "リスポーン時の隠し満腹度"
+  },
+  "text.autoconfig.yigd.option.respawnConfig.treatBindingCurse": {
+    "en": "Handle Curse of Binding",
+    "ja": "束縛の呪いを扱う"
+  },
+  "text.yigd.command.delete.fail": {
+    "en": "Couldn't delete grave because the grave could not be found",
+    "ja": "墓が見つからなかったため削除できませんでした"
+  },
+  "text.yigd.command.delete.pass": {
+    "en": "Partially deleted some grave data, but not all",
+    "ja": "一部の墓データのみ削除されました（全てではありません）"
+  },
+  "text.yigd.command.delete.success": {
+    "en": "The grave data has been removed from the backup data",
+    "ja": "墓データがバックアップデータから削除されました"
+  },
+  "text.yigd.command.latest.fail": {
+    "en": "You do not have a latest unclaimed grave",
+    "ja": "未回収の最新の墓がありません"
+  },
+  "text.yigd.command.lock.fail": {
+    "en": "Failed to lock grave. Grave not found",
+    "ja": "墓のロックに失敗しました。墓が見つかりません"
+  },
+  "text.yigd.command.obtain_compass.fail": {
+    "en": "Failed to obtain compass. Grave not found",
+    "ja": "コンパスの取得に失敗しました。墓が見つかりません"
+  },
+  "text.yigd.command.obtain_key.fail": {
+    "en": "Failed to obtain key. Grave not found",
+    "ja": "鍵の取得に失敗しました。墓が見つかりません"
+  },
+  "text.yigd.command.permission_fail": {
+    "en": "You do not have permission to use this command",
+    "ja": "このコマンドを使用する権限がありません"
+  },
+  "text.yigd.command.restore.fail": {
+    "en": "Failed to restore grave. Grave was not found",
+    "ja": "墓の復元に失敗しました。墓が見つかりませんでした"
+  },
+  "text.yigd.command.restore.fail.offline_player": {
+    "en": "Player not detected online. Grave restoration failed",
+    "ja": "プレイヤーがオンラインで検出されませんでした。墓の復元に失敗しました"
+  },
+  "text.yigd.command.restore.success": {
+    "en": "Restored grave to the original player successfully!",
+    "ja": "元のプレイヤーへの墓の復元に成功しました！"
+  },
+  "text.yigd.command.rob.fail": {
+    "en": "Robbery failed! Abort! (the grave wasn't found)",
+    "ja": "略奪に失敗しました！中止！（墓が見つかりませんでした）"
+  },
+  "text.yigd.command.rob.success": {
+    "en": "Successfully robbed grave!",
+    "ja": "墓の略奪に成功しました！"
+  },
+  "text.yigd.command.view_self.fail": {
+    "en": "Failed to view grave. Couldn't find grave",
+    "ja": "墓を表示できませんでした。墓が見つかりません"
+  },
+  "text.yigd.command.whitelist.added_players": {
+    "en": "Added %d players to %s",
+    "ja": "%d人のプレイヤーを%sに追加しました"
+  },
+  "text.yigd.command.whitelist.removed_players": {
+    "en": "Removed %d players from %s",
+    "ja": "%d人のプレイヤーを%sから削除しました"
+  },
+  "text.yigd.command.whitelist.set_mode": {
+    "en": "Set list to %s",
+    "ja": "リストを%sに設定しました"
+  },
+  "text.yigd.command.whitelist.show_current": {
+    "en": "List mode currently %s",
+    "ja": "現在のリストモード: %s"
+  },
+  "text.yigd.command.whitelist.toggle": {
+    "en": "Toggled list to %s",
+    "ja": "リストを%sに切り替えました"
+  },
+  "text.yigd.dimension.name.minecraft:overworld": {
+    "en": "The Overworld",
+    "ja": "オーバーワールド"
+  },
+  "text.yigd.dimension.name.minecraft:the_end": {
+    "en": "The End",
+    "ja": "ジ・エンド"
+  },
+  "text.yigd.dimension.name.minecraft:the_nether": {
+    "en": "The Nether",
+    "ja": "ネザー"
+  },
+  "text.yigd.dimension.name.the_bumblezone:the_bumblezone": {
+    "en": "The Bumblezone",
+    "ja": "バンブルゾーン"
+  },
+  "text.yigd.gui.destroyed_count": {
+    "en": "%d destroyed graves",
+    "ja": "破壊された墓 %d個"
+  },
+  "text.yigd.gui.grave_location": {
+    "en": "X: %d / Y: %d / Z: %d",
+    "ja": "X: %d / Y: %d / Z: %d"
+  },
+  "text.yigd.gui.graves_of": {
+    "en": "Graves of %s",
+    "ja": "%s の墓"
+  },
+  "text.yigd.gui.item_count": {
+    "en": "%d items",
+    "ja": "アイテム %d個"
+  },
+  "text.yigd.gui.level_count": {
+    "en": "%d levels",
+    "ja": "レベル %d"
+  },
+  "text.yigd.gui.player_name": {
+    "en": "%s",
+    "ja": "%s"
+  },
+  "text.yigd.gui.players_on_server": {
+    "en": "Players on the server",
+    "ja": "サーバー上のプレイヤー"
+  },
+  "text.yigd.gui.total_count": {
+    "en": "%d total graves",
+    "ja": "合計 %d個の墓"
+  },
+  "text.yigd.gui.unclaimed_count": {
+    "en": "%d unclaimed graves",
+    "ja": "未回収の墓 %d個"
+  },
+  "text.yigd.message.grave_destroyed": {
+    "en": "Your grave has been unexpectedly destroyed. With proper permissions graves can be restored by using /yigd commands",
+    "ja": "あなたの墓が予期せず破壊されました。適切な権限があれば/yigdコマンドで墓を復元できます"
+  },
+  "text.yigd.message.grave_generation_error": {
+    "en": "Grave failed to generate. Dropping items",
+    "ja": "墓の生成に失敗しました。アイテムをドロップします"
+  },
+  "text.yigd.message.grave_location": {
+    "en": "Your grave is located at X: %d / Y: %d / Z: %d / %s",
+    "ja": "あなたの墓は X: %d / Y: %d / Z: %d / %s にあります"
+  },
+  "text.yigd.message.grave_relocated": {
+    "en": "Your grave has been relocated to X: %d / Y: %d / Z: %d / %s",
+    "ja": "あなたの墓は X: %d / Y: %d / Z: %d / %s に移動されました"
+  },
+  "text.yigd.message.inform_robbery": {
+    "en": "One of your graves has been robbed",
+    "ja": "あなたの墓の1つが略奪されました"
+  },
+  "text.yigd.message.inform_robbery.with_details": {
+    "en": "%s has robbed one of your graves",
+    "ja": "%s があなたの墓の1つを略奪しました"
+  },
+  "text.yigd.message.irl_time": {
+    "en": " (%d %s, %d, %d:%d%s)",
+    "ja": "（%d %s、%d年、%d:%d%s）"
+  },
+  "text.yigd.message.missing_key": {
+    "en": "You do not have the proper key to unlock this grave",
+    "ja": "この墓を開くための適切な鍵を持っていません"
+  },
+  "text.yigd.message.no_shovel": {
+    "en": "You need a shovel to loot this grave",
+    "ja": "この墓を略奪するにはシャベルが必要です"
+  },
+  "text.yigd.message.on_day": {
+    "en": " on day %d",
+    "ja": " %d日目に"
+  },
+  "text.yigd.message.rob.too_early": {
+    "en": "You can not rob this grave until in %s",
+    "ja": "この墓は%s経つまで略奪できません"
+  },
+  "text.yigd.message.sellout_player": {
+    "en": "%s logged off, and they have a grave at X: %d / Y: %d / Z: %d / %s",
+    "ja": "%s がログオフしました。X: %d / Y: %d / Z: %d / %s に墓があります"
+  }
+}

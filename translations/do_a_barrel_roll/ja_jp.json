@@ -1,0 +1,590 @@
+{
+  "category.do_a_barrel_roll.do_a_barrel_roll": {
+    "en": "Do a Barrel Roll",
+    "ja": "Do a Barrel Roll"
+  },
+  "category.do_a_barrel_roll.do_a_barrel_roll.movement": {
+    "en": "Do a Barrel Roll Movement",
+    "ja": "Do a Barrel Roll 飛行操作"
+  },
+  "config.do_a_barrel_roll.advanced": {
+    "en": "Advanced",
+    "ja": "詳細設定"
+  },
+  "config.do_a_barrel_roll.advanced.description": {
+    "en": "§lThese settings allow you to modify certain calculations used for flight, and are recommended for advanced users only.",
+    "ja": "§l飛行に使われる特定の計算式を変更できる設定です。上級者向けです。"
+  },
+  "config.do_a_barrel_roll.banking": {
+    "en": "Flight Options",
+    "ja": "飛行オプション"
+  },
+  "config.do_a_barrel_roll.banking.automatic_righting": {
+    "en": "Automatic Righting",
+    "ja": "自動姿勢復帰"
+  },
+  "config.do_a_barrel_roll.banking.automatic_righting.description": {
+    "en": "Applies an artificial roll input to reorient the camera to be right side up when it is rolled by 90 degrees or less in either direction. Enabling this together with switching the roll and yaw axes will make flight more vanilla-like, while still allowing manual rolling and loop-de-loops. You may also find this option helpful in reducing motion sickness.\n",
+    "ja": "ロールが左右どちらかに90度以下傾いている場合、カメラを正立姿勢に戻すための擬似的なロール入力を加えます。この設定をロール軸とヨー軸の入れ替えと併用すると、手動ロールやループも可能なままバニラに近い飛行感覚になります。乗り物酔いの軽減にも役立つことがあります。\n"
+  },
+  "config.do_a_barrel_roll.banking.banking_strength": {
+    "en": "Banking Strength",
+    "ja": "バンキング強度"
+  },
+  "config.do_a_barrel_roll.banking.enable_banking": {
+    "en": "Enable Banking",
+    "ja": "バンキングを有効化"
+  },
+  "config.do_a_barrel_roll.banking.enable_banking.description": {
+    "en": "Adds a slight continuous yaw and pitch to the camera based on your current roll. Creates a more realistic, plane-like feeling while flying,  allowing you to make turns without having to do full 90 degree rolls.\n",
+    "ja": "現在のロール量に応じて、カメラにわずかな連続的なヨー・ピッチを加えます。90度フルロールをしなくても旋回できる、より飛行機らしいリアルな感覚を作り出します。\n"
+  },
+  "config.do_a_barrel_roll.banking.righting_strength": {
+    "en": "Righting Strength",
+    "ja": "姿勢復帰の強度"
+  },
+  "config.do_a_barrel_roll.banking.simulate_control_surface_efficacy": {
+    "en": "Simulate Control Surface Efficacy",
+    "ja": "操縦翼面効果のシミュレート"
+  },
+  "config.do_a_barrel_roll.banking.simulate_control_surface_efficacy.description": {
+    "en": "Makes... an attempt to simulate the variable authority of different control surfaces based on your current angle of attack. This is experimental and subject to change in the future, but might improve your flight experience.\n",
+    "ja": "現在の迎え角に基づいて、各操縦翼面の効果の変化を…シミュレートしようと試みます。これは実験的機能で今後変更される可能性がありますが、飛行体験を向上させるかもしれません。\n"
+  },
+  "config.do_a_barrel_roll.banking_math": {
+    "en": "Banking Calculations",
+    "ja": "バンキング計算式"
+  },
+  "config.do_a_barrel_roll.banking_math.banking_x_formula": {
+    "en": "Banking X Function",
+    "ja": "バンキングX関数"
+  },
+  "config.do_a_barrel_roll.banking_math.banking_x_formula.description": {
+    "en": "§7This expression is used to calculate the amount of absolute yaw to apply when banking is enabled.\nBy default, this is based on the player's current pitch and roll, and the configured banking strength.\n\nNote: Absolute yaw in this case means the yaw that is applied as if the player's roll were zero.\n\nAdditional variables:\n  - §f$§abanking_strength§7: The configured banking strength.\n",
+    "ja": "§7この式は、バンキングが有効な時に適用する絶対ヨー量を計算するために使用されます。\nデフォルトでは、プレイヤーの現在のピッチ・ロール、および設定されたバンキング強度に基づきます。\n\n注: ここでの絶対ヨーとは、プレイヤーのロールがゼロであるかのように適用されるヨーを意味します。\n\n追加変数:\n  - §f$§abanking_strength§7: 設定されたバンキング強度。\n"
+  },
+  "config.do_a_barrel_roll.banking_math.banking_y_formula": {
+    "en": "Banking Y Function",
+    "ja": "バンキングY関数"
+  },
+  "config.do_a_barrel_roll.banking_math.banking_y_formula.description": {
+    "en": "§7This expression is used to calculate the amount of absolute pitch to apply when banking is enabled.\nBy default, this is based on the player's current pitch and roll, and the configured banking strength.\n\nNote: Absolute pitch in this case means the pitch that is applied as if the player's roll were zero.\n\nAdditional variables:\n  - §f$§abanking_strength§7: The configured banking strength.\n",
+    "ja": "§7この式は、バンキングが有効な時に適用する絶対ピッチ量を計算するために使用されます。\nデフォルトでは、プレイヤーの現在のピッチ・ロール、および設定されたバンキング強度に基づきます。\n\n注: ここでの絶対ピッチとは、プレイヤーのロールがゼロであるかのように適用されるピッチを意味します。\n\n追加変数:\n  - §f$§abanking_strength§7: 設定されたバンキング強度。\n"
+  },
+  "config.do_a_barrel_roll.constants_documentation": {
+    "en": "Constants",
+    "ja": "定数"
+  },
+  "config.do_a_barrel_roll.constants_documentation.description": {
+    "en": "§7The following constants are available:\n  - §6PI§7: The value of pi.\n  - §6E§7: The value of e.\n  - §6TO_RAD§7: The conversion factor from degrees to radians.\n  - §6TO_DEG§7: The conversion factor from radians to degrees.",
+    "ja": "§7以下の定数が使用可能です:\n  - §6PI§7: 円周率の値。\n  - §6E§7: 自然対数の底eの値。\n  - §6TO_RAD§7: 度からラジアンへの変換係数。\n  - §6TO_DEG§7: ラジアンから度への変換係数。"
+  },
+  "config.do_a_barrel_roll.control_surface_efficacy": {
+    "en": "Control Surface Efficacy Calculations",
+    "ja": "操縦翼面効果の計算式"
+  },
+  "config.do_a_barrel_roll.control_surface_efficacy.aileron": {
+    "en": "Aileron (Roll)",
+    "ja": "エルロン（ロール）"
+  },
+  "config.do_a_barrel_roll.control_surface_efficacy.aileron.description": {
+    "en": "§7This expression is used to calculate the efficacy of the aileron control surface. By default, this is based on the estimated angle of attack of the control surface.\n",
+    "ja": "§7この式はエルロン操縦翼面の効果を計算するために使用されます。デフォルトでは、操縦翼面の推定迎え角に基づきます。\n"
+  },
+  "config.do_a_barrel_roll.control_surface_efficacy.elevator": {
+    "en": "Elevator (Pitch)",
+    "ja": "エレベーター（ピッチ）"
+  },
+  "config.do_a_barrel_roll.control_surface_efficacy.elevator.description": {
+    "en": "§7This expression is used to calculate the efficacy of the elevator control surface. By default, this is based on the estimated angle of attack of the control surface.\n",
+    "ja": "§7この式はエレベーター操縦翼面の効果を計算するために使用されます。デフォルトでは、操縦翼面の推定迎え角に基づきます。\n"
+  },
+  "config.do_a_barrel_roll.control_surface_efficacy.rudder": {
+    "en": "Rudder (Yaw)",
+    "ja": "ラダー（ヨー）"
+  },
+  "config.do_a_barrel_roll.control_surface_efficacy.rudder.description": {
+    "en": "§7This expression is used to calculate the efficacy of the rudder control surface. By default, this is based on the estimated angle of attack of the control surface.\n",
+    "ja": "§7この式はラダー操縦翼面の効果を計算するために使用されます。デフォルトでは、操縦翼面の推定迎え角に基づきます。\n"
+  },
+  "config.do_a_barrel_roll.controller": {
+    "en": "Controller Sensitivity",
+    "ja": "コントローラー感度"
+  },
+  "config.do_a_barrel_roll.controller.description": {
+    "en": "Only applicable when Controlify is installed.",
+    "ja": "Controlifyがインストールされている場合のみ適用されます。"
+  },
+  "config.do_a_barrel_roll.controller.pitch": {
+    "en": "Pitch",
+    "ja": "ピッチ"
+  },
+  "config.do_a_barrel_roll.controller.roll": {
+    "en": "Roll",
+    "ja": "ロール"
+  },
+  "config.do_a_barrel_roll.controller.yaw": {
+    "en": "Yaw",
+    "ja": "ヨー"
+  },
+  "config.do_a_barrel_roll.controls": {
+    "en": "Controls",
+    "ja": "操作設定"
+  },
+  "config.do_a_barrel_roll.controls.activation_behaviour": {
+    "en": "Activation Behaviour",
+    "ja": "発動方式"
+  },
+  "config.do_a_barrel_roll.controls.activation_behaviour.description": {
+    "en": "Configures how the Elytra is activated.\n\n\n",
+    "ja": "エリトラの発動方式を設定します。\n\n\n"
+  },
+  "config.do_a_barrel_roll.controls.activation_behaviour.description.hybrid": {
+    "en": "§lHybrid§r: Jumping once while off the ground activates standard vanilla flight,  jumping again after that enables the mod and unlocks the roll axis. Takes some getting used to,  but can be helpful when taking off in confined spaces.\n",
+    "ja": "§lハイブリッド§r: 地面から離れた状態で1回ジャンプすると通常のバニラ飛行が発動し、その後もう一度ジャンプするとMODが有効化されロール軸が解放されます。慣れが必要ですが、狭い場所での離陸時に役立ちます。\n"
+  },
+  "config.do_a_barrel_roll.controls.activation_behaviour.description.hybrid_toggle": {
+    "en": "§lHybrid Toggle§r: Same as Hybrid mode, but jumping toggles the mod and roll axis instead of just  enabling it once, essentially letting you switch the mod on and off on the fly. (pun intended)\n",
+    "ja": "§lハイブリッド切替§r: ハイブリッドモードと同じですが、ジャンプするたびにMODとロール軸を1回有効化するだけでなくオン・オフを切り替えます。実質的に、飛行中にMODのオン・オフを切り替えられます。\n"
+  },
+  "config.do_a_barrel_roll.controls.activation_behaviour.description.triple_jump": {
+    "en": "§lTriple Jump§r: Requires you to jump twice while off the ground instead of once.  Can be helpful in preventing your elytra from activating while sprint jumping.\n",
+    "ja": "§lトリプルジャンプ§r: 地面から離れた状態で1回ではなく2回ジャンプする必要があります。スプリントジャンプ中に誤ってエリトラが発動するのを防ぐのに役立ちます。\n"
+  },
+  "config.do_a_barrel_roll.controls.activation_behaviour.description.vanilla": {
+    "en": "§lVanilla§r: Same as vanilla; jump once while off the ground.\n",
+    "ja": "§lバニラ§r: バニラと同じ。地面から離れた状態で1回ジャンプ。\n"
+  },
+  "config.do_a_barrel_roll.controls.activation_behaviour.hybrid": {
+    "en": "Hybrid",
+    "ja": "ハイブリッド"
+  },
+  "config.do_a_barrel_roll.controls.activation_behaviour.hybrid_toggle": {
+    "en": "Hybrid Toggle",
+    "ja": "ハイブリッド切替"
+  },
+  "config.do_a_barrel_roll.controls.activation_behaviour.triple_jump": {
+    "en": "Triple Jump",
+    "ja": "トリプルジャンプ"
+  },
+  "config.do_a_barrel_roll.controls.activation_behaviour.vanilla": {
+    "en": "Vanilla",
+    "ja": "バニラ"
+  },
+  "config.do_a_barrel_roll.controls.disable_when_submerged": {
+    "en": "Disable When Submerged",
+    "ja": "水中では無効化"
+  },
+  "config.do_a_barrel_roll.controls.disable_when_submerged.description": {
+    "en": "Disables the mod while you are underwater.  It is recommended to keep this enabled to prevent loss of control while swimming.\n",
+    "ja": "水中にいる間、MODを無効化します。水泳中に操作不能になるのを防ぐため、有効のままにしておくことを推奨します。\n"
+  },
+  "config.do_a_barrel_roll.controls.invert_pitch": {
+    "en": "Invert Pitch",
+    "ja": "ピッチを反転"
+  },
+  "config.do_a_barrel_roll.controls.invert_pitch.description": {
+    "en": "Inverts the pitch axis while flying with a mouse.\n",
+    "ja": "マウスで飛行中のピッチ軸を反転させます。\n"
+  },
+  "config.do_a_barrel_roll.controls.momentum_based_mouse": {
+    "en": "Use Momentum Based Mouse",
+    "ja": "モーメンタムベースのマウスを使用"
+  },
+  "config.do_a_barrel_roll.controls.momentum_based_mouse.description": {
+    "en": "Makes it easier to make continuous movements with the mouse,  Though it can take some getting used to.\n",
+    "ja": "マウスで連続した動きをしやすくします。ただし慣れが必要な場合があります。\n"
+  },
+  "config.do_a_barrel_roll.controls.momentum_mouse_deadzone": {
+    "en": "Momentum Mouse Deadzone",
+    "ja": "モーメンタムマウスの不感帯"
+  },
+  "config.do_a_barrel_roll.controls.momentum_mouse_deadzone.description": {
+    "en": "Specify a deadzone when using the momentum based mouse.  This can make it easier to fly straight, but higher values will make subtle adjustments more difficult.\n",
+    "ja": "モーメンタムベースのマウス使用時の不感帯を指定します。まっすぐ飛びやすくなりますが、値を大きくすると微調整が難しくなります。\n"
+  },
+  "config.do_a_barrel_roll.controls.show_momentum_widget": {
+    "en": "Show Momentum Mouse Widget",
+    "ja": "モーメンタムマウスウィジェットを表示"
+  },
+  "config.do_a_barrel_roll.controls.show_momentum_widget.description": {
+    "en": "Turn the crosshair into a helpful widget when using the momentum based mouse. The length of the line indicates the amount of turning power applied in a given direction.\n",
+    "ja": "モーメンタムベースのマウス使用時、照準を役立つウィジェットに変えます。線の長さはその方向に加えられている旋回力の大きさを示します。\n"
+  },
+  "config.do_a_barrel_roll.controls.switch_roll_and_yaw": {
+    "en": "Switch Roll and Yaw",
+    "ja": "ロールとヨーを入れ替え"
+  },
+  "config.do_a_barrel_roll.controls.switch_roll_and_yaw.description": {
+    "en": "Switch the roll and yaw axis while using a mouse to be more in line with vanilla movement.  This is not recommended for the best experience™, but might make flying easier for some people.\n",
+    "ja": "マウス使用時、ロール軸とヨー軸を入れ替えてバニラの動きに近づけます。最良の体験™のためには推奨されませんが、人によっては飛びやすくなるかもしれません。\n"
+  },
+  "config.do_a_barrel_roll.desktop": {
+    "en": "Mouse and Keyboard Sensitivity",
+    "ja": "マウス・キーボード感度"
+  },
+  "config.do_a_barrel_roll.desktop.pitch": {
+    "en": "Pitch",
+    "ja": "ピッチ"
+  },
+  "config.do_a_barrel_roll.desktop.roll": {
+    "en": "Roll",
+    "ja": "ロール"
+  },
+  "config.do_a_barrel_roll.desktop.yaw": {
+    "en": "Yaw",
+    "ja": "ヨー"
+  },
+  "config.do_a_barrel_roll.documentation": {
+    "en": "Documentation",
+    "ja": "ドキュメント"
+  },
+  "config.do_a_barrel_roll.documentation.description": {
+    "en": "§7The expressions above use a custom expression language that allows you to use variables and functions in your calculations.\n\n\nFor basic mathematical operations, you can use the standard operators: §d+§7, §d-§7, §d*§7, §d/§7, and §d^§7 for exponentiation.\nThe calculation order follows PEMDAS, so you can use parentheses to group operations.\n\n\nAside from that, there are three types of named expression you can use:\n  - §f$§avariables§7: These start with a §f$§7, and hold dynamic values.\n  - §efunctions§f()§7: These are names followed by parentheses, and take arguments in the parentheses.\n  - §6CONSTANTS§7: These are names that are not variables or functions, and are replaced with a constant value.\n\n\nExpand the categories below to see the available variables, functions, and constants.",
+    "ja": "§7上記の式では、計算に変数や関数を使用できる独自の式言語を使用しています。\n\n\n基本的な数学演算には標準の演算子（§d+§7、§d-§7、§d*§7、§d/§7、べき乗には§d^§7）が使えます。\n計算順序はPEMDAS（四則演算優先順位）に従うため、括弧で演算をグループ化できます。\n\n\nそれ以外に、使用できる名前付き式には3種類あります:\n  - §f$§a変数§7: §f$§7で始まり、動的な値を保持します。\n  - §e関数§f()§7: 括弧が続く名前で、括弧内に引数を取ります。\n  - §6定数§7: 変数でも関数でもない名前で、定数値に置き換えられます。\n\n\n下のカテゴリを展開すると、使用可能な変数・関数・定数を確認できます。"
+  },
+  "config.do_a_barrel_roll.documentation.get_help": {
+    "en": "Get help in Discord",
+    "ja": "Discordでヘルプを得る"
+  },
+  "config.do_a_barrel_roll.documentation.get_help.confirm": {
+    "en": "Do you want to open this Discord invite link in your browser?",
+    "ja": "このDiscord招待リンクをブラウザで開きますか？"
+  },
+  "config.do_a_barrel_roll.documentation.get_help.text": {
+    "en": "OPEN",
+    "ja": "開く"
+  },
+  "config.do_a_barrel_roll.functions_documentation": {
+    "en": "Functions",
+    "ja": "関数"
+  },
+  "config.do_a_barrel_roll.functions_documentation.description": {
+    "en": "§7The following functions are available:\n  - §esqrt§f(x)§7: Returns the square root of x.\n  - §esin§f(x)§7: Returns the sine of x.\n  - §ecos§f(x)§7: Returns the cosine of x.\n  - §etan§f(x)§7: Returns the tangent of x.\n  - §easin§f(x)§7: Returns the arcsine of x.\n  - §eacos§f(x)§7: Returns the arccosine of x.\n  - §eatan§f(x)§7: Returns the arctangent of x.\n  - §eabs§f(x)§7: Returns the absolute value of x.\n  - §eciel§f(x)§7: Returns the smallest integer greater than or equal to x.\n  - §efloor§f(x)§7: Returns the largest integer less than or equal to x.\n  - §eround§f(x)§7: Returns the integer closest to x.\n  - §elog§f(x)§7: Returns the natural logarithm of x.\n  - §erandint§f(max)§7: Returns a random integer between 0 and max.\n  - §erandint§f(min, max)§7: Returns a random integer between min and max.\n  - §emin§f(x, y)§7: Returns the smaller of x and y.\n  - §emax§f(x, y)§7: Returns the larger of x and y.",
+    "ja": "§7以下の関数が使用可能です:\n  - §esqrt§f(x)§7: xの平方根を返します。\n  - §esin§f(x)§7: xの正弦を返します。\n  - §ecos§f(x)§7: xの余弦を返します。\n  - §etan§f(x)§7: xの正接を返します。\n  - §easin§f(x)§7: xの逆正弦を返します。\n  - §eacos§f(x)§7: xの逆余弦を返します。\n  - §eatan§f(x)§7: xの逆正接を返します。\n  - §eabs§f(x)§7: xの絶対値を返します。\n  - §eciel§f(x)§7: x以上の最小の整数を返します。\n  - §efloor§f(x)§7: x以下の最大の整数を返します。\n  - §eround§f(x)§7: xに最も近い整数を返します。\n  - §elog§f(x)§7: xの自然対数を返します。\n  - §erandint§f(max)§7: 0からmaxの間のランダムな整数を返します。\n  - §erandint§f(min, max)§7: minからmaxの間のランダムな整数を返します。\n  - §emin§f(x, y)§7: xとyのうち小さい方を返します。\n  - §emax§f(x, y)§7: xとyのうち大きい方を返します。"
+  },
+  "config.do_a_barrel_roll.gameplay": {
+    "en": "Gameplay",
+    "ja": "ゲームプレイ"
+  },
+  "config.do_a_barrel_roll.gameplay.allow_thrusting": {
+    "en": "Allow Thrusting",
+    "ja": "スラストを許可"
+  },
+  "config.do_a_barrel_roll.gameplay.allow_thrusting.description": {
+    "en": "Allows players to use the forward and back keys (W and S by default)  to infinitely accelerate and decelerate respectively.\n",
+    "ja": "前進・後退キー（デフォルトW・S）を使って無限に加速・減速できるようにします。\n"
+  },
+  "config.do_a_barrel_roll.gameplay.kinetic_damage": {
+    "en": "Kinetic Damage Type",
+    "ja": "衝撃ダメージの種類"
+  },
+  "config.do_a_barrel_roll.gameplay.kinetic_damage.description": {
+    "en": "Configures how the Elytra is activated.\n\n\n",
+    "ja": "エリトラの発動方式を設定します。\n\n\n"
+  },
+  "config.do_a_barrel_roll.gameplay.kinetic_damage.description.high_speed": {
+    "en": "§lHigh Speed§r: Only applies kinetic damage at significantly increased speed.\n",
+    "ja": "§l高速時のみ§r: 大幅に速度が上昇した場合のみ衝撃ダメージを適用します。\n"
+  },
+  "config.do_a_barrel_roll.gameplay.kinetic_damage.description.instant_kill": {
+    "en": "§lInsta-kill§r: Instantly kills the player when they hit a wall.\n",
+    "ja": "§l即死§r: 壁に激突するとプレイヤーが即死します。\n"
+  },
+  "config.do_a_barrel_roll.gameplay.kinetic_damage.description.none": {
+    "en": "§lNone§r: Disables kinetic damage entirely.\n",
+    "ja": "§lなし§r: 衝撃ダメージを完全に無効化します。\n"
+  },
+  "config.do_a_barrel_roll.gameplay.kinetic_damage.description.vanilla": {
+    "en": "§lVanilla§r: Same as vanilla.\n",
+    "ja": "§lバニラ§r: バニラと同じ。\n"
+  },
+  "config.do_a_barrel_roll.gameplay.kinetic_damage.high_speed": {
+    "en": "High Speed",
+    "ja": "高速時のみ"
+  },
+  "config.do_a_barrel_roll.gameplay.kinetic_damage.instant_kill": {
+    "en": "Insta-kill",
+    "ja": "即死"
+  },
+  "config.do_a_barrel_roll.gameplay.kinetic_damage.none": {
+    "en": "None",
+    "ja": "なし"
+  },
+  "config.do_a_barrel_roll.gameplay.kinetic_damage.vanilla": {
+    "en": "Vanilla",
+    "ja": "バニラ"
+  },
+  "config.do_a_barrel_roll.general": {
+    "en": "General",
+    "ja": "全般"
+  },
+  "config.do_a_barrel_roll.general.mod_enabled": {
+    "en": "Mod Enabled",
+    "ja": "MOD有効"
+  },
+  "config.do_a_barrel_roll.general.mod_enabled.description": {
+    "en": "Enables or disables the mod entirely.  Can also be toggled using %1$s ingame.\n",
+    "ja": "MOD全体を有効・無効にします。ゲーム内で%1$sを使って切り替えることもできます。\n"
+  },
+  "config.do_a_barrel_roll.hud": {
+    "en": "HUD",
+    "ja": "HUD"
+  },
+  "config.do_a_barrel_roll.hud.show_horizon": {
+    "en": "Show Horizon Widget",
+    "ja": "水平線ウィジェットを表示"
+  },
+  "config.do_a_barrel_roll.hud.show_horizon.description": {
+    "en": "Show a simple artificial horizon widget around your crosshair.",
+    "ja": "照準の周囲にシンプルな人工水平線ウィジェットを表示します。"
+  },
+  "config.do_a_barrel_roll.misc": {
+    "en": "Miscellaneous",
+    "ja": "その他"
+  },
+  "config.do_a_barrel_roll.misc.enable_easter_eggs": {
+    "en": "Enable Easter Eggs",
+    "ja": "イースターエッグを有効化"
+  },
+  "config.do_a_barrel_roll.sensitivity": {
+    "en": "Sensitivity",
+    "ja": "感度"
+  },
+  "config.do_a_barrel_roll.server": {
+    "en": "Server",
+    "ja": "サーバー"
+  },
+  "config.do_a_barrel_roll.server.description": {
+    "en": "§lThese settings apply server-wide and can only be changed by operators.",
+    "ja": "§lこれらの設定はサーバー全体に適用され、オペレーターのみが変更できます。"
+  },
+  "config.do_a_barrel_roll.server.force_enabled": {
+    "en": "Force Mod Enabled",
+    "ja": "MOD強制有効化"
+  },
+  "config.do_a_barrel_roll.server.force_enabled.description": {
+    "en": "Forces the mod to be enabled for all players on the server.  This will disable client-side toggling and some activation behaviours.\n",
+    "ja": "サーバー上の全プレイヤーに対しMODを強制的に有効化します。クライアント側での切り替えや一部の発動方式が無効化されます。\n"
+  },
+  "config.do_a_barrel_roll.server.force_installed": {
+    "en": "Force Mod Installed",
+    "ja": "MOD導入を強制"
+  },
+  "config.do_a_barrel_roll.server.force_installed.description": {
+    "en": "Forces the mod to be installed for all players on the server.  This will kick any players that don't have the mod loaded.\n",
+    "ja": "サーバー上の全プレイヤーにMOD導入を強制します。MODを導入していないプレイヤーはキックされます。\n"
+  },
+  "config.do_a_barrel_roll.server.installed_timeout": {
+    "en": "Installed Check Timeout",
+    "ja": "導入確認のタイムアウト"
+  },
+  "config.do_a_barrel_roll.server.installed_timeout.description": {
+    "en": "The amount of time in seconds that the server will  wait for a client to respond to the handshake before kicking them. §lIncrease this if players with bad connections are getting kicked even though they have the mod installed.\n",
+    "ja": "サーバーがクライアントからのハンドシェイク応答を待つ秒数です。応答がないとキックされます。§l回線状況が悪いプレイヤーがMOD導入済みにもかかわらずキックされる場合は、この値を増やしてください。\n"
+  },
+  "config.do_a_barrel_roll.smoothing": {
+    "en": "Smoothing",
+    "ja": "スムージング"
+  },
+  "config.do_a_barrel_roll.smoothing.smoothing_enabled": {
+    "en": "Enable Smoothing",
+    "ja": "スムージングを有効化"
+  },
+  "config.do_a_barrel_roll.smoothing.smoothing_pitch": {
+    "en": "Pitch",
+    "ja": "ピッチ"
+  },
+  "config.do_a_barrel_roll.smoothing.smoothing_roll": {
+    "en": "Roll",
+    "ja": "ロール"
+  },
+  "config.do_a_barrel_roll.smoothing.smoothing_yaw": {
+    "en": "Yaw",
+    "ja": "ヨー"
+  },
+  "config.do_a_barrel_roll.thrust": {
+    "en": "Thrusting Options",
+    "ja": "スラストオプション"
+  },
+  "config.do_a_barrel_roll.thrust.enable_thrust": {
+    "en": "Enable Thrusting",
+    "ja": "スラストを有効化"
+  },
+  "config.do_a_barrel_roll.thrust.enable_thrust.description": {
+    "en": "Enables you to use the %1$s key to infinitely accelerate while flying with an Elytra.\n§4This feature is disabled on any server that does not explicitly allow it.\n",
+    "ja": "エリトラで飛行中、%1$sキーを使って無限に加速できるようにします。\n§4この機能は、明示的に許可していないサーバーでは無効化されます。\n"
+  },
+  "config.do_a_barrel_roll.thrust.max_thrust": {
+    "en": "Max Thrusting Speed",
+    "ja": "最大スラスト速度"
+  },
+  "config.do_a_barrel_roll.thrust.max_thrust.description": {
+    "en": "The maximum speed that can be reached by thrusting in blocks per tick.  Setting this to anything above 2-3 might cause problems with chunks not loading fast enough.\n",
+    "ja": "スラストで到達できる最大速度（ブロック/tick）です。2〜3以上に設定すると、チャンクの読み込みが追いつかず問題が発生する場合があります。\n"
+  },
+  "config.do_a_barrel_roll.thrust.thrust_acceleration": {
+    "en": "Thrusting Acceleration",
+    "ja": "スラスト加速度"
+  },
+  "config.do_a_barrel_roll.thrust.thrust_acceleration.description": {
+    "en": "The acceleration of thrusting in blocks per tick squared.  Higher values will make it easier to reach max speed.\n",
+    "ja": "スラストの加速度（ブロック/tick²）です。値を大きくすると最大速度に到達しやすくなります。\n"
+  },
+  "config.do_a_barrel_roll.thrust.thrust_particles": {
+    "en": "Show Thrusting Particles",
+    "ja": "スラストパーティクルを表示"
+  },
+  "config.do_a_barrel_roll.title": {
+    "en": "§lDo a Barrel Roll",
+    "ja": "§lDo a Barrel Roll"
+  },
+  "config.do_a_barrel_roll.variables_documentation": {
+    "en": "Variables",
+    "ja": "変数"
+  },
+  "config.do_a_barrel_roll.variables_documentation.description": {
+    "en": "§7The following variables are available:\n  - §f$§apitch§7: The player's current pitch, in degrees.\n  - §f$§ayaw§7: The player's current yaw, in degrees.\n  - §f$§aroll§7: The player's current roll, in degrees.\n  - §f$§avelocity_length§7: The player's current velocity, in blocks per tick.\n  - §f$§avelocity_x§7: The player's current velocity along the X axis, in blocks per tick.\n  - §f$§avelocity_y§7: The player's current velocity along the Y axis, in blocks per tick.\n  - §f$§avelocity_z§7: The player's current velocity along the Z axis, in blocks per tick.\n  - §f$§alook_x§7: The player's current look vector along the X axis.\n  - §f$§alook_y§7: The player's current look vector along the Y axis.\n  - §f$§alook_z§7: The player's current look vector along the Z axis.",
+    "ja": "§7以下の変数が使用可能です:\n  - §f$§apitch§7: プレイヤーの現在のピッチ（度）。\n  - §f$§ayaw§7: プレイヤーの現在のヨー（度）。\n  - §f$§aroll§7: プレイヤーの現在のロール（度）。\n  - §f$§avelocity_length§7: プレイヤーの現在の速度（ブロック/tick）。\n  - §f$§avelocity_x§7: プレイヤーのX軸方向の現在の速度（ブロック/tick）。\n  - §f$§avelocity_y§7: プレイヤーのY軸方向の現在の速度（ブロック/tick）。\n  - §f$§avelocity_z§7: プレイヤーのZ軸方向の現在の速度（ブロック/tick）。\n  - §f$§alook_x§7: プレイヤーの現在の視線ベクトルのX成分。\n  - §f$§alook_y§7: プレイヤーの現在の視線ベクトルのY成分。\n  - §f$§alook_z§7: プレイヤーの現在の視線ベクトルのZ成分。"
+  },
+  "config.do_a_barrel_roll.yacl.missing": {
+    "en": "Yet Another Config Lib is not installed",
+    "ja": "Yet Another Config Libがインストールされていません"
+  },
+  "config.do_a_barrel_roll.yacl.missing.message": {
+    "en": "YACL 3 is required to edit the config in game, would you like to install YACL 3?",
+    "ja": "ゲーム内で設定を編集するにはYACL 3が必要です。YACL 3をインストールしますか？"
+  },
+  "config.do_a_barrel_roll.yacl.outdated": {
+    "en": "Yet Another Config Lib is outdated",
+    "ja": "Yet Another Config Libが古いバージョンです"
+  },
+  "config.do_a_barrel_roll.yacl.outdated.message": {
+    "en": "The latest version of YACL 3 is required to edit the config in game, would you like to update YACL 3?",
+    "ja": "ゲーム内で設定を編集するには最新版のYACL 3が必要です。YACL 3を更新しますか？"
+  },
+  "controlify.bind.do_a_barrel_roll.pitch_down": {
+    "en": "Pitch Down",
+    "ja": "ピッチダウン"
+  },
+  "controlify.bind.do_a_barrel_roll.pitch_up": {
+    "en": "Pitch Up",
+    "ja": "ピッチアップ"
+  },
+  "controlify.bind.do_a_barrel_roll.roll_left": {
+    "en": "Roll Left",
+    "ja": "左ロール"
+  },
+  "controlify.bind.do_a_barrel_roll.roll_right": {
+    "en": "Roll Right",
+    "ja": "右ロール"
+  },
+  "controlify.bind.do_a_barrel_roll.thrust_backward": {
+    "en": "Thrust Backward",
+    "ja": "後方スラスト"
+  },
+  "controlify.bind.do_a_barrel_roll.thrust_forward": {
+    "en": "Thrust Forward",
+    "ja": "前方スラスト"
+  },
+  "controlify.bind.do_a_barrel_roll.yaw_left": {
+    "en": "Yaw Left",
+    "ja": "左ヨー"
+  },
+  "controlify.bind.do_a_barrel_roll.yaw_right": {
+    "en": "Yaw Right",
+    "ja": "右ヨー"
+  },
+  "controlify.category.do_a_barrel_roll.do_a_barrel_roll": {
+    "en": "Do a Barrel Roll Movement",
+    "ja": "Do a Barrel Roll 飛行操作"
+  },
+  "key.do_a_barrel_roll.open_config": {
+    "en": "Open Config",
+    "ja": "設定を開く"
+  },
+  "key.do_a_barrel_roll.pitch_down": {
+    "en": "Pitch Down",
+    "ja": "ピッチダウン"
+  },
+  "key.do_a_barrel_roll.pitch_up": {
+    "en": "Pitch Up",
+    "ja": "ピッチアップ"
+  },
+  "key.do_a_barrel_roll.roll_left": {
+    "en": "Roll Left",
+    "ja": "左ロール"
+  },
+  "key.do_a_barrel_roll.roll_right": {
+    "en": "Roll Right",
+    "ja": "右ロール"
+  },
+  "key.do_a_barrel_roll.thrust_backward": {
+    "en": "Thrust Backward",
+    "ja": "後方スラスト"
+  },
+  "key.do_a_barrel_roll.thrust_forward": {
+    "en": "Thrust Forward",
+    "ja": "前方スラスト"
+  },
+  "key.do_a_barrel_roll.toggle_enabled": {
+    "en": "Toggle Enabled",
+    "ja": "有効化の切り替え"
+  },
+  "key.do_a_barrel_roll.toggle_enabled.disable": {
+    "en": "§cDisabled §rDo a Barrel Roll",
+    "ja": "§c無効化 §rDo a Barrel Roll"
+  },
+  "key.do_a_barrel_roll.toggle_enabled.disallowed": {
+    "en": "§cYou cannot disable Do a Barrel Roll on this server",
+    "ja": "§cこのサーバーではDo a Barrel Rollを無効化できません"
+  },
+  "key.do_a_barrel_roll.toggle_enabled.enable": {
+    "en": "§aEnabled §rDo a Barrel Roll",
+    "ja": "§a有効化 §rDo a Barrel Roll"
+  },
+  "key.do_a_barrel_roll.toggle_thrust": {
+    "en": "Toggle Thrusting",
+    "ja": "スラストの切り替え"
+  },
+  "key.do_a_barrel_roll.toggle_thrust.disable": {
+    "en": "§cDisabled §rThrusting",
+    "ja": "§c無効化 §rスラスト"
+  },
+  "key.do_a_barrel_roll.toggle_thrust.disallowed": {
+    "en": "§cYou cannot use thrusting on this server",
+    "ja": "§cこのサーバーではスラストを使用できません"
+  },
+  "key.do_a_barrel_roll.toggle_thrust.enable": {
+    "en": "§aEnabled §rThrusting",
+    "ja": "§a有効化 §rスラスト"
+  },
+  "key.do_a_barrel_roll.yaw_left": {
+    "en": "Yaw Left",
+    "ja": "左ヨー"
+  },
+  "key.do_a_barrel_roll.yaw_right": {
+    "en": "Yaw Right",
+    "ja": "右ヨー"
+  },
+  "toast.do_a_barrel_roll": {
+    "en": "Do a Barrel Roll",
+    "ja": "Do a Barrel Roll"
+  },
+  "toast.do_a_barrel_roll.mod_forced_enabled_by_server": {
+    "en": "This mod is forcibly enabled by this server,  client-side toggling and some activation behaviours will be disabled.",
+    "ja": "このサーバーではMODが強制的に有効化されています。クライアント側での切り替えや一部の発動方式は無効化されます。"
+  },
+  "toast.do_a_barrel_roll.server_config_update_failed": {
+    "en": "Failed to update server config, please check the server logs for more information.",
+    "ja": "サーバー設定の更新に失敗しました。詳細はサーバーログを確認してください。"
+  },
+  "toast.do_a_barrel_roll.server_config_updated": {
+    "en": "Server config updated successfully, sending new config to all players.",
+    "ja": "サーバー設定を更新しました。全プレイヤーへ新しい設定を送信しています。"
+  },
+  "toast.do_a_barrel_roll.thrusting_disabled_by_server": {
+    "en": "§cElytra thrusting is not allowed on this server, the feature will be forcibly disabled.  Disable it in your client config to remove this message.",
+    "ja": "§cこのサーバーではエリトラのスラストが許可されていません。この機能は強制的に無効化されます。クライアント設定で無効化するとこのメッセージは表示されなくなります。"
+  }
+}

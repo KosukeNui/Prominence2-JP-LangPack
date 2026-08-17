@@ -1,0 +1,14 @@
+{
+  "text.autoconfig.libz.option.inventoryButton": {
+    "en": "Show Inventory Button",
+    "ja": "インベントリボタンを表示"
+  },
+  "text.autoconfig.libz.option.syncConfig": {
+    "en": "Sync Config",
+    "ja": "設定を同期"
+  },
+  "text.autoconfig.libz.title": {
+    "en": "LibZ Config",
+    "ja": "LibZ 設定"
+  }
+}

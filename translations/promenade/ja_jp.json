@@ -1,0 +1,846 @@
+{
+  "advancements.promenade.adventure.coral_bleacher_sniping.description": {
+    "en": "Kill a sunken skeleton using a crossbow underwater",
+    "ja": "水中でクロスボウを使い沈没スケルトンを倒す"
+  },
+  "advancements.promenade.adventure.coral_bleacher_sniping.title": {
+    "en": "Coral Bleacher Sniping",
+    "ja": "コーラルブリーチャー・スナイピング"
+  },
+  "advancements.promenade.adventure.coral_reef_savior.description": {
+    "en": "Kill all the types of sunken skeleton with one crossbow shot underwater",
+    "ja": "水中でクロスボウの一射で全種類の沈没スケルトンを倒す"
+  },
+  "advancements.promenade.adventure.coral_reef_savior.title": {
+    "en": "Coral Reef Savior",
+    "ja": "珊瑚礁の救世主"
+  },
+  "advancements.promenade.adventure.place_all_sakura_blocks.description": {
+    "en": "Place down all the different sakura wood blocks in a sakura grove",
+    "ja": "サクラの林の中で、全種類のサクラの木材ブロックを設置する"
+  },
+  "advancements.promenade.adventure.place_all_sakura_blocks.title": {
+    "en": "Minka House Foundations",
+    "ja": "民家の礎"
+  },
+  "advancements.promenade.husbandry.harvest_maple_syrup.description": {
+    "en": "Strip a natural Maple tree using an Axe to collect Maple Syrup with a Bottle",
+    "ja": "斧で天然のメイプルの木の樹皮を剥ぎ、瓶でメイプルシロップを集める"
+  },
+  "advancements.promenade.husbandry.harvest_maple_syrup.title": {
+    "en": "Don't Worry, Be Sappy!",
+    "ja": "心配ないさ、甘いのさ！"
+  },
+  "biome.promenade.blush_sakura_grove": {
+    "en": "Blush Sakura Grove",
+    "ja": "紅色のサクラの林"
+  },
+  "biome.promenade.carnelian_treeway": {
+    "en": "Carnelian Treeway",
+    "ja": "カーネリアントリーウェイ"
+  },
+  "biome.promenade.cotton_sakura_grove": {
+    "en": "Cotton Sakura Grove",
+    "ja": "白色のサクラの林"
+  },
+  "biome.promenade.dark_amaranth_forest": {
+    "en": "Dark Amaranth Forest",
+    "ja": "ダークアマランスの森"
+  },
+  "biome.promenade.glacarian_taiga": {
+    "en": "Glacarian Taiga",
+    "ja": "グラカリアンタイガ"
+  },
+  "biome.promenade.tall_dark_amaranth_forest": {
+    "en": "Tall Dark Amaranth Forest",
+    "ja": "背の高いダークアマランスの森"
+  },
+  "block.promenade.acacia_leaf_pile": {
+    "en": "Acacia Leaf Pile",
+    "ja": "積み重なったアカシアの葉"
+  },
+  "block.promenade.allium_pile": {
+    "en": "Allium Pile",
+    "ja": "積み重なったアリウム"
+  },
+  "block.promenade.asphalt": {
+    "en": "Asphalt",
+    "ja": "アスファルト"
+  },
+  "block.promenade.asphalt_column": {
+    "en": "Asphalt Column",
+    "ja": "アスファルトの柱"
+  },
+  "block.promenade.asphalt_slab": {
+    "en": "Asphalt Slab",
+    "ja": "アスファルトのハーフブロック"
+  },
+  "block.promenade.asphalt_stairs": {
+    "en": "Asphalt Stairs",
+    "ja": "アスファルトの階段"
+  },
+  "block.promenade.asphalt_wall": {
+    "en": "Asphalt Wall",
+    "ja": "アスファルトの塀"
+  },
+  "block.promenade.azalea_leaf_pile": {
+    "en": "Azalea Leaf Pile",
+    "ja": "積み重なったツツジの葉"
+  },
+  "block.promenade.azure_bluet_pile": {
+    "en": "Azure Bluet Pile",
+    "ja": "積み重なったヒナソウ"
+  },
+  "block.promenade.birch_leaf_pile": {
+    "en": "Birch Leaf Pile",
+    "ja": "積み重なったシラカバの葉"
+  },
+  "block.promenade.black_dylium": {
+    "en": "Black Dylium",
+    "ja": "黒いダイリウム"
+  },
+  "block.promenade.blue_orchid_pile": {
+    "en": "Blue Orchid Pile",
+    "ja": "積み重なったヒスイラン"
+  },
+  "block.promenade.blueberry_bush": {
+    "en": "Blueberry Bush",
+    "ja": "ブルーベリーの茂み"
+  },
+  "block.promenade.blunite": {
+    "en": "Blunite",
+    "ja": "ブルーナイト"
+  },
+  "block.promenade.blunite_column": {
+    "en": "Blunite Column",
+    "ja": "ブルーナイトの柱"
+  },
+  "block.promenade.blunite_slab": {
+    "en": "Blunite Slab",
+    "ja": "ブルーナイトのハーフブロック"
+  },
+  "block.promenade.blunite_stairs": {
+    "en": "Blunite Stairs",
+    "ja": "ブルーナイトの階段"
+  },
+  "block.promenade.blunite_wall": {
+    "en": "Blunite Wall",
+    "ja": "ブルーナイトの塀"
+  },
+  "block.promenade.blush_sakura_blossom_pile": {
+    "en": "Blush Sakura Blossom Pile",
+    "ja": "積み重なった紅色のサクラの花びら"
+  },
+  "block.promenade.blush_sakura_blossoms": {
+    "en": "Blush Sakura Blossoms",
+    "ja": "紅色のサクラの花"
+  },
+  "block.promenade.blush_sakura_sapling": {
+    "en": "Blush Sakura Sapling",
+    "ja": "紅色のサクラの苗木"
+  },
+  "block.promenade.cornflower_pile": {
+    "en": "Cornflower Pile",
+    "ja": "積み重なったヤグルマギク"
+  },
+  "block.promenade.cotton_sakura_blossom_pile": {
+    "en": "Cotton Sakura Blossom Pile",
+    "ja": "積み重なった白色のサクラの花びら"
+  },
+  "block.promenade.cotton_sakura_blossoms": {
+    "en": "Cotton Sakura Blossoms",
+    "ja": "白色のサクラの花"
+  },
+  "block.promenade.cotton_sakura_sapling": {
+    "en": "Cotton Sakura Sapling",
+    "ja": "白色のサクラの苗木"
+  },
+  "block.promenade.dandelion_pile": {
+    "en": "Dandelion Pile",
+    "ja": "積み重なったタンポポ"
+  },
+  "block.promenade.dark_amaranth_button": {
+    "en": "Dark Amaranth Button",
+    "ja": "ダークアマランスのボタン"
+  },
+  "block.promenade.dark_amaranth_door": {
+    "en": "Dark Amaranth Door",
+    "ja": "ダークアマランスの扉"
+  },
+  "block.promenade.dark_amaranth_fence": {
+    "en": "Dark Amaranth Fence",
+    "ja": "ダークアマランスのフェンス"
+  },
+  "block.promenade.dark_amaranth_fence_gate": {
+    "en": "Dark Amaranth Fence Gate",
+    "ja": "ダークアマランスのフェンスゲート"
+  },
+  "block.promenade.dark_amaranth_fungus": {
+    "en": "Dark Amaranth Fungus",
+    "ja": "ダークアマランスキノコ"
+  },
+  "block.promenade.dark_amaranth_hanging_sign": {
+    "en": "Dark Amaranth Hanging Sign",
+    "ja": "ダークアマランスの看板(吊り下げ)"
+  },
+  "block.promenade.dark_amaranth_hyphae": {
+    "en": "Dark Amaranth Hyphae",
+    "ja": "ダークアマランスの菌糸"
+  },
+  "block.promenade.dark_amaranth_planks": {
+    "en": "Dark Amaranth Planks",
+    "ja": "ダークアマランスの板材"
+  },
+  "block.promenade.dark_amaranth_pressure_plate": {
+    "en": "Dark Amaranth Pressure Plate",
+    "ja": "ダークアマランスの感圧板"
+  },
+  "block.promenade.dark_amaranth_roots": {
+    "en": "Dark Amaranth Roots",
+    "ja": "ダークアマランスの根"
+  },
+  "block.promenade.dark_amaranth_sign": {
+    "en": "Dark Amaranth Sign",
+    "ja": "ダークアマランスの看板"
+  },
+  "block.promenade.dark_amaranth_slab": {
+    "en": "Dark Amaranth Slab",
+    "ja": "ダークアマランスのハーフブロック"
+  },
+  "block.promenade.dark_amaranth_stairs": {
+    "en": "Dark Amaranth Stairs",
+    "ja": "ダークアマランスの階段"
+  },
+  "block.promenade.dark_amaranth_stem": {
+    "en": "Dark Amaranth Stem",
+    "ja": "ダークアマランスの幹"
+  },
+  "block.promenade.dark_amaranth_trapdoor": {
+    "en": "Dark Amaranth Trapdoor",
+    "ja": "ダークアマランスのトラップドア"
+  },
+  "block.promenade.dark_amaranth_wall_hanging_sign": {
+    "en": "Dark Amaranth Wall Hanging Sign",
+    "ja": "ダークアマランスの壁掛け看板(吊り下げ)"
+  },
+  "block.promenade.dark_amaranth_wall_sign": {
+    "en": "Dark Amaranth Wall Sign",
+    "ja": "ダークアマランスの壁掛け看板"
+  },
+  "block.promenade.dark_amaranth_wart_block": {
+    "en": "Dark Amaranth Wart Block",
+    "ja": "ダークアマランスウォートブロック"
+  },
+  "block.promenade.dark_oak_leaf_pile": {
+    "en": "Dark Oak Leaf Pile",
+    "ja": "積み重なったダークオークの葉"
+  },
+  "block.promenade.flowering_azalea_leaf_pile": {
+    "en": "Flowering Azalea Leaf Pile",
+    "ja": "積み重なった満開のツツジの葉"
+  },
+  "block.promenade.fulvous_carpeted_grass_block": {
+    "en": "Fulvous Carpeted Grass Block",
+    "ja": "黄褐色のメイプルの落ち葉が積もった草ブロック"
+  },
+  "block.promenade.fulvous_maple_leaf_pile": {
+    "en": "Fulvous Maple Leaf Pile",
+    "ja": "積み重なった黄褐色のメイプルの葉"
+  },
+  "block.promenade.fulvous_maple_leaves": {
+    "en": "Fulvous Maple Leaves",
+    "ja": "黄褐色のメイプルの葉"
+  },
+  "block.promenade.fulvous_maple_sapling": {
+    "en": "Fulvous Maple Sapling",
+    "ja": "黄褐色のメイプルの苗木"
+  },
+  "block.promenade.jungle_leaf_pile": {
+    "en": "Jungle Leaf Pile",
+    "ja": "積み重なったジャングルの葉"
+  },
+  "block.promenade.lily_of_the_valley_pile": {
+    "en": "Lily of the Valley Pile",
+    "ja": "積み重なったスズラン"
+  },
+  "block.promenade.mangrove_leaf_pile": {
+    "en": "Mangrove Leaf Pile",
+    "ja": "積み重なったマングローブの葉"
+  },
+  "block.promenade.maple_button": {
+    "en": "Maple Button",
+    "ja": "メイプルのボタン"
+  },
+  "block.promenade.maple_door": {
+    "en": "Maple Door",
+    "ja": "メイプルの扉"
+  },
+  "block.promenade.maple_fence": {
+    "en": "Maple Fence",
+    "ja": "メイプルのフェンス"
+  },
+  "block.promenade.maple_fence_gate": {
+    "en": "Maple Fence Gate",
+    "ja": "メイプルのフェンスゲート"
+  },
+  "block.promenade.maple_hanging_sign": {
+    "en": "Maple Hanging Sign",
+    "ja": "メイプルの看板(吊り下げ)"
+  },
+  "block.promenade.maple_log": {
+    "en": "Maple Log",
+    "ja": "メイプルの原木"
+  },
+  "block.promenade.maple_planks": {
+    "en": "Maple Planks",
+    "ja": "メイプルの板材"
+  },
+  "block.promenade.maple_pressure_plate": {
+    "en": "Maple Pressure Plate",
+    "ja": "メイプルの感圧板"
+  },
+  "block.promenade.maple_sign": {
+    "en": "Maple Sign",
+    "ja": "メイプルの看板"
+  },
+  "block.promenade.maple_slab": {
+    "en": "Maple Slab",
+    "ja": "メイプルのハーフブロック"
+  },
+  "block.promenade.maple_stairs": {
+    "en": "Maple Stairs",
+    "ja": "メイプルの階段"
+  },
+  "block.promenade.maple_trapdoor": {
+    "en": "Maple Trapdoor",
+    "ja": "メイプルのトラップドア"
+  },
+  "block.promenade.maple_wall_hanging_sign": {
+    "en": "Maple Wall Hanging Sign",
+    "ja": "メイプルの壁掛け看板(吊り下げ)"
+  },
+  "block.promenade.maple_wall_sign": {
+    "en": "Maple Wall Sign",
+    "ja": "メイプルの壁掛け看板"
+  },
+  "block.promenade.maple_wood": {
+    "en": "Maple Wood",
+    "ja": "メイプルの木材"
+  },
+  "block.promenade.mikado_carpeted_grass_block": {
+    "en": "Mikado Carpeted Grass Block",
+    "ja": "ミカドメイプルの落ち葉が積もった草ブロック"
+  },
+  "block.promenade.mikado_maple_leaf_pile": {
+    "en": "Mikado Maple Leaf Pile",
+    "ja": "積み重なったミカドメイプルの葉"
+  },
+  "block.promenade.mikado_maple_leaves": {
+    "en": "Mikado Maple Leaves",
+    "ja": "ミカドメイプルの葉"
+  },
+  "block.promenade.mikado_maple_sapling": {
+    "en": "Mikado Maple Sapling",
+    "ja": "ミカドメイプルの苗木"
+  },
+  "block.promenade.moai": {
+    "en": "Moai",
+    "ja": "モアイ"
+  },
+  "block.promenade.oak_leaf_pile": {
+    "en": "Oak Leaf Pile",
+    "ja": "積み重なったオークの葉"
+  },
+  "block.promenade.orange_tulip_pile": {
+    "en": "Orange Tulip Pile",
+    "ja": "積み重なった橙色のチューリップ"
+  },
+  "block.promenade.oxeye_daisy_pile": {
+    "en": "Oxeye Daisy Pile",
+    "ja": "積み重なったフランスギク"
+  },
+  "block.promenade.palm_button": {
+    "en": "Palm Button",
+    "ja": "ヤシのボタン"
+  },
+  "block.promenade.palm_door": {
+    "en": "Palm Door",
+    "ja": "ヤシの扉"
+  },
+  "block.promenade.palm_fence": {
+    "en": "Palm Fence",
+    "ja": "ヤシのフェンス"
+  },
+  "block.promenade.palm_fence_gate": {
+    "en": "Palm Fence Gate",
+    "ja": "ヤシのフェンスゲート"
+  },
+  "block.promenade.palm_hanging_leaves": {
+    "en": "Palm Hanging Leaves",
+    "ja": "垂れ下がったヤシの葉"
+  },
+  "block.promenade.palm_hanging_sign": {
+    "en": "Palm Hanging Sign",
+    "ja": "ヤシの看板(吊り下げ)"
+  },
+  "block.promenade.palm_leaf_pile": {
+    "en": "Palm Leaf Pile",
+    "ja": "積み重なったヤシの葉"
+  },
+  "block.promenade.palm_leaves": {
+    "en": "Palm Leaves",
+    "ja": "ヤシの葉"
+  },
+  "block.promenade.palm_log": {
+    "en": "Palm Log",
+    "ja": "ヤシの原木"
+  },
+  "block.promenade.palm_planks": {
+    "en": "Palm Planks",
+    "ja": "ヤシの板材"
+  },
+  "block.promenade.palm_pressure_plate": {
+    "en": "Palm Pressure Plate",
+    "ja": "ヤシの感圧板"
+  },
+  "block.promenade.palm_sapling": {
+    "en": "Palm Sapling",
+    "ja": "ヤシの苗木"
+  },
+  "block.promenade.palm_sign": {
+    "en": "Palm Sign",
+    "ja": "ヤシの看板"
+  },
+  "block.promenade.palm_slab": {
+    "en": "Palm Slab",
+    "ja": "ヤシのハーフブロック"
+  },
+  "block.promenade.palm_stairs": {
+    "en": "Palm Stairs",
+    "ja": "ヤシの階段"
+  },
+  "block.promenade.palm_trapdoor": {
+    "en": "Palm Trapdoor",
+    "ja": "ヤシのトラップドア"
+  },
+  "block.promenade.palm_wall_hanging_sign": {
+    "en": "Palm Wall Hanging Sign",
+    "ja": "ヤシの壁掛け看板(吊り下げ)"
+  },
+  "block.promenade.palm_wall_sign": {
+    "en": "Palm Wall Sign",
+    "ja": "ヤシの壁掛け看板"
+  },
+  "block.promenade.palm_wood": {
+    "en": "Palm Wood",
+    "ja": "ヤシの木材"
+  },
+  "block.promenade.pink_tulip_pile": {
+    "en": "Pink Tulip Pile",
+    "ja": "積み重なった桃色のチューリップ"
+  },
+  "block.promenade.polished_asphalt": {
+    "en": "Polished Asphalt",
+    "ja": "磨かれたアスファルト"
+  },
+  "block.promenade.polished_asphalt_slab": {
+    "en": "Polished Asphalt Slab",
+    "ja": "磨かれたアスファルトのハーフブロック"
+  },
+  "block.promenade.polished_asphalt_stairs": {
+    "en": "Polished Asphalt Stairs",
+    "ja": "磨かれたアスファルトの階段"
+  },
+  "block.promenade.polished_blunite": {
+    "en": "Polished Blunite",
+    "ja": "磨かれたブルーナイト"
+  },
+  "block.promenade.polished_blunite_slab": {
+    "en": "Polished Blunite Slab",
+    "ja": "磨かれたブルーナイトのハーフブロック"
+  },
+  "block.promenade.polished_blunite_stairs": {
+    "en": "Polished Blunite Stairs",
+    "ja": "磨かれたブルーナイトの階段"
+  },
+  "block.promenade.poppy_pile": {
+    "en": "Poppy Pile",
+    "ja": "積み重なったポピー"
+  },
+  "block.promenade.potted_blush_sakura_sapling": {
+    "en": "Potted Blush Sakura Sapling",
+    "ja": "鉢植えの紅色のサクラの苗木"
+  },
+  "block.promenade.potted_cotton_sakura_sapling": {
+    "en": "Potted Cotton Sakura Sapling",
+    "ja": "鉢植えの白色のサクラの苗木"
+  },
+  "block.promenade.potted_dark_amaranth_fungus": {
+    "en": "Potted Dark Amaranth Fungus",
+    "ja": "鉢植えのダークアマランスキノコ"
+  },
+  "block.promenade.potted_fulvous_maple_sapling": {
+    "en": "Potted Fulvous Maple Sapling",
+    "ja": "鉢植えの黄褐色のメイプルの苗木"
+  },
+  "block.promenade.potted_mikado_maple_sapling": {
+    "en": "Potted Mikado Maple Sapling",
+    "ja": "鉢植えのミカドメイプルの苗木"
+  },
+  "block.promenade.potted_palm_sapling": {
+    "en": "Potted Palm Sapling",
+    "ja": "鉢植えのヤシの苗木"
+  },
+  "block.promenade.potted_sap_maple_sapling": {
+    "en": "Potted Sap Maple Sapling",
+    "ja": "鉢植えのサップメイプルの苗木"
+  },
+  "block.promenade.potted_vermilion_maple_sapling": {
+    "en": "Potted Vermilion Maple Sapling",
+    "ja": "鉢植えの朱色のメイプルの苗木"
+  },
+  "block.promenade.red_tulip_pile": {
+    "en": "Red Tulip Pile",
+    "ja": "積み重なった赤色のチューリップ"
+  },
+  "block.promenade.sakura_button": {
+    "en": "Sakura Button",
+    "ja": "サクラのボタン"
+  },
+  "block.promenade.sakura_door": {
+    "en": "Sakura Door",
+    "ja": "サクラの扉"
+  },
+  "block.promenade.sakura_fence": {
+    "en": "Sakura Fence",
+    "ja": "サクラのフェンス"
+  },
+  "block.promenade.sakura_fence_gate": {
+    "en": "Sakura Fence Gate",
+    "ja": "サクラのフェンスゲート"
+  },
+  "block.promenade.sakura_hanging_sign": {
+    "en": "Sakura Hanging Sign",
+    "ja": "サクラの看板(吊り下げ)"
+  },
+  "block.promenade.sakura_log": {
+    "en": "Sakura Log",
+    "ja": "サクラの原木"
+  },
+  "block.promenade.sakura_planks": {
+    "en": "Sakura Planks",
+    "ja": "サクラの板材"
+  },
+  "block.promenade.sakura_pressure_plate": {
+    "en": "Sakura Pressure Plate",
+    "ja": "サクラの感圧板"
+  },
+  "block.promenade.sakura_sign": {
+    "en": "Sakura Sign",
+    "ja": "サクラの看板"
+  },
+  "block.promenade.sakura_slab": {
+    "en": "Sakura Slab",
+    "ja": "サクラのハーフブロック"
+  },
+  "block.promenade.sakura_stairs": {
+    "en": "Sakura Stairs",
+    "ja": "サクラの階段"
+  },
+  "block.promenade.sakura_trapdoor": {
+    "en": "Sakura Trapdoor",
+    "ja": "サクラのトラップドア"
+  },
+  "block.promenade.sakura_wall_hanging_sign": {
+    "en": "Sakura Wall Hanging Sign",
+    "ja": "サクラの壁掛け看板(吊り下げ)"
+  },
+  "block.promenade.sakura_wall_sign": {
+    "en": "Sakura Wall Sign",
+    "ja": "サクラの壁掛け看板"
+  },
+  "block.promenade.sakura_wood": {
+    "en": "Sakura Wood",
+    "ja": "サクラの木材"
+  },
+  "block.promenade.sap_maple_leaf_pile": {
+    "en": "Sap Maple Leaf Pile",
+    "ja": "積み重なったサップメイプルの葉"
+  },
+  "block.promenade.sap_maple_leaves": {
+    "en": "Sap Maple Leaves",
+    "ja": "サップメイプルの葉"
+  },
+  "block.promenade.sap_maple_sapling": {
+    "en": "Sap Maple Sapling",
+    "ja": "サップメイプルの苗木"
+  },
+  "block.promenade.snowy_spruce_leaves": {
+    "en": "Snowy Spruce Leaves",
+    "ja": "雪化粧したトウヒの葉"
+  },
+  "block.promenade.spruce_leaf_pile": {
+    "en": "Spruce Leaf Pile",
+    "ja": "積み重なったトウヒの葉"
+  },
+  "block.promenade.stripped_dark_amaranth_hyphae": {
+    "en": "Stripped Dark Amaranth Hyphae",
+    "ja": "樹皮を剥いだダークアマランスの菌糸"
+  },
+  "block.promenade.stripped_dark_amaranth_stem": {
+    "en": "Stripped Dark Amaranth Stem",
+    "ja": "樹皮を剥いだダークアマランスの幹"
+  },
+  "block.promenade.stripped_maple_log": {
+    "en": "Stripped Maple Log",
+    "ja": "樹皮を剥いだメイプルの原木"
+  },
+  "block.promenade.stripped_maple_wood": {
+    "en": "Stripped Maple Wood",
+    "ja": "樹皮を剥いだメイプルの木材"
+  },
+  "block.promenade.stripped_palm_log": {
+    "en": "Stripped Palm Log",
+    "ja": "樹皮を剥いだヤシの原木"
+  },
+  "block.promenade.stripped_palm_wood": {
+    "en": "Stripped Palm Wood",
+    "ja": "樹皮を剥いだヤシの木材"
+  },
+  "block.promenade.stripped_sakura_log": {
+    "en": "Stripped Sakura Log",
+    "ja": "樹皮を剥いだサクラの原木"
+  },
+  "block.promenade.stripped_sakura_wood": {
+    "en": "Stripped Sakura Wood",
+    "ja": "樹皮を剥いだサクラの木材"
+  },
+  "block.promenade.vermilion_carpeted_grass_block": {
+    "en": "Vermilion Carpeted Grass Block",
+    "ja": "朱色のメイプルの落ち葉が積もった草ブロック"
+  },
+  "block.promenade.vermilion_maple_leaf_pile": {
+    "en": "Vermilion Maple Leaf Pile",
+    "ja": "積み重なった朱色のメイプルの葉"
+  },
+  "block.promenade.vermilion_maple_leaves": {
+    "en": "Vermilion Maple Leaves",
+    "ja": "朱色のメイプルの葉"
+  },
+  "block.promenade.vermilion_maple_sapling": {
+    "en": "Vermilion Maple Sapling",
+    "ja": "朱色のメイプルの苗木"
+  },
+  "block.promenade.white_tulip_pile": {
+    "en": "White Tulip Pile",
+    "ja": "積み重なった白色のチューリップ"
+  },
+  "block.promenade.wither_rose_pile": {
+    "en": "Wither Rose Pile",
+    "ja": "積み重なったウィザーローズ"
+  },
+  "entity.promenade.capybara": {
+    "en": "Capybara",
+    "ja": "カピバラ"
+  },
+  "entity.promenade.duck": {
+    "en": "Duck",
+    "ja": "アヒル"
+  },
+  "entity.promenade.lush_creeper": {
+    "en": "Lush Creeper",
+    "ja": "ラッシュクリーパー"
+  },
+  "entity.promenade.sunken_skeleton": {
+    "en": "Sunken Skeleton",
+    "ja": "沈没スケルトン"
+  },
+  "item.promenade.apricot": {
+    "en": "Apricot",
+    "ja": "アプリコット"
+  },
+  "item.promenade.banana": {
+    "en": "Banana",
+    "ja": "バナナ"
+  },
+  "item.promenade.blueberries": {
+    "en": "Blueberries",
+    "ja": "ブルーベリー"
+  },
+  "item.promenade.capybara_spawn_egg": {
+    "en": "Capybara Spawn Egg",
+    "ja": "カピバラのスポーンエッグ"
+  },
+  "item.promenade.cooked_duck": {
+    "en": "Cooked Duck",
+    "ja": "調理済みアヒル肉"
+  },
+  "item.promenade.duck": {
+    "en": "Raw Duck",
+    "ja": "生のアヒル肉"
+  },
+  "item.promenade.duck_spawn_egg": {
+    "en": "Duck Spawn Egg",
+    "ja": "アヒルのスポーンエッグ"
+  },
+  "item.promenade.lush_creeper_spawn_egg": {
+    "en": "Lush Creeper Spawn Egg",
+    "ja": "ラッシュクリーパーのスポーンエッグ"
+  },
+  "item.promenade.mango": {
+    "en": "Mango",
+    "ja": "マンゴー"
+  },
+  "item.promenade.maple_boat": {
+    "en": "Maple Boat",
+    "ja": "メイプルのボート"
+  },
+  "item.promenade.maple_chest_boat": {
+    "en": "Maple Boat with Chest",
+    "ja": "チェスト付きメイプルのボート"
+  },
+  "item.promenade.maple_syrup_bottle": {
+    "en": "Maple Syrup Bottle",
+    "ja": "メイプルシロップの瓶"
+  },
+  "item.promenade.palm_boat": {
+    "en": "Palm Boat",
+    "ja": "ヤシのボート"
+  },
+  "item.promenade.palm_chest_boat": {
+    "en": "Palm Boat with Chest",
+    "ja": "チェスト付きヤシのボート"
+  },
+  "item.promenade.sakura_boat": {
+    "en": "Sakura Boat",
+    "ja": "サクラのボート"
+  },
+  "item.promenade.sakura_chest_boat": {
+    "en": "Sakura Boat with Chest",
+    "ja": "チェスト付きサクラのボート"
+  },
+  "item.promenade.sunken_skeleton_spawn_egg": {
+    "en": "Sunken Skeleton Spawn Egg",
+    "ja": "沈没スケルトンのスポーンエッグ"
+  },
+  "modmenu.descriptionTranslation.promenade": {
+    "en": "Fancy and simplistic animals, biomes, structures and more!",
+    "ja": "ファンシーとシンプルな動物、バイオーム、構造など!"
+  },
+  "subtitles.promenade.entity.capybara.ambient": {
+    "en": "Capybara squeaks",
+    "ja": "カピバラの鳴き声"
+  },
+  "subtitles.promenade.entity.capybara.death": {
+    "en": "Capybara dies",
+    "ja": "カピバラの断末魔"
+  },
+  "subtitles.promenade.entity.capybara.fart": {
+    "en": "Capybara farts",
+    "ja": "カピバラのおなら"
+  },
+  "subtitles.promenade.entity.capybara.hurt": {
+    "en": "Capybara hurts",
+    "ja": "カピバラのダメージ音"
+  },
+  "subtitles.promenade.entity.duck.ambient": {
+    "en": "Duck quacks",
+    "ja": "アヒルの鳴き声"
+  },
+  "subtitles.promenade.entity.duck.death": {
+    "en": "Duck dies",
+    "ja": "アヒルの断末魔"
+  },
+  "subtitles.promenade.entity.duck.hurt": {
+    "en": "Duck hurts",
+    "ja": "アヒルのダメージ音"
+  },
+  "subtitles.promenade.entity.sunken_skeleton.ambient": {
+    "en": "Sunken Skeleton rattles",
+    "ja": "沈没スケルトンのカタカタ音"
+  },
+  "subtitles.promenade.entity.sunken_skeleton.death": {
+    "en": "Sunken Skeleton dies",
+    "ja": "沈没スケルトンの断末魔"
+  },
+  "subtitles.promenade.entity.sunken_skeleton.hurt": {
+    "en": "Sunken Skeleton hurts",
+    "ja": "沈没スケルトンのダメージ音"
+  },
+  "subtitles.promenade.entity.sunken_skeleton.shoot": {
+    "en": "Sunken Skeleton shoots",
+    "ja": "沈没スケルトンの射撃音"
+  },
+  "text.autoconfig.promenade.category.animals": {
+    "en": "Animals",
+    "ja": "動物"
+  },
+  "text.autoconfig.promenade.category.biomes": {
+    "en": "Biomes",
+    "ja": "バイオーム"
+  },
+  "text.autoconfig.promenade.category.monsters": {
+    "en": "Monsters",
+    "ja": "モンスター"
+  },
+  "text.autoconfig.promenade.category.structures": {
+    "en": "Structures",
+    "ja": "建造物"
+  },
+  "text.autoconfig.promenade.category.world_features": {
+    "en": "World Features",
+    "ja": "ワールド生成"
+  },
+  "text.autoconfig.promenade.option.animals.capybaras_weight": {
+    "en": "Spawning weight of Capybaras",
+    "ja": "カピバラのスポーン重み"
+  },
+  "text.autoconfig.promenade.option.animals.ducks_weight": {
+    "en": "Spawning weight of Ducks",
+    "ja": "アヒルのスポーン重み"
+  },
+  "text.autoconfig.promenade.option.biomes.carnelian_treeway_weight": {
+    "en": "Generation weight of Carnelian Treeways",
+    "ja": "カーネリアントリーウェイの生成重み"
+  },
+  "text.autoconfig.promenade.option.biomes.dark_amaranth_forests_weight": {
+    "en": "Generation weight of Dark Amaranth Forests",
+    "ja": "ダークアマランスの森の生成重み"
+  },
+  "text.autoconfig.promenade.option.biomes.glacarian_taiga_weight": {
+    "en": "Generation weight of Glacarian Taigas",
+    "ja": "グラカリアンタイガの生成重み"
+  },
+  "text.autoconfig.promenade.option.biomes.sakura_groves_weight": {
+    "en": "Generation weight of Sakura Groves",
+    "ja": "サクラの林の生成重み"
+  },
+  "text.autoconfig.promenade.option.monsters.lush_creepers_weight": {
+    "en": "Spawning weight of Lush Creepers",
+    "ja": "ラッシュクリーパーのスポーン重み"
+  },
+  "text.autoconfig.promenade.option.monsters.sunken_skeletons_weight": {
+    "en": "Spawning weight of Sunken Skeletons",
+    "ja": "沈没スケルトンのスポーン重み"
+  },
+  "text.autoconfig.promenade.option.world_features.blueberry_bushes": {
+    "en": "Generate Blueberry Bushes",
+    "ja": "ブルーベリーの茂みを生成する"
+  },
+  "text.autoconfig.promenade.option.world_features.igneous_rock_patches": {
+    "en": "Generate patches of new igneous rocks",
+    "ja": "新しい火成岩の群を生成する"
+  },
+  "text.autoconfig.promenade.option.world_features.igneous_rock_patches.@Tooltip": {
+    "en": "Generate patches of Asphalt and Blunite",
+    "ja": "アスファルトとブルーナイトの群を生成する"
+  },
+  "text.autoconfig.promenade.option.world_features.palms": {
+    "en": "Generate Palms",
+    "ja": "ヤシの木を生成する"
+  },
+  "text.autoconfig.promenade.title": {
+    "en": "Promenade Configuration",
+    "ja": "Promenade設定"
+  }
+}

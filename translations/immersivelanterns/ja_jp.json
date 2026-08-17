@@ -1,0 +1,22 @@
+{
+  "immersivelanterns.configuration.Back Lanterns": {
+    "en": "Back Lanterns",
+    "ja": "背中のランタン"
+  },
+  "immersivelanterns.configuration.Enable Lantern Swinging Physics": {
+    "en": "Enable Lantern Swinging Physics",
+    "ja": "ランタンの揺れ物理演算を有効化"
+  },
+  "immersivelanterns.configuration.Lantern Bounciness": {
+    "en": "Lantern Bounciness",
+    "ja": "ランタンの弾み具合"
+  },
+  "immersivelanterns.configuration.Left-Handed Lanterns": {
+    "en": "Left-Handed Lanterns",
+    "ja": "左手のランタン"
+  },
+  "immersivelanterns.configuration.client": {
+    "en": "client",
+    "ja": "クライアント"
+  }
+}

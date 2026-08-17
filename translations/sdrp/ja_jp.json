@@ -1,0 +1,82 @@
+{
+  "sdrp.compact_world": {
+    "en": "Compact World",
+    "ja": "コンパクトワールド"
+  },
+  "sdrp.compact_world.in": {
+    "en": "In Compact World",
+    "ja": "コンパクトワールド内"
+  },
+  "sdrp.dungeon": {
+    "en": "Dungeon World",
+    "ja": "ダンジョンワールド"
+  },
+  "sdrp.dungeon.in": {
+    "en": "In Dungeon World",
+    "ja": "ダンジョンワールド内"
+  },
+  "sdrp.logo": {
+    "en": "Pack Logo",
+    "ja": "パックロゴ"
+  },
+  "sdrp.mainmenu": {
+    "en": "Main Menu",
+    "ja": "メインメニュー"
+  },
+  "sdrp.mining": {
+    "en": "Mining Dimension",
+    "ja": "採掘ディメンション"
+  },
+  "sdrp.mining.in": {
+    "en": "In Mining dimension",
+    "ja": "採掘ディメンション内"
+  },
+  "sdrp.otherside": {
+    "en": "Otherside",
+    "ja": "アザーサイド"
+  },
+  "sdrp.otherside.in": {
+    "en": "In Otherside",
+    "ja": "アザーサイド内"
+  },
+  "sdrp.overworld": {
+    "en": "Overworld",
+    "ja": "オーバーワールド"
+  },
+  "sdrp.overworld.in": {
+    "en": "In Overworld",
+    "ja": "オーバーワールド内"
+  },
+  "sdrp.paradise_lost": {
+    "en": "Paradise Lost",
+    "ja": "パラダイスロスト"
+  },
+  "sdrp.paradise_lost.in": {
+    "en": "In Paradise Lost",
+    "ja": "パラダイスロスト内"
+  },
+  "sdrp.spatial_storage": {
+    "en": "Spatial Storage",
+    "ja": "空間ストレージ"
+  },
+  "sdrp.spatial_storage.in": {
+    "en": "In Spatial Storage",
+    "ja": "空間ストレージ内"
+  },
+  "sdrp.the_end": {
+    "en": "The End",
+    "ja": "ジ・エンド"
+  },
+  "sdrp.the_end.in": {
+    "en": "In The End",
+    "ja": "ジ・エンド内"
+  },
+  "sdrp.the_nether": {
+    "en": "Nether",
+    "ja": "ネザー"
+  },
+  "sdrp.the_nether.in": {
+    "en": "In Nether",
+    "ja": "ネザー内"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "block.winterly.black_gift_box": {
+    "en": "Black Gift Box",
+    "ja": "黒のギフトボックス"
+  },
+  "block.winterly.blue_gift_box": {
+    "en": "Blue Gift Box",
+    "ja": "青のギフトボックス"
+  },
+  "block.winterly.cryomarble_block": {
+    "en": "Cryomarble Block",
+    "ja": "クライオマーブルブロック"
+  },
+  "block.winterly.cyan_gift_box": {
+    "en": "Cyan Gift Box",
+    "ja": "シアンのギフトボックス"
+  },
+  "block.winterly.dense_snow": {
+    "en": "Dense Snow",
+    "ja": "高密度の雪"
+  },
+  "block.winterly.dense_snow_slab": {
+    "en": "Dense Snow Slab",
+    "ja": "高密度の雪のハーフブロック"
+  },
+  "block.winterly.dense_snow_stairs": {
+    "en": "Dense Snow Stairs",
+    "ja": "高密度の雪の階段"
+  },
+  "block.winterly.frozen_flower": {
+    "en": "Frozen Flower",
+    "ja": "凍った花"
+  },
+  "block.winterly.frozen_grass": {
+    "en": "Frozen Grass",
+    "ja": "凍った草"
+  },
+  "block.winterly.garland_lights": {
+    "en": "Garland Lights",
+    "ja": "ガーランドライト"
+  },
+  "block.winterly.green_gift_box": {
+    "en": "Green Gift Box",
+    "ja": "緑のギフトボックス"
+  },
+  "block.winterly.icicle": {
+    "en": "Icicle",
+    "ja": "つらら"
+  },
+  "block.winterly.icicle_bars": {
+    "en": "Icicle Bars",
+    "ja": "つららの鉄格子"
+  },
+  "block.winterly.icicle_block": {
+    "en": "Icicle Block",
+    "ja": "つららブロック"
+  },
+  "block.winterly.icicle_pane": {
+    "en": "Icicle Pane",
+    "ja": "つららガラス板"
+  },
+  "block.winterly.orange_gift_box": {
+    "en": "Orange Gift Box",
+    "ja": "オレンジのギフトボックス"
+  },
+  "block.winterly.packed_icicle_block": {
+    "en": "Packed Icicle Block",
+    "ja": "圧縮されたつららブロック"
+  },
+  "block.winterly.purple_gift_box": {
+    "en": "Purple Gift Box",
+    "ja": "紫のギフトボックス"
+  },
+  "block.winterly.rainy_garland_lights": {
+    "en": "Rainy Garland Lights",
+    "ja": "雨に濡れたガーランドライト"
+  },
+  "block.winterly.raw_cryomarble_shard": {
+    "en": "Raw Cryomarble Shard",
+    "ja": "クライオマーブルの欠片の原石"
+  },
+  "block.winterly.red_gift_box": {
+    "en": "Red Gift Box",
+    "ja": "赤のギフトボックス"
+  },
+  "block.winterly.snow_brick_slab": {
+    "en": "Snow Brick Slab",
+    "ja": "雪レンガのハーフブロック"
+  },
+  "block.winterly.snow_brick_stairs": {
+    "en": "Snow Brick Stairs",
+    "ja": "雪レンガの階段"
+  },
+  "block.winterly.snow_bricks": {
+    "en": "Snow Bricks",
+    "ja": "雪レンガ"
+  },
+  "block.winterly.snowball_wall": {
+    "en": "Snowball Wall",
+    "ja": "雪玉の壁"
+  },
+  "block.winterly.snowguy": {
+    "en": "Snowguy",
+    "ja": "雪だるま"
+  },
+  "block.winterly.white_gift_box": {
+    "en": "White Gift Box",
+    "ja": "白のギフトボックス"
+  },
+  "block.winterly.yellow_gift_box": {
+    "en": "Yellow Gift Box",
+    "ja": "黄のギフトボックス"
+  },
+  "config.winterly.general": {
+    "en": "General",
+    "ja": "全般"
+  },
+  "config.winterly.option.generate_cryomarble": {
+    "en": "Generate Cryomarble",
+    "ja": "クライオマーブルを生成"
+  },
+  "config.winterly.option.generate_frozen_flowers": {
+    "en": "Generate Frozen Flowers",
+    "ja": "凍った花を生成"
+  },
+  "config.winterly.option.generate_frozen_grass": {
+    "en": "Generate Frozen Grass",
+    "ja": "凍った草を生成"
+  },
+  "config.winterly.option.generate_underground_icicles": {
+    "en": "Generate Underground Icicles",
+    "ja": "地下につららを生成"
+  },
+  "config.winterly.option.max_gift_box_capacity": {
+    "en": "Max Gift Box Capacity",
+    "ja": "ギフトボックスの最大容量"
+  },
+  "config.winterly.option.mob_decorations.chance": {
+    "en": "Mob Decorations Chance",
+    "ja": "モブ装飾の確率"
+  },
+  "config.winterly.option.mob_decorations.enabled": {
+    "en": "Mob Decorations Enabled",
+    "ja": "モブ装飾を有効化"
+  },
+  "config.winterly.option.mob_decorations.only_in_winter": {
+    "en": "Mob Decorations Only in Winter",
+    "ja": "モブ装飾を冬のみにする"
+  },
+  "config.winterly.option.update_checker_enabled": {
+    "en": "Update Checker Enabled",
+    "ja": "アップデートチェッカーを有効化"
+  },
+  "config.winterly.title": {
+    "en": "Winterly Config",
+    "ja": "Winterly 設定"
+  },
+  "description.winterly.gift_box.0": {
+    "en": "Place in the world and then",
+    "ja": "ワールドに設置してから"
+  },
+  "description.winterly.gift_box.1": {
+    "en": "right-click to put items.",
+    "ja": "右クリックでアイテムを入れる。"
+  },
+  "description.winterly.gift_box.2": {
+    "en": "Use silk touch to collect.",
+    "ja": "シルクタッチで回収する。"
+  },
+  "item.winterly.blue_candy_cane": {
+    "en": "Blue Candy Cane",
+    "ja": "青いキャンディケイン"
+  },
+  "item.winterly.blue_santa_hat": {
+    "en": "Blue Santa Hat",
+    "ja": "青いサンタ帽"
+  },
+  "item.winterly.blue_scarf": {
+    "en": "Blue Scarf",
+    "ja": "青いマフラー"
+  },
+  "item.winterly.cryomarble": {
+    "en": "Cryomarble",
+    "ja": "クライオマーブル"
+  },
+  "item.winterly.cryomarble_axe": {
+    "en": "Cryomarble Axe",
+    "ja": "クライオマーブルの斧"
+  },
+  "item.winterly.cryomarble_hoe": {
+    "en": "Cryomarble Hoe",
+    "ja": "クライオマーブルのクワ"
+  },
+  "item.winterly.cryomarble_pickaxe": {
+    "en": "Cryomarble Pickaxe",
+    "ja": "クライオマーブルのツルハシ"
+  },
+  "item.winterly.cryomarble_shard": {
+    "en": "Cryomarble Shard",
+    "ja": "クライオマーブルの欠片"
+  },
+  "item.winterly.cryomarble_shovel": {
+    "en": "Cryomarble Shovel",
+    "ja": "クライオマーブルのシャベル"
+  },
+  "item.winterly.cryomarble_sword": {
+    "en": "Cryomarble Sword",
+    "ja": "クライオマーブルの剣"
+  },
+  "item.winterly.green_candy_cane": {
+    "en": "Green Candy Cane",
+    "ja": "緑のキャンディケイン"
+  },
+  "item.winterly.green_scarf": {
+    "en": "Green Scarf",
+    "ja": "緑のマフラー"
+  },
+  "item.winterly.rainbow_scarf": {
+    "en": "Rainbow Scarf",
+    "ja": "虹色のマフラー"
+  },
+  "item.winterly.red_candy_cane": {
+    "en": "Red Candy Cane",
+    "ja": "赤いキャンディケイン"
+  },
+  "item.winterly.red_santa_hat": {
+    "en": "Red Santa Hat",
+    "ja": "赤いサンタ帽"
+  },
+  "item.winterly.red_scarf": {
+    "en": "Red Scarf",
+    "ja": "赤いマフラー"
+  },
+  "item.winterly.white_scarf": {
+    "en": "White Scarf",
+    "ja": "白いマフラー"
+  },
+  "itemGroup.winterly.items": {
+    "en": "Winterly",
+    "ja": "Winterly"
+  },
+  "itemGroup.winterly.items.button.discord": {
+    "en": "Join our Discord server!",
+    "ja": "私たちのDiscordサーバーに参加しよう！"
+  },
+  "itemGroup.winterly.items.button.updated": {
+    "en": "New update available!",
+    "ja": "新しいアップデートが利用可能です！"
+  },
+  "modmenu.descriptionTranslation.winterly": {
+    "en": "Winter expansion mod adding cold and sloppy stuff.",
+    "ja": "冷たくてどろどろしたものを追加する冬拡張MOD。"
+  },
+  "tag.winterly.cosmetic": {
+    "en": "Cosmetic",
+    "ja": "コスメティック"
+  },
+  "tag.winterly.placeable": {
+    "en": "Placeable",
+    "ja": "設置可能"
+  }
+}

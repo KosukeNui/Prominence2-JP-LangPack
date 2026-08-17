@@ -1,0 +1,438 @@
+{
+  "advancements.rpg_series.obtain_healing_rune.description": {
+    "en": "Obtain a Healing Rune",
+    "ja": "治癒のルーンを入手する"
+  },
+  "advancements.rpg_series.obtain_healing_rune.title": {
+    "en": "Path of Healing",
+    "ja": "癒しの道"
+  },
+  "advancements.rpg_series.path_choose_paladin.description": {
+    "en": "Create a Paladin Libram",
+    "ja": "パラディンの聖典を作成する"
+  },
+  "advancements.rpg_series.path_choose_paladin.title": {
+    "en": "Path of Justice",
+    "ja": "正義の道"
+  },
+  "advancements.rpg_series.path_choose_priest.description": {
+    "en": "Create a Holy Book",
+    "ja": "聖なる書を作成する"
+  },
+  "advancements.rpg_series.path_choose_priest.title": {
+    "en": "Path of Light",
+    "ja": "光の道"
+  },
+  "advancements.rpg_series.spell_master_paladin.description": {
+    "en": "Obtain all Paladin Spells",
+    "ja": "パラディンの呪文を全て習得する"
+  },
+  "advancements.rpg_series.spell_master_paladin.title": {
+    "en": "Judgement Time",
+    "ja": "審判の時"
+  },
+  "advancements.rpg_series.spell_master_priest.description": {
+    "en": "Obtain all Priest Spells",
+    "ja": "プリーストの呪文を全て習得する"
+  },
+  "advancements.rpg_series.spell_master_priest.title": {
+    "en": "Servant of the Ori",
+    "ja": "オライの僕"
+  },
+  "advancements.rpg_series.spell_novice_paladin.description": {
+    "en": "Obtain your first Paladin Spell",
+    "ja": "初めてのパラディンの呪文を習得する"
+  },
+  "advancements.rpg_series.spell_novice_paladin.title": {
+    "en": "Ardent Defender",
+    "ja": "熱心なる守護者"
+  },
+  "advancements.rpg_series.spell_novice_priest.description": {
+    "en": "Obtain your first Priest Spell",
+    "ja": "初めてのプリーストの呪文を習得する"
+  },
+  "advancements.rpg_series.spell_novice_priest.title": {
+    "en": "Promise of Ascension",
+    "ja": "昇華の約束"
+  },
+  "block.paladins.monk_workbench": {
+    "en": "Monk Workbench",
+    "ja": "モンクのワークベンチ"
+  },
+  "block.paladins.monk_workbench.hint": {
+    "en": "Workbench for Monk Villagers.",
+    "ja": "モンク村人用の作業台。"
+  },
+  "effect.paladins.battle_banner": {
+    "en": "Battle Banner",
+    "ja": "戦いの旗"
+  },
+  "effect.paladins.battle_banner.description": {
+    "en": "Increases attack speed and knockback resistance",
+    "ja": "攻撃速度とノックバック耐性を上昇させる"
+  },
+  "effect.paladins.divine_protection": {
+    "en": "Divine Protection",
+    "ja": "神聖なる加護"
+  },
+  "effect.paladins.divine_protection.description": {
+    "en": "Protects you from the incoming attack",
+    "ja": "次の攻撃からあなたを守る"
+  },
+  "effect.paladins.judgement": {
+    "en": "Stunned",
+    "ja": "スタン"
+  },
+  "effect.paladins.judgement.description": {
+    "en": "Prevents movement and actions",
+    "ja": "移動と行動を封じる"
+  },
+  "effect.paladins.priest_absorption": {
+    "en": "Absorption",
+    "ja": "衝撃吸収"
+  },
+  "effect.paladins.priest_absorption.description": {
+    "en": "Absorbs some damage you would take",
+    "ja": "受けるダメージの一部を吸収する"
+  },
+  "entity.minecraft.villager.monk": {
+    "en": "Monk",
+    "ja": "モンク"
+  },
+  "entity.minecraft.villager.paladins:monk": {
+    "en": "Monk",
+    "ja": "モンク"
+  },
+  "entity.paladins.barrier": {
+    "en": "Barrier",
+    "ja": "バリア"
+  },
+  "entity.paladins.battle_banner": {
+    "en": "Battle Banner",
+    "ja": "戦いの旗"
+  },
+  "item.paladins.acolyte_wand": {
+    "en": "Acolyte Wand",
+    "ja": "見習いのワンド"
+  },
+  "item.paladins.aeternium_claymore": {
+    "en": "Aeternium Claymore",
+    "ja": "エターニウムクレイモア"
+  },
+  "item.paladins.aeternium_great_hammer": {
+    "en": "Aeternium Great Hammer",
+    "ja": "エターニウムグレートハンマー"
+  },
+  "item.paladins.aeternium_kite_shield": {
+    "en": "Aeternium Kite Shield",
+    "ja": "エターニウムカイトシールド"
+  },
+  "item.paladins.aeternium_mace": {
+    "en": "Aeternium Mace",
+    "ja": "エターニウムメイス"
+  },
+  "item.paladins.crusader_armor_chest": {
+    "en": "Crusader Chestplate",
+    "ja": "クルセイダーのチェストプレート"
+  },
+  "item.paladins.crusader_armor_feet": {
+    "en": "Crusader Boots",
+    "ja": "クルセイダーのブーツ"
+  },
+  "item.paladins.crusader_armor_head": {
+    "en": "Crusader Helmet",
+    "ja": "クルセイダーのヘルメット"
+  },
+  "item.paladins.crusader_armor_legs": {
+    "en": "Crusader Leggings",
+    "ja": "クルセイダーのレギンス"
+  },
+  "item.paladins.diamond_claymore": {
+    "en": "Diamond Claymore",
+    "ja": "ダイヤモンドクレイモア"
+  },
+  "item.paladins.diamond_great_hammer": {
+    "en": "Diamond Great Hammer",
+    "ja": "ダイヤモンドグレートハンマー"
+  },
+  "item.paladins.diamond_holy_staff": {
+    "en": "Diamond Holy Staff",
+    "ja": "ダイヤモンドの聖なる杖"
+  },
+  "item.paladins.diamond_holy_wand": {
+    "en": "Diamond Holy Wand",
+    "ja": "ダイヤモンドの聖なるワンド"
+  },
+  "item.paladins.diamond_kite_shield": {
+    "en": "Diamond Kite Shield",
+    "ja": "ダイヤモンドカイトシールド"
+  },
+  "item.paladins.diamond_mace": {
+    "en": "Diamond Mace",
+    "ja": "ダイヤモンドメイス"
+  },
+  "item.paladins.golden_claymore": {
+    "en": "Golden Claymore",
+    "ja": "金のクレイモア"
+  },
+  "item.paladins.golden_great_hammer": {
+    "en": "Golden Great Hammer",
+    "ja": "金のグレートハンマー"
+  },
+  "item.paladins.golden_kite_shield": {
+    "en": "Golden Kite Shield",
+    "ja": "金のカイトシールド"
+  },
+  "item.paladins.golden_mace": {
+    "en": "Golden Mace",
+    "ja": "金のメイス"
+  },
+  "item.paladins.holy_staff": {
+    "en": "Holy Staff",
+    "ja": "聖なる杖"
+  },
+  "item.paladins.holy_wand": {
+    "en": "Holy Wand",
+    "ja": "聖なるワンド"
+  },
+  "item.paladins.iron_claymore": {
+    "en": "Iron Claymore",
+    "ja": "鉄のクレイモア"
+  },
+  "item.paladins.iron_great_hammer": {
+    "en": "Iron Great Hammer",
+    "ja": "鉄のグレートハンマー"
+  },
+  "item.paladins.iron_kite_shield": {
+    "en": "Iron Kite Shield",
+    "ja": "鉄のカイトシールド"
+  },
+  "item.paladins.iron_mace": {
+    "en": "Iron Mace",
+    "ja": "鉄のメイス"
+  },
+  "item.paladins.netherite_claymore": {
+    "en": "Netherite Claymore",
+    "ja": "ネザライトクレイモア"
+  },
+  "item.paladins.netherite_crusader_armor_chest": {
+    "en": "Netherite Crusader Chestplate",
+    "ja": "ネザライトクルセイダーのチェストプレート"
+  },
+  "item.paladins.netherite_crusader_armor_feet": {
+    "en": "Netherite Crusader Boots",
+    "ja": "ネザライトクルセイダーのブーツ"
+  },
+  "item.paladins.netherite_crusader_armor_head": {
+    "en": "Netherite Crusader Helmet",
+    "ja": "ネザライトクルセイダーのヘルメット"
+  },
+  "item.paladins.netherite_crusader_armor_legs": {
+    "en": "Netherite Crusader Leggings",
+    "ja": "ネザライトクルセイダーのレギンス"
+  },
+  "item.paladins.netherite_great_hammer": {
+    "en": "Netherite Great Hammer",
+    "ja": "ネザライトグレートハンマー"
+  },
+  "item.paladins.netherite_holy_staff": {
+    "en": "Netherite Holy Staff",
+    "ja": "ネザライトの聖なる杖"
+  },
+  "item.paladins.netherite_holy_wand": {
+    "en": "Netherite Holy Wand",
+    "ja": "ネザライトの聖なるワンド"
+  },
+  "item.paladins.netherite_kite_shield": {
+    "en": "Netherite Kite Shield",
+    "ja": "ネザライトカイトシールド"
+  },
+  "item.paladins.netherite_mace": {
+    "en": "Netherite Mace",
+    "ja": "ネザライトメイス"
+  },
+  "item.paladins.netherite_prior_robe_chest": {
+    "en": "Netherite Prior Vestment",
+    "ja": "ネザライト修道院長の祭服"
+  },
+  "item.paladins.netherite_prior_robe_feet": {
+    "en": "Netherite Prior Boots",
+    "ja": "ネザライト修道院長のブーツ"
+  },
+  "item.paladins.netherite_prior_robe_head": {
+    "en": "Netherite Prior Collar",
+    "ja": "ネザライト修道院長の襟"
+  },
+  "item.paladins.netherite_prior_robe_legs": {
+    "en": "Netherite Prior Trousers",
+    "ja": "ネザライト修道院長のズボン"
+  },
+  "item.paladins.paladin_armor_chest": {
+    "en": "Paladin Chestplate",
+    "ja": "パラディンのチェストプレート"
+  },
+  "item.paladins.paladin_armor_feet": {
+    "en": "Paladin Boots",
+    "ja": "パラディンのブーツ"
+  },
+  "item.paladins.paladin_armor_head": {
+    "en": "Paladin Helmet",
+    "ja": "パラディンのヘルメット"
+  },
+  "item.paladins.paladin_armor_legs": {
+    "en": "Paladin Leggings",
+    "ja": "パラディンのレギンス"
+  },
+  "item.paladins.paladin_spell_book": {
+    "en": "Paladin Libram",
+    "ja": "パラディンの聖典"
+  },
+  "item.paladins.priest_robe_chest": {
+    "en": "Priest Vestment",
+    "ja": "プリーストの祭服"
+  },
+  "item.paladins.priest_robe_feet": {
+    "en": "Priest Boots",
+    "ja": "プリーストのブーツ"
+  },
+  "item.paladins.priest_robe_head": {
+    "en": "Priest Collar",
+    "ja": "プリーストの襟"
+  },
+  "item.paladins.priest_robe_legs": {
+    "en": "Priest Trousers",
+    "ja": "プリーストのズボン"
+  },
+  "item.paladins.priest_spell_book": {
+    "en": "Holy Book",
+    "ja": "聖なる書"
+  },
+  "item.paladins.prior_robe_chest": {
+    "en": "Prior Vestment",
+    "ja": "修道院長の祭服"
+  },
+  "item.paladins.prior_robe_feet": {
+    "en": "Prior Boots",
+    "ja": "修道院長のブーツ"
+  },
+  "item.paladins.prior_robe_head": {
+    "en": "Prior Collar",
+    "ja": "修道院長の襟"
+  },
+  "item.paladins.prior_robe_legs": {
+    "en": "Prior Trousers",
+    "ja": "修道院長のズボン"
+  },
+  "item.paladins.ruby_claymore": {
+    "en": "Ruby Claymore",
+    "ja": "ルビーのクレイモア"
+  },
+  "item.paladins.ruby_great_hammer": {
+    "en": "Ruby Great Hammer",
+    "ja": "ルビーのグレートハンマー"
+  },
+  "item.paladins.ruby_holy_staff": {
+    "en": "Ruby Holy Staff",
+    "ja": "ルビーの聖なる杖"
+  },
+  "item.paladins.ruby_kite_shield": {
+    "en": "Ruby Kite Shield",
+    "ja": "ルビーのカイトシールド"
+  },
+  "item.paladins.ruby_mace": {
+    "en": "Ruby Mace",
+    "ja": "ルビーのメイス"
+  },
+  "item.paladins.stone_claymore": {
+    "en": "Stone Claymore",
+    "ja": "石のクレイモア"
+  },
+  "item.paladins.stone_great_hammer": {
+    "en": "Stone Great Hammer",
+    "ja": "石のグレートハンマー"
+  },
+  "item.paladins.stone_mace": {
+    "en": "Stone Mace",
+    "ja": "石のメイス"
+  },
+  "item.paladins.wooden_great_hammer": {
+    "en": "Wooden Great Hammer",
+    "ja": "木のグレートハンマー"
+  },
+  "itemGroup.paladins.general": {
+    "en": "Paladins & Priests",
+    "ja": "Paladins & Priests"
+  },
+  "spell.paladins.barrier.description": {
+    "en": "Summons a circular barrier, protecting you and allies from projectiles, magic or enemies intruding the area.",
+    "ja": "円形のバリアを召喚し、投射物・魔法・侵入する敵からあなたと味方を守る。"
+  },
+  "spell.paladins.barrier.name": {
+    "en": "Barrier",
+    "ja": "バリア"
+  },
+  "spell.paladins.battle_banner.description": {
+    "en": "Increases attack speed and knockback resistance for you and allies nearby, within {cloud_radius} blocks, for {cloud_duration} seconds.",
+    "ja": "{cloud_radius}ブロック以内のあなたと近くの味方の攻撃速度とノックバック耐性を{cloud_duration}秒間上昇させる。"
+  },
+  "spell.paladins.battle_banner.name": {
+    "en": "Battle Banner",
+    "ja": "戦いの旗"
+  },
+  "spell.paladins.circle_of_healing.description": {
+    "en": "Heals you and friendly targets around you by {heal}, and applies some absorption for {effect_duration} seconds.",
+    "ja": "あなたと周囲の味方を{heal}回復し、{effect_duration}秒間衝撃吸収を付与する。"
+  },
+  "spell.paladins.circle_of_healing.name": {
+    "en": "Circle of Healing",
+    "ja": "サークル・オブ・ヒーリング"
+  },
+  "spell.paladins.divine_protection.description": {
+    "en": "Protects you from the next {effect_amplifier} incoming attacks for {effect_duration} seconds.",
+    "ja": "{effect_duration}秒間、次の{effect_amplifier}回の攻撃からあなたを守る。"
+  },
+  "spell.paladins.divine_protection.name": {
+    "en": "Divine Protection",
+    "ja": "神聖なる加護"
+  },
+  "spell.paladins.flash_heal.description": {
+    "en": "Heals you or a friendly target by {heal} health points.",
+    "ja": "自分または友好的な対象の体力を{heal}回復する。"
+  },
+  "spell.paladins.flash_heal.name": {
+    "en": "Flash Heal",
+    "ja": "フラッシュヒール"
+  },
+  "spell.paladins.heal.description": {
+    "en": "Heals you or a friendly target by {heal} health points.",
+    "ja": "自分または友好的な対象の体力を{heal}回復する。"
+  },
+  "spell.paladins.heal.name": {
+    "en": "Heal",
+    "ja": "ヒール"
+  },
+  "spell.paladins.holy_beam.description": {
+    "en": "Channels a beam of light, healing friends by {heal}, and dealing {damage} spell damage to enemies every second.",
+    "ja": "光の光線を継続し、味方を毎秒{heal}回復しつつ、敵に毎秒{damage}の呪文ダメージを与える。"
+  },
+  "spell.paladins.holy_beam.name": {
+    "en": "Holy Light",
+    "ja": "ホーリーライト"
+  },
+  "spell.paladins.holy_shock.description": {
+    "en": "Heals you or a friendly target by {heal}, smites an enemy dealing {damage} spell damage.",
+    "ja": "自分または友好的な対象を{heal}回復し、敵に神罰を与えて{damage}の呪文ダメージを与える。"
+  },
+  "spell.paladins.holy_shock.name": {
+    "en": "Holy Shock",
+    "ja": "ホーリーショック"
+  },
+  "spell.paladins.judgement.description": {
+    "en": "Strikes your target and enemies around it, within {impact_range} blocks, causing up to {damage} damage and stunning them for {effect_duration} seconds.",
+    "ja": "対象とその周囲{impact_range}ブロック以内の敵を打ち、最大{damage}のダメージを与えつつ{effect_duration}秒間スタンさせる。"
+  },
+  "spell.paladins.judgement.name": {
+    "en": "Judgement",
+    "ja": "ジャッジメント"
+  }
+}

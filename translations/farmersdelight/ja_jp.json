@@ -1,0 +1,2200 @@
+{
+  "block.farmersdelight.acacia_cabinet": {
+    "en": "Acacia Cabinet",
+    "en_changed": false,
+    "ja": "アカシアの戸棚"
+  },
+  "block.farmersdelight.apple_pie": {
+    "en": "Apple Pie",
+    "en_changed": false,
+    "ja": "アップルパイ"
+  },
+  "block.farmersdelight.bamboo_cabinet": {
+    "en": "Bamboo Cabinet",
+    "en_changed": false,
+    "ja": "竹の戸棚"
+  },
+  "block.farmersdelight.basket": {
+    "en": "Basket",
+    "en_changed": false,
+    "ja": "かご"
+  },
+  "block.farmersdelight.beetroot_crate": {
+    "en": "Beetroot Crate",
+    "en_changed": false,
+    "ja": "ビートルート入り木箱"
+  },
+  "block.farmersdelight.birch_cabinet": {
+    "en": "Birch Cabinet",
+    "en_changed": false,
+    "ja": "シラカバの戸棚"
+  },
+  "block.farmersdelight.black_canvas_sign": {
+    "en": "Black Canvas Sign",
+    "en_changed": false,
+    "ja": "黒色のキャンバスの看板"
+  },
+  "block.farmersdelight.black_canvas_wall_sign": {
+    "en": "Black Canvas Wall Sign",
+    "ja": "壁に付けられた黒色のキャンバスの看板"
+  },
+  "block.farmersdelight.black_hanging_canvas_sign": {
+    "en": "Black Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "黒色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.black_wall_hanging_canvas_sign": {
+    "en": "Black Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた黒色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.blue_canvas_sign": {
+    "en": "Blue Canvas Sign",
+    "en_changed": false,
+    "ja": "青色のキャンバスの看板"
+  },
+  "block.farmersdelight.blue_canvas_wall_sign": {
+    "en": "Blue Canvas Wall Sign",
+    "ja": "壁に付けられた青色のキャンバスの看板"
+  },
+  "block.farmersdelight.blue_hanging_canvas_sign": {
+    "en": "Blue Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "青色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.blue_wall_hanging_canvas_sign": {
+    "en": "Blue Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた青色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.brown_canvas_sign": {
+    "en": "Brown Canvas Sign",
+    "en_changed": false,
+    "ja": "茶色のキャンバスの看板"
+  },
+  "block.farmersdelight.brown_canvas_wall_sign": {
+    "en": "Brown Canvas Wall Sign",
+    "ja": "壁に付けられた茶色のキャンバスの看板"
+  },
+  "block.farmersdelight.brown_hanging_canvas_sign": {
+    "en": "Brown Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "茶色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.brown_mushroom_colony": {
+    "en": "Brown Mushroom Colony",
+    "en_changed": false,
+    "ja": "群生した茶色のキノコ"
+  },
+  "block.farmersdelight.brown_wall_hanging_canvas_sign": {
+    "en": "Brown Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた茶色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.budding_tomatoes": {
+    "en": "Budding Tomato Vine",
+    "en_changed": false,
+    "ja": "トマト"
+  },
+  "block.farmersdelight.cabbage_crate": {
+    "en": "Cabbage Crate",
+    "en_changed": false,
+    "ja": "キャベツ入り木箱"
+  },
+  "block.farmersdelight.cabbages": {
+    "en": "Cabbage",
+    "en_changed": false,
+    "ja": "キャベツ"
+  },
+  "block.farmersdelight.canvas_rug": {
+    "en": "Canvas Rug",
+    "en_changed": false,
+    "ja": "キャンバスのカーペット"
+  },
+  "block.farmersdelight.canvas_sign": {
+    "en": "Canvas Sign",
+    "en_changed": false,
+    "ja": "キャンバスの看板"
+  },
+  "block.farmersdelight.canvas_wall_sign": {
+    "en": "Canvas Wall Sign",
+    "ja": "壁に付けられたキャンバスの看板"
+  },
+  "block.farmersdelight.carrot_crate": {
+    "en": "Carrot Crate",
+    "en_changed": false,
+    "ja": "ニンジン入り木箱"
+  },
+  "block.farmersdelight.cherry_cabinet": {
+    "en": "Cherry Cabinet",
+    "en_changed": false,
+    "ja": "サクラの戸棚"
+  },
+  "block.farmersdelight.chocolate_pie": {
+    "en": "Chocolate Pie",
+    "en_changed": false,
+    "ja": "チョコレートパイ"
+  },
+  "block.farmersdelight.cooking_pot": {
+    "en": "Cooking Pot",
+    "en_changed": false,
+    "ja": "鍋"
+  },
+  "block.farmersdelight.crimson_cabinet": {
+    "en": "Crimson Cabinet",
+    "en_changed": false,
+    "ja": "真紅の戸棚"
+  },
+  "block.farmersdelight.cutting_board": {
+    "en": "Cutting Board",
+    "en_changed": false,
+    "ja": "まな板"
+  },
+  "block.farmersdelight.cyan_canvas_sign": {
+    "en": "Cyan Canvas Sign",
+    "en_changed": false,
+    "ja": "青緑色のキャンバスの看板"
+  },
+  "block.farmersdelight.cyan_canvas_wall_sign": {
+    "en": "Cyan Canvas Wall Sign",
+    "ja": "壁に付けられた青緑色のキャンバスの看板"
+  },
+  "block.farmersdelight.cyan_hanging_canvas_sign": {
+    "en": "Cyan Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "青緑色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.cyan_wall_hanging_canvas_sign": {
+    "en": "Cyan Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた青緑色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.dark_oak_cabinet": {
+    "en": "Dark Oak Cabinet",
+    "en_changed": false,
+    "ja": "ダークオークの戸棚"
+  },
+  "block.farmersdelight.full_tatami_mat": {
+    "en": "Full Tatami Mat",
+    "en_changed": false,
+    "ja": "畳"
+  },
+  "block.farmersdelight.gray_canvas_sign": {
+    "en": "Gray Canvas Sign",
+    "en_changed": false,
+    "ja": "灰色のキャンバスの看板"
+  },
+  "block.farmersdelight.gray_canvas_wall_sign": {
+    "en": "Gray Canvas Wall Sign",
+    "ja": "壁に付けられた灰色のキャンバスの看板"
+  },
+  "block.farmersdelight.gray_hanging_canvas_sign": {
+    "en": "Gray Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "灰色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.gray_wall_hanging_canvas_sign": {
+    "en": "Gray Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた灰色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.green_canvas_sign": {
+    "en": "Green Canvas Sign",
+    "en_changed": false,
+    "ja": "緑色のキャンバスの看板"
+  },
+  "block.farmersdelight.green_canvas_wall_sign": {
+    "en": "Green Canvas Wall Sign",
+    "ja": "壁に付けられた緑色のキャンバスの看板"
+  },
+  "block.farmersdelight.green_hanging_canvas_sign": {
+    "en": "Green Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "緑色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.green_wall_hanging_canvas_sign": {
+    "en": "Green Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた緑色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.half_tatami_mat": {
+    "en": "Half Tatami Mat",
+    "en_changed": false,
+    "ja": "半畳"
+  },
+  "block.farmersdelight.hanging_canvas_sign": {
+    "en": "Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "キャンバスの吊り看板"
+  },
+  "block.farmersdelight.honey_glazed_ham_block": {
+    "en": "Honey Glazed Ham",
+    "en_changed": false,
+    "ja": "ハニーグレイズドハム"
+  },
+  "block.farmersdelight.jungle_cabinet": {
+    "en": "Jungle Cabinet",
+    "en_changed": false,
+    "ja": "ジャングルの戸棚"
+  },
+  "block.farmersdelight.light_blue_canvas_sign": {
+    "en": "Light Blue Canvas Sign",
+    "en_changed": false,
+    "ja": "空色のキャンバスの看板"
+  },
+  "block.farmersdelight.light_blue_canvas_wall_sign": {
+    "en": "Light Blue Canvas Wall Sign",
+    "ja": "壁に付けられた空色のキャンバスの看板"
+  },
+  "block.farmersdelight.light_blue_hanging_canvas_sign": {
+    "en": "Light Blue Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "空色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.light_blue_wall_hanging_canvas_sign": {
+    "en": "Light Blue Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた空色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.light_gray_canvas_sign": {
+    "en": "Light Gray Canvas Sign",
+    "en_changed": false,
+    "ja": "薄灰色のキャンバスの看板"
+  },
+  "block.farmersdelight.light_gray_canvas_wall_sign": {
+    "en": "Light Gray Canvas Wall Sign",
+    "ja": "壁に付けられた薄灰色のキャンバスの看板"
+  },
+  "block.farmersdelight.light_gray_hanging_canvas_sign": {
+    "en": "Light Gray Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "薄灰色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.light_gray_wall_hanging_canvas_sign": {
+    "en": "Light Gray Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた薄灰色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.lime_canvas_sign": {
+    "en": "Lime Canvas Sign",
+    "en_changed": false,
+    "ja": "黄緑色のキャンバスの看板"
+  },
+  "block.farmersdelight.lime_canvas_wall_sign": {
+    "en": "Lime Canvas Wall Sign",
+    "ja": "壁に付けられた黄緑色のキャンバスの看板"
+  },
+  "block.farmersdelight.lime_hanging_canvas_sign": {
+    "en": "Lime Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "黄緑色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.lime_wall_hanging_canvas_sign": {
+    "en": "Lime Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた黄緑色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.magenta_canvas_sign": {
+    "en": "Magenta Canvas Sign",
+    "en_changed": false,
+    "ja": "赤紫色のキャンバスの看板"
+  },
+  "block.farmersdelight.magenta_canvas_wall_sign": {
+    "en": "Magenta Canvas Wall Sign",
+    "ja": "壁に付けられた赤紫色のキャンバスの看板"
+  },
+  "block.farmersdelight.magenta_hanging_canvas_sign": {
+    "en": "Magenta Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "赤紫色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.magenta_wall_hanging_canvas_sign": {
+    "en": "Magenta Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた赤紫色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.mangrove_cabinet": {
+    "en": "Mangrove Cabinet",
+    "en_changed": false,
+    "ja": "マングローブの戸棚"
+  },
+  "block.farmersdelight.oak_cabinet": {
+    "en": "Oak Cabinet",
+    "en_changed": false,
+    "ja": "オークの戸棚"
+  },
+  "block.farmersdelight.onion_crate": {
+    "en": "Onion Crate",
+    "en_changed": false,
+    "ja": "タマネギ入り木箱"
+  },
+  "block.farmersdelight.onions": {
+    "en": "Onions",
+    "en_changed": false,
+    "ja": "タマネギ"
+  },
+  "block.farmersdelight.orange_canvas_sign": {
+    "en": "Orange Canvas Sign",
+    "en_changed": false,
+    "ja": "橙色のキャンバスの看板"
+  },
+  "block.farmersdelight.orange_canvas_wall_sign": {
+    "en": "Orange Canvas Wall Sign",
+    "ja": "壁に付けられた橙色のキャンバスの看板"
+  },
+  "block.farmersdelight.orange_hanging_canvas_sign": {
+    "en": "Orange Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "橙色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.orange_wall_hanging_canvas_sign": {
+    "en": "Orange Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた橙色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.organic_compost": {
+    "en": "Organic Compost",
+    "en_changed": false,
+    "ja": "有機コンポスト"
+  },
+  "block.farmersdelight.pink_canvas_sign": {
+    "en": "Pink Canvas Sign",
+    "en_changed": false,
+    "ja": "桃色のキャンバスの看板"
+  },
+  "block.farmersdelight.pink_canvas_wall_sign": {
+    "en": "Pink Canvas Wall Sign",
+    "ja": "壁に付けられた桃色のキャンバスの看板"
+  },
+  "block.farmersdelight.pink_hanging_canvas_sign": {
+    "en": "Pink Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "桃色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.pink_wall_hanging_canvas_sign": {
+    "en": "Pink Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた桃色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.potato_crate": {
+    "en": "Potato Crate",
+    "en_changed": false,
+    "ja": "ジャガイモ入り木箱"
+  },
+  "block.farmersdelight.purple_canvas_sign": {
+    "en": "Purple Canvas Sign",
+    "en_changed": false,
+    "ja": "紫色のキャンバスの看板"
+  },
+  "block.farmersdelight.purple_canvas_wall_sign": {
+    "en": "Purple Canvas Wall Sign",
+    "ja": "壁に付けられた紫色のキャンバスの看板"
+  },
+  "block.farmersdelight.purple_hanging_canvas_sign": {
+    "en": "Purple Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "紫色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.purple_wall_hanging_canvas_sign": {
+    "en": "Purple Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた紫色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.red_canvas_sign": {
+    "en": "Red Canvas Sign",
+    "en_changed": false,
+    "ja": "赤色のキャンバスの看板"
+  },
+  "block.farmersdelight.red_canvas_wall_sign": {
+    "en": "Red Canvas Wall Sign",
+    "ja": "壁に付けられた赤色のキャンバスの看板"
+  },
+  "block.farmersdelight.red_hanging_canvas_sign": {
+    "en": "Red Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "赤色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.red_mushroom_colony": {
+    "en": "Red Mushroom Colony",
+    "en_changed": false,
+    "ja": "群生した赤色のキノコ"
+  },
+  "block.farmersdelight.red_wall_hanging_canvas_sign": {
+    "en": "Red Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた赤色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.rice": {
+    "en": "Rice Crops",
+    "en_changed": false,
+    "ja": "稲"
+  },
+  "block.farmersdelight.rice_bag": {
+    "en": "Bag of Rice",
+    "en_changed": false,
+    "ja": "米袋"
+  },
+  "block.farmersdelight.rice_bale": {
+    "en": "Rice Bale",
+    "en_changed": false,
+    "ja": "稲の俵"
+  },
+  "block.farmersdelight.rice_panicles": {
+    "en": "Rice Crops",
+    "en_changed": false,
+    "ja": "稲"
+  },
+  "block.farmersdelight.rice_roll_medley_block": {
+    "en": "Rice Roll Medley",
+    "en_changed": false,
+    "ja": "寿司の盛り合わせ"
+  },
+  "block.farmersdelight.rich_soil": {
+    "en": "Rich Soil",
+    "en_changed": false,
+    "ja": "肥沃な土"
+  },
+  "block.farmersdelight.rich_soil_farmland": {
+    "en": "Rich Soil Farmland",
+    "en_changed": false,
+    "ja": "肥沃な耕地"
+  },
+  "block.farmersdelight.roast_chicken_block": {
+    "en": "Roast Chicken",
+    "en_changed": false,
+    "ja": "ローストチキン"
+  },
+  "block.farmersdelight.rope": {
+    "en": "Rope",
+    "en_changed": false,
+    "ja": "ロープ"
+  },
+  "block.farmersdelight.safety_net": {
+    "en": "Safety Net",
+    "en_changed": false,
+    "ja": "安全ネット"
+  },
+  "block.farmersdelight.sandy_shrub": {
+    "en": "Sandy Shrub",
+    "en_changed": false,
+    "ja": "砂地の草"
+  },
+  "block.farmersdelight.shepherds_pie_block": {
+    "en": "Shepherd's Pie",
+    "en_changed": false,
+    "ja": "シェパーズパイ"
+  },
+  "block.farmersdelight.skillet": {
+    "en": "Skillet",
+    "en_changed": false,
+    "ja": "フライパン"
+  },
+  "block.farmersdelight.spruce_cabinet": {
+    "en": "Spruce Cabinet",
+    "en_changed": false,
+    "ja": "トウヒの戸棚"
+  },
+  "block.farmersdelight.stove": {
+    "en": "Stove",
+    "en_changed": false,
+    "ja": "コンロ"
+  },
+  "block.farmersdelight.straw_bale": {
+    "en": "Straw Bale",
+    "en_changed": false,
+    "ja": "藁の俵"
+  },
+  "block.farmersdelight.stuffed_pumpkin_block": {
+    "en": "Stuffed Pumpkin",
+    "en_changed": false,
+    "ja": "スタッフドパンプキン"
+  },
+  "block.farmersdelight.sweet_berry_cheesecake": {
+    "en": "Sweet Berry Cheesecake",
+    "en_changed": false,
+    "ja": "スイートベリーチーズケーキ"
+  },
+  "block.farmersdelight.tatami": {
+    "en": "Tatami Block",
+    "en_changed": false,
+    "ja": "畳ブロック"
+  },
+  "block.farmersdelight.tomato_crate": {
+    "en": "Tomato Crate",
+    "en_changed": false,
+    "ja": "トマト入り木箱"
+  },
+  "block.farmersdelight.tomatoes": {
+    "en": "Tomato Vine",
+    "en_changed": false,
+    "ja": "トマト"
+  },
+  "block.farmersdelight.wall_hanging_canvas_sign": {
+    "en": "Wall Hanging Canvas Sign",
+    "ja": "壁に付けられたキャンバスの吊り看板"
+  },
+  "block.farmersdelight.warped_cabinet": {
+    "en": "Warped Cabinet",
+    "en_changed": false,
+    "ja": "歪んだ戸棚"
+  },
+  "block.farmersdelight.white_canvas_sign": {
+    "en": "White Canvas Sign",
+    "en_changed": false,
+    "ja": "白色のキャンバスの看板"
+  },
+  "block.farmersdelight.white_canvas_wall_sign": {
+    "en": "White Canvas Wall Sign",
+    "ja": "壁に付けられた白色のキャンバスの看板"
+  },
+  "block.farmersdelight.white_hanging_canvas_sign": {
+    "en": "White Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "白色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.white_wall_hanging_canvas_sign": {
+    "en": "White Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた白色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.wild_beetroots": {
+    "en": "Sea Beet",
+    "en_changed": false,
+    "ja": "シービート"
+  },
+  "block.farmersdelight.wild_cabbages": {
+    "en": "Wild Cabbage",
+    "en_changed": false,
+    "ja": "野生のキャベツ"
+  },
+  "block.farmersdelight.wild_carrots": {
+    "en": "Wild Carrot",
+    "en_changed": false,
+    "ja": "野生のニンジン"
+  },
+  "block.farmersdelight.wild_onions": {
+    "en": "Wild Onion",
+    "en_changed": false,
+    "ja": "野生のタマネギ"
+  },
+  "block.farmersdelight.wild_potatoes": {
+    "en": "Wild Potato",
+    "en_changed": false,
+    "ja": "野生のジャガイモ"
+  },
+  "block.farmersdelight.wild_rice": {
+    "en": "Wild Rice",
+    "en_changed": false,
+    "ja": "野生の稲"
+  },
+  "block.farmersdelight.wild_tomatoes": {
+    "en": "Tomato Shrub",
+    "en_changed": false,
+    "ja": "トマトの低木"
+  },
+  "block.farmersdelight.yellow_canvas_sign": {
+    "en": "Yellow Canvas Sign",
+    "en_changed": false,
+    "ja": "黄色のキャンバスの看板"
+  },
+  "block.farmersdelight.yellow_canvas_wall_sign": {
+    "en": "Yellow Canvas Wall Sign",
+    "ja": "壁に付けられた黄色のキャンバスの看板"
+  },
+  "block.farmersdelight.yellow_hanging_canvas_sign": {
+    "en": "Yellow Hanging Canvas Sign",
+    "en_changed": false,
+    "ja": "黄色のキャンバスの吊り看板"
+  },
+  "block.farmersdelight.yellow_wall_hanging_canvas_sign": {
+    "en": "Yellow Wall Hanging Canvas Sign",
+    "ja": "壁に付けられた黄色のキャンバスの吊り看板"
+  },
+  "config.farmersdelight.brown_mushroom_colonies.chance": {
+    "en": "Brown Mushroom Colonies Chance",
+    "ja": "茶色キノコ群生の生成確率"
+  },
+  "config.farmersdelight.brown_mushroom_colonies.chance.description": {
+    "en": "Chance of generating clusters. Smaller value = more frequent.",
+    "ja": "クラスターが生成される確率。値が小さいほど頻繁に生成されます。"
+  },
+  "config.farmersdelight.brown_mushroom_colonies.genBrownMushroomColony": {
+    "en": "Generate Brown Mushroom Colonies",
+    "ja": "茶色キノコ群生を生成"
+  },
+  "config.farmersdelight.brown_mushroom_colonies.genBrownMushroomColony.description": {
+    "en": "Generate brown mushroom colonies on mushroom fields",
+    "ja": "キノコ原に茶色キノコの群生を生成します"
+  },
+  "config.farmersdelight.client.comfortHealthOverlay": {
+    "en": "Comfort Health Overlay",
+    "ja": "コンフォート体力オーバーレイ"
+  },
+  "config.farmersdelight.client.comfortHungerOverlay.description": {
+    "en": "Should the health bar have a silver sheen when the player has the Comfort effect?",
+    "ja": "プレイヤーがコンフォート効果を持っているとき、体力バーに銀色の輝きを表示するか"
+  },
+  "config.farmersdelight.client.foodEffectTooltip": {
+    "en": "Food Effect Tooltip",
+    "ja": "食料効果ツールチップ"
+  },
+  "config.farmersdelight.client.foodEffectTooltip.description": {
+    "en": "Should meal and drink tooltips display which effects they provide?",
+    "ja": "料理・飲み物のツールチップに付与される効果を表示するか"
+  },
+  "config.farmersdelight.client.nourishmentHungerOverlay": {
+    "en": "Nourishment Hunger Overlay",
+    "ja": "滋養満腹度オーバーレイ"
+  },
+  "config.farmersdelight.client.nourishmentHungerOverlay.description": {
+    "en": "Should the hunger bar have a gilded overlay when the player has the Nourishment effect?",
+    "ja": "プレイヤーが滋養効果を持っているとき、満腹度バーに金色のオーバーレイを表示するか"
+  },
+  "config.farmersdelight.farming.defaultTomatoVineRope": {
+    "en": "Default Tomato Vine Rope",
+    "ja": "デフォルトのトマトのツルのロープ"
+  },
+  "config.farmersdelight.farming.defaultTomatoVineRope.description": {
+    "en": "Which rope should Tomato Vines leave behind when mined by hand?",
+    "ja": "トマトのツルを手で採掘したとき、どのロープを残すか"
+  },
+  "config.farmersdelight.farming.enableTomatoVineClimbingTaggedRopes": {
+    "en": "Enable Tomato Vine Climbing Tagged Ropes",
+    "ja": "タグ付きロープへのトマトのツルの這い上りを有効化"
+  },
+  "config.farmersdelight.farming.enableTomatoVineClimbingTaggedRopes.description": {
+    "en": "Should tomato vines be able to climb any rope tagged as farmersdelight:ropes? Beware: this will convert these blocks into the block specified in defaultTomatoVineRope.",
+    "ja": "トマトのツルがfarmersdelight:ropesタグの付いた任意のロープを這い上れるようにするか。注意：これによりそのブロックはdefaultTomatoVineRopeで指定されたブロックに変換されます。"
+  },
+  "config.farmersdelight.overrides.dispenserUsesToolsOnCuttingBoard": {
+    "en": "Dispenser Uses Tools on Cutting Board",
+    "ja": "ディスペンサーがまな板で道具を使用可能に"
+  },
+  "config.farmersdelight.overrides.dispenserUsesToolsOnCuttingBoard.description": {
+    "en": "Should the Dispenser be able to operate a Cutting Board in front of it?",
+    "ja": "ディスペンサーが正面のまな板を操作できるようにするか"
+  },
+  "config.farmersdelight.overrides.rabbitStewBuff": {
+    "en": "Rabbit Stew Buff",
+    "ja": "ウサギシチューの強化"
+  },
+  "config.farmersdelight.overrides.rabbitStewBuff.description": {
+    "en": "Should Rabbit Stew be buffed with improved food stats?",
+    "ja": "ウサギシチューの食料ステータスを強化するか"
+  },
+  "config.farmersdelight.overrides.vanillaSoupExtraEffects": {
+    "en": "Vanilla Soup Extra Effects",
+    "ja": "バニラスープの追加効果"
+  },
+  "config.farmersdelight.overrides.vanillaSoupExtraEffects.description": {
+    "en": "Should soups and stews from vanilla Minecraft grant additional effects, like meals from this mod?",
+    "ja": "バニラのスープ・シチューにも、このMODの料理のような追加効果を付与するか"
+  },
+  "config.farmersdelight.recipe_book.enableRecipeBookCookingPot": {
+    "en": "Enable Recipe Book Cooking Pot",
+    "ja": "調理鍋のレシピブックを有効化"
+  },
+  "config.farmersdelight.recipe_book.enableRecipeBookCookingPot.description": {
+    "en": "Should the Cooking Pot have a Recipe Book available on its interface?",
+    "ja": "調理鍋のインターフェースにレシピブックを表示するか"
+  },
+  "config.farmersdelight.red_mushroom_colonies.chance": {
+    "en": "Red Mushroom Colonies Chance",
+    "ja": "赤色キノコ群生の生成確率"
+  },
+  "config.farmersdelight.red_mushroom_colonies.chance.description": {
+    "en": "Chance of generating clusters. Smaller value = more frequent.",
+    "ja": "クラスターが生成される確率。値が小さいほど頻繁に生成されます。"
+  },
+  "config.farmersdelight.red_mushroom_colonies.genRedMushroomColony": {
+    "en": "Generate Red Mushroom Colonies",
+    "ja": "赤色キノコ群生を生成"
+  },
+  "config.farmersdelight.red_mushroom_colonies.genRedMushroomColony.description": {
+    "en": "Generate red mushroom colonies on mushroom fields",
+    "ja": "キノコ原に赤色キノコの群生を生成します"
+  },
+  "config.farmersdelight.settings.canvasSignDarkBackgroundList": {
+    "en": "Canvas Sign Dark Backgrounds",
+    "ja": "キャンバス看板の暗い背景色リスト"
+  },
+  "config.farmersdelight.settings.canvasSignDarkBackgroundList.description": {
+    "en": "A list of dye colors that, when used as the background of a Canvas Sign, should default to white text when placed.",
+    "ja": "キャンバス看板の背景に使用したとき、設置時に白文字をデフォルトにする染料の色のリストです。"
+  },
+  "config.farmersdelight.settings.cuttingBoardFortuneBonus": {
+    "en": "Cutting Board Fortune Bonus",
+    "ja": "まな板の幸運ボーナス"
+  },
+  "config.farmersdelight.settings.cuttingBoardFortuneBonus.description": {
+    "en": "How much of a bonus (in percentage) should each level of Fortune grant to Cutting Board chances? Set it to 0.0 to disable this.",
+    "ja": "幸運のレベルごとに、まな板の確率にどれだけのボーナス（パーセント）を与えるか。0.0にすると無効になります。"
+  },
+  "config.farmersdelight.settings.enableRopeReeling": {
+    "en": "Enable Rope Reeling",
+    "ja": "ロープの巻き取りを有効化"
+  },
+  "config.farmersdelight.settings.enableRopeReeling.description": {
+    "en": "Should players be able to reel back rope, bottom to top, when sneak-using with an empty hand on them?",
+    "ja": "何も持たずにスニークしながら使用したとき、プレイヤーがロープを下から上へ巻き取れるようにするか"
+  },
+  "config.farmersdelight.settings.enableVanillaCropCrates": {
+    "en": "Enable Vanilla Crop Crates",
+    "ja": "バニラ作物の木箱を有効化"
+  },
+  "config.farmersdelight.settings.enableVanillaCropCrates.description": {
+    "en": "Farmer's Delight adds crates (3x3) for vanilla crops, similar to Quark and Thermal Cultivation. Should they be craftable?",
+    "ja": "Farmer's Delightは、QuarkやThermal Cultivationと同様にバニラ作物用の木箱（3x3）を追加します。クラフト可能にするか？"
+  },
+  "config.farmersdelight.settings.farmersBuyFDCrops": {
+    "en": "Farmers Buy FD Crops",
+    "ja": "農民がFDの作物を買うようにする"
+  },
+  "config.farmersdelight.settings.farmersBuyFDCrops.description": {
+    "en": "Should Novice and Apprentice Farmers buy this mod's crops? (May reduce chances of other trades appearing)",
+    "ja": "見習い農民・農民がこのMODの作物を買うようにするか？（他の取引が出現する確率が下がる場合があります）"
+  },
+  "config.farmersdelight.settings.richSoilBoostChance": {
+    "en": "Rich Soil Boost Chance",
+    "ja": "肥沃な土の成長促進確率"
+  },
+  "config.farmersdelight.settings.richSoilBoostChance.description": {
+    "en": "How often (in percentage) should Rich Soil succeed in boosting a plant's growth at each random tick? Set it to 0.0 to disable this.",
+    "ja": "ランダムティックごとに、肥沃な土が植物の成長を促進する確率（パーセント）。0.0にすると無効になります。"
+  },
+  "config.farmersdelight.settings.wanderingTraderSellsFDItems": {
+    "en": "Wandering Trader Sells FD Items",
+    "ja": "行商人がFDのアイテムを売るようにする"
+  },
+  "config.farmersdelight.settings.wanderingTraderSellsFDItems.description": {
+    "en": "Should the Wandering Trader sell some of this mod's items? (Currently includes crop seeds and onions)",
+    "ja": "行商人がこのMODのアイテムの一部を売るようにするか？（現在は作物の種とタマネギを含みます）"
+  },
+  "config.farmersdelight.stack_size.enableStackableSoupItems": {
+    "en": "Enable Stackable Soup",
+    "ja": "スープのスタック可能化を有効に"
+  },
+  "config.farmersdelight.stack_size.enableStackableSoupItems.description": {
+    "en": "Should BowlFoodItems in the following list become stackable to 16, much like Farmer's Delight's meals?",
+    "ja": "以下のリストのBowlFoodItemsを、Farmer's Delightの料理のように16個までスタック可能にするか？"
+  },
+  "config.farmersdelight.stack_size.soupItemList": {
+    "en": "Soup Items",
+    "ja": "スープアイテム一覧"
+  },
+  "config.farmersdelight.stack_size.soupItemList.description": {
+    "en": "List of BowlFoodItems. They must extend this class to be affected. Default: vanilla soups and stews.",
+    "ja": "BowlFoodItemsのリスト。対象になるにはこのクラスを継承している必要があります。デフォルト：バニラのスープとシチュー。"
+  },
+  "config.farmersdelight.wild_beetroots.chance": {
+    "en": "Wild Beetroots Chance",
+    "ja": "野生のビートルートの生成確率"
+  },
+  "config.farmersdelight.wild_beetroots.chance.description": {
+    "en": "Chance of generating clusters. Smaller value = more frequent.",
+    "ja": "クラスターが生成される確率。値が小さいほど頻繁に生成されます。"
+  },
+  "config.farmersdelight.wild_cabbages.chance": {
+    "en": "Wild Cabbages Chance",
+    "ja": "野生のキャベツの生成確率"
+  },
+  "config.farmersdelight.wild_cabbages.chance.description": {
+    "en": "Chance of generating clusters. Smaller value = more frequent.",
+    "ja": "クラスターが生成される確率。値が小さいほど頻繁に生成されます。"
+  },
+  "config.farmersdelight.wild_carrots.chance": {
+    "en": "Wild Carrots Chance",
+    "ja": "野生のニンジンの生成確率"
+  },
+  "config.farmersdelight.wild_carrots.chance.description": {
+    "en": "Chance of generating clusters. Smaller value = more frequent.",
+    "ja": "クラスターが生成される確率。値が小さいほど頻繁に生成されます。"
+  },
+  "config.farmersdelight.wild_onions.chance": {
+    "en": "Wild Onions Chance",
+    "ja": "野生のタマネギの生成確率"
+  },
+  "config.farmersdelight.wild_onions.chance.description": {
+    "en": "Chance of generating clusters. Smaller value = more frequent.",
+    "ja": "クラスターが生成される確率。値が小さいほど頻繁に生成されます。"
+  },
+  "config.farmersdelight.wild_potatoes.chance": {
+    "en": "Wild Potatoes Chance",
+    "ja": "野生のジャガイモの生成確率"
+  },
+  "config.farmersdelight.wild_potatoes.chance.description": {
+    "en": "Chance of generating clusters. Smaller value = more frequent.",
+    "ja": "クラスターが生成される確率。値が小さいほど頻繁に生成されます。"
+  },
+  "config.farmersdelight.wild_rice.chance": {
+    "en": "Wild Rice Chance",
+    "ja": "野生の米の生成確率"
+  },
+  "config.farmersdelight.wild_rice.chance.description": {
+    "en": "Chance of generating clusters. Smaller value = more frequent.",
+    "ja": "クラスターが生成される確率。値が小さいほど頻繁に生成されます。"
+  },
+  "config.farmersdelight.wild_tomatoes.chance": {
+    "en": "Wild Tomatoes Chance",
+    "ja": "野生のトマトの生成確率"
+  },
+  "config.farmersdelight.wild_tomatoes.chance.description": {
+    "en": "Chance of generating clusters. Smaller value = more frequent.",
+    "ja": "クラスターが生成される確率。値が小さいほど頻繁に生成されます。"
+  },
+  "config.farmersdelight.world.genFDCropsOnVillageFarms": {
+    "en": "Generate FD Crops on Village Farms",
+    "ja": "村の農場にFD作物を生成"
+  },
+  "config.farmersdelight.world.genFDCropsOnVillageFarms.description": {
+    "en": "Should FD crops show up planted randomly in various village farms?",
+    "ja": "様々な村の農場にFDの作物がランダムに植えられるようにするか"
+  },
+  "config.farmersdelight.world.genVillageCompostHeaps": {
+    "en": "Generate Village Compost Heaps",
+    "ja": "村に堆肥の山を生成"
+  },
+  "config.farmersdelight.world.genVillageCompostHeaps.description": {
+    "en": "Should FD generate Compost Heaps across all village biomes?",
+    "ja": "全ての村バイオームに堆肥の山を生成するか"
+  },
+  "config.farmersdelight.world.generateFDChestLoot": {
+    "en": "Generate FD Chest Loot",
+    "ja": "FDのチェストのお宝を生成"
+  },
+  "config.farmersdelight.world.generateFDChestLoot.description": {
+    "en": "Should this mod add some of its items (ropes, seeds, knives, meals etc.) as extra chest loot across Minecraft?",
+    "ja": "このMODのアイテム（ロープ、種、ナイフ、料理など）をMinecraft全体の追加チェストのお宝として出現させるか"
+  },
+  "death.attack.farmersdelight.stove": {
+    "en": "%1$s was grilled to perfection",
+    "en_changed": false,
+    "ja": "%1$sは絶妙な焼き加減で焼かれた"
+  },
+  "death.attack.farmersdelight.stove.player": {
+    "en": "%1$s was thrown on the grill by Chef %2$s",
+    "en_changed": false,
+    "ja": "%1$sは%2$sシェフにグリルに投げ込まれた "
+  },
+  "effect.farmersdelight.comfort": {
+    "en": "Comfort",
+    "en_changed": false,
+    "ja": "健康"
+  },
+  "effect.farmersdelight.comfort.description": {
+    "en": "Provides natural regeneration, regardless of how hungry you are.",
+    "en_changed": false,
+    "ja": "空腹、移動速度低下、弱体化に対しての耐性を与えます。"
+  },
+  "effect.farmersdelight.nourishment": {
+    "en": "Nourishment",
+    "en_changed": false,
+    "ja": "栄養"
+  },
+  "effect.farmersdelight.nourishment.description": {
+    "en": "Prevents hunger loss, except when using saturation to heal damage.",
+    "en_changed": false,
+    "ja": "体力を回復する場合を除き、空腹ゲージの減少を防ぐ"
+  },
+  "emi.category.farmersdelight.cooking": {
+    "en": "Cooking",
+    "ja": "調理"
+  },
+  "emi.category.farmersdelight.cutting": {
+    "en": "Cutting Board",
+    "ja": "まな板"
+  },
+  "emi.category.farmersdelight.decomposition": {
+    "en": "Decomposition",
+    "ja": "分解"
+  },
+  "enchantment.farmersdelight.backstabbing": {
+    "en": "Backstabbing",
+    "en_changed": false,
+    "ja": "不意打ち"
+  },
+  "enchantment.farmersdelight.backstabbing.desc": {
+    "en": "Amplifies damage when striking a target from behind.",
+    "en_changed": false,
+    "ja": "背後から攻撃した際のダメージを増加させます。"
+  },
+  "entity.farmersdelight.rotten_tomato": {
+    "en": "Rotten Tomato",
+    "en_changed": false,
+    "ja": "腐ったトマト"
+  },
+  "farmersdelight.advancement.craft_knife": {
+    "en": "Hunt and Gather",
+    "en_changed": false,
+    "ja": "狩りと収集"
+  },
+  "farmersdelight.advancement.craft_knife.desc": {
+    "en": "Craft a Knife to scavenge extra goods from plants and animals",
+    "en_changed": false,
+    "ja": "ナイフをクラフトして、植物や動物からより多くの物資を採集する"
+  },
+  "farmersdelight.advancement.eat_comfort_food": {
+    "en": "Comforting!",
+    "en_changed": false,
+    "ja": "暖かくて快適！"
+  },
+  "farmersdelight.advancement.eat_comfort_food.desc": {
+    "en": "Warm bowl meals will keep you healing steadily, no matter how hungry you are!",
+    "en_changed": false,
+    "ja": "煮込み料理を食べれば、どんなにお腹がすいていても徐々に回復する！"
+  },
+  "farmersdelight.advancement.eat_nourishing_food": {
+    "en": "Nourishing!",
+    "en_changed": false,
+    "ja": "栄養満点！"
+  },
+  "farmersdelight.advancement.eat_nourishing_food.desc": {
+    "en": "Plated meals will prevent you from getting exhausted or hungry for a while!",
+    "en_changed": false,
+    "ja": "プレート料理を食べれば、しばらく空腹や疲れを感じずに済む！"
+  },
+  "farmersdelight.advancement.get_fd_seed": {
+    "en": "Crops of the Wild",
+    "en_changed": false,
+    "ja": "クロップ オブ ザ ワイルド"
+  },
+  "farmersdelight.advancement.get_fd_seed.desc": {
+    "en": "Four new crops may be found in the wild, across many climates... or maybe in a chest somewhere.",
+    "en_changed": false,
+    "ja": "4つの新たな作物が見つかるのは色々な気候の自然の中かもしれないし、どこかの宝箱の中かもしれない。"
+  },
+  "farmersdelight.advancement.get_ham": {
+    "en": "Wild Butcher",
+    "en_changed": false,
+    "ja": "ワイルドな肉屋"
+  },
+  "farmersdelight.advancement.get_ham.desc": {
+    "en": "Use a Knife to extract Ham from Pigs or Hoglins",
+    "en_changed": false,
+    "ja": "ナイフを使ってブタやホグリンからハムを取り出す"
+  },
+  "farmersdelight.advancement.get_mushroom_colony": {
+    "en": "Fungus Among Us",
+    "en_changed": false,
+    "ja": "菌類の中に"
+  },
+  "farmersdelight.advancement.get_mushroom_colony.desc": {
+    "en": "Shear a fully mature Mushroom Colony. To grow them like this, you'll need a very rich soil...",
+    "en_changed": false,
+    "ja": "完全に成長した群生したキノコを刈り取る。このように育つには、とても肥沃な土が必要だ…"
+  },
+  "farmersdelight.advancement.get_rich_soil": {
+    "en": "Plant Food",
+    "en_changed": false,
+    "ja": "作物の餌"
+  },
+  "farmersdelight.advancement.get_rich_soil.desc": {
+    "en": "Organic Compost slowly decays into Rich Soil, an upgrade for your farms!",
+    "en_changed": false,
+    "ja": "肥沃な土になるまで有機コンポストを発酵させて、農場をアップグレードする！"
+  },
+  "farmersdelight.advancement.harvest_ropelogged_tomato": {
+    "en": "Tall-mato",
+    "en_changed": false,
+    "ja": "のっぽマト"
+  },
+  "farmersdelight.advancement.harvest_ropelogged_tomato.desc": {
+    "en": "Hang some rope above a tomato crop to make it grow taller",
+    "en_changed": false,
+    "ja": "トマトの上にロープを垂らし、高く育てる"
+  },
+  "farmersdelight.advancement.harvest_straw": {
+    "en": "Grasping at Straws",
+    "en_changed": false,
+    "ja": "藁にも縋る"
+  },
+  "farmersdelight.advancement.harvest_straw.desc": {
+    "en": "Harvest grass, wheat or rice with a Knife to collect Straw",
+    "en_changed": false,
+    "ja": "ナイフで草や作物を収穫して、藁を手に入れる"
+  },
+  "farmersdelight.advancement.hit_raider_with_rotten_tomato": {
+    "en": "Boo! Hiss!",
+    "en_changed": false,
+    "ja": "帰りやがれ！"
+  },
+  "farmersdelight.advancement.hit_raider_with_rotten_tomato.desc": {
+    "en": "Throw a Rotten Tomato at one of these pesky raiders!",
+    "en_changed": false,
+    "ja": "厄介な襲撃者のうちの一人に腐ったトマトを投げつける！"
+  },
+  "farmersdelight.advancement.master_chef": {
+    "en": "Master Chef",
+    "en_changed": false,
+    "ja": "マスターシェフ"
+  },
+  "farmersdelight.advancement.master_chef.desc": {
+    "en": "Eat a course of every meal available!",
+    "en_changed": false,
+    "ja": "すべての料理のフルコースを食べる"
+  },
+  "farmersdelight.advancement.obtain_netherite_knife": {
+    "en": "If You Can't Take the Heat...",
+    "en_changed": false,
+    "ja": "暑さに耐えられないなら…"
+  },
+  "farmersdelight.advancement.obtain_netherite_knife.desc": {
+    "en": "Spend a whole Netherite Ingot to upgrade your knife! Or get out of the kitchen.",
+    "en_changed": false,
+    "ja": "包丁をアップグレードするためにネザライトインゴットを丸ごと使う。それができないならキッチンから出て行け！"
+  },
+  "farmersdelight.advancement.place_campfire": {
+    "en": "Bonfire Lit",
+    "en_changed": false,
+    "ja": "火を灯せ"
+  },
+  "farmersdelight.advancement.place_campfire.desc": {
+    "en": "Place down a Campfire to cook some food",
+    "en_changed": false,
+    "ja": "焚き火を設置して、食料を調理する"
+  },
+  "farmersdelight.advancement.place_cooking_pot": {
+    "en": "Dinner's Served!",
+    "en_changed": false,
+    "ja": "夕食だ！"
+  },
+  "farmersdelight.advancement.place_cooking_pot.desc": {
+    "en": "Put down a Cooking Pot and start preparing meals!",
+    "en_changed": false,
+    "ja": "鍋を設置して、調理を始めよう！"
+  },
+  "farmersdelight.advancement.place_feast": {
+    "en": "A Glorious Feast",
+    "en_changed": false,
+    "ja": "盛大なご馳走"
+  },
+  "farmersdelight.advancement.place_feast.desc": {
+    "en": "Some meals are big enough to be placed down and shared with friends!",
+    "en_changed": false,
+    "ja": "いくつかの料理は、置いて友達と一緒に食べられるほど大きい！"
+  },
+  "farmersdelight.advancement.place_organic_compost": {
+    "en": "Advanced Composting",
+    "en_changed": false,
+    "ja": "高度な堆肥化"
+  },
+  "farmersdelight.advancement.place_organic_compost.desc": {
+    "en": "Place down some Organic Compost. It composts better with sun, water and mushrooms!",
+    "en_changed": false,
+    "ja": "有機コンポストを設置する。太陽、水、そしてキノコでより早く堆肥化できる"
+  },
+  "farmersdelight.advancement.place_skillet": {
+    "en": "Sizzling Hot!",
+    "en_changed": false,
+    "ja": "焼けるような暑さ！"
+  },
+  "farmersdelight.advancement.place_skillet.desc": {
+    "en": "Sneak to place your Skillet down as a block",
+    "en_changed": false,
+    "ja": "スニークしてフライパンをブロックとして設置する"
+  },
+  "farmersdelight.advancement.plant_all_crops": {
+    "en": "Crop Rotation",
+    "en_changed": false,
+    "ja": "輪作"
+  },
+  "farmersdelight.advancement.plant_all_crops.desc": {
+    "en": "Cultivate every food-related plant you can find, such as vegetables, fruits, fungi or roots!",
+    "en_changed": false,
+    "ja": "手に入るすべての野菜や果物、菌類や根菜など、食に関わるあらゆる植物を栽培する"
+  },
+  "farmersdelight.advancement.plant_rice": {
+    "en": "Dipping Your Roots",
+    "en_changed": false,
+    "ja": "根元を浸せ"
+  },
+  "farmersdelight.advancement.plant_rice.desc": {
+    "en": "Plant grains of Rice in a shallow water puddle",
+    "en_changed": false,
+    "ja": "浅い水溜まりに米を植える"
+  },
+  "farmersdelight.advancement.root": {
+    "en": "Farmer's Delight",
+    "ja": "Farmer's Delight"
+  },
+  "farmersdelight.advancement.root.desc": {
+    "en": "A world of flavor awaits you!",
+    "en_changed": false,
+    "ja": "美味しい世界が君を待っている！"
+  },
+  "farmersdelight.advancement.use_cutting_board": {
+    "en": "Watch Your Fingers",
+    "en_changed": false,
+    "ja": "手元に注意"
+  },
+  "farmersdelight.advancement.use_cutting_board.desc": {
+    "en": "With a tool in hand, use a Cutting Board to break down an item",
+    "en_changed": false,
+    "ja": "ツールを手に持ち、まな板の上でアイテムを分解する"
+  },
+  "farmersdelight.advancement.use_skillet": {
+    "en": "Portable Cooking",
+    "en_changed": false,
+    "ja": "携帯料理"
+  },
+  "farmersdelight.advancement.use_skillet.desc": {
+    "en": "Skillets let you cook on the go. Stand near heat, then hold food in your other hand!",
+    "en_changed": false,
+    "ja": "フライパンを使って、外出先で調理する。火のそばに立って、もう片方の手で食材を持とう！"
+  },
+  "farmersdelight.block.cutting_board.invalid_item": {
+    "en": "This doesn't seem cuttable...",
+    "en_changed": false,
+    "ja": "これは切れるように見えない…"
+  },
+  "farmersdelight.block.cutting_board.invalid_tool": {
+    "en": "Maybe with a different tool...",
+    "en_changed": false,
+    "ja": "たぶん道具が違う…"
+  },
+  "farmersdelight.block.feast.use_container": {
+    "en": "You need a %s to eat this.",
+    "en_changed": false,
+    "ja": "これを食べるためには%sが必要です"
+  },
+  "farmersdelight.block.rice.invalid_placement": {
+    "en": "This crop won't survive well outside shallow water.",
+    "en_changed": false,
+    "ja": "この作物は浅い水中でしか育ちません"
+  },
+  "farmersdelight.block.skillet.invalid_item": {
+    "en": "This can't be cooked...",
+    "en_changed": false,
+    "ja": "これは調理できない…"
+  },
+  "farmersdelight.block.skillet.underwater": {
+    "en": "Can't cook while flooded...",
+    "en_changed": false,
+    "ja": "浸水中は調理できない…"
+  },
+  "farmersdelight.container.basket": {
+    "en": "Basket",
+    "en_changed": false,
+    "ja": "かご"
+  },
+  "farmersdelight.container.cabinet": {
+    "en": "Cabinet",
+    "en_changed": false,
+    "ja": "戸棚"
+  },
+  "farmersdelight.container.cooking_pot": {
+    "en": "Cooking Pot",
+    "en_changed": false,
+    "ja": "鍋"
+  },
+  "farmersdelight.container.cooking_pot.heated": {
+    "en": "Heated",
+    "en_changed": false,
+    "ja": "加熱中"
+  },
+  "farmersdelight.container.cooking_pot.not_heated": {
+    "en": "Needs heat from below",
+    "en_changed": false,
+    "ja": "下に熱源が必要"
+  },
+  "farmersdelight.container.cooking_pot.served_on": {
+    "en": "Served on: %s",
+    "en_changed": false,
+    "ja": "%sで保存"
+  },
+  "farmersdelight.container.recipe_book.cookable": {
+    "en": "Showing Cookable",
+    "en_changed": false,
+    "ja": "調理可能なアイテムを表示中"
+  },
+  "farmersdelight.item.skillet.how_to_cook": {
+    "en": "Use your other hand to hold ingredients!",
+    "en_changed": false,
+    "ja": "もう一方の手で材料を持とう！"
+  },
+  "farmersdelight.item.skillet.underwater": {
+    "en": "Can't cook underwater...",
+    "en_changed": false,
+    "ja": "水中では調理できない…"
+  },
+  "farmersdelight.jei.chance": {
+    "en": "%1$s%% chance",
+    "en_changed": false,
+    "ja": "確率：%1$s%%"
+  },
+  "farmersdelight.jei.cooking": {
+    "en": "Cooking",
+    "en_changed": false,
+    "ja": "調理"
+  },
+  "farmersdelight.jei.cutting": {
+    "en": "Cutting Board",
+    "en_changed": false,
+    "ja": "まな板"
+  },
+  "farmersdelight.jei.decomposition": {
+    "en": "Decomposition",
+    "en_changed": false,
+    "ja": "分解"
+  },
+  "farmersdelight.jei.decomposition.accelerators": {
+    "en": "Sped up by adjacent activators (see below)",
+    "en_changed": false,
+    "ja": "活性化剤（下記参照）が隣接していると加速する"
+  },
+  "farmersdelight.jei.decomposition.fluid": {
+    "en": "Sped up by adjacent water",
+    "en_changed": false,
+    "ja": "水が隣接していると加速する"
+  },
+  "farmersdelight.jei.decomposition.light": {
+    "en": "Sped up by sunlight",
+    "en_changed": false,
+    "ja": "日光が当たっていると加速する"
+  },
+  "farmersdelight.jei.info.dough": {
+    "en": "Wheat can be turned into Dough by crafting it with a Water Bucket. But don't worry, the bucket's water won't be depleted!",
+    "ja": "小麦は水入りバケツと一緒にクラフトすることで生地に変えられます。ご安心を、バケツの水は減りません！"
+  },
+  "farmersdelight.jei.info.ham": {
+    "en": "A large cut of meat from a Pig or Hoglin's leg.\n\nYou will need something lighter than a Sword to cut one...",
+    "en_changed": false,
+    "ja": "豚またはホグリンの足から取れる骨付きの肉。\n\n剣より軽いものでないと切れない…"
+  },
+  "farmersdelight.jei.info.knife": {
+    "en": "A lightweight melee weapon, with fast swings and gentle damage.\n\nThey can harvest Straw from grasses, and guarantee secondary drops from animals.",
+    "en_changed": false,
+    "ja": "軽めの近接武器。草から藁を手に入れたり、動物から特別なアイテムをとることができる。"
+  },
+  "farmersdelight.jei.info.straw": {
+    "en": "A dry plant fiber used in crafting. Obtained by cutting grassy crops and plants with a Knife.",
+    "en_changed": false,
+    "ja": "クラフトに使用する乾燥した植物繊維。ナイフで草や作物を切ると手に入る。"
+  },
+  "farmersdelight.jei.info.wild_beetroots": {
+    "en": "Beetroot can be commonly found as a wild plant in beach coasts.",
+    "en_changed": false,
+    "ja": "ビートルートは、海岸で野生の植物としてよく見られます。"
+  },
+  "farmersdelight.jei.info.wild_cabbages": {
+    "en": "Cabbages can be commonly found as a wild plant in beach coasts.",
+    "en_changed": false,
+    "ja": "キャベツは、海岸で野生の植物としてよく見られます。"
+  },
+  "farmersdelight.jei.info.wild_carrots": {
+    "en": "Carrots can be commonly found as a wild plant in temperate lands, such as plains and forests.",
+    "en_changed": false,
+    "ja": "ニンジンは、平原や森林などの温帯バイオームで野生の植物としてよく見られます。"
+  },
+  "farmersdelight.jei.info.wild_onions": {
+    "en": "Onions can be commonly found as a wild plant in temperate lands, such as plains and forests.",
+    "en_changed": false,
+    "ja": "タマネギは、平原や森林などの温帯バイオームで野生の植物としてよく見られます。"
+  },
+  "farmersdelight.jei.info.wild_potatoes": {
+    "en": "Potatoes can be commonly found as a wild plant in cold lands, such as mountains and taigas.",
+    "en_changed": false,
+    "ja": "ジャガイモは、山岳やタイガなどの冷帯バイオームで野生の植物としてよく見られます。"
+  },
+  "farmersdelight.jei.info.wild_rice": {
+    "en": "Rice can be commonly found as a wild plant in the ponds of wet lands, such as swamps and jungles.",
+    "en_changed": false,
+    "ja": "米は、沼地やジャングルなどの湿地帯バイオームの池で野生の植物としてよく見られます。"
+  },
+  "farmersdelight.jei.info.wild_tomatoes": {
+    "en": "Tomatoes can be commonly found as a wild plant in arid lands, such as savannas and deserts.",
+    "en_changed": false,
+    "ja": "トマトは、サバンナや砂漠などの乾燥帯バイオームで野生の植物としてよく見られます。"
+  },
+  "farmersdelight.subtitles.cabinet.close": {
+    "en": "Cabinet closes",
+    "en_changed": false,
+    "ja": "戸棚が閉じる"
+  },
+  "farmersdelight.subtitles.cabinet.open": {
+    "en": "Cabinet opens",
+    "en_changed": false,
+    "ja": "戸棚が開く"
+  },
+  "farmersdelight.subtitles.cooking_pot.boil": {
+    "en": "Cooking Pot boils",
+    "en_changed": false,
+    "ja": "鍋が沸騰する"
+  },
+  "farmersdelight.subtitles.cutting_board.knife_cut": {
+    "en": "Knife cuts",
+    "en_changed": false,
+    "ja": "ナイフで切る"
+  },
+  "farmersdelight.subtitles.rotten_tomato.hit": {
+    "en": "Rotten Tomato splatters",
+    "en_changed": false,
+    "ja": "腐ったトマトが跳ね散る"
+  },
+  "farmersdelight.subtitles.rotten_tomato.throw": {
+    "en": "Rotten Tomato flies",
+    "en_changed": false,
+    "ja": "腐ったトマトが投げられる"
+  },
+  "farmersdelight.subtitles.skillet.add_food": {
+    "en": "Skillet hisses",
+    "en_changed": false,
+    "ja": "フライパンがシューッと音を立てる"
+  },
+  "farmersdelight.subtitles.skillet.sizzle": {
+    "en": "Skillet sizzles",
+    "en_changed": false,
+    "ja": "フライパンがジュージューいう"
+  },
+  "farmersdelight.subtitles.stove.crackle": {
+    "en": "Stove crackles",
+    "en_changed": false,
+    "ja": "コンロがパチパチと音を立てる"
+  },
+  "farmersdelight.subtitles.tomato.pick": {
+    "en": "Tomatoes pop",
+    "en_changed": false,
+    "ja": "トマトを収穫する"
+  },
+  "farmersdelight.tooltip.cooking_pot.empty": {
+    "en": "Empty",
+    "en_changed": false,
+    "ja": "空"
+  },
+  "farmersdelight.tooltip.cooking_pot.many_servings": {
+    "en": "Holds %s servings of:",
+    "en_changed": false,
+    "ja": "%s皿分を保存中"
+  },
+  "farmersdelight.tooltip.cooking_pot.single_serving": {
+    "en": "Holds 1 serving of:",
+    "en_changed": false,
+    "ja": "1皿分を保存中"
+  },
+  "farmersdelight.tooltip.dog_food.when_feeding": {
+    "en": "When fed to a tamed Wolf:",
+    "en_changed": false,
+    "ja": "手懐けたオオカミに与えたとき："
+  },
+  "farmersdelight.tooltip.horse_feed.when_feeding": {
+    "en": "When fed to a tamed mount:",
+    "en_changed": false,
+    "ja": "手懐けたウマに与えたとき："
+  },
+  "farmersdelight.tooltip.hot_cocoa": {
+    "en": "Clears 1 Harmful Effect",
+    "en_changed": false,
+    "ja": "1種類の負の効果を除去"
+  },
+  "farmersdelight.tooltip.melon_juice": {
+    "en": "Minor Instant Health",
+    "en_changed": false,
+    "ja": "軽い即時回復"
+  },
+  "farmersdelight.tooltip.milk_bottle": {
+    "en": "Clears 1 Effect",
+    "en_changed": false,
+    "ja": "1種類の効果を除去"
+  },
+  "item.farmersdelight.apple_cider": {
+    "en": "Apple Cider",
+    "en_changed": false,
+    "ja": "リンゴサイダー"
+  },
+  "item.farmersdelight.apple_pie_slice": {
+    "en": "Slice of Apple Pie",
+    "en_changed": false,
+    "ja": "アップルパイの一切れ"
+  },
+  "item.farmersdelight.bacon": {
+    "en": "Raw Bacon",
+    "en_changed": false,
+    "ja": "生のベーコン"
+  },
+  "item.farmersdelight.bacon_and_eggs": {
+    "en": "Bacon and Eggs",
+    "en_changed": false,
+    "ja": "ベーコンエッグ"
+  },
+  "item.farmersdelight.bacon_sandwich": {
+    "en": "Bacon Sandwich",
+    "en_changed": false,
+    "ja": "ベーコンサンド"
+  },
+  "item.farmersdelight.baked_cod_stew": {
+    "en": "Baked Cod Stew",
+    "en_changed": false,
+    "ja": "焼き鱈のシチュー"
+  },
+  "item.farmersdelight.barbecue_stick": {
+    "en": "Barbecue on a Stick",
+    "en_changed": false,
+    "ja": "串焼き"
+  },
+  "item.farmersdelight.beef_patty": {
+    "en": "Beef Patty",
+    "en_changed": false,
+    "ja": "ビーフパティ"
+  },
+  "item.farmersdelight.beef_stew": {
+    "en": "Beef Stew",
+    "en_changed": false,
+    "ja": "ビーフシチュー"
+  },
+  "item.farmersdelight.bone_broth": {
+    "en": "Bone Broth",
+    "en_changed": false,
+    "ja": "骨の煮汁"
+  },
+  "item.farmersdelight.cabbage": {
+    "en": "Cabbage",
+    "en_changed": false,
+    "ja": "キャベツ"
+  },
+  "item.farmersdelight.cabbage_leaf": {
+    "en": "Cabbage Leaf",
+    "en_changed": false,
+    "ja": "キャベツの葉"
+  },
+  "item.farmersdelight.cabbage_rolls": {
+    "en": "Cabbage Rolls",
+    "en_changed": false,
+    "ja": "ロールキャベツ"
+  },
+  "item.farmersdelight.cabbage_seeds": {
+    "en": "Cabbage Seeds",
+    "en_changed": false,
+    "ja": "キャベツの種"
+  },
+  "item.farmersdelight.cake_slice": {
+    "en": "Slice of Cake",
+    "en_changed": false,
+    "ja": "ケーキの一切れ"
+  },
+  "item.farmersdelight.canvas": {
+    "en": "Canvas",
+    "en_changed": false,
+    "ja": "キャンバス"
+  },
+  "item.farmersdelight.chicken_cuts": {
+    "en": "Raw Chicken Cuts",
+    "en_changed": false,
+    "ja": "カットした鶏肉"
+  },
+  "item.farmersdelight.chicken_sandwich": {
+    "en": "Chicken Sandwich",
+    "en_changed": false,
+    "ja": "チキンサンド"
+  },
+  "item.farmersdelight.chicken_soup": {
+    "en": "Chicken Soup",
+    "en_changed": false,
+    "ja": "チキンスープ"
+  },
+  "item.farmersdelight.chocolate_pie_slice": {
+    "en": "Slice of Chocolate Pie",
+    "en_changed": false,
+    "ja": "チョコレートパイの一切れ"
+  },
+  "item.farmersdelight.cod_roll": {
+    "en": "Cod Roll",
+    "en_changed": false,
+    "ja": "タラの握り寿司"
+  },
+  "item.farmersdelight.cod_slice": {
+    "en": "Raw Cod Slice",
+    "en_changed": false,
+    "ja": "鱈の切り身"
+  },
+  "item.farmersdelight.cooked_bacon": {
+    "en": "Cooked Bacon",
+    "en_changed": false,
+    "ja": "焼きベーコン"
+  },
+  "item.farmersdelight.cooked_chicken_cuts": {
+    "en": "Cooked Chicken Cuts",
+    "en_changed": false,
+    "ja": "カットした焼き鳥"
+  },
+  "item.farmersdelight.cooked_cod_slice": {
+    "en": "Cooked Cod Slice",
+    "en_changed": false,
+    "ja": "焼き鱈の切り身"
+  },
+  "item.farmersdelight.cooked_mutton_chops": {
+    "en": "Cooked Mutton Chops",
+    "en_changed": false,
+    "ja": "焼きラムチョップ"
+  },
+  "item.farmersdelight.cooked_rice": {
+    "en": "Cooked Rice",
+    "en_changed": false,
+    "ja": "ご飯"
+  },
+  "item.farmersdelight.cooked_salmon_slice": {
+    "en": "Cooked Salmon Slice",
+    "en_changed": false,
+    "ja": "焼き鮭の切り身"
+  },
+  "item.farmersdelight.diamond_knife": {
+    "en": "Diamond Knife",
+    "en_changed": false,
+    "ja": "ダイヤモンドのナイフ"
+  },
+  "item.farmersdelight.dog_food": {
+    "en": "Dog Food",
+    "en_changed": false,
+    "ja": "ドッグフード"
+  },
+  "item.farmersdelight.dumplings": {
+    "en": "Dumplings",
+    "en_changed": false,
+    "ja": "ダンプリング"
+  },
+  "item.farmersdelight.earthworm": {
+    "en": "Earthworm",
+    "en_changed": false,
+    "ja": "ミミズ"
+  },
+  "item.farmersdelight.egg_sandwich": {
+    "en": "Egg Sandwich",
+    "en_changed": false,
+    "ja": "たまごサンド"
+  },
+  "item.farmersdelight.fish_stew": {
+    "en": "Fish Stew",
+    "en_changed": false,
+    "ja": "魚のシチュー"
+  },
+  "item.farmersdelight.flint_knife": {
+    "en": "Flint Knife",
+    "en_changed": false,
+    "ja": "火打石のナイフ"
+  },
+  "item.farmersdelight.fried_egg": {
+    "en": "Fried Egg",
+    "en_changed": false,
+    "ja": "目玉焼き"
+  },
+  "item.farmersdelight.fried_rice": {
+    "en": "Fried Rice",
+    "en_changed": false,
+    "ja": "チャーハン"
+  },
+  "item.farmersdelight.fruit_salad": {
+    "en": "Fruit Salad",
+    "en_changed": false,
+    "ja": "フルーツサラダ"
+  },
+  "item.farmersdelight.glow_berry_custard": {
+    "en": "Glow Berry Custard",
+    "en_changed": false,
+    "ja": "グロウベリーカスタード"
+  },
+  "item.farmersdelight.golden_knife": {
+    "en": "Golden Knife",
+    "en_changed": false,
+    "ja": "金のナイフ"
+  },
+  "item.farmersdelight.grilled_salmon": {
+    "en": "Grilled Salmon",
+    "en_changed": false,
+    "ja": "鮭のムニエル"
+  },
+  "item.farmersdelight.ham": {
+    "en": "Ham",
+    "en_changed": false,
+    "ja": "ハム"
+  },
+  "item.farmersdelight.hamburger": {
+    "en": "Hamburger",
+    "en_changed": false,
+    "ja": "ハンバーガー"
+  },
+  "item.farmersdelight.honey_cookie": {
+    "en": "Honey Cookie",
+    "en_changed": false,
+    "ja": "ハチミツクッキー"
+  },
+  "item.farmersdelight.honey_glazed_ham": {
+    "en": "Plate of Honey Glazed Ham",
+    "en_changed": false,
+    "ja": "大皿のハニーグレイズドハム"
+  },
+  "item.farmersdelight.horse_feed": {
+    "en": "Horse Feed",
+    "en_changed": false,
+    "ja": "ウマの餌"
+  },
+  "item.farmersdelight.hot_cocoa": {
+    "en": "Hot Cocoa",
+    "en_changed": false,
+    "ja": "ホットココア"
+  },
+  "item.farmersdelight.iron_knife": {
+    "en": "Iron Knife",
+    "en_changed": false,
+    "ja": "鉄のナイフ"
+  },
+  "item.farmersdelight.kelp_roll": {
+    "en": "Kelp Roll",
+    "en_changed": false,
+    "ja": "巻き寿司"
+  },
+  "item.farmersdelight.kelp_roll_slice": {
+    "en": "Kelp Roll Slice",
+    "en_changed": false,
+    "ja": "巻き寿司の一切れ"
+  },
+  "item.farmersdelight.melon_juice": {
+    "en": "Melon Juice",
+    "en_changed": false,
+    "ja": "スイカジュース"
+  },
+  "item.farmersdelight.melon_popsicle": {
+    "en": "Melon Popsicle",
+    "en_changed": false,
+    "ja": "スイカバー"
+  },
+  "item.farmersdelight.milk_bottle": {
+    "en": "Milk Bottle",
+    "en_changed": false,
+    "ja": "ミルク入りの瓶"
+  },
+  "item.farmersdelight.minced_beef": {
+    "en": "Minced Beef",
+    "en_changed": false,
+    "ja": "牛ひき肉"
+  },
+  "item.farmersdelight.mixed_salad": {
+    "en": "Mixed Salad",
+    "en_changed": false,
+    "ja": "ミックスサラダ"
+  },
+  "item.farmersdelight.mushroom_rice": {
+    "en": "Mushroom Rice",
+    "en_changed": false,
+    "ja": "キノコの炊き込みご飯"
+  },
+  "item.farmersdelight.mutton_chops": {
+    "en": "Raw Mutton Chops",
+    "en_changed": false,
+    "ja": "生のラムチョップ"
+  },
+  "item.farmersdelight.mutton_wrap": {
+    "en": "Mutton Wrap",
+    "en_changed": false,
+    "ja": "マトンラップ"
+  },
+  "item.farmersdelight.nether_salad": {
+    "en": "Nether Salad",
+    "en_changed": false,
+    "ja": "ネザーサラダ"
+  },
+  "item.farmersdelight.netherite_knife": {
+    "en": "Netherite Knife",
+    "en_changed": false,
+    "ja": "ネザライトのナイフ"
+  },
+  "item.farmersdelight.noodle_soup": {
+    "en": "Noodle Soup",
+    "en_changed": false,
+    "ja": "ラーメン"
+  },
+  "item.farmersdelight.onion": {
+    "en": "Onion",
+    "en_changed": false,
+    "ja": "タマネギ"
+  },
+  "item.farmersdelight.pasta_with_meatballs": {
+    "en": "Pasta with Meatballs",
+    "en_changed": false,
+    "ja": "ミートボールパスタ"
+  },
+  "item.farmersdelight.pasta_with_mutton_chop": {
+    "en": "Pasta with Mutton Chop",
+    "en_changed": false,
+    "ja": "マトンパスタ"
+  },
+  "item.farmersdelight.pie_crust": {
+    "en": "Pie Crust",
+    "en_changed": false,
+    "ja": "パイ生地"
+  },
+  "item.farmersdelight.pumpkin_slice": {
+    "en": "Pumpkin Slice",
+    "en_changed": false,
+    "ja": "カボチャの薄切り"
+  },
+  "item.farmersdelight.pumpkin_soup": {
+    "en": "Pumpkin Soup",
+    "en_changed": false,
+    "ja": "カボチャスープ"
+  },
+  "item.farmersdelight.ratatouille": {
+    "en": "Ratatouille",
+    "en_changed": false,
+    "ja": "ラタトゥイユ"
+  },
+  "item.farmersdelight.raw_pasta": {
+    "en": "Raw Pasta",
+    "en_changed": false,
+    "ja": "生のパスタ"
+  },
+  "item.farmersdelight.rice": {
+    "en": "Rice",
+    "en_changed": false,
+    "ja": "米"
+  },
+  "item.farmersdelight.rice_panicle": {
+    "en": "Rice Panicle",
+    "en_changed": false,
+    "ja": "稲"
+  },
+  "item.farmersdelight.roast_chicken": {
+    "en": "Plate of Roast Chicken",
+    "en_changed": false,
+    "ja": "大皿のローストチキン"
+  },
+  "item.farmersdelight.roasted_mutton_chops": {
+    "en": "Roasted Mutton Chops",
+    "en_changed": false,
+    "ja": "ローストマトンチョップ"
+  },
+  "item.farmersdelight.rotten_tomato": {
+    "en": "Rotten Tomato",
+    "en_changed": false,
+    "ja": "腐ったトマト"
+  },
+  "item.farmersdelight.salmon_roll": {
+    "en": "Salmon Roll",
+    "en_changed": false,
+    "ja": "サーモンの握り寿司"
+  },
+  "item.farmersdelight.salmon_slice": {
+    "en": "Raw Salmon Slice",
+    "en_changed": false,
+    "ja": "鮭の切り身"
+  },
+  "item.farmersdelight.shepherds_pie": {
+    "en": "Plate of Shepherd's Pie",
+    "en_changed": false,
+    "ja": "大皿のシェパーズパイ"
+  },
+  "item.farmersdelight.smoked_ham": {
+    "en": "Smoked Ham",
+    "en_changed": false,
+    "ja": "ハムの燻製"
+  },
+  "item.farmersdelight.squid_ink_pasta": {
+    "en": "Squid Ink Pasta",
+    "en_changed": false,
+    "ja": "イカスミパスタ"
+  },
+  "item.farmersdelight.steak_and_potatoes": {
+    "en": "Steak and Potatoes",
+    "en_changed": false,
+    "ja": "ステーキとポテト"
+  },
+  "item.farmersdelight.straw": {
+    "en": "Straw",
+    "en_changed": false,
+    "ja": "藁"
+  },
+  "item.farmersdelight.stuffed_potato": {
+    "en": "Stuffed Potato",
+    "en_changed": false,
+    "ja": "スタッフドポテト"
+  },
+  "item.farmersdelight.stuffed_pumpkin": {
+    "en": "Bowl of Stuffed Pumpkin",
+    "en_changed": false,
+    "ja": "スタッフドパンプキン入りのボウル"
+  },
+  "item.farmersdelight.sweet_berry_cheesecake_slice": {
+    "en": "Slice of Sweet Berry Cheesecake",
+    "en_changed": false,
+    "ja": "スイートベリーチーズケーキの一切れ"
+  },
+  "item.farmersdelight.sweet_berry_cookie": {
+    "en": "Sweet Berry Cookie",
+    "en_changed": false,
+    "ja": "スイートベリークッキー"
+  },
+  "item.farmersdelight.tomato": {
+    "en": "Tomato",
+    "en_changed": false,
+    "ja": "トマト"
+  },
+  "item.farmersdelight.tomato_sauce": {
+    "en": "Tomato Sauce",
+    "en_changed": false,
+    "ja": "トマトソース"
+  },
+  "item.farmersdelight.tomato_seeds": {
+    "en": "Tomato Seeds",
+    "en_changed": false,
+    "ja": "トマトの種"
+  },
+  "item.farmersdelight.tree_bark": {
+    "en": "Tree Bark",
+    "en_changed": false,
+    "ja": "樹皮"
+  },
+  "item.farmersdelight.vegetable_noodles": {
+    "en": "Vegetable Noodles",
+    "en_changed": false,
+    "ja": "ベジタブルヌードル"
+  },
+  "item.farmersdelight.vegetable_soup": {
+    "en": "Vegetable Soup",
+    "en_changed": false,
+    "ja": "野菜スープ"
+  },
+  "item.farmersdelight.wheat_dough": {
+    "en": "Wheat Dough",
+    "en_changed": false,
+    "ja": "パン生地"
+  },
+  "itemGroup.farmersdelight": {
+    "en": "Farmer's Delight",
+    "ja": "Farmer's Delight"
+  },
+  "tag.item.c.bread.wheat": {
+    "en": "Wheat Breads",
+    "ja": "小麦のパン"
+  },
+  "tag.item.c.cooked_fishes.cod": {
+    "en": "Cooked Cod",
+    "ja": "焼いたタラ"
+  },
+  "tag.item.c.cooked_fishes.salmon": {
+    "en": "Cooked Salmon",
+    "ja": "焼いたサケ"
+  },
+  "tag.item.c.crops.cabbage": {
+    "en": "Cabbage Crops",
+    "ja": "キャベツの作物"
+  },
+  "tag.item.c.crops.grain": {
+    "en": "Grain Crops",
+    "ja": "穀物の作物"
+  },
+  "tag.item.c.crops.onion": {
+    "en": "Onion Crops",
+    "ja": "タマネギの作物"
+  },
+  "tag.item.c.crops.rice": {
+    "en": "Rice Crops",
+    "ja": "米の作物"
+  },
+  "tag.item.c.crops.tomato": {
+    "en": "Tomato Crops",
+    "ja": "トマトの作物"
+  },
+  "tag.item.c.foods.berries": {
+    "en": "Berries",
+    "ja": "ベリー類"
+  },
+  "tag.item.c.foods.breads": {
+    "en": "Breads",
+    "ja": "パン類"
+  },
+  "tag.item.c.foods.breads.wheat": {
+    "en": "Wheat Breads",
+    "ja": "小麦のパン"
+  },
+  "tag.item.c.foods.cooked_fishes": {
+    "en": "Cooked Fishes",
+    "ja": "焼いた魚"
+  },
+  "tag.item.c.foods.cooked_fishes.cod": {
+    "en": "Cooked Cod",
+    "ja": "焼いたタラ"
+  },
+  "tag.item.c.foods.cooked_fishes.salmon": {
+    "en": "Cooked Salmons",
+    "ja": "焼いたサケ"
+  },
+  "tag.item.c.foods.cooked_meats": {
+    "en": "Cooked Meats",
+    "ja": "焼いた肉"
+  },
+  "tag.item.c.foods.cooked_meats.cooked_bacon": {
+    "en": "Cooked Bacon",
+    "ja": "焼いたベーコン"
+  },
+  "tag.item.c.foods.cooked_meats.cooked_beef": {
+    "en": "Cooked Beef",
+    "ja": "焼いた牛肉"
+  },
+  "tag.item.c.foods.cooked_meats.cooked_chicken": {
+    "en": "Cooked Chicken",
+    "ja": "焼いた鶏肉"
+  },
+  "tag.item.c.foods.cooked_meats.cooked_eggs": {
+    "en": "Cooked Eggs",
+    "ja": "焼いた卵"
+  },
+  "tag.item.c.foods.cooked_meats.cooked_mutton": {
+    "en": "Cooked Mutton",
+    "ja": "焼いたマトン"
+  },
+  "tag.item.c.foods.cooked_meats.cooked_pork": {
+    "en": "Cooked Pork",
+    "ja": "焼いた豚肉"
+  },
+  "tag.item.c.foods.doughs": {
+    "en": "Doughs",
+    "ja": "生地類"
+  },
+  "tag.item.c.foods.doughs.wheat": {
+    "en": "Wheat Doughs",
+    "ja": "小麦の生地"
+  },
+  "tag.item.c.foods.pastas": {
+    "en": "Pastas",
+    "ja": "パスタ類"
+  },
+  "tag.item.c.foods.pastas.raw_pastas": {
+    "en": "Raw Pastas",
+    "ja": "生パスタ"
+  },
+  "tag.item.c.foods.raw_fishes": {
+    "en": "Raw Fishes",
+    "ja": "生魚"
+  },
+  "tag.item.c.foods.raw_fishes.cod": {
+    "en": "Raw Cod",
+    "ja": "生のタラ"
+  },
+  "tag.item.c.foods.raw_fishes.salmon": {
+    "en": "Raw Salmon",
+    "ja": "生のサケ"
+  },
+  "tag.item.c.foods.raw_fishes.tropical_fish": {
+    "en": "Tropical Fish",
+    "ja": "熱帯魚"
+  },
+  "tag.item.c.foods.raw_meats": {
+    "en": "Raw Meats",
+    "ja": "生肉"
+  },
+  "tag.item.c.foods.raw_meats.raw_bacon": {
+    "en": "Raw Bacon",
+    "ja": "生ベーコン"
+  },
+  "tag.item.c.foods.raw_meats.raw_beef": {
+    "en": "Raw Beef",
+    "ja": "生の牛肉"
+  },
+  "tag.item.c.foods.raw_meats.raw_chicken": {
+    "en": "Raw Chicken",
+    "ja": "生の鶏肉"
+  },
+  "tag.item.c.foods.raw_meats.raw_eggs": {
+    "en": "Raw Eggs",
+    "ja": "生卵"
+  },
+  "tag.item.c.foods.raw_meats.raw_mutton": {
+    "en": "Raw Mutton",
+    "ja": "生のマトン"
+  },
+  "tag.item.c.foods.raw_meats.raw_pork": {
+    "en": "Raw Pork",
+    "ja": "生の豚肉"
+  },
+  "tag.item.c.foods.vegetables": {
+    "en": "Vegetables",
+    "ja": "野菜"
+  },
+  "tag.item.c.foods.vegetables.beetroot": {
+    "en": "Beetroots",
+    "ja": "ビートルート"
+  },
+  "tag.item.c.foods.vegetables.beetroots": {
+    "en": "Beetroots",
+    "ja": "ビートルート"
+  },
+  "tag.item.c.foods.vegetables.carrot": {
+    "en": "Carrots",
+    "ja": "ニンジン"
+  },
+  "tag.item.c.foods.vegetables.carrots": {
+    "en": "Carrots",
+    "ja": "ニンジン"
+  },
+  "tag.item.c.foods.vegetables.onion": {
+    "en": "Onions",
+    "ja": "タマネギ"
+  },
+  "tag.item.c.foods.vegetables.onions": {
+    "en": "Onions",
+    "ja": "タマネギ"
+  },
+  "tag.item.c.foods.vegetables.potato": {
+    "en": "Potatoes",
+    "ja": "ジャガイモ"
+  },
+  "tag.item.c.foods.vegetables.potatoes": {
+    "en": "Potatoes",
+    "ja": "ジャガイモ"
+  },
+  "tag.item.c.foods.vegetables.tomato": {
+    "en": "Tomatoes",
+    "ja": "トマト"
+  },
+  "tag.item.c.foods.vegetables.tomatoes": {
+    "en": "Tomatoes",
+    "ja": "トマト"
+  },
+  "tag.item.c.grain.rice": {
+    "en": "Rice Grains",
+    "ja": "米粒"
+  },
+  "tag.item.c.grain.wheat": {
+    "en": "Wheat Grains",
+    "ja": "小麦粒"
+  },
+  "tag.item.c.grains": {
+    "en": "Grains",
+    "ja": "穀物"
+  },
+  "tag.item.c.grains.rice": {
+    "en": "Rice Grains",
+    "ja": "米粒"
+  },
+  "tag.item.c.grains.rices": {
+    "en": "Rice Grains",
+    "ja": "米粒"
+  },
+  "tag.item.c.grains.wheat": {
+    "en": "Wheat Grains",
+    "ja": "小麦粒"
+  },
+  "tag.item.c.grains.wheats": {
+    "en": "Wheat Grains",
+    "ja": "小麦粒"
+  },
+  "tag.item.c.milk.milk": {
+    "en": "Milk Buckets",
+    "ja": "ミルクバケツ"
+  },
+  "tag.item.c.milk.milk_bottle": {
+    "en": "Milk Buckets",
+    "ja": "ミルクバケツ"
+  },
+  "tag.item.c.milks": {
+    "en": "Milks",
+    "ja": "ミルク類"
+  },
+  "tag.item.c.milks.milk_bottles": {
+    "en": "Milk Bottles",
+    "ja": "ミルクの瓶"
+  },
+  "tag.item.c.milks.milk_buckets": {
+    "en": "Milk Buckets",
+    "ja": "ミルクバケツ"
+  },
+  "tag.item.c.pasta.raw_pastas": {
+    "en": "Raw Pastas",
+    "ja": "生パスタ"
+  },
+  "tag.item.c.raw_fishes.cod": {
+    "en": "Raw Cods",
+    "ja": "生のタラ"
+  },
+  "tag.item.c.raw_fishes.salmon": {
+    "en": "Raw Salmon",
+    "ja": "生のサケ"
+  },
+  "tag.item.c.raw_fishes.tropical_fish": {
+    "en": "Tropical Fish",
+    "ja": "熱帯魚"
+  },
+  "tag.item.c.salad_ingredients": {
+    "en": "Salad Ingredients",
+    "ja": "サラダ材料"
+  },
+  "tag.item.c.salad_ingredients.cabbage": {
+    "en": "Cabbages",
+    "ja": "キャベツ"
+  },
+  "tag.item.c.salad_ingredients.cabbages": {
+    "en": "Cabbages",
+    "ja": "キャベツ"
+  },
+  "tag.item.c.seeds.cabbage": {
+    "en": "Cabbage Seeds",
+    "ja": "キャベツの種"
+  },
+  "tag.item.c.seeds.rice": {
+    "en": "Rice Seeds",
+    "ja": "米の種"
+  },
+  "tag.item.c.seeds.tomato": {
+    "en": "Tomato Seeds",
+    "ja": "トマトの種"
+  },
+  "tag.item.c.tools.knives": {
+    "en": "Knives",
+    "ja": "ナイフ"
+  },
+  "tag.item.c.vegetables": {
+    "en": "Vegetables",
+    "ja": "野菜"
+  },
+  "tag.item.c.vegetables.beetroot": {
+    "en": "Beetroots",
+    "ja": "ビートルート"
+  },
+  "tag.item.c.vegetables.carrot": {
+    "en": "Carrots",
+    "ja": "ニンジン"
+  },
+  "tag.item.c.vegetables.onion": {
+    "en": "Onions",
+    "ja": "タマネギ"
+  },
+  "tag.item.c.vegetables.potato": {
+    "en": "Potatoes",
+    "ja": "ジャガイモ"
+  },
+  "tag.item.c.vegetables.tomato": {
+    "en": "Tomatoes",
+    "ja": "トマト"
+  },
+  "tag.item.farmersdelight.cabbage_roll_ingredients": {
+    "en": "Cabbage Roll Ingredients",
+    "ja": "キャベツロールの材料"
+  },
+  "tag.item.farmersdelight.cabinets": {
+    "en": "Cabinets",
+    "ja": "戸棚"
+  },
+  "tag.item.farmersdelight.cabinets.wooden": {
+    "en": "Wooden Cabinets",
+    "ja": "木の戸棚"
+  },
+  "tag.item.farmersdelight.canvas_signs": {
+    "en": "Canvas Signs",
+    "ja": "キャンバスの看板"
+  },
+  "tag.item.farmersdelight.flat_on_cutting_board": {
+    "en": "Flat on Cutting Board",
+    "ja": "まな板に平らに置く"
+  },
+  "tag.item.farmersdelight.hanging_canvas_signs": {
+    "en": "Hanging Canvas Signs",
+    "ja": "キャンバスの吊り看板"
+  },
+  "tag.item.farmersdelight.offhand_equipment": {
+    "en": "Offhand Equipment",
+    "ja": "オフハンド装備"
+  },
+  "tag.item.farmersdelight.serving_containers": {
+    "en": "Serving Containers",
+    "ja": "盛り付け容器"
+  },
+  "tag.item.farmersdelight.straw_harvesters": {
+    "en": "Straw Harvesters",
+    "ja": "藁を回収可能"
+  },
+  "tag.item.farmersdelight.tools.knives": {
+    "en": "Knives",
+    "ja": "ナイフ"
+  },
+  "tag.item.farmersdelight.wild_crops": {
+    "en": "Wild Crops",
+    "ja": "野生の作物"
+  },
+  "tag.item.farmersdelight.wolf_prey": {
+    "en": "Wolf Prey",
+    "ja": "オオカミの獲物"
+  }
+}

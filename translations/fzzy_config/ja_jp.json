@@ -1,0 +1,1138 @@
+{
+  "fc.button.accept": {
+    "en": "Accept",
+    "ja": "承諾"
+  },
+  "fc.button.add": {
+    "en": "Add New Entry",
+    "ja": "新規項目を追加"
+  },
+  "fc.button.alert.active": {
+    "en": "Forwarded settings",
+    "ja": "転送された設定"
+  },
+  "fc.button.alert.inactive": {
+    "en": "No forwarded settings",
+    "ja": "転送された設定なし"
+  },
+  "fc.button.apply": {
+    "en": "Apply Changes",
+    "ja": "変更を適用"
+  },
+  "fc.button.apply.desc": {
+    "en": "Applies all changes and saves configs",
+    "ja": "全ての変更を適用し、設定を保存します"
+  },
+  "fc.button.cancel": {
+    "en": "Cancel",
+    "ja": "キャンセル"
+  },
+  "fc.button.changelog": {
+    "en": "Change History",
+    "ja": "変更履歴"
+  },
+  "fc.button.changelog.desc": {
+    "en": "Lists all changes just made to configs",
+    "ja": "設定に対して行われた変更を全て一覧表示します"
+  },
+  "fc.button.changes": {
+    "en": "Changes...",
+    "ja": "変更..."
+  },
+  "fc.button.changes.desc": {
+    "en": "Change management menu for applying and reverting changes.",
+    "ja": "変更の適用・取り消しを行う変更管理メニュー。"
+  },
+  "fc.button.changes.message": {
+    "en": "%s Changes Made Button",
+    "ja": "%s 件の変更が行われたボタン"
+  },
+  "fc.button.changes.message.noChanges": {
+    "en": "No Changes Made Button",
+    "ja": "変更なしボタン"
+  },
+  "fc.button.changes.title": {
+    "en": "Manage Changes",
+    "ja": "変更を管理"
+  },
+  "fc.button.clear": {
+    "en": "Clear Keybind",
+    "ja": "キーバインドをクリア"
+  },
+  "fc.button.click.copy_to_clipboard": {
+    "en": "copies \"%s\" to your clipboard",
+    "ja": "「%s」をクリップボードにコピーします"
+  },
+  "fc.button.click.open_file": {
+    "en": "Opens a file: %s",
+    "ja": "ファイルを開きます: %s"
+  },
+  "fc.button.click.open_url": {
+    "en": "Opens a link to %s",
+    "ja": "%s へのリンクを開きます"
+  },
+  "fc.button.click.run_command": {
+    "en": "runs command \"%s\"",
+    "ja": "コマンド「%s」を実行します"
+  },
+  "fc.button.compound": {
+    "en": "Add Keybind Option",
+    "ja": "キーバインドオプションを追加"
+  },
+  "fc.button.config": {
+    "en": "Open Config",
+    "ja": "設定を開く"
+  },
+  "fc.button.config_inactive": {
+    "en": "§cConfig not found§r",
+    "ja": "§c設定が見つかりません§r"
+  },
+  "fc.button.copy": {
+    "en": "Copy",
+    "ja": "コピー"
+  },
+  "fc.button.delete": {
+    "en": "Delete Entry",
+    "ja": "項目を削除"
+  },
+  "fc.button.deny": {
+    "en": "Deny",
+    "ja": "拒否"
+  },
+  "fc.button.down": {
+    "en": "Decrement",
+    "ja": "減少"
+  },
+  "fc.button.forward": {
+    "en": "Forward Setting",
+    "ja": "設定を転送"
+  },
+  "fc.button.forward.active": {
+    "en": "Forward this entry to another player",
+    "ja": "この項目を他のプレイヤーに転送する"
+  },
+  "fc.button.forward.confirm": {
+    "en": "Forward",
+    "ja": "転送"
+  },
+  "fc.button.forward.inactive": {
+    "en": "No-one to forward settings to",
+    "ja": "設定を転送できる相手がいません"
+  },
+  "fc.button.goto": {
+    "en": "Go To...",
+    "ja": "移動..."
+  },
+  "fc.button.goto.narration": {
+    "en": "Go To: %s",
+    "ja": "移動先: %s"
+  },
+  "fc.button.info": {
+    "en": "Screen Usage Information",
+    "ja": "画面の使い方"
+  },
+  "fc.button.info.alert": {
+    "en": "§o[!]§r - Settings marked with an icon require an action if changed.",
+    "ja": "§o[!]§r - このアイコンが付いた設定は、変更すると何らかの対応が必要です。"
+  },
+  "fc.button.info.back": {
+    "en": "Back",
+    "ja": "戻る"
+  },
+  "fc.button.info.back.desc": {
+    "en": "Backs out to the previous config screen",
+    "ja": "前の設定画面に戻ります"
+  },
+  "fc.button.info.context_keyboard": {
+    "en": "Context Menu",
+    "ja": "コンテキストメニュー"
+  },
+  "fc.button.info.context_keyboard.desc": {
+    "en": "Opens a 'right-click' menu, if applicable",
+    "ja": "該当する場合、「右クリック」メニューを開きます"
+  },
+  "fc.button.info.context_mouse": {
+    "en": "Context Menu",
+    "ja": "コンテキストメニュー"
+  },
+  "fc.button.info.context_mouse.desc": {
+    "en": "Opens a 'right-click' menu, if applicable",
+    "ja": "該当する場合、「右クリック」メニューを開きます"
+  },
+  "fc.button.info.copy": {
+    "en": "Copy",
+    "ja": "コピー"
+  },
+  "fc.button.info.copy.desc": {
+    "en": "Copies hovered or selected setting",
+    "ja": "ホバー中または選択中の設定をコピーします"
+  },
+  "fc.button.info.end": {
+    "en": "End",
+    "ja": "終端へ"
+  },
+  "fc.button.info.end.desc": {
+    "en": "Scrolls to the bottom of the config",
+    "ja": "設定の一番下までスクロールします"
+  },
+  "fc.button.info.fc": {
+    "en": "§oThis config is powered by %s§r",
+    "ja": "§oこの設定画面は %s によって提供されています§r"
+  },
+  "fc.button.info.fc.tip": {
+    "en": "Open Wiki page",
+    "ja": "Wikiページを開く"
+  },
+  "fc.button.info.find": {
+    "en": "Find",
+    "ja": "検索"
+  },
+  "fc.button.info.find.desc": {
+    "en": "Focuses the search bar",
+    "ja": "検索バーにフォーカスします"
+  },
+  "fc.button.info.full_exit": {
+    "en": "Full Exit",
+    "ja": "完全に終了"
+  },
+  "fc.button.info.full_exit.desc": {
+    "en": "Exits all open config GUIs and saves them, as applicable",
+    "ja": "開いている全ての設定GUIを終了し、必要に応じて保存します"
+  },
+  "fc.button.info.home": {
+    "en": "Home",
+    "ja": "先頭へ"
+  },
+  "fc.button.info.home.desc": {
+    "en": "Scrolls to the top of the config",
+    "ja": "設定の一番上までスクロールします"
+  },
+  "fc.button.info.info": {
+    "en": "Information",
+    "ja": "情報"
+  },
+  "fc.button.info.info.desc": {
+    "en": "Opens this popup",
+    "ja": "このポップアップを開きます"
+  },
+  "fc.button.info.page_down": {
+    "en": "Page Down",
+    "ja": "ページダウン"
+  },
+  "fc.button.info.page_down.desc": {
+    "en": "Scrolls down one 'page' of settings",
+    "ja": "設定を1ページ分下にスクロールします"
+  },
+  "fc.button.info.page_up": {
+    "en": "Page Up",
+    "ja": "ページアップ"
+  },
+  "fc.button.info.page_up.desc": {
+    "en": "Scrolls up one 'page' of settings",
+    "ja": "設定を1ページ分上にスクロールします"
+  },
+  "fc.button.info.paste": {
+    "en": "Paste",
+    "ja": "貼り付け"
+  },
+  "fc.button.info.paste.desc": {
+    "en": "Pastes copy buffer into compatible setting",
+    "ja": "対応する設定にコピーバッファの内容を貼り付けます"
+  },
+  "fc.button.info.save": {
+    "en": "Save",
+    "ja": "保存"
+  },
+  "fc.button.info.save.desc": {
+    "en": "Saves changes and sends updates to the server",
+    "ja": "変更を保存し、サーバーに更新を送信します"
+  },
+  "fc.button.info.search": {
+    "en": "Go-to",
+    "ja": "移動先検索"
+  },
+  "fc.button.info.search.desc": {
+    "en": "Opens the 'Go-To' menu",
+    "ja": "「移動先」メニューを開きます"
+  },
+  "fc.button.info.undo": {
+    "en": "Undo",
+    "ja": "元に戻す"
+  },
+  "fc.button.info.undo.desc": {
+    "en": "Undoes changes newest to oldest",
+    "ja": "新しい変更から順に元に戻します"
+  },
+  "fc.button.navigate": {
+    "en": "Navigate to %s",
+    "ja": "%s へ移動"
+  },
+  "fc.button.noPerms": {
+    "en": "Can't Edit",
+    "ja": "編集不可"
+  },
+  "fc.button.noPerms.desc": {
+    "en": "You don't have the proper permissions to edit this entry.",
+    "ja": "この項目を編集する権限がありません。"
+  },
+  "fc.button.notLoaded": {
+    "en": "Not Loaded",
+    "ja": "未読み込み"
+  },
+  "fc.button.notLoaded.desc": {
+    "en": "This config hasn't been loaded yet. Joining the game may load it.",
+    "ja": "この設定はまだ読み込まれていません。ゲームに参加すると読み込まれる場合があります。"
+  },
+  "fc.button.outOfGame": {
+    "en": "Not in Game",
+    "ja": "ゲーム外"
+  },
+  "fc.button.outOfGame.desc": {
+    "en": "Join a game or connect to a server to edit this entry",
+    "ja": "この項目を編集するにはゲームに参加するかサーバーに接続してください"
+  },
+  "fc.button.paste": {
+    "en": "Paste",
+    "ja": "貼り付け"
+  },
+  "fc.button.reset": {
+    "en": "Reset Config",
+    "ja": "設定をリセット"
+  },
+  "fc.button.restart.cancel": {
+    "en": "Back to Title Screen",
+    "ja": "タイトル画面に戻る"
+  },
+  "fc.button.restore": {
+    "en": "Restore Defaults",
+    "ja": "デフォルトに戻す"
+  },
+  "fc.button.restore.confirm": {
+    "en": "Confirm",
+    "ja": "確定"
+  },
+  "fc.button.restore.confirm.desc": {
+    "en": "Pressing Confirm will reset these settings to their defaults. Continue?",
+    "ja": "「確定」を押すと、これらの設定がデフォルトにリセットされます。続けますか？"
+  },
+  "fc.button.restore.desc": {
+    "en": "Restores all configs default settings",
+    "ja": "全ての設定をデフォルト値に戻します"
+  },
+  "fc.button.revert": {
+    "en": "Revert Changes",
+    "ja": "変更を取り消す"
+  },
+  "fc.button.revert.desc": {
+    "en": "Reverts all changes just made to configs",
+    "ja": "設定に対して行われた全ての変更を取り消します"
+  },
+  "fc.button.save": {
+    "en": "Save Config",
+    "ja": "設定を保存"
+  },
+  "fc.button.slider.usage.focused": {
+    "en": "Press up or down arrows to change value",
+    "ja": "上下矢印キーを押すと値を変更できます"
+  },
+  "fc.button.up": {
+    "en": "Increment",
+    "ja": "増加"
+  },
+  "fc.command.accept": {
+    "en": "[Accept Update]",
+    "ja": "【更新を承諾】"
+  },
+  "fc.command.accepted": {
+    "en": "Update Accepted; senders permissions are being re-synced: %s",
+    "ja": "更新を承諾しました。送信者の権限を再同期しています: %s"
+  },
+  "fc.command.config": {
+    "en": "§6§lConfig Affected:§r",
+    "ja": "§6§l影響を受ける設定:§r"
+  },
+  "fc.command.error.no_id": {
+    "en": "Quarantined update id not valid",
+    "ja": "隔離された更新IDが無効です"
+  },
+  "fc.command.history": {
+    "en": "§6§lChange History at the time of the incident:§r",
+    "ja": "§6§lインシデント発生時点の変更履歴:§r"
+  },
+  "fc.command.inspect": {
+    "en": "[Inspect Update]",
+    "ja": "【更新を確認】"
+  },
+  "fc.command.player": {
+    "en": "§6§lPlayer Responsible:§r",
+    "ja": "§6§l責任のあるプレイヤー:§r"
+  },
+  "fc.command.reject": {
+    "en": "[Reject Update]",
+    "ja": "【更新を拒否】"
+  },
+  "fc.command.rejected": {
+    "en": "Update Accepted: %s",
+    "ja": "更新を承諾しました: %s"
+  },
+  "fc.config.back": {
+    "en": "Back",
+    "ja": "戻る"
+  },
+  "fc.config.back.desc": {
+    "en": "Return to %s\n(Hold shift to exit fully)",
+    "ja": "%s に戻る\n（シフトを押しながらで完全に終了）"
+  },
+  "fc.config.done.desc": {
+    "en": "Save config and close screen",
+    "ja": "設定を保存して画面を閉じる"
+  },
+  "fc.config.forwarded": {
+    "en": "Forwarded Settings",
+    "ja": "転送された設定"
+  },
+  "fc.config.forwarded_error.c2s": {
+    "en": "Failed to forward the setting(s). The server isn't accepting this type of data, please contact an admin for help.",
+    "ja": "設定の転送に失敗しました。サーバーがこの種類のデータを受け付けていません。管理者にお問い合わせください。"
+  },
+  "fc.config.forwarded_error.s2c": {
+    "en": "Failed to forward the setting(s). The player you are trying to forward the setting to doesn't have a compatible client.",
+    "ja": "設定の転送に失敗しました。転送先のプレイヤーは互換性のあるクライアントを持っていません。"
+  },
+  "fc.config.generic.field": {
+    "en": "Setting",
+    "ja": "設定"
+  },
+  "fc.config.generic.field.desc": {
+    "en": "This Setting doesn't implement it's translation key. The screen doesn't know what to call it!",
+    "ja": "この設定は翻訳キーを実装していません。画面はこれをどう呼べばよいか分かりません！"
+  },
+  "fc.config.generic.section": {
+    "en": "Config Section",
+    "ja": "設定セクション"
+  },
+  "fc.config.generic.section.desc": {
+    "en": "This Config Section doesn't implement it's translation key. The screen doesn't know what to call it!",
+    "ja": "この設定セクションは翻訳キーを実装していません。画面はこれをどう呼べばよいか分かりません！"
+  },
+  "fc.config.prompt.hover": {
+    "en": "Click to execute command",
+    "ja": "クリックしてコマンドを実行"
+  },
+  "fc.config.reload_both.update": {
+    "en": "You have received a configuration update that may require reloading data packs (/reload) and resources (F3 + T). Prepare for a possible server reload, and please contact a Server Operator if you have any questions.",
+    "ja": "データパック（/reload）とリソース（F3 + T）の再読み込みが必要な設定更新を受信しました。サーバーの再読み込みが行われる可能性に備えてください。ご不明な点があればサーバー管理者にお問い合わせください。"
+  },
+  "fc.config.reload_both.update.client": {
+    "en": "You have made changes to configuration(s) that require reloading data packs (/reload) and resources (F3 + T).",
+    "ja": "データパック（/reload）とリソース（F3 + T）の再読み込みが必要な設定変更を行いました。"
+  },
+  "fc.config.reload_both.update.server": {
+    "en": "You have made changes to configuration(s) that require reloading data packs (/reload) and resources (F3 + T). Connected clients have been automatically updated and notified that they need to reload resources; please follow up with players and/or staff members to schedule a reload.",
+    "ja": "データパック（/reload）とリソース（F3 + T）の再読み込みが必要な設定変更を行いました。接続中のクライアントは自動的に更新され、リソースの再読み込みが必要な旨が通知されました。再読み込みのスケジュールについてプレイヤーやスタッフと調整してください。"
+  },
+  "fc.config.reload_both.warning": {
+    "en": "Changing this setting will require reloading data packs (/reload) and resources (F3 + T).",
+    "ja": "この設定を変更すると、データパック（/reload）とリソース（F3 + T）の再読み込みが必要になります。"
+  },
+  "fc.config.reload_both.warning.config": {
+    "en": "Some settings within this config will require reloading data packs (/reload) and resources (F3 + T) if changed.",
+    "ja": "この設定内の一部の項目は、変更するとデータパック（/reload）とリソース（F3 + T）の再読み込みが必要になります。"
+  },
+  "fc.config.reload_both.warning.section": {
+    "en": "Some settings within this section will require reloading data packs (/reload) and resources (F3 + T) if changed.",
+    "ja": "このセクション内の一部の項目は、変更するとデータパック（/reload）とリソース（F3 + T）の再読み込みが必要になります。"
+  },
+  "fc.config.reload_data.update": {
+    "en": "You have received a configuration update that may require reloading data packs. Please prepare for a possible server reload.",
+    "ja": "データパックの再読み込みが必要な可能性のある設定更新を受信しました。サーバーの再読み込みが行われる可能性に備えてください。"
+  },
+  "fc.config.reload_data.update.client": {
+    "en": "You have made changes to configuration(s) that require reloading data packs (/reload).",
+    "ja": "データパック（/reload）の再読み込みが必要な設定変更を行いました。"
+  },
+  "fc.config.reload_data.update.prompt": {
+    "en": "[Reload Data Packs]",
+    "ja": "【データパックを再読み込み】"
+  },
+  "fc.config.reload_data.update.server": {
+    "en": "You have made changes to configuration(s) that require reloading data packs (/reload). Connected clients have been automatically updated and notified of the potential for a reload; please follow up with players and/or staff members to schedule a reload.",
+    "ja": "データパック（/reload）の再読み込みが必要な設定変更を行いました。接続中のクライアントは自動的に更新され、再読み込みの可能性について通知されました。再読み込みのスケジュールについてプレイヤーやスタッフと調整してください。"
+  },
+  "fc.config.reload_data.warning": {
+    "en": "Changing this setting will require reloading data packs (/reload).",
+    "ja": "この設定を変更すると、データパック（/reload）の再読み込みが必要になります。"
+  },
+  "fc.config.reload_data.warning.config": {
+    "en": "Some settings within this config will require reloading data packs (/reload) if changed.",
+    "ja": "この設定内の一部の項目は、変更するとデータパック（/reload）の再読み込みが必要になります。"
+  },
+  "fc.config.reload_data.warning.section": {
+    "en": "Some settings within this section will require reloading data packs (/reload) if changed.",
+    "ja": "このセクション内の一部の項目は、変更するとデータパック（/reload）の再読み込みが必要になります。"
+  },
+  "fc.config.reload_resources.update": {
+    "en": "You have received a configuration update that may require reloading resources (F3 + T). Please contact a Server Operator if you have any questions.",
+    "ja": "リソース（F3 + T）の再読み込みが必要な可能性のある設定更新を受信しました。ご不明な点があればサーバー管理者にお問い合わせください。"
+  },
+  "fc.config.reload_resources.update.client": {
+    "en": "You have made changes to configuration(s) that require reloading resources (F3 + T).",
+    "ja": "リソース（F3 + T）の再読み込みが必要な設定変更を行いました。"
+  },
+  "fc.config.reload_resources.update.client.prompt": {
+    "en": "[Reload Resource Packs]",
+    "ja": "【リソースパックを再読み込み】"
+  },
+  "fc.config.reload_resources.update.server": {
+    "en": "You have made changes to configuration(s) that require clients to reload resources (F3 + T). Connected clients have been automatically updated and notified; please follow up with players if there are any questions.",
+    "ja": "クライアントにリソース（F3 + T）の再読み込みを要求する設定変更を行いました。接続中のクライアントは自動的に更新・通知されました。ご質問があればプレイヤーに対応してください。"
+  },
+  "fc.config.reload_resources.warning": {
+    "en": "Changing this setting will require reloading resources (F3 + T).",
+    "ja": "この設定を変更すると、リソース（F3 + T）の再読み込みが必要になります。"
+  },
+  "fc.config.reload_resources.warning.config": {
+    "en": "Some settings within this config will require reloading resources (F3 + T) if changed.",
+    "ja": "この設定内の一部の項目は、変更するとリソース（F3 + T）の再読み込みが必要になります。"
+  },
+  "fc.config.reload_resources.warning.section": {
+    "en": "Some settings within this section will require reloading resources (F3 + T).",
+    "ja": "このセクション内の一部の項目は、リソース（F3 + T）の再読み込みが必要になります。"
+  },
+  "fc.config.relog.update": {
+    "en": "You have received a configuration update that may require you to leave and rejoin the current server. Please contact a Server Operator if you have any questions.",
+    "ja": "現在のサーバーから退出して再参加する必要がある可能性のある設定更新を受信しました。ご不明な点があればサーバー管理者にお問い合わせください。"
+  },
+  "fc.config.relog.update.client": {
+    "en": "You have made changes to configuration(s) that require leaving and rejoining the world.",
+    "ja": "ワールドから退出して再参加する必要がある設定変更を行いました。"
+  },
+  "fc.config.relog.update.client.prompt": {
+    "en": "[Leave Game]",
+    "ja": "【ゲームを退出】"
+  },
+  "fc.config.relog.update.server": {
+    "en": "You have made changes to configuration(s) that require leaving and rejoining the current server. Connected clients have been automatically updated and notified; please follow up with players as needed.",
+    "ja": "現在のサーバーから退出して再参加する必要がある設定変更を行いました。接続中のクライアントは自動的に更新・通知されました。必要に応じてプレイヤーに対応してください。"
+  },
+  "fc.config.relog.warning": {
+    "en": "Changing this setting will require leaving and rejoining the current server or world!",
+    "ja": "この設定を変更すると、現在のサーバーまたはワールドから退出して再参加する必要があります！"
+  },
+  "fc.config.relog.warning.config": {
+    "en": "Some settings within this config will require leaving and rejoining the current server or world if changed!",
+    "ja": "この設定内の一部の項目は、変更すると現在のサーバーまたはワールドから退出して再参加する必要があります！"
+  },
+  "fc.config.relog.warning.section": {
+    "en": "Some settings within this section will require leaving and rejoining the current server or world if changed!",
+    "ja": "このセクション内の一部の項目は、変更すると現在のサーバーまたはワールドから退出して再参加する必要があります！"
+  },
+  "fc.config.restart": {
+    "en": "Restart Required",
+    "ja": "再起動が必要"
+  },
+  "fc.config.restart.sync": {
+    "en": "Settings received during synchronization require a client restart. Proceed?",
+    "ja": "同期中に受信した設定にはクライアントの再起動が必要です。続けますか？"
+  },
+  "fc.config.restart.update": {
+    "en": "You have received a configuration update that may require a client restart. Please contact a Server Operator if you have any questions.",
+    "ja": "クライアントの再起動が必要な可能性のある設定更新を受信しました。ご不明な点があればサーバー管理者にお問い合わせください。"
+  },
+  "fc.config.restart.update.client": {
+    "en": "You have made changes to configuration(s) that require a client restart.",
+    "ja": "クライアントの再起動が必要な設定変更を行いました。"
+  },
+  "fc.config.restart.update.client.prompt": {
+    "en": "[Restart]",
+    "ja": "【再起動】"
+  },
+  "fc.config.restart.update.server": {
+    "en": "You have made changes to configuration(s) that require a server restart. Connected clients have been automatically updated and notified; please follow up with players and/or staff members to schedule a restart.",
+    "ja": "サーバーの再起動が必要な設定変更を行いました。接続中のクライアントは自動的に更新・通知されました。再起動のスケジュールについてプレイヤーやスタッフと調整してください。"
+  },
+  "fc.config.restart.warning": {
+    "en": "Changing this setting will require a restart!",
+    "ja": "この設定を変更すると再起動が必要になります！"
+  },
+  "fc.config.restart.warning.config": {
+    "en": "Some settings within this config will require a restart if changed!",
+    "ja": "この設定内の一部の項目は、変更すると再起動が必要になります！"
+  },
+  "fc.config.restart.warning.section": {
+    "en": "Some settings within this section will require a restart if changed!",
+    "ja": "このセクション内の一部の項目は、変更すると再起動が必要になります！"
+  },
+  "fc.config.restore.confirm.desc": {
+    "en": "Pressing Confirm will reset this setting to its default. Continue?",
+    "ja": "「確定」を押すと、この設定がデフォルトにリセットされます。続けますか？"
+  },
+  "fc.config.right_click": {
+    "en": "Actions",
+    "ja": "アクション"
+  },
+  "fc.config.search": {
+    "en": "Search",
+    "ja": "検索"
+  },
+  "fc.config.search.desc": {
+    "en": "Filter settings by name\n\n$ : search descriptions\n- : negate search\n-$ : negate description\n\"\" : exact search\n-\"\" : negate exact search\n// : regex search\n-// : negate regex search",
+    "ja": "名前で設定を絞り込みます\n\n$ : 説明文を検索\n- : 検索を否定\n-$ : 説明文の否定\n\"\" : 完全一致検索\n-\"\" : 完全一致の否定\n// : 正規表現検索\n-// : 正規表現の否定"
+  },
+  "fc.keybind.alt": {
+    "en": "Alt %s",
+    "ja": "Alt %s"
+  },
+  "fc.keybind.ctrl": {
+    "en": "Ctrl %s",
+    "ja": "Ctrl %s"
+  },
+  "fc.keybind.ctrl.alt": {
+    "en": "Ctrl Alt %s",
+    "ja": "Ctrl Alt %s"
+  },
+  "fc.keybind.ctrl.shift": {
+    "en": "Ctrl Shift %s",
+    "ja": "Ctrl Shift %s"
+  },
+  "fc.keybind.ctrl.shift.alt": {
+    "en": "Ctrl Shift Alt %s",
+    "ja": "Ctrl Shift Alt %s"
+  },
+  "fc.keybind.narrate": {
+    "en": "%s key bind",
+    "ja": "%s キーバインド"
+  },
+  "fc.keybind.or": {
+    "en": "%1$s §oor§r %2$s",
+    "ja": "%1$s §oまたは§r %2$s"
+  },
+  "fc.keybind.resetting": {
+    "en": "§e>§r %s §e<§r",
+    "ja": "§e>§r %s §e<§r"
+  },
+  "fc.keybind.resetting.narrate": {
+    "en": "Select new key bind. Currently: %s",
+    "ja": "新しいキーバインドを選択してください。現在: %s"
+  },
+  "fc.keybind.shift": {
+    "en": "Shift %s",
+    "ja": "Shift %s"
+  },
+  "fc.keybind.shift.alt": {
+    "en": "Shift Alt %s",
+    "ja": "Shift Alt %s"
+  },
+  "fc.narrator.position.child": {
+    "en": "Sub-element %1$s of %2$s",
+    "ja": "%2$s 中 %1$s 番目のサブ要素"
+  },
+  "fc.narrator.position.config": {
+    "en": "Setting %1$s of %2$s",
+    "ja": "%2$s 中 %1$s 番目の設定"
+  },
+  "fc.narrator.position.entry": {
+    "en": "Element %1$s of %2$s",
+    "ja": "%2$s 中 %1$s 番目の要素"
+  },
+  "fc.narrator.position.list": {
+    "en": "List entry %1$s of %2$s",
+    "ja": "%2$s 中 %1$s 番目のリスト項目"
+  },
+  "fc.networking.permission.cheat": {
+    "en": "Player [%1$s] may have tried cheating in server config changes!",
+    "ja": "プレイヤー[%1$s]がサーバー設定の変更でチートを試みた可能性があります！"
+  },
+  "fc.networking.restart": {
+    "en": "Configs require a restart.",
+    "ja": "設定には再起動が必要です。"
+  },
+  "fc.search.behavior": {
+    "en": "Search Passing Behavior",
+    "ja": "検索の伝播動作"
+  },
+  "fc.search.behavior.ALWAYS": {
+    "en": "Always",
+    "ja": "常に"
+  },
+  "fc.search.behavior.ALWAYS.desc": {
+    "en": "Search query will be passed",
+    "ja": "検索クエリが伝播されます"
+  },
+  "fc.search.behavior.DONT_HOLD_MODIFIER": {
+    "en": "Don't Hold %s",
+    "ja": "%s を押さない"
+  },
+  "fc.search.behavior.DONT_HOLD_MODIFIER.desc": {
+    "en": "Prevent search query passing by holding %s",
+    "ja": "%s を押している間は検索クエリの伝播を防ぎます"
+  },
+  "fc.search.behavior.HOLD_MODIFIER": {
+    "en": "Hold %s",
+    "ja": "%s を押す"
+  },
+  "fc.search.behavior.HOLD_MODIFIER.desc": {
+    "en": "Hold %s to pass search query",
+    "ja": "%s を押している間、検索クエリを伝播します"
+  },
+  "fc.search.behavior.NEVER": {
+    "en": "Never",
+    "ja": "しない"
+  },
+  "fc.search.behavior.NEVER.desc": {
+    "en": "No search query is passed",
+    "ja": "検索クエリは伝播されません"
+  },
+  "fc.search.behavior.desc": {
+    "en": "How to pass the current search query to a child entry. When satisfied, the child will open with the current search pre-loaded in its search bar.",
+    "ja": "現在の検索クエリを子項目にどう伝播するかです。条件を満たすと、子項目は現在の検索クエリがあらかじめ入力された状態で開きます。"
+  },
+  "fc.search.child": {
+    "en": "(%1$s): %2$s",
+    "ja": "（%1$s）: %2$s"
+  },
+  "fc.search.clear": {
+    "en": "Clear Search",
+    "ja": "検索をクリア"
+  },
+  "fc.search.clearSearch": {
+    "en": "Clear Search",
+    "ja": "検索をクリア"
+  },
+  "fc.search.clearSearch.desc": {
+    "en": "True = GUI clears its search query when opened\nFalse = GUI will display the query when re-opened.",
+    "ja": "true = GUIを開いたときに検索クエリをクリアします\nfalse = GUIを再度開いたときにクエリを表示します。"
+  },
+  "fc.search.indirect": {
+    "en": "Result contains matching sub-entries:",
+    "ja": "一致するサブ項目を含む結果:"
+  },
+  "fc.search.indirect.group": {
+    "en": "Group contains matching sub-entries:",
+    "ja": "一致するサブ項目を含むグループ:"
+  },
+  "fc.search.modifier": {
+    "en": "Modifier Key",
+    "ja": "修飾キー"
+  },
+  "fc.search.modifier.ALT": {
+    "en": "Alt",
+    "ja": "Alt"
+  },
+  "fc.search.modifier.CTRL": {
+    "en": "Ctrl",
+    "ja": "Ctrl"
+  },
+  "fc.search.modifier.SHIFT": {
+    "en": "Shift",
+    "ja": "Shift"
+  },
+  "fc.search.modifier.desc": {
+    "en": "Modifier key relevant to the search-passing behavior. Not relevant if the behavior is ALWAYS or NEVER",
+    "ja": "検索伝播動作に関連する修飾キーです。動作が「常に」または「しない」の場合は関係ありません"
+  },
+  "fc.search.modifier.disabled": {
+    "en": "Not Relevant",
+    "ja": "関係なし"
+  },
+  "fc.search.modifier.disabled.desc": {
+    "en": "Search passing behavior doesn't require a modifier key",
+    "ja": "この検索伝播動作には修飾キーは不要です"
+  },
+  "fc.search.modifier.fallback": {
+    "en": "Key",
+    "ja": "キー"
+  },
+  "fc.search.title": {
+    "en": "Search Bar Settings",
+    "ja": "検索バー設定"
+  },
+  "fc.tristate.default": {
+    "en": "Default",
+    "ja": "デフォルト"
+  },
+  "fc.tristate.default.desc": {
+    "en": "Default",
+    "ja": "デフォルト"
+  },
+  "fc.tristate.false": {
+    "en": "False",
+    "ja": "false"
+  },
+  "fc.tristate.false.desc": {
+    "en": "False",
+    "ja": "false"
+  },
+  "fc.tristate.true": {
+    "en": "True",
+    "ja": "true"
+  },
+  "fc.tristate.true.desc": {
+    "en": "True",
+    "ja": "true"
+  },
+  "fc.validated_field.boolean.false": {
+    "en": "False",
+    "ja": "false"
+  },
+  "fc.validated_field.boolean.true": {
+    "en": "True",
+    "ja": "true"
+  },
+  "fc.validated_field.choice_set": {
+    "en": "Edit Choices...",
+    "ja": "選択肢を編集..."
+  },
+  "fc.validated_field.choice_set.deselect": {
+    "en": "Deselect all",
+    "ja": "全て選択解除"
+  },
+  "fc.validated_field.choice_set.deselected": {
+    "en": "%s: Deselected",
+    "ja": "%s: 選択解除"
+  },
+  "fc.validated_field.choice_set.select": {
+    "en": "Select all",
+    "ja": "全て選択"
+  },
+  "fc.validated_field.choice_set.selected": {
+    "en": "%s: Selected",
+    "ja": "%s: 選択済み"
+  },
+  "fc.validated_field.collapse": {
+    "en": "Collapsed",
+    "ja": "折りたたみ済み"
+  },
+  "fc.validated_field.collapse.usage.focused": {
+    "en": "Press enter to collapse",
+    "ja": "Enterを押して折りたたむ"
+  },
+  "fc.validated_field.collapse.usage.hovered": {
+    "en": "Left click to collapse",
+    "ja": "左クリックで折りたたむ"
+  },
+  "fc.validated_field.color.a": {
+    "en": "A",
+    "ja": "A"
+  },
+  "fc.validated_field.color.a.desc": {
+    "en": "Enter an integer between 0 and 255",
+    "ja": "0～255の整数を入力してください"
+  },
+  "fc.validated_field.color.a.desc_locked": {
+    "en": "Alpha is locked to 255.",
+    "ja": "アルファ値は255に固定されています。"
+  },
+  "fc.validated_field.color.b": {
+    "en": "B",
+    "ja": "B"
+  },
+  "fc.validated_field.color.b.desc": {
+    "en": "Enter an integer between 0 and 255",
+    "ja": "0～255の整数を入力してください"
+  },
+  "fc.validated_field.color.g": {
+    "en": "G",
+    "ja": "G"
+  },
+  "fc.validated_field.color.g.desc": {
+    "en": "Enter an integer between 0 and 255",
+    "ja": "0～255の整数を入力してください"
+  },
+  "fc.validated_field.color.hl": {
+    "en": "Hue Light Map",
+    "ja": "色相・明度マップ"
+  },
+  "fc.validated_field.color.hl.desc": {
+    "en": "Only assigns hue and brightness. Use saturation slider to change saturation.",
+    "ja": "色相と明度のみを設定します。彩度を変更するには彩度スライダーを使用してください。"
+  },
+  "fc.validated_field.color.hl.usage.keyboard": {
+    "en": "Press left or right arrow to change color hue. Press up or down for color brightness",
+    "ja": "左右矢印キーで色相を変更、上下矢印キーで明度を変更します"
+  },
+  "fc.validated_field.color.hl.usage.mouse": {
+    "en": "Click the map to assign a hue and light value",
+    "ja": "マップをクリックして色相と明度を設定します"
+  },
+  "fc.validated_field.color.int.desc": {
+    "en": "Hexadecimal color representation.",
+    "ja": "16進数の色表現です。"
+  },
+  "fc.validated_field.color.r": {
+    "en": "R",
+    "ja": "R"
+  },
+  "fc.validated_field.color.r.desc": {
+    "en": "Enter an integer between 0 and 255",
+    "ja": "0～255の整数を入力してください"
+  },
+  "fc.validated_field.color.s": {
+    "en": "Saturation Slider",
+    "ja": "彩度スライダー"
+  },
+  "fc.validated_field.color.s.desc": {
+    "en": "Use hue brightness map to change those values",
+    "ja": "色相・明度マップを使うとこれらの値が変わります"
+  },
+  "fc.validated_field.color.s.usage.keyboard": {
+    "en": "Press up or down arrow keys to change color saturation",
+    "ja": "上下矢印キーで彩度を変更します"
+  },
+  "fc.validated_field.condition": {
+    "en": "Condition not met",
+    "ja": "条件が満たされていません"
+  },
+  "fc.validated_field.conditions": {
+    "en": "Conditions not met",
+    "ja": "条件が満たされていません"
+  },
+  "fc.validated_field.current": {
+    "en": "Current value: %s",
+    "ja": "現在の値: %s"
+  },
+  "fc.validated_field.default": {
+    "en": "Restore [%1$s] to default of [%2$s]",
+    "ja": "[%1$s]をデフォルトの[%2$s]に戻す"
+  },
+  "fc.validated_field.entity_attribute.error": {
+    "en": "§o§4Unknown Attribute§r",
+    "ja": "§o§4不明な属性§r"
+  },
+  "fc.validated_field.expand": {
+    "en": "Expanded",
+    "ja": "展開済み"
+  },
+  "fc.validated_field.expand.usage.focused": {
+    "en": "Press enter to expand",
+    "ja": "Enterを押して展開する"
+  },
+  "fc.validated_field.expand.usage.hovered": {
+    "en": "Left click to expand",
+    "ja": "左クリックで展開する"
+  },
+  "fc.validated_field.expression": {
+    "en": "Edit Expression",
+    "ja": "式を編集"
+  },
+  "fc.validated_field.expression.abs.tip": {
+    "en": "Absolute Value\ncomputes the absolute value of the given value",
+    "ja": "絶対値\n指定した値の絶対値を計算します"
+  },
+  "fc.validated_field.expression.ciel.tip": {
+    "en": "Ceiling\nrounds the given value up (towards positive infinity)",
+    "ja": "切り上げ\n指定した値を（正の無限大方向へ）切り上げます"
+  },
+  "fc.validated_field.expression.cos.tip": {
+    "en": "Cosine\ncomputes the cosine of the given value, in radians",
+    "ja": "コサイン\n指定した値（ラジアン）のコサインを計算します"
+  },
+  "fc.validated_field.expression.div.tip": {
+    "en": "Divide\ndivides the left value by the right value",
+    "ja": "除算\n左の値を右の値で割ります"
+  },
+  "fc.validated_field.expression.flr.tip": {
+    "en": "Floor\nrounds the given value down (towards negative infinity)",
+    "ja": "切り捨て\n指定した値を（負の無限大方向へ）切り捨てます"
+  },
+  "fc.validated_field.expression.incr.tip": {
+    "en": "Round-to-Increment\nrounds the given value to the next closest lower multiple of the given increment.\nincr(1.16, 0.1) will round to 1.1",
+    "ja": "増分への丸め\n指定した値を、指定した増分の直近の倍数に丸めます（下方向）。\nincr(1.16, 0.1)は1.1に丸められます"
+  },
+  "fc.validated_field.expression.ln.tip": {
+    "en": "Natural Logarithm\ncomputes log base 'e' on the given value",
+    "ja": "自然対数\n指定した値の底eの対数を計算します"
+  },
+  "fc.validated_field.expression.log.tip": {
+    "en": "Logarithm\ncomputes log of the given first value with base of the second value\nlog[right](left)",
+    "ja": "対数\n1つ目の値の、2つ目の値を底とする対数を計算します\nlog[右](左)"
+  },
+  "fc.validated_field.expression.log10.tip": {
+    "en": "Logarithm Base 10\ncomputes log base 10 on the given value",
+    "ja": "常用対数（底10）\n指定した値の底10の対数を計算します"
+  },
+  "fc.validated_field.expression.log2.tip": {
+    "en": "Logarithm Base 2\ncomputes log base 2 on the given value",
+    "ja": "対数（底2）\n指定した値の底2の対数を計算します"
+  },
+  "fc.validated_field.expression.max.tip": {
+    "en": "Min\ncomputes the minimum of the two given values",
+    "ja": "最小値\n指定した2つの値の最小値を計算します"
+  },
+  "fc.validated_field.expression.min.tip": {
+    "en": "Max\ncomputes the maximum of the two given values",
+    "ja": "最大値\n指定した2つの値の最大値を計算します"
+  },
+  "fc.validated_field.expression.minus.tip": {
+    "en": "Minus\nsubtracts the right value from the left value",
+    "ja": "減算\n左の値から右の値を引きます"
+  },
+  "fc.validated_field.expression.mod.tip": {
+    "en": "Modulus\ncomputes the remainder after dividing the left value by the right value",
+    "ja": "剰余\n左の値を右の値で割った余りを計算します"
+  },
+  "fc.validated_field.expression.paren.tip": {
+    "en": "Parentheses\nadds a set of parentheses",
+    "ja": "括弧\n括弧のペアを追加します"
+  },
+  "fc.validated_field.expression.plus.tip": {
+    "en": "Plus\nadds the left and right value",
+    "ja": "加算\n左の値と右の値を足します"
+  },
+  "fc.validated_field.expression.pow.tip": {
+    "en": "Exponent\nraises the value on the left side of the ^ to the power of the value on the right",
+    "ja": "べき乗\n^の左側の値を右側の値の乗数で累乗します"
+  },
+  "fc.validated_field.expression.rnd.tip": {
+    "en": "Round\nrounds the given value towards the nearest integer.\nTies round to the even number.",
+    "ja": "四捨五入\n指定した値を最も近い整数に丸めます。\n中間値は偶数の方に丸められます。"
+  },
+  "fc.validated_field.expression.sin.tip": {
+    "en": "Sine\ncomputes the sine of the given value, in radians",
+    "ja": "サイン\n指定した値（ラジアン）のサインを計算します"
+  },
+  "fc.validated_field.expression.sqrt.tip": {
+    "en": "Square Root\ncomputes the square root of the given value",
+    "ja": "平方根\n指定した値の平方根を計算します"
+  },
+  "fc.validated_field.expression.times.tip": {
+    "en": "Multiply\nmultiplies the left and right value",
+    "ja": "乗算\n左の値と右の値を掛けます"
+  },
+  "fc.validated_field.ingredient": {
+    "en": "Only values in selected type are kept",
+    "ja": "選択したタイプの値のみ保持されます"
+  },
+  "fc.validated_field.ingredient.clear": {
+    "en": "Clear",
+    "ja": "クリア"
+  },
+  "fc.validated_field.ingredient.edit": {
+    "en": "Edit Ingredient...",
+    "ja": "材料を編集..."
+  },
+  "fc.validated_field.ingredient.items": {
+    "en": "Item IDs",
+    "ja": "アイテムID"
+  },
+  "fc.validated_field.ingredient.tags": {
+    "en": "Tag IDs",
+    "ja": "タグID"
+  },
+  "fc.validated_field.list": {
+    "en": "Edit List...",
+    "ja": "リストを編集..."
+  },
+  "fc.validated_field.list.clear": {
+    "en": "Clear List",
+    "ja": "リストをクリア"
+  },
+  "fc.validated_field.list.clear.desc": {
+    "en": "Pressing Confirm will entirely clear this list. Continue?",
+    "ja": "「確定」を押すと、このリストが完全にクリアされます。続けますか？"
+  },
+  "fc.validated_field.map": {
+    "en": "Edit Map...",
+    "ja": "マップを編集..."
+  },
+  "fc.validated_field.map.clear": {
+    "en": "Clear Map",
+    "ja": "マップをクリア"
+  },
+  "fc.validated_field.map.clear.desc": {
+    "en": "Pressing Confirm will entirely clear this map. Continue?",
+    "ja": "「確定」を押すと、このマップが完全にクリアされます。続けますか？"
+  },
+  "fc.validated_field.number.desc.fallback": {
+    "en": "Number between %1$s and %2$s",
+    "ja": "%1$s～%2$sの数値"
+  },
+  "fc.validated_field.number.desc.fallback.any": {
+    "en": "Any valid number",
+    "ja": "任意の有効な数値"
+  },
+  "fc.validated_field.number.desc.fallback.max": {
+    "en": "Number greater than or equal to %s",
+    "ja": "%s 以上の数値"
+  },
+  "fc.validated_field.number.desc.fallback.min": {
+    "en": "Number less than or equal to %s",
+    "ja": "%s 以下の数値"
+  },
+  "fc.validated_field.number.editBox.usage": {
+    "en": "Type new number to update.",
+    "ja": "新しい数値を入力して更新してください。"
+  },
+  "fc.validated_field.number.slider.usage": {
+    "en": "Press left or right keys to increment value.",
+    "ja": "左右矢印キーを押して値を増減します。"
+  },
+  "fc.validated_field.number.slider.usage.unfocused": {
+    "en": "Drag slider to change value.",
+    "ja": "スライダーをドラッグして値を変更します。"
+  },
+  "fc.validated_field.number.slider.usage2": {
+    "en": "Press enter to confirm.",
+    "ja": "Enterを押して確定します。"
+  },
+  "fc.validated_field.number.textbox.invalid": {
+    "en": "Invalid entry: Needs to be a number.",
+    "ja": "無効な入力: 数値である必要があります。"
+  },
+  "fc.validated_field.number.textbox.usage": {
+    "en": "Press enter to confirm entry.",
+    "ja": "Enterを押して入力を確定します。"
+  },
+  "fc.validated_field.number.textbox.usage.unfocused": {
+    "en": "Click checkmark to confirm entry.",
+    "ja": "チェックマークをクリックして入力を確定します。"
+  },
+  "fc.validated_field.object": {
+    "en": "Edit...",
+    "ja": "編集..."
+  },
+  "fc.validated_field.pair.left": {
+    "en": "Left",
+    "ja": "左"
+  },
+  "fc.validated_field.pair.right": {
+    "en": "Right",
+    "ja": "右"
+  },
+  "fc.validated_field.revert": {
+    "en": "Revert [%1$s], [%2$s] back to [%3$s]",
+    "ja": "[%1$s]、[%2$s]を[%3$s]に戻す"
+  },
+  "fc.validated_field.revert.error": {
+    "en": "Revert error for [%1$s]: %2$s",
+    "ja": "[%1$s]の復元エラー: %2$s"
+  },
+  "fc.validated_field.set": {
+    "en": "Edit Set...",
+    "ja": "セットを編集..."
+  },
+  "fc.validated_field.set.clear": {
+    "en": "Clear Set",
+    "ja": "セットをクリア"
+  },
+  "fc.validated_field.set.clear.desc": {
+    "en": "Pressing Confirm will entirely clear this set. Continue?",
+    "ja": "「確定」を押すと、このセットが完全にクリアされます。続けますか？"
+  },
+  "fc.validated_field.update": {
+    "en": "[%1$s], [%2$s] to [%3$s]",
+    "ja": "[%1$s]、[%2$s]から[%3$s]へ"
+  },
+  "fc.validated_field.update.error": {
+    "en": "Update error for [%1$s], [%2$s] to [%3$s]: %4$s",
+    "ja": "[%1$s]、[%2$s]から[%3$s]への更新エラー: %4$s"
+  },
+  "test.walkable.testChildDave.testChildBool": {
+    "en": "Test Child Dave's Boolean",
+    "ja": "Test Child Daveの真偽値"
+  },
+  "test.walkable.testChildDave.testChildBool.desc": {
+    "en": "Dave's favorite boolean. Please treat it well.",
+    "ja": "Daveのお気に入りの真偽値。大切に扱ってください。"
+  }
+}

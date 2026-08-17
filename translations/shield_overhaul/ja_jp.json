@@ -1,0 +1,22 @@
+{
+  "effect.shield_overhaul.stun": {
+    "en": "Stunned",
+    "ja": "スタン"
+  },
+  "effect.shield_overhaul.stun.description": {
+    "en": "Target is unable to move, use items or attack.",
+    "ja": "対象は移動・アイテム使用・攻撃ができなくなる。"
+  },
+  "effect.shield_overhaul.stun_immunity": {
+    "en": "Stun Immunity",
+    "ja": "スタン無効"
+  },
+  "enchantment.shield_overhaul.vigor": {
+    "en": "Vigor",
+    "ja": "活力"
+  },
+  "enchantment.shield_overhaul.vigor.desc": {
+    "en": "Shield-bash deals additional knockback, scaling with enchantment level.",
+    "ja": "盾での攻撃時に追加のノックバックを与える。エンチャントレベルに応じて増加する。"
+  }
+}

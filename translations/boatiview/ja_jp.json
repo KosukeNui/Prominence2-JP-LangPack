@@ -1,0 +1,14 @@
+{
+  "text.autoconfig.boatiview.option.client.itemsToShowInMovingBoat": {
+    "en": "Items to display in Moving Boat",
+    "ja": "ボート移動中に表示するアイテム"
+  },
+  "text.autoconfig.boatiview.option.client.showHandsInMovingBoat": {
+    "en": "Show Items in Moving Boat",
+    "ja": "ボート移動中にアイテムを表示"
+  },
+  "text.autoconfig.boatiview.title": {
+    "en": "Boat Item View",
+    "ja": "Boat Item View"
+  }
+}

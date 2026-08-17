@@ -1,0 +1,459 @@
+{
+  "advancement.dungeons_arise.find_abandoned_temple.desc": {
+    "en": "Find an Abandoned Temple",
+    "ja": "廃寺院を見つける"
+  },
+  "advancement.dungeons_arise.find_abandoned_temple.title": {
+    "en": "Lost for Words",
+    "ja": "Lost for Words"
+  },
+  "advancement.dungeons_arise.find_aviary.desc": {
+    "en": "Find an Aviary",
+    "ja": "鳥小屋を見つける"
+  },
+  "advancement.dungeons_arise.find_aviary.title": {
+    "en": "Three Little Birds",
+    "ja": "Three Little Birds"
+  },
+  "advancement.dungeons_arise.find_bandit_towers.desc": {
+    "en": "Find the Bandit Towers",
+    "ja": "盗賊の塔を見つける"
+  },
+  "advancement.dungeons_arise.find_bandit_towers.title": {
+    "en": "What Happens in Las Vegas...",
+    "ja": "What Happens in Las Vegas..."
+  },
+  "advancement.dungeons_arise.find_bandit_village.desc": {
+    "en": "Find a Bandit Village",
+    "ja": "盗賊の村を見つける"
+  },
+  "advancement.dungeons_arise.find_bandit_village.title": {
+    "en": "Rusted Root",
+    "ja": "Rusted Root"
+  },
+  "advancement.dungeons_arise.find_bathhouse.desc": {
+    "en": "Find a Bathhouse",
+    "ja": "浴場を見つける"
+  },
+  "advancement.dungeons_arise.find_bathhouse.title": {
+    "en": "Curses",
+    "ja": "Curses"
+  },
+  "advancement.dungeons_arise.find_ceryneian_hind.desc": {
+    "en": "Find a Ceryneian Hind",
+    "ja": "ケリュネイアの鹿を見つける"
+  },
+  "advancement.dungeons_arise.find_ceryneian_hind.title": {
+    "en": "Who Killed This Thing?",
+    "ja": "Who Killed This Thing?"
+  },
+  "advancement.dungeons_arise.find_coliseum.desc": {
+    "en": "Find a Coliseum",
+    "ja": "コロシアムを見つける"
+  },
+  "advancement.dungeons_arise.find_coliseum.title": {
+    "en": "Remember Me For Centuries",
+    "ja": "Remember Me For Centuries"
+  },
+  "advancement.dungeons_arise.find_fishing_hut.desc": {
+    "en": "Find a Fishing Hut",
+    "ja": "漁師小屋を見つける"
+  },
+  "advancement.dungeons_arise.find_fishing_hut.title": {
+    "en": "Fishing In The Dark",
+    "ja": "Fishing In The Dark"
+  },
+  "advancement.dungeons_arise.find_foundry.desc": {
+    "en": "Find a Foundry",
+    "ja": "鋳造所を見つける"
+  },
+  "advancement.dungeons_arise.find_foundry.title": {
+    "en": "Iron Maiden",
+    "ja": "Iron Maiden"
+  },
+  "advancement.dungeons_arise.find_giant_mushroom.desc": {
+    "en": "Find a Giant Mushroom",
+    "ja": "巨大キノコを見つける"
+  },
+  "advancement.dungeons_arise.find_giant_mushroom.title": {
+    "en": "A Saucerful of Secrets",
+    "ja": "A Saucerful of Secrets"
+  },
+  "advancement.dungeons_arise.find_greenwood_pub.desc": {
+    "en": "Find a Greenwood Pub",
+    "ja": "グリーンウッドパブを見つける"
+  },
+  "advancement.dungeons_arise.find_greenwood_pub.title": {
+    "en": "Sgt. Peppers Lonely Hearts Club",
+    "ja": "Sgt. Peppers Lonely Hearts Club"
+  },
+  "advancement.dungeons_arise.find_heavenly_challenger.desc": {
+    "en": "Find a Heavenly Challenger",
+    "ja": "天上の挑戦者を見つける"
+  },
+  "advancement.dungeons_arise.find_heavenly_challenger.title": {
+    "en": "The Imperial March",
+    "ja": "The Imperial March"
+  },
+  "advancement.dungeons_arise.find_heavenly_conqueror.desc": {
+    "en": "Find a Heavenly Conqueror",
+    "ja": "天上の征服者を見つける"
+  },
+  "advancement.dungeons_arise.find_heavenly_conqueror.title": {
+    "en": "Ghost Riders In The Sky",
+    "ja": "Ghost Riders In The Sky"
+  },
+  "advancement.dungeons_arise.find_heavenly_rider.desc": {
+    "en": "Find a Heavenly Rider",
+    "ja": "天上の騎手を見つける"
+  },
+  "advancement.dungeons_arise.find_heavenly_rider.title": {
+    "en": "Ride Of The Valkyries",
+    "ja": "Ride Of The Valkyries"
+  },
+  "advancement.dungeons_arise.find_illager_campsite.desc": {
+    "en": "Find an Illager Campsite",
+    "ja": "イリジャーの野営地を見つける"
+  },
+  "advancement.dungeons_arise.find_illager_campsite.title": {
+    "en": "People Are Strange",
+    "ja": "People Are Strange"
+  },
+  "advancement.dungeons_arise.find_illager_corsair_or_illager_galley.desc": {
+    "en": "Find an Illager Corsair or an Illager Galley",
+    "ja": "イリジャーの私掠船またはイリジャーのガレー船を見つける"
+  },
+  "advancement.dungeons_arise.find_illager_corsair_or_illager_galley.title": {
+    "en": "You Are A Pirate",
+    "ja": "You Are A Pirate"
+  },
+  "advancement.dungeons_arise.find_illager_fort.desc": {
+    "en": "Find an Illager Fort",
+    "ja": "イリジャーの砦を見つける"
+  },
+  "advancement.dungeons_arise.find_illager_fort.title": {
+    "en": "Wild Tales",
+    "ja": "Wild Tales"
+  },
+  "advancement.dungeons_arise.find_illager_windmill.desc": {
+    "en": "Find an Illager Windmill",
+    "ja": "イリジャーの風車を見つける"
+  },
+  "advancement.dungeons_arise.find_illager_windmill.title": {
+    "en": "All Along The Watchtower",
+    "ja": "All Along The Watchtower"
+  },
+  "advancement.dungeons_arise.find_infested_temple.desc": {
+    "en": "Find an Infested Temple",
+    "ja": "虫食いの寺院を見つける"
+  },
+  "advancement.dungeons_arise.find_infested_temple.title": {
+    "en": "Super Creeps",
+    "ja": "Super Creeps"
+  },
+  "advancement.dungeons_arise.find_infested_temple_map.desc": {
+    "en": "Discover an Infested Temple explorer map",
+    "ja": "虫食いの寺院の探検地図を発見する"
+  },
+  "advancement.dungeons_arise.find_infested_temple_map.title": {
+    "en": "On The Road",
+    "ja": "On The Road"
+  },
+  "advancement.dungeons_arise.find_keep_kayra.desc": {
+    "en": "Find Keep Kayra",
+    "ja": "キープ・カイラを見つける"
+  },
+  "advancement.dungeons_arise.find_keep_kayra.title": {
+    "en": "Distant Dreamer",
+    "ja": "Distant Dreamer"
+  },
+  "advancement.dungeons_arise.find_lighthouse.desc": {
+    "en": "Arrive at a Lighthouse",
+    "ja": "灯台に到着する"
+  },
+  "advancement.dungeons_arise.find_lighthouse.title": {
+    "en": "The Lighthouse",
+    "ja": "The Lighthouse"
+  },
+  "advancement.dungeons_arise.find_mechanical_nest.desc": {
+    "en": "Find a Mechanical Nest",
+    "ja": "機械の巣を見つける"
+  },
+  "advancement.dungeons_arise.find_mechanical_nest.title": {
+    "en": "Welcome To The Machine",
+    "ja": "Welcome To The Machine"
+  },
+  "advancement.dungeons_arise.find_merchant_campsite.desc": {
+    "en": "Find a Merchant Campsite",
+    "ja": "商人の野営地を見つける"
+  },
+  "advancement.dungeons_arise.find_merchant_campsite.title": {
+    "en": "Let's Groove",
+    "ja": "Let's Groove"
+  },
+  "advancement.dungeons_arise.find_mining_system.desc": {
+    "en": "Find a Mining System",
+    "ja": "採掘施設を見つける"
+  },
+  "advancement.dungeons_arise.find_mining_system.title": {
+    "en": "Stone Free",
+    "ja": "Stone Free"
+  },
+  "advancement.dungeons_arise.find_monasteries.desc": {
+    "en": "Find a Monastery",
+    "ja": "修道院を見つける"
+  },
+  "advancement.dungeons_arise.find_monasteries.title": {
+    "en": "A Quiet Place",
+    "ja": "A Quiet Place"
+  },
+  "advancement.dungeons_arise.find_mushroom_house.desc": {
+    "en": "Find a Mushroom House",
+    "ja": "キノコの家を見つける"
+  },
+  "advancement.dungeons_arise.find_mushroom_house.title": {
+    "en": "Over The Garden Wall",
+    "ja": "Over The Garden Wall"
+  },
+  "advancement.dungeons_arise.find_mushroom_mines.desc": {
+    "en": "Find a Mushroom Mine",
+    "ja": "キノコ鉱山を見つける"
+  },
+  "advancement.dungeons_arise.find_mushroom_mines.title": {
+    "en": "We All Lift Together",
+    "ja": "We All Lift Together"
+  },
+  "advancement.dungeons_arise.find_mushroom_village.desc": {
+    "en": "Find a Mushroom Village",
+    "ja": "キノコの村を見つける"
+  },
+  "advancement.dungeons_arise.find_mushroom_village.title": {
+    "en": "Sweet Dreams",
+    "ja": "Sweet Dreams"
+  },
+  "advancement.dungeons_arise.find_plague_asylum.desc": {
+    "en": "Find a Plague Asylum",
+    "ja": "疫病療養所を見つける"
+  },
+  "advancement.dungeons_arise.find_plague_asylum.title": {
+    "en": "Renai Circulation",
+    "ja": "Renai Circulation"
+  },
+  "advancement.dungeons_arise.find_scorched_mines.desc": {
+    "en": "Find the Scorched Mines",
+    "ja": "焼け焦げた鉱山を見つける"
+  },
+  "advancement.dungeons_arise.find_scorched_mines.title": {
+    "en": "Katabasis",
+    "ja": "Katabasis"
+  },
+  "advancement.dungeons_arise.find_shiraz_palace.desc": {
+    "en": "Find the Shiraz Palace",
+    "ja": "シラーズ宮殿を見つける"
+  },
+  "advancement.dungeons_arise.find_shiraz_palace.title": {
+    "en": "Enter Sandman",
+    "ja": "Enter Sandman"
+  },
+  "advancement.dungeons_arise.find_small_blimp.desc": {
+    "en": "Find a Small Blimp",
+    "ja": "小型飛行船を見つける"
+  },
+  "advancement.dungeons_arise.find_small_blimp.title": {
+    "en": "Sky High",
+    "ja": "Sky High"
+  },
+  "advancement.dungeons_arise.find_small_prairie_house.desc": {
+    "en": "Find a Small Prairie House",
+    "ja": "草原の小さな家を見つける"
+  },
+  "advancement.dungeons_arise.find_small_prairie_house.title": {
+    "en": "The Good Place",
+    "ja": "The Good Place"
+  },
+  "advancement.dungeons_arise.find_thornborn_towers.desc": {
+    "en": "Visit the Thornborn Towers",
+    "ja": "ソーンボーンの塔を訪れる"
+  },
+  "advancement.dungeons_arise.find_thornborn_towers.title": {
+    "en": "Guns and Roses",
+    "ja": "Guns and Roses"
+  },
+  "advancement.dungeons_arise.find_typhon.desc": {
+    "en": "Find a Typhon",
+    "ja": "テュポーンを見つける"
+  },
+  "advancement.dungeons_arise.find_typhon.title": {
+    "en": "Jaws",
+    "ja": "Jaws"
+  },
+  "advancement.dungeons_arise.find_undead_pirate_ship.desc": {
+    "en": "Find an Undead Pirate Ship",
+    "ja": "アンデッド海賊船を見つける"
+  },
+  "advancement.dungeons_arise.find_undead_pirate_ship.title": {
+    "en": "Smoke On The Water",
+    "ja": "Smoke On The Water"
+  },
+  "advancement.dungeons_arise.find_wishing_well.desc": {
+    "en": "Find a Wishing Well",
+    "ja": "願いの井戸を見つける"
+  },
+  "advancement.dungeons_arise.find_wishing_well.title": {
+    "en": "Jump",
+    "ja": "Jump"
+  },
+  "advancement.dungeons_arise.wda_root.desc": {
+    "en": "Dungeons arise on a brave new world",
+    "ja": "勇敢なる新世界にダンジョンが立ち上がる"
+  },
+  "advancement.dungeons_arise.wda_root.title": {
+    "en": "When Dungeons Arise",
+    "ja": "When Dungeons Arise"
+  },
+  "filled_map.dungeons_arise:abandoned_temple": {
+    "en": "Abandoned Temple Explorer Map",
+    "en_changed": false,
+    "ja": "廃神殿の探検地図"
+  },
+  "filled_map.dungeons_arise:bandit_village": {
+    "en": "Bandit Village Explorer Map",
+    "en_changed": false,
+    "ja": "盗賊村の探検地図"
+  },
+  "filled_map.dungeons_arise:ceryneian_hind": {
+    "en": "Ceryneian Hind Explorer Map",
+    "en_changed": false,
+    "ja": "ケリュネイアの鹿の探検地図"
+  },
+  "filled_map.dungeons_arise:coliseum": {
+    "en": "Coliseum Explorer Map",
+    "en_changed": false,
+    "ja": "コロシアムの探検地図"
+  },
+  "filled_map.dungeons_arise:fishing_hut": {
+    "en": "Fishing Hut Explorer Map",
+    "en_changed": false,
+    "ja": "釣り小屋の探検地図"
+  },
+  "filled_map.dungeons_arise:foundry": {
+    "en": "Foundry Explorer Map",
+    "en_changed": false,
+    "ja": "鋳造所の探検地図"
+  },
+  "filled_map.dungeons_arise:heavenly_challenger": {
+    "en": "Heavenly Challenger Explorer Map",
+    "en_changed": false,
+    "ja": "天の挑戦者の探検地図"
+  },
+  "filled_map.dungeons_arise:heavenly_conqueror": {
+    "en": "Heavenly Conqueror Explorer Map",
+    "en_changed": false,
+    "ja": "天の征服者の探検地図"
+  },
+  "filled_map.dungeons_arise:heavenly_rider": {
+    "en": "Heavenly Rider Explorer Map",
+    "en_changed": false,
+    "ja": "天の騎手の探検地図"
+  },
+  "filled_map.dungeons_arise:illager_campsite": {
+    "en": "Illager Campsite Explorer Map",
+    "en_changed": false,
+    "ja": "イリジャーキャンプの探検地図"
+  },
+  "filled_map.dungeons_arise:illager_castle": {
+    "en": "Illager Castle Explorer Map",
+    "en_changed": false,
+    "ja": "イリジャー城の探検地図"
+  },
+  "filled_map.dungeons_arise:illager_corsair": {
+    "en": "Illager Corsair Explorer Map",
+    "en_changed": false,
+    "ja": "イリジャー海賊船の探検地図"
+  },
+  "filled_map.dungeons_arise:illager_fort": {
+    "en": "Illager Fort Explorer Map",
+    "en_changed": false,
+    "ja": "イリジャー砦の探検地図"
+  },
+  "filled_map.dungeons_arise:illager_galley": {
+    "en": "Illager Galley Explorer Map",
+    "en_changed": false,
+    "ja": "イリジャーガレー船の探検地図"
+  },
+  "filled_map.dungeons_arise:illager_hall": {
+    "en": "Illager Hall Explorer Map",
+    "en_changed": false,
+    "ja": "イリジャーホールの探検地図"
+  },
+  "filled_map.dungeons_arise:infested_temple": {
+    "en": "Infested Temple Explorer Map",
+    "en_changed": false,
+    "ja": "虫に蝕まれた神殿の探検地図"
+  },
+  "filled_map.dungeons_arise:lighthouse": {
+    "en": "Lighthouse Explorer Map",
+    "en_changed": false,
+    "ja": "灯台の探検地図"
+  },
+  "filled_map.dungeons_arise:merchant_campsite": {
+    "en": "Merchant Campsite Explorer Map",
+    "en_changed": false,
+    "ja": "商人キャンプの探検地図"
+  },
+  "filled_map.dungeons_arise:mining_system": {
+    "en": "Mining System Explorer Map",
+    "en_changed": false,
+    "ja": "採掘施設の探検地図"
+  },
+  "filled_map.dungeons_arise:monastery": {
+    "en": "Monastery Explorer Map",
+    "en_changed": false,
+    "ja": "修道院の探検地図"
+  },
+  "filled_map.dungeons_arise:mushroom_house": {
+    "en": "Mushroom House Explorer Map",
+    "en_changed": false,
+    "ja": "キノコの家の探検地図"
+  },
+  "filled_map.dungeons_arise:mushroom_mines": {
+    "en": "Mushroom Mines Explorer Map",
+    "en_changed": false,
+    "ja": "キノコ鉱山の探検地図"
+  },
+  "filled_map.dungeons_arise:mushroom_village": {
+    "en": "Mushroom Village Explorer Map",
+    "en_changed": false,
+    "ja": "キノコ村の探検地図"
+  },
+  "filled_map.dungeons_arise:scorched_mines": {
+    "en": "Scorched Mines Map",
+    "en_changed": false,
+    "ja": "焦げた鉱山の地図"
+  },
+  "filled_map.dungeons_arise:small_blimp": {
+    "en": "Small Blimp Explorer Map",
+    "en_changed": false,
+    "ja": "小型飛行船の探検地図"
+  },
+  "filled_map.dungeons_arise:small_prairie_house": {
+    "en": "Small Prairie House Explorer Map",
+    "en_changed": false,
+    "ja": "小さな草原の家の探検地図"
+  },
+  "filled_map.dungeons_arise:typhon": {
+    "en": "Typhon Explorer Map",
+    "en_changed": false,
+    "ja": "テュポーンの探検地図"
+  },
+  "filled_map.dungeons_arise:undead_pirate_ship": {
+    "en": "Undead Pirate Ship Explorer Map",
+    "en_changed": false,
+    "ja": "アンデッド海賊船の探検地図"
+  },
+  "filled_map.dungeons_arise:wishing_well": {
+    "en": "Wishing Well Explorer Map",
+    "en_changed": false,
+    "ja": "井戸の探検地図"
+  }
+}

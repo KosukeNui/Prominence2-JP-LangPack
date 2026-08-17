@@ -1,0 +1,530 @@
+{
+  "category.customtooltips.keys": {
+    "en": "Custom Tooltip API",
+    "ja": "Custom Tooltip API"
+  },
+  "customtooltips.toast.color.invalid.desc": {
+    "en": "A color is invalid. Defaulting to the visual picker.",
+    "ja": "色が無効です。ビジュアルピッカーの初期値を使用します。"
+  },
+  "customtooltips.toast.color.invalid.title": {
+    "en": "Invalid color",
+    "ja": "無効な色"
+  },
+  "customtooltips.toast.config_backup.desc": {
+    "en": "Backup saved as config_backup.json5",
+    "ja": "config_backup.json5としてバックアップを保存しました"
+  },
+  "customtooltips.toast.config_backup.title": {
+    "en": "Config parsing error!",
+    "ja": "設定の解析エラー！"
+  },
+  "customtooltips.toast.copied.desc": {
+    "en": "Successfully copied entry %s to clipboard",
+    "ja": "エントリ %s をクリップボードにコピーしました"
+  },
+  "customtooltips.toast.copied.title": {
+    "en": "Entry copied to clipboard!",
+    "ja": "エントリをクリップボードにコピーしました！"
+  },
+  "customtooltips.toast.duplicated.desc": {
+    "en": "Successfully duplicated entry for %s",
+    "ja": "%s のエントリを複製しました"
+  },
+  "customtooltips.toast.duplicated.title": {
+    "en": "Entry duplicated!",
+    "ja": "エントリを複製しました！"
+  },
+  "customtooltips.toast.keybind_missing.desc": {
+    "en": "You can set a Keybind to open this menu easily!",
+    "ja": "このメニューを簡単に開くためのキーバインドを設定できます！"
+  },
+  "customtooltips.toast.keybind_missing.title": {
+    "en": "Did you know?",
+    "ja": "知っていましたか？"
+  },
+  "customtooltips.toast.pasted.desc": {
+    "en": "Successfully pasted entry %s from clipboard",
+    "ja": "クリップボードからエントリ %s を貼り付けました"
+  },
+  "customtooltips.toast.pasted.title": {
+    "en": "Entry pasted from clipboard!",
+    "ja": "クリップボードからエントリを貼り付けました！"
+  },
+  "customtooltips.tooltip_edit_screen.animation_offset": {
+    "en": "Animation Offset",
+    "ja": "アニメーションオフセット"
+  },
+  "customtooltips.tooltip_edit_screen.animation_offset.description": {
+    "en": "Animation offset that desynchronizes different animations.",
+    "ja": "異なるアニメーション間のタイミングをずらすためのオフセット。"
+  },
+  "customtooltips.tooltip_edit_screen.background_opacity": {
+    "en": "Background Opacity",
+    "ja": "背景の不透明度"
+  },
+  "customtooltips.tooltip_edit_screen.background_opacity.description": {
+    "en": "Adjusts the transparency of the tooltip's background.\n\n§eNote:§r 255 is fully opaque, 0 is fully transparent. Default is 240.",
+    "ja": "ツールチップ背景の透明度を調整する。\n\n§e注:§r 255で完全不透明、0で完全透明。デフォルトは240。"
+  },
+  "customtooltips.tooltip_edit_screen.background_scale": {
+    "en": "Background Scale",
+    "ja": "背景のスケール"
+  },
+  "customtooltips.tooltip_edit_screen.background_scale.description": {
+    "en": "Adjusts the scale of the background texture. Only applies to 'Texture (Framed)' and 'Texture (Repeating)' background types.",
+    "ja": "背景テクスチャのスケールを調整する。「テクスチャ（枠付き）」と「テクスチャ（繰り返し）」の背景タイプにのみ適用される。"
+  },
+  "customtooltips.tooltip_edit_screen.background_texture": {
+    "en": "Background Texture",
+    "ja": "背景テクスチャ"
+  },
+  "customtooltips.tooltip_edit_screen.background_texture.description": {
+    "en": "The texture to use for the background. Place .png files in config/custom_tooltip_api/backgrounds/.\n\n§eNote:§r For 'Framed' mode, textures are mapped to a 64x64 grid with 8px corners. You can use larger HD images (e.g., 128x128 with 16px corners) as long as the proportions match!\n\n§4Note: The custom Resource Pack needs to be enabled!\n\n§bTip:§f Transparencies as well as animated textures (using .mcmeta files) are fully supported.§r",
+    "ja": "背景に使用するテクスチャ。config/custom_tooltip_api/backgrounds/ に.pngファイルを置いてください。\n\n§e注:§r 「枠付き」モードでは、テクスチャは8pxの角を持つ64x64グリッドにマッピングされます。比率が同じであれば、より大きな高解像度画像（例: 16pxの角を持つ128x128）も使用可能です！\n\n§4注: カスタムリソースパックを有効にする必要があります！\n\n§bヒント:§f 透過や（.mcmetaファイルを使った）アニメーションテクスチャも完全にサポートされています。§r"
+  },
+  "customtooltips.tooltip_edit_screen.background_type": {
+    "en": "Background Type",
+    "ja": "背景タイプ"
+  },
+  "customtooltips.tooltip_edit_screen.background_type.description": {
+    "en": "The background type of the tooltip.\n\n§6Solid:§r Single static color.\n§6Gradient:§r Fixed gradient between two colors.\n§6Texture (Stretch):§r Stretches the entire image to fit the tooltip. Best for seamless patterns, noisy backgrounds, or large abstract images.\n§6Texture (Framed):§r Uses smart scaling (Nine-Slice). Corners and borders keep their original thickness while the center stretches. Best for RPG frames, custom UI boxes, or drawn borders.\n§6Texture (Repeating):§r Scales and repeats the selected texture inside the tooltip. Best for making patterns appear inside your Tooltip.",
+    "ja": "ツールチップの背景タイプ。\n\n§6単色:§r 単一の静的な色。\n§6グラデーション:§r 2色間の固定グラデーション。\n§6テクスチャ（引き伸ばし）:§r 画像全体をツールチップに合わせて引き伸ばす。継ぎ目のないパターン、ノイズ状の背景、大きな抽象画像に最適。\n§6テクスチャ（枠付き）:§r スマートスケーリング（9スライス）を使用。角と枠は元の太さを保ち、中央部分のみ伸縮する。RPG風フレームやカスタムUIボックス、手描きの枠に最適。\n§6テクスチャ（繰り返し）:§r 選択したテクスチャをツールチップ内で拡大・繰り返し表示する。ツールチップ内にパターンを表示するのに最適。"
+  },
+  "customtooltips.tooltip_edit_screen.background_type.gradient": {
+    "en": "Gradient",
+    "ja": "グラデーション"
+  },
+  "customtooltips.tooltip_edit_screen.background_type.repeating_texture": {
+    "en": "Texture (Repeating)",
+    "ja": "テクスチャ（繰り返し）"
+  },
+  "customtooltips.tooltip_edit_screen.background_type.simple_texture": {
+    "en": "Texture (Stretch)",
+    "ja": "テクスチャ（引き伸ばし）"
+  },
+  "customtooltips.tooltip_edit_screen.background_type.solid": {
+    "en": "Solid",
+    "ja": "単色"
+  },
+  "customtooltips.tooltip_edit_screen.background_type.texture": {
+    "en": "Texture (Framed)",
+    "ja": "テクスチャ（枠付き）"
+  },
+  "customtooltips.tooltip_edit_screen.bold": {
+    "en": "Bold",
+    "ja": "太字"
+  },
+  "customtooltips.tooltip_edit_screen.bold.description": {
+    "en": "If the displayed text should be §lbold§r.",
+    "ja": "表示テキストを§l太字§rにするかどうか。"
+  },
+  "customtooltips.tooltip_edit_screen.border_opacity": {
+    "en": "Border Opacity",
+    "ja": "枠の不透明度"
+  },
+  "customtooltips.tooltip_edit_screen.border_opacity.description": {
+    "en": "Adjusts the transparency of the tooltip's borders.\n\n§eNote:§r 255 is fully opaque, 0 is fully transparent. Default is 240.",
+    "ja": "ツールチップの枠の透明度を調整する。\n\n§e注:§r 255で完全不透明、0で完全透明。デフォルトは240。"
+  },
+  "customtooltips.tooltip_edit_screen.category.background": {
+    "en": "Background",
+    "ja": "背景"
+  },
+  "customtooltips.tooltip_edit_screen.category.border": {
+    "en": "Borders",
+    "ja": "枠"
+  },
+  "customtooltips.tooltip_edit_screen.category.conditions": {
+    "en": "Conditions",
+    "ja": "条件"
+  },
+  "customtooltips.tooltip_edit_screen.category.formatting": {
+    "en": "Formatting",
+    "ja": "書式"
+  },
+  "customtooltips.tooltip_edit_screen.category.position_animation": {
+    "en": "Position & Animation",
+    "ja": "位置とアニメーション"
+  },
+  "customtooltips.tooltip_edit_screen.category.style_colors": {
+    "en": "Style & Colors",
+    "ja": "スタイルと色"
+  },
+  "customtooltips.tooltip_edit_screen.category.target": {
+    "en": "Target",
+    "ja": "対象"
+  },
+  "customtooltips.tooltip_edit_screen.colors": {
+    "en": "Colors",
+    "ja": "色"
+  },
+  "customtooltips.tooltip_edit_screen.colors.background_bottom_color": {
+    "en": "Bottom Background Color",
+    "ja": "背景下部の色"
+  },
+  "customtooltips.tooltip_edit_screen.colors.background_bottom_color.description": {
+    "en": "The color of the bottom part of the tooltip's background. Creates a gradient with the top color.",
+    "ja": "ツールチップ背景の下部の色。上部の色とグラデーションを作る。"
+  },
+  "customtooltips.tooltip_edit_screen.colors.background_top_color": {
+    "en": "Top Background Color",
+    "ja": "背景上部の色"
+  },
+  "customtooltips.tooltip_edit_screen.colors.background_top_color.description": {
+    "en": "The color of the top part of the tooltip's background. Creates a gradient with the bottom color.",
+    "ja": "ツールチップ背景の上部の色。下部の色とグラデーションを作る。"
+  },
+  "customtooltips.tooltip_edit_screen.colors.border_bottom_color": {
+    "en": "Bottom Border Color",
+    "ja": "枠下部の色"
+  },
+  "customtooltips.tooltip_edit_screen.colors.border_bottom_color.description": {
+    "en": "The color of the bottom part of the tooltip's border. Creates a gradient with the top color.",
+    "ja": "ツールチップの枠の下部の色。上部の色とグラデーションを作る。"
+  },
+  "customtooltips.tooltip_edit_screen.colors.border_top_color": {
+    "en": "Top Border Color",
+    "ja": "枠上部の色"
+  },
+  "customtooltips.tooltip_edit_screen.colors.border_top_color.description": {
+    "en": "The color of the top part of the tooltip's border. Creates a gradient with the bottom color.",
+    "ja": "ツールチップの枠の上部の色。下部の色とグラデーションを作る。"
+  },
+  "customtooltips.tooltip_edit_screen.colors.color_override.description": {
+    "en": "Also accepts manual input of colors.\n\nValid formats:\n§7Minecraft color names (e.g. '§6gold§7')\nLegacy formatting codes (e.g. '§d&d§7')\nHex color codes: §c#FF0000§7, §a00FF00§7, §b0x0000FF§7, §ex0000FF§7",
+    "ja": "色の手動入力も可能。\n\n有効な形式:\n§7Minecraftの色名（例: '§6gold§7'）\nレガシー書式コード（例: '§d&d§7'）\n16進数カラーコード: §c#FF0000§7、§a00FF00§7、§b0x0000FF§7、§ex0000FF§7"
+  },
+  "customtooltips.tooltip_edit_screen.colors.description": {
+    "en": "The color(s) of the tooltip.",
+    "ja": "ツールチップの色。"
+  },
+  "customtooltips.tooltip_edit_screen.colors.primary_color": {
+    "en": "Primary Color",
+    "ja": "第一色"
+  },
+  "customtooltips.tooltip_edit_screen.colors.primary_color.description": {
+    "en": "Choose the primary color using the visual picker.",
+    "ja": "ビジュアルピッカーで第一色を選択する。"
+  },
+  "customtooltips.tooltip_edit_screen.colors.secondary_color": {
+    "en": "Secondary Color",
+    "ja": "第二色"
+  },
+  "customtooltips.tooltip_edit_screen.colors.secondary_color.description": {
+    "en": "Choose the secondary color (used for Gradients) using the visual picker.",
+    "ja": "ビジュアルピッカーで第二色（グラデーションに使用）を選択する。"
+  },
+  "customtooltips.tooltip_edit_screen.custom_text": {
+    "en": "Custom text",
+    "ja": "カスタムテキスト"
+  },
+  "customtooltips.tooltip_edit_screen.custom_text.description": {
+    "en": "Accepts multiple lines of text.",
+    "ja": "複数行のテキストを入力可能。"
+  },
+  "customtooltips.tooltip_edit_screen.custom_text.note": {
+    "en": "\nInline color/formatting codes (e.g., §c&c§r, §l&l§r) only work with the Solid style. Use the toggles below for gradient text formatting.\n\n§eTip:§r Use dynamic placeholders like §b%max_durability%§r, §b%weapon_damage%§r or §b%enchantments%§r, and embed translations and keybinds using §b<translation:translation.key>§r and §b<key:translation.key>§r correspondingly(e.g. §b<key:key.forward>§r -> §b[W]§r).\n\n§eNote:§r Make sure you have setup your translations in a custom resource pack.",
+    "ja": "\nインライン色/書式コード（例: §c&c§r、§l&l§r）は単色スタイルでのみ機能します。グラデーションテキストの書式には下のトグルを使用してください。\n\n§eヒント:§r §b%max_durability%§r、§b%weapon_damage%§r、§b%enchantments%§rのような動的プレースホルダーを使用したり、§b<translation:translation.key>§rおよび§b<key:translation.key>§rで翻訳やキーバインドを埋め込んだりできます（例: §b<key:key.forward>§r -> §b[W]§r）。\n\n§e注:§r カスタムリソースパックで翻訳を設定していることを確認してください。"
+  },
+  "customtooltips.tooltip_edit_screen.empty_line_before": {
+    "en": "Empty line before",
+    "ja": "前に空行を追加"
+  },
+  "customtooltips.tooltip_edit_screen.empty_line_before.description": {
+    "en": "Adds an empty line before the tooltip.",
+    "ja": "ツールチップの前に空行を追加する。"
+  },
+  "customtooltips.tooltip_edit_screen.font": {
+    "en": "Custom Font",
+    "ja": "カスタムフォント"
+  },
+  "customtooltips.tooltip_edit_screen.font.description": {
+    "en": "The font ID to use. Leave as 'minecraft:default' for the default font.\n\n§4Note: The custom Resource Pack needs to be enabled!",
+    "ja": "使用するフォントID。デフォルトフォントを使う場合は'minecraft:default'のままにしてください。\n\n§4注: カスタムリソースパックを有効にする必要があります！"
+  },
+  "customtooltips.tooltip_edit_screen.formatting.description": {
+    "en": "Formatting options.",
+    "ja": "書式オプション。"
+  },
+  "customtooltips.tooltip_edit_screen.hide_vanilla_lines": {
+    "en": "Hide Vanilla Tooltip",
+    "ja": "バニラのツールチップを隠す"
+  },
+  "customtooltips.tooltip_edit_screen.hide_vanilla_lines.description": {
+    "en": "If enabled, removes all default vanilla lore and stats from the item before injecting this custom tooltip.\n\n§eTip:§r Great for completely redesigning an item's description from scratch.",
+    "ja": "有効にすると、このカスタムツールチップを挿入する前に、アイテムのデフォルトのバニラロア・ステータスを全て削除する。\n\n§eヒント:§r アイテムの説明を一から完全にデザインし直すのに最適。"
+  },
+  "customtooltips.tooltip_edit_screen.italic": {
+    "en": "Italic",
+    "ja": "斜体"
+  },
+  "customtooltips.tooltip_edit_screen.italic.description": {
+    "en": "If the displayed text should be §oitalic§r.",
+    "ja": "表示テキストを§o斜体§rにするかどうか。"
+  },
+  "customtooltips.tooltip_edit_screen.line_offset": {
+    "en": "Line offset",
+    "ja": "行オフセット"
+  },
+  "customtooltips.tooltip_edit_screen.line_offset.description": {
+    "en": "Offsets the line position in the tooltip.\nAccepts positive integers if position is set to §6Top§r, §6Replace Name§r, §6Append§r, §6Prepend§r, or negative integers if position is set to §6Bottom§r.",
+    "ja": "ツールチップ内の行位置をオフセットする。\n位置が§6上部§r、§6名前を置換§r、§6追記§r、§6先頭に追加§rの場合は正の整数、§6下部§rの場合は負の整数を指定可能。"
+  },
+  "customtooltips.tooltip_edit_screen.obfuscated": {
+    "en": "Obfuscated",
+    "ja": "難読化"
+  },
+  "customtooltips.tooltip_edit_screen.obfuscated.description": {
+    "en": "If the displayed text should be §kobfuscated§r (obfuscated).",
+    "ja": "表示テキストを§k難読化§r（乱数表示）するかどうか。"
+  },
+  "customtooltips.tooltip_edit_screen.position": {
+    "en": "Position",
+    "ja": "位置"
+  },
+  "customtooltips.tooltip_edit_screen.position.append": {
+    "en": "Append",
+    "ja": "追記"
+  },
+  "customtooltips.tooltip_edit_screen.position.bottom": {
+    "en": "Insert (Bottom)",
+    "ja": "挿入（下部）"
+  },
+  "customtooltips.tooltip_edit_screen.position.description": {
+    "en": "Insert (Top) §7(Under the item's name)§r\nInsert (Bottom) §7(Bottom of the tooltip)§r\nReplace Name §7(Replaces the item's name)§r\nReplace Line §7(Replaces an individual tooltip line)§r\nReplace All §7(Replaces the entire tooltip)§r\nAppend §7(End of a line)§r\nPrepend §7(Start of a line)§r",
+    "ja": "挿入（上部） §7（アイテム名の下）§r\n挿入（下部） §7（ツールチップの最下部）§r\n名前を置換 §7（アイテム名を置き換える）§r\n行を置換 §7（個別のツールチップ行を置き換える）§r\n全て置換 §7（ツールチップ全体を置き換える）§r\n追記 §7（行の末尾）§r\n先頭に追加 §7（行の先頭）§r"
+  },
+  "customtooltips.tooltip_edit_screen.position.prepend": {
+    "en": "Prepend",
+    "ja": "先頭に追加"
+  },
+  "customtooltips.tooltip_edit_screen.position.replace_all": {
+    "en": "Replace All",
+    "ja": "全て置換"
+  },
+  "customtooltips.tooltip_edit_screen.position.replace_line": {
+    "en": "Replace Line",
+    "ja": "行を置換"
+  },
+  "customtooltips.tooltip_edit_screen.position.replace_name": {
+    "en": "Replace Name",
+    "ja": "名前を置換"
+  },
+  "customtooltips.tooltip_edit_screen.position.top": {
+    "en": "Insert (Top)",
+    "ja": "挿入（上部）"
+  },
+  "customtooltips.tooltip_edit_screen.require_keybind": {
+    "en": "Requires Keybind",
+    "ja": "キーバインドが必要"
+  },
+  "customtooltips.tooltip_edit_screen.require_keybind.description": {
+    "en": "If enabled, the tooltip will only appear when holding the secondary details key (Default: Shift).\n\n§eNote:§r You can rebind this key in Minecraft's Controls menu.",
+    "ja": "有効にすると、サブ詳細キー（デフォルト: シフト）を押している時のみツールチップが表示される。\n\n§e注:§r このキーはMinecraftの操作設定メニューで再割り当てできます。"
+  },
+  "customtooltips.tooltip_edit_screen.reverse_animation": {
+    "en": "Reverse Animation",
+    "ja": "アニメーションを反転"
+  },
+  "customtooltips.tooltip_edit_screen.reverse_animation.description": {
+    "en": "Reverses the animation of the gradient.\nOnly works with §6Slide§r, §6Breathing§r, and §6Rainbow§r gradients.",
+    "ja": "グラデーションのアニメーションを反転させる。\n§6スライド§r、§6ブリージング§r、§6虹§rグラデーションでのみ機能する。"
+  },
+  "customtooltips.tooltip_edit_screen.show_only_if_damaged": {
+    "en": "Show only if Damaged",
+    "ja": "耐久度が減っている時のみ表示"
+  },
+  "customtooltips.tooltip_edit_screen.show_only_if_damaged.description": {
+    "en": "If enabled, the tooltip will only appear when the item has lost durability.",
+    "ja": "有効にすると、アイテムの耐久度が減っている時のみツールチップが表示される。"
+  },
+  "customtooltips.tooltip_edit_screen.show_only_if_enchanted": {
+    "en": "Show only if Enchanted",
+    "ja": "エンチャントされている時のみ表示"
+  },
+  "customtooltips.tooltip_edit_screen.show_only_if_enchanted.description": {
+    "en": "If enabled, the tooltip will only appear when the item has at least one enchantment.",
+    "ja": "有効にすると、アイテムに少なくとも1つのエンチャントがある時のみツールチップが表示される。"
+  },
+  "customtooltips.tooltip_edit_screen.show_only_if_unbreakable": {
+    "en": "Show only if Unbreakable",
+    "ja": "破壊不能な時のみ表示"
+  },
+  "customtooltips.tooltip_edit_screen.show_only_if_unbreakable.description": {
+    "en": "If enabled, the tooltip will only appear when the item possesses the Unbreakable tag.",
+    "ja": "有効にすると、アイテムが破壊不能タグを持つ時のみツールチップが表示される。"
+  },
+  "customtooltips.tooltip_edit_screen.strikethrough": {
+    "en": "Strikethrough",
+    "ja": "取り消し線"
+  },
+  "customtooltips.tooltip_edit_screen.strikethrough.description": {
+    "en": "If the displayed text should be §mstrikethrough§r.",
+    "ja": "表示テキストに§m取り消し線§rを引くかどうか。"
+  },
+  "customtooltips.tooltip_edit_screen.style": {
+    "en": "Style",
+    "ja": "スタイル"
+  },
+  "customtooltips.tooltip_edit_screen.style.breathing_gradient": {
+    "en": "Breathing Gradient",
+    "ja": "ブリージンググラデーション"
+  },
+  "customtooltips.tooltip_edit_screen.style.description": {
+    "en": "The rendering and animation style.\n\n§6Solid:§r Single static color.\n§6Static Gradient:§r Fixed gradient between two colors.\n§6Slide Gradient:§r Animated gradient between two colors.\n§6Breathing Gradient:§r Fixed gradient that pulsates back and forth.\n§6Rainbow:§r Animated flowing rainbow.",
+    "ja": "描画・アニメーションスタイル。\n\n§6単色:§r 単一の静的な色。\n§6静的グラデーション:§r 2色間の固定グラデーション。\n§6スライドグラデーション:§r 2色間を動くグラデーション。\n§6ブリージンググラデーション:§r 前後に脈打つ固定グラデーション。\n§6虹:§r 流れるアニメーション付きの虹色。"
+  },
+  "customtooltips.tooltip_edit_screen.style.rainbow": {
+    "en": "Rainbow",
+    "ja": "虹"
+  },
+  "customtooltips.tooltip_edit_screen.style.slide_gradient": {
+    "en": "Slide Gradient",
+    "ja": "スライドグラデーション"
+  },
+  "customtooltips.tooltip_edit_screen.style.solid": {
+    "en": "Solid",
+    "ja": "単色"
+  },
+  "customtooltips.tooltip_edit_screen.style.static_gradient": {
+    "en": "Static Gradient",
+    "ja": "静的グラデーション"
+  },
+  "customtooltips.tooltip_edit_screen.target.description": {
+    "en": "Accepts exact IDs §c(minecraft:apple)§f, tags §6(#c:swords)§f, namespaces §e(minecraft:*)§f, regex §a(regex:.*_sword)§f, all items §b(*)§f and negation §c(!)§f.\n\n§eNote:§r§f Tags are world-specific and will only appear in the dropdown after loading a world.",
+    "ja": "厳密なID §c(minecraft:apple)§f、タグ §6(#c:swords)§f、名前空間 §e(minecraft:*)§f、正規表現 §a(regex:.*_sword)§f、全アイテム §b(*)§f、否定 §c(!)§f に対応。\n\n§e注:§r§f タグはワールド固有のため、ワールドを読み込んだ後にのみドロップダウンに表示されます。"
+  },
+  "customtooltips.tooltip_edit_screen.target_id": {
+    "en": "Target",
+    "ja": "対象"
+  },
+  "customtooltips.tooltip_edit_screen.tickrate": {
+    "en": "Animation Speed",
+    "ja": "アニメーション速度"
+  },
+  "customtooltips.tooltip_edit_screen.tickrate.description": {
+    "en": "Cycle duration of the animation.\n100 is normal speed, 50 is fast, 200 is slow.",
+    "ja": "アニメーションの周期時間。\n100が標準速度、50が高速、200が低速。"
+  },
+  "customtooltips.tooltip_edit_screen.title": {
+    "en": "Edit Tooltip [Hold CTRL for Live Preview]",
+    "ja": "ツールチップを編集 [CTRL長押しでライブプレビュー]"
+  },
+  "customtooltips.tooltip_edit_screen.title_background": {
+    "en": "Tooltip Background Options",
+    "ja": "ツールチップ背景オプション"
+  },
+  "customtooltips.tooltip_edit_screen.underlined": {
+    "en": "Underlined",
+    "ja": "下線"
+  },
+  "customtooltips.tooltip_edit_screen.underlined.description": {
+    "en": "If the displayed text should be §nunderlined§r.",
+    "ja": "表示テキストに§n下線§rを引くかどうか。"
+  },
+  "customtooltips.tooltip_list_screen.add_new_tooltip": {
+    "en": "Add new Tooltip",
+    "ja": "新しいツールチップを追加"
+  },
+  "customtooltips.tooltip_list_screen.align_icons": {
+    "en": "Align Icons",
+    "ja": "アイコンを揃える"
+  },
+  "customtooltips.tooltip_list_screen.double_click_selection": {
+    "en": "Double Click to select text",
+    "ja": "ダブルクリックでテキストを選択"
+  },
+  "customtooltips.tooltip_list_screen.paste_button": {
+    "en": "Paste Tooltip from clipboard",
+    "ja": "クリップボードからツールチップを貼り付け"
+  },
+  "customtooltips.tooltip_list_screen.search": {
+    "en": "Search...",
+    "ja": "検索..."
+  },
+  "customtooltips.tooltip_list_screen.showing_api_entries": {
+    "en": "Showing: API Entries",
+    "ja": "表示中: APIエントリ"
+  },
+  "customtooltips.tooltip_list_screen.showing_normal": {
+    "en": "Showing: User Tooltips",
+    "ja": "表示中: ユーザーツールチップ"
+  },
+  "customtooltips.tooltip_list_screen.sort_date": {
+    "en": "By Creation Date",
+    "ja": "作成日順"
+  },
+  "customtooltips.tooltip_list_screen.sort_disabled": {
+    "en": "Disabled entries first",
+    "ja": "無効なエントリを先頭に"
+  },
+  "customtooltips.tooltip_list_screen.sort_name": {
+    "en": "By Name & Tag",
+    "ja": "名前・タグ順"
+  },
+  "customtooltips.tooltip_list_screen.sort_order": {
+    "en": "Sort Order",
+    "ja": "並び順"
+  },
+  "customtooltips.tooltip_list_screen.title": {
+    "en": "Manage Tooltips",
+    "ja": "ツールチップを管理"
+  },
+  "customtooltips.tooltip_list_screen.toggle_api_entries": {
+    "en": "Toggle API Entry Tooltips",
+    "ja": "APIエントリのツールチップを切り替え"
+  },
+  "customtooltips.tooltip_list_widget.copy_button": {
+    "en": "Copy Tooltip to clipboard",
+    "ja": "ツールチップをクリップボードにコピー"
+  },
+  "customtooltips.tooltip_list_widget.delete_button": {
+    "en": "Delete",
+    "ja": "削除"
+  },
+  "customtooltips.tooltip_list_widget.delete_confirm.message": {
+    "en": "Are you sure you want to delete\nthe tooltip for %s?",
+    "ja": "%s のツールチップを\n本当に削除しますか？"
+  },
+  "customtooltips.tooltip_list_widget.delete_confirm.title": {
+    "en": "Delete Tooltip",
+    "ja": "ツールチップを削除"
+  },
+  "customtooltips.tooltip_list_widget.disabled_button": {
+    "en": "Disabled",
+    "ja": "無効"
+  },
+  "customtooltips.tooltip_list_widget.duplicate_button": {
+    "en": "Duplicate",
+    "ja": "複製"
+  },
+  "customtooltips.tooltip_list_widget.edit_button": {
+    "en": "Edit",
+    "ja": "編集"
+  },
+  "customtooltips.tooltip_list_widget.enabled_button": {
+    "en": "Enabled",
+    "ja": "有効"
+  },
+  "customtooltips.tooltip_list_widget.entry.narration": {
+    "en": "Tooltip entry for: %s",
+    "ja": "ツールチップエントリ: %s"
+  },
+  "customtooltips.tooltip_processor.shift_prompt": {
+    "en": "󀜢 Hold [%s] for details",
+    "ja": "󀜢 [%s] 長押しで詳細表示"
+  },
+  "customtooltips.unbreakable_item": {
+    "en": "Unbreakable",
+    "ja": "破壊不能"
+  },
+  "key.customtooltips.hold_key": {
+    "en": "Show Extended Tooltips",
+    "ja": "拡張ツールチップを表示"
+  },
+  "key.customtooltips.open_config": {
+    "en": "Open Config",
+    "ja": "設定を開く"
+  }
+}

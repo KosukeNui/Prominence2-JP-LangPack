@@ -1,0 +1,18 @@
+{
+  "Use /locate structure betteroceanmonuments:ocean_monument instead!": {
+    "en": "Use /locate structure betteroceanmonuments:ocean_monument instead!",
+    "ja": "代わりに /locate structure betteroceanmonuments:ocean_monument を使用してください！"
+  },
+  "text.autoconfig.betteroceanmonuments-fabric-1_20.option.general.disableVanillaMonuments": {
+    "en": "Disable Vanilla Ocean Monuments",
+    "ja": "バニラの海底神殿を無効化"
+  },
+  "text.autoconfig.betteroceanmonuments-fabric-1_20.option.general.disableVanillaMonuments.@Tooltip": {
+    "en": "Whether or not vanilla ocean monuments should be disabled.",
+    "ja": "バニラの海底神殿を無効化するかどうか。"
+  },
+  "text.autoconfig.betteroceanmonuments-fabric-1_20.title": {
+    "en": "YUNG's Better Ocean Monuments",
+    "ja": "YUNG's Better Ocean Monuments"
+  }
+}

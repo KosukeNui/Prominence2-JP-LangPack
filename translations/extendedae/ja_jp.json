@@ -1,0 +1,590 @@
+{
+  "block.extendedae.caner": {
+    "en": "ME Caner",
+    "ja": "MEキャナー"
+  },
+  "block.extendedae.crystal_fixer": {
+    "en": "Crystal Fixer",
+    "ja": "クリスタル修復機"
+  },
+  "block.extendedae.ex_charger": {
+    "en": "Extended Charger",
+    "ja": "拡張チャージャー"
+  },
+  "block.extendedae.ex_drive": {
+    "en": "ME Extended Drive",
+    "ja": "ME拡張ドライブ"
+  },
+  "block.extendedae.ex_inscriber": {
+    "en": "Extended Inscriber",
+    "ja": "拡張刻印機"
+  },
+  "block.extendedae.ex_interface": {
+    "en": "ME Extended Interface",
+    "ja": "ME拡張インターフェース"
+  },
+  "block.extendedae.ex_io_port": {
+    "en": "ME Extended IO Port",
+    "ja": "ME拡張IOポート"
+  },
+  "block.extendedae.ex_molecular_assembler": {
+    "en": "Extended Molecular Assembler",
+    "ja": "拡張分子組立機"
+  },
+  "block.extendedae.ex_pattern_provider": {
+    "en": "ME Extended Pattern Provider",
+    "ja": "ME拡張パターンプロバイダー"
+  },
+  "block.extendedae.fishbig": {
+    "en": "Fishbig",
+    "ja": "フィッシュビッグ"
+  },
+  "block.extendedae.ingredient_buffer": {
+    "en": "ME Ingredient Buffer",
+    "ja": "ME材料バッファ"
+  },
+  "block.extendedae.wireless_connect": {
+    "en": "ME Wireless Connector",
+    "ja": "MEワイヤレスコネクタ"
+  },
+  "chat.ex_pattern_access_terminal.pos": {
+    "en": "The pattern provider is now highlighted at: %s, Dim: %s",
+    "ja": "パターンプロバイダーの位置をハイライトしました: %s, ディメンション: %s"
+  },
+  "chat.pattern_view.error": {
+    "en": "This pattern isn't supported by ExtendedAE, please report it to Github: %s",
+    "ja": "このパターンはExtendedAEに対応していません。Githubで報告してください: %s"
+  },
+  "chat.wireless.highlight": {
+    "en": "The wireless connector is now highlighted at: %s, Dim: %s",
+    "ja": "ワイヤレスコネクタの位置をハイライトしました: %s, ディメンション: %s"
+  },
+  "chat.wireless_bind": {
+    "en": "Bound to X: %s, Y: %s, Z: %s",
+    "ja": "X: %s, Y: %s, Z: %s に紐づけました"
+  },
+  "chat.wireless_connect": {
+    "en": "Connected to X: %s, Y: %s, Z: %s",
+    "ja": "X: %s, Y: %s, Z: %s に接続しました"
+  },
+  "chat.wireless_connect.clear": {
+    "en": "The setting is cleared",
+    "ja": "設定をクリアしました"
+  },
+  "chat.wireless_connect.cross_dimension": {
+    "en": "The Wireless Connectors must in the same dimension",
+    "ja": "ワイヤレスコネクタは同じディメンション内である必要があります"
+  },
+  "chat.wireless_connect.missing": {
+    "en": "The Wireless Connector is missing",
+    "ja": "ワイヤレスコネクタが見つかりません"
+  },
+  "chat.wireless_connect.out_of_range": {
+    "en": "The Wireless Connector is too far",
+    "ja": "ワイヤレスコネクタが遠すぎます"
+  },
+  "chat.wireless_connect.self_reference": {
+    "en": "Can't connect to itself",
+    "ja": "自分自身には接続できません"
+  },
+  "config.extendedae.option.busSpeed": {
+    "en": "ME Extend Bus Speed",
+    "ja": "ME拡張バス速度"
+  },
+  "config.extendedae.option.infCellCost": {
+    "en": "Infinity Cell Energy Cost",
+    "ja": "インフィニティセルのエネルギー消費"
+  },
+  "config.extendedae.option.infCellTypeID": {
+    "en": "Infinity Cell Type",
+    "ja": "インフィニティセルの種類ID"
+  },
+  "config.extendedae.option.tapeWhitelist": {
+    "en": "ME Packing Tape List",
+    "ja": "MEパッキングテープのリスト"
+  },
+  "config.extendedae.option.wirelessConnectorMaxRange": {
+    "en": "Wireless Connector Range",
+    "ja": "ワイヤレスコネクタの範囲"
+  },
+  "config.jade.plugin_extendedae.jade_wireless": {
+    "en": "ME Wireless Connector Color",
+    "ja": "MEワイヤレスコネクタの色"
+  },
+  "group.ex_io_bus_part": {
+    "en": "ME Extended Import/Export Bus",
+    "ja": "ME拡張搬入/搬出バス"
+  },
+  "gui.extendedae.active_formation_plane": {
+    "en": "ME Active Formation Plane",
+    "ja": "MEアクティブフォーメーションプレーン"
+  },
+  "gui.extendedae.caner": {
+    "en": "ME Caner",
+    "ja": "MEキャナー"
+  },
+  "gui.extendedae.caner.empty": {
+    "en": "Empty Mode",
+    "ja": "空にするモード"
+  },
+  "gui.extendedae.caner.fill": {
+    "en": "Fill Mode",
+    "ja": "満たすモード"
+  },
+  "gui.extendedae.ex_drive": {
+    "en": "ME Extended Drive",
+    "ja": "ME拡張ドライブ"
+  },
+  "gui.extendedae.ex_export_bus_part": {
+    "en": "ME Extended Export Bus",
+    "ja": "ME拡張搬出バス"
+  },
+  "gui.extendedae.ex_import_bus_part": {
+    "en": "ME Extended Import Bus",
+    "ja": "ME拡張搬入バス"
+  },
+  "gui.extendedae.ex_inscriber": {
+    "en": "Extended Inscriber",
+    "ja": "拡張刻印機"
+  },
+  "gui.extendedae.ex_inscriber.next": {
+    "en": "Next Inscription Job",
+    "ja": "次の刻印ジョブ"
+  },
+  "gui.extendedae.ex_inscriber.number": {
+    "en": "Inscription Job %s",
+    "ja": "刻印ジョブ %s"
+  },
+  "gui.extendedae.ex_inscriber.pre": {
+    "en": "Previous Inscription Job",
+    "ja": "前の刻印ジョブ"
+  },
+  "gui.extendedae.ex_inscriber.stackable": {
+    "en": "Stack to 64",
+    "ja": "64個までスタック"
+  },
+  "gui.extendedae.ex_inscriber.unstackable": {
+    "en": "Stack to 1",
+    "ja": "1個までスタック"
+  },
+  "gui.extendedae.ex_interface": {
+    "en": "ME Extended Interface",
+    "ja": "ME拡張インターフェース"
+  },
+  "gui.extendedae.ex_interface.config": {
+    "en": "Config Page %s",
+    "ja": "設定ページ %s"
+  },
+  "gui.extendedae.ex_interface.next": {
+    "en": "Next Page",
+    "ja": "次のページ"
+  },
+  "gui.extendedae.ex_interface.pre": {
+    "en": "Previous Page",
+    "ja": "前のページ"
+  },
+  "gui.extendedae.ex_io_port": {
+    "en": "ME Extended IO Port",
+    "ja": "ME拡張IOポート"
+  },
+  "gui.extendedae.ex_molecular_assembler": {
+    "en": "Extended Molecular Assembler",
+    "ja": "拡張分子組立機"
+  },
+  "gui.extendedae.ex_molecular_assembler.next": {
+    "en": "Next Crafting Job",
+    "ja": "次のクラフトジョブ"
+  },
+  "gui.extendedae.ex_molecular_assembler.number": {
+    "en": "Crafting Job %s",
+    "ja": "クラフトジョブ %s"
+  },
+  "gui.extendedae.ex_molecular_assembler.pre": {
+    "en": "Previous Crafting Job",
+    "ja": "前のクラフトジョブ"
+  },
+  "gui.extendedae.ex_pattern_access_terminal": {
+    "en": "ME Extended Pattern A. Terminal",
+    "ja": "ME拡張パターンアクセス端末"
+  },
+  "gui.extendedae.ex_pattern_access_terminal.tooltip.01": {
+    "en": "Search by output or pattern provider name.",
+    "ja": "出力またはパターンプロバイダー名で検索する。"
+  },
+  "gui.extendedae.ex_pattern_access_terminal.tooltip.02": {
+    "en": "Search by input or pattern provider name.",
+    "ja": "入力またはパターンプロバイダー名で検索する。"
+  },
+  "gui.extendedae.ex_pattern_access_terminal.tooltip.03": {
+    "en": "Highlight the pattern provider in world.",
+    "ja": "ワールド内のパターンプロバイダーをハイライトする。"
+  },
+  "gui.extendedae.ex_pattern_provider": {
+    "en": "ME Extended Pattern Provider",
+    "ja": "ME拡張パターンプロバイダー"
+  },
+  "gui.extendedae.ingredient_buffer": {
+    "en": "ME Ingredient Buffer",
+    "ja": "ME材料バッファ"
+  },
+  "gui.extendedae.mod_export_bus": {
+    "en": "ME Mod Export Bus",
+    "ja": "MEMOD搬出バス"
+  },
+  "gui.extendedae.mod_storage_bus": {
+    "en": "ME Mod Storage Bus",
+    "ja": "MEMODストレージバス"
+  },
+  "gui.extendedae.mod_storage_bus.tooltip": {
+    "en": "Input mod name/id here",
+    "ja": "ここにMOD名/IDを入力"
+  },
+  "gui.extendedae.pattern_modifier": {
+    "en": "Pattern Modifier (%s)",
+    "ja": "パターンモディファイア (%s)"
+  },
+  "gui.extendedae.pattern_modifier.blank": {
+    "en": "Blank Patterns",
+    "ja": "空白パターン"
+  },
+  "gui.extendedae.pattern_modifier.change": {
+    "en": "Change Mode",
+    "ja": "モード変更"
+  },
+  "gui.extendedae.pattern_modifier.clear": {
+    "en": "Clear",
+    "ja": "クリア"
+  },
+  "gui.extendedae.pattern_modifier.clear.desc": {
+    "en": "Clear all patterns' contents, turn them into blank patterns",
+    "ja": "全てのパターンの内容をクリアし、空白パターンに戻す"
+  },
+  "gui.extendedae.pattern_modifier.clone": {
+    "en": "Clone Mode",
+    "ja": "複製モード"
+  },
+  "gui.extendedae.pattern_modifier.clone.desc": {
+    "en": "Clone target pattern",
+    "ja": "対象のパターンを複製する"
+  },
+  "gui.extendedae.pattern_modifier.div.desc": {
+    "en": "Divide the input and output amount by %s",
+    "ja": "入力・出力量を%sで割る"
+  },
+  "gui.extendedae.pattern_modifier.multi.desc": {
+    "en": "Multiply the input and output amount by %s",
+    "ja": "入力・出力量を%s倍にする"
+  },
+  "gui.extendedae.pattern_modifier.multiply": {
+    "en": "Multiply Mode",
+    "ja": "倍率モード"
+  },
+  "gui.extendedae.pattern_modifier.replace": {
+    "en": "Replace Mode",
+    "ja": "置換モード"
+  },
+  "gui.extendedae.pattern_modifier.replace_button": {
+    "en": "Replace",
+    "ja": "置換"
+  },
+  "gui.extendedae.pattern_modifier.target": {
+    "en": "Target Pattern",
+    "ja": "対象パターン"
+  },
+  "gui.extendedae.precise_export_bus": {
+    "en": "ME Precise Export Bus",
+    "ja": "ME精密搬出バス"
+  },
+  "gui.extendedae.precise_export_bus.set_amount": {
+    "en": "Use mouse middle click to set amount",
+    "ja": "マウス中クリックで数量を設定"
+  },
+  "gui.extendedae.precise_storage_bus": {
+    "en": "ME Precise Storage Bus",
+    "ja": "ME精密ストレージバス"
+  },
+  "gui.extendedae.renamer": {
+    "en": "Rename",
+    "ja": "名前変更"
+  },
+  "gui.extendedae.renamer.desc": {
+    "en": "Custom Name",
+    "ja": "カスタム名"
+  },
+  "gui.extendedae.renamer.input": {
+    "en": "Input name here",
+    "ja": "ここに名前を入力"
+  },
+  "gui.extendedae.tag_export_bus": {
+    "en": "ME Tag Export Bus",
+    "ja": "MEタグ搬出バス"
+  },
+  "gui.extendedae.tag_storage_bus": {
+    "en": "Tag Storage bus",
+    "ja": "タグストレージバス"
+  },
+  "gui.extendedae.tag_storage_bus.blacklist": {
+    "en": "Blacklist Filter",
+    "ja": "ブラックリストフィルター"
+  },
+  "gui.extendedae.tag_storage_bus.desc.01": {
+    "en": "& = AND    | = OR",
+    "ja": "& = AND    | = OR"
+  },
+  "gui.extendedae.tag_storage_bus.desc.02": {
+    "en": "^ = XOR",
+    "ja": "^ = XOR"
+  },
+  "gui.extendedae.tag_storage_bus.desc.03": {
+    "en": "() for priority    * for wildcard",
+    "ja": "() で優先順位付け    * でワイルドカード"
+  },
+  "gui.extendedae.tag_storage_bus.tooltip": {
+    "en": "Input tag here",
+    "ja": "ここにタグを入力"
+  },
+  "gui.extendedae.tag_storage_bus.whitelist": {
+    "en": "Whitelist Filter",
+    "ja": "ホワイトリストフィルター"
+  },
+  "gui.extendedae.threshold_export_bus": {
+    "en": "ME Threshold Export Bus",
+    "ja": "MEしきい値搬出バス"
+  },
+  "gui.extendedae.threshold_export_bus.greater": {
+    "en": "Work when above threshold",
+    "ja": "しきい値を上回った時に動作"
+  },
+  "gui.extendedae.threshold_export_bus.lower": {
+    "en": "Work when below threshold",
+    "ja": "しきい値を下回った時に動作"
+  },
+  "gui.extendedae.threshold_level_emitter": {
+    "en": "ME Threshold Level Emitter",
+    "ja": "MEしきい値レベルエミッタ"
+  },
+  "gui.extendedae.threshold_level_emitter.lower": {
+    "en": "Lower Threshold",
+    "ja": "下限しきい値"
+  },
+  "gui.extendedae.threshold_level_emitter.upper": {
+    "en": "Upper Threshold",
+    "ja": "上限しきい値"
+  },
+  "gui.extendedae.wireless_connect": {
+    "en": "ME Wireless Connector",
+    "ja": "MEワイヤレスコネクタ"
+  },
+  "gui.pattern_view.craft.fluid_substitute": {
+    "en": "Fluid Substitute: %s",
+    "ja": "液体の代替: %s"
+  },
+  "gui.pattern_view.craft.substitute": {
+    "en": "Substitute: %s",
+    "ja": "代替: %s"
+  },
+  "gui.wireless_connect.channel": {
+    "en": "Channel: %s/%s",
+    "ja": "チャンネル: %s/%s"
+  },
+  "gui.wireless_connect.highlight.tooltip": {
+    "en": "Highlight the remote Wireless Connector in world.",
+    "ja": "ワールド内のリモートワイヤレスコネクタをハイライトする。"
+  },
+  "gui.wireless_connect.power": {
+    "en": "Power Usage: %s AE/t",
+    "ja": "消費電力: %s AE/t"
+  },
+  "gui.wireless_connect.remote": {
+    "en": "Position X: %s, Y: %s, Z: %s",
+    "ja": "位置 X: %s, Y: %s, Z: %s"
+  },
+  "gui.wireless_connect.status": {
+    "en": "Status: %s",
+    "ja": "状態: %s"
+  },
+  "gui.wireless_connect.status.no_power": {
+    "en": "No Power",
+    "ja": "電力不足"
+  },
+  "gui.wireless_connect.status.no_power.desc": {
+    "en": "This Wireless Connector needs more power.",
+    "ja": "このワイヤレスコネクタにはより多くの電力が必要です。"
+  },
+  "gui.wireless_connect.status.remote_error": {
+    "en": "Remote Error",
+    "ja": "リモートエラー"
+  },
+  "gui.wireless_connect.status.remote_error.desc": {
+    "en": "The bounded connector is missing or not working.",
+    "ja": "紐づけられたコネクタが見つからないか、動作していません。"
+  },
+  "gui.wireless_connect.status.unconnected": {
+    "en": "Unconnected",
+    "ja": "未接続"
+  },
+  "gui.wireless_connect.status.unconnected.desc": {
+    "en": "This Wireless Connector hasn't been connected to a connector.",
+    "ja": "このワイヤレスコネクタはまだコネクタに接続されていません。"
+  },
+  "gui.wireless_connect.status.working": {
+    "en": "Working",
+    "ja": "動作中"
+  },
+  "gui.wireless_connect.status.working.desc": {
+    "en": "Everything is running fine.",
+    "ja": "全て正常に動作しています。"
+  },
+  "infinity.tooltip": {
+    "en": "It is an infinity source.",
+    "ja": "これは無限の供給源です。"
+  },
+  "item.extendedae.active_formation_plane": {
+    "en": "ME Active Formation Plane",
+    "ja": "MEアクティブフォーメーションプレーン"
+  },
+  "item.extendedae.drive_upgrade": {
+    "en": "Drive Upgrade",
+    "ja": "ドライブアップグレード"
+  },
+  "item.extendedae.ex_export_bus_part": {
+    "en": "ME Extended Export Bus",
+    "ja": "ME拡張搬出バス"
+  },
+  "item.extendedae.ex_import_bus_part": {
+    "en": "ME Extended Import Bus",
+    "ja": "ME拡張搬入バス"
+  },
+  "item.extendedae.ex_interface_part": {
+    "en": "ME Extended Interface",
+    "ja": "ME拡張インターフェース"
+  },
+  "item.extendedae.ex_pattern_access_part": {
+    "en": "ME Extended Pattern Access Terminal",
+    "ja": "ME拡張パターンアクセス端末"
+  },
+  "item.extendedae.ex_pattern_provider_part": {
+    "en": "ME Extended Pattern Provider",
+    "ja": "ME拡張パターンプロバイダー"
+  },
+  "item.extendedae.infinity_cell": {
+    "en": "ME Infinity Cell",
+    "ja": "MEインフィニティセル"
+  },
+  "item.extendedae.infinity_cell_name": {
+    "en": "ME Infinity %s Cell",
+    "ja": "MEインフィニティ%sセル"
+  },
+  "item.extendedae.interface_upgrade": {
+    "en": "Interface Upgrade",
+    "ja": "インターフェースアップグレード"
+  },
+  "item.extendedae.io_bus_upgrade": {
+    "en": "Import/Export Bus Upgrade",
+    "ja": "搬入/搬出バスアップグレード"
+  },
+  "item.extendedae.me_packing_tape": {
+    "en": "ME Packing Tape",
+    "ja": "MEパッキングテープ"
+  },
+  "item.extendedae.mod_export_bus": {
+    "en": "ME Mod Export Bus",
+    "ja": "MEMOD搬出バス"
+  },
+  "item.extendedae.mod_storage_bus": {
+    "en": "ME Mod Storage Bus",
+    "ja": "MEMODストレージバス"
+  },
+  "item.extendedae.package": {
+    "en": "Packaged Device",
+    "ja": "パッケージ化されたデバイス"
+  },
+  "item.extendedae.pattern_modifier": {
+    "en": "Pattern Modifier",
+    "ja": "パターンモディファイア"
+  },
+  "item.extendedae.pattern_provider_upgrade": {
+    "en": "Pattern Provider Upgrade",
+    "ja": "パターンプロバイダーアップグレード"
+  },
+  "item.extendedae.pattern_terminal_upgrade": {
+    "en": "Pattern Access Terminal Upgrade",
+    "ja": "パターンアクセス端末アップグレード"
+  },
+  "item.extendedae.precise_export_bus": {
+    "en": "ME Precise Export Bus",
+    "ja": "ME精密搬出バス"
+  },
+  "item.extendedae.precise_storage_bus": {
+    "en": "ME Precise Storage Bus",
+    "ja": "ME精密ストレージバス"
+  },
+  "item.extendedae.tag_export_bus": {
+    "en": "ME Tag Export Bus",
+    "ja": "MEタグ搬出バス"
+  },
+  "item.extendedae.tag_storage_bus": {
+    "en": "ME Tag Storage Bus",
+    "ja": "MEタグストレージバス"
+  },
+  "item.extendedae.threshold_export_bus": {
+    "en": "ME Threshold Export Bus",
+    "ja": "MEしきい値搬出バス"
+  },
+  "item.extendedae.threshold_level_emitter": {
+    "en": "ME Threshold Level Emitter",
+    "ja": "MEしきい値レベルエミッタ"
+  },
+  "item.extendedae.wireless_ex_pat": {
+    "en": "Wireless Extended Pattern Access Terminal",
+    "ja": "ワイヤレス拡張パターンアクセス端末"
+  },
+  "item.extendedae.wireless_tool": {
+    "en": "ME Wireless Setup Kit",
+    "ja": "MEワイヤレスセットアップキット"
+  },
+  "itemGroup.epp": {
+    "en": "Extended AE2",
+    "ja": "Extended AE2"
+  },
+  "jade.crystal_chamber.progress": {
+    "en": "Progress: %s",
+    "ja": "進捗: %s"
+  },
+  "jade.wireless_connector.color": {
+    "en": "Color: %s",
+    "ja": "色: %s"
+  },
+  "key.epp.category": {
+    "en": "Extended AE",
+    "ja": "Extended AE"
+  },
+  "key.epp.viewpattern": {
+    "en": "View Pattern",
+    "ja": "パターンを表示"
+  },
+  "packaged_device.error.tooltip": {
+    "en": "Invalid",
+    "ja": "無効"
+  },
+  "packaged_device.tooltip": {
+    "en": "Device: %s",
+    "ja": "デバイス: %s"
+  },
+  "pattern.tooltip": {
+    "en": "Press [%s] to view pattern",
+    "ja": "[%s] を押してパターンを表示"
+  },
+  "wireless.tooltip": {
+    "en": "Bound to Connector at X: %s, Y: %s, Z: %s",
+    "ja": "X: %s, Y: %s, Z: %s のコネクタに紐づけ済み"
+  },
+  "wireless.use.tooltip.01": {
+    "en": "Click to bind",
+    "ja": "クリックで紐づけ"
+  },
+  "wireless.use.tooltip.02": {
+    "en": "Click on another one to connect",
+    "ja": "もう一方をクリックして接続"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "item.integrated_stronghold.disc_fragment_sight": {
+    "en": "Disc Fragment",
+    "en_changed": false,
+    "ja": "ディスクの欠片"
+  },
+  "item.integrated_stronghold.disc_fragment_sight.desc": {
+    "en": "Music Disc - sight",
+    "en_changed": false,
+    "ja": "レコード - sight"
+  },
+  "item.integrated_stronghold.music_disc_forlorn": {
+    "en": "Music Disc",
+    "en_changed": false,
+    "ja": "音楽ディスク"
+  },
+  "item.integrated_stronghold.music_disc_forlorn.desc": {
+    "en": "Cama - Forlorn",
+    "en_changed": false,
+    "ja": "Cama - Forlorn"
+  },
+  "item.integrated_stronghold.music_disc_sight": {
+    "en": "Music Disc",
+    "en_changed": false,
+    "ja": "音楽ディスク"
+  },
+  "item.integrated_stronghold.music_disc_sight.desc": {
+    "en": "Cama - sight",
+    "en_changed": false,
+    "ja": "Cama - sight"
+  }
+}

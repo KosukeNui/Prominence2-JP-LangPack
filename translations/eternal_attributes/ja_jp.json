@@ -1,0 +1,46 @@
+{
+  "attribute.name.eternal_attributes.astral_power": {
+    "en": "Astral Power",
+    "ja": "星幽の力"
+  },
+  "attribute.name.eternal_attributes.blood_power": {
+    "en": "Blood Power",
+    "ja": "血の力"
+  },
+  "attribute.name.eternal_attributes.corruption_power": {
+    "en": "Corruption Power",
+    "ja": "腐敗の力"
+  },
+  "attribute.name.eternal_attributes.corruption_resistance": {
+    "en": "Corruption Resistance",
+    "ja": "腐敗耐性"
+  },
+  "attribute.name.eternal_attributes.creation_power": {
+    "en": "Creation Power",
+    "ja": "創造の力"
+  },
+  "attribute.name.eternal_attributes.death_power": {
+    "en": "Death Power",
+    "ja": "死の力"
+  },
+  "attribute.name.eternal_attributes.decaying_power": {
+    "en": "Decaying Power",
+    "ja": "衰滅の力"
+  },
+  "attribute.name.eternal_attributes.destruction_power": {
+    "en": "Destruction Power",
+    "ja": "破壊の力"
+  },
+  "attribute.name.eternal_attributes.life_power": {
+    "en": "Life Power",
+    "ja": "生命の力"
+  },
+  "attribute.name.eternal_attributes.nature_power": {
+    "en": "Nature Power",
+    "ja": "自然の力"
+  },
+  "attribute.name.eternal_attributes.unholy_power": {
+    "en": "Unholy Power",
+    "ja": "邪悪の力"
+  }
+}

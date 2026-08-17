@@ -1,0 +1,452 @@
+{
+  "ftbteams.accept": {
+    "en": "Accept ✔",
+    "en_changed": false,
+    "ja": "許諾 ✔"
+  },
+  "ftbteams.already_in_party": {
+    "en": "You are already in a party!",
+    "en_changed": false,
+    "ja": "あなたはすでにパーティーに参加しています！"
+  },
+  "ftbteams.api_override": {
+    "en": "In this modpack you can only create party from inventory 'My Team' button!",
+    "en_changed": false,
+    "ja": "このModpackでは、インベントリの「マイチーム」ボタンからのみパーティーを作成できます。！"
+  },
+  "ftbteams.cant_edit": {
+    "en": "You can't edit %s!",
+    "en_changed": false,
+    "ja": "%s を編集することはできません！"
+  },
+  "ftbteams.cant_kick_owner": {
+    "en": "Can't kick the owner!",
+    "en_changed": false,
+    "ja": "所有者をキックすることはできません！"
+  },
+  "ftbteams.create_party": {
+    "en": "Create a Party",
+    "en_changed": false,
+    "ja": "パーティーを作成する"
+  },
+  "ftbteams.create_party.info": {
+    "en": "Create a Party team to invite members and progress together",
+    "en_changed": false,
+    "ja": "パーティーチームを作成してメンバーを招待し、一緒に進行しましょう"
+  },
+  "ftbteams.decline": {
+    "en": "Decline ✘",
+    "en_changed": false,
+    "ja": "拒否 ✘"
+  },
+  "ftbteams.gui.add_ally": {
+    "en": "Ally",
+    "en_changed": false,
+    "ja": "味方"
+  },
+  "ftbteams.gui.add_members": {
+    "en": "Add Members",
+    "en_changed": false,
+    "ja": "メンバーを追加"
+  },
+  "ftbteams.gui.create_party": {
+    "en": "Description",
+    "en_changed": false,
+    "ja": "説明"
+  },
+  "ftbteams.gui.demote": {
+    "en": "Demote %s",
+    "en_changed": false,
+    "ja": "%s を降格"
+  },
+  "ftbteams.gui.demote.confirm": {
+    "en": "Do you want to demote player %s?",
+    "en_changed": false,
+    "ja": "プレイヤー %s を降格しますか？"
+  },
+  "ftbteams.gui.disband": {
+    "en": "Disband Party",
+    "en_changed": false,
+    "ja": "パーティー解散"
+  },
+  "ftbteams.gui.disband.confirm": {
+    "en": "Do you want to disband the party?",
+    "en_changed": false,
+    "ja": "パーティーを解散しますか？"
+  },
+  "ftbteams.gui.invite": {
+    "en": "Invite Player(s)",
+    "en_changed": false,
+    "ja": "プレイヤーを招待する"
+  },
+  "ftbteams.gui.kick": {
+    "en": "Kick %s",
+    "en_changed": false,
+    "ja": "キック %s"
+  },
+  "ftbteams.gui.kick.confirm": {
+    "en": "Do you want to kick player %s?",
+    "en_changed": false,
+    "ja": "プレイヤー %s をキックしますか？"
+  },
+  "ftbteams.gui.leave": {
+    "en": "Leave Party",
+    "en_changed": false,
+    "ja": "パーティーを離れる"
+  },
+  "ftbteams.gui.leave.confirm": {
+    "en": "Do you want to leave the party?",
+    "en_changed": false,
+    "ja": "パーティーから退出しますか？"
+  },
+  "ftbteams.gui.manage_allies": {
+    "en": "Manage Allies",
+    "en_changed": false,
+    "ja": "味方を管理する"
+  },
+  "ftbteams.gui.no_players": {
+    "en": "No players available",
+    "en_changed": false,
+    "ja": "利用可能なプレイヤーがいません"
+  },
+  "ftbteams.gui.party_description": {
+    "en": "Description",
+    "en_changed": false,
+    "ja": "説明"
+  },
+  "ftbteams.gui.party_name": {
+    "en": "Party Name",
+    "en_changed": false,
+    "ja": "パーティー名"
+  },
+  "ftbteams.gui.promote": {
+    "en": "Promote %s",
+    "en_changed": false,
+    "ja": "%s を昇格する"
+  },
+  "ftbteams.gui.promote.confirm": {
+    "en": "Do you want to promote player %s?",
+    "en_changed": false,
+    "ja": "プレイヤー %s を昇格しますか？"
+  },
+  "ftbteams.gui.remove_ally": {
+    "en": "Un-Ally with %s",
+    "en_changed": false,
+    "ja": "%s との味方を解除"
+  },
+  "ftbteams.gui.remove_ally.confirm": {
+    "en": "Do you want to remove %s as an Ally?",
+    "en_changed": false,
+    "ja": "%s を味方から削除しますか？"
+  },
+  "ftbteams.gui.send_invite": {
+    "en": "Invite",
+    "en_changed": false,
+    "ja": "招待する"
+  },
+  "ftbteams.gui.transfer_ownership": {
+    "en": "Make %s Party Owner",
+    "en_changed": false,
+    "ja": "%s をパーティーの所有者にする"
+  },
+  "ftbteams.gui.transfer_ownership.confirm": {
+    "en": "Do you want to make %s party owner?",
+    "en_changed": false,
+    "ja": "%s をパーティーのオーナーにしますか？"
+  },
+  "ftbteams.info.id": {
+    "en": "Long Team ID: %s",
+    "en_changed": false,
+    "ja": "長いチームID: %s"
+  },
+  "ftbteams.info.members": {
+    "en": "Members:",
+    "en_changed": false,
+    "ja": "メンバー:"
+  },
+  "ftbteams.info.members.none": {
+    "en": "No members",
+    "en_changed": false,
+    "ja": "メンバー無し"
+  },
+  "ftbteams.info.owner": {
+    "en": "Owner: %s",
+    "en_changed": false,
+    "ja": "所有者: %s"
+  },
+  "ftbteams.info.owner.none": {
+    "en": "None",
+    "en_changed": false,
+    "ja": "なし"
+  },
+  "ftbteams.info.short_id": {
+    "en": "Short Team ID: %s",
+    "en_changed": false,
+    "ja": "短いチームID: %s"
+  },
+  "ftbteams.list": {
+    "en": "All FTB Teams: %s",
+    "en_changed": false,
+    "ja": "全てのFTB Teams: %s"
+  },
+  "ftbteams.message.add_ally": {
+    "en": "Player %s is now an ally of your team!",
+    "en_changed": false,
+    "ja": "プレイヤー %s があなたのチームの味方になりました！"
+  },
+  "ftbteams.message.created_server_team": {
+    "en": "Created new server team '%s'!",
+    "en_changed": false,
+    "ja": "新しいサーバーチーム「%s」を作成しました！"
+  },
+  "ftbteams.message.declined": {
+    "en": "You have declined the invitation",
+    "en_changed": false,
+    "ja": "招待を辞退しました"
+  },
+  "ftbteams.message.deleted_server_team": {
+    "en": "Deleted server team '%s'!",
+    "en_changed": false,
+    "ja": "サーバーチーム「%s」を削除しました！"
+  },
+  "ftbteams.message.demoted": {
+    "en": "Demoted %s to Member!",
+    "en_changed": false,
+    "ja": "%s をメンバーに降格しました！"
+  },
+  "ftbteams.message.invite_sent": {
+    "en": "%s has invited you to join their party!",
+    "en_changed": false,
+    "ja": "%s があなたをパーティーに招待しました！"
+  },
+  "ftbteams.message.invited": {
+    "en": "Invited %s",
+    "en_changed": false,
+    "ja": "%s を招待しました"
+  },
+  "ftbteams.message.joined": {
+    "en": "%s has joined your party!",
+    "en_changed": false,
+    "ja": "%s があなたのパーティーに参加しました！"
+  },
+  "ftbteams.message.kicked": {
+    "en": "Kicked %s from %s!",
+    "en_changed": false,
+    "ja": "%s を %s からキックしました！"
+  },
+  "ftbteams.message.left_party": {
+    "en": "Player %s left your party!",
+    "en_changed": false,
+    "ja": "プレイヤー %s があなたのパーティーを離れました！"
+  },
+  "ftbteams.message.no_longer_allied": {
+    "en": "You are no longer an ally of '%s'!",
+    "en_changed": false,
+    "ja": "あなたはもう「%s」の味方ではありません！"
+  },
+  "ftbteams.message.now_allied": {
+    "en": "You are now an ally of '%s'!",
+    "en_changed": false,
+    "ja": "あなたは「%s」の味方になりました！"
+  },
+  "ftbteams.message.promoted": {
+    "en": "Promoted %s to Officer!",
+    "en_changed": false,
+    "ja": "%s をオフィサーに昇格させました！"
+  },
+  "ftbteams.message.remove_ally": {
+    "en": "Player %s is no longer an ally of your team!",
+    "en_changed": false,
+    "ja": "プレイヤー %s はもうあなたのチームの味方ではありません！"
+  },
+  "ftbteams.message.team_disbanded": {
+    "en": "Forcibly disbanded party team '%s' (%s) !",
+    "en_changed": false,
+    "ja": "パーティチーム「%s」(%s) を強制解散しました！"
+  },
+  "ftbteams.message.transfer_owner": {
+    "en": "Transferred ownership to %s!",
+    "en_changed": false,
+    "ja": "所有権を %s に譲渡しました。"
+  },
+  "ftbteams.missing_data": {
+    "en": "Team data has not been received from the server!\nFTB Teams will not function correctly.\nCheck server log for errors, and ensure your server is in online mode.",
+    "en_changed": false,
+    "ja": "チームデータがサーバーから受信されていません。\nFTB Teamsは正しく機能しません。\nサーバーログでエラーを確認し、サーバーがオンラインモードになっていることを確認してください。"
+  },
+  "ftbteams.name_too_short": {
+    "en": "Team name is too short! (must be >=3 characters)",
+    "en_changed": false,
+    "ja": "チーム名が短すぎます。(3文字以上である必要があります)"
+  },
+  "ftbteams.not_in_party": {
+    "en": "You haven't created or joined a party!",
+    "en_changed": false,
+    "ja": "パーティーを作成または参加していません！"
+  },
+  "ftbteams.not_invited": {
+    "en": "You are not invited to join %s!",
+    "en_changed": false,
+    "ja": "%s に参加するよう招待されていません！"
+  },
+  "ftbteams.not_member": {
+    "en": "%s is not a member of %s!",
+    "en_changed": false,
+    "ja": "%s は %s のメンバーではありません！"
+  },
+  "ftbteams.not_officer": {
+    "en": "%s is not an officer of %s!",
+    "en_changed": false,
+    "ja": "%s は %s のオフィサーではありません！"
+  },
+  "ftbteams.owner_cant_leave": {
+    "en": "You must transfer ownership of the team before you can leave!",
+    "en_changed": false,
+    "ja": "退会する前にチームの所有権を譲渡する必要があります！"
+  },
+  "ftbteams.party_api_only": {
+    "en": "In this modpack you cannot create party teams directly!",
+    "en_changed": false,
+    "ja": "このMODパックではパーティチームを直接作成することはできません！"
+  },
+  "ftbteams.player_already_in_party": {
+    "en": "Player '%s' is already in a party!",
+    "en_changed": false,
+    "ja": "プレイヤー 「%s」 はすでにパーティーに参加しています！"
+  },
+  "ftbteams.privacy_mode.allies": {
+    "en": "Allies",
+    "en_changed": false,
+    "ja": "味方"
+  },
+  "ftbteams.privacy_mode.private": {
+    "en": "Private",
+    "en_changed": false,
+    "ja": "プライベート"
+  },
+  "ftbteams.privacy_mode.public": {
+    "en": "Public",
+    "en_changed": false,
+    "ja": "パブリック"
+  },
+  "ftbteams.property_not_found": {
+    "en": "Property ID not found!",
+    "en_changed": false,
+    "ja": "プロパティIDが見つかりません！"
+  },
+  "ftbteams.ranks.ally": {
+    "en": "Ally",
+    "en_changed": false,
+    "ja": "味方"
+  },
+  "ftbteams.ranks.enemy": {
+    "en": "Enemy",
+    "en_changed": false,
+    "ja": "敵"
+  },
+  "ftbteams.ranks.invited": {
+    "en": "Invited",
+    "en_changed": false,
+    "ja": "招待"
+  },
+  "ftbteams.ranks.member": {
+    "en": "Member",
+    "en_changed": false,
+    "ja": "メンバー"
+  },
+  "ftbteams.ranks.none": {
+    "en": "None",
+    "en_changed": false,
+    "ja": "なし"
+  },
+  "ftbteams.ranks.officer": {
+    "en": "Officer",
+    "en_changed": false,
+    "ja": "オフィサー"
+  },
+  "ftbteams.ranks.owner": {
+    "en": "Owner",
+    "en_changed": false,
+    "ja": "所有者"
+  },
+  "ftbteams.server_permissions_prevent": {
+    "en": "Server permissions prevent you from doing that.",
+    "en_changed": false,
+    "ja": "サーバーの権限によりその操作は許可されていません。"
+  },
+  "ftbteams.team_already_exists": {
+    "en": "Team name is too short! (must be >=3 characters)",
+    "en_changed": false,
+    "ja": "チーム名が短すぎます！（3文字以上必要です）"
+  },
+  "ftbteams.team_not_found": {
+    "en": "Team '%s' not found!",
+    "en_changed": false,
+    "ja": "チーム「%s」が見つかりません！"
+  },
+  "ftbteams.team_type.party": {
+    "en": "Party Team",
+    "en_changed": false,
+    "ja": "パーティーチーム"
+  },
+  "ftbteams.team_type.player": {
+    "en": "Player Team",
+    "en_changed": false,
+    "ja": "プレイヤーチーム"
+  },
+  "ftbteams.team_type.server": {
+    "en": "Server Team",
+    "en_changed": false,
+    "ja": "サーバーチーム"
+  },
+  "ftbteamsconfig": {
+    "en": "Team Properties",
+    "en_changed": false,
+    "ja": "チームプロパティ"
+  },
+  "ftbteamsconfig.ftbteams": {
+    "en": "Basic Team Properties",
+    "en_changed": false,
+    "ja": "基本的なチームプロパティ"
+  },
+  "ftbteamsconfig.ftbteams.color": {
+    "en": "Color",
+    "en_changed": false,
+    "ja": "色"
+  },
+  "ftbteamsconfig.ftbteams.description": {
+    "en": "Description",
+    "en_changed": false,
+    "ja": "説明"
+  },
+  "ftbteamsconfig.ftbteams.display_name": {
+    "en": "Display Name",
+    "en_changed": false,
+    "ja": "表示名"
+  },
+  "ftbteamsconfig.ftbteams.free_to_join": {
+    "en": "Free to Join",
+    "en_changed": false,
+    "ja": "フリー参加"
+  },
+  "ftbteamsconfig.ftbteams.max_msg_history_size": {
+    "en": "Message History Maximum Size",
+    "en_changed": false,
+    "ja": "メッセージ履歴の最大サイズ"
+  },
+  "key.categories.ftbteams": {
+    "en": "FTB Teams",
+    "en_changed": false,
+    "ja": "FTB Teams"
+  },
+  "key.ftbteams.open_gui": {
+    "en": "Open Teams GUI",
+    "en_changed": false,
+    "ja": "チームGUIを開く"
+  },
+  "sidebar_button.ftbteams.my_team": {
+    "en": "My Team",
+    "en_changed": false,
+    "ja": "マイチーム"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "collector.all": {
+    "en": "Creative",
+    "en_changed": false,
+    "ja": "クリエイティブ"
+  },
+  "collector.inventory": {
+    "en": "Inventory",
+    "en_changed": false,
+    "ja": "インベントリ"
+  },
+  "dialog.button.ABORT": {
+    "en": "Abort",
+    "en_changed": false,
+    "ja": "中止"
+  },
+  "dialog.button.CANCEL": {
+    "en": "Cancel",
+    "en_changed": false,
+    "ja": "キャンセル"
+  },
+  "dialog.button.CONFIRM": {
+    "en": "Confirm",
+    "en_changed": false,
+    "ja": "確認"
+  },
+  "dialog.button.MAYBE": {
+    "en": "Maybe",
+    "en_changed": false,
+    "ja": "たぶん"
+  },
+  "dialog.button.NO": {
+    "en": "No",
+    "en_changed": false,
+    "ja": "いいえ"
+  },
+  "dialog.button.OK": {
+    "en": "Okay",
+    "en_changed": false,
+    "ja": "OK"
+  },
+  "dialog.button.YES": {
+    "en": "Yes",
+    "en_changed": false,
+    "ja": "はい"
+  },
+  "dialog.savechanges": {
+    "en": "Do you want to save your changes?",
+    "en_changed": false,
+    "ja": "変更を保存しますか？"
+  },
+  "facing.down": {
+    "en": "Down",
+    "ja": "下"
+  },
+  "facing.east": {
+    "en": "East",
+    "ja": "東"
+  },
+  "facing.north": {
+    "en": "North",
+    "ja": "北"
+  },
+  "facing.south": {
+    "en": "South",
+    "ja": "南"
+  },
+  "facing.up": {
+    "en": "Up",
+    "ja": "上"
+  },
+  "facing.west": {
+    "en": "West",
+    "ja": "西"
+  },
+  "gui.add": {
+    "en": "Add",
+    "en_changed": false,
+    "ja": "追加"
+  },
+  "gui.client-config": {
+    "en": "Client Config",
+    "en_changed": false,
+    "ja": "クライアント設定"
+  },
+  "gui.close": {
+    "en": "Close",
+    "ja": "閉じる"
+  },
+  "gui.config": {
+    "en": "Config",
+    "en_changed": false,
+    "ja": "設定"
+  },
+  "gui.config.enabled": {
+    "en": "Enabled",
+    "ja": "有効"
+  },
+  "gui.config.reset": {
+    "en": "r",
+    "ja": "戻"
+  },
+  "gui.content": {
+    "en": "Content",
+    "ja": "内容"
+  },
+  "gui.day": {
+    "en": "d",
+    "ja": "日"
+  },
+  "gui.del": {
+    "en": "x",
+    "ja": "×"
+  },
+  "gui.hour": {
+    "en": "h",
+    "ja": "時"
+  },
+  "gui.ingredient.latest": {
+    "en": "Recent ingredients:",
+    "ja": "最近使用した材料:"
+  },
+  "gui.minus": {
+    "en": "-",
+    "en_changed": false,
+    "ja": "-"
+  },
+  "gui.minute": {
+    "en": "m",
+    "ja": "分"
+  },
+  "gui.perm.add": {
+    "en": "Add Group",
+    "ja": "グループを追加"
+  },
+  "gui.perm.open": {
+    "en": "Open Permissions",
+    "ja": "権限を開く"
+  },
+  "gui.pitch": {
+    "en": "pitch",
+    "ja": "ピッチ"
+  },
+  "gui.plus": {
+    "en": "+",
+    "en_changed": false,
+    "ja": "+"
+  },
+  "gui.save": {
+    "en": "Save",
+    "en_changed": false,
+    "ja": "保存"
+  },
+  "gui.second": {
+    "en": "s",
+    "ja": "秒"
+  },
+  "gui.volume": {
+    "en": "volume",
+    "ja": "音量"
+  },
+  "minecraft.block": {
+    "en": "Block",
+    "en_changed": false,
+    "ja": "ブロック"
+  },
+  "minecraft.block_tag": {
+    "en": "Blocktag",
+    "en_changed": false,
+    "ja": "ブロックタグ"
+  },
+  "minecraft.blocks": {
+    "en": "Blocks",
+    "ja": "ブロック"
+  },
+  "minecraft.blocks.counting": {
+    "en": "%s Block(s)",
+    "ja": "%sブロック"
+  },
+  "minecraft.fuel": {
+    "en": "Fuel",
+    "en_changed": false,
+    "ja": "燃料"
+  },
+  "minecraft.item": {
+    "en": "Item",
+    "en_changed": false,
+    "ja": "アイテム"
+  },
+  "minecraft.item_tag": {
+    "en": "Itemtag",
+    "en_changed": false,
+    "ja": "アイテムタグ"
+  },
+  "minecraft.stack": {
+    "en": "Stack",
+    "en_changed": false,
+    "ja": "スタック"
+  }
+}

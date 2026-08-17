@@ -1,0 +1,317 @@
+{
+  "sodium.console.broken_nvidia_driver": {
+    "en": "Your NVIDIA graphics drivers are out of date!\n  * This will cause severe performance issues and crashes when Sodium is installed.\n  * Please update your graphics drivers to the latest version (version 536.23 or newer.)",
+    "en_changed": false,
+    "ja": "お使いのNVIDIAグラフィックドライバーは古くなっています！\n  * Sodiumを導入すると深刻なパフォーマンス低下やクラッシュが発生します。\n  * グラフィックドライバーを最新版（バージョン536.23以降）に更新してください。"
+  },
+  "sodium.console.config_file_was_reset": {
+    "en": "The config file has been reset to known-good defaults.",
+    "en_changed": false,
+    "ja": "設定ファイルは既知の正常なデフォルト値にリセットされました。"
+  },
+  "sodium.console.config_not_loaded": {
+    "en": "The configuration file for Sodium has been corrupted, or is currently unreadable. Some options have been temporarily reset to their defaults. Please open the Video Settings screen to resolve this problem.",
+    "en_changed": false,
+    "ja": "Sodiumの設定ファイルが破損しているか、読み込めない状態です。一部のオプションは一時的にデフォルト値にリセットされました。この問題を解決するにはビデオ設定画面を開いてください。"
+  },
+  "sodium.console.core_shaders_error": {
+    "en": "The following resource packs are incompatible with Sodium:",
+    "en_changed": false,
+    "ja": "以下のリソースパックはSodiumと互換性がありません："
+  },
+  "sodium.console.core_shaders_info": {
+    "en": "Check the game log for detailed information.",
+    "en_changed": false,
+    "ja": "詳細はゲームログを確認してください。"
+  },
+  "sodium.console.core_shaders_warn": {
+    "en": "The following resource packs may be incompatible with Sodium:",
+    "en_changed": false,
+    "ja": "以下のリソースパックはSodiumと互換性がない可能性があります："
+  },
+  "sodium.console.game_restart": {
+    "en": "The game must be restarted to apply one or more video settings!",
+    "en_changed": false,
+    "ja": "1つ以上のビデオ設定を適用するにはゲームの再起動が必要です！"
+  },
+  "sodium.console.pojav_launcher": {
+    "en": "PojavLauncher is not supported when using Sodium.\n  * You are very likely to run into extreme performance issues, graphical bugs, and crashes.\n  * You will be on your own if you decide to continue -- we will not help you with any bugs or crashes!",
+    "en_changed": false,
+    "ja": "PojavLauncherはSodium使用時にはサポートされていません。\n  * 深刻なパフォーマンス低下、グラフィックの不具合、クラッシュが発生する可能性が非常に高いです。\n  * このまま続行する場合は自己責任となります。発生した不具合やクラッシュについてサポートは行いません！"
+  },
+  "sodium.option_impact.extreme": {
+    "en": "Extreme",
+    "en_changed": false,
+    "ja": "極高"
+  },
+  "sodium.option_impact.high": {
+    "en": "High",
+    "en_changed": false,
+    "ja": "高"
+  },
+  "sodium.option_impact.low": {
+    "en": "Low",
+    "en_changed": false,
+    "ja": "低"
+  },
+  "sodium.option_impact.medium": {
+    "en": "Medium",
+    "en_changed": false,
+    "ja": "中"
+  },
+  "sodium.option_impact.varies": {
+    "en": "Varies",
+    "en_changed": false,
+    "ja": "状況による"
+  },
+  "sodium.options.always_defer_chunk_updates.name": {
+    "en": "Always Defer Chunk Updates",
+    "en_changed": false,
+    "ja": "常にチャンク更新を遅延"
+  },
+  "sodium.options.always_defer_chunk_updates.tooltip": {
+    "en": "If enabled, rendering will never wait for chunk updates to finish, even if they are important. This can greatly improve frame rates in some scenarios, but it may create significant visual lag in the world.",
+    "en_changed": false,
+    "ja": "有効にすると、たとえ重要な更新であっても、チャンク更新の完了を描画が待つことがなくなります。状況によってはフレームレートが大幅に向上しますが、ワールド内で目に見える遅延が生じることがあります。"
+  },
+  "sodium.options.animate_only_visible_textures.name": {
+    "en": "Animate Only Visible Textures",
+    "en_changed": false,
+    "ja": "表示中のテクスチャのみアニメーション"
+  },
+  "sodium.options.animate_only_visible_textures.tooltip": {
+    "en": "If enabled, only animated textures determined to be visible will be updated. This can provide a significant boost to frame rates on some hardware, especially with heavier resource packs. If you experience issues with some textures not being animated, try disabling this option.",
+    "en_changed": false,
+    "ja": "有効にすると、表示されると判定されたアニメーションテクスチャのみが更新されます。一部のハードウェアでは、特に重いリソースパックを使用している場合にフレームレートが大幅に向上することがあります。一部のテクスチャがアニメーションしない不具合が発生する場合は、このオプションを無効にしてみてください。"
+  },
+  "sodium.options.attack_indicator.tooltip": {
+    "en": "Controls where the Attack Indicator is displayed on screen.",
+    "en_changed": false,
+    "ja": "攻撃インジケーターを画面のどこに表示するかを制御します。"
+  },
+  "sodium.options.autosave_indicator.tooltip": {
+    "en": "If enabled, an indicator will be shown when the game is saving the world to disk.",
+    "en_changed": false,
+    "ja": "有効にすると、ゲームがワールドをディスクに保存している際にインジケーターが表示されます。"
+  },
+  "sodium.options.biome_blend.tooltip": {
+    "en": "Controls the range which biomes will be sampled for block colorization. Higher values greatly increase the amount of time it takes to build chunks for diminishing improvements in quality.",
+    "en_changed": false,
+    "ja": "ブロックの色付けの際にバイオームをサンプリングする範囲を制御します。値を大きくすると、品質向上のわりにチャンク構築にかかる時間が大幅に増加します。"
+  },
+  "sodium.options.biome_blend.value": {
+    "en": "%s block(s)",
+    "en_changed": false,
+    "ja": "%sブロック"
+  },
+  "sodium.options.brightness.tooltip": {
+    "en": "Controls the brightness (gamma) of the game.",
+    "en_changed": false,
+    "ja": "ゲームの明るさ(ガンマ値)を制御します。"
+  },
+  "sodium.options.buttons.apply": {
+    "en": "Apply",
+    "en_changed": false,
+    "ja": "適用"
+  },
+  "sodium.options.buttons.donate": {
+    "en": "Support Sodium!",
+    "en_changed": false,
+    "ja": "Sodiumを支援しよう！"
+  },
+  "sodium.options.buttons.undo": {
+    "en": "Undo",
+    "en_changed": false,
+    "ja": "元に戻す"
+  },
+  "sodium.options.chunk_update_threads.name": {
+    "en": "Chunk Update Threads",
+    "en_changed": false,
+    "ja": "チャンク更新スレッド数"
+  },
+  "sodium.options.chunk_update_threads.tooltip": {
+    "en": "Specifies the number of threads to use for chunk building. Using more threads can speed up chunk loading and update speed, but may negatively impact frame times.",
+    "en_changed": false,
+    "ja": "チャンク構築に使用するスレッド数を指定します。スレッド数を増やすとチャンクの読み込み・更新速度が向上しますが、フレーム時間に悪影響を与える場合があります。"
+  },
+  "sodium.options.clouds_quality.tooltip": {
+    "en": "Controls the quality of rendered clouds in the sky.",
+    "en_changed": false,
+    "ja": "空に描画される雲の品質を制御します。"
+  },
+  "sodium.options.cpu_render_ahead_limit.name": {
+    "en": "CPU Render-Ahead Limit",
+    "en_changed": false,
+    "ja": "CPUレンダーアヘッド制限"
+  },
+  "sodium.options.cpu_render_ahead_limit.tooltip": {
+    "en": "Specifies the maximum number of frames the CPU can be waiting on the GPU to finish rendering. Very low or high values may create frame rate instability.",
+    "en_changed": false,
+    "ja": "CPUがGPUの描画完了を待機できる最大フレーム数を指定します。極端に低い、または高い値に設定すると、フレームレートが不安定になることがあります。"
+  },
+  "sodium.options.cpu_render_ahead_limit.value": {
+    "en": "%s frame(s)",
+    "en_changed": false,
+    "ja": "%sフレーム"
+  },
+  "sodium.options.entity_distance.tooltip": {
+    "en": "Controls how far away entities can render from the player. Higher values increase the render distance at the expense of frame rates.",
+    "en_changed": false,
+    "ja": "プレイヤーからどこまで離れたエンティティを描画するかを制御します。値を大きくすると描画距離が伸びますが、フレームレートが低下します。"
+  },
+  "sodium.options.entity_shadows.tooltip": {
+    "en": "If enabled, basic shadows will be rendered beneath mobs and other entities.",
+    "en_changed": false,
+    "ja": "有効にすると、モブや他のエンティティの下に簡易的な影が描画されます。"
+  },
+  "sodium.options.fps_limit.tooltip": {
+    "en": "Limits the maximum number of frames per second. This can help reduce battery usage and general system load when multi-tasking. If V-Sync is enabled, this option will be ignored unless it is lower than your display's refresh rate.",
+    "en_changed": false,
+    "ja": "1秒あたりの最大フレーム数を制限します。マルチタスク時のバッテリー消費やシステム負荷の軽減に役立ちます。垂直同期が有効な場合、この設定はディスプレイのリフレッシュレートより低い値でない限り無視されます。"
+  },
+  "sodium.options.fullscreen.tooltip": {
+    "en": "If enabled, the game will display in full-screen (if supported).",
+    "en_changed": false,
+    "ja": "有効にすると、ゲームがフルスクリーン表示になります（対応している場合）。"
+  },
+  "sodium.options.graphics_quality.tooltip": {
+    "en": "The default graphics quality controls some legacy options and is necessary for mod compatibility. If the options below are left to \"Default\", they will use this setting.",
+    "en_changed": false,
+    "ja": "デフォルトの画質設定は、一部の旧来のオプションを制御するもので、MOD互換性のために必要です。下記のオプションが\"Default\"のままの場合、この設定が使用されます。"
+  },
+  "sodium.options.gui_scale.tooltip": {
+    "en": "Sets the maximum scale factor to be used for the user interface. If 'auto' is used, then the largest scale factor will always be used.",
+    "en_changed": false,
+    "ja": "ユーザーインターフェースに使用する最大の拡大率を設定します。「自動」を選択すると、常に最大の拡大率が使用されます。"
+  },
+  "sodium.options.leaves_quality.name": {
+    "en": "Leaves Quality",
+    "en_changed": false,
+    "ja": "葉の品質"
+  },
+  "sodium.options.leaves_quality.tooltip": {
+    "en": "Controls the quality of leaves.",
+    "en_changed": false,
+    "ja": "葉の品質を制御します。"
+  },
+  "sodium.options.mipmap_levels.tooltip": {
+    "en": "Controls the number of mipmaps which will be used for block model textures. Higher values provide better rendering of blocks in the distance, but may adversely affect performance with many animated textures.",
+    "en_changed": false,
+    "ja": "ブロックモデルのテクスチャに使用するミップマップの数を制御します。値を大きくすると遠くのブロックの描画品質が向上しますが、アニメーションテクスチャが多い場合はパフォーマンスに悪影響を与えることがあります。"
+  },
+  "sodium.options.pages.advanced": {
+    "en": "Advanced",
+    "en_changed": false,
+    "ja": "詳細設定"
+  },
+  "sodium.options.pages.performance": {
+    "en": "Performance",
+    "en_changed": false,
+    "ja": "パフォーマンス"
+  },
+  "sodium.options.pages.quality": {
+    "en": "Quality",
+    "en_changed": false,
+    "ja": "画質"
+  },
+  "sodium.options.particle_quality.tooltip": {
+    "en": "Controls the maximum number of particles which can be present on screen at any one time.",
+    "en_changed": false,
+    "ja": "画面上に同時に表示できるパーティクルの最大数を制御します。"
+  },
+  "sodium.options.performance_impact_string": {
+    "en": "Performance Impact: %s",
+    "en_changed": false,
+    "ja": "パフォーマンスへの影響: %s"
+  },
+  "sodium.options.simulation_distance.tooltip": {
+    "en": "The simulation distance controls how far away terrain and entities will be loaded and ticked. Shorter distances can reduce the internal server's load and may improve frame rates.",
+    "en_changed": false,
+    "ja": "シミュレーション距離は、どこまで遠くの地形・エンティティを読み込み、動作させるかを制御します。距離を短くするとサーバー内部の負荷が減り、フレームレートが向上する場合があります。"
+  },
+  "sodium.options.smooth_lighting.tooltip": {
+    "en": "Controls whether blocks will be smoothly lit and shaded. This slightly increases the amount of time needed to re-build a chunk, but doesn't affect frame rates.",
+    "en_changed": false,
+    "ja": "ブロックを滑らかに照らし、陰影を付けるかどうかを制御します。チャンクの再構築にかかる時間がわずかに増加しますが、フレームレートには影響しません。"
+  },
+  "sodium.options.use_block_face_culling.name": {
+    "en": "Use Block Face Culling",
+    "en_changed": false,
+    "ja": "ブロック面カリングを使用"
+  },
+  "sodium.options.use_block_face_culling.tooltip": {
+    "en": "If enabled, only the sides of blocks which are facing the camera will be submitted for rendering. This can eliminate a large number of block faces very early in the rendering process, saving memory bandwidth and time on the GPU. Some resource packs may have issues with this option, so try disabling it if you're seeing holes in blocks.",
+    "en_changed": false,
+    "ja": "有効にすると、カメラに面しているブロックの面のみが描画対象になります。これによりレンダリング処理の初期段階で多くのブロック面を除外でき、メモリ帯域幅とGPUの処理時間を節約できます。一部のリソースパックではこのオプションで不具合が出ることがあるため、ブロックに穴が見える場合は無効にしてみてください。"
+  },
+  "sodium.options.use_entity_culling.name": {
+    "en": "Use Entity Culling",
+    "en_changed": false,
+    "ja": "エンティティカリングを使用"
+  },
+  "sodium.options.use_entity_culling.tooltip": {
+    "en": "If enabled, entities determined not to be in any visible chunks will be skipped during rendering. This can help improve performance by avoiding the rendering of entities located underground or behind walls.",
+    "en_changed": false,
+    "ja": "有効にすると、表示中のチャンクに含まれないと判定されたエンティティは描画時にスキップされます。地下や壁の裏にいるエンティティの描画を避けることでパフォーマンス向上に役立ちます。"
+  },
+  "sodium.options.use_fog_occlusion.name": {
+    "en": "Use Fog Occlusion",
+    "en_changed": false,
+    "ja": "フォグオクルージョンを使用"
+  },
+  "sodium.options.use_fog_occlusion.tooltip": {
+    "en": "If enabled, chunks which are determined to be fully hidden by fog effects will not be rendered, helping to improve performance. The improvement can be more dramatic when fog effects are heavier (such as while underwater), but it may cause undesirable visual artifacts between the sky and fog in some scenarios.",
+    "en_changed": false,
+    "ja": "有効にすると、霧のエフェクトで完全に隠れると判定されたチャンクが描画されなくなり、パフォーマンス向上に役立ちます。霧のエフェクトが濃い場合（水中など）はより大きな効果が得られますが、状況によっては空と霧の境界に望ましくない表示上の不具合が生じることがあります。"
+  },
+  "sodium.options.use_no_error_context.name": {
+    "en": "Use No Error Context",
+    "en_changed": false,
+    "ja": "エラーコンテキストを無効化"
+  },
+  "sodium.options.use_no_error_context.tooltip": {
+    "en": "When enabled, the OpenGL context will be created with error checking disabled. This slightly improves rendering performance, but it can make debugging sudden unexplained crashes much harder.",
+    "en_changed": false,
+    "ja": "有効にすると、エラーチェックを無効にした状態でOpenGLコンテキストが作成されます。描画パフォーマンスがわずかに向上しますが、原因不明の突然のクラッシュのデバッグが非常に困難になります。"
+  },
+  "sodium.options.use_persistent_mapping.name": {
+    "en": "Use Persistent Mapping",
+    "en_changed": false,
+    "ja": "永続マッピングを使用"
+  },
+  "sodium.options.use_persistent_mapping.tooltip": {
+    "en": "If enabled, a small amount of memory will be persistently mapped for speeding up chunk updates and entity rendering.\n\nRequires OpenGL 4.4 or ARB_buffer_storage.",
+    "en_changed": false,
+    "ja": "有効にすると、チャンク更新とエンティティ描画を高速化するために、少量のメモリが永続的にマッピングされます。\n\nOpenGL 4.4またはARB_buffer_storageが必要です。"
+  },
+  "sodium.options.v_sync.tooltip": {
+    "en": "If enabled, the game's frame rate will be synchronized to the monitor's refresh rate, making for a generally smoother experience at the expense of overall input latency. This setting might reduce performance if your system is too slow.",
+    "en_changed": false,
+    "ja": "有効にすると、ゲームのフレームレートがモニターのリフレッシュレートに同期され、全体的に滑らかな体験になりますが、入力遅延が増加します。システムの処理が追いつかない場合、このオプションはパフォーマンスを低下させる可能性があります。"
+  },
+  "sodium.options.view_bobbing.tooltip": {
+    "en": "If enabled, the player's view will sway and bob when moving around. Players who experience motion sickness while playing can benefit from disabling this.",
+    "en_changed": false,
+    "ja": "有効にすると、移動時にプレイヤーの視界が揺れます。プレイ中に乗り物酔いのような症状が出る方は、無効にすると楽になる場合があります。"
+  },
+  "sodium.options.view_distance.tooltip": {
+    "en": "The render distance controls how far away terrain will be rendered. Shorter distances mean that less terrain will be rendered, improving frame rates.",
+    "en_changed": false,
+    "ja": "描画距離は、どこまで遠くの地形を描画するかを制御します。距離を短くすると描画される地形が減り、フレームレートが向上します。"
+  },
+  "sodium.options.vignette.name": {
+    "en": "Vignette",
+    "en_changed": false,
+    "ja": "ビネット"
+  },
+  "sodium.options.vignette.tooltip": {
+    "en": "If enabled, a vignette effect will be rendered on the player's view. This is very unlikely to make a difference to frame rates unless you are fill-rate limited.",
+    "en_changed": false,
+    "ja": "有効にすると、プレイヤーの視界にビネット効果が描画されます。フィルレートがボトルネックになっていない限り、フレームレートにはほとんど影響しません。"
+  },
+  "sodium.options.weather_quality.tooltip": {
+    "en": "Controls the quality of rain and snow effects.",
+    "en_changed": false,
+    "ja": "雨や雪のエフェクトの品質を制御します。"
+  }
+}

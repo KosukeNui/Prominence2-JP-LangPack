@@ -1,0 +1,98 @@
+{
+  "block.transmog.transmogrification_table": {
+    "en": "Transmogrification Table",
+    "ja": "変容の台"
+  },
+  "item.transmog.void_fragment": {
+    "en": "Void Fragment",
+    "ja": "虚無の欠片"
+  },
+  "transmog.config.disable_during_pvp_duration": {
+    "en": "Disable During PvP",
+    "ja": "PvP中は無効化"
+  },
+  "transmog.config.disable_during_pvp_duration.label": {
+    "en": "%d Seconds",
+    "ja": "%d秒"
+  },
+  "transmog.config.disable_during_pvp_duration.tooltip": {
+    "en": "Temporarily disable rendering transmogs for a set amount of time if you hit or are hit by another player. Set to 0 to ignore PvP.",
+    "ja": "他のプレイヤーを攻撃した、または攻撃された場合、一定時間トランスモグの描画を一時的に無効化します。0に設定するとPvPを無視します。"
+  },
+  "transmog.config.render": {
+    "en": "Render Transmogs",
+    "ja": "トランスモグを描画"
+  },
+  "transmog.config.render.everywhere": {
+    "en": "In World & Inventory",
+    "ja": "ワールド＆インベントリ"
+  },
+  "transmog.config.render.everywhere.tooltip": {
+    "en": "Render transmogs in world, inventories and the hotbar. Items will look like the item they're transmogrified as even in your inventory (Hidden items will still show up as the original item in the inventory). This might get confusing!",
+    "ja": "ワールド・インベントリ・ホットバーでトランスモグを描画します。インベントリ内でもアイテムはトランスモグ先のアイテムのように見えます（非表示アイテムはインベントリでは元のアイテムとして表示されます）。混乱を招く可能性があります！"
+  },
+  "transmog.config.render.in_world": {
+    "en": "In World",
+    "ja": "ワールドのみ"
+  },
+  "transmog.config.render.in_world.tooltip": {
+    "en": "Render transmogs in world only. Items in inventories and the hotbar will look like the original item and only show their transmogrified appearance when held, equipped or otherwise rendered in the world. This is the default option.",
+    "ja": "ワールド内でのみトランスモグを描画します。インベントリやホットバー内のアイテムは元のアイテムのように見え、手に持つ・装備する等ワールド内で描画される時のみトランスモグ後の見た目を表示します。これがデフォルトのオプションです。"
+  },
+  "transmog.config.render.off": {
+    "en": "OFF",
+    "ja": "オフ"
+  },
+  "transmog.config.render.off.tooltip": {
+    "en": "Don't render transmogs in world or inventory, this effectively disables the mod on your client, only keeping tooltips in the inventory.",
+    "ja": "ワールドでもインベントリでもトランスモグを描画しません。これは実質的にクライアント上でMODを無効化し、インベントリでのツールチップのみ残します。"
+  },
+  "transmog.config.tooltip": {
+    "en": "Tooltip Detail Level",
+    "ja": "ツールチップの詳細レベル"
+  },
+  "transmog.config.tooltip.full": {
+    "en": "Full",
+    "ja": "詳細"
+  },
+  "transmog.config.tooltip.full.tooltip": {
+    "en": "Add the original tooltip of the appearance item that an item is transmogrified into to its tooltip. This is the default option.",
+    "ja": "アイテムがトランスモグされた見た目アイテムの元のツールチップをそのツールチップに追加します。これがデフォルトのオプションです。"
+  },
+  "transmog.config.tooltip.minimal": {
+    "en": "Minimal",
+    "ja": "最小限"
+  },
+  "transmog.config.tooltip.minimal.tooltip": {
+    "en": "Add the name of the appearance item that an item is transmogrified into to its tooltip.",
+    "ja": "アイテムがトランスモグされた見た目アイテムの名前をそのツールチップに追加します。"
+  },
+  "transmog.config.tooltip.none": {
+    "en": "None",
+    "ja": "なし"
+  },
+  "transmog.config.tooltip.none.tooltip": {
+    "en": "Don't add any info about an item being transmogrified to its tooltip at all.",
+    "ja": "アイテムがトランスモグされていることに関する情報を一切ツールチップに追加しません。"
+  },
+  "transmog.config_title": {
+    "en": "Transmog",
+    "ja": "Transmog"
+  },
+  "transmog.creative_tab": {
+    "en": "Transmog",
+    "ja": "Transmog"
+  },
+  "transmog.transmog_container": {
+    "en": "Transmogrify",
+    "ja": "トランスモグする"
+  },
+  "transmog.transmog_description": {
+    "en": "Transmogrified to:",
+    "ja": "トランスモグ先:"
+  },
+  "transmog.transmog_hidden": {
+    "en": "Hidden Item",
+    "ja": "非表示アイテム"
+  }
+}

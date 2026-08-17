@@ -1,0 +1,1373 @@
+{
+  "advancements.graveyard.black_bone_staff.description": {
+    "en": "Attain the Staff of Nortoq'gul.",
+    "en_changed": false,
+    "ja": "ノルトク'グルの杖を手に入れる"
+  },
+  "advancements.graveyard.black_bone_staff.title": {
+    "en": "Staff of Nortoq'gul",
+    "en_changed": false,
+    "ja": "ノルトク'グルの杖"
+  },
+  "advancements.graveyard.corruption.description": {
+    "en": "Obtain corruption from graves or graveyard mobs.",
+    "en_changed": false,
+    "ja": "汚れた抽出物を手に入れる"
+  },
+  "advancements.graveyard.corruption.title": {
+    "en": "Source of Evil",
+    "en_changed": false,
+    "ja": "邪悪の根源"
+  },
+  "advancements.graveyard.craft_coffin.description": {
+    "en": "Obtain a coffin.",
+    "en_changed": false,
+    "ja": "棺を手に入れる"
+  },
+  "advancements.graveyard.craft_coffin.title": {
+    "en": "Well prepared",
+    "en_changed": false,
+    "ja": "準備万端"
+  },
+  "advancements.graveyard.crypt.description": {
+    "en": "Find an underground crypt.",
+    "en_changed": false,
+    "ja": "地下納骨堂を見つける"
+  },
+  "advancements.graveyard.crypt.title": {
+    "en": "Into Darkness",
+    "en_changed": false,
+    "ja": "闇の中へ"
+  },
+  "advancements.graveyard.cyan_bone_staff.description": {
+    "en": "Attain the Staff of Mynakta'gul.",
+    "en_changed": false,
+    "ja": "マイナクタ'グルの杖を手に入れる"
+  },
+  "advancements.graveyard.cyan_bone_staff.title": {
+    "en": "Staff of Mynakta'gul",
+    "en_changed": false,
+    "ja": "マイナクタ'グルの杖"
+  },
+  "advancements.graveyard.dark_iron.description": {
+    "en": "Obtain a dark iron ingot.",
+    "en_changed": false,
+    "ja": "ダークアイアンインゴットを手に入れる"
+  },
+  "advancements.graveyard.dark_iron.title": {
+    "en": "Iron, but dark",
+    "en_changed": false,
+    "ja": "鉄だが、黒ずんでいる"
+  },
+  "advancements.graveyard.dead_tree.description": {
+    "en": "Discover the truth about the dead tree.",
+    "ja": "枯れ木の真実を発見する"
+  },
+  "advancements.graveyard.dead_tree.title": {
+    "en": "Hanging Tree",
+    "ja": "首吊りの木"
+  },
+  "advancements.graveyard.desert_graveyard.description": {
+    "en": "Find a desert graveyard.",
+    "en_changed": false,
+    "ja": "砂漠の墓地を見つける"
+  },
+  "advancements.graveyard.desert_graveyard.title": {
+    "en": "Dust, Sand and Bones",
+    "en_changed": false,
+    "ja": "塵と砂と、そして骨"
+  },
+  "advancements.graveyard.dim_light.description": {
+    "en": "Witness a wraith extinguish a light source.",
+    "en_changed": false,
+    "ja": "明かりを消すレイスの姿を目撃する"
+  },
+  "advancements.graveyard.dim_light.title": {
+    "en": "Who turned the lights off?",
+    "en_changed": false,
+    "ja": "明かりを消すのは誰？"
+  },
+  "advancements.graveyard.equip_coffin.description": {
+    "en": "Equip a Ghouling with a coffin or sarcophagus.",
+    "en_changed": false,
+    "ja": "グーリングに石棺や棺を装備させる"
+  },
+  "advancements.graveyard.equip_coffin.title": {
+    "en": "The dead shall serve",
+    "en_changed": false,
+    "ja": "死者は仕えるもの"
+  },
+  "advancements.graveyard.find_skeleton.description": {
+    "en": "Obtain a decorative skeleton.",
+    "en_changed": false,
+    "ja": "装飾に使えそうなスケルトンを手に入れる"
+  },
+  "advancements.graveyard.find_skeleton.title": {
+    "en": "Pseudo Archaeologist",
+    "en_changed": false,
+    "ja": "疑似考古学者"
+  },
+  "advancements.graveyard.giant_mushroom.description": {
+    "en": "Find a mutated mushroom on the mushroom islands.",
+    "en_changed": false,
+    "ja": "キノコ島で突然変異したキノコを見つける"
+  },
+  "advancements.graveyard.giant_mushroom.title": {
+    "en": "Corrupting the Paradise",
+    "en_changed": false,
+    "ja": "堕落する楽園"
+  },
+  "advancements.graveyard.haunted_house.description": {
+    "en": "Accept the invitation to the house in the woods.",
+    "en_changed": false,
+    "ja": "森に佇む家への招待を受ける"
+  },
+  "advancements.graveyard.haunted_house.title": {
+    "en": "Invitation to the Tea Party",
+    "en_changed": false,
+    "ja": "ティーパーティーのお誘い"
+  },
+  "advancements.graveyard.kill_acolyte_bone_dagger.description": {
+    "en": "Kill an acolyte with a bone dagger.",
+    "en_changed": false,
+    "ja": "信奉者を骨のダガーで倒す"
+  },
+  "advancements.graveyard.kill_acolyte_bone_dagger.title": {
+    "en": "Turning the tables",
+    "en_changed": false,
+    "ja": "逆転の発想"
+  },
+  "advancements.graveyard.kill_graveyard_mob.description": {
+    "en": "Kill a graveyard mob.",
+    "en_changed": false,
+    "ja": "墓地にいるモブを倒す"
+  },
+  "advancements.graveyard.kill_graveyard_mob.title": {
+    "en": "Stay dead",
+    "en_changed": false,
+    "ja": "まだ死んでる"
+  },
+  "advancements.graveyard.kill_horde.description": {
+    "en": "Decimate a graveyard horde, spawning at night.",
+    "en_changed": false,
+    "ja": "夜中に現れる墓地の大群を殲滅する"
+  },
+  "advancements.graveyard.kill_horde.title": {
+    "en": "Walking Dead",
+    "en_changed": false,
+    "ja": "ウォーキングデッド"
+  },
+  "advancements.graveyard.kill_while_blinded.description": {
+    "en": "Kill a nightmare while under the blindness effect.",
+    "en_changed": false,
+    "ja": "盲目効果中にナイトメアを倒す"
+  },
+  "advancements.graveyard.kill_while_blinded.title": {
+    "en": "Peekaboo, I (still) see you!",
+    "en_changed": false,
+    "ja": "いないいない..ばぁ！"
+  },
+  "advancements.graveyard.kill_wraith.description": {
+    "en": "Summon a wraith by desecrating its coffin.",
+    "en_changed": false,
+    "ja": "棺を荒らしてレイスを呼び出す"
+  },
+  "advancements.graveyard.kill_wraith.title": {
+    "en": "Taking from the Dead",
+    "en_changed": false,
+    "ja": "死者からの贈り物"
+  },
+  "advancements.graveyard.large_graveyard.description": {
+    "en": "Enter a large graveyard.",
+    "en_changed": false,
+    "ja": "大きな墓地を見つける"
+  },
+  "advancements.graveyard.large_graveyard.title": {
+    "en": "Disturbing the Dead II",
+    "en_changed": false,
+    "ja": "不穏なる死者 -II-"
+  },
+  "advancements.graveyard.lich_prison.description": {
+    "en": "Find the altar of the lich.",
+    "en_changed": false,
+    "ja": "不死の魔法使いの祭壇を見つける"
+  },
+  "advancements.graveyard.lich_prison.title": {
+    "en": "Cursed Island",
+    "en_changed": false,
+    "ja": "呪われた島"
+  },
+  "advancements.graveyard.lower_bone_staff.description": {
+    "en": "Collect the lower piece of the bone staff.",
+    "en_changed": false,
+    "ja": "骨の杖の下部分を回収する"
+  },
+  "advancements.graveyard.lower_bone_staff.title": {
+    "en": "Broken Parts I",
+    "en_changed": false,
+    "ja": "砕けたパーツ -I-"
+  },
+  "advancements.graveyard.medium_graveyard.description": {
+    "en": "Enter a medium graveyard.",
+    "en_changed": false,
+    "ja": "墓地を見つける"
+  },
+  "advancements.graveyard.medium_graveyard.title": {
+    "en": "Disturbing the Dead I",
+    "en_changed": false,
+    "ja": "不穏なる死者 -I-"
+  },
+  "advancements.graveyard.middle_bone_staff.description": {
+    "en": "Collect the middle piece of the bone staff.",
+    "en_changed": false,
+    "ja": "骨の杖の中心部分を回収する"
+  },
+  "advancements.graveyard.middle_bone_staff.title": {
+    "en": "Broken Parts II",
+    "en_changed": false,
+    "ja": "砕けたパーツ -II-"
+  },
+  "advancements.graveyard.purple_bone_staff.description": {
+    "en": "Attain the Staff of Xaphnok'gul.",
+    "en_changed": false,
+    "ja": "ザーフォノク'グルの杖を手に入れる"
+  },
+  "advancements.graveyard.purple_bone_staff.title": {
+    "en": "Staff of Xaphnok'gul",
+    "en_changed": false,
+    "ja": "ザーフォノク'グルの杖"
+  },
+  "advancements.graveyard.red_bone_staff.description": {
+    "en": "Attain the Staff of Azrata'gul.",
+    "en_changed": false,
+    "ja": "アズラータ'グルの杖を手に入れる"
+  },
+  "advancements.graveyard.red_bone_staff.title": {
+    "en": "Staff of Azrata'gul",
+    "en_changed": false,
+    "ja": "アズラータ'グルの杖"
+  },
+  "advancements.graveyard.root.description": {
+    "en": "Find a small grave.",
+    "en_changed": false,
+    "ja": "小さなお墓を見つける"
+  },
+  "advancements.graveyard.root.title": {
+    "en": "Gravedigger",
+    "en_changed": false,
+    "ja": "グレイブディガー"
+  },
+  "advancements.graveyard.summon_lich.description": {
+    "en": "Summon the Lich at an altar with a full vial of blood and all three bone staff pieces at night.",
+    "en_changed": false,
+    "ja": "夜中の祭壇に血入りのガラス瓶と骨の杖の断片３つを全て置いて、不死の魔法使いを召喚する"
+  },
+  "advancements.graveyard.summon_lich.title": {
+    "en": "Wrath of the Lich",
+    "en_changed": false,
+    "ja": "不死の怒り"
+  },
+  "advancements.graveyard.upper_bone_staff.description": {
+    "en": "Collect the upper piece of the bone staff.",
+    "en_changed": false,
+    "ja": "骨の杖の上部分を回収する"
+  },
+  "advancements.graveyard.upper_bone_staff.title": {
+    "en": "Broken Parts III",
+    "en_changed": false,
+    "ja": "砕けたパーツ -III-"
+  },
+  "advancements.graveyard.vial_of_blood.description": {
+    "en": "Collect blood from villagers, using an empty glass bottle and a bone dagger.",
+    "en_changed": false,
+    "ja": "ガラス瓶と骨のダガーを使って村人から血を集める"
+  },
+  "advancements.graveyard.vial_of_blood.title": {
+    "en": "Blood \"Donation\"",
+    "en_changed": false,
+    "ja": "血のドネーション"
+  },
+  "advancements.graveyard.visit_at_night.description": {
+    "en": "Sleep on a graveyard.",
+    "en_changed": false,
+    "ja": "墓地で眠る"
+  },
+  "advancements.graveyard.visit_at_night.title": {
+    "en": "Dreamcatcher",
+    "en_changed": false,
+    "ja": "ドリームキャッチャー"
+  },
+  "advancements.graveyard.white_bone_staff.description": {
+    "en": "Attain the Staff of Zatraq'gul.",
+    "en_changed": false,
+    "ja": "ザトラク'グルの杖を手に入れる"
+  },
+  "advancements.graveyard.white_bone_staff.title": {
+    "en": "Staff of Zatraq'gul",
+    "en_changed": false,
+    "ja": "ザトラク'グルの杖"
+  },
+  "biome.graveyard.ancient_dead_coral_reef": {
+    "en": "Ancient Dead Coral Reef",
+    "en_changed": false,
+    "ja": "死滅したサンゴの暗礁地帯"
+  },
+  "biome.graveyard.eroded_haunted_forest": {
+    "en": "Eroded Haunted Forest",
+    "en_changed": false,
+    "ja": "侵食したホーンテッドフォレスト"
+  },
+  "biome.graveyard.haunted_forest": {
+    "en": "Haunted Forest",
+    "en_changed": false,
+    "ja": "ホーンテッドフォレスト"
+  },
+  "biome.graveyard.haunted_lakes": {
+    "en": "Haunted Lakes",
+    "en_changed": false,
+    "ja": "取り憑かれた湖"
+  },
+  "block.graveyard.acacia_coffin": {
+    "en": "Acacia Coffin",
+    "en_changed": false,
+    "ja": "アカシアの棺"
+  },
+  "block.graveyard.altar": {
+    "en": "Altar",
+    "en_changed": false,
+    "ja": "祭壇"
+  },
+  "block.graveyard.altar_center": {
+    "en": "Corrupted Deepslate Center",
+    "en_changed": false,
+    "ja": "中心の汚された深層岩"
+  },
+  "block.graveyard.altar_corner": {
+    "en": "Corrupted Deepslate Corner",
+    "en_changed": false,
+    "ja": "隅の汚された深層岩"
+  },
+  "block.graveyard.altar_side": {
+    "en": "Corrupted Deepslate Side",
+    "en_changed": false,
+    "ja": "側面の汚された深層岩"
+  },
+  "block.graveyard.bamboo_coffin": {
+    "en": "Bamboo Coffin",
+    "ja": "竹の棺"
+  },
+  "block.graveyard.birch_coffin": {
+    "en": "Birch Coffin",
+    "en_changed": false,
+    "ja": "シラカバの棺"
+  },
+  "block.graveyard.black_urn": {
+    "en": "Black Glazed Urn",
+    "en_changed": false,
+    "ja": "黒色の彩釉された埋葬壺"
+  },
+  "block.graveyard.blackstone_gravestone": {
+    "en": "Blackstone Gravestone",
+    "en_changed": false,
+    "ja": "ブラックストーンの墓石"
+  },
+  "block.graveyard.blue_urn": {
+    "en": "Blue Glazed Urn",
+    "en_changed": false,
+    "ja": "青色の彩釉された埋葬壺"
+  },
+  "block.graveyard.bone_remains": {
+    "en": "Defeated Skeleton",
+    "en_changed": false,
+    "ja": "敗れたスケルトン"
+  },
+  "block.graveyard.bricks_gravestone": {
+    "en": "Bricks Gravestone",
+    "en_changed": false,
+    "ja": "レンガの墓石"
+  },
+  "block.graveyard.brown_urn": {
+    "en": "Brown Glazed Urn",
+    "en_changed": false,
+    "ja": "茶色の彩釉された埋葬壺"
+  },
+  "block.graveyard.candle_holder": {
+    "en": "Candle Holder",
+    "en_changed": false,
+    "ja": "ろうそく立て"
+  },
+  "block.graveyard.cherry_coffin": {
+    "en": "Cherry Coffin",
+    "ja": "サクラの棺"
+  },
+  "block.graveyard.cobblestone_gravestone": {
+    "en": "Cobblestone Gravestone",
+    "en_changed": false,
+    "ja": "丸石の墓石"
+  },
+  "block.graveyard.cracked_blackstone_gravestone": {
+    "en": "Cracked Polished Blackstone Gravestone",
+    "en_changed": false,
+    "ja": "ひび割れたブラックストーンの墓石"
+  },
+  "block.graveyard.creeper_skeleton": {
+    "en": "Creeper Skeleton",
+    "en_changed": false,
+    "ja": "クリーパーの骨"
+  },
+  "block.graveyard.crimson_coffin": {
+    "en": "Crimson Coffin",
+    "en_changed": false,
+    "ja": "真紅の棺"
+  },
+  "block.graveyard.cyan_urn": {
+    "en": "Cyan Glazed Urn",
+    "en_changed": false,
+    "ja": "青緑色の彩釉された埋葬壺"
+  },
+  "block.graveyard.dark_iron_bars": {
+    "en": "Dark Iron Bars",
+    "en_changed": false,
+    "ja": "ダークアイアンの格子"
+  },
+  "block.graveyard.dark_iron_block": {
+    "en": "Dark Iron Block",
+    "en_changed": false,
+    "ja": "ダークアイアンブロック"
+  },
+  "block.graveyard.dark_iron_door": {
+    "en": "Dark Iron Door",
+    "en_changed": false,
+    "ja": "ダークアイアンのドア"
+  },
+  "block.graveyard.dark_iron_trapdoor": {
+    "en": "Dark Iron Trapdoor",
+    "en_changed": false,
+    "ja": "ダークアイアンのトラップドア"
+  },
+  "block.graveyard.dark_oak_coffin": {
+    "en": "Dark Oak Coffin",
+    "en_changed": false,
+    "ja": "ダークオークの棺"
+  },
+  "block.graveyard.deepslate_gravestone": {
+    "en": "Deepslate Gravestone",
+    "en_changed": false,
+    "ja": "深層岩の墓石"
+  },
+  "block.graveyard.fire_brazier": {
+    "en": "Fire Brazier",
+    "en_changed": false,
+    "ja": "火鉢"
+  },
+  "block.graveyard.gilded_blackstone_gravestone": {
+    "en": "Gilded Blackstone Gravestone",
+    "ja": "金箔ブラックストーンの墓石"
+  },
+  "block.graveyard.gravestone": {
+    "en": "Polished Basalt Gravestone",
+    "en_changed": false,
+    "ja": "磨かれた玄武岩の墓石"
+  },
+  "block.graveyard.gray_urn": {
+    "en": "Gray Glazed Urn",
+    "en_changed": false,
+    "ja": "灰色の彩釉された埋葬壺"
+  },
+  "block.graveyard.green_urn": {
+    "en": "Green Glazed Urn",
+    "en_changed": false,
+    "ja": "緑色の彩釉された埋葬壺"
+  },
+  "block.graveyard.hanged_skeleton": {
+    "en": "Hanged Skeleton",
+    "ja": "吊るされたスケルトン"
+  },
+  "block.graveyard.hanged_wither_skeleton": {
+    "en": "Hanged Wither Skeleton",
+    "ja": "吊るされたウィザースケルトン"
+  },
+  "block.graveyard.jungle_coffin": {
+    "en": "Jungle Coffin",
+    "en_changed": false,
+    "ja": "ジャングルの棺"
+  },
+  "block.graveyard.laterally_lying_skeleton": {
+    "en": "Laterally Lying Skeleton",
+    "en_changed": false,
+    "ja": "横向きに倒れるスケルトン"
+  },
+  "block.graveyard.laterally_lying_wither_skeleton": {
+    "en": "Laterally Lying Wither Skeleton",
+    "en_changed": false,
+    "ja": "横向きに倒れるウィザースケルトン"
+  },
+  "block.graveyard.leaning_skeleton": {
+    "en": "Leaning Skeleton",
+    "en_changed": false,
+    "ja": "もたれかかるスケルトン"
+  },
+  "block.graveyard.leaning_wither_skeleton": {
+    "en": "Leaning Wither Skeleton",
+    "en_changed": false,
+    "ja": "もたれかかるウィザースケルトンスケルトン"
+  },
+  "block.graveyard.light_blue_urn": {
+    "en": "Light Blue Glazed Urn",
+    "en_changed": false,
+    "ja": "空色の彩釉された埋葬壺"
+  },
+  "block.graveyard.light_gray_urn": {
+    "en": "Light Gray Glazed Urn",
+    "en_changed": false,
+    "ja": "薄灰色の彩釉された埋葬壺"
+  },
+  "block.graveyard.lime_urn": {
+    "en": "Lime Glazed Urn",
+    "en_changed": false,
+    "ja": "黄緑色の彩釉された埋葬壺"
+  },
+  "block.graveyard.lower_bone_staff": {
+    "en": "Ominous Bone Staff Fragment",
+    "en_changed": false,
+    "ja": "不吉なる骨の杖の断片"
+  },
+  "block.graveyard.lying_skeleton": {
+    "en": "Lying Skeleton",
+    "en_changed": false,
+    "ja": "あお向けのスケルトン"
+  },
+  "block.graveyard.lying_wither_skeleton": {
+    "en": "Lying Wither Skeleton",
+    "en_changed": false,
+    "ja": "あお向けのウィザースケルトンスケルトン"
+  },
+  "block.graveyard.magenta_urn": {
+    "en": "Magenta Glazed Urn",
+    "en_changed": false,
+    "ja": "赤紫色の彩釉された埋葬壺"
+  },
+  "block.graveyard.mangrove_coffin": {
+    "en": "Mangrove Coffin",
+    "en_changed": false,
+    "ja": "マングローブの棺"
+  },
+  "block.graveyard.middle_bone_staff": {
+    "en": "Ominous Bone Staff Fragment",
+    "en_changed": false,
+    "ja": "不吉なる骨の杖の断片"
+  },
+  "block.graveyard.mossy_cobblestone_gravestone": {
+    "en": "Mossy Cobblestone Gravestone",
+    "en_changed": false,
+    "ja": "苔むした丸石の墓石"
+  },
+  "block.graveyard.mossy_stone_bricks_gravestone": {
+    "en": "Mossy Stone Bricks Gravestone",
+    "en_changed": false,
+    "ja": "苔むした石レンガの墓石"
+  },
+  "block.graveyard.oak_coffin": {
+    "en": "Oak Coffin",
+    "en_changed": false,
+    "ja": "オークの棺"
+  },
+  "block.graveyard.orange_urn": {
+    "en": "Orange Glazed Urn",
+    "en_changed": false,
+    "ja": "橙色の彩釉された埋葬壺"
+  },
+  "block.graveyard.ossuary": {
+    "en": "Ossuary",
+    "ja": "納骨堂"
+  },
+  "block.graveyard.pedestal": {
+    "en": "Small Pillar",
+    "ja": "小さな柱"
+  },
+  "block.graveyard.pink_urn": {
+    "en": "Pink Glazed Urn",
+    "en_changed": false,
+    "ja": "桃色の彩釉された埋葬壺"
+  },
+  "block.graveyard.purple_urn": {
+    "en": "Purple Glazed Urn",
+    "en_changed": false,
+    "ja": "紫色の彩釉された埋葬壺"
+  },
+  "block.graveyard.quartz_bricks_gravestone": {
+    "en": "Quartz Bricks Gravestone",
+    "ja": "クォーツレンガの墓石"
+  },
+  "block.graveyard.red_sandstone_gravestone": {
+    "en": "Red Sandstone Gravestone",
+    "ja": "赤い砂岩の墓石"
+  },
+  "block.graveyard.red_urn": {
+    "en": "Red Glazed Urn",
+    "en_changed": false,
+    "ja": "赤色の彩釉された埋葬壺"
+  },
+  "block.graveyard.sandstone_gravestone": {
+    "en": "Sandstone Gravestone",
+    "ja": "砂岩の墓石"
+  },
+  "block.graveyard.sarcophagus": {
+    "en": "Sarcophagus",
+    "en_changed": false,
+    "ja": "石棺"
+  },
+  "block.graveyard.skeleton_hand": {
+    "en": "Skeleton Hand",
+    "en_changed": false,
+    "ja": "スケルトンの手"
+  },
+  "block.graveyard.skull_on_pike": {
+    "en": "Skull on Pike",
+    "en_changed": false,
+    "ja": "串刺しの頭蓋"
+  },
+  "block.graveyard.skull_pile": {
+    "en": "Skull Pile",
+    "en_changed": false,
+    "ja": "頭蓋骨の山"
+  },
+  "block.graveyard.skull_with_rib_cage": {
+    "en": "Skull and Rib Cage",
+    "en_changed": false,
+    "ja": "頭蓋とあばら"
+  },
+  "block.graveyard.small_black_urn": {
+    "en": "Small Black Urn",
+    "en_changed": false,
+    "ja": "黒色の小さな埋葬壺"
+  },
+  "block.graveyard.small_blue_urn": {
+    "en": "Small Blue Urn",
+    "en_changed": false,
+    "ja": "青色の小さな埋葬壺"
+  },
+  "block.graveyard.small_brown_urn": {
+    "en": "Small Brown Urn",
+    "en_changed": false,
+    "ja": "茶色の小さな埋葬壺"
+  },
+  "block.graveyard.small_cyan_urn": {
+    "en": "Small Cyan Urn",
+    "en_changed": false,
+    "ja": "青緑色の小さな埋葬壺"
+  },
+  "block.graveyard.small_gray_urn": {
+    "en": "Small Gray Urn",
+    "en_changed": false,
+    "ja": "灰色の小さな埋葬壺"
+  },
+  "block.graveyard.small_green_urn": {
+    "en": "Small Green Urn",
+    "en_changed": false,
+    "ja": "緑色の小さな埋葬壺"
+  },
+  "block.graveyard.small_light_blue_urn": {
+    "en": "Small Light Blue Urn",
+    "en_changed": false,
+    "ja": "空色の小さな埋葬壺"
+  },
+  "block.graveyard.small_light_gray_urn": {
+    "en": "Small Light Gray Urn",
+    "en_changed": false,
+    "ja": "薄灰色の小さな埋葬壺"
+  },
+  "block.graveyard.small_lime_urn": {
+    "en": "Small Lime Urn",
+    "en_changed": false,
+    "ja": "黄緑色の小さな埋葬壺"
+  },
+  "block.graveyard.small_magenta_urn": {
+    "en": "Small Magenta Urn",
+    "en_changed": false,
+    "ja": "赤紫色の小さな埋葬壺"
+  },
+  "block.graveyard.small_orange_urn": {
+    "en": "Small Orange Urn",
+    "en_changed": false,
+    "ja": "橙色の小さな埋葬壺"
+  },
+  "block.graveyard.small_pink_urn": {
+    "en": "Small Pink Urn",
+    "en_changed": false,
+    "ja": "桃色の小さな埋葬壺"
+  },
+  "block.graveyard.small_purple_urn": {
+    "en": "Small Purple Urn",
+    "en_changed": false,
+    "ja": "紫色の小さな埋葬壺"
+  },
+  "block.graveyard.small_red_urn": {
+    "en": "Small Red Urn",
+    "en_changed": false,
+    "ja": "赤色の小さな埋葬壺"
+  },
+  "block.graveyard.small_white_urn": {
+    "en": "Small White Urn",
+    "en_changed": false,
+    "ja": "白色の小さな埋葬壺"
+  },
+  "block.graveyard.small_yellow_urn": {
+    "en": "Small Yellow Urn",
+    "en_changed": false,
+    "ja": "黄色の小さな埋葬壺"
+  },
+  "block.graveyard.soul_fire_brazier": {
+    "en": "Soul Fire Brazier",
+    "en_changed": false,
+    "ja": "魂の火鉢"
+  },
+  "block.graveyard.spruce_coffin": {
+    "en": "Spruce Coffin",
+    "en_changed": false,
+    "ja": "トウヒの棺"
+  },
+  "block.graveyard.stone_bricks_gravestone": {
+    "en": "Stone Bricks Gravestone",
+    "en_changed": false,
+    "ja": "石レンガの墓石"
+  },
+  "block.graveyard.tg_andesite": {
+    "en": "Andesite",
+    "en_changed": false,
+    "ja": "安山岩"
+  },
+  "block.graveyard.tg_coarse_dirt": {
+    "en": "Coarse Dirt",
+    "en_changed": false,
+    "ja": "粗い土"
+  },
+  "block.graveyard.tg_deepslate": {
+    "en": "Deepslate",
+    "en_changed": false,
+    "ja": "深層岩"
+  },
+  "block.graveyard.tg_diorite": {
+    "en": "Diorite",
+    "en_changed": false,
+    "ja": "閃緑岩"
+  },
+  "block.graveyard.tg_dirt": {
+    "en": "Dirt",
+    "en_changed": false,
+    "ja": "土"
+  },
+  "block.graveyard.tg_granite": {
+    "en": "Granite",
+    "en_changed": false,
+    "ja": "花崗岩"
+  },
+  "block.graveyard.tg_grass_block": {
+    "en": "Grass Block",
+    "en_changed": false,
+    "ja": "草ブロック"
+  },
+  "block.graveyard.tg_moss_block": {
+    "en": "Moss Block",
+    "en_changed": false,
+    "ja": "苔"
+  },
+  "block.graveyard.tg_podzol": {
+    "en": "Podzol",
+    "en_changed": false,
+    "ja": "ポドゾル"
+  },
+  "block.graveyard.tg_rooted_dirt": {
+    "en": "Rooted Dirt",
+    "en_changed": false,
+    "ja": "根付いた土"
+  },
+  "block.graveyard.tg_stone": {
+    "en": "Stone",
+    "en_changed": false,
+    "ja": "石"
+  },
+  "block.graveyard.tg_tuff": {
+    "en": "Tuff",
+    "en_changed": false,
+    "ja": "凝灰岩"
+  },
+  "block.graveyard.torso_pile": {
+    "en": "Torso Pile",
+    "en_changed": false,
+    "ja": "骨の塊"
+  },
+  "block.graveyard.upper_bone_staff": {
+    "en": "Ominous Bone Staff Fragment",
+    "en_changed": false,
+    "ja": "不吉なる骨の杖の断片"
+  },
+  "block.graveyard.vase_block": {
+    "en": "Ceramics",
+    "en_changed": false,
+    "ja": "陶器"
+  },
+  "block.graveyard.warped_coffin": {
+    "en": "Warped Coffin",
+    "en_changed": false,
+    "ja": "歪んだ棺"
+  },
+  "block.graveyard.white_urn": {
+    "en": "White Glazed Urn",
+    "en_changed": false,
+    "ja": "白色の彩釉された埋葬壺"
+  },
+  "block.graveyard.wither_bone_remains": {
+    "en": "Defeated Wither Skeleton",
+    "en_changed": false,
+    "ja": "敗れたウィザースケルトン"
+  },
+  "block.graveyard.wither_skeleton_hand": {
+    "en": "Wither Skeleton Hand",
+    "en_changed": false,
+    "ja": "ウィザースケルトンの手"
+  },
+  "block.graveyard.wither_skull_on_pike": {
+    "en": "Wither Skull on Pike",
+    "en_changed": false,
+    "ja": "串刺しのウィザースケルトンの頭蓋"
+  },
+  "block.graveyard.wither_skull_pile": {
+    "en": "Wither Skull Pile",
+    "en_changed": false,
+    "ja": "ウィザースケルトンの頭蓋骨の山"
+  },
+  "block.graveyard.wither_skull_with_rib_cage": {
+    "en": "Wither Skull and Rib Cage",
+    "en_changed": false,
+    "ja": "ウィザースケルトンの頭蓋とあばら"
+  },
+  "block.graveyard.wither_torso_pile": {
+    "en": "Wither Torso Pile",
+    "en_changed": false,
+    "ja": "黒い骨の塊"
+  },
+  "block.graveyard.yellow_urn": {
+    "en": "Yellow Glazed Urn",
+    "en_changed": false,
+    "ja": "黄色の彩釉された埋葬壺"
+  },
+  "container.coffin": {
+    "en": "Coffin",
+    "en_changed": false,
+    "ja": "棺"
+  },
+  "container.ossuary": {
+    "en": "Ossuary",
+    "ja": "納骨堂"
+  },
+  "container.sarcophagus": {
+    "en": "Sarcophagus",
+    "en_changed": false,
+    "ja": "石棺"
+  },
+  "container.urn": {
+    "en": "Urn",
+    "en_changed": false,
+    "ja": "埋葬壺"
+  },
+  "entity.graveyard.acolyte": {
+    "en": "Acolyte",
+    "en_changed": false,
+    "ja": "信奉者"
+  },
+  "entity.graveyard.corrupted_pillager": {
+    "en": "Corrupted Pillager",
+    "en_changed": false,
+    "ja": " 汚されたピリジャー"
+  },
+  "entity.graveyard.corrupted_vindicator": {
+    "en": "Corrupted Vindicator",
+    "en_changed": false,
+    "ja": "汚されたヴィンディケーター"
+  },
+  "entity.graveyard.ghoul": {
+    "en": "Ghoul",
+    "en_changed": false,
+    "ja": "グール"
+  },
+  "entity.graveyard.ghouling": {
+    "en": "Ghouling",
+    "en_changed": false,
+    "ja": "グーリング"
+  },
+  "entity.graveyard.ghouling.kill": {
+    "en": "Me make it stop moving!",
+    "ja": "動かなくしてやる！"
+  },
+  "entity.graveyard.ghouling.nowait": {
+    "en": "I follow.",
+    "ja": "ついていく。"
+  },
+  "entity.graveyard.ghouling.obey": {
+    "en": "I don't obey your orders, you are no master of mine!",
+    "ja": "俺はお前の命令には従わない、お前は俺の主じゃない！"
+  },
+  "entity.graveyard.ghouling.respawn": {
+    "en": "Death... is a mere inconvenience.",
+    "ja": "死など...些細な不便に過ぎん。"
+  },
+  "entity.graveyard.ghouling.spawn": {
+    "en": "I hear and obey...",
+    "ja": "聞き入れ、従おう..."
+  },
+  "entity.graveyard.ghouling.wait": {
+    "en": "I shall stay here.",
+    "ja": "ここに留まろう。"
+  },
+  "entity.graveyard.lich": {
+    "en": "Corrupted Champion",
+    "en_changed": false,
+    "ja": "堕落した英雄"
+  },
+  "entity.graveyard.nameless_hanged": {
+    "en": "Nameless Hanged",
+    "ja": "名も無き縊死者"
+  },
+  "entity.graveyard.nameless_hanged.wait": {
+    "en": "Yes, I see you... But let me enjoy the sun for once. Come back at night.",
+    "ja": "ああ、お前が見えている...だが、一度だけ日の光を楽しませてくれ。夜にまた来い。"
+  },
+  "entity.graveyard.nightmare": {
+    "en": "Nightmare",
+    "en_changed": false,
+    "ja": "ナイトメア"
+  },
+  "entity.graveyard.reaper": {
+    "en": "Reaper",
+    "en_changed": false,
+    "ja": "リーパー"
+  },
+  "entity.graveyard.revenant": {
+    "en": "Revenant",
+    "en_changed": false,
+    "ja": "レヴナント"
+  },
+  "entity.graveyard.skeleton_creeper": {
+    "en": "Skeleton Creeper",
+    "en_changed": false,
+    "ja": "スケルトンクリーパー"
+  },
+  "entity.graveyard.wraith": {
+    "en": "Wraith",
+    "en_changed": false,
+    "ja": "レイス"
+  },
+  "gravestone.edit": {
+    "en": "Edit Gravestone",
+    "ja": "墓石を編集"
+  },
+  "item.graveyard.acacia_coffin": {
+    "en": "Acacia Coffin",
+    "en_changed": false,
+    "ja": "アカシアの棺"
+  },
+  "item.graveyard.acolyte_spawn_egg": {
+    "en": "Acolyte Spawn Egg",
+    "en_changed": false,
+    "ja": "信奉者のスポーンエッグ"
+  },
+  "item.graveyard.bamboo_coffin": {
+    "en": "Bamboo Coffin",
+    "ja": "竹の棺"
+  },
+  "item.graveyard.birch_coffin": {
+    "en": "Birch Coffin",
+    "en_changed": false,
+    "ja": "シラカバの棺"
+  },
+  "item.graveyard.black_bone_staff": {
+    "en": "Staff of Nortoq'gul",
+    "en_changed": false,
+    "ja": "ノルトク'グルの杖"
+  },
+  "item.graveyard.bone_dagger": {
+    "en": "Bone Dagger",
+    "en_changed": false,
+    "ja": "骨のダガー"
+  },
+  "item.graveyard.cherry_coffin": {
+    "en": "Cherry Coffin",
+    "ja": "サクラの棺"
+  },
+  "item.graveyard.corrupted_pillager_spawn_egg": {
+    "en": "Corrupted Pillager Spawn Egg",
+    "en_changed": false,
+    "ja": "汚されたピリジャーのスポーンエッグ"
+  },
+  "item.graveyard.corrupted_vindicator_spawn_egg": {
+    "en": "Corrupted Vindicator Spawn Egg",
+    "en_changed": false,
+    "ja": "汚されたヴィンディケーターのスポーンエッグ"
+  },
+  "item.graveyard.corruption": {
+    "en": "Corruption",
+    "en_changed": false,
+    "ja": "汚れた抽出物"
+  },
+  "item.graveyard.crimson_coffin": {
+    "en": "Crimson Coffin",
+    "en_changed": false,
+    "ja": "真紅の棺"
+  },
+  "item.graveyard.cyan_bone_staff": {
+    "en": "Staff of Mynakta'gul",
+    "en_changed": false,
+    "ja": "マイナクタ'グルの杖"
+  },
+  "item.graveyard.dark_iron_ingot": {
+    "en": "Dark Iron Ingot",
+    "en_changed": false,
+    "ja": "ダークアイアンインゴット"
+  },
+  "item.graveyard.dark_oak_coffin": {
+    "en": "Dark Oak Coffin",
+    "en_changed": false,
+    "ja": "ダークオークの棺"
+  },
+  "item.graveyard.ghoul_spawn_egg": {
+    "en": "Ghoul Spawn Egg",
+    "en_changed": false,
+    "ja": "グールのスポーンエッグ"
+  },
+  "item.graveyard.incarnated_evil_music_disc": {
+    "en": "\"Incarnated Evil\" by Rotch Gwylt",
+    "ja": "「Incarnated Evil」 by Rotch Gwylt"
+  },
+  "item.graveyard.incarnated_evil_music_disc.desc": {
+    "en": "\"Incarnated Evil\" by Rotch Gwylt",
+    "ja": "「Incarnated Evil」 by Rotch Gwylt"
+  },
+  "item.graveyard.jungle_coffin": {
+    "en": "Jungle Coffin",
+    "en_changed": false,
+    "ja": "ジャングルの棺"
+  },
+  "item.graveyard.lich_spawn_egg": {
+    "en": "Corrupted Champion Spawn Egg",
+    "ja": "堕落せし覇者のスポーンエッグ"
+  },
+  "item.graveyard.mangrove_coffin": {
+    "en": "Mangrove Coffin",
+    "en_changed": false,
+    "ja": "マングローブの棺"
+  },
+  "item.graveyard.nameless_hanged_spawn_egg": {
+    "en": "Nameless Hanged Spawn Egg",
+    "ja": "名も無き縊死者のスポーンエッグ"
+  },
+  "item.graveyard.nightmare_spawn_egg": {
+    "en": "Nightmare Spawn Egg",
+    "en_changed": false,
+    "ja": "ナイトメアのスポーンエッグ"
+  },
+  "item.graveyard.oak_coffin": {
+    "en": "Oak Coffin",
+    "en_changed": false,
+    "ja": "オークの棺"
+  },
+  "item.graveyard.purple_bone_staff": {
+    "en": "Staff of Xaphnok'gul",
+    "en_changed": false,
+    "ja": "ザーフォノク'グルの杖"
+  },
+  "item.graveyard.reaper_spawn_egg": {
+    "en": "Reaper Spawn Egg",
+    "en_changed": false,
+    "ja": "リーパーのスポーンエッグ"
+  },
+  "item.graveyard.red_bone_staff": {
+    "en": "Staff of Azrata'gul",
+    "en_changed": false,
+    "ja": "アズラータ'グルの杖"
+  },
+  "item.graveyard.revenant_spawn_egg": {
+    "en": "Revenant Spawn Egg",
+    "en_changed": false,
+    "ja": "レヴナントのスポーンエッグ"
+  },
+  "item.graveyard.sarcophagus": {
+    "en": "Sarcophagus",
+    "en_changed": false,
+    "ja": "石棺"
+  },
+  "item.graveyard.skeleton_creeper_spawn_egg": {
+    "en": "Skeleton Creeper Spawn Egg",
+    "en_changed": false,
+    "ja": "スケルトンクリーパーのスポーンエッグ"
+  },
+  "item.graveyard.spruce_coffin": {
+    "en": "Spruce Coffin",
+    "en_changed": false,
+    "ja": "トウヒの棺"
+  },
+  "item.graveyard.vial_of_blood": {
+    "en": "Vial of Blood",
+    "en_changed": false,
+    "ja": "血入りのガラス瓶"
+  },
+  "item.graveyard.warped_coffin": {
+    "en": "Warped Coffin",
+    "en_changed": false,
+    "ja": "歪んだ棺"
+  },
+  "item.graveyard.white_bone_staff": {
+    "en": "Staff of Zatraq'gul",
+    "en_changed": false,
+    "ja": "ザトラク'グルの杖"
+  },
+  "item.graveyard.wraith_spawn_egg": {
+    "en": "Wraith Spawn Egg",
+    "en_changed": false,
+    "ja": "レイスのスポーンエッグ"
+  },
+  "itemGroup.graveyard.group": {
+    "en": "The Graveyard",
+    "ja": "The Graveyard"
+  },
+  "subtitles.block.graveyard.altar.ambient": {
+    "en": "Altar hums",
+    "ja": "祭壇が唸る"
+  },
+  "subtitles.block.graveyard.bone.ambient": {
+    "en": "Bone Staff whispers",
+    "ja": "骨の杖がささやく"
+  },
+  "subtitles.block.graveyard.bone.placed": {
+    "en": "Bone Staff echoes",
+    "ja": "骨の杖が反響する"
+  },
+  "subtitles.block.graveyard.coffin.close": {
+    "en": "Coffin closes",
+    "ja": "棺が閉まる"
+  },
+  "subtitles.block.graveyard.coffin.open": {
+    "en": "Coffin creaks open",
+    "ja": "棺がきしみながら開く"
+  },
+  "subtitles.block.graveyard.ossuary.open": {
+    "en": "Ossuary opens",
+    "ja": "納骨堂が開く"
+  },
+  "subtitles.block.graveyard.sarcophagus.use": {
+    "en": "Sarcophagus lid drags",
+    "ja": "石棺の蓋が引きずられる"
+  },
+  "subtitles.block.graveyard.urn.close": {
+    "en": "Urn closes",
+    "ja": "骨壺が閉まる"
+  },
+  "subtitles.block.graveyard.urn.open": {
+    "en": "Urn opens",
+    "ja": "骨壺が開く"
+  },
+  "subtitles.entity.graveyard.acolyte.ambient": {
+    "en": "Acolyte breaths",
+    "ja": "信奉者が息をする"
+  },
+  "subtitles.entity.graveyard.acolyte.death": {
+    "en": "Acolyte dies",
+    "ja": "信奉者が死ぬ"
+  },
+  "subtitles.entity.graveyard.acolyte.hurt": {
+    "en": "Acolyte hurts",
+    "ja": "信奉者がダメージを受ける"
+  },
+  "subtitles.entity.graveyard.corrupted_illager.ambient": {
+    "en": "Corrupted Illager breaths",
+    "ja": "堕落したイラガーが息をする"
+  },
+  "subtitles.entity.graveyard.corrupted_illager.death": {
+    "en": "Corrupted Illager dies a second time",
+    "ja": "堕落したイラガーが再び死ぬ"
+  },
+  "subtitles.entity.graveyard.corrupted_illager.hurt": {
+    "en": "Corrupted Illager hurts",
+    "ja": "堕落したイラガーがダメージを受ける"
+  },
+  "subtitles.entity.graveyard.corrupted_illager.step": {
+    "en": "Corrupted Illager steps",
+    "ja": "堕落したイラガーが歩く"
+  },
+  "subtitles.entity.graveyard.ghoul.ambient": {
+    "en": "Ghoul groans",
+    "ja": "グールがうめく"
+  },
+  "subtitles.entity.graveyard.ghoul.death": {
+    "en": "Ghoul dies",
+    "ja": "グールが死ぬ"
+  },
+  "subtitles.entity.graveyard.ghoul.hurt": {
+    "en": "Ghoul hurts",
+    "ja": "グールがダメージを受ける"
+  },
+  "subtitles.entity.graveyard.ghoul.roar": {
+    "en": "Ghoul roars",
+    "ja": "グールが咆哮する"
+  },
+  "subtitles.entity.graveyard.ghoul.step": {
+    "en": "Ghoul steps",
+    "ja": "グールが歩く"
+  },
+  "subtitles.entity.graveyard.ghouling.ambient": {
+    "en": "Ghouling groans",
+    "ja": "グーリングがうめく"
+  },
+  "subtitles.entity.graveyard.ghouling.attack": {
+    "en": "Ghouling attacks",
+    "ja": "グーリングが攻撃する"
+  },
+  "subtitles.entity.graveyard.ghouling.death": {
+    "en": "Ghouling dies",
+    "ja": "グーリングが死ぬ"
+  },
+  "subtitles.entity.graveyard.ghouling.groan": {
+    "en": "Ghouling groans",
+    "ja": "グーリングがうめく"
+  },
+  "subtitles.entity.graveyard.ghouling.hurt": {
+    "en": "Ghouling hurts",
+    "ja": "グーリングがダメージを受ける"
+  },
+  "subtitles.entity.graveyard.ghouling.spawn": {
+    "en": "Ghouling emerges",
+    "ja": "グーリングが出現する"
+  },
+  "subtitles.entity.graveyard.ghouling.step": {
+    "en": "Ghouling steps",
+    "ja": "グーリングが歩く"
+  },
+  "subtitles.entity.graveyard.lich.corpse_spell": {
+    "en": "Corrupted Champion summons corpses",
+    "ja": "堕落せし覇者が死体を召喚する"
+  },
+  "subtitles.entity.graveyard.lich.death": {
+    "en": "Corrupted Champion breaks down",
+    "ja": "堕落せし覇者が崩れ落ちる"
+  },
+  "subtitles.entity.graveyard.lich.heal": {
+    "en": "Corrupted Champion murmurs healing spell",
+    "ja": "堕落せし覇者が回復の呪文をつぶやく"
+  },
+  "subtitles.entity.graveyard.lich.hunt": {
+    "en": "Corrupted Champion hunts",
+    "ja": "堕落せし覇者が狩る"
+  },
+  "subtitles.entity.graveyard.lich.hurt": {
+    "en": "Corrupted Champion hurts",
+    "ja": "堕落せし覇者がダメージを受ける"
+  },
+  "subtitles.entity.graveyard.lich.idle": {
+    "en": "Corrupted Champion whispers",
+    "ja": "堕落せし覇者がささやく"
+  },
+  "subtitles.entity.graveyard.lich.levitation": {
+    "en": "Corrupted Champion casts spell",
+    "ja": "堕落せし覇者が呪文を唱える"
+  },
+  "subtitles.entity.graveyard.lich.melee": {
+    "en": "Corrupted Champion attacks",
+    "ja": "堕落せし覇者が攻撃する"
+  },
+  "subtitles.entity.graveyard.lich.phase_three": {
+    "en": "Corrupted Champion takes its final form",
+    "ja": "堕落せし覇者が最終形態になる"
+  },
+  "subtitles.entity.graveyard.lich.phase_three_attack": {
+    "en": "Corrupted Champion gargles",
+    "ja": "堕落せし覇者がゴボゴボと声を出す"
+  },
+  "subtitles.entity.graveyard.lich.phase_two": {
+    "en": "Corrupted Champion changes to its second form",
+    "ja": "堕落せし覇者が第二形態に変化する"
+  },
+  "subtitles.entity.graveyard.lich.scare": {
+    "en": "Corrupted Champion found its prey",
+    "ja": "堕落せし覇者が獲物を見つける"
+  },
+  "subtitles.entity.graveyard.lich.shoot_skull": {
+    "en": "Corrupted Champion summons skulls",
+    "ja": "堕落せし覇者が頭蓋骨を召喚する"
+  },
+  "subtitles.entity.graveyard.lich.spawn": {
+    "en": "Corrupted Champion escapes its prison",
+    "ja": "堕落せし覇者が牢獄から逃れる"
+  },
+  "subtitles.entity.graveyard.lich.theme_01": {
+    "en": "\"Incarnated Evil\" plays",
+    "ja": "「Incarnated Evil」が流れる"
+  },
+  "subtitles.entity.graveyard.nameless_hanged.ambient": {
+    "en": "Rope creaks",
+    "ja": "ロープがきしむ"
+  },
+  "subtitles.entity.graveyard.nameless_hanged.breath": {
+    "en": "Nameless Hanged struggles for breath",
+    "ja": "名も無き縊死者が息をしようともがく"
+  },
+  "subtitles.entity.graveyard.nameless_hanged.interact": {
+    "en": "Nameless Hanged sees through you...",
+    "ja": "名も無き縊死者があなたを見透かす..."
+  },
+  "subtitles.entity.graveyard.nightmare.ambient": {
+    "en": "Nightmare vwoops",
+    "ja": "ナイトメアがヴォンと鳴る"
+  },
+  "subtitles.entity.graveyard.nightmare.death": {
+    "en": "Nightmare dies",
+    "ja": "ナイトメアが死ぬ"
+  },
+  "subtitles.entity.graveyard.nightmare.hurt": {
+    "en": "Nightmare hurts",
+    "ja": "ナイトメアがダメージを受ける"
+  },
+  "subtitles.entity.graveyard.reaper.ambient": {
+    "en": "Reaper laughs",
+    "ja": "リーパーが笑う"
+  },
+  "subtitles.entity.graveyard.reaper.charge": {
+    "en": "Reaper charges",
+    "ja": "リーパーが突進する"
+  },
+  "subtitles.entity.graveyard.reaper.death": {
+    "en": "Reaper dies",
+    "ja": "リーパーが死ぬ"
+  },
+  "subtitles.entity.graveyard.reaper.hurt": {
+    "en": "Reaper hurts",
+    "ja": "リーパーがダメージを受ける"
+  },
+  "subtitles.entity.graveyard.revenant.ambient": {
+    "en": "Revenant rattles",
+    "ja": "リヴァナントがガタガタ鳴る"
+  },
+  "subtitles.entity.graveyard.revenant.death": {
+    "en": "Revenant falls apart",
+    "ja": "リヴァナントがばらばらに崩れる"
+  },
+  "subtitles.entity.graveyard.revenant.hurt": {
+    "en": "Revenant hurts",
+    "ja": "リヴァナントがダメージを受ける"
+  },
+  "subtitles.entity.graveyard.revenant.step": {
+    "en": "Revenant steps",
+    "ja": "リヴァナントが歩く"
+  },
+  "subtitles.entity.graveyard.wraith.ambient": {
+    "en": "Wraith enslaves souls",
+    "ja": "レイスが魂を隷属させる"
+  },
+  "subtitles.entity.graveyard.wraith.hurt": {
+    "en": "Wraith hurts",
+    "ja": "レイスがダメージを受ける"
+  },
+  "subtitles.item.graveyard.vial.splash": {
+    "en": "Blood drips",
+    "ja": "血が滴る"
+  }
+}

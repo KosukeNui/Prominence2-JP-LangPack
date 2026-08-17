@@ -1,0 +1,302 @@
+{
+  "enchantment.veinmining.vein_mining": {
+    "en": "Vein Mining",
+    "ja": "連結採掘"
+  },
+  "enchantment.veinmining.vein_mining.desc": {
+    "en": "Breaks matching connected blocks when mining.",
+    "ja": "採掘時に連結する同種ブロックをまとめて破壊する。"
+  },
+  "gui.veinmining.config.activationState.description": {
+    "en": "If maxBlocksBase from veinmining-server.toml is 0, determines how to activate vein mining.\nIMPORTANT: When using the \"HOLD_KEY_DOWN\" setting, remember to set a key binding by going to Options > Controls > Key Binds.",
+    "ja": "veinmining-server.tomlのmaxBlocksBaseが0の場合、連結採掘の発動方法を決定します。\n重要: 「HOLD_KEY_DOWN」設定を使用する場合、オプション > 操作設定 > キー割り当てでキーバインドを設定することを忘れないでください。"
+  },
+  "gui.veinmining.config.activationState.name": {
+    "en": "Activate vein mining (maxBlocksBase = 0)",
+    "ja": "連結採掘を発動（maxBlocksBase = 0）"
+  },
+  "gui.veinmining.config.activationStateWithoutEnchantment.description": {
+    "en": "If maxBlocksBase from veinmining-server.toml is greater than 0, determines how to activate vein mining.\nIMPORTANT: When using the \"HOLD_KEY_DOWN\" setting, remember to set a key binding by going to Options > Controls > Key Binds.",
+    "ja": "veinmining-server.tomlのmaxBlocksBaseが0より大きい場合、連結採掘の発動方法を決定します。\n重要: 「HOLD_KEY_DOWN」設定を使用する場合、オプション > 操作設定 > キー割り当てでキーバインドを設定することを忘れないでください。"
+  },
+  "gui.veinmining.config.activationStateWithoutEnchantment.name": {
+    "en": "Activate vein mining (maxBlocksBase > 0)",
+    "ja": "連結採掘を発動（maxBlocksBase > 0）"
+  },
+  "gui.veinmining.config.addExhaustion.description": {
+    "en": "If enabled, vein mining will cause player exhaustion for each block mined.",
+    "ja": "有効にすると、連結採掘は採掘したブロックごとにプレイヤーの消耗度を増加させます。"
+  },
+  "gui.veinmining.config.addExhaustion.name": {
+    "en": "Vein mining adds exhaustion",
+    "ja": "連結採掘で消耗度を増加"
+  },
+  "gui.veinmining.config.addToolDamage.description": {
+    "en": "If enabled, vein mining will damage the tool for each block mined.",
+    "ja": "有効にすると、連結採掘は採掘したブロックごとに道具にダメージを与えます。"
+  },
+  "gui.veinmining.config.addToolDamage.name": {
+    "en": "Vein mining damages tools",
+    "ja": "連結採掘で道具がダメージを受ける"
+  },
+  "gui.veinmining.config.blocks.description": {
+    "en": "Determines the vein mineable blocks based on a preset option or a configured list.",
+    "ja": "プリセットオプションまたは設定済みリストに基づいて、連結採掘可能なブロックを決定します。"
+  },
+  "gui.veinmining.config.blocks.name": {
+    "en": "Vein mining blocks",
+    "ja": "連結採掘対象ブロック"
+  },
+  "gui.veinmining.config.blocksList.description": {
+    "en": "The blocks or block tags for vein mining if blocks is set to \"CONFIG_LIST\".",
+    "ja": "blocksが「CONFIG_LIST」に設定されている場合の、連結採掘用ブロックまたはブロックタグ。"
+  },
+  "gui.veinmining.config.blocksList.name": {
+    "en": "Vein mining blocks list",
+    "ja": "連結採掘対象ブロックリスト"
+  },
+  "gui.veinmining.config.blocksListType.description": {
+    "en": "Determines if blocksList contains allowed blocks or denied blocks.",
+    "ja": "blocksListが許可ブロックか拒否ブロックかを決定します。"
+  },
+  "gui.veinmining.config.blocksListType.name": {
+    "en": "Vein mining blocks list type",
+    "ja": "連結採掘対象ブロックリストの種類"
+  },
+  "gui.veinmining.config.canApplyAtEnchantingTable.description": {
+    "en": "If enabled, the enchantment can be applied at the enchantment table.",
+    "ja": "有効にすると、エンチャントテーブルでこのエンチャントを付与できます。"
+  },
+  "gui.veinmining.config.canApplyAtEnchantingTable.name": {
+    "en": "Applicable at enchantment table",
+    "ja": "エンチャントテーブルで付与可能"
+  },
+  "gui.veinmining.config.canApplyOnBooks.description": {
+    "en": "If enabled, the enchantment can be applied on books.",
+    "ja": "有効にすると、本にこのエンチャントを付与できます。"
+  },
+  "gui.veinmining.config.canApplyOnBooks.name": {
+    "en": "Applicable on books",
+    "ja": "本に付与可能"
+  },
+  "gui.veinmining.config.diagonalMining.description": {
+    "en": "If enabled, vein mining can mine diagonally.",
+    "ja": "有効にすると、連結採掘は斜め方向にも採掘できます。"
+  },
+  "gui.veinmining.config.diagonalMining.name": {
+    "en": "Diagonal vein mining",
+    "ja": "斜め方向の連結採掘"
+  },
+  "gui.veinmining.config.enableEnchantmentNotifications.description": {
+    "en": "If enabled, instructions on how to vein mine will appear above the hotbar when switching to enchanted items.",
+    "ja": "有効にすると、エンチャントされたアイテムに持ち替えた時、連結採掘の使い方の説明がホットバーの上に表示されます。"
+  },
+  "gui.veinmining.config.enableEnchantmentNotifications.name": {
+    "en": "Enchantment notifications",
+    "ja": "エンチャント通知"
+  },
+  "gui.veinmining.config.enableEnchantmentTooltips.description": {
+    "en": "If enabled, instructions on how to vein mine will appear in the tooltip of enchanted items.",
+    "ja": "有効にすると、連結採掘の使い方の説明がエンチャントされたアイテムのツールチップに表示されます。"
+  },
+  "gui.veinmining.config.enableEnchantmentTooltips.name": {
+    "en": "Enchantment tooltips",
+    "ja": "エンチャントツールチップ"
+  },
+  "gui.veinmining.config.enableEnchantmentWarnings.description": {
+    "en": "If enabled, users will be sent warnings about improper enchantment usage.",
+    "ja": "有効にすると、不適切なエンチャント使用について警告が送信されます。"
+  },
+  "gui.veinmining.config.enableEnchantmentWarnings.name": {
+    "en": "Enchantment warnings",
+    "ja": "エンチャント警告"
+  },
+  "gui.veinmining.config.exhaustionMultiplier.description": {
+    "en": "The multiplier to player exhaustion from blocks that are vein mined.",
+    "ja": "連結採掘されたブロックによるプレイヤーの消耗度の倍率。"
+  },
+  "gui.veinmining.config.exhaustionMultiplier.name": {
+    "en": "Vein mining exhaustion multiplier",
+    "ja": "連結採掘の消耗度倍率"
+  },
+  "gui.veinmining.config.groupsList.description": {
+    "en": "The groups of blocks or block tags that are vein mined together.",
+    "ja": "一緒に連結採掘されるブロックまたはブロックタグのグループ。"
+  },
+  "gui.veinmining.config.groupsList.name": {
+    "en": "Vein mining groups",
+    "ja": "連結採掘グループ"
+  },
+  "gui.veinmining.config.incompatibleEnchantments.description": {
+    "en": "Enchantments that cannot be applied together with the enchantment.",
+    "ja": "このエンチャントと同時に付与できないエンチャント。"
+  },
+  "gui.veinmining.config.incompatibleEnchantments.name": {
+    "en": "Incompatible enchantments",
+    "ja": "非互換エンチャント"
+  },
+  "gui.veinmining.config.isLootable.description": {
+    "en": "If enabled, the enchantment can generate in loot.",
+    "ja": "有効にすると、このエンチャントが戦利品として生成されることがあります。"
+  },
+  "gui.veinmining.config.isLootable.name": {
+    "en": "Generate in loot",
+    "ja": "戦利品として生成"
+  },
+  "gui.veinmining.config.isTreasure.description": {
+    "en": "If enabled, the enchantment is considered a treasure enchantment.",
+    "ja": "有効にすると、このエンチャントは秘宝エンチャントとして扱われます。"
+  },
+  "gui.veinmining.config.isTreasure.name": {
+    "en": "Treasure",
+    "ja": "秘宝"
+  },
+  "gui.veinmining.config.isVillagerTrade.description": {
+    "en": "If enabled, the enchantment can be offered by villagers for trade.",
+    "ja": "有効にすると、村人がこのエンチャントを取引で提供することがあります。"
+  },
+  "gui.veinmining.config.isVillagerTrade.name": {
+    "en": "Villager trading",
+    "ja": "村人取引"
+  },
+  "gui.veinmining.config.itemsList.description": {
+    "en": "Items that the enchantment can be applied on.",
+    "ja": "このエンチャントを付与できるアイテム。"
+  },
+  "gui.veinmining.config.itemsList.name": {
+    "en": "Enchantable items",
+    "ja": "エンチャント可能なアイテム"
+  },
+  "gui.veinmining.config.levels.description": {
+    "en": "The number of levels of the enchantment.",
+    "ja": "このエンチャントのレベル数。"
+  },
+  "gui.veinmining.config.levels.name": {
+    "en": "Max levels",
+    "ja": "最大レベル"
+  },
+  "gui.veinmining.config.limitedByDurability.description": {
+    "en": "If enabled, vein mining will stop when the tool can no longer be used.",
+    "ja": "有効にすると、道具が使用不能になった時点で連結採掘が停止します。"
+  },
+  "gui.veinmining.config.limitedByDurability.name": {
+    "en": "Stop vein mining with no durability",
+    "ja": "耐久度がなくなると連結採掘を停止"
+  },
+  "gui.veinmining.config.maxBlocksBase.description": {
+    "en": "The maximum number of blocks to vein mine without the enchantment.",
+    "ja": "エンチャントなしで連結採掘できるブロックの最大数。"
+  },
+  "gui.veinmining.config.maxBlocksBase.name": {
+    "en": "Maximum vein mined blocks without enchantment",
+    "ja": "エンチャントなしでの連結採掘最大ブロック数"
+  },
+  "gui.veinmining.config.maxBlocksPerLevel.description": {
+    "en": "The maximum number of blocks to vein mine per level of the enchantment.",
+    "ja": "エンチャントレベルごとに連結採掘できるブロックの最大数。"
+  },
+  "gui.veinmining.config.maxBlocksPerLevel.name": {
+    "en": "Maximum vein mined blocks per enchantment level",
+    "ja": "エンチャントレベルごとの連結採掘最大ブロック数"
+  },
+  "gui.veinmining.config.minEnchantabilityBase.description": {
+    "en": "The minimum enchantability required for the first enchantment level.",
+    "ja": "最初のエンチャントレベルに必要な最小エンチャント効果。"
+  },
+  "gui.veinmining.config.minEnchantabilityBase.name": {
+    "en": "Required enchantability for first level",
+    "ja": "最初のレベルに必要なエンチャント効果"
+  },
+  "gui.veinmining.config.minEnchantabilityPerLevel.description": {
+    "en": "The additional enchantability required for each enchantment level after the first.",
+    "ja": "最初のレベル以降、各エンチャントレベルに追加で必要なエンチャント効果。"
+  },
+  "gui.veinmining.config.minEnchantabilityPerLevel.name": {
+    "en": "Additional required enchantability per level",
+    "ja": "レベルごとに追加で必要なエンチャント効果"
+  },
+  "gui.veinmining.config.preventToolDestruction.description": {
+    "en": "If enabled, vein mining will never break tools.",
+    "ja": "有効にすると、連結採掘で道具が壊れることはなくなります。"
+  },
+  "gui.veinmining.config.preventToolDestruction.name": {
+    "en": "Vein mining does not break tools",
+    "ja": "連結採掘で道具が壊れない"
+  },
+  "gui.veinmining.config.rarity.description": {
+    "en": "The rarity of the enchantment.",
+    "ja": "このエンチャントのレアリティ。"
+  },
+  "gui.veinmining.config.rarity.name": {
+    "en": "Rarity",
+    "ja": "レアリティ"
+  },
+  "gui.veinmining.config.relocateDrops.description": {
+    "en": "If enabled, vein mining will move drops from blocks to the source location.",
+    "ja": "有効にすると、連結採掘のドロップが採掘元の位置に移動します。"
+  },
+  "gui.veinmining.config.relocateDrops.name": {
+    "en": "Relocate vein mined drops",
+    "ja": "連結採掘のドロップを移動"
+  },
+  "gui.veinmining.config.requireCorrectTool.description": {
+    "en": "If enabled, vein mining will not activate if the used tool cannot harvest drops from the source block.",
+    "ja": "有効にすると、使用中の道具が採掘元のブロックからドロップを収集できない場合、連結採掘は発動しません。"
+  },
+  "gui.veinmining.config.requireCorrectTool.name": {
+    "en": "Require correct tool",
+    "ja": "適切な道具を要求"
+  },
+  "gui.veinmining.config.requiredDestroySpeed.description": {
+    "en": "The minimum destroy speed the used tool needs on the block to vein mine.",
+    "ja": "連結採掘に必要な、そのブロックに対する使用道具の最小破壊速度。"
+  },
+  "gui.veinmining.config.requiredDestroySpeed.name": {
+    "en": "Required destroy speed",
+    "ja": "必要な破壊速度"
+  },
+  "gui.veinmining.config.toolDamageMultiplier.description": {
+    "en": "The multiplier to tool damage from blocks that are vein mined.",
+    "ja": "連結採掘されたブロックによる道具ダメージの倍率。"
+  },
+  "gui.veinmining.config.toolDamageMultiplier.name": {
+    "en": "Vein mining tool damage multiplier",
+    "ja": "連結採掘の道具ダメージ倍率"
+  },
+  "key.veinmining.activate.desc": {
+    "en": "Activate Vein Mining",
+    "ja": "連結採掘を発動"
+  },
+  "key.veinmining.activate.error": {
+    "en": "(Disabled by Configuration)",
+    "ja": "（設定により無効化されています）"
+  },
+  "key.veinmining.category": {
+    "en": "Vein Mining",
+    "ja": "連結採掘"
+  },
+  "tutorial.veinmining.enchantment.crouching": {
+    "en": "Crouch to vein mine.",
+    "ja": "スニークで連結採掘。"
+  },
+  "tutorial.veinmining.enchantment.key": {
+    "en": "Hold %s to vein mine.",
+    "ja": "%sを長押しで連結採掘。"
+  },
+  "tutorial.veinmining.enchantment.no_key": {
+    "en": "Vein mining key is unbound, set a key binding to enable controls.",
+    "ja": "連結採掘のキーが未割り当てです。操作を有効にするにはキーバインドを設定してください。"
+  },
+  "tutorial.veinmining.enchantment.standing": {
+    "en": "Crouch to stop vein mining.",
+    "ja": "スニークで連結採掘を停止。"
+  },
+  "tutorial.veinmining.key.no_configuration": {
+    "en": "Your vein mining configuration does not use key bindings.",
+    "ja": "あなたの連結採掘の設定はキーバインドを使用していません。"
+  },
+  "tutorial.veinmining.key.no_enchantment": {
+    "en": "You need the §3Vein Mining §fenchantment on your tool to vein mine.",
+    "ja": "連結採掘するには道具に§3連結採掘§fのエンチャントが必要です。"
+  }
+}

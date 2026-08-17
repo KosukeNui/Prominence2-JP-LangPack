@@ -1,0 +1,222 @@
+{
+  "advancements.more_rpg_content.root.description": {
+    "en": "Explore the different paths you can choose!",
+    "ja": "選べる様々な道を探索しよう！"
+  },
+  "advancements.more_rpg_content.root.title": {
+    "en": "More RPG Content!",
+    "ja": "More RPG Content!"
+  },
+  "attribute.name.more_rpg_classes.air_fuse_modifier": {
+    "en": "Air Power Fuse",
+    "ja": "風の力の融合"
+  },
+  "attribute.name.more_rpg_classes.arcane_fuse_modifier": {
+    "en": "Arcane Power Fuse",
+    "ja": "秘術の力の融合"
+  },
+  "attribute.name.more_rpg_classes.armor_piercing": {
+    "en": "Armor Piercing",
+    "ja": "防具貫通"
+  },
+  "attribute.name.more_rpg_classes.bleeding_chance": {
+    "en": "Bleeding Chance",
+    "ja": "出血確率"
+  },
+  "attribute.name.more_rpg_classes.burning_chance": {
+    "en": "Burning Chance",
+    "ja": "炎上確率"
+  },
+  "attribute.name.more_rpg_classes.damage_reflect_modifier": {
+    "en": "Damage Reflect",
+    "ja": "ダメージ反射"
+  },
+  "attribute.name.more_rpg_classes.damage_taken": {
+    "en": "Damage Taken",
+    "ja": "被ダメージ"
+  },
+  "attribute.name.more_rpg_classes.earth_fuse_modifier": {
+    "en": "Earth Power Fuse",
+    "ja": "大地の力の融合"
+  },
+  "attribute.name.more_rpg_classes.fire_fuse_modifier": {
+    "en": "Fire Power Fuse",
+    "ja": "炎の力の融合"
+  },
+  "attribute.name.more_rpg_classes.freeze_chance": {
+    "en": "Freeze Chance",
+    "ja": "凍結確率"
+  },
+  "attribute.name.more_rpg_classes.frost_fuse_modifier": {
+    "en": "Frost Power Fuse",
+    "ja": "氷の力の融合"
+  },
+  "attribute.name.more_rpg_classes.healing_fuse_modifier": {
+    "en": "Healing Power Fuse",
+    "ja": "治癒の力の融合"
+  },
+  "attribute.name.more_rpg_classes.healing_taken": {
+    "en": "Healing Taken",
+    "ja": "受ける回復量"
+  },
+  "attribute.name.more_rpg_classes.lifesteal_modifier": {
+    "en": "Lifesteal",
+    "ja": "ライフスティール"
+  },
+  "attribute.name.more_rpg_classes.poison_chance": {
+    "en": "Poison Chance",
+    "ja": "毒付与確率"
+  },
+  "attribute.name.more_rpg_classes.rage_modifier": {
+    "en": "Rage Power",
+    "ja": "怒りの力"
+  },
+  "attribute.name.more_rpg_classes.spell_vampire": {
+    "en": "Spell Vampire",
+    "ja": "呪文吸血"
+  },
+  "attribute.name.more_rpg_classes.stagger_chance": {
+    "en": "Stagger Chance",
+    "ja": "よろめき確率"
+  },
+  "attribute.name.more_rpg_classes.stun_chance": {
+    "en": "Stun Chance",
+    "ja": "スタン確率"
+  },
+  "attribute.name.more_rpg_classes.water_fuse_modifier": {
+    "en": "Water Power Fuse",
+    "ja": "水の力の融合"
+  },
+  "death.attack.mrpgc.bleeding": {
+    "en": "%1$s has bled out.",
+    "ja": "%1$sは出血により力尽きた。"
+  },
+  "death.attack.mrpgc.molten": {
+    "en": "%1$s is burned by his molten armor.",
+    "ja": "%1$sは溶けた防具に焼かれた。"
+  },
+  "effect.more_rpg_classes.bleeding": {
+    "en": "Bleeding",
+    "ja": "出血"
+  },
+  "effect.more_rpg_classes.bleeding.description": {
+    "en": "Damages the target overtime.",
+    "ja": "対象に継続ダメージを与える。"
+  },
+  "effect.more_rpg_classes.collected_soul": {
+    "en": "Collected Soul",
+    "ja": "集めた魂"
+  },
+  "effect.more_rpg_classes.collected_soul.description": {
+    "en": "Increases soul spell power per stack.",
+    "ja": "スタックごとに魂の呪文力を上昇させる。"
+  },
+  "effect.more_rpg_classes.fear": {
+    "en": "Fear",
+    "ja": "恐怖"
+  },
+  "effect.more_rpg_classes.fear.description": {
+    "en": "Reduces attack damage.",
+    "ja": "攻撃力を低下させる。"
+  },
+  "effect.more_rpg_classes.frosted": {
+    "en": "Frosted",
+    "ja": "凍傷"
+  },
+  "effect.more_rpg_classes.frosted.description": {
+    "en": "Decreased Movement speed.",
+    "ja": "移動速度が低下する。"
+  },
+  "effect.more_rpg_classes.frozen_solid": {
+    "en": "Frozen Solid",
+    "ja": "完全凍結"
+  },
+  "effect.more_rpg_classes.frozen_solid.description": {
+    "en": "Cant move, attack or jump, takes additional damage if hit during active effect.",
+    "ja": "移動・攻撃・ジャンプができなくなる。効果中に攻撃を受けると追加ダメージを受ける。"
+  },
+  "effect.more_rpg_classes.grievous_wounds": {
+    "en": "Grievous Wounds",
+    "ja": "重傷"
+  },
+  "effect.more_rpg_classes.grievous_wounds.description": {
+    "en": "Reduced Healing and increased incoming damage.",
+    "ja": "回復量が減少し、受けるダメージが増加する。"
+  },
+  "effect.more_rpg_classes.molten_armor": {
+    "en": "Molten Armor",
+    "ja": "溶けた防具"
+  },
+  "effect.more_rpg_classes.molten_armor.description": {
+    "en": "Reduces armor, armor toughness and damages the target if it wears armor.",
+    "ja": "防御力と防具の強靭さを低下させ、防具を装備している場合は対象にダメージを与える。"
+  },
+  "effect.more_rpg_classes.stun": {
+    "en": "Stunned",
+    "ja": "スタン"
+  },
+  "effect.more_rpg_classes.stun.description": {
+    "en": "Cant move, attack or jump.",
+    "ja": "移動・攻撃・ジャンプができなくなる。"
+  },
+  "enchantment.more_rpg_classes.air_mastery": {
+    "en": "Air Mastery",
+    "ja": "風の熟練"
+  },
+  "enchantment.more_rpg_classes.air_mastery.desc": {
+    "en": "Increases air spell damage you deal",
+    "ja": "与える風の呪文ダメージを増加させる"
+  },
+  "enchantment.more_rpg_classes.earth_mastery": {
+    "en": "Earth Mastery",
+    "ja": "大地の熟練"
+  },
+  "enchantment.more_rpg_classes.earth_mastery.desc": {
+    "en": "Increases earth spell damage you deal",
+    "ja": "与える大地の呪文ダメージを増加させる"
+  },
+  "enchantment.more_rpg_classes.elemental": {
+    "en": "Elemental Mastery",
+    "ja": "元素の熟練"
+  },
+  "enchantment.more_rpg_classes.elemental.desc": {
+    "en": "Increases all kinds of elemental spell damage you deal",
+    "ja": "与えるあらゆる元素属性の呪文ダメージを増加させる"
+  },
+  "enchantment.more_rpg_classes.water_mastery": {
+    "en": "Water Mastery",
+    "ja": "水の熟練"
+  },
+  "enchantment.more_rpg_classes.water_mastery.desc": {
+    "en": "Increases water spell damage you deal",
+    "ja": "与える水の呪文ダメージを増加させる"
+  },
+  "item.more_rpg_classes.aqua_stone": {
+    "en": "Water Rune",
+    "ja": "水のルーン"
+  },
+  "item.more_rpg_classes.hardened_leather": {
+    "en": "Hardened Leather",
+    "ja": "強化されたレザー"
+  },
+  "item.more_rpg_classes.polar_bear_fur": {
+    "en": "Bear Fur",
+    "ja": "クマの毛皮"
+  },
+  "item.more_rpg_classes.storm_stone": {
+    "en": "Air Rune",
+    "ja": "風のルーン"
+  },
+  "item.more_rpg_classes.terra_stone": {
+    "en": "Earth Rune",
+    "ja": "大地のルーン"
+  },
+  "item.more_rpg_classes.wolf_fur": {
+    "en": "Wolf Fur",
+    "ja": "オオカミの毛皮"
+  },
+  "itemGroup.more_rpg_classes.general": {
+    "en": "MRPGClasses",
+    "ja": "MRPGClasses"
+  }
+}

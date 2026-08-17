@@ -1,0 +1,718 @@
+{
+  "_eof": {
+    "en": "eof",
+    "ja": "eof"
+  },
+  "block.ad_astra_giselle_addon.automation_nasa_workbench": {
+    "en": "Automation NASA Workbench",
+    "ja": "オートメーションNASAワークベンチ"
+  },
+  "block.ad_astra_giselle_addon.fuel_loader": {
+    "en": "Fuel Loader",
+    "ja": "フューエルローダー"
+  },
+  "block.ad_astra_giselle_addon.gravity_normalizer": {
+    "en": "Gravity Normalizer(Deprecated)",
+    "ja": "重力正常化装置(非推奨)"
+  },
+  "block.ad_astra_giselle_addon.rocket_sensor": {
+    "en": "Rocket Sensor",
+    "ja": "ロケットセンサー"
+  },
+  "can_use.ad_astra_giselle_addon.available": {
+    "en": "Available",
+    "ja": "使用可能"
+  },
+  "can_use.ad_astra_giselle_addon.unavailable": {
+    "en": "Unavailable",
+    "ja": "使用不可"
+  },
+  "chargemode.ad_astra_giselle_addon.all": {
+    "en": "Enabled: All Inventory",
+    "ja": "有効: インベントリ全体"
+  },
+  "chargemode.ad_astra_giselle_addon.armors": {
+    "en": "Enabled: All Armor",
+    "ja": "有効: 防具のみ"
+  },
+  "chargemode.ad_astra_giselle_addon.none": {
+    "en": "Disabled",
+    "ja": "無効"
+  },
+  "config.ad_astra_giselle_addon.compats": {
+    "en": "Mod Compatibilities",
+    "ja": "MOD互換性"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism": {
+    "en": "Mekanism",
+    "ja": "Mekanism"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism.modules": {
+    "en": "MekaSuit Modules",
+    "ja": "メカスーツモジュール"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism.modules_acid_rain_proof": {
+    "en": "Acid Rain Proof Unit",
+    "ja": "酸性雨耐性ユニット"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism.modules_acid_rain_proof_energy_using": {
+    "en": "Energy usage",
+    "ja": "エネルギー消費量"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism.modules_acid_rain_proof_energy_using.comment": {
+    "en": "Energy usage for proof in every ticks [in every 10 ticks]",
+    "ja": "耐性発動に必要なエネルギー消費量 [10tickごと]"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism.modules_gravity_normalizing": {
+    "en": "Gravity Normalizing Unit",
+    "ja": "重力正常化ユニット"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism.modules_gravity_normalizing_energy_using": {
+    "en": "Energy usage",
+    "ja": "エネルギー消費量"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism.modules_gravity_normalizing_energy_using.comment": {
+    "en": "Energy usage for normalizing in every ticks [in every 10 ticks]",
+    "ja": "正常化に必要なエネルギー消費量 [10tickごと]"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism.modules_space_breathing": {
+    "en": "Space Breathing Unit",
+    "ja": "宇宙呼吸ユニット"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism.modules_space_breathing_energy_using_produce": {
+    "en": "Energy Usage on Produce Oxygen",
+    "ja": "酸素生成時のエネルギー消費量"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism.modules_space_breathing_energy_using_produce.comment": {
+    "en": "Energy usage per mb when produce Mekanism oxygen to player in water, rain",
+    "ja": "水中・雨天時にプレイヤーへMekanism酸素を生成する際のmbあたりのエネルギー消費量"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism.modules_space_fire_proof": {
+    "en": "Space Fire Proof Unit",
+    "ja": "宇宙耐火ユニット"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism.modules_space_fire_proof_energy_using": {
+    "en": "Energy usage",
+    "ja": "エネルギー消費量"
+  },
+  "config.ad_astra_giselle_addon.compats.mekanism.modules_space_fire_proof_energy_using.comment": {
+    "en": "Energy usage for proof in every ticks [in every 10 ticks]",
+    "ja": "耐性発動に必要なエネルギー消費量 [10tickごと]"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft": {
+    "en": "PneumaticCraft",
+    "ja": "PneumaticCraft"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades": {
+    "en": "Pneumatic Armor Upgrades",
+    "ja": "空気圧防具アップグレード"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades_acid_rain_proof": {
+    "en": "Acid Rain Proof Upgrade",
+    "ja": "酸性雨耐性アップグレード"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades_acid_rain_proof_air_using": {
+    "en": "Air Usage",
+    "ja": "空気消費量"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades_acid_rain_proof_air_using.comment": {
+    "en": "Air usage for proof [in every 10 ticks]",
+    "ja": "耐性発動に必要な空気消費量 [10tickごと]"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades_gravity_normalizing": {
+    "en": "Gravity Normalizing Upgrade",
+    "ja": "重力正常化アップグレード"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades_gravity_normalizing_air_using": {
+    "en": "Air Usage",
+    "ja": "空気消費量"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades_gravity_normalizing_air_using.comment": {
+    "en": "Air usage for proof [in every 10 ticks]",
+    "ja": "耐性発動に必要な空気消費量 [10tickごと]"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades_space_breathing": {
+    "en": "Space Breathing Upgrade",
+    "ja": "宇宙呼吸アップグレード"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades_space_breathing_air_using": {
+    "en": "Air Usage",
+    "ja": "空気消費量"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades_space_breathing_air_using.comment": {
+    "en": "Air usage for provide oxygen [in every 30 ticks]",
+    "ja": "酸素供給に必要な空気消費量 [30tickごと]"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades_space_fire_proof": {
+    "en": "Space Fire Proof Upgrade",
+    "ja": "宇宙耐火アップグレード"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades_space_fire_proof_air_using": {
+    "en": "Air Usage",
+    "ja": "空気消費量"
+  },
+  "config.ad_astra_giselle_addon.compats.pneumaticcraft.upgades_space_fire_proof_air_using.comment": {
+    "en": "Air usage for proof [in every 10 ticks]",
+    "ja": "耐性発動に必要な空気消費量 [10tickごと]"
+  },
+  "config.ad_astra_giselle_addon.enchantments": {
+    "en": "Enchantments",
+    "ja": "エンチャント"
+  },
+  "config.ad_astra_giselle_addon.enchantments.acid_rain_proof": {
+    "en": "Acid Rain Proof",
+    "ja": "酸性雨耐性"
+  },
+  "config.ad_astra_giselle_addon.enchantments.acid_rain_proof_durability_duration": {
+    "en": "Durability Proof Duration",
+    "ja": "耐久度消費による耐性持続時間"
+  },
+  "config.ad_astra_giselle_addon.enchantments.acid_rain_proof_durability_duration.comment": {
+    "en": "Proof duration on using durability [ticks, be multiple of 10]",
+    "ja": "耐久度使用時の耐性持続時間 [tick、10の倍数]"
+  },
+  "config.ad_astra_giselle_addon.enchantments.acid_rain_proof_durability_using": {
+    "en": "Durability Usage",
+    "ja": "耐久度消費量"
+  },
+  "config.ad_astra_giselle_addon.enchantments.acid_rain_proof_durability_using.comment": {
+    "en": "Durability usage for proof",
+    "ja": "耐性発動に必要な耐久度消費量"
+  },
+  "config.ad_astra_giselle_addon.enchantments.acid_rain_proof_energy_using": {
+    "en": "Energy Usage",
+    "ja": "エネルギー消費量"
+  },
+  "config.ad_astra_giselle_addon.enchantments.acid_rain_proof_energy_using.comment": {
+    "en": "Energy usage for proof [in every 10 ticks]",
+    "ja": "耐性発動に必要なエネルギー消費量 [10tickごと]"
+  },
+  "config.ad_astra_giselle_addon.enchantments.gravity_normalizing": {
+    "en": "Gravity Normalizing",
+    "ja": "重力正常化"
+  },
+  "config.ad_astra_giselle_addon.enchantments.gravity_normalizing_durability_duration": {
+    "en": "Durability Proof Duration",
+    "ja": "耐久度消費による耐性持続時間"
+  },
+  "config.ad_astra_giselle_addon.enchantments.gravity_normalizing_durability_duration.comment": {
+    "en": "Proof duration on using durability [ticks, be multiple of 10]",
+    "ja": "耐久度使用時の耐性持続時間 [tick、10の倍数]"
+  },
+  "config.ad_astra_giselle_addon.enchantments.gravity_normalizing_durability_using": {
+    "en": "Durability Usage",
+    "ja": "耐久度消費量"
+  },
+  "config.ad_astra_giselle_addon.enchantments.gravity_normalizing_durability_using.comment": {
+    "en": "Durability usage for proof",
+    "ja": "耐性発動に必要な耐久度消費量"
+  },
+  "config.ad_astra_giselle_addon.enchantments.gravity_normalizing_energy_using": {
+    "en": "Energy Usage",
+    "ja": "エネルギー消費量"
+  },
+  "config.ad_astra_giselle_addon.enchantments.gravity_normalizing_energy_using.comment": {
+    "en": "Energy usage for proof [in every 10 ticks]",
+    "ja": "耐性発動に必要なエネルギー消費量 [10tickごと]"
+  },
+  "config.ad_astra_giselle_addon.enchantments.space_breathing": {
+    "en": "Space Breathing",
+    "ja": "宇宙呼吸"
+  },
+  "config.ad_astra_giselle_addon.enchantments.space_fire_proof": {
+    "en": "Space Fire Proof",
+    "ja": "宇宙耐火"
+  },
+  "config.ad_astra_giselle_addon.enchantments.space_fire_proof_durability_duration": {
+    "en": "Durability Proof Duration",
+    "ja": "耐久度消費による耐性持続時間"
+  },
+  "config.ad_astra_giselle_addon.enchantments.space_fire_proof_durability_duration.comment": {
+    "en": "Proof duration on using durability [ticks, be multiple of 10]",
+    "ja": "耐久度使用時の耐性持続時間 [tick、10の倍数]"
+  },
+  "config.ad_astra_giselle_addon.enchantments.space_fire_proof_durability_using": {
+    "en": "Durability Usage",
+    "ja": "耐久度消費量"
+  },
+  "config.ad_astra_giselle_addon.enchantments.space_fire_proof_durability_using.comment": {
+    "en": "Durability usage for proof",
+    "ja": "耐性発動に必要な耐久度消費量"
+  },
+  "config.ad_astra_giselle_addon.enchantments.space_fire_proof_energy_using": {
+    "en": "Energy Usage",
+    "ja": "エネルギー消費量"
+  },
+  "config.ad_astra_giselle_addon.enchantments.space_fire_proof_energy_using.comment": {
+    "en": "Energy usage for proof [in every 10 ticks]",
+    "ja": "耐性発動に必要なエネルギー消費量 [10tickごと]"
+  },
+  "config.ad_astra_giselle_addon.enchantments.tooltip_enabled": {
+    "en": "Show Tooltip in Enchanted Book",
+    "ja": "エンチャント本にツールチップを表示"
+  },
+  "config.ad_astra_giselle_addon.enchantments.tooltip_enabled.comment": {
+    "en": "Show tooltip on this mod's enchanted book",
+    "ja": "本MODのエンチャント本にツールチップを表示するか"
+  },
+  "config.ad_astra_giselle_addon.enchantments.tooltip_ignore": {
+    "en": "Ignore Other Tooltip Mods",
+    "ja": "他のツールチップMODを無視"
+  },
+  "config.ad_astra_giselle_addon.enchantments.tooltip_ignore.comment": {
+    "en": "Tooltip will don't show when 'Enchantment Descriptions' or 'Enchantment Lore' or 'CoFH Core' installed.\nbut, if this set 'true' show tooltip with ignore that mods.",
+    "ja": "「Enchantment Descriptions」「Enchantment Lore」「CoFH Core」がインストールされている場合、通常ツールチップは表示されない。\nただし、これを'true'に設定すると、それらのMODを無視してツールチップを表示する。"
+  },
+  "config.ad_astra_giselle_addon.items": {
+    "en": "Items",
+    "ja": "アイテム"
+  },
+  "config.ad_astra_giselle_addon.items.netherite_oxygen_can": {
+    "en": "Netherite Oxygen Can",
+    "ja": "ネザライト酸素缶"
+  },
+  "config.ad_astra_giselle_addon.items.netherite_oxygen_can_fluid_capacity": {
+    "en": "Fluid Capacity",
+    "ja": "液体容量"
+  },
+  "config.ad_astra_giselle_addon.items.netherite_oxygen_can_fluid_transfer": {
+    "en": "Fluid Transfer",
+    "ja": "液体転送量"
+  },
+  "config.ad_astra_giselle_addon.items.oxygen_can": {
+    "en": "Oxygen Can",
+    "ja": "酸素缶"
+  },
+  "config.ad_astra_giselle_addon.items.oxygen_can_fluid_capacity": {
+    "en": "Fluid Capacity",
+    "ja": "液体容量"
+  },
+  "config.ad_astra_giselle_addon.items.oxygen_can_fluid_transfer": {
+    "en": "Fluid Transfer",
+    "ja": "液体転送量"
+  },
+  "config.ad_astra_giselle_addon.items.oxygen_chargers": {
+    "en": "Oxygen Cans(Common)",
+    "ja": "酸素缶(共通)"
+  },
+  "config.ad_astra_giselle_addon.items.oxygen_chargers_distribution_interval": {
+    "en": "Distribution Interval [ticks]",
+    "ja": "供給間隔 [tick]"
+  },
+  "config.ad_astra_giselle_addon.machines": {
+    "en": "Machines",
+    "ja": "機械"
+  },
+  "config.ad_astra_giselle_addon.machines.automation_nasa_workbench": {
+    "en": "Automation NASA Workbench",
+    "ja": "オートメーションNASAワークベンチ"
+  },
+  "config.ad_astra_giselle_addon.machines.automation_nasa_workbench_cook_time": {
+    "en": "Processing Time [ticks]",
+    "ja": "処理時間 [tick]"
+  },
+  "config.ad_astra_giselle_addon.machines.automation_nasa_workbench_energy_capacity": {
+    "en": "Energy Capacity",
+    "ja": "エネルギー容量"
+  },
+  "config.ad_astra_giselle_addon.machines.automation_nasa_workbench_energy_usage": {
+    "en": "Energy Usage Per Ticks",
+    "ja": "1tickあたりのエネルギー消費量"
+  },
+  "config.ad_astra_giselle_addon.machines.fuel_loader": {
+    "en": "Fuel Loader",
+    "ja": "フューエルローダー"
+  },
+  "config.ad_astra_giselle_addon.machines.fuel_loader_fluid_capacity": {
+    "en": "Fluid Capacity",
+    "ja": "液体容量"
+  },
+  "config.ad_astra_giselle_addon.machines.fuel_loader_fluid_transfer": {
+    "en": "Fluid Transfer Per Tick",
+    "ja": "1tickあたりの液体転送量"
+  },
+  "config.ad_astra_giselle_addon.machines.fuel_loader_working_range": {
+    "en": "Working Range",
+    "ja": "動作範囲"
+  },
+  "config.ad_astra_giselle_addon.machines.fuel_loader_working_range.comment": {
+    "en": "Blocks from Fuel Loader to each direction",
+    "ja": "フューエルローダーから各方向へのブロック数"
+  },
+  "config.ad_astra_giselle_addon.machines.gravity_normalizer": {
+    "en": "Gravity Normalizer",
+    "ja": "重力正常化装置"
+  },
+  "config.ad_astra_giselle_addon.machines.gravity_normalizer_energy_capacity": {
+    "en": "Energy Capacity",
+    "ja": "エネルギー容量"
+  },
+  "config.ad_astra_giselle_addon.machines.gravity_normalizer_energy_per_blocks": {
+    "en": "Energy Per Blocks",
+    "ja": "ブロックあたりのエネルギー"
+  },
+  "config.ad_astra_giselle_addon.machines.gravity_normalizer_energy_per_blocks.comment": {
+    "en": "Blocks = x * y * z",
+    "ja": "ブロック数 = x * y * z"
+  },
+  "config.ad_astra_giselle_addon.machines.gravity_normalizer_max_length": {
+    "en": "Max Length",
+    "ja": "最大長さ"
+  },
+  "config.ad_astra_giselle_addon.machines.gravity_normalizer_proof_duration": {
+    "en": "Proof Duration [ticks]",
+    "ja": "耐性持続時間 [tick]"
+  },
+  "config.ad_astra_giselle_addon.machines.rocket_sensor": {
+    "en": "Rocket Sensor",
+    "ja": "ロケットセンサー"
+  },
+  "config.ad_astra_giselle_addon.machines.rocket_sensor_working_range": {
+    "en": "Working Range",
+    "ja": "動作範囲"
+  },
+  "config.ad_astra_giselle_addon.machines.rocket_sensor_working_range.comment": {
+    "en": "Blocks from Rocket Sensor to each direction",
+    "ja": "ロケットセンサーから各方向へのブロック数"
+  },
+  "container.ad_astra_giselle_addon.automation_nasa_workbench": {
+    "en": "Automation NASA Workbench",
+    "ja": "オートメーションNASAワークベンチ"
+  },
+  "container.ad_astra_giselle_addon.fuel_loader": {
+    "en": "Fuel Loader",
+    "ja": "フューエルローダー"
+  },
+  "container.ad_astra_giselle_addon.gravity_normalizer": {
+    "en": "Gravity Normalizer",
+    "ja": "重力正常化装置"
+  },
+  "creative_oxygen.ad_astra_giselle_addon.empty": {
+    "en": "Empty",
+    "ja": "空"
+  },
+  "creative_oxygen.ad_astra_giselle_addon.infinity": {
+    "en": "Infinity",
+    "ja": "無限"
+  },
+  "description.ad_astra_giselle_addon.acid_rain_proof_unit": {
+    "en": "Don't damage from acid rain in Ad Astra dimensions",
+    "ja": "Ad Astraのディメンションで酸性雨によるダメージを受けなくなる"
+  },
+  "description.ad_astra_giselle_addon.can_use.cold": {
+    "en": "On Cold Dimension",
+    "ja": "寒冷ディメンションで"
+  },
+  "description.ad_astra_giselle_addon.can_use.hot": {
+    "en": "On Hot Dimension",
+    "ja": "高温ディメンションで"
+  },
+  "description.ad_astra_giselle_addon.charge_mode": {
+    "en": "Charge Mode",
+    "ja": "チャージモード"
+  },
+  "description.ad_astra_giselle_addon.creative_oxygen": {
+    "en": "Oxygen",
+    "ja": "酸素"
+  },
+  "description.ad_astra_giselle_addon.gravity_normalizing_unit": {
+    "en": "Normalize gravity like overworld in Ad Astra dimensions",
+    "ja": "Ad Astraのディメンションで重力をオーバーワールドと同じに正常化する"
+  },
+  "description.ad_astra_giselle_addon.space_breathing_unit": {
+    "en": "Can breath in Ad Astra dimensions\nWill also fill held item with oxygen when in rain, water\nRequire 'Oxygen Can' in inventory",
+    "ja": "Ad Astraのディメンションで呼吸できるようになる\n雨・水中にいる時、手持ちのアイテムに酸素を補充する\nインベントリに「酸素缶」が必要"
+  },
+  "description.ad_astra_giselle_addon.space_fire_proof_unit": {
+    "en": "Don't set fire to player in Ad Astra dimensions",
+    "ja": "Ad Astraのディメンションでプレイヤーが炎上しなくなる"
+  },
+  "enchantment.ad_astra_giselle_addon.acid_rain_proof": {
+    "en": "Acid Rain Proof",
+    "ja": "酸性雨耐性"
+  },
+  "enchantment.ad_astra_giselle_addon.acid_rain_proof.desc": {
+    "en": "Don't damage from acid rain in Ad Astra dimensions\nUses energy or durability",
+    "ja": "Ad Astraのディメンションで酸性雨によるダメージを受けなくなる\nエネルギーまたは耐久度を消費する"
+  },
+  "enchantment.ad_astra_giselle_addon.gravity_normalizing": {
+    "en": "Gravity Normalizing",
+    "ja": "重力正常化"
+  },
+  "enchantment.ad_astra_giselle_addon.gravity_normalizing.desc": {
+    "en": "Normalize gravity like overworld in Ad Astra dimensions\nUses energy or durability",
+    "ja": "Ad Astraのディメンションで重力をオーバーワールドと同じに正常化する\nエネルギーまたは耐久度を消費する"
+  },
+  "enchantment.ad_astra_giselle_addon.space_breathing": {
+    "en": "Space Breathing",
+    "ja": "宇宙呼吸"
+  },
+  "enchantment.ad_astra_giselle_addon.space_breathing.desc": {
+    "en": "Can breath in Ad Astra dimensions\nRequire 'Oxygen Can' in inventory",
+    "ja": "Ad Astraのディメンションで呼吸できるようになる\nインベントリに「酸素缶」が必要"
+  },
+  "enchantment.ad_astra_giselle_addon.space_fire_proof": {
+    "en": "Space Fire Proof",
+    "ja": "宇宙耐火"
+  },
+  "enchantment.ad_astra_giselle_addon.space_fire_proof.desc": {
+    "en": "Don't set fire to player in Ad Astra dimensions\nUses energy or durability",
+    "ja": "Ad Astraのディメンションでプレイヤーが炎上しなくなる\nエネルギーまたは耐久度を消費する"
+  },
+  "gui.ad_astra_giselle_addon.gravity_normalizer.energy_using": {
+    "en": "%1$s ⚡ / %2$stick",
+    "ja": "%1$s ⚡ / %2$stick"
+  },
+  "gui.ad_astra_giselle_addon.gravity_normalizer.length.x": {
+    "en": "X Length: %s",
+    "ja": "X方向の長さ: %s"
+  },
+  "gui.ad_astra_giselle_addon.gravity_normalizer.length.y": {
+    "en": "Y Length: %s",
+    "ja": "Y方向の長さ: %s"
+  },
+  "gui.ad_astra_giselle_addon.gravity_normalizer.length.z": {
+    "en": "Z Length: %s",
+    "ja": "Z方向の長さ: %s"
+  },
+  "gui.ad_astra_giselle_addon.gravity_normalizer.move_to_pos": {
+    "en": "Move to BottomCenter",
+    "ja": "底面中央へ移動"
+  },
+  "gui.ad_astra_giselle_addon.gravity_normalizer.offset.x": {
+    "en": "X Offset: %s",
+    "ja": "Xオフセット: %s"
+  },
+  "gui.ad_astra_giselle_addon.gravity_normalizer.offset.y": {
+    "en": "Y Offset: %s",
+    "ja": "Yオフセット: %s"
+  },
+  "gui.ad_astra_giselle_addon.gravity_normalizer.offset.z": {
+    "en": "Z Offset: %s",
+    "ja": "Zオフセット: %s"
+  },
+  "gui.ad_astra_giselle_addon.gravity_normalizer.vector_element_tooltip": {
+    "en": "Click: %1$s\nShift+Click: %2$s",
+    "ja": "クリック: %1$s\nシフト+クリック: %2$s"
+  },
+  "gui.ad_astra_giselle_addon.rocket_sensor.current": {
+    "en": "Current Output: %s",
+    "ja": "現在の出力: %s"
+  },
+  "gui.ad_astra_giselle_addon.rocket_sensor.inverted": {
+    "en": "Invert Output",
+    "ja": "出力を反転"
+  },
+  "gui.ad_astra_giselle_addon.workingarea": {
+    "en": "Working Area",
+    "ja": "動作範囲"
+  },
+  "item.ad_astra_giselle_addon.creative_oxygen_can": {
+    "en": "Creative Oxygen Can",
+    "ja": "クリエイティブ酸素缶"
+  },
+  "item.ad_astra_giselle_addon.fuel_loader.tooltip": {
+    "en": "Give fuel to near Rover or Rocket",
+    "ja": "近くのローバーやロケットに燃料を供給する"
+  },
+  "item.ad_astra_giselle_addon.gravity_normalizer.tooltip": {
+    "en": "Normalize living's gravity within range",
+    "ja": "範囲内の生物の重力を正常化する"
+  },
+  "item.ad_astra_giselle_addon.lander_icon": {
+    "en": "Lander",
+    "ja": "ランダー"
+  },
+  "item.ad_astra_giselle_addon.netherite_oxygen_can": {
+    "en": "Netherite Oxygen Can",
+    "ja": "ネザライト酸素缶"
+  },
+  "item.ad_astra_giselle_addon.oxygen_can": {
+    "en": "Oxygen Can",
+    "ja": "酸素缶"
+  },
+  "item.ad_astra_giselle_addon.pneumatic_acid_rain_proof_upgrade": {
+    "en": "Acid Rain Proof Upgrade",
+    "ja": "酸性雨耐性アップグレード"
+  },
+  "item.ad_astra_giselle_addon.pneumatic_gravity_normalizing_upgrade": {
+    "en": "Gravity Normalizing Upgrade",
+    "ja": "重力正常化アップグレード"
+  },
+  "item.ad_astra_giselle_addon.pneumatic_space_breathing_upgrade": {
+    "en": "Space Breathing Upgrade",
+    "ja": "宇宙呼吸アップグレード"
+  },
+  "item.ad_astra_giselle_addon.pneumatic_space_fire_proof_upgrade": {
+    "en": "Space Fire Proof Upgrade",
+    "ja": "宇宙耐火アップグレード"
+  },
+  "item.ad_astra_giselle_addon.rocket_sensor.tooltip": {
+    "en": "Output near Rocket's state as redstone signal through Comparator",
+    "ja": "近くのロケットの状態をコンパレーター経由でレッドストーン信号として出力する"
+  },
+  "jei.category.ad_astra_giselle_addon.fuel_loader": {
+    "en": "Fuel Loader",
+    "ja": "フューエルローダー"
+  },
+  "jei.info.ad_astra_giselle_addon.fuel_loader": {
+    "en": "Can receive '%2$s' tagged fluid.\nThen give fuel to Rover or Rocket within %1$s blocks.",
+    "ja": "「%2$s」タグの液体を受け取ることができる。\nその後、%1$sブロック以内のローバーやロケットに燃料を供給する。"
+  },
+  "jei.info.ad_astra_giselle_addon.gravity_normalizer": {
+    "en": "Normalize living's gravity like to overworld in working area.\nMaximum length is %1$s.",
+    "ja": "動作範囲内の生物の重力をオーバーワールドと同様に正常化する。\n最大長さは%1$s。"
+  },
+  "jei.info.ad_astra_giselle_addon.rocket_sensor": {
+    "en": "Find Rocket within %1$s blocks.\nThen output that Rocket's state as redstone signal through Comparator.\nSignal type can be changed in the GUI.",
+    "ja": "%1$sブロック以内のロケットを検知する。\nそのロケットの状態をコンパレーター経由でレッドストーン信号として出力する。\n信号の種類はGUIで変更できる。"
+  },
+  "modifier.ad_astra_giselle_addon.acid_rain_proof": {
+    "en": "Acid Rain Proof",
+    "ja": "酸性雨耐性"
+  },
+  "modifier.ad_astra_giselle_addon.acid_rain_proof.description": {
+    "en": "Don't damage from acid rain in Ad Astra dimensions",
+    "ja": "Ad Astraのディメンションで酸性雨によるダメージを受けなくなる"
+  },
+  "modifier.ad_astra_giselle_addon.acid_rain_proof.flavor": {
+    "en": "Acid Rain Proof",
+    "ja": "酸性雨耐性"
+  },
+  "modifier.ad_astra_giselle_addon.gravity_normalizing": {
+    "en": "Gravity Normalizing",
+    "ja": "重力正常化"
+  },
+  "modifier.ad_astra_giselle_addon.gravity_normalizing.description": {
+    "en": "Normalize gravity like overworld in Ad Astra dimensions",
+    "ja": "Ad Astraのディメンションで重力をオーバーワールドと同じに正常化する"
+  },
+  "modifier.ad_astra_giselle_addon.gravity_normalizing.flavor": {
+    "en": "Gravity Normalizing",
+    "ja": "重力正常化"
+  },
+  "modifier.ad_astra_giselle_addon.space_breathing": {
+    "en": "Space Breathing",
+    "ja": "宇宙呼吸"
+  },
+  "modifier.ad_astra_giselle_addon.space_breathing.description": {
+    "en": "Can breath in Ad Astra dimensions\nRequire 'Oxygen Can' in inventory",
+    "ja": "Ad Astraのディメンションで呼吸できるようになる\nインベントリに「酸素缶」が必要"
+  },
+  "modifier.ad_astra_giselle_addon.space_breathing.flavor": {
+    "en": "Space Breathing",
+    "ja": "宇宙呼吸"
+  },
+  "modifier.ad_astra_giselle_addon.space_fire_proof": {
+    "en": "Space Fire Proof",
+    "ja": "宇宙耐火"
+  },
+  "modifier.ad_astra_giselle_addon.space_fire_proof.description": {
+    "en": "Don't set fire to player in Ad Astra dimensions",
+    "ja": "Ad Astraのディメンションでプレイヤーが炎上しなくなる"
+  },
+  "modifier.ad_astra_giselle_addon.space_fire_proof.flavor": {
+    "en": "Space Fire Proof",
+    "ja": "宇宙耐火"
+  },
+  "module.ad_astra_giselle_addon.acid_rain_proof_unit": {
+    "en": "Acid Rain Proof Unit",
+    "ja": "酸性雨耐性ユニット"
+  },
+  "module.ad_astra_giselle_addon.gravity_normalizing_unit": {
+    "en": "Gravity Normalizing Unit",
+    "ja": "重力正常化ユニット"
+  },
+  "module.ad_astra_giselle_addon.space_breathing_unit": {
+    "en": "Space Breathing Unit",
+    "ja": "宇宙呼吸ユニット"
+  },
+  "module.ad_astra_giselle_addon.space_fire_proof_unit": {
+    "en": "Space Fire Proof Unit",
+    "ja": "宇宙耐火ユニット"
+  },
+  "pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.acid_rain_proof": {
+    "en": "Acid Rain Proof",
+    "ja": "酸性雨耐性"
+  },
+  "pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.gravity_normalizing": {
+    "en": "Gravity Normalizing",
+    "ja": "重力正常化"
+  },
+  "pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.space_breathing": {
+    "en": "Space Breathing",
+    "ja": "宇宙呼吸"
+  },
+  "pneumaticcraft.armor.upgrade.ad_astra_giselle_addon.space_fire_proof": {
+    "en": "Space Fire Proof",
+    "ja": "宇宙耐火"
+  },
+  "pneumaticcraft.gui.tab.info.item.armor.generic.ad_astra_giselle_addon.acid_rain_proofUpgrade": {
+    "en": "Don't damage from acid rain in Ad Astra dimensions",
+    "ja": "Ad Astraのディメンションで酸性雨によるダメージを受けなくなる"
+  },
+  "pneumaticcraft.gui.tab.info.item.armor.generic.ad_astra_giselle_addon.gravity_normalizingUpgrade": {
+    "en": "Normalize gravity like overworld in Ad Astra dimensions",
+    "ja": "Ad Astraのディメンションで重力をオーバーワールドと同じに正常化する"
+  },
+  "pneumaticcraft.gui.tab.info.item.armor.generic.ad_astra_giselle_addon.space_breathingUpgrade": {
+    "en": "Can breath in Ad Astra dimensions\nRequire 'Oxygen Can' in inventory",
+    "ja": "Ad Astraのディメンションで呼吸できるようになる\nインベントリに「酸素缶」が必要"
+  },
+  "pneumaticcraft.gui.tab.info.item.armor.generic.ad_astra_giselle_addon.space_fire_proofUpgrade": {
+    "en": "Don't set fire to player in Ad Astra dimensions",
+    "ja": "Ad Astraのディメンションでプレイヤーが炎上しなくなる"
+  },
+  "rocket_sensing_type.ad_astra_giselle_addon.disabled": {
+    "en": "Disabled",
+    "ja": "無効"
+  },
+  "rocket_sensing_type.ad_astra_giselle_addon.disabled.desc": {
+    "en": "Always output %1$s",
+    "ja": "常に%1$sを出力する"
+  },
+  "rocket_sensing_type.ad_astra_giselle_addon.flying_up": {
+    "en": "Flying Up",
+    "ja": "上昇中"
+  },
+  "rocket_sensing_type.ad_astra_giselle_addon.flying_up.desc": {
+    "en": "Output %2$s if rocket flying up",
+    "ja": "ロケットが上昇中の場合%2$sを出力する"
+  },
+  "rocket_sensing_type.ad_astra_giselle_addon.found": {
+    "en": "Rocket Found",
+    "ja": "ロケット検知"
+  },
+  "rocket_sensing_type.ad_astra_giselle_addon.found.desc": {
+    "en": "Output %2$s if rocket found",
+    "ja": "ロケットが見つかった場合%2$sを出力する"
+  },
+  "rocket_sensing_type.ad_astra_giselle_addon.fuel_loaded": {
+    "en": "Fuel Loaded",
+    "ja": "燃料補給済み"
+  },
+  "rocket_sensing_type.ad_astra_giselle_addon.fuel_loaded.desc": {
+    "en": "Output %2$s if rocket fuel loaded",
+    "ja": "ロケットの燃料補給が完了した場合%2$sを出力する"
+  },
+  "rocket_sensing_type.ad_astra_giselle_addon.lander_found": {
+    "en": "Lander Found",
+    "ja": "ランダー検知"
+  },
+  "rocket_sensing_type.ad_astra_giselle_addon.lander_found.desc": {
+    "en": "Output %2$s if lander found",
+    "ja": "ランダーが見つかった場合%2$sを出力する"
+  },
+  "rocket_sensing_type.ad_astra_giselle_addon.launch_countdown": {
+    "en": "Launch Countdown",
+    "ja": "発射カウントダウン"
+  },
+  "rocket_sensing_type.ad_astra_giselle_addon.launch_countdown.desc1": {
+    "en": "Output analog about launch countdown",
+    "ja": "発射カウントダウンをアナログ信号で出力する"
+  },
+  "rocket_sensing_type.ad_astra_giselle_addon.launch_countdown.desc2": {
+    "en": "Output 0 at first, increases as countdown lower",
+    "ja": "最初は0を出力し、カウントダウンが進むにつれ増加する"
+  }
+}

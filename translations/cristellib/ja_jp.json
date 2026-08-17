@@ -1,0 +1,10 @@
+{
+  "cristellib.builtinPack": {
+    "en": "Built-in Datapack, supplied by Cristel Lib",
+    "ja": "Cristel Libが提供する内蔵データパック"
+  },
+  "cristellib.nameAndSource": {
+    "en": "%s (%s)",
+    "ja": "%s (%s)"
+  }
+}

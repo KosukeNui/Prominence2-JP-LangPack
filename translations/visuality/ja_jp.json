@@ -1,0 +1,70 @@
+{
+  "config.visuality.general": {
+    "en": "General",
+    "ja": "一般"
+  },
+  "config.visuality.option.charge": {
+    "en": "Charge Particle Enabled",
+    "ja": "チャージパーティクルを有効化"
+  },
+  "config.visuality.option.hitParticles": {
+    "en": "Hit Particles Enabled",
+    "ja": "ヒットパーティクルを有効化"
+  },
+  "config.visuality.option.hitParticles.entries": {
+    "en": "Hit Particles Entries",
+    "ja": "ヒットパーティクル対象一覧"
+  },
+  "config.visuality.option.shinyArmor": {
+    "en": "Shiny Armor Enabled",
+    "ja": "光沢防具を有効化"
+  },
+  "config.visuality.option.shinyArmor.entries": {
+    "en": "Shiny Armor Entries",
+    "ja": "光沢防具対象一覧"
+  },
+  "config.visuality.option.shinyBlocks": {
+    "en": "Shiny Blocks Enabled",
+    "ja": "光沢ブロックを有効化"
+  },
+  "config.visuality.option.shinyBlocks.entries": {
+    "en": "Shiny Blocks Entries",
+    "ja": "光沢ブロック対象一覧"
+  },
+  "config.visuality.option.slime": {
+    "en": "Slime Blobs Enabled",
+    "ja": "スライムの雫を有効化"
+  },
+  "config.visuality.option.soul": {
+    "en": "Soul Particle Enabled",
+    "ja": "ソウルパーティクルを有効化"
+  },
+  "config.visuality.option.sparkle": {
+    "en": "Sparkle Particle Enabled",
+    "ja": "きらめきパーティクルを有効化"
+  },
+  "config.visuality.option.waterCircle": {
+    "en": "Water Circles Enabled",
+    "ja": "水の輪を有効化"
+  },
+  "config.visuality.option.waterCircle.colored": {
+    "en": "Water Circles Colored",
+    "ja": "水の輪に色を付ける"
+  },
+  "config.visuality.option.waterCircle.density": {
+    "en": "Water Circles Density",
+    "ja": "水の輪の密度"
+  },
+  "config.visuality.option.waterCircle.radius": {
+    "en": "Water Circles Radius",
+    "ja": "水の輪の半径"
+  },
+  "config.visuality.title": {
+    "en": "Visuality Config",
+    "ja": "Visuality 設定"
+  },
+  "modmenu.descriptionTranslation.visuality": {
+    "en": "Little visual improvements by adding a bunch of new particles.",
+    "ja": "様々な新しいパーティクルを追加し、見た目を少しだけ豊かにします。"
+  }
+}

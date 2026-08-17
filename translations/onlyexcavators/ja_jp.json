@@ -1,0 +1,54 @@
+{
+  "item.onlyexcavators.diamond_excavator": {
+    "en": "Diamond Excavator",
+    "ja": "ダイヤモンドの掘削機"
+  },
+  "item.onlyexcavators.emerald_excavator": {
+    "en": "Emerald Excavator",
+    "ja": "エメラルドの掘削機"
+  },
+  "item.onlyexcavators.gold_excavator": {
+    "en": "Gold Excavator",
+    "ja": "金の掘削機"
+  },
+  "item.onlyexcavators.iron_excavator": {
+    "en": "Iron Excavator",
+    "ja": "鉄の掘削機"
+  },
+  "item.onlyexcavators.lapis_excavator": {
+    "en": "Lapis Excavator",
+    "ja": "ラピスラズリの掘削機"
+  },
+  "item.onlyexcavators.netherite_excavator": {
+    "en": "Netherite Excavator",
+    "ja": "ネザライトの掘削機"
+  },
+  "item.onlyexcavators.obsidian_excavator": {
+    "en": "Obsidian Excavator",
+    "ja": "黒曜石の掘削機"
+  },
+  "item.onlyexcavators.redstone_excavator": {
+    "en": "Redstone Excavator",
+    "ja": "レッドストーンの掘削機"
+  },
+  "item.onlyexcavators.stone_excavator": {
+    "en": "Stone Excavator",
+    "ja": "石の掘削機"
+  },
+  "item.onlyexcavators.wooden_excavator": {
+    "en": "Wooden Excavator",
+    "ja": "木の掘削機"
+  },
+  "itemGroup.onlyexcavators.onlyexcavators": {
+    "en": "Only Excavators",
+    "ja": "Only Excavators"
+  },
+  "key.category.onlyexcavators.showoutline": {
+    "en": "OnlyExcavators",
+    "ja": "OnlyExcavators"
+  },
+  "key.onlyexcavators.showoutline": {
+    "en": "Enable/Disable Outline",
+    "ja": "アウトライン表示の切り替え"
+  }
+}

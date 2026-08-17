@@ -1,0 +1,247 @@
+{
+  "category.cloth-config.scrolling": {
+    "en": "Scrolling",
+    "en_changed": false,
+    "ja": "スクロール"
+  },
+  "category.cloth-config.testing": {
+    "en": "Config Demo",
+    "en_changed": false,
+    "ja": "設定デモ"
+  },
+  "modifier.cloth-config.alt": {
+    "en": "Alt + %s",
+    "en_changed": false,
+    "ja": "Alt + %s"
+  },
+  "modifier.cloth-config.ctrl": {
+    "en": "Ctrl + %s",
+    "en_changed": false,
+    "ja": "Ctrl + %s"
+  },
+  "modifier.cloth-config.shift": {
+    "en": "Shift + %s",
+    "en_changed": false,
+    "ja": "Shift + %s"
+  },
+  "option.cloth-config.bounceBackMultiplier": {
+    "en": "Bounce Multiplier",
+    "en_changed": false,
+    "ja": "バウンス倍率"
+  },
+  "option.cloth-config.disableSmoothScroll": {
+    "en": "Disable Smooth Scroll",
+    "en_changed": false,
+    "ja": "スムーススクロールを無効化"
+  },
+  "option.cloth-config.scrollDuration": {
+    "en": "Scroll Duration",
+    "en_changed": false,
+    "ja": "スクロール時間"
+  },
+  "option.cloth-config.scrollStep": {
+    "en": "Scroll Step",
+    "en_changed": false,
+    "ja": "スクロールステップ"
+  },
+  "option.cloth-config.setDefaultSmoothScroll": {
+    "en": "Set Default Smooth Scroll",
+    "en_changed": false,
+    "ja": "デフォルトスムーススクロールの設定"
+  },
+  "text.cloth-config.apply": {
+    "en": "Apply Changes",
+    "en_changed": false,
+    "ja": "変更を適用"
+  },
+  "text.cloth-config.boolean.value.false": {
+    "en": "§cNo",
+    "en_changed": false,
+    "ja": "§cいいえ"
+  },
+  "text.cloth-config.boolean.value.true": {
+    "en": "§aYes",
+    "en_changed": false,
+    "ja": "§aはい"
+  },
+  "text.cloth-config.cancel_discard": {
+    "en": "Discard Changes",
+    "en_changed": false,
+    "ja": "変更を破棄"
+  },
+  "text.cloth-config.config": {
+    "en": "Config",
+    "en_changed": false,
+    "ja": "設定"
+  },
+  "text.cloth-config.disabled_tooltip": {
+    "en": "Disabled (requirements not met)",
+    "en_changed": false,
+    "ja": "無効（条件を満たしていません）"
+  },
+  "text.cloth-config.dropdown.value.unknown": {
+    "en": "§cNo suggestions",
+    "en_changed": false,
+    "ja": "§c候補なし"
+  },
+  "text.cloth-config.error.color.invalid_alpha": {
+    "en": "Not a valid value! (Alpha)",
+    "en_changed": false,
+    "ja": "無効な値です！（アルファ）"
+  },
+  "text.cloth-config.error.color.invalid_blue": {
+    "en": "Not a valid value! (Blue)",
+    "en_changed": false,
+    "ja": "無効な値です！（青）"
+  },
+  "text.cloth-config.error.color.invalid_color": {
+    "en": "Not a valid color!",
+    "en_changed": false,
+    "ja": "無効な色です！"
+  },
+  "text.cloth-config.error.color.invalid_green": {
+    "en": "Not a valid value! (Green)",
+    "en_changed": false,
+    "ja": "無効な値です！（緑）"
+  },
+  "text.cloth-config.error.color.invalid_red": {
+    "en": "Not a valid value! (Red)",
+    "en_changed": false,
+    "ja": "無効な値です！（赤）"
+  },
+  "text.cloth-config.error.color.no_alpha_allowed": {
+    "en": "No Alpha Allowed!",
+    "en_changed": false,
+    "ja": "アルファ値は使用できません！"
+  },
+  "text.cloth-config.error.color.no_hash": {
+    "en": "Not a valid color! (Missing #)",
+    "en_changed": false,
+    "ja": "無効な色です！（# が不足しています）"
+  },
+  "text.cloth-config.error.not_valid_number_double": {
+    "en": "Not a valid number! (Double)",
+    "en_changed": false,
+    "ja": "無効な数値です！（倍精度小数点数）"
+  },
+  "text.cloth-config.error.not_valid_number_float": {
+    "en": "Not a valid number! (Float)",
+    "en_changed": false,
+    "ja": "無効な数値です！（浮動小数点数）"
+  },
+  "text.cloth-config.error.not_valid_number_int": {
+    "en": "Not a valid number! (Integer)",
+    "en_changed": false,
+    "ja": "無効な数値です！（整数）"
+  },
+  "text.cloth-config.error.not_valid_number_long": {
+    "en": "Not a valid number! (Long)",
+    "en_changed": false,
+    "ja": "無効な数値です！（長整数）"
+  },
+  "text.cloth-config.error.too_large": {
+    "en": "Too Large! (Maximum: %d)",
+    "en_changed": false,
+    "ja": "値が大きすぎます！（最大値: %d）"
+  },
+  "text.cloth-config.error.too_small": {
+    "en": "Too Small! (Minimum: %d)",
+    "en_changed": false,
+    "ja": "値が小さすぎます！（最小値: %d）"
+  },
+  "text.cloth-config.error_cannot_save": {
+    "en": "Error!",
+    "en_changed": false,
+    "ja": "エラー！"
+  },
+  "text.cloth-config.exit_minecraft": {
+    "en": "Exit Minecraft",
+    "en_changed": false,
+    "ja": "Minecraftを終了"
+  },
+  "text.cloth-config.ignore_restart": {
+    "en": "Ignore Restart",
+    "en_changed": false,
+    "ja": "再起動をスキップ"
+  },
+  "text.cloth-config.list.add": {
+    "en": "Insert New",
+    "en_changed": false,
+    "ja": "新規追加"
+  },
+  "text.cloth-config.list.remove": {
+    "en": "Delete Selected",
+    "en_changed": false,
+    "ja": "選択を削除"
+  },
+  "text.cloth-config.multi_error": {
+    "en": "Multiple Issues!",
+    "en_changed": false,
+    "ja": "複数のエラー！"
+  },
+  "text.cloth-config.not_editable": {
+    "en": "Not Editable!",
+    "en_changed": false,
+    "ja": "編集不可！"
+  },
+  "text.cloth-config.quit_config": {
+    "en": "Changes Not Saved",
+    "en_changed": false,
+    "ja": "変更が保存されていません"
+  },
+  "text.cloth-config.quit_config_sure": {
+    "en": "Are you sure you want to quit editing the config? Changes will not be saved!",
+    "en_changed": false,
+    "ja": "設定の編集を終了しますか？変更は保存されません！"
+  },
+  "text.cloth-config.quit_discard": {
+    "en": "Quit & Discard Changes",
+    "en_changed": false,
+    "ja": "終了して変更を破棄"
+  },
+  "text.cloth-config.reset_value": {
+    "en": "Reset",
+    "en_changed": false,
+    "ja": "リセット"
+  },
+  "text.cloth-config.restart_required": {
+    "en": "Restart Required",
+    "en_changed": false,
+    "ja": "再起動が必要です"
+  },
+  "text.cloth-config.restart_required_sub": {
+    "en": "One of your modified settings requires Minecraft to be restarted. Do you want to proceed?",
+    "en_changed": false,
+    "ja": "変更した設定の一部はMinecraftの再起動が必要です。続行しますか？"
+  },
+  "text.cloth-config.save_and_done": {
+    "en": "Save & Quit",
+    "en_changed": false,
+    "ja": "保存して終了"
+  },
+  "text.cloth-config.testing.1": {
+    "en": "You are a mod developer and you want to use %1$s? Go on the %2$s to get started. You can also %3$s.",
+    "en_changed": false,
+    "ja": "MOD開発者として %1$s を使用したいですか？%2$s にアクセスして始めましょう。また、%3$s もできます。"
+  },
+  "text.cloth-config.testing.2": {
+    "en": "Cloth Config Wiki",
+    "en_changed": false,
+    "ja": "Cloth Config Wiki"
+  },
+  "text.cloth-config.testing.3": {
+    "en": "click here to open the Minecraft options file for no specific reason",
+    "en_changed": false,
+    "ja": "特に意味はありませんが、ここをクリックするとMinecraftのオプションファイルを開けます"
+  },
+  "text.cloth.reset_value": {
+    "en": "Reset",
+    "en_changed": false,
+    "ja": "リセット"
+  },
+  "title.cloth-config.config": {
+    "en": "Cloth Mod Config Config",
+    "en_changed": false,
+    "ja": "Cloth Config 設定"
+  }
+}

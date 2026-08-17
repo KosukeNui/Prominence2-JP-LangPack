@@ -1,0 +1,106 @@
+# Prominence II Hasturian Era 共通用語集・翻訳方針
+# 個別用語集を作らないMODは、この方針とここに定義した共通語のみを参照して翻訳する。
+# 過去プロジェクト(DawnCraft/CreateAstral)の共通用語集を参考にしつつ、Prominence2独自に作成。
+
+# ============================================================
+# 翻訳方針（確定事項）
+# ============================================================
+# 1. MOD名・作者名・実在ブランド/商品名は翻訳しない（translate: false）。
+# 2. フォーマットコード（&a, §a, %s, %d等）・改行(\n)はそのまま維持する。
+# 3. 実在の動植物・鉱物・元素名は公式和名をWeb検索で確認してから使う（推測断定禁止）。
+# 4. Create・AE2・TechReborn・Powah等の大規模テックMODは、既存の広く使われる
+#    コミュニティ定訳（下記共通語）に統一する。個別に用語集を作らない小規模MODで
+#    これらの用語が出た場合もここを参照する。
+# 5. FTBQuestsのクエスト本文（config/ftbquests/quests配下のSNBT）は本フェーズでは対象外
+#    （別フェーズで対応、plan.md参照）。ただしMOD本体のftbquests namespace(UI文言等)は対象。
+# 6. RPG系MOD（puffish_skills, more_rpg_classes, spell_engine, spell_power等）は
+#    class名・スキル名・呪文名が頻出するため、初出時にglossary-<mod>.yamlを個別作成するか判断する。
+
+# ============================================================
+# 共通語（複数MODで再利用する用語 / Create・AE2・FTB等の定訳）
+# ============================================================
+- en: Create本体の専門用語全般（Cogwheel, Shaft, Mixer, Basin, Depot, Millstone, Mechanical Press, Fan, Belt, Train, Track, Wrench, Clutch, Gearbox, Encased Chain Drive, Threshold Switch, Smart Observer, Ponder, Schematic, Contraption, Deployer, Funnel, Chute等）
+  translate: true
+  context: |
+    Create（create-fabric）およびCreate系アドオン(create-new-age, createTestosterone,
+    createestrogen, createaddition等)に頻出。既存の公式/コミュニティ定訳
+    （コグホイール・シャフト・ミキサー・ベイスン・デポ・ミルストーン・メカニカルプレス・
+    ファン・ベルト・トレイン・トラック・レンチ・クラッチ・ギアボックス・
+    エンケースドチェーンドライブ・スレッショルドスイッチ・スマートオブザーバー・
+    Ponder(そのまま)・スケマティック・コントラプション・デプロイヤー・ファネル・シュート）
+    をそのまま踏襲する。
+  status: A
+
+- en: AE2本体の専門用語全般（ME System, Controller, Drive, Cell, Terminal, Crafting CPU, Quantum Network Bridge, P2P Tunnel, Autocrafting, Certus Quartz, Fluix, Charged Certus Quartz）
+  translate: true
+  context: |
+    Applied Energetics 2（appliedenergistics2）およびExtendedAE, megacells, ae2wtlib等の
+    アドオンに頻出。既存の定訳（MEシステム・コントローラー・ドライブ・セル・端末・
+    クラフティングCPU・量子ネットワークブリッジ・P2Pトンネル・自動採集/自動クラフト・
+    サータスクォーツ・フラクス・チャージドサータスクォーツ）に統一する。
+  status: A
+
+- en: FTB Quests UI用語（Chapter, Quest, Task, Reward, Reward Table, Chapter Group）
+  ja: 章 / クエスト / タスク / 報酬 / 報酬テーブル / 章グループ
+  translate: true
+  context: FTBQuests（ftb-quests-fabric）本体UI文言の定訳。
+  status: A
+
+- en: TechReborn/RebornCore専門用語（Ingot, Dust, Plate, Alloy, Fusion Reactor, Industrial Grinder, Quantum Suit, Energy Cell）
+  translate: true
+  context: |
+    TechReborn/RebornCoreに頻出。既存定訳（インゴット・粉・プレート・合金・
+    融合炉/フュージョンリアクター・インダストリアルグラインダー・量子装備・
+    エナジーセル）に統一する。
+  status: A
+
+- en: Powah専門用語（Reactor, Solar Panel, Furnace Generator, Energetic/Draconic/Sentient等ティア名）
+  translate: true
+  context: |
+    Powah本体に頻出。ティア名は既存定訳（エナジェティック・ドラコニック・
+    センティエント等カタカナ表記）に統一する。
+  status: A
+
+- en: Botania専門用語（Mana, Mana Pool, Flower, Functional Flower, Generating Flower, Terra Shatterer, Lexica Botania）
+  translate: true
+  context: |
+    Botania本体に頻出。既存定訳（マナ・マナプール・花・機能花・生成花・
+    テラシャッタラー・レクシカボタニア（図鑑名はそのまま））に統一する。
+  status: A
+
+- en: FarmersDelight/Croptopia/letsdo系の料理MOD専門用語（Cutting Board, Skillet, Stove, Cooking Pot）
+  translate: true
+  context: |
+    料理系MOD群（FarmersDelight, Croptopia, letsdo-brewery, letsdo-herbalbrews,
+    letsdo-vinery, expandeddelight, chefs-delight等）に頻出。まな板・フライパン/
+    スキレット・かまど/ストーブ・鍋 等の定訳に統一する。
+  status: A
+
+- en: Curios/Accessories/Trinkets（アクセサリースロット系API）
+  ja: アクセサリー
+  translate: true
+  context: |
+    accessories-fabric（本パックはCuriosではなくAccessories系）のスロットUI名。
+    「アクセサリー」で統一する。
+  status: A
+
+- en: Waystone / Wraith Waystone
+  ja: ウェイストーン
+  translate: true
+  context: wraith-waystones。テレポート用ブロック。広く使われるカタカナ表記に統一。
+  status: A
+
+- en: Jade (HUD MOD)
+  translate: false
+  context: MOD名。UI設定項目等で"Jade"表記が出た場合もMOD名としては翻訳しない。
+  status: A
+
+- en: EMI (Extra Mod Integrations UI ではなくレシピ表示MOD)
+  translate: false
+  context: レシピ表示MOD名（Just Enough Items系の後継）。翻訳しない。
+  status: A
+
+# ============================================================
+# 個別用語集を作る/作らない判断ログ（作業中に追記）
+# ============================================================
+# （Phase 2以降、各MODの調査時にここへ追記する）

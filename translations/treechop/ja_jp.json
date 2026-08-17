@@ -1,0 +1,297 @@
+{
+  "block.treechop.chopped_log": {
+    "en": "Chopped Log",
+    "en_changed": false,
+    "ja": "伐採された原木"
+  },
+  "config.jade.plugin_treechop.plugin": {
+    "en": "HT's TreeChop",
+    "en_changed": false,
+    "ja": "HT's TreeChop"
+  },
+  "config.jade.plugin_treechop.show_num_chops_remaining": {
+    "en": "Chop counts",
+    "en_changed": false,
+    "ja": "伐採カウント"
+  },
+  "config.jade.plugin_treechop.show_tree_block_counts": {
+    "en": "Block counts",
+    "en_changed": false,
+    "ja": "ブロックカウント"
+  },
+  "config.waila.plugin_treechop": {
+    "en": "HT's TreeChop",
+    "en_changed": false,
+    "ja": "HT's TreeChop"
+  },
+  "config.waila.plugin_treechop.plugin": {
+    "en": "HT's TreeChop",
+    "en_changed": false,
+    "ja": "HT's TreeChop"
+  },
+  "config.waila.plugin_treechop.show_num_chops_remaining": {
+    "en": "Chop counts",
+    "en_changed": false,
+    "ja": "伐採カウント"
+  },
+  "config.waila.plugin_treechop.show_tree_block_counts": {
+    "en": "Block counts",
+    "en_changed": false,
+    "ja": "ブロックカウント"
+  },
+  "treechop.codec.bad_value": {
+    "en": "SOMETHING WENT WRONG",
+    "en_changed": false,
+    "ja": "予期しないエラーが発生しました"
+  },
+  "treechop.gui.big_off": {
+    "en": "OFF",
+    "en_changed": false,
+    "ja": "オフ"
+  },
+  "treechop.gui.big_on": {
+    "en": "ON",
+    "en_changed": false,
+    "ja": "オン"
+  },
+  "treechop.gui.settings.button.chopping": {
+    "en": "Chopping",
+    "en_changed": false,
+    "ja": "伐採"
+  },
+  "treechop.gui.settings.button.felling": {
+    "en": "Felling",
+    "en_changed": false,
+    "ja": "倒伐"
+  },
+  "treechop.gui.settings.button.nothing": {
+    "en": "Nothing",
+    "en_changed": false,
+    "ja": "なし"
+  },
+  "treechop.gui.settings.label.chop_in_creative_mode": {
+    "en": "Chop in creative mode",
+    "en_changed": false,
+    "ja": "クリエイティブモードで伐採"
+  },
+  "treechop.gui.settings.label.chopping": {
+    "en": "Chopping",
+    "en_changed": false,
+    "ja": "伐採"
+  },
+  "treechop.gui.settings.label.chopping_indicator": {
+    "en": "Chopping indicator",
+    "en_changed": false,
+    "ja": "伐採インジケーター"
+  },
+  "treechop.gui.settings.label.feedback_messages": {
+    "en": "Feedback messages",
+    "en_changed": false,
+    "ja": "フィードバックメッセージ"
+  },
+  "treechop.gui.settings.label.felling": {
+    "en": "Felling",
+    "en_changed": false,
+    "ja": "倒伐"
+  },
+  "treechop.gui.settings.label.felling_options": {
+    "en": "Felling options",
+    "en_changed": false,
+    "ja": "倒伐オプション"
+  },
+  "treechop.gui.settings.label.only_chop_trees_with_leaves": {
+    "en": "Trees need leaves",
+    "en_changed": false,
+    "ja": "木には葉が必要"
+  },
+  "treechop.gui.settings.label.sneaking_inverts": {
+    "en": "Sneaking inverts",
+    "en_changed": false,
+    "ja": "スニークで反転"
+  },
+  "treechop.gui.settings.label.sneaking_inverts_chopping": {
+    "en": "Sneaking inverts chopping",
+    "en_changed": false,
+    "ja": "スニークで伐採反転"
+  },
+  "treechop.gui.settings.label.tooltips": {
+    "en": "Tooltips",
+    "en_changed": false,
+    "ja": "ツールチップ"
+  },
+  "treechop.gui.settings.title": {
+    "en": "%s Settings",
+    "en_changed": false,
+    "ja": "%s 設定"
+  },
+  "treechop.gui.settings.tooltip.chop_in_creative_mode.off": {
+    "en": "Never chop trees in creative mode",
+    "en_changed": false,
+    "ja": "クリエイティブモードでは木を伐採しない"
+  },
+  "treechop.gui.settings.tooltip.chop_in_creative_mode.on": {
+    "en": "Allow chopping trees in creative mode",
+    "en_changed": false,
+    "ja": "クリエイティブモードでの木の伐採を許可"
+  },
+  "treechop.gui.settings.tooltip.chopping.off": {
+    "en": "Do not chop trees",
+    "en_changed": false,
+    "ja": "木を伐採しない"
+  },
+  "treechop.gui.settings.tooltip.chopping.on": {
+    "en": "Chop trees instead of breaking them",
+    "en_changed": false,
+    "ja": "木を破壊する代わりに伐採する"
+  },
+  "treechop.gui.settings.tooltip.chopping_indicator.off": {
+    "en": "Do not show an on-screen chopping indicator",
+    "en_changed": false,
+    "ja": "画面上の伐採インジケーターを表示しない"
+  },
+  "treechop.gui.settings.tooltip.chopping_indicator.on": {
+    "en": "Show an on-screen indicator when you are about to chop a block",
+    "en_changed": false,
+    "ja": "ブロックを伐採しようとするときに画面上のインジケーターを表示"
+  },
+  "treechop.gui.settings.tooltip.feedback_messages.off": {
+    "en": "Do not show a chat message when hotkeys are used to change settings",
+    "en_changed": false,
+    "ja": "ホットキーで設定を変更するときにチャットメッセージを表示しない"
+  },
+  "treechop.gui.settings.tooltip.feedback_messages.on": {
+    "en": "Show a chat message when hotkeys are used to change settings",
+    "en_changed": false,
+    "ja": "ホットキーで設定を変更するときにチャットメッセージを表示"
+  },
+  "treechop.gui.settings.tooltip.felling.off": {
+    "en": "Do not fell trees",
+    "en_changed": false,
+    "ja": "木を倒さない"
+  },
+  "treechop.gui.settings.tooltip.felling.on": {
+    "en": "Fell trees after enough chops",
+    "en_changed": false,
+    "ja": "十分な伐採後に木を倒す"
+  },
+  "treechop.gui.settings.tooltip.felling_options.off": {
+    "en": "Hide felling-related options in the first settings page",
+    "en_changed": false,
+    "ja": "最初の設定ページで伐採関連のオプションを非表示にする"
+  },
+  "treechop.gui.settings.tooltip.felling_options.on": {
+    "en": "Show felling-related options in the first settings page",
+    "en_changed": false,
+    "ja": "最初の設定ページで伐採関連のオプションを表示する"
+  },
+  "treechop.gui.settings.tooltip.only_chop_trees_with_leaves.off": {
+    "en": "Do not require blocks to be connected to leaves",
+    "en_changed": false,
+    "ja": "ブロックが葉に接続されている必要はない"
+  },
+  "treechop.gui.settings.tooltip.only_chop_trees_with_leaves.on": {
+    "en": "Only chop blocks that are connected to leaves",
+    "en_changed": false,
+    "ja": "葉に接続されたブロックのみ伐採する"
+  },
+  "treechop.gui.settings.tooltip.sneaking_disables_x": {
+    "en": "Sneak to disable %s",
+    "en_changed": false,
+    "ja": "スニークで%sを無効化"
+  },
+  "treechop.gui.settings.tooltip.sneaking_does_nothing": {
+    "en": "Sneaking doesn't affect chopping",
+    "en_changed": false,
+    "ja": "スニークは伐採に影響しない"
+  },
+  "treechop.gui.settings.tooltip.sneaking_enables_x": {
+    "en": "Sneak to enable %s",
+    "en_changed": false,
+    "ja": "スニークで%sを有効化"
+  },
+  "treechop.gui.settings.tooltip.tooltips": {
+    "en": "Show tooltips",
+    "en_changed": false,
+    "ja": "ツールチップを表示"
+  },
+  "treechop.key.cycle_sneak_behavior": {
+    "en": "Cycle Sneak Behavior",
+    "en_changed": false,
+    "ja": "スニーク動作を循環"
+  },
+  "treechop.key.open_settings_overlay": {
+    "en": "Open Settings Overlay",
+    "en_changed": false,
+    "ja": "設定オーバーレイを開く"
+  },
+  "treechop.key.toggle_chopping": {
+    "en": "Toggle Chopping",
+    "en_changed": false,
+    "ja": "伐採の切り替え"
+  },
+  "treechop.key.toggle_felling": {
+    "en": "Toggle Felling",
+    "en_changed": false,
+    "ja": "倒伐の切り替え"
+  },
+  "treechop.setting.chop_in_creative_mode": {
+    "en": "Chopping in creative mode",
+    "en_changed": false,
+    "ja": "クリエイティブモードでの伐採"
+  },
+  "treechop.setting.chopping": {
+    "en": "Chopping",
+    "en_changed": false,
+    "ja": "伐採"
+  },
+  "treechop.setting.felling": {
+    "en": "Felling",
+    "en_changed": false,
+    "ja": "倒伐"
+  },
+  "treechop.setting.missing_permissions": {
+    "en": "you do not have permission to change this setting",
+    "en_changed": false,
+    "ja": "この設定を変更する権限がありません"
+  },
+  "treechop.setting.sneak_behavior": {
+    "en": "Sneak behavior",
+    "en_changed": false,
+    "ja": "スニーク動作"
+  },
+  "treechop.setting.trees_must_have_leaves": {
+    "en": "Only chopping trees with leaves",
+    "en_changed": false,
+    "ja": "葉のある木のみ伐採"
+  },
+  "treechop.sneak_behavior.invert_chopping": {
+    "en": "INVERT CHOPPING",
+    "en_changed": false,
+    "ja": "伐採を反転"
+  },
+  "treechop.sneak_behavior.invert_felling": {
+    "en": "INVERT FELLING",
+    "en_changed": false,
+    "ja": "倒伐を反転"
+  },
+  "treechop.sneak_behavior.none": {
+    "en": "NONE",
+    "en_changed": false,
+    "ja": "なし"
+  },
+  "treechop.subtitles.block_chopped": {
+    "en": "Block chopped",
+    "en_changed": false,
+    "ja": "ブロックが伐採された"
+  },
+  "treechop.waila.chopped_x": {
+    "en": "Chopped %s",
+    "en_changed": false,
+    "ja": "伐採済み: %s"
+  },
+  "treechop.waila.x_out_of_y_chops": {
+    "en": "%d/%d chops",
+    "en_changed": false,
+    "ja": "%d/%d 伐採"
+  }
+}

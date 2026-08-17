@@ -1,0 +1,250 @@
+{
+  "advancements.rpg_series.obtain_arrow.description": {
+    "en": "Obtain an Arrow",
+    "ja": "矢を入手する"
+  },
+  "advancements.rpg_series.obtain_arrow.title": {
+    "en": "Path of Archer",
+    "ja": "弓術士の道"
+  },
+  "advancements.rpg_series.path_choose_archer.description": {
+    "en": "Create as Archery Manual",
+    "ja": "弓術指南書を作成する"
+  },
+  "advancements.rpg_series.path_choose_archer.title": {
+    "en": "Path of Archery",
+    "ja": "弓術の道"
+  },
+  "advancements.rpg_series.spell_master_archer.description": {
+    "en": "Complete the full Archery Manual",
+    "ja": "弓術指南書を完成させる"
+  },
+  "advancements.rpg_series.spell_master_archer.title": {
+    "en": "Ballistics Expert",
+    "ja": "弾道学の専門家"
+  },
+  "advancements.rpg_series.spell_novice_archer.description": {
+    "en": "Obtain your first Archery skill",
+    "ja": "初めての弓術スキルを習得する"
+  },
+  "advancements.rpg_series.spell_novice_archer.title": {
+    "en": "Lethal Shots",
+    "ja": "必殺の一矢"
+  },
+  "block.archers.archers_workbench": {
+    "en": "Archery Artisan Table",
+    "ja": "弓術職人の作業台"
+  },
+  "block.archers.archers_workbench.hint": {
+    "en": "Workbench for Archery Artisan Villagers.",
+    "ja": "弓術職人村人用の作業台。"
+  },
+  "effect.archers.entangling_roots": {
+    "en": "Entangling Roots",
+    "ja": "絡みつく根"
+  },
+  "effect.archers.entangling_roots.description": {
+    "en": "Reduces movement speed",
+    "ja": "移動速度を低下させる"
+  },
+  "effect.archers.hunters_mark": {
+    "en": "Marked",
+    "ja": "マーキング"
+  },
+  "effect.archers.hunters_mark.description": {
+    "en": "Increases damage taken from all sources by 5%%",
+    "ja": "全てのダメージソースから受けるダメージを5%%増加させる"
+  },
+  "entity.minecraft.villager.archers:archery_artisan": {
+    "en": "Archery Artisan",
+    "ja": "弓術職人"
+  },
+  "entity.minecraft.villager.archery_artisan": {
+    "en": "Archery Artisan",
+    "ja": "弓術職人"
+  },
+  "item.archers.aeternium_spear": {
+    "en": "Aeternium Spear",
+    "ja": "エターニウムスピア"
+  },
+  "item.archers.archer_armor_chest": {
+    "en": "Archer Tunic",
+    "ja": "アーチャーのチュニック"
+  },
+  "item.archers.archer_armor_feet": {
+    "en": "Archer Boots",
+    "ja": "アーチャーのブーツ"
+  },
+  "item.archers.archer_armor_head": {
+    "en": "Archer Hood",
+    "ja": "アーチャーのフード"
+  },
+  "item.archers.archer_armor_legs": {
+    "en": "Archer Leggings",
+    "ja": "アーチャーのレギンス"
+  },
+  "item.archers.archer_spell_book": {
+    "en": "Archery Manual",
+    "ja": "弓術指南書"
+  },
+  "item.archers.auto_fire_hook": {
+    "en": "Auto-Fire Hook",
+    "ja": "オートファイアフック"
+  },
+  "item.archers.auto_fire_hook.description_1": {
+    "en": "Automatically releases charged arrow.",
+    "ja": "チャージした矢を自動的に発射する。"
+  },
+  "item.archers.auto_fire_hook.description_2": {
+    "en": "Can be applied to ranged weapons, on an Anvil.",
+    "ja": "金床で遠隔武器に適用できる。"
+  },
+  "item.archers.composite_longbow": {
+    "en": "Composite Longbow",
+    "ja": "コンポジットロングボウ"
+  },
+  "item.archers.crystal_longbow": {
+    "en": "Crystal Longbow",
+    "ja": "クリスタルロングボウ"
+  },
+  "item.archers.crystal_shortbow": {
+    "en": "Crystal Shortbow",
+    "ja": "クリスタルショートボウ"
+  },
+  "item.archers.diamond_spear": {
+    "en": "Diamond Spear",
+    "ja": "ダイヤモンドスピア"
+  },
+  "item.archers.flint_spear": {
+    "en": "Flint Spear",
+    "ja": "フリントスピア"
+  },
+  "item.archers.golden_spear": {
+    "en": "Golden Spear",
+    "ja": "金のスピア"
+  },
+  "item.archers.heavy_crossbow": {
+    "en": "Heavy Crossbow",
+    "ja": "ヘビークロスボウ"
+  },
+  "item.archers.iron_spear": {
+    "en": "Iron Spear",
+    "ja": "鉄のスピア"
+  },
+  "item.archers.mechanic_shortbow": {
+    "en": "Mechanical Shortbow",
+    "ja": "メカニカルショートボウ"
+  },
+  "item.archers.netherite_heavy_crossbow": {
+    "en": "Netherite Heavy Crossbow",
+    "ja": "ネザライトヘビークロスボウ"
+  },
+  "item.archers.netherite_longbow": {
+    "en": "Netherite Longbow",
+    "ja": "ネザライトロングボウ"
+  },
+  "item.archers.netherite_ranger_armor_chest": {
+    "en": "Netherite Ranger Tunic",
+    "ja": "ネザライトレンジャーのチュニック"
+  },
+  "item.archers.netherite_ranger_armor_feet": {
+    "en": "Netherite Ranger Boots",
+    "ja": "ネザライトレンジャーのブーツ"
+  },
+  "item.archers.netherite_ranger_armor_head": {
+    "en": "Netherite Ranger Hood",
+    "ja": "ネザライトレンジャーのフード"
+  },
+  "item.archers.netherite_ranger_armor_legs": {
+    "en": "Netherite Ranger Leggings",
+    "ja": "ネザライトレンジャーのレギンス"
+  },
+  "item.archers.netherite_rapid_crossbow": {
+    "en": "Netherite Rapid Crossbow",
+    "ja": "ネザライトラピッドクロスボウ"
+  },
+  "item.archers.netherite_shortbow": {
+    "en": "Netherite Shortbow",
+    "ja": "ネザライトショートボウ"
+  },
+  "item.archers.netherite_spear": {
+    "en": "Netherite Spear",
+    "ja": "ネザライトスピア"
+  },
+  "item.archers.ranger_armor_chest": {
+    "en": "Ranger Tunic",
+    "ja": "レンジャーのチュニック"
+  },
+  "item.archers.ranger_armor_feet": {
+    "en": "Ranger Boots",
+    "ja": "レンジャーのブーツ"
+  },
+  "item.archers.ranger_armor_head": {
+    "en": "Ranger Hood",
+    "ja": "レンジャーのフード"
+  },
+  "item.archers.ranger_armor_legs": {
+    "en": "Ranger Leggings",
+    "ja": "レンジャーのレギンス"
+  },
+  "item.archers.rapid_crossbow": {
+    "en": "Rapid Crossbow",
+    "ja": "ラピッドクロスボウ"
+  },
+  "item.archers.royal_longbow": {
+    "en": "Royal Longbow",
+    "ja": "ロイヤルロングボウ"
+  },
+  "item.archers.ruby_heavy_crossbow": {
+    "en": "Ruby Heavy Crossbow",
+    "ja": "ルビーのヘビークロスボウ"
+  },
+  "item.archers.ruby_rapid_crossbow": {
+    "en": "Ruby Rapid Crossbow",
+    "ja": "ルビーのラピッドクロスボウ"
+  },
+  "item.archers.ruby_spear": {
+    "en": "Ruby Spear",
+    "ja": "ルビーのスピア"
+  },
+  "item.ranged_weapon.pull_time": {
+    "en": "%1$s sec Pull Time",
+    "ja": "引き絞り時間%1$s秒"
+  },
+  "itemGroup.archers.general": {
+    "en": "Archers",
+    "ja": "Archers"
+  },
+  "spell.archers.barrage.description": {
+    "en": "Fires multiple arrows in quick succession.",
+    "ja": "矢を連続で素早く連射する。"
+  },
+  "spell.archers.barrage.name": {
+    "en": "Barrage",
+    "ja": "バラージ"
+  },
+  "spell.archers.entangling_roots.description": {
+    "en": "Conjures roots to sprout from the ground in the nearby area, slowing down enemies for {cloud_duration} seconds.",
+    "ja": "近くの地面から根を出現させ、{cloud_duration}秒間敵を鈍化させる。"
+  },
+  "spell.archers.entangling_roots.name": {
+    "en": "Entangling Roots",
+    "ja": "絡みつく根"
+  },
+  "spell.archers.magic_arrow.description": {
+    "en": "Shoots a magical arrow piercing thru all enemies in its path, dealing {damage} damage to each target.",
+    "ja": "経路上の全ての敵を貫通する魔法の矢を放ち、対象ごとに{damage}のダメージを与える。"
+  },
+  "spell.archers.magic_arrow.name": {
+    "en": "Magic Arrow",
+    "ja": "マジックアロー"
+  },
+  "spell.archers.power_shot.description": {
+    "en": "Passive skill: arrows inflict the target with Hunter's Mark for {effect_duration} seconds, increasing its damage taken by 5%%, stacking up to {effect_amplifier} times.",
+    "ja": "パッシブスキル: 矢が対象に{effect_duration}秒間マーキングを付与し、受けるダメージを5%%増加させる（最大{effect_amplifier}スタック）。"
+  },
+  "spell.archers.power_shot.name": {
+    "en": "Power Shot",
+    "ja": "パワーショット"
+  }
+}

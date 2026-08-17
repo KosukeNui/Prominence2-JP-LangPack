@@ -1,0 +1,10 @@
+{
+  "welcomescreen.configuration.client": {
+    "en": "client",
+    "ja": "クライアント"
+  },
+  "welcomescreen.configuration.example": {
+    "en": "example",
+    "ja": "例"
+  }
+}

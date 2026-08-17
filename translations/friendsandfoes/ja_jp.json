@@ -1,0 +1,708 @@
+{
+  "advancements.adventure.complete_hide_and_seek_game.description": {
+    "en": "Find a rascal three times in its little game",
+    "en_changed": false,
+    "ja": "かくれんぼでラスカルを3回見つける"
+  },
+  "advancements.adventure.complete_hide_and_seek_game.title": {
+    "en": "Hide and Seek",
+    "en_changed": false,
+    "ja": "見ーつけた"
+  },
+  "advancements.adventure.it_bites.description": {
+    "en": "Kill the mauler",
+    "en_changed": false,
+    "ja": "モーラーを倒す"
+  },
+  "advancements.adventure.it_bites.title": {
+    "en": "It Bites",
+    "en_changed": false,
+    "ja": "噛みつかれた"
+  },
+  "advancements.adventure.kill_iceologer.description": {
+    "en": "Kill the iceologer",
+    "en_changed": false,
+    "ja": "アイスオロジャーを倒す"
+  },
+  "advancements.adventure.kill_iceologer.title": {
+    "en": "I was here, i lived, i..",
+    "en_changed": false,
+    "ja": "見届けてやる"
+  },
+  "advancements.adventure.kill_illusioner.description": {
+    "en": "Kill the illusioner... if he is even real",
+    "en_changed": false,
+    "ja": "イリュージョナーを倒す……本当に存在するなら"
+  },
+  "advancements.adventure.kill_illusioner.title": {
+    "en": "World of illusion",
+    "en_changed": false,
+    "ja": "幻惑の世界"
+  },
+  "advancements.adventure.summon_copper_golem.description": {
+    "en": "Summon a copper golem",
+    "en_changed": false,
+    "ja": "銅のゴーレムを召喚する"
+  },
+  "advancements.adventure.summon_copper_golem.title": {
+    "en": "Off you go",
+    "en_changed": false,
+    "ja": "行ってらっしゃい"
+  },
+  "advancements.adventure.the_magicians.description": {
+    "en": "Kill all three illager magicians",
+    "en_changed": false,
+    "ja": "3人のイリジャー魔術師を全員倒す"
+  },
+  "advancements.adventure.the_magicians.title": {
+    "en": "The Magicians",
+    "en_changed": false,
+    "ja": "魔術師たち"
+  },
+  "advancements.husbandry.beehive.description": {
+    "en": "Obtain all beehive types",
+    "en_changed": false,
+    "ja": "すべての種類の巣箱を入手する"
+  },
+  "advancements.husbandry.beehive.title": {
+    "en": "Be Keeper",
+    "en_changed": false,
+    "ja": "養蜂家"
+  },
+  "advancements.husbandry.shear_a_moobloom.description": {
+    "en": "Shear a moobloom",
+    "en_changed": false,
+    "ja": "ムーブルームを毛刈りする"
+  },
+  "advancements.husbandry.shear_a_moobloom.title": {
+    "en": "MooBoom!",
+    "en_changed": false,
+    "ja": "ムーブーン！"
+  },
+  "advancements.husbandry.tame_a_glare.description": {
+    "en": "Tame a glare",
+    "en_changed": false,
+    "ja": "グレアを手なずける"
+  },
+  "advancements.husbandry.tame_a_glare.title": {
+    "en": "Grumpy and Cute",
+    "en_changed": false,
+    "ja": "気難しくて可愛い"
+  },
+  "advancements.nether.find_citadel.description": {
+    "en": "Enter a Nether citadel",
+    "en_changed": false,
+    "ja": "ネザーの城に入る"
+  },
+  "advancements.nether.find_citadel.title": {
+    "en": "A fortress? No, a citadel!",
+    "en_changed": false,
+    "ja": "要塞?いいや城だ!"
+  },
+  "advancements.nether.kill_wildfire.description": {
+    "en": "Kill the wildfire",
+    "en_changed": false,
+    "ja": "ワイルドファイヤーを倒す"
+  },
+  "advancements.nether.kill_wildfire.title": {
+    "en": "Drop it like it's hot",
+    "en_changed": false,
+    "ja": "尻を振って踊ってくれ"
+  },
+  "advancements.nether.obtain_wildfire_crown.description": {
+    "en": "Have a wildfire crown in your inventory",
+    "en_changed": false,
+    "ja": "ワイルドファイヤーの冠を手に入れる"
+  },
+  "advancements.nether.obtain_wildfire_crown.title": {
+    "en": "Who's da New King of Nether?",
+    "en_changed": false,
+    "ja": "地獄の新たな王は誰?"
+  },
+  "advancements.survival.activate_zombie_horse_trap.description": {
+    "en": "Activate a zombie horse trap",
+    "en_changed": false,
+    "ja": "ゾンビトラップを起動する"
+  },
+  "advancements.survival.activate_zombie_horse_trap.title": {
+    "en": "Riders On The Storm",
+    "en_changed": false,
+    "ja": "嵐に乗る者たち"
+  },
+  "block.friendsandfoes.acacia_beehive": {
+    "en": "Acacia Beehive",
+    "en_changed": false,
+    "ja": "アカシアの養蜂箱"
+  },
+  "block.friendsandfoes.bamboo_beehive": {
+    "en": "Bamboo Beehive",
+    "en_changed": false,
+    "ja": "竹の養蜂箱"
+  },
+  "block.friendsandfoes.birch_beehive": {
+    "en": "Birch Beehive",
+    "en_changed": false,
+    "ja": "シラカバの養蜂箱"
+  },
+  "block.friendsandfoes.buttercup": {
+    "en": "Buttercup",
+    "en_changed": false,
+    "ja": "キンポウゲ"
+  },
+  "block.friendsandfoes.cherry_beehive": {
+    "en": "Cherry Beehive",
+    "en_changed": false,
+    "ja": "サクラの養蜂箱"
+  },
+  "block.friendsandfoes.copper_button": {
+    "en": "Copper Button",
+    "en_changed": false,
+    "ja": "銅のボタン"
+  },
+  "block.friendsandfoes.crab_egg": {
+    "en": "Crab Egg",
+    "ja": "カニの卵"
+  },
+  "block.friendsandfoes.crimson_beehive": {
+    "en": "Crimson Beehive",
+    "en_changed": false,
+    "ja": "真紅の養蜂箱"
+  },
+  "block.friendsandfoes.dark_oak_beehive": {
+    "en": "Dark Oak Beehive",
+    "en_changed": false,
+    "ja": "ダークオークの養蜂箱"
+  },
+  "block.friendsandfoes.exposed_copper_button": {
+    "en": "Exposed Copper Button",
+    "en_changed": false,
+    "ja": "風化した銅のボタン"
+  },
+  "block.friendsandfoes.exposed_lightning_rod": {
+    "en": "Exposed Lightning Rod",
+    "en_changed": false,
+    "ja": "風化した避雷針"
+  },
+  "block.friendsandfoes.jungle_beehive": {
+    "en": "Jungle Beehive",
+    "en_changed": false,
+    "ja": "ジャングルの養蜂箱"
+  },
+  "block.friendsandfoes.mangrove_beehive": {
+    "en": "Mangrove Beehive",
+    "en_changed": false,
+    "ja": "マングローブの養蜂箱"
+  },
+  "block.friendsandfoes.oxidized_copper_button": {
+    "en": "Oxidized Copper Button",
+    "en_changed": false,
+    "ja": "酸化した銅のボタン"
+  },
+  "block.friendsandfoes.oxidized_lightning_rod": {
+    "en": "Oxidized Lightning Rod",
+    "en_changed": false,
+    "ja": "酸化した避雷針"
+  },
+  "block.friendsandfoes.potted_buttercup": {
+    "en": "Potted Buttercup",
+    "en_changed": false,
+    "ja": "植えられたキンポウゲ"
+  },
+  "block.friendsandfoes.spruce_beehive": {
+    "en": "Spruce Beehive",
+    "en_changed": false,
+    "ja": "トウヒの養蜂箱"
+  },
+  "block.friendsandfoes.warped_beehive": {
+    "en": "Warped Beehive",
+    "en_changed": false,
+    "ja": "歪んだ養蜂箱"
+  },
+  "block.friendsandfoes.waxed_copper_button": {
+    "en": "Waxed Copper Button",
+    "en_changed": false,
+    "ja": "錆止めされた銅のボタン"
+  },
+  "block.friendsandfoes.waxed_exposed_copper_button": {
+    "en": "Waxed Exposed Copper Button",
+    "en_changed": false,
+    "ja": "錆止めされた風化した銅のボタン"
+  },
+  "block.friendsandfoes.waxed_exposed_lightning_rod": {
+    "en": "Waxed Exposed Lightning Rod",
+    "en_changed": false,
+    "ja": "錆止めされた風化した避雷針"
+  },
+  "block.friendsandfoes.waxed_lightning_rod": {
+    "en": "Waxed Lightning Rod",
+    "en_changed": false,
+    "ja": "錆止めされた避雷針"
+  },
+  "block.friendsandfoes.waxed_oxidized_copper_button": {
+    "en": "Waxed Oxidized Copper Button",
+    "en_changed": false,
+    "ja": "錆止めされた酸化した銅のボタン"
+  },
+  "block.friendsandfoes.waxed_oxidized_lightning_rod": {
+    "en": "Waxed Oxidized Lightning Rod",
+    "en_changed": false,
+    "ja": "錆止めされた酸化した避雷針"
+  },
+  "block.friendsandfoes.waxed_weathered_copper_button": {
+    "en": "Waxed Weathered Copper Button",
+    "en_changed": false,
+    "ja": "錆止めされた錆びた銅のボタン"
+  },
+  "block.friendsandfoes.waxed_weathered_lightning_rod": {
+    "en": "Waxed Weathered Lightning Rod",
+    "en_changed": false,
+    "ja": "錆止めされた錆びた避雷針"
+  },
+  "block.friendsandfoes.weathered_copper_button": {
+    "en": "Weathered Copper Button",
+    "en_changed": false,
+    "ja": "錆びた銅のボタン"
+  },
+  "block.friendsandfoes.weathered_lightning_rod": {
+    "en": "Weathered Lightning Rod",
+    "en_changed": false,
+    "ja": "錆びた避雷針"
+  },
+  "block.minecraft.beehive": {
+    "en": "Oak Beehive",
+    "en_changed": false,
+    "ja": "オークの養蜂箱"
+  },
+  "effect.friendsandfoes.reach": {
+    "en": "Reach",
+    "ja": "リーチ"
+  },
+  "effect.friendsandfoes.reach.description": {
+    "en": "Increases the range of block interaction.",
+    "ja": "ブロック操作の範囲を広げる。"
+  },
+  "entity.friendsandfoes.copper_golem": {
+    "en": "Copper Golem",
+    "en_changed": false,
+    "ja": "コッパーゴーレム"
+  },
+  "entity.friendsandfoes.crab": {
+    "en": "Crab",
+    "ja": "カニ"
+  },
+  "entity.friendsandfoes.glare": {
+    "en": "Glare",
+    "en_changed": false,
+    "ja": "グレア"
+  },
+  "entity.friendsandfoes.iceologer": {
+    "en": "Iceologer",
+    "en_changed": false,
+    "ja": "アイソロジャー"
+  },
+  "entity.friendsandfoes.mauler": {
+    "en": "Mauler",
+    "en_changed": false,
+    "ja": "マウラー"
+  },
+  "entity.friendsandfoes.moobloom": {
+    "en": "Moobloom",
+    "en_changed": false,
+    "ja": "ムーブルーム"
+  },
+  "entity.friendsandfoes.player_illusion": {
+    "en": "Player Illusion",
+    "ja": "プレイヤーの幻影"
+  },
+  "entity.friendsandfoes.rascal": {
+    "en": "Rascal",
+    "en_changed": false,
+    "ja": "ラスカル"
+  },
+  "entity.friendsandfoes.tuff_golem": {
+    "en": "Tuff Golem",
+    "en_changed": false,
+    "ja": "タフゴーレム"
+  },
+  "entity.friendsandfoes.wildfire": {
+    "en": "Wildfire",
+    "en_changed": false,
+    "ja": "ワイルドファイヤー"
+  },
+  "entity.minecraft.villager.beekeeper": {
+    "en": "Beekeeper",
+    "en_changed": false,
+    "ja": "養蜂家"
+  },
+  "entity.minecraft.villager.friendsandfoes.beekeeper": {
+    "en": "Beekeeper",
+    "en_changed": false,
+    "ja": "養蜂家"
+  },
+  "friendsandfoes.totem_trigger_tooltip": {
+    "en": "Triggers when taking damage and health falls below half of your max health.",
+    "ja": "ダメージを受け体力が最大値の半分を下回った時に発動する。"
+  },
+  "item.friendsandfoes.buttercup": {
+    "en": "Buttercup",
+    "en_changed": false,
+    "ja": "キンポウゲ"
+  },
+  "item.friendsandfoes.copper_golem_spawn_egg": {
+    "en": "Copper Golem Spawn Egg",
+    "en_changed": false,
+    "ja": "コッパーゴーレムのスポーンエッグ"
+  },
+  "item.friendsandfoes.crab_claw": {
+    "en": "Crab Claw",
+    "ja": "カニのはさみ"
+  },
+  "item.friendsandfoes.crab_spawn_egg": {
+    "en": "Crab Spawn Egg",
+    "ja": "カニのスポーンエッグ"
+  },
+  "item.friendsandfoes.glare_spawn_egg": {
+    "en": "Glare Spawn Egg",
+    "en_changed": false,
+    "ja": "グレアのスポーンエッグ"
+  },
+  "item.friendsandfoes.iceologer_spawn_egg": {
+    "en": "Iceologer Spawn Egg",
+    "en_changed": false,
+    "ja": "アイソロジャーのスポーンエッグ"
+  },
+  "item.friendsandfoes.illusioner_spawn_egg": {
+    "en": "Illusioner Spawn Egg",
+    "en_changed": false,
+    "ja": "イリュージョナーのスポーンエッグ"
+  },
+  "item.friendsandfoes.mauler_spawn_egg": {
+    "en": "Mauler Spawn Egg",
+    "en_changed": false,
+    "ja": "マウラーのスポーンエッグ"
+  },
+  "item.friendsandfoes.moobloom_spawn_egg": {
+    "en": "Moobloom Spawn Egg",
+    "en_changed": false,
+    "ja": "ムーブルームのスポーンエッグ"
+  },
+  "item.friendsandfoes.rascal_spawn_egg": {
+    "en": "Rascal Spawn Egg",
+    "en_changed": false,
+    "ja": "ラスカルのスポーンエッグ"
+  },
+  "item.friendsandfoes.totem_of_freezing": {
+    "en": "Totem of Freezing",
+    "en_changed": false,
+    "ja": "凍結のトーテム"
+  },
+  "item.friendsandfoes.totem_of_illusion": {
+    "en": "Totem of Illusion",
+    "en_changed": false,
+    "ja": "眩惑のトーテム"
+  },
+  "item.friendsandfoes.tuff_golem_spawn_egg": {
+    "en": "Tuff Golem Spawn Egg",
+    "en_changed": false,
+    "ja": "タフゴーレムのスポーンエッグ"
+  },
+  "item.friendsandfoes.wildfire_crown": {
+    "en": "Wildfire Crown",
+    "en_changed": false,
+    "ja": "ワイルドファイヤーの冠"
+  },
+  "item.friendsandfoes.wildfire_crown_fragment": {
+    "en": "Wildfire Crown Fragment",
+    "en_changed": false,
+    "ja": "ワイルドファイヤーの冠の欠片"
+  },
+  "item.friendsandfoes.wildfire_spawn_egg": {
+    "en": "Wildfire Spawn Egg",
+    "en_changed": false,
+    "ja": "ワイルドファイヤーのスポーンエッグ"
+  },
+  "item.minecraft.lingering_potion.effect.reaching": {
+    "en": "Lingering Potion of Reaching",
+    "ja": "リーチの残留ポーション"
+  },
+  "item.minecraft.potion.effect.reaching": {
+    "en": "Potion of Reaching",
+    "ja": "リーチのポーション"
+  },
+  "item.minecraft.splash_potion.effect.reaching": {
+    "en": "Splash Potion of Reaching",
+    "ja": "リーチのスプラッシュポーション"
+  },
+  "item.minecraft.tipped_arrow.effect.reaching": {
+    "en": "Arrow of Reaching",
+    "ja": "リーチの矢"
+  },
+  "item_group.friendsandfoes.main_tab": {
+    "en": "Friends & Foes",
+    "ja": "Friends & Foes"
+  },
+  "subtitle.entity.friendsandfoes.copper_golem.death": {
+    "en": "Copper Golem dies",
+    "en_changed": false,
+    "ja": "コッパーゴーレムが死ぬ"
+  },
+  "subtitle.entity.friendsandfoes.copper_golem.head_spin": {
+    "en": "Copper Golem spins head",
+    "en_changed": false,
+    "ja": "コッパーゴーレムが頭を回す"
+  },
+  "subtitle.entity.friendsandfoes.copper_golem.hurt": {
+    "en": "Copper Golem hurts",
+    "en_changed": false,
+    "ja": "コッパーゴーレムがダメージを受ける"
+  },
+  "subtitle.entity.friendsandfoes.copper_golem.repair": {
+    "en": "Copper Golem repaired",
+    "en_changed": false,
+    "ja": "コッパーゴーレムが修復される"
+  },
+  "subtitle.entity.friendsandfoes.crab.death": {
+    "en": "Crab dies",
+    "ja": "カニの断末魔"
+  },
+  "subtitle.entity.friendsandfoes.crab.hurt": {
+    "en": "Crab hurts",
+    "ja": "カニのダメージ音"
+  },
+  "subtitle.entity.friendsandfoes.glare.ambient": {
+    "en": "Glare flies",
+    "en_changed": false,
+    "ja": "グレアが飛ぶ"
+  },
+  "subtitle.entity.friendsandfoes.glare.death": {
+    "en": "Glare dies",
+    "en_changed": false,
+    "ja": "グレアが死ぬ"
+  },
+  "subtitle.entity.friendsandfoes.glare.eat": {
+    "en": "Glare eats",
+    "en_changed": false,
+    "ja": "グレアが食べる"
+  },
+  "subtitle.entity.friendsandfoes.glare.grumpiness": {
+    "en": "Glare grumps",
+    "en_changed": false,
+    "ja": "グレアが嫌がる"
+  },
+  "subtitle.entity.friendsandfoes.glare.grumpiness_short": {
+    "en": "Glare grumps",
+    "en_changed": false,
+    "ja": "グレアが嫌がる"
+  },
+  "subtitle.entity.friendsandfoes.glare.hurt": {
+    "en": "Glare hurts",
+    "en_changed": false,
+    "ja": "グレアがダメージを受ける"
+  },
+  "subtitle.entity.friendsandfoes.glare.rustle": {
+    "en": "Glare grumps",
+    "en_changed": false,
+    "ja": "グレアがカサカサ音を立てる"
+  },
+  "subtitle.entity.friendsandfoes.glare.shake": {
+    "en": "Glare shakes off glow berries",
+    "ja": "グレアが光る木の実を振り落とす"
+  },
+  "subtitle.entity.friendsandfoes.ice_chunk.ambient": {
+    "en": "Ice chunk cracks",
+    "en_changed": false,
+    "ja": "氷の塊が割れる"
+  },
+  "subtitle.entity.friendsandfoes.ice_chunk.hit": {
+    "en": "Ice chunk falls",
+    "en_changed": false,
+    "ja": "氷の塊が落下する"
+  },
+  "subtitle.entity.friendsandfoes.ice_chunk.summon": {
+    "en": "Ice chunk cracks",
+    "en_changed": false,
+    "ja": "氷の塊が召喚される"
+  },
+  "subtitle.entity.friendsandfoes.iceologer.ambient": {
+    "en": "Iceologer murmurs",
+    "en_changed": false,
+    "ja": "アイソロジャーがつぶやく"
+  },
+  "subtitle.entity.friendsandfoes.iceologer.cast_spell": {
+    "en": "Iceologer casts spell",
+    "en_changed": false,
+    "ja": "アイソロジャーが呪文を唱える"
+  },
+  "subtitle.entity.friendsandfoes.iceologer.death": {
+    "en": "Iceologer dies",
+    "en_changed": false,
+    "ja": "アイソロジャーが死ぬ"
+  },
+  "subtitle.entity.friendsandfoes.iceologer.hurt": {
+    "en": "Iceologer hurts",
+    "en_changed": false,
+    "ja": "アイソロジャーがダメージを受ける"
+  },
+  "subtitle.entity.friendsandfoes.iceologer.prepare_slowness": {
+    "en": "Iceologer prepares slowness",
+    "en_changed": false,
+    "ja": "アイソロジャーが呪文の準備をする"
+  },
+  "subtitle.entity.friendsandfoes.iceologer.prepare_summon": {
+    "en": "Iceologer prepares summoning",
+    "en_changed": false,
+    "ja": "アイソロジャーが召喚の準備をする"
+  },
+  "subtitle.entity.friendsandfoes.mauler.bite": {
+    "en": "Mauler bites",
+    "en_changed": false,
+    "ja": "マウラーが嚙みつく"
+  },
+  "subtitle.entity.friendsandfoes.mauler.death": {
+    "en": "Mauler dies",
+    "en_changed": false,
+    "ja": "マウラーが死ぬ"
+  },
+  "subtitle.entity.friendsandfoes.mauler.growl": {
+    "en": "Mauler growls",
+    "en_changed": false,
+    "ja": "マウラーが唸る"
+  },
+  "subtitle.entity.friendsandfoes.mauler.hurt": {
+    "en": "Mauler hurts",
+    "en_changed": false,
+    "ja": "マウラーがダメージを受ける"
+  },
+  "subtitle.entity.friendsandfoes.moobloom.convert": {
+    "en": "Moobloom transforms",
+    "en_changed": false,
+    "ja": "ムーブルームが変化する"
+  },
+  "subtitle.entity.friendsandfoes.player.mirror_move": {
+    "en": "Player displaces",
+    "en_changed": false,
+    "ja": "分身が消える"
+  },
+  "subtitle.entity.friendsandfoes.rascal.ambient": {
+    "en": "Rascal taunts",
+    "en_changed": false,
+    "ja": "ラスカルが笑う"
+  },
+  "subtitle.entity.friendsandfoes.rascal.disappear": {
+    "en": "Rascal disappears",
+    "en_changed": false,
+    "ja": "ラスカルが消える"
+  },
+  "subtitle.entity.friendsandfoes.rascal.hurt": {
+    "en": "Rascal hurts",
+    "en_changed": false,
+    "ja": "ラスカルがダメージを受ける"
+  },
+  "subtitle.entity.friendsandfoes.rascal.nod": {
+    "en": "Rascal nods",
+    "en_changed": false,
+    "ja": "ラスカルが頷く"
+  },
+  "subtitle.entity.friendsandfoes.rascal.reappear": {
+    "en": "Rascal appears",
+    "en_changed": false,
+    "ja": "ラスカルが現れる"
+  },
+  "subtitle.entity.friendsandfoes.rascal.reward": {
+    "en": "Rascal gives reward",
+    "en_changed": false,
+    "ja": "ラスカルが褒美を与える"
+  },
+  "subtitle.entity.friendsandfoes.rascal.reward_bad": {
+    "en": "Rascal gives bad reward",
+    "en_changed": false,
+    "ja": "ラスカルが変なものを与える"
+  },
+  "subtitle.entity.friendsandfoes.shield_debris.impact": {
+    "en": "Shield debris impacted",
+    "en_changed": false,
+    "ja": "盾の破片がぶつかる"
+  },
+  "subtitle.entity.friendsandfoes.tuff_golem.glue_off": {
+    "en": "Tuff Golem unglued",
+    "en_changed": false,
+    "ja": "タフゴーレムの固定を解除する"
+  },
+  "subtitle.entity.friendsandfoes.tuff_golem.glue_on": {
+    "en": "Tuff Golem glued",
+    "en_changed": false,
+    "ja": "タフゴーレムを固定する"
+  },
+  "subtitle.entity.friendsandfoes.tuff_golem.hurt": {
+    "en": "Tuff Golem hurts",
+    "en_changed": false,
+    "ja": "タフゴーレムがダメージを受ける"
+  },
+  "subtitle.entity.friendsandfoes.tuff_golem.move": {
+    "en": "Tuff Golem moves",
+    "en_changed": false,
+    "ja": "タフゴーレムが動く"
+  },
+  "subtitle.entity.friendsandfoes.tuff_golem.repair": {
+    "en": "Tuff Golem repaired",
+    "en_changed": false,
+    "ja": "タフゴーレムが修復される"
+  },
+  "subtitle.entity.friendsandfoes.tuff_golem.sleep": {
+    "en": "Tuff Golem goes to sleep",
+    "en_changed": false,
+    "ja": "タフゴーレムが眠りにつく"
+  },
+  "subtitle.entity.friendsandfoes.tuff_golem.wake": {
+    "en": "Tuff Golem wakes up",
+    "en_changed": false,
+    "ja": "タフゴーレムが起きる"
+  },
+  "subtitle.entity.friendsandfoes.wildfire.ambient": {
+    "en": "Wildfire breathes",
+    "en_changed": false,
+    "ja": "ワイルドファイヤーが呼吸をする"
+  },
+  "subtitle.entity.friendsandfoes.wildfire.death": {
+    "en": "Wildfire dies",
+    "en_changed": false,
+    "ja": "ワイルドファイヤーが死ぬ"
+  },
+  "subtitle.entity.friendsandfoes.wildfire.hurt": {
+    "en": "Wildfire hurts",
+    "en_changed": false,
+    "ja": "ワイルドファイヤーがダメージを受ける"
+  },
+  "subtitle.entity.friendsandfoes.wildfire.shield_break": {
+    "en": "Wildfire's shield brokes",
+    "en_changed": false,
+    "ja": "ワイルドファイヤーの盾が壊れる"
+  },
+  "subtitle.entity.friendsandfoes.wildfire.shockwave": {
+    "en": "Wildfire shockwaves",
+    "en_changed": false,
+    "ja": "ワイルドファイヤーが衝撃波を放つ"
+  },
+  "subtitle.entity.friendsandfoes.wildfire.shoot": {
+    "en": "Wildfire shoots",
+    "en_changed": false,
+    "ja": "ワイルドファイヤーが発射する"
+  },
+  "subtitle.entity.friendsandfoes.wildfire.summon_blaze": {
+    "en": "Wildfire summons blazes",
+    "en_changed": false,
+    "ja": "ワイルドファイヤーが召喚する"
+  },
+  "text.betterf3.line.glares": {
+    "en": "Glares",
+    "ja": "グレア"
+  },
+  "text.betterf3.line.rascals": {
+    "en": "Rascals",
+    "ja": "ラスカル"
+  },
+  "trinkets.slot.charm.charm": {
+    "en": "Charm",
+    "ja": "お守り"
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "commands.neruina.cancel.not_logging_in": {
+    "en": "No active authentication request to cancel.",
+    "ja": "キャンセルする進行中の認証リクエストがありません。"
+  },
+  "commands.neruina.clear": {
+    "en": "Cleared %s tracked ticking entries.",
+    "ja": "追跡中のticking記録を%s件クリアしました。"
+  },
+  "commands.neruina.clear.none": {
+    "en": "There are no tracked ticking entries to clear.",
+    "ja": "クリアする追跡中のticking記録がありません。"
+  },
+  "commands.neruina.id": {
+    "en": "Ticking Entry ID: %s",
+    "ja": "Ticking記録ID: %s"
+  },
+  "commands.neruina.id.block.not_errored": {
+    "en": "Block [%s] at (%s) is not errored.",
+    "ja": "(%s)のブロック【%s】はエラーが発生していません。"
+  },
+  "commands.neruina.id.entity.not_errored": {
+    "en": "%s is not errored.",
+    "ja": "%sはエラーが発生していません。"
+  },
+  "commands.neruina.id.item_stack.not_errored": {
+    "en": "%s's held Item Stack [%s] is not errored.",
+    "ja": "%sが持つアイテムスタック【%s】はエラーが発生していません。"
+  },
+  "commands.neruina.id.tooltip": {
+    "en": "Click to copy to clipboard.",
+    "ja": "クリックしてクリップボードにコピー。"
+  },
+  "commands.neruina.info.block_entity": {
+    "en": "Block [%s] at (%s) is suspended.",
+    "ja": "(%s)のブロック【%s】は一時停止されています。"
+  },
+  "commands.neruina.info.entity": {
+    "en": "Entity [%s] at (%s) is suspended.",
+    "ja": "(%s)のエンティティ【%s】は一時停止されています。"
+  },
+  "commands.neruina.info.item_stack": {
+    "en": "Item Stack [%s] is suspended.",
+    "ja": "アイテムスタック【%s】は一時停止されています。"
+  },
+  "commands.neruina.info.not_found": {
+    "en": "Could not get information about the specified ticking entry. It may have been unloaded, removed or cleared.",
+    "ja": "指定されたticking記録の情報を取得できませんでした。アンロード・削除・クリアされた可能性があります。"
+  },
+  "commands.neruina.info.null_cause": {
+    "en": "%s at (%s) is suspended, but could not be found. It may have been unloaded or removed.",
+    "ja": "(%s)の%sは一時停止されていますが、見つかりませんでした。アンロードまたは削除された可能性があります。"
+  },
+  "commands.neruina.kill": {
+    "en": "Killed Entity [%s] on request.",
+    "ja": "要求によりエンティティ【%s】をキルしました。"
+  },
+  "commands.neruina.kill.multiple": {
+    "en": "Killed %s errored entities on request. %s were not errored.",
+    "ja": "要求によりエラーの発生した%s体のエンティティをキルしました。%s体はエラーが発生していませんでした。"
+  },
+  "commands.neruina.kill.multiple.plural_singular": {
+    "en": "Killed %s errored entities on request. 1 was not errored.",
+    "ja": "要求によりエラーの発生した%s体のエンティティをキルしました。1体はエラーが発生していませんでした。"
+  },
+  "commands.neruina.kill.multiple.singular_plural": {
+    "en": "Killed 1 errored Entity on request. %s were not errored.",
+    "ja": "要求によりエラーの発生した1体のエンティティをキルしました。%s体はエラーが発生していませんでした。"
+  },
+  "commands.neruina.kill.multiple.singular_singular": {
+    "en": "Killed 1 errored Entity on request. 1 was not errored.",
+    "ja": "要求によりエラーの発生した1体のエンティティをキルしました。1体はエラーが発生していませんでした。"
+  },
+  "commands.neruina.kill.not_errored": {
+    "en": "Target Entity [%s] is not errored, use /kill instead.",
+    "ja": "対象のエンティティ【%s】はエラーが発生していません。代わりに/killを使用してください。"
+  },
+  "commands.neruina.kill.not_found": {
+    "en": "Target Entity could not be found. It may have been unloaded or removed.",
+    "ja": "対象のエンティティが見つかりませんでした。アンロードまたは削除された可能性があります。"
+  },
+  "commands.neruina.report.aborted": {
+    "en": "Authentication Cancelled.",
+    "ja": "認証をキャンセルしました。"
+  },
+  "commands.neruina.report.already_exists": {
+    "en": "Issue already reported.",
+    "ja": "この問題は既に報告済みです。"
+  },
+  "commands.neruina.report.authenticated": {
+    "en": "Authenticated with GitHub. Reporting issue...",
+    "ja": "GitHubで認証しました。問題を報告しています…"
+  },
+  "commands.neruina.report.failure": {
+    "en": "Failed to report issue, see logs for more information.",
+    "ja": "問題の報告に失敗しました。詳細はログを確認してください。"
+  },
+  "commands.neruina.report.in_progress": {
+    "en": "Report already in progress.",
+    "ja": "報告は既に進行中です。"
+  },
+  "commands.neruina.report.not_found": {
+    "en": "Could not create report as the associated ticking entry was not found. It may have been unloaded, removed or cleared.",
+    "ja": "関連するticking記録が見つからなかったため、報告を作成できませんでした。アンロード・削除・クリアされた可能性があります。"
+  },
+  "commands.neruina.report.processing": {
+    "en": "Authenticating with GitHub. Please check your browser, this will expire in 5 minutes.",
+    "ja": "GitHubで認証しています。ブラウザを確認してください。5分で期限切れになります。"
+  },
+  "commands.neruina.report.reporting": {
+    "en": "Reporting issue...",
+    "ja": "問題を報告しています…"
+  },
+  "commands.neruina.report.success": {
+    "en": "Successfully reported issue.",
+    "ja": "問題の報告に成功しました。"
+  },
+  "commands.neruina.report.success.tooltip": {
+    "en": "Click here to view the issue on GitHub.",
+    "ja": "クリックしてGitHubで問題を表示。"
+  },
+  "commands.neruina.report.test.fail": {
+    "en": "Auto Reporter: Fail",
+    "ja": "自動レポーター: 失敗"
+  },
+  "commands.neruina.report.test.pass": {
+    "en": "Auto Reporter: Pass",
+    "ja": "自動レポーター: 成功"
+  },
+  "commands.neruina.report.timeout": {
+    "en": "Failed to report issue, the request timed out.",
+    "ja": "問題の報告に失敗しました。リクエストがタイムアウトしました。"
+  },
+  "commands.neruina.resume.block_entity": {
+    "en": "Resumed ticking for Block Entity [%s] at (%s) on request.",
+    "ja": "要求により(%s)のブロックエンティティ【%s】のtickingを再開しました。"
+  },
+  "commands.neruina.resume.block_entity.not_errored": {
+    "en": "Target Block Entity [%s] at (%s) is not errored.",
+    "ja": "対象の(%s)のブロックエンティティ【%s】はエラーが発生していません。"
+  },
+  "commands.neruina.resume.block_entity.not_found": {
+    "en": "No Block Entity found at (%s).",
+    "ja": "(%s)にブロックエンティティが見つかりません。"
+  },
+  "commands.neruina.resume.block_state": {
+    "en": "Resumed ticking for Block [%s] at (%s) on request.",
+    "ja": "要求により(%s)のブロック【%s】のtickingを再開しました。"
+  },
+  "commands.neruina.resume.block_state.not_errored": {
+    "en": "Target Block [%s] at (%s) is not errored.",
+    "ja": "対象の(%s)のブロック【%s】はエラーが発生していません。"
+  },
+  "commands.neruina.resume.entity": {
+    "en": "Resumed ticking for Entity [%s] on request.",
+    "ja": "要求によりエンティティ【%s】のtickingを再開しました。"
+  },
+  "commands.neruina.resume.entity.not_errored": {
+    "en": "Target Entity [%s] is not errored.",
+    "ja": "対象のエンティティ【%s】はエラーが発生していません。"
+  },
+  "commands.neruina.resume.entity.not_found": {
+    "en": "Target Entity could not be found. It may have been unloaded or removed.",
+    "ja": "対象のエンティティが見つかりませんでした。アンロードまたは削除された可能性があります。"
+  },
+  "commands.neruina.resume.item_stack": {
+    "en": "Resumed ticking for %s's held Item Stack [%s] on request.",
+    "ja": "要求により%sが持つアイテムスタック【%s】のtickingを再開しました。"
+  },
+  "commands.neruina.resume.item_stack.not_errored": {
+    "en": "%s's held Item Stack [%s] is not errored.",
+    "ja": "%sが持つアイテムスタック【%s】はエラーが発生していません。"
+  },
+  "commands.neruina.show_suspended.none": {
+    "en": "There are no suspended ticking entries.",
+    "ja": "一時停止中のticking記録はありません。"
+  },
+  "neruina.cancel": {
+    "en": "Cancel",
+    "ja": "キャンセル"
+  },
+  "neruina.cancel.tooltip": {
+    "en": "Cancels the authentication request.",
+    "ja": "認証リクエストをキャンセルします。"
+  },
+  "neruina.clear": {
+    "en": "Clear",
+    "ja": "クリア"
+  },
+  "neruina.clear.tooltip": {
+    "en": "Clears all tracked ticking entries. This will not affect any entities that are currently suspended.",
+    "ja": "追跡中の全てのticking記録をクリアします。現在一時停止中のエンティティには影響しません。"
+  },
+  "neruina.copy_crash": {
+    "en": "Copy Crash",
+    "ja": "クラッシュ情報をコピー"
+  },
+  "neruina.copy_crash.tooltip": {
+    "en": "Copies the caught ticking exception to your clipboard",
+    "ja": "捕捉されたticking例外をクリップボードにコピーします"
+  },
+  "neruina.info": {
+    "en": "What Is This?",
+    "ja": "これは何？"
+  },
+  "neruina.info.tooltip": {
+    "en": "Click here to learn more about ticking exceptions and what Neruina does",
+    "ja": "クリックしてticking例外とNeruinaの機能について詳しく学ぶ"
+  },
+  "neruina.kick.message": {
+    "en": "You have been kicked due to a ticking exception on your player. Server logs will contain more information.",
+    "en_changed": false,
+    "ja": "あなたのプレイヤーでtickの例外が発生したためキックされました。原因のMODを取り除くか、管理者に連絡してください。"
+  },
+  "neruina.kick.reason": {
+    "en": "\n\nWhy was I kicked?\n\nWhen a ticking exception occurs on a normal Entity Neruina will kill it to prevent the server from crashing, but if that Entity happens to be a player, it will kick them instead. If you weren't kicked the server would have crashed.",
+    "en_changed": false,
+    "ja": "\n\nなぜキックされたのですか？\n\n通常のエンティティでtickの例外が発生した場合、Neruinaはサーバーのクラッシュを防ぐためにそのエンティティを強制終了しますが、そのエンティティがプレイヤーの場合は代わりにキックします。もしキックされていなければ、サーバーはクラッシュしていたでしょう。"
+  },
+  "neruina.kill": {
+    "en": "Kill Entity",
+    "ja": "エンティティをキル"
+  },
+  "neruina.kill.tooltip": {
+    "en": "Kills the Entity that caused the ticking exception",
+    "ja": "ticking例外を引き起こしたエンティティをキルします"
+  },
+  "neruina.open_log": {
+    "en": "Open Log",
+    "ja": "ログを開く"
+  },
+  "neruina.open_log.tooltip": {
+    "en": "Opens your latest.log file",
+    "ja": "最新のlatest.logファイルを開きます"
+  },
+  "neruina.open_report": {
+    "en": "Open Report",
+    "ja": "レポートを開く"
+  },
+  "neruina.open_report.tooltip": {
+    "en": "Opens the GitHub issue that was created for this ticking exception.",
+    "ja": "このticking例外のために作成されたGitHub issueを開きます。"
+  },
+  "neruina.report": {
+    "en": "Report Issue",
+    "ja": "問題を報告"
+  },
+  "neruina.report.tooltip": {
+    "en": "Generates a GitHub issue with information about the ticking exception and submits it to the Neruina issue tracker and any mods that opted-in to receive reports.",
+    "ja": "ticking例外の情報を含むGitHub issueを生成し、Neruinaのissueトラッカーと、報告を受け付けているMODへ送信します。"
+  },
+  "neruina.suspended.entity": {
+    "en": "This Entity [%s] has been suspended and cannot be attacked.",
+    "ja": "このエンティティ【%s】は一時停止されており、攻撃できません。"
+  },
+  "neruina.suspended.entity.untracked": {
+    "en": "No tracked ticking entry found for this Entity, it may have been cleared.",
+    "ja": "このエンティティの追跡中のticking記録が見つかりません。クリアされた可能性があります。"
+  },
+  "neruina.teleport": {
+    "en": "Teleport",
+    "ja": "テレポート"
+  },
+  "neruina.teleport.block_entity.tooltip": {
+    "en": "Teleports you to the position of the ticking Block Entity",
+    "ja": "tickingが発生しているブロックエンティティの位置にテレポートします"
+  },
+  "neruina.teleport.block_state.tooltip": {
+    "en": "Teleports you to the position of the ticking Block",
+    "ja": "tickingが発生しているブロックの位置にテレポートします"
+  },
+  "neruina.teleport.entity.tooltip": {
+    "en": "Teleports you to the position of the ticking Entity",
+    "ja": "tickingが発生しているエンティティの位置にテレポートします"
+  },
+  "neruina.teleport.unknown.tooltip": {
+    "en": "Teleports you to the position of the ticking Entry",
+    "ja": "tickingが発生している記録の位置にテレポートします"
+  },
+  "neruina.ticking.block_entity": {
+    "en": "Caught Ticking Block Entity [%s] at (%s).",
+    "en_changed": false,
+    "ja": "tick処理でエラーを起こしたブロックエンティティ[%s]を位置[x=%s, y=%s, z=%s]で検出しました。対処してください。"
+  },
+  "neruina.ticking.block_state": {
+    "en": "Caught Ticking Block from random tick [%s] at (%s).",
+    "en_changed": false,
+    "ja": "ランダムtickでエラーを起こしたブロックステート[%s]を位置[x=%s, y=%s, z=%s]で検出しました。対処してください。"
+  },
+  "neruina.ticking.entity.killed": {
+    "en": "Caught Ticking Entity [%s] at (%s). It has been killed.",
+    "ja": "(%s)でtickingエンティティ【%s】を捕捉しました。キルされました。"
+  },
+  "neruina.ticking.entity.suspend_failed": {
+    "en": "Could not suspend Entity [%s], killing it instead.",
+    "ja": "エンティティ【%s】を一時停止できなかったため、代わりにキルしました。"
+  },
+  "neruina.ticking.entity.suspended": {
+    "en": "Caught Ticking Entity [%s] at (%s). It has been suspended.",
+    "ja": "(%s)でtickingエンティティ【%s】を捕捉しました。一時停止されました。"
+  },
+  "neruina.ticking.item_stack": {
+    "en": "Caught Ticking Item Stack [%s] in slot [%s].",
+    "en_changed": false,
+    "ja": "tick処理でエラーを起こしたアイテムスタック[%s]をスロット[%s]で検出しました。取り除いてください。"
+  },
+  "neruina.ticking.player": {
+    "en": "Caught Ticking Player, %s has been kicked.",
+    "en_changed": false,
+    "ja": "tick処理でエラーを起こしたプレイヤーを検出しました。%sをキックしました。"
+  },
+  "neruina.ticking_entries.count": {
+    "en": "There are %s suspended ticking entries:",
+    "ja": "一時停止中のticking記録が%s件あります:"
+  },
+  "neruina.ticking_entries.count.single": {
+    "en": "There is 1 suspended ticking entry:",
+    "ja": "一時停止中のticking記録が1件あります:"
+  },
+  "neruina.ticking_entries.entry": {
+    "en": "<%s> at (%s)",
+    "ja": "<%s> (%s)"
+  },
+  "neruina.ticking_entries.entry.tooltip": {
+    "en": "Click for more information about this entry.",
+    "ja": "この記録の詳細情報を見るにはクリック。"
+  },
+  "neruina.toast.desc": {
+    "en": "Neruina caught a ticking execption on your client, see your logs for more info.",
+    "ja": "Neruinaがクライアントでticking例外を捕捉しました。詳細はログを確認してください。"
+  },
+  "neruina.toast.title": {
+    "en": "Ticking Exception",
+    "ja": "Ticking例外"
+  },
+  "neruina.try_resume": {
+    "en": "Try Resume",
+    "ja": "再開を試みる"
+  },
+  "neruina.try_resume.block_entity.tooltip": {
+    "en": "Allows the Block Entity to resume ticking. If it crashes again it will be resuspended.",
+    "ja": "ブロックエンティティのtickingを再開します。再度クラッシュした場合は再び一時停止されます。"
+  },
+  "neruina.try_resume.block_state.tooltip": {
+    "en": "Allows the Block to resume ticking. If it crashes again it will be resuspended.",
+    "ja": "ブロックのtickingを再開します。再度クラッシュした場合は再び一時停止されます。"
+  },
+  "neruina.try_resume.entity.tooltip": {
+    "en": "Allows the Entity to resume ticking. If it crashes again it will be resuspended.",
+    "ja": "エンティティのtickingを再開します。再度クラッシュした場合は再び一時停止されます。"
+  },
+  "neruina.try_resume.item_stack.tooltip": {
+    "en": "Allows the Item Stack that is being held to resume ticking. If it crashes again it will be resuspended.",
+    "ja": "保持しているアイテムスタックのtickingを再開します。再度クラッシュした場合は再び一時停止されます。"
+  }
+}

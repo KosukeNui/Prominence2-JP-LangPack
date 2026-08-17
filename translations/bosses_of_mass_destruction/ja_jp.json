@@ -1,0 +1,757 @@
+{
+  "advancements.adventure.night_lich_defeat.description": {
+    "en": "Defeat the Night Lich Boss",
+    "en_changed": false,
+    "ja": "ナイトリッチを倒す"
+  },
+  "advancements.adventure.night_lich_defeat.title": {
+    "en": "Night Vanquisher",
+    "en_changed": false,
+    "ja": "ナイトバンキッシャー"
+  },
+  "advancements.adventure.void_blossom_defeat.description": {
+    "en": "Defeat the Void Blossom Boss",
+    "en_changed": false,
+    "ja": "ヴォイドブロッサムを倒す"
+  },
+  "advancements.adventure.void_blossom_defeat.title": {
+    "en": "Extreme Weeding",
+    "en_changed": false,
+    "ja": "極端な除草"
+  },
+  "advancements.end.obsidilith_defeat.description": {
+    "en": "Defeat the Obsidilith Boss",
+    "en_changed": false,
+    "ja": "オブシディリスを倒す"
+  },
+  "advancements.end.obsidilith_defeat.title": {
+    "en": "Obsidian Obliterator",
+    "en_changed": false,
+    "ja": "黒曜石の抹消"
+  },
+  "advancements.nether.gauntlet_defeat.description": {
+    "en": "Defeat the Nether Gauntlet Boss",
+    "en_changed": false,
+    "ja": "ネザーガントレットを倒す"
+  },
+  "advancements.nether.gauntlet_defeat.title": {
+    "en": "Through the Gauntlet",
+    "en_changed": false,
+    "ja": "拳をを貫いて"
+  },
+  "block.bosses_of_mass_destruction.chiseled_stone_altar": {
+    "en": "Chiseled Stone Altar",
+    "en_changed": false,
+    "ja": "彫刻された石の祭壇"
+  },
+  "block.bosses_of_mass_destruction.gauntlet_blackstone": {
+    "en": "Ancient Carved Blackstone",
+    "en_changed": false,
+    "ja": "古代の彫刻が施されたブラックストーン"
+  },
+  "block.bosses_of_mass_destruction.levitation_block": {
+    "en": "Table of Elevation",
+    "en_changed": false,
+    "ja": "標高台"
+  },
+  "block.bosses_of_mass_destruction.mob_ward": {
+    "en": "Staff of Suppression",
+    "en_changed": false,
+    "ja": "制圧の杖"
+  },
+  "block.bosses_of_mass_destruction.monolith_block": {
+    "en": "Blast Amplifier",
+    "en_changed": false,
+    "ja": "ブラスト増幅器"
+  },
+  "block.bosses_of_mass_destruction.obsidilith_end_frame": {
+    "en": "Obsidian Altar",
+    "en_changed": false,
+    "ja": "黒曜石の祭壇"
+  },
+  "block.bosses_of_mass_destruction.obsidilith_rune": {
+    "en": "Obsidian Rune",
+    "en_changed": false,
+    "ja": "黒曜石のルーン"
+  },
+  "block.bosses_of_mass_destruction.sealed_blackstone": {
+    "en": "Sealed Blackstone Bricks",
+    "en_changed": false,
+    "ja": "密封されたブラックストーンレンガ"
+  },
+  "block.bosses_of_mass_destruction.vine_wall": {
+    "en": "Bramble Wall",
+    "en_changed": false,
+    "ja": "イバラの壁"
+  },
+  "block.bosses_of_mass_destruction.void_blossom": {
+    "en": "Void Blossom",
+    "en_changed": false,
+    "ja": "ヴォイドブロッサム"
+  },
+  "block.bosses_of_mass_destruction.void_blossom_block": {
+    "en": "Void Blossom Boss Spawner",
+    "en_changed": false,
+    "ja": "ヴォイドブロッサムボススポナー"
+  },
+  "block.bosses_of_mass_destruction.void_lily": {
+    "en": "Void Lily",
+    "en_changed": false,
+    "ja": "ヴォイドリリー"
+  },
+  "block.bosses_of_mass_destruction.void_lily.tooltip": {
+    "en": "Where does the pollen lead?",
+    "en_changed": false,
+    "ja": "花粉はどこへ行くのだろうか？"
+  },
+  "entity.bosses_of_mass_destruction.blue_fireball": {
+    "en": "Blue Fireball",
+    "en_changed": false,
+    "ja": "青い火の玉"
+  },
+  "entity.bosses_of_mass_destruction.comet": {
+    "en": "Comet",
+    "en_changed": false,
+    "ja": "彗星"
+  },
+  "entity.bosses_of_mass_destruction.gauntlet": {
+    "en": "Nether Gauntlet",
+    "en_changed": false,
+    "ja": "§4ネザーガントレット"
+  },
+  "entity.bosses_of_mass_destruction.lich": {
+    "en": "Night Lich",
+    "en_changed": false,
+    "ja": "§3ナイトリッチ"
+  },
+  "entity.bosses_of_mass_destruction.obsidilith": {
+    "en": "Obsidilith",
+    "en_changed": false,
+    "ja": "§5オブシディリス"
+  },
+  "entity.bosses_of_mass_destruction.petal_blade": {
+    "en": "Petal Blade",
+    "en_changed": false,
+    "ja": "ペタルブレイド"
+  },
+  "entity.bosses_of_mass_destruction.soul_star": {
+    "en": "Soul Star",
+    "en_changed": false,
+    "ja": "ソウルスター"
+  },
+  "entity.bosses_of_mass_destruction.spore_ball": {
+    "en": "Spore",
+    "en_changed": false,
+    "ja": "胞子"
+  },
+  "entity.bosses_of_mass_destruction.void_blossom": {
+    "en": "Void Blossom",
+    "en_changed": false,
+    "ja": "§2ヴォイドブロッサム"
+  },
+  "item.bosses_of_mass_destruction.ancient_anima": {
+    "en": "Ancient Anima",
+    "en_changed": false,
+    "ja": "古代の魂"
+  },
+  "item.bosses_of_mass_destruction.blazing_eye": {
+    "en": "Blazing Eye",
+    "en_changed": false,
+    "ja": "業火の目"
+  },
+  "item.bosses_of_mass_destruction.brimstone_nectar": {
+    "en": "Brimstone Nectar",
+    "en_changed": false,
+    "ja": "ブリムストーンネクター"
+  },
+  "item.bosses_of_mass_destruction.brimstone_nectar.tooltip": {
+    "en": "Resets nearby boss structures on use",
+    "en_changed": false,
+    "ja": "使用時に近くのボス構造をリセット"
+  },
+  "item.bosses_of_mass_destruction.charged_ender_pearl": {
+    "en": "Charged Ender Pearl",
+    "en_changed": false,
+    "ja": "チャージエンダーパール"
+  },
+  "item.bosses_of_mass_destruction.charged_ender_pearl.tooltip": {
+    "en": "Reusable and gives brief",
+    "en_changed": false,
+    "ja": "再利用可能で簡単な説明"
+  },
+  "item.bosses_of_mass_destruction.charged_ender_pearl.tooltip2": {
+    "en": "resistance after teleport",
+    "en_changed": false,
+    "ja": "テレポート後にダメージを受けない"
+  },
+  "item.bosses_of_mass_destruction.crafting_material.tooltip": {
+    "en": "Crafting material",
+    "en_changed": false,
+    "ja": "クラフト素材"
+  },
+  "item.bosses_of_mass_destruction.crystal_fruit": {
+    "en": "Crystal Fruit",
+    "en_changed": false,
+    "ja": "クリスタルフルーツ"
+  },
+  "item.bosses_of_mass_destruction.crystal_fruit.tooltip": {
+    "en": "Grants brief regen and resistance",
+    "en_changed": false,
+    "ja": "短期間の回復と耐性を与える"
+  },
+  "item.bosses_of_mass_destruction.earthdive_spear": {
+    "en": "Earthdive Spear",
+    "en_changed": false,
+    "ja": "アースダイブスピア"
+  },
+  "item.bosses_of_mass_destruction.earthdive_spear.tooltip": {
+    "en": "Grants short range teleport through solid blocks",
+    "en_changed": false,
+    "ja": "固体ブロックを通過する短距離テレポートを付与"
+  },
+  "item.bosses_of_mass_destruction.levitation_block.tooltip": {
+    "en": "When placed, grants creative flight in a 7x7 column",
+    "en_changed": false,
+    "ja": "配置すると、7x7マス以内ででクリエイティブな飛行が可能になります"
+  },
+  "item.bosses_of_mass_destruction.mob_ward.tooltip": {
+    "en": "When placed, mobs won't spawn in any 64 block direction",
+    "en_changed": false,
+    "ja": "配置すると、Mob は周囲64ブロックにはスポーンしません"
+  },
+  "item.bosses_of_mass_destruction.monolith_block.tooltip_0": {
+    "en": "When placed, increases explosion power by 30% in any",
+    "en_changed": false,
+    "ja": "設置すると64ブロック方向の爆発力が30%増加します。"
+  },
+  "item.bosses_of_mass_destruction.monolith_block.tooltip_1": {
+    "en": "64 block direction. This effect cannot stack",
+    "en_changed": false,
+    "ja": "この効果は重複できません"
+  },
+  "item.bosses_of_mass_destruction.obsidian_heart": {
+    "en": "Obsidian Heart",
+    "en_changed": false,
+    "ja": "黒曜石の核"
+  },
+  "item.bosses_of_mass_destruction.soul_star": {
+    "en": "Soul Star",
+    "en_changed": false,
+    "ja": "ソウルスター"
+  },
+  "item.bosses_of_mass_destruction.soul_star.tooltip": {
+    "en": "Where does it lead?",
+    "en_changed": false,
+    "ja": "それはどこへ続くのだろうか？"
+  },
+  "item.bosses_of_mass_destruction.void_thorn": {
+    "en": "Void Thorn",
+    "en_changed": false,
+    "ja": "ヴォイドブロッサムのイバラ"
+  },
+  "itemGroup.bosses_of_mass_destruction.items": {
+    "en": "Bosses of Mass Destruction",
+    "en_changed": false,
+    "ja": "大量破壊のボスたち"
+  },
+  "subtitles.bosses_of_mass_destruction.blue_fireball_land": {
+    "en": "Iceball Lands",
+    "en_changed": false,
+    "ja": "アイスボールランド"
+  },
+  "subtitles.bosses_of_mass_destruction.brimstone": {
+    "en": "Brimstone releases",
+    "en_changed": false,
+    "ja": "ブリムストーンのリリース"
+  },
+  "subtitles.bosses_of_mass_destruction.charged_ender_pearl": {
+    "en": "Pearl Lands",
+    "en_changed": false,
+    "ja": "パールランド"
+  },
+  "subtitles.bosses_of_mass_destruction.comet_prepare": {
+    "en": "Lich Prepares Comet",
+    "en_changed": false,
+    "ja": "リッチが彗星を準備する"
+  },
+  "subtitles.bosses_of_mass_destruction.comet_shoot": {
+    "en": "Lich Launches Comet",
+    "en_changed": false,
+    "ja": "リッチが彗星を打ち上げる"
+  },
+  "subtitles.bosses_of_mass_destruction.earthdive_spear_throw": {
+    "en": "Spear Throws",
+    "en_changed": false,
+    "ja": "槍を投げる"
+  },
+  "subtitles.bosses_of_mass_destruction.energy_shield": {
+    "en": "Obsidilith Shields",
+    "en_changed": false,
+    "ja": "オブシディリスの盾"
+  },
+  "subtitles.bosses_of_mass_destruction.gauntlet_cast": {
+    "en": "Gauntlet Casts",
+    "en_changed": false,
+    "ja": "ガントレットキャスト"
+  },
+  "subtitles.bosses_of_mass_destruction.gauntlet_clink": {
+    "en": "Gauntlet Clinks",
+    "en_changed": false,
+    "ja": "ガントレットの音"
+  },
+  "subtitles.bosses_of_mass_destruction.gauntlet_death": {
+    "en": "Gauntlet Dies",
+    "en_changed": false,
+    "ja": "ガントレットが死ぬ"
+  },
+  "subtitles.bosses_of_mass_destruction.gauntlet_hurt": {
+    "en": "Gauntlet Hurts",
+    "en_changed": false,
+    "ja": "ガントレットがダメージを受ける"
+  },
+  "subtitles.bosses_of_mass_destruction.gauntlet_idle": {
+    "en": "Gauntlet Breathes",
+    "en_changed": false,
+    "ja": "ガントレットブレス"
+  },
+  "subtitles.bosses_of_mass_destruction.gauntlet_laser_charge": {
+    "en": "Gauntlet Charges Up",
+    "en_changed": false,
+    "ja": "ガントレットがチャージアップ"
+  },
+  "subtitles.bosses_of_mass_destruction.gauntlet_spin_punch": {
+    "en": "Gauntlet Spins",
+    "en_changed": false,
+    "ja": "ガントレットが回転する"
+  },
+  "subtitles.bosses_of_mass_destruction.lich_death": {
+    "en": "Lich Dies",
+    "en_changed": false,
+    "ja": "リッチは死ぬ"
+  },
+  "subtitles.bosses_of_mass_destruction.lich_hurt": {
+    "en": "Lich Hurts",
+    "en_changed": false,
+    "ja": "リッチ・ハート"
+  },
+  "subtitles.bosses_of_mass_destruction.lich_teleport": {
+    "en": "Lich Teleport",
+    "en_changed": false,
+    "ja": "リッチテレポート"
+  },
+  "subtitles.bosses_of_mass_destruction.minion_rune": {
+    "en": "Rune Appears",
+    "en_changed": false,
+    "ja": "ルーンが出現"
+  },
+  "subtitles.bosses_of_mass_destruction.minion_summon": {
+    "en": "Phantom Appears",
+    "en_changed": false,
+    "ja": "ファントム出現"
+  },
+  "subtitles.bosses_of_mass_destruction.missile_prepare": {
+    "en": "Lich Prepares Iceballs",
+    "en_changed": false,
+    "ja": "リッチがアイスボールを準備する"
+  },
+  "subtitles.bosses_of_mass_destruction.missile_shoot": {
+    "en": "Lich Shoots Iceballs",
+    "en_changed": false,
+    "ja": "リッチがアイスボールを撃つ"
+  },
+  "subtitles.bosses_of_mass_destruction.obsidilith_burst": {
+    "en": "Energy Erupts",
+    "en_changed": false,
+    "ja": "エネルギー噴出"
+  },
+  "subtitles.bosses_of_mass_destruction.obsidilith_death": {
+    "en": "Obsidilith Dies",
+    "en_changed": false,
+    "ja": "オブシディリスが死ぬ"
+  },
+  "subtitles.bosses_of_mass_destruction.obsidilith_hurt": {
+    "en": "Obsidilith Hurts",
+    "en_changed": false,
+    "ja": "オブシディリスがダメージを受ける"
+  },
+  "subtitles.bosses_of_mass_destruction.obsidilith_prepare_attack": {
+    "en": "Obsidilith Charges Up",
+    "en_changed": false,
+    "ja": "オブシディリスがチャージアップ"
+  },
+  "subtitles.bosses_of_mass_destruction.obsidilith_teleport": {
+    "en": "Obsidilith Teleports",
+    "en_changed": false,
+    "ja": "オブシディリスがテレポートする"
+  },
+  "subtitles.bosses_of_mass_destruction.obsidilith_wave": {
+    "en": "Fire Erupts",
+    "en_changed": false,
+    "ja": "火災の噴火"
+  },
+  "subtitles.bosses_of_mass_destruction.petal_blade": {
+    "en": "Petals",
+    "en_changed": false,
+    "ja": "花びら"
+  },
+  "subtitles.bosses_of_mass_destruction.rage_prepare": {
+    "en": "Lich Rages",
+    "en_changed": false,
+    "ja": "リッチが怒る"
+  },
+  "subtitles.bosses_of_mass_destruction.soul_star": {
+    "en": "Soul Star Falls",
+    "en_changed": false,
+    "ja": "ソウルスターが落ちる"
+  },
+  "subtitles.bosses_of_mass_destruction.spike": {
+    "en": "Frost Erupts",
+    "en_changed": false,
+    "ja": "フロスト・エラプト"
+  },
+  "subtitles.bosses_of_mass_destruction.spike_indicator": {
+    "en": "Frost Gathers",
+    "en_changed": false,
+    "ja": "霜が集まる"
+  },
+  "subtitles.bosses_of_mass_destruction.spike_wave_indicator": {
+    "en": "Ground Trembles",
+    "en_changed": false,
+    "ja": "地面が震える"
+  },
+  "subtitles.bosses_of_mass_destruction.spore_ball_land": {
+    "en": "Poison Lands",
+    "en_changed": false,
+    "ja": "ポイズンランド"
+  },
+  "subtitles.bosses_of_mass_destruction.spore_impact": {
+    "en": "Poison Explodes",
+    "en_changed": false,
+    "ja": "毒が爆発する"
+  },
+  "subtitles.bosses_of_mass_destruction.spore_prepare": {
+    "en": "Poison Bubbling",
+    "en_changed": false,
+    "ja": "毒の泡"
+  },
+  "subtitles.bosses_of_mass_destruction.teleport_prepare": {
+    "en": "Lich Prepares Teleport",
+    "en_changed": false,
+    "ja": "リッチはテレポートを準備します"
+  },
+  "subtitles.bosses_of_mass_destruction.void_blossom_burrow": {
+    "en": "Blossom Burrows",
+    "en_changed": false,
+    "ja": "ブロッサムバロウ"
+  },
+  "subtitles.bosses_of_mass_destruction.void_blossom_fall": {
+    "en": "Blossom Falls",
+    "en_changed": false,
+    "ja": "ブロッサム フォールズ"
+  },
+  "subtitles.bosses_of_mass_destruction.void_blossom_hurt": {
+    "en": "Blossom Hurts",
+    "en_changed": false,
+    "ja": "ブロッサム・ハーツ"
+  },
+  "subtitles.bosses_of_mass_destruction.void_blossom_spike": {
+    "en": "Spikes",
+    "en_changed": false,
+    "ja": "スパイク"
+  },
+  "subtitles.bosses_of_mass_destruction.void_spike_indicator": {
+    "en": "Spikes Gather",
+    "en_changed": false,
+    "ja": "スパイクが集まる"
+  },
+  "subtitles.bosses_of_mass_destruction.wave_indicator": {
+    "en": "Fire Gathers",
+    "en_changed": false,
+    "ja": "炎が集まる"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.category.Gauntlet": {
+    "en": "Gauntlet",
+    "en_changed": false,
+    "ja": "ガントレット"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.category.General": {
+    "en": "General",
+    "en_changed": false,
+    "ja": "全般"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.category.Lich": {
+    "en": "Lich",
+    "en_changed": false,
+    "ja": "リッチ"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.category.Obsidilith": {
+    "en": "Obsidilith",
+    "en_changed": false,
+    "ja": "黒曜石"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.category.VoidBlossom": {
+    "en": "Void Blossom",
+    "en_changed": false,
+    "ja": "ヴォイドブロッサム"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.gauntletConfig.arenaGeneration": {
+    "en": "Arena Generation",
+    "en_changed": false,
+    "ja": "アリーナの生成"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.gauntletConfig.arenaGeneration.generationEnabled": {
+    "en": "Generation Enabled",
+    "en_changed": false,
+    "ja": "生成が有効"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.gauntletConfig.arenaGeneration.generationSeparation": {
+    "en": "Generation Separation",
+    "en_changed": false,
+    "ja": "世代の分離"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.gauntletConfig.arenaGeneration.generationSpacing": {
+    "en": "Generation Spacing",
+    "en_changed": false,
+    "ja": "世代間隔"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.gauntletConfig.armor": {
+    "en": "Armor",
+    "en_changed": false,
+    "ja": "鎧"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.gauntletConfig.attack": {
+    "en": "Attack",
+    "en_changed": false,
+    "ja": "攻撃"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.gauntletConfig.energizedPunchExplosionSize": {
+    "en": "Energized Punch Explosion Strength",
+    "en_changed": false,
+    "ja": "通電パンチ爆発強度"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.gauntletConfig.experienceDrop": {
+    "en": "Experience Drop",
+    "en_changed": false,
+    "ja": "経験値ドロップ"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.gauntletConfig.health": {
+    "en": "Health",
+    "en_changed": false,
+    "ja": "健康状態"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.gauntletConfig.idleHealingPerTick": {
+    "en": "Idle Healing per Tick",
+    "en_changed": false,
+    "ja": "ティックごとのアイドル修復"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.gauntletConfig.normalPunchExplosionMultiplier": {
+    "en": "Normal Punch Explosion Multiplier",
+    "en_changed": false,
+    "ja": "通常のパンチ爆発倍率"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.gauntletConfig.spawnAncientDebrisOnDeath": {
+    "en": "Spawn Ancient Debris On Death",
+    "en_changed": false,
+    "ja": "死亡時に古代の破片をスポーン"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.generalConfig.tableOfElevationRadius": {
+    "en": "Table of Elevation radius",
+    "en_changed": false,
+    "ja": "標高半径のテーブル"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.comet": {
+    "en": "Comet",
+    "en_changed": false,
+    "ja": "彗星"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.comet.destroysBlocks": {
+    "en": "Destroys Blocks",
+    "en_changed": false,
+    "ja": "ブロックを破壊する"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.comet.explosionStrength": {
+    "en": "Explosion Strength",
+    "en_changed": false,
+    "ja": "爆発の強さ"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.eternalNighttime": {
+    "en": "Apply Eternal Nightime",
+    "en_changed": false,
+    "ja": "エターナル ナイトタイムを適用"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.experienceDrop": {
+    "en": "Experience Drop",
+    "en_changed": false,
+    "ja": "経験値ドロップ量"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.generateLichTower": {
+    "en": "Lich Tower Generation Enabled",
+    "en_changed": false,
+    "ja": "リッチタワー生成が有効"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.health": {
+    "en": "Health",
+    "en_changed": false,
+    "ja": "健康状態"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.idleHealingPerTick": {
+    "en": "Idle Healing per Tick",
+    "en_changed": false,
+    "ja": "ティックごとのアイドル修復"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.missile": {
+    "en": "Missile",
+    "en_changed": false,
+    "ja": "ミサイル"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.missile.damage": {
+    "en": "Damage",
+    "en_changed": false,
+    "ja": "ダメージ"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.missile.statusEffectDuration": {
+    "en": "Status Effect Duration",
+    "en_changed": false,
+    "ja": "状態異常効果の持続時間"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.missile.statusEffectId": {
+    "en": "Status Effect",
+    "en_changed": false,
+    "ja": "状態異常効果"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.missile.statusEffectPotency": {
+    "en": "Status Effect Potency",
+    "en_changed": false,
+    "ja": "状態異常効果の強さ"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.summonMechanic": {
+    "en": "Soul Star Drop",
+    "en_changed": false,
+    "ja": "ソウルスタードロップ"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.summonMechanic.entitiesThatCountToSummonCounter": {
+    "en": "Entities that can drop",
+    "en_changed": false,
+    "ja": "ドロップできるエンティティ"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.summonMechanic.isEnabled": {
+    "en": "Enabled",
+    "en_changed": false,
+    "ja": "有効"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.lichConfig.summonMechanic.numEntitiesKilledToDropSoulStar": {
+    "en": "Kills per soul star",
+    "en_changed": false,
+    "ja": "ソウルスターごとのキル数"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.obsidilithConfig.anvilAttackExplosionStrength": {
+    "en": "Anvil Attack Explosion Strength",
+    "en_changed": false,
+    "ja": "アンヴィル攻撃の爆発威力"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.obsidilithConfig.arenaGeneration": {
+    "en": "Arena Generation",
+    "en_changed": false,
+    "ja": "アリーナの生成"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.obsidilithConfig.arenaGeneration.generationEnabled": {
+    "en": "Generation Enabled",
+    "en_changed": false,
+    "ja": "生成が有効"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.obsidilithConfig.arenaGeneration.generationHeight": {
+    "en": "Generation Height",
+    "en_changed": false,
+    "ja": "世代の高さ"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.obsidilithConfig.arenaGeneration.generationSeparation": {
+    "en": "Generation Separation",
+    "en_changed": false,
+    "ja": "世代の分離"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.obsidilithConfig.arenaGeneration.generationSpacing": {
+    "en": "Generation Spacing",
+    "en_changed": false,
+    "ja": "世代間隔"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.obsidilithConfig.armor": {
+    "en": "Armor",
+    "en_changed": false,
+    "ja": "鎧"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.obsidilithConfig.attack": {
+    "en": "Attack",
+    "en_changed": false,
+    "ja": "攻撃"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.obsidilithConfig.experienceDrop": {
+    "en": "Experience Drop",
+    "en_changed": false,
+    "ja": "経験値ドロップ"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.obsidilithConfig.health": {
+    "en": "Health",
+    "en_changed": false,
+    "ja": "健康状態"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.obsidilithConfig.idleHealingPerTick": {
+    "en": "Idle Healing per Tick",
+    "en_changed": false,
+    "ja": "ティックごとのアイドル ヒーリング"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.obsidilithConfig.spawnPillarOnDeath": {
+    "en": "Spawn Pillar On Death",
+    "en_changed": false,
+    "ja": "死亡時のスポーンピラー"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.voidBlossomConfig.arenaGeneration": {
+    "en": "Arena Generation",
+    "en_changed": false,
+    "ja": "アリーナの生成"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.voidBlossomConfig.arenaGeneration.generationEnabled": {
+    "en": "Generation Enabled",
+    "en_changed": false,
+    "ja": "生成が有効"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.voidBlossomConfig.arenaGeneration.generationSeparation": {
+    "en": "Generation Separation",
+    "en_changed": false,
+    "ja": "世代の分離"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.voidBlossomConfig.arenaGeneration.generationSpacing": {
+    "en": "Generation Spacing",
+    "en_changed": false,
+    "ja": "世代間隔"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.voidBlossomConfig.armor": {
+    "en": "Armor",
+    "en_changed": false,
+    "ja": "鎧"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.voidBlossomConfig.attack": {
+    "en": "Attack",
+    "en_changed": false,
+    "ja": "攻撃"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.voidBlossomConfig.experienceDrop": {
+    "en": "Experience Drop",
+    "en_changed": false,
+    "ja": "経験値ドロップ"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.voidBlossomConfig.health": {
+    "en": "Health",
+    "en_changed": false,
+    "ja": "健康状態"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.option.voidBlossomConfig.idleHealingPerTick": {
+    "en": "Idle Healing per Tick",
+    "en_changed": false,
+    "ja": "待機時のティックごとの回復量"
+  },
+  "text.autoconfig.bosses_of_mass_destruction.title": {
+    "en": "All changes require mc restart",
+    "en_changed": false,
+    "ja": "すべての変更には MC の再起動が必要です"
+  }
+}

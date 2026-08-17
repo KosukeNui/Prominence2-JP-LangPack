@@ -1,0 +1,87 @@
+{
+  "config.citresewn.broken_paths.title": {
+    "en": "Allow broken paths in resourcepacks",
+    "en_changed": false,
+    "ja": "リソースパック内の不正なパスを許可"
+  },
+  "config.citresewn.broken_paths.tooltip": {
+    "en": "Allows packs with illegal resource paths to load.\nMay cause issues!",
+    "en_changed": false,
+    "ja": "不正なリソースパスを持つパックの読み込みを許可します。\n問題が発生する可能性があります！"
+  },
+  "config.citresewn.cache_ms.ticks.0": {
+    "en": "REALTIME",
+    "en_changed": false,
+    "ja": "リアルタイム"
+  },
+  "config.citresewn.cache_ms.ticks.1": {
+    "en": "EVERY TICK",
+    "en_changed": false,
+    "ja": "毎tick"
+  },
+  "config.citresewn.cache_ms.ticks.any": {
+    "en": "EVERY %s TICKS",
+    "en_changed": false,
+    "ja": "%stickごと"
+  },
+  "config.citresewn.cache_ms.title": {
+    "en": "Cache",
+    "en_changed": false,
+    "ja": "キャッシュ"
+  },
+  "config.citresewn.cache_ms.tooltip": {
+    "en": "How often should the cit cache be refreshed.\nHigher values will give more performance.\nLower values will make cits update faster.\nREALTIME will remove the cache entirely,\n making items check for cits every frame.",
+    "en_changed": false,
+    "ja": "citのキャッシュをどれくらいの頻度で更新するか。\n値を大きくするとパフォーマンスが向上します。\n値を小さくするとcitの更新が速くなります。\nREALTIMEに設定するとキャッシュが完全に無効になり、\n アイテムが毎フレームcitを確認するようになります。"
+  },
+  "config.citresewn.configure": {
+    "en": "Configure",
+    "en_changed": false,
+    "ja": "設定"
+  },
+  "config.citresewn.enabled.title": {
+    "en": "Enabled",
+    "en_changed": false,
+    "ja": "有効化"
+  },
+  "config.citresewn.enabled.tooltip": {
+    "en": "Should CIT Resewn load and inject cits from resourcepacks",
+    "en_changed": false,
+    "ja": "CIT Resewnがリソースパックからcitを読み込み・注入するかどうか"
+  },
+  "config.citresewn.mute_errors.title": {
+    "en": "Mute loading errors",
+    "en_changed": false,
+    "ja": "読み込みエラーをミュート"
+  },
+  "config.citresewn.mute_errors.tooltip": {
+    "en": "Should CIT Resewn not log cit errors",
+    "en_changed": false,
+    "ja": "CIT Resewnがcitのエラーをログに出力しないようにするか"
+  },
+  "config.citresewn.mute_warns.title": {
+    "en": "Mute loading warnings",
+    "en_changed": false,
+    "ja": "読み込み警告をミュート"
+  },
+  "config.citresewn.mute_warns.tooltip": {
+    "en": "Should CIT Resewn not log cit warnings",
+    "en_changed": false,
+    "ja": "CIT Resewnがcitの警告をログに出力しないようにするか"
+  },
+  "config.citresewn.title": {
+    "en": "CIT Resewn Configuration",
+    "en_changed": false,
+    "ja": "CIT Resewn 設定"
+  },
+  "pack.incompatible.broken_paths": {
+    "en": "(Contains broken paths)",
+    "en_changed": false,
+    "ja": "（不正なパスを含む）"
+  },
+  "pack.incompatible.confirm.broken_paths": {
+    "en": "This pack contains broken paths and support for it may be dropped in the future. Contact pack author to remove this warning. (~ CIT Resewn)",
+    "en_changed": false,
+    "ja": "このパックには不正なパスが含まれており、将来的にサポートが打ち切られる可能性があります。この警告を消すには、パックの作者に連絡してください。(~ CIT Resewn)"
+  }
+}

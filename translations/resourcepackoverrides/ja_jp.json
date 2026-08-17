@@ -1,0 +1,38 @@
+{
+  "packAction.copyId.description": {
+    "en": "Hold %s to copy",
+    "ja": "%sを押しながらでコピー"
+  },
+  "packAction.copyId.success": {
+    "en": "Copied!",
+    "ja": "コピーしました！"
+  },
+  "packAction.copyId.title": {
+    "en": "Copy Pack Id",
+    "ja": "パックIDをコピー"
+  },
+  "packAction.reloadSettings.description": {
+    "en": "Hold %s to reload",
+    "ja": "%sを押しながらで再読み込み"
+  },
+  "packAction.reloadSettings.success": {
+    "en": "Reloaded!",
+    "ja": "再読み込みしました！"
+  },
+  "packAction.reloadSettings.title": {
+    "en": "Reload Settings",
+    "ja": "設定を再読み込み"
+  },
+  "packAction.toggleDebug.description": {
+    "en": "Hold %s to toggle",
+    "ja": "%sを押しながらで切り替え"
+  },
+  "packAction.toggleDebug.success": {
+    "en": "Toggled!",
+    "ja": "切り替えました！"
+  },
+  "packAction.toggleDebug.title": {
+    "en": "Toggle Pack Ids",
+    "ja": "パックIDの表示切り替え"
+  }
+}

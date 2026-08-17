@@ -1,0 +1,212 @@
+{
+  "modmenu.descriptionTranslation.skinlayers3d": {
+    "en": "Renders the player skin layer in 3d",
+    "ja": "プレイヤースキンのレイヤーを3Dで描画します"
+  },
+  "text.skinlayers.applySodiumWorkaround.enable": {
+    "en": "Sodium Workaround",
+    "ja": "Sodium回避策"
+  },
+  "text.skinlayers.applySodiumWorkaround.enable.tooltip": {
+    "en": "Workaround for Sodium having flipped Cube sides in some versions(?). Only enable this if you are using Sodium and notice visual issues with the skin layers sides missing.",
+    "ja": "一部バージョンのSodiumでキューブの面が反転する問題への回避策です。Sodiumを使用していてスキンレイヤーの側面が欠けて見える場合のみ有効にしてください。"
+  },
+  "text.skinlayers.basevoxelsize": {
+    "en": "Voxel Size",
+    "en_changed": false,
+    "ja": "ボクセルのサイズ"
+  },
+  "text.skinlayers.basevoxelsize.tooltip": {
+    "en": "The size of the voxels used for players",
+    "en_changed": false,
+    "ja": "プレイヤーに適用するボクセルのサイズ"
+  },
+  "text.skinlayers.bodyvoxelheightsize": {
+    "en": "Body Voxel Height",
+    "en_changed": false,
+    "ja": "体ボクセルの高さ"
+  },
+  "text.skinlayers.bodyvoxelheightsize.tooltip": {
+    "en": "The height of the voxels used for the player's body(used to prevent clipping into the head/sticking out of the arms)",
+    "en_changed": false,
+    "ja": "プレイヤーの体に適用するボクセルの高さ（頭部へのクリッピング/腕からのはみ出し防止等に使用）"
+  },
+  "text.skinlayers.bodyvoxelwidthsize": {
+    "en": "Torso Voxel Width",
+    "en_changed": false,
+    "ja": "胴体ボクセルの幅"
+  },
+  "text.skinlayers.bodyvoxelwidthsize.tooltip": {
+    "en": "The width of the voxels used for the player's torso(used to prevent clipping into the arms)",
+    "en_changed": false,
+    "ja": "プレイヤーの胴体に適用するボクセルの幅（腕にクリッピングするのを防止するのに使用）"
+  },
+  "text.skinlayers.compatibilityMode.enable": {
+    "en": "Compatibility Mode",
+    "ja": "互換モード"
+  },
+  "text.skinlayers.compatibilityMode.enable.tooltip": {
+    "en": "Alternative way to render the layers, might fix some compatibility issues with other mods",
+    "ja": "レイヤーを描画する別の方式です。他のMODとの互換性問題を解決できる場合があります。"
+  },
+  "text.skinlayers.enable.hat": {
+    "en": "3D Hat",
+    "en_changed": false,
+    "ja": "3D帽子"
+  },
+  "text.skinlayers.enable.hat.tooltip": {
+    "en": "Render the player's hat layer as a 3D model",
+    "en_changed": false,
+    "ja": "プレイヤーの帽子レイヤーを3Dモデルにレンダリングする"
+  },
+  "text.skinlayers.enable.jacket": {
+    "en": "3D Jacket",
+    "en_changed": false,
+    "ja": "3D上着"
+  },
+  "text.skinlayers.enable.jacket.tooltip": {
+    "en": "Render the player's jacket layer as a 3D model",
+    "en_changed": false,
+    "ja": "プレイヤーの上着レイヤーを3Dモデルにレンダリングする"
+  },
+  "text.skinlayers.enable.leftpants": {
+    "en": "3D Left Pants",
+    "en_changed": false,
+    "ja": "3D左股下"
+  },
+  "text.skinlayers.enable.leftpants.tooltip": {
+    "en": "Render the player's left pants layer as a 3D model",
+    "en_changed": false,
+    "ja": "プレイヤーの左股下レイヤーを3Dモデルにレンダリングする"
+  },
+  "text.skinlayers.enable.leftsleeve": {
+    "en": "3D Left Sleeve",
+    "en_changed": false,
+    "ja": "3D左袖"
+  },
+  "text.skinlayers.enable.leftsleeve.tooltip": {
+    "en": "Render the player's left sleeve layer as a 3D model",
+    "en_changed": false,
+    "ja": "プレイヤーの左袖レイヤーを3Dモデルにレンダリングする"
+  },
+  "text.skinlayers.enable.rightpants": {
+    "en": "3D Right Pants",
+    "en_changed": false,
+    "ja": "3D右股下"
+  },
+  "text.skinlayers.enable.rightpants.tooltip": {
+    "en": "Render the player's right pants layer as a 3D model",
+    "en_changed": false,
+    "ja": "プレイヤーの右股下レイヤーを3Dモデルにレンダリングする"
+  },
+  "text.skinlayers.enable.rightsleeve": {
+    "en": "3D Right Sleeve",
+    "en_changed": false,
+    "ja": "3D右袖"
+  },
+  "text.skinlayers.enable.rightsleeve.tooltip": {
+    "en": "Render the player's right sleeve layer as a 3D model",
+    "en_changed": false,
+    "ja": "プレイヤーの右袖レイヤーを3Dモデルにレンダリングする"
+  },
+  "text.skinlayers.fastrender.enable": {
+    "en": "Fast Render",
+    "en_changed": false,
+    "ja": "高速レンダリング"
+  },
+  "text.skinlayers.fastrender.enable.tooltip": {
+    "en": "Render the 3D models as fast as possible, this may cause some graphical glitches with transparency",
+    "en_changed": false,
+    "ja": "3Dモデルを可能な限り速くレンダリングする"
+  },
+  "text.skinlayers.firstperson.voxelsize": {
+    "en": "First Person Voxel Size",
+    "en_changed": false,
+    "ja": "一人称のボクセルサイズ"
+  },
+  "text.skinlayers.firstperson.voxelsize.tooltip": {
+    "en": "The size of the voxels used for the player's hand in first person",
+    "en_changed": false,
+    "ja": "一人称視点の腕に適用するボクセルのサイズ"
+  },
+  "text.skinlayers.headvoxelsize": {
+    "en": "Head Voxel Size",
+    "en_changed": false,
+    "ja": "頭ボクセルのサイズ"
+  },
+  "text.skinlayers.headvoxelsize.tooltip": {
+    "en": "The size of the voxels used for the player's head",
+    "en_changed": false,
+    "ja": "プレイヤーの頭部に適用するボクセルのサイズ"
+  },
+  "text.skinlayers.irisCompatibilityMode.enable": {
+    "en": "Iris Compatibility Mode",
+    "ja": "Iris互換モード"
+  },
+  "text.skinlayers.irisCompatibilityMode.enable.tooltip": {
+    "en": "Alternative way to render the layers, fixes weird shadows/colors when using Iris shaders. Only turn this setting on when needed. Will break the corner connections.",
+    "ja": "レイヤーを描画する別の方式です。Irisシェーダー使用時の不自然な影や色を修正しますが、必要な場合のみ有効にしてください。角の接続部分が崩れます。"
+  },
+  "text.skinlayers.renderdistancelod": {
+    "en": "Level Of Detail Distance",
+    "en_changed": false,
+    "ja": "詳細度の距離"
+  },
+  "text.skinlayers.renderdistancelod.tooltip": {
+    "en": "The distance at which the model will switch to a lower level of detail(vanilla 2d)",
+    "en_changed": false,
+    "ja": "モデルを低詳細（バニラのモデル）に切り替える距離"
+  },
+  "text.skinlayers.reset": {
+    "en": "Default",
+    "en_changed": false,
+    "ja": "デフォルトにリセット"
+  },
+  "text.skinlayers.skulls.enable": {
+    "en": "3D Skulls",
+    "en_changed": false,
+    "ja": "3D頭ブロック"
+  },
+  "text.skinlayers.skulls.enable.tooltip": {
+    "en": "Render players heads(the block) as a 3D model",
+    "en_changed": false,
+    "ja": "プレイヤーの頭（ブロック）を3Dモデルにレンダリングする"
+  },
+  "text.skinlayers.skulls.voxelsize": {
+    "en": "Skull Voxel Size",
+    "en_changed": false,
+    "ja": "頭ブロックボクセルのサイズ"
+  },
+  "text.skinlayers.skulls.voxelsize.tooltip": {
+    "en": "The size of the voxels used for players heads(the block/item)",
+    "en_changed": false,
+    "ja": "プレイヤーの頭（ブロック/アイテム）に適用するボクセルのサイズ"
+  },
+  "text.skinlayers.skullsitems.enable": {
+    "en": "3D Skull Items",
+    "en_changed": false,
+    "ja": "3D頭ブロック（アイテム）"
+  },
+  "text.skinlayers.skullsitems.enable.tooltip": {
+    "en": "Render players heads(the item) as a 3D model",
+    "en_changed": false,
+    "ja": "プレイヤーの頭（アイテム）を3Dモデルにレンダリングする"
+  },
+  "text.skinlayers.tab.heads": {
+    "en": "Player Heads",
+    "ja": "プレイヤーの頭"
+  },
+  "text.skinlayers.tab.other": {
+    "en": "Other Settings",
+    "ja": "その他の設定"
+  },
+  "text.skinlayers.tab.player": {
+    "en": "Players",
+    "ja": "プレイヤー"
+  },
+  "text.skinlayers.title": {
+    "en": "3D Skin Layer Settings",
+    "en_changed": false,
+    "ja": "3D Skin Layer"
+  }
+}

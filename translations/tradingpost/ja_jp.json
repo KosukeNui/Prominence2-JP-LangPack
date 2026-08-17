@@ -1,0 +1,22 @@
+{
+  "block.tradingpost.trading_post": {
+    "en": "Trading Post",
+    "ja": "取引所"
+  },
+  "container.trading_post": {
+    "en": "Trading Post",
+    "ja": "取引所"
+  },
+  "trading_post.no_trader_found": {
+    "en": "Couldn't find any available trader nearby",
+    "ja": "近くに利用可能な商人が見つかりませんでした"
+  },
+  "trading_post.search": {
+    "en": "Search...",
+    "ja": "検索..."
+  },
+  "trading_post.trader_gone": {
+    "en": "The trader is no longer available.",
+    "ja": "その商人はもう利用できません。"
+  }
+}

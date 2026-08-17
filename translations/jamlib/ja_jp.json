@@ -1,0 +1,74 @@
+{
+  "config.jamlib.edit_manually": {
+    "en": "Edit Manually",
+    "ja": "手動で編集"
+  },
+  "config.jamlib.matches_regex_tooltip": {
+    "en": "Value should match the following regular expression: %s",
+    "ja": "値は次の正規表現に一致する必要があります: %s"
+  },
+  "config.jamlib.open": {
+    "en": "Open",
+    "ja": "開く"
+  },
+  "config.jamlib.requires_restart_tooltip": {
+    "en": "A restart is required for this change to take effect",
+    "ja": "この変更を適用するには再起動が必要です"
+  },
+  "config.jamlib.reset": {
+    "en": "Reset",
+    "ja": "リセット"
+  },
+  "config.jamlib.reset_tooltip": {
+    "en": "Reset to Default Value",
+    "ja": "デフォルト値にリセット"
+  },
+  "config.jamlib.selection_screen_title": {
+    "en": "Select Config for %s",
+    "ja": "%sの設定を選択"
+  },
+  "config.jamlib.within_range_tooltip": {
+    "en": "Value should be between %d and %d",
+    "ja": "値は%dから%dの間である必要があります"
+  },
+  "text.jamlib.renamed_1": {
+    "en": "The following mod files have been renamed - this is often a sign of a mod being %s.",
+    "ja": "以下のMODファイルの名前が変更されています - これはしばしばMODが%sである兆候です。"
+  },
+  "text.jamlib.renamed_1.1": {
+    "en": "redistributed without permission",
+    "ja": "無断で再配布されている"
+  },
+  "text.jamlib.renamed_2": {
+    "en": "Sites such as %s %s and can be used to %s. Mods can be officially found on %s and %s.",
+    "ja": "%s等のサイトは%sことがあり、%sために利用されることがあります。MODは公式には%sと%sで見つけることができます。"
+  },
+  "text.jamlib.renamed_2.1": {
+    "en": "9minecraft",
+    "ja": "9minecraft"
+  },
+  "text.jamlib.renamed_2.2": {
+    "en": "harm modders",
+    "ja": "MOD製作者に害を与える"
+  },
+  "text.jamlib.renamed_2.3": {
+    "en": "distribute malware",
+    "ja": "マルウェアを配布する"
+  },
+  "text.jamlib.renamed_2.4": {
+    "en": "CurseForge",
+    "ja": "CurseForge"
+  },
+  "text.jamlib.renamed_2.5": {
+    "en": "Modrinth",
+    "ja": "Modrinth"
+  },
+  "text.jamlib.renamed_3": {
+    "en": "This message will only appear once. %s.",
+    "ja": "このメッセージは一度だけ表示されます。%s。"
+  },
+  "text.jamlib.renamed_3.1": {
+    "en": "If you believe this is a false positive, please contact the mod author",
+    "ja": "これが誤検知だと思われる場合は、MOD作者にご連絡ください"
+  }
+}

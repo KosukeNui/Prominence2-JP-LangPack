@@ -1,0 +1,5112 @@
+{
+  "advancements.soulsweapons.all_moonlight_weapons.description": {
+    "en": "Acquire all the different moonlight blades. Swords, greatswords, katanas, you name it!",
+    "en_changed": false,
+    "ja": "月光の武器を全種類入手する。剣、大剣、刀、何でも揃えよう！"
+  },
+  "advancements.soulsweapons.all_moonlight_weapons.title": {
+    "en": "Mooning",
+    "en_changed": false,
+    "ja": "月を仰いで"
+  },
+  "advancements.soulsweapons.all_weapons.description": {
+    "en": "Acquire all the Legendary Weapons from this mod",
+    "en_changed": false,
+    "ja": "この MOD に存在する、すべての伝説の武器を手に入れる"
+  },
+  "advancements.soulsweapons.all_weapons.title": {
+    "en": "A Master at Work",
+    "en_changed": false,
+    "ja": "仕事の達人"
+  },
+  "advancements.soulsweapons.arkenplate.description": {
+    "en": "Craft the Arkenplate and become stronger than diamonds",
+    "en_changed": false,
+    "ja": "アーケンプレートを作ってダイヤモンドより強くなる"
+  },
+  "advancements.soulsweapons.arkenplate.title": {
+    "en": "Redemption Ark",
+    "en_changed": false,
+    "ja": "救いの箱舟"
+  },
+  "advancements.soulsweapons.bloodthirsty.description": {
+    "en": "Use the Bloodthirster while being Bloodthirsty",
+    "en_changed": false,
+    "ja": "Bloodthirsty中に血に飢えた者を使用する"
+  },
+  "advancements.soulsweapons.bloodthirsty.title": {
+    "en": "Color Me Blood",
+    "en_changed": false,
+    "ja": "血に染まれ"
+  },
+  "advancements.soulsweapons.bluemoon_tools.description": {
+    "en": "Create weapons of the finest gems, the only thing they need now is raw power...",
+    "en_changed": false,
+    "ja": "最高級の宝石で武器を作りましょう。今必要なのは純粋な力だけです..."
+  },
+  "advancements.soulsweapons.bluemoon_tools.title": {
+    "en": "A... Fake?",
+    "en_changed": false,
+    "ja": "偽物？"
+  },
+  "advancements.soulsweapons.blunderbuss.description": {
+    "en": "Craft the Hunter Blunderbuss, the bigger the blast, the bigger the damage!",
+    "en_changed": false,
+    "ja": "ハンター・ブランダーバスをクラフトし、大きな爆風でダメージを与えよう！"
+  },
+  "advancements.soulsweapons.blunderbuss.title": {
+    "en": "Doomsday",
+    "en_changed": false,
+    "ja": "終末の日"
+  },
+  "advancements.soulsweapons.cannon.description": {
+    "en": "Craft the Hunter Cannon, aim for the sparrows and unleash a devastating blast!",
+    "en_changed": false,
+    "ja": "ハンター・キャノンを作り、スズメを狙い、壊滅的な爆風を放て！"
+  },
+  "advancements.soulsweapons.cannon.title": {
+    "en": "Maybe a little over the top?",
+    "en_changed": false,
+    "ja": "ちょっとやりすぎかも？"
+  },
+  "advancements.soulsweapons.chaos_orb.description": {
+    "en": "Craft the Chaos Orb",
+    "en_changed": false,
+    "ja": "カオスオーブを作る"
+  },
+  "advancements.soulsweapons.chaos_orb.title": {
+    "en": "Contained Nebula",
+    "en_changed": false,
+    "ja": "封じ込められた星雲"
+  },
+  "advancements.soulsweapons.demon_heart.description": {
+    "en": "Acquire a Demon Heart",
+    "en_changed": false,
+    "ja": "デーモンハートを入手"
+  },
+  "advancements.soulsweapons.demon_heart.title": {
+    "en": "Demon Slayer",
+    "en_changed": false,
+    "ja": "鬼殺し"
+  },
+  "advancements.soulsweapons.dragonslayer_swordspear.description": {
+    "en": "Acquire Dragonslayer Swordspear. Behold! The Power of the Heavens!",
+    "en_changed": false,
+    "ja": "竜狩りの剣槍を入手。"
+  },
+  "advancements.soulsweapons.dragonslayer_swordspear.title": {
+    "en": "What was his name again?",
+    "en_changed": false,
+    "ja": "彼の名は何だったか"
+  },
+  "advancements.soulsweapons.draugr_boss.description": {
+    "en": "Defeat the Old Champion and the creature that has possessed it's remains",
+    "en_changed": false,
+    "ja": "古の王者とその亡骸に憑依した化け物を倒す。"
+  },
+  "advancements.soulsweapons.draugr_boss.title": {
+    "en": "Restless Sleepwalker",
+    "en_changed": false,
+    "ja": "落ち着きのない夢遊病者"
+  },
+  "advancements.soulsweapons.dream_on.description": {
+    "en": "Fall at least 50 blocks and survive thanks to Calculated Fall status effect.",
+    "en_changed": false,
+    "ja": "少なくとも 50 ブロック落下し、計算された落下ステータス効果のおかげで生き残る。"
+  },
+  "advancements.soulsweapons.dream_on.title": {
+    "en": "Dream On",
+    "en_changed": false,
+    "ja": "夢を見続ける"
+  },
+  "advancements.soulsweapons.end_of_reigns.description": {
+    "en": "End The Decaying King's suffering",
+    "en_changed": false,
+    "ja": "朽ち果てた王の苦しみを終わらせる"
+  },
+  "advancements.soulsweapons.end_of_reigns.title": {
+    "en": "Oh, The Misery",
+    "en_changed": false,
+    "ja": "ああ、この惨めさよ"
+  },
+  "advancements.soulsweapons.ender_of_world_ender.description": {
+    "en": "Defeat the Monarch of Chaos",
+    "en_changed": false,
+    "ja": "混沌の支配者を倒す"
+  },
+  "advancements.soulsweapons.ender_of_world_ender.title": {
+    "en": "The End of the World Ender",
+    "en_changed": false,
+    "ja": "世界の終焉を終わらせる者"
+  },
+  "advancements.soulsweapons.excalibur.description": {
+    "en": "Kill the Warden after acquiring the Excalibur.",
+    "en_changed": false,
+    "ja": "エクスカリバーを入手した後、ウォーデンを倒す。"
+  },
+  "advancements.soulsweapons.excalibur.title": {
+    "en": "Right back at ya!",
+    "en_changed": false,
+    "ja": "お返しだ！"
+  },
+  "advancements.soulsweapons.gatling_gun.description": {
+    "en": "Craft the Gatling Gun and watch it drain all your ammunition in an instant",
+    "en_changed": false,
+    "ja": "ガトリングガンを作り、弾薬を一瞬で使い果たすのを見よう。"
+  },
+  "advancements.soulsweapons.gatling_gun.title": {
+    "en": "Bullets for Dinner",
+    "en_changed": false,
+    "ja": "弾丸のディナー"
+  },
+  "advancements.soulsweapons.glaive_of_hodir.description": {
+    "en": "Acquire the Glaive of Hodir, decimate your foes with never-ending aggression.",
+    "en_changed": false,
+    "ja": "ホーディルのグレイヴを入手し、止まらぬ猛攻で敵を殲滅する。"
+  },
+  "advancements.soulsweapons.glaive_of_hodir.title": {
+    "en": "Schizo Ring",
+    "en_changed": false,
+    "ja": "分裂の指輪"
+  },
+  "advancements.soulsweapons.hallowheart.description": {
+    "en": "Craft the Hallowheart and reject the withering",
+    "en_changed": false,
+    "ja": "ハロウハートを作成し、枯れ果てるのを拒否する"
+  },
+  "advancements.soulsweapons.hallowheart.title": {
+    "en": "or pvp boss",
+    "en_changed": false,
+    "ja": "あるいはPvPボス"
+  },
+  "advancements.soulsweapons.heap_of_iron.description": {
+    "en": "Acquire the Dragonslayer, the heap of raw iron",
+    "en_changed": false,
+    "ja": "原鉄の山、ドラゴンスレイヤーを入手する"
+  },
+  "advancements.soulsweapons.heap_of_iron.title": {
+    "en": "My Brother",
+    "en_changed": false,
+    "ja": "我が兄弟"
+  },
+  "advancements.soulsweapons.hunter_pistol.description": {
+    "en": "Craft the Hunter Pistol, a simple, but powerful gun",
+    "en_changed": false,
+    "ja": "シンプルだが強力な銃、ハンター ピストルを作成する"
+  },
+  "advancements.soulsweapons.hunter_pistol.title": {
+    "en": "A new Hunter in Town",
+    "en_changed": false,
+    "ja": "街の新しいハンター"
+  },
+  "advancements.soulsweapons.infused_arkenplate.description": {
+    "en": "Infuse the Arkenplate with the soul of the Night Prowler",
+    "en_changed": false,
+    "ja": "アーケンプレートに夜の徘徊者の魂を注入する"
+  },
+  "advancements.soulsweapons.infused_arkenplate.title": {
+    "en": "ZABITO BOGA",
+    "en_changed": false,
+    "ja": "ZABITO BOGA"
+  },
+  "advancements.soulsweapons.infused_hallowheart.description": {
+    "en": "Infuse the Hallowheart with the soul of the Day Stalker",
+    "en_changed": false,
+    "ja": "ハロウハートに昼の追跡者の魂を注入する"
+  },
+  "advancements.soulsweapons.infused_hallowheart.title": {
+    "en": "HATEFUL",
+    "en_changed": false,
+    "ja": "憎悪に満ちて"
+  },
+  "advancements.soulsweapons.kill_day_night_boss.description": {
+    "en": "Use the Chaos Orb to summon the Day Stalker and Night Prowler, and acquire either of their souls.",
+    "en_changed": false,
+    "ja": "カオスオーブを使用してデイストーカーとナイトプロウラーを召喚し、どちらかの魂を獲得します。"
+  },
+  "advancements.soulsweapons.kill_day_night_boss.title": {
+    "en": "Heat Death of the Universe",
+    "en_changed": false,
+    "ja": "宇宙の熱的死"
+  },
+  "advancements.soulsweapons.leviathan_axe.description": {
+    "en": "Aquire the Leviathan Axe",
+    "en_changed": false,
+    "ja": "リヴァイアサンの斧を入手する"
+  },
+  "advancements.soulsweapons.leviathan_axe.title": {
+    "en": "Give or Take",
+    "en_changed": false,
+    "ja": "与えるか奪うか"
+  },
+  "advancements.soulsweapons.lord_soul.description": {
+    "en": "Acquire a Lord Soul, the remnants of their excistence",
+    "en_changed": false,
+    "ja": "彼らの存在の名残であるロードソウルを手に入れよう"
+  },
+  "advancements.soulsweapons.lord_soul.title": {
+    "en": "Steeped in Strength",
+    "en_changed": false,
+    "ja": "力に満たされて"
+  },
+  "advancements.soulsweapons.lords_on_stick.description": {
+    "en": "Acquire the Dragon Staff, and it's chaotic counterpart the Withered Wabbajack",
+    "en_changed": false,
+    "ja": "ドラゴンの杖と、それと対になるカオスの杖、枯れたワバジャックを獲得する。"
+  },
+  "advancements.soulsweapons.lords_on_stick.title": {
+    "en": "Staves of Might and Magic",
+    "en_changed": false,
+    "ja": "力と魔法の杖"
+  },
+  "advancements.soulsweapons.moonknight.description": {
+    "en": "Return the Essence of Eventide to it's rightful body, and defeat the godlike being that appears.",
+    "en_changed": false,
+    "ja": "イーブンタイドのエッセンスを本来の肉体に戻し、出現した神のような存在を倒せ。"
+  },
+  "advancements.soulsweapons.moonknight.title": {
+    "en": "Blue Steel",
+    "en_changed": false,
+    "ja": "ブルースティール"
+  },
+  "advancements.soulsweapons.moonlight_tools.description": {
+    "en": "Enhance the weapons to their prime",
+    "en_changed": false,
+    "ja": "武器を最大限に強化する"
+  },
+  "advancements.soulsweapons.moonlight_tools.title": {
+    "en": "From the Software itself",
+    "en_changed": false,
+    "ja": "フロム・ザ・ソフトウェアそのものより"
+  },
+  "advancements.soulsweapons.moonstone.description": {
+    "en": "Acquire a moonstone, gems shinier than diamonds!",
+    "en_changed": false,
+    "ja": "ダイヤモンドよりも輝く宝石、ムーンストーンを手に入れよう！"
+  },
+  "advancements.soulsweapons.moonstone.title": {
+    "en": "Full Moon in a Pocket",
+    "en_changed": false,
+    "ja": "懐の中の満月"
+  },
+  "advancements.soulsweapons.nightfall.description": {
+    "en": "Acquire the Nightfall and command your own undead army!",
+    "en_changed": false,
+    "ja": "ナイトフォールを手に入れ、自分だけのアンデッド軍団を指揮しよう！"
+  },
+  "advancements.soulsweapons.nightfall.title": {
+    "en": "3rd Time's the Charm!",
+    "en_changed": false,
+    "ja": "三度目の正直！"
+  },
+  "advancements.soulsweapons.pure_moonlight.description": {
+    "en": "Enhance the greatsword beyond it's prime",
+    "en_changed": false,
+    "ja": "大剣を最大限に強化する"
+  },
+  "advancements.soulsweapons.pure_moonlight.title": {
+    "en": "The True Heir",
+    "en_changed": false,
+    "ja": "真なる後継者"
+  },
+  "advancements.soulsweapons.rageblade.description": {
+    "en": "Acquire Guinsoo's Rageblade, attack at light speed!",
+    "en_changed": false,
+    "ja": "ギンスーのレイジブレードを手に入れ、光速で攻撃しましょう！"
+  },
+  "advancements.soulsweapons.rageblade.title": {
+    "en": "Standing here, I realize...",
+    "en_changed": false,
+    "ja": "ここに立ち、気づく…"
+  },
+  "advancements.soulsweapons.returning_knight.description": {
+    "en": "Defeat the Returning Knight",
+    "en_changed": false,
+    "ja": "帰還の騎士を倒す"
+  },
+  "advancements.soulsweapons.returning_knight.title": {
+    "en": "Last Arrival",
+    "en_changed": false,
+    "ja": "最後の帰還"
+  },
+  "advancements.soulsweapons.root.description": {
+    "en": "Unique achievements for the worthy!",
+    "en_changed": false,
+    "ja": "独自の功績を価値あるものに！"
+  },
+  "advancements.soulsweapons.root.title": {
+    "en": "Soulslike Weaponry",
+    "en_changed": false,
+    "ja": "Soulslike Weaponry"
+  },
+  "advancements.soulsweapons.transform_scythe.description": {
+    "en": "Feed the Darkin Scythe enough souls to transform itself into a new empowered form.",
+    "en_changed": false,
+    "ja": "ダーキンサイスに十分な量の魂を与え、新たなパワーアップした姿に変身させる。"
+  },
+  "advancements.soulsweapons.transform_scythe.title": {
+    "en": "Winner takes all",
+    "en_changed": false,
+    "ja": "勝者がすべてを取る"
+  },
+  "advancements.soulsweapons.trickweapon.description": {
+    "en": "Acquire your first trickweapon, a weapon that can transform itself into other weaponry!",
+    "en_changed": false,
+    "ja": "他の武器に変身できる武器、最初のトリックウェポンを手に入れましょう!"
+  },
+  "advancements.soulsweapons.trickweapon.title": {
+    "en": "Switcharoo!",
+    "en_changed": false,
+    "ja": "スイッチャー！"
+  },
+  "advancements.soulsweapons.uncertainty.description": {
+    "en": "Acquire the Shard of Uncertainty",
+    "en_changed": false,
+    "ja": "未知の欠片を手に入れる"
+  },
+  "advancements.soulsweapons.uncertainty.title": {
+    "en": "Destructive Tendencies",
+    "en_changed": false,
+    "ja": "破壊への衝動"
+  },
+  "advancements.soulsweapons.verglas.description": {
+    "en": "Aquire Verglas, a cold, smooth material that seems to have some particular liquid trapped inside",
+    "en_changed": false,
+    "ja": "ヴェルグラスを入手。冷たく滑らかな素材で、中に何か特殊な液体が閉じ込められているようだ。"
+  },
+  "advancements.soulsweapons.verglas.title": {
+    "en": "False Water",
+    "en_changed": false,
+    "ja": "偽りの水"
+  },
+  "advancements.soulsweapons.whirligig_sawblade.description": {
+    "en": "Acquire the Whirligig Sawblade. Shred your foes out of excistence!",
+    "en_changed": false,
+    "ja": "ワールウィッグ・ソーブレードを手に入れろ。敵を切り刻みましょう！"
+  },
+  "advancements.soulsweapons.whirligig_sawblade.title": {
+    "en": "Rip and Tear... until it is done.",
+    "en_changed": false,
+    "ja": "切り裂き引き裂け…終わるまで。"
+  },
+  "attribute.soulsweapons.base_posture_increase": {
+    "en": "Base Posture Increase",
+    "en_changed": false,
+    "ja": "基本体勢増加"
+  },
+  "attribute.soulsweapons.bleed_buildup_resistance": {
+    "en": "Bleed Buildup Resistance",
+    "en_changed": false,
+    "ja": "出血蓄積耐性"
+  },
+  "attribute.soulsweapons.bleed_damage_resistance": {
+    "en": "Bleed Damage Resistance",
+    "en_changed": false,
+    "ja": "出血ダメージ耐性"
+  },
+  "attribute.soulsweapons.posture_buildup_resistance": {
+    "en": "Posture Loss Buildup Resistance",
+    "en_changed": false,
+    "ja": "体勢崩し蓄積耐性"
+  },
+  "block.soulsweapons.altar_block": {
+    "en": "Old Moon Altar",
+    "en_changed": false,
+    "ja": "古月の祭壇"
+  },
+  "block.soulsweapons.blackstone_pedestal": {
+    "en": "Blackstone Pedestal",
+    "en_changed": false,
+    "ja": "ブラックストーンの台座"
+  },
+  "block.soulsweapons.chungus_emerald_block": {
+    "en": "Chungus Emerald Block",
+    "en_changed": false,
+    "ja": "チャンガスエメラルドブロック"
+  },
+  "block.soulsweapons.chungus_monolith": {
+    "en": "Chungus Monolith",
+    "en_changed": false,
+    "ja": "チャンガスのモノリス"
+  },
+  "block.soulsweapons.cracked_infused_blackstone": {
+    "en": "Cracked Soul Infused Blackstone Bricks",
+    "en_changed": false,
+    "ja": "ひび割れた魂が吹き込まれたブラックストーンレンガ"
+  },
+  "block.soulsweapons.crimson_obsidian": {
+    "en": "Crimson Obsidian",
+    "en_changed": false,
+    "ja": "クリムゾンオブシディアン"
+  },
+  "block.soulsweapons.hydrangea": {
+    "en": "Hydrangea",
+    "en_changed": false,
+    "ja": "紫陽花"
+  },
+  "block.soulsweapons.infused_blackstone": {
+    "en": "Soul Infused Blackstone Bricks",
+    "en_changed": false,
+    "ja": "魂が吹き込まれたブラックストーンレンガ"
+  },
+  "block.soulsweapons.moonstone_block": {
+    "en": "Block of Moonstone",
+    "en_changed": false,
+    "ja": "ムーンストーンのブロック"
+  },
+  "block.soulsweapons.moonstone_ore": {
+    "en": "Moonstone Ore",
+    "en_changed": false,
+    "ja": "ムーンストーン鉱石"
+  },
+  "block.soulsweapons.moonstone_ore_deepslate": {
+    "en": "Deepslate Moonstone Ore",
+    "en_changed": false,
+    "ja": "深層岩のムーンストーン鉱石"
+  },
+  "block.soulsweapons.oleander": {
+    "en": "Oleander",
+    "en_changed": false,
+    "ja": "キョウチクトウ"
+  },
+  "block.soulsweapons.purified_blood_block": {
+    "en": "Purified Blood",
+    "en_changed": false,
+    "ja": "精製された血"
+  },
+  "block.soulsweapons.purified_blood_cauldron": {
+    "en": "Cauldron of Purified Blood",
+    "en_changed": false,
+    "ja": "精製された血の大釜"
+  },
+  "block.soulsweapons.soul_lamp": {
+    "en": "Soulfire Lamp",
+    "en_changed": false,
+    "ja": "ソウルファイアランプ"
+  },
+  "block.soulsweapons.soulfire_stain": {
+    "en": "Soulfire Stain Block",
+    "en_changed": false,
+    "ja": "ソウルファイアステインブロック"
+  },
+  "block.soulsweapons.verglas_block": {
+    "en": "Verglas Block",
+    "en_changed": false,
+    "ja": "バーグラスブロック"
+  },
+  "block.soulsweapons.verglas_ore": {
+    "en": "Verglas Ore",
+    "en_changed": false,
+    "ja": "バーグラス鉱石"
+  },
+  "block.soulsweapons.verglas_ore_deepslate": {
+    "en": "Deepslate Verglas Ore",
+    "en_changed": false,
+    "ja": "深層岩のバーグラス鉱石"
+  },
+  "block.soulsweapons.withered_berry_bush": {
+    "en": "Withered Berry Bush",
+    "en_changed": false,
+    "ja": "枯れたベリーブッシュ"
+  },
+  "block.soulsweapons.withered_dirt": {
+    "en": "Withered Dirt",
+    "en_changed": false,
+    "ja": "枯れた土"
+  },
+  "block.soulsweapons.withered_fern": {
+    "en": "Withered Fern",
+    "en_changed": false,
+    "ja": "枯れたシダ"
+  },
+  "block.soulsweapons.withered_grass": {
+    "en": "Withered Grass",
+    "en_changed": false,
+    "ja": "枯れた草"
+  },
+  "block.soulsweapons.withered_grass_block": {
+    "en": "Withered Grass Block",
+    "en_changed": false,
+    "ja": "枯れた草ブロック"
+  },
+  "block.soulsweapons.withered_large_fern": {
+    "en": "Withered Large Fern",
+    "en_changed": false,
+    "ja": "枯れた大きなシダ"
+  },
+  "block.soulsweapons.withered_tall_grass": {
+    "en": "Withered Tall Grass",
+    "en_changed": false,
+    "ja": "枯れた背の高い草"
+  },
+  "category.soulsweapons.main": {
+    "en": "Marium's Soulslike Weaponry",
+    "en_changed": false,
+    "ja": "Marium's Soulslike Weaponry"
+  },
+  "death.attack.beam": {
+    "en": "%1$s was annihilated by %2$s's Core Beam",
+    "en_changed": false,
+    "ja": "%1$sは%2$sのコアビームによって消滅しました"
+  },
+  "death.attack.bleed": {
+    "en": "%1$s bled out",
+    "en_changed": false,
+    "ja": "%1$s が出血しました"
+  },
+  "death.attack.bleed.player": {
+    "en": "%1$s bled out",
+    "en_changed": false,
+    "ja": "%1$s が出血しました"
+  },
+  "death.attack.dragon_mist": {
+    "en": "%1$s couldn't breathe in the concentrated Dragon Mist",
+    "en_changed": false,
+    "ja": "%1$s は神聖なドラゴンの霧を吸い込むことができませんでした"
+  },
+  "death.attack.dragon_mist.player": {
+    "en": "%1$s couldn't breathe in %2$s's concentrated Dragon Mist",
+    "en_changed": false,
+    "ja": "%1$s は %2$s の凝縮されたドラゴンミストを吸い込むことができませんでした"
+  },
+  "death.attack.freyr_sword": {
+    "en": "%1$s was sliced away by %2$s's Sword of Freyr",
+    "en_changed": false,
+    "ja": "%1$s は %2$s のフレイの剣によって切り取られました"
+  },
+  "death.attack.obliterated": {
+    "en": "%1$s was obliterated by %2$s",
+    "en_changed": false,
+    "ja": "%1$s は %2$s によって消去されました"
+  },
+  "death.attack.obliterated.player": {
+    "en": "%1$s was obliterated by %2$s",
+    "en_changed": false,
+    "ja": "%1$s は %2$s によって消去されました"
+  },
+  "death.attack.oblivion": {
+    "en": "%1$s was sent to oblivion",
+    "en_changed": false,
+    "ja": "%1$s は忘却の彼方に送られました"
+  },
+  "death.attack.player_fire": {
+    "en": "%1$s was burnt to a crisp",
+    "en_changed": false,
+    "ja": "%1$s は黒焦げになった"
+  },
+  "death.attack.player_fire.player": {
+    "en": "%1$s was burnt to a crisp thanks too %2$s",
+    "en_changed": false,
+    "ja": "%1$s は %2$s のおかげで黒焦げになった"
+  },
+  "death.attack.player_lightning": {
+    "en": "%1$s was struck by lightning",
+    "en_changed": false,
+    "ja": "%1$s は雷に打たれた"
+  },
+  "death.attack.player_lightning.player": {
+    "en": "%1$s was struck by %2$s's lightning",
+    "en_changed": false,
+    "ja": "%1$s は %2$s の雷に打たれた"
+  },
+  "death.attack.shadow_orb": {
+    "en": "%1$s perished after being barraged by %2$s's Shadow Orbs",
+    "en_changed": false,
+    "ja": "%1$s は %2$s のシャドウオーブの集中攻撃を受けて死亡しました"
+  },
+  "death.attack.true_magic": {
+    "en": "%1$s quickly melted away thanks to magic",
+    "en_changed": false,
+    "ja": "%1$s は魔法によってあっという間に溶け去った"
+  },
+  "effect.soulsweapons.blade_dance": {
+    "en": "Blade Dance",
+    "en_changed": false,
+    "ja": "刃の舞"
+  },
+  "effect.soulsweapons.bleed": {
+    "en": "Bleed",
+    "en_changed": false,
+    "ja": "ブリード"
+  },
+  "effect.soulsweapons.blight": {
+    "en": "Blight",
+    "en_changed": false,
+    "ja": "ブライト"
+  },
+  "effect.soulsweapons.bloodthirsty": {
+    "en": "Bloodthirsty",
+    "en_changed": false,
+    "ja": "血に飢える"
+  },
+  "effect.soulsweapons.calculated_fall": {
+    "en": "Calculated Fall",
+    "en_changed": false,
+    "ja": "計算された落下"
+  },
+  "effect.soulsweapons.chungus_tonic_effect": {
+    "en": "Chungus Tonic",
+    "en_changed": false,
+    "ja": "チャンガスの妙薬"
+  },
+  "effect.soulsweapons.cooldown": {
+    "en": "Cooldown",
+    "en_changed": false,
+    "ja": "クールダウン"
+  },
+  "effect.soulsweapons.decay": {
+    "en": "Decay",
+    "en_changed": false,
+    "ja": "腐敗"
+  },
+  "effect.soulsweapons.disable_heal": {
+    "en": "Cursed Wounds",
+    "en_changed": false,
+    "ja": "呪われた傷"
+  },
+  "effect.soulsweapons.fear": {
+    "en": "Undead Fear",
+    "en_changed": false,
+    "ja": "アンデッドの恐怖"
+  },
+  "effect.soulsweapons.freezing": {
+    "en": "Permafrost",
+    "en_changed": false,
+    "ja": "永久凍結"
+  },
+  "effect.soulsweapons.frost_moon": {
+    "en": "Frost Moon",
+    "en_changed": false,
+    "ja": "霜の月"
+  },
+  "effect.soulsweapons.ghostly": {
+    "en": "Ghostly",
+    "en_changed": false,
+    "ja": "幽鬼の如く"
+  },
+  "effect.soulsweapons.hallowed_dragon_mist": {
+    "en": "Purified Mist",
+    "en_changed": false,
+    "ja": "浄化されたミスト"
+  },
+  "effect.soulsweapons.life_leach": {
+    "en": "Life Leach",
+    "en_changed": false,
+    "ja": "ライフリーチ"
+  },
+  "effect.soulsweapons.magic_resistance": {
+    "en": "Magic Resistance",
+    "en_changed": false,
+    "ja": "魔法耐性"
+  },
+  "effect.soulsweapons.moon_herald": {
+    "en": "Lunar Herald",
+    "en_changed": false,
+    "ja": "ルナーヘラルド"
+  },
+  "effect.soulsweapons.posture_break": {
+    "en": "Posture Break",
+    "en_changed": false,
+    "ja": "体勢崩れ"
+  },
+  "effect.soulsweapons.retribution": {
+    "en": "Retribution",
+    "en_changed": false,
+    "ja": "報復"
+  },
+  "effect.soulsweapons.shadow_step": {
+    "en": "Shadow Step",
+    "en_changed": false,
+    "ja": "シャドウステップ"
+  },
+  "effect.soulsweapons.stormveil": {
+    "en": "Stormveil",
+    "en_changed": false,
+    "ja": "ストームヴェール"
+  },
+  "effect.soulsweapons.veil_of_fire": {
+    "en": "Veil of Fire",
+    "en_changed": false,
+    "ja": "炎のベール"
+  },
+  "enchantment.soulsweapons.blight_carrier": {
+    "en": "Blight Carrier",
+    "en_changed": false,
+    "ja": "疫病の運び手"
+  },
+  "enchantment.soulsweapons.blight_carrier.desc": {
+    "en": "Silver Bullets apply stacking Blight: more armor = more damage taken.",
+    "en_changed": false,
+    "ja": "銀の弾丸は重複する疫病を付与する：防具が多いほど受けるダメージが増加する。"
+  },
+  "enchantment.soulsweapons.chain_lightning": {
+    "en": "Chain Lightning",
+    "en_changed": false,
+    "ja": "連鎖する雷"
+  },
+  "enchantment.soulsweapons.chain_lightning.desc": {
+    "en": "Silver Bullets damage nearby entities with soul infused lightning.",
+    "en_changed": false,
+    "ja": "銀の弾丸は、魂を宿した雷で周囲のエンティティにダメージを与える。"
+  },
+  "enchantment.soulsweapons.ethereal": {
+    "en": "Ethereal Ammunition",
+    "en_changed": false,
+    "ja": "幽体化した弾薬"
+  },
+  "enchantment.soulsweapons.ethereal.desc": {
+    "en": "Silver Bullets can go through walls.",
+    "en_changed": false,
+    "ja": "銀の弾丸は壁を貫通できる。"
+  },
+  "enchantment.soulsweapons.explosive_rounds": {
+    "en": "Explosive Rounds",
+    "en_changed": false,
+    "ja": "爆発弾"
+  },
+  "enchantment.soulsweapons.explosive_rounds.desc": {
+    "en": "Silver Bullets explode when hitting an entity.",
+    "en_changed": false,
+    "ja": "銀の弾丸はエンティティに命中すると爆発する。"
+  },
+  "enchantment.soulsweapons.fast_hands": {
+    "en": "Quick Reload",
+    "en_changed": false,
+    "ja": "クイックリロード"
+  },
+  "enchantment.soulsweapons.fast_hands.desc": {
+    "en": "Reduce charge time or increase use time for Guns.",
+    "en_changed": false,
+    "ja": "チャージ時間を短縮するか、銃の使用時間を増やします。"
+  },
+  "enchantment.soulsweapons.frostsilver": {
+    "en": "Frostsilver",
+    "en_changed": false,
+    "ja": "霜銀"
+  },
+  "enchantment.soulsweapons.frostsilver.desc": {
+    "en": "Silver Bullets apply strong Permafrost upon Posture Break.",
+    "en_changed": false,
+    "ja": "銀の弾丸は体勢崩壊時に強力な永久凍土を付与する。"
+  },
+  "enchantment.soulsweapons.misfire_curse": {
+    "en": "Curse of Misfire",
+    "en_changed": false,
+    "ja": "暴発の呪い"
+  },
+  "enchantment.soulsweapons.misfire_curse.desc": {
+    "en": "Each Silver Bullet has a chance to explode and damage the user when shot.",
+    "en_changed": false,
+    "ja": "各銀の弾丸は発射時に確率で暴発し、使用者にダメージを与える。"
+  },
+  "enchantment.soulsweapons.phantom_trace": {
+    "en": "Phantom Trace",
+    "en_changed": false,
+    "ja": "幻影の軌跡"
+  },
+  "enchantment.soulsweapons.phantom_trace.desc": {
+    "en": "Guns shoot additional delayed copies of the original bullet.",
+    "en_changed": false,
+    "ja": "銃は元の弾丸の複製を遅延して追加発射する。"
+  },
+  "enchantment.soulsweapons.ricochet": {
+    "en": "Ricochet",
+    "en_changed": false,
+    "ja": "跳弾"
+  },
+  "enchantment.soulsweapons.ricochet.desc": {
+    "en": "Silver Bullets ricochet off of walls a random direction or towards closest mob.",
+    "en_changed": false,
+    "ja": "銀の弾丸は壁に当たるとランダムな方向、または最も近いモブへ跳ね返る。"
+  },
+  "enchantment.soulsweapons.stagger": {
+    "en": "Stagger",
+    "en_changed": false,
+    "ja": "よろめき"
+  },
+  "enchantment.soulsweapons.stagger.desc": {
+    "en": "Apply 'Posture Loss' on target. At max loss, Posture Break target.",
+    "en_changed": false,
+    "ja": "ターゲットに「体勢崩し」をかける。最大損失時、ターゲットの体勢を崩す。"
+  },
+  "enchantment.soulsweapons.tether": {
+    "en": "Tether",
+    "en_changed": false,
+    "ja": "束縛"
+  },
+  "enchantment.soulsweapons.tether.desc": {
+    "en": "Silver Bullets drag the target toward you if outside a certain range.",
+    "en_changed": false,
+    "ja": "銀の弾丸は、一定範囲外にいる対象をあなたの元へ引き寄せる。"
+  },
+  "enchantment.soulsweapons.visceral": {
+    "en": "Posture Breaker",
+    "en_changed": false,
+    "ja": "体勢崩し"
+  },
+  "enchantment.soulsweapons.visceral.desc": {
+    "en": "Increases 'Posture Loss' Silver Bullets apply.",
+    "en_changed": false,
+    "ja": "「体勢が崩れやすくなる」銀の弾丸が適用される。"
+  },
+  "entity.soulsweapons.absorbed_projectiles_orb_entity": {
+    "en": "Orb of Absorbed Projectiles",
+    "en_changed": false,
+    "ja": "吸収された投射物の球"
+  },
+  "entity.soulsweapons.accursed_lord_boss": {
+    "en": "The Decaying King",
+    "en_changed": false,
+    "ja": "朽ち果てた王"
+  },
+  "entity.soulsweapons.air_combustion": {
+    "en": "Air Combustion",
+    "en_changed": false,
+    "ja": "空中爆炎"
+  },
+  "entity.soulsweapons.area_effect_sphere": {
+    "en": "Area Effect Sphere",
+    "en_changed": false,
+    "ja": "範囲効果球"
+  },
+  "entity.soulsweapons.arrow_storm_entity": {
+    "en": "Arrow Storm",
+    "en_changed": false,
+    "ja": "アローストーム"
+  },
+  "entity.soulsweapons.big_chungus": {
+    "en": "Moderately Sized Chungus",
+    "en_changed": false,
+    "ja": "チャンガス"
+  },
+  "entity.soulsweapons.big_moonlight_projectile": {
+    "en": "Moonlight Wave",
+    "en_changed": false,
+    "ja": "月光波"
+  },
+  "entity.soulsweapons.blackflame_explosion_entity": {
+    "en": "Blackflame Explosion",
+    "en_changed": false,
+    "ja": "黒炎の爆発"
+  },
+  "entity.soulsweapons.blackflame_snake_entity": {
+    "en": "Blackflame Snake",
+    "en_changed": false,
+    "ja": "ブラックフレイム・スネーク"
+  },
+  "entity.soulsweapons.cannonball_entity_type": {
+    "en": "Silver Cannonball",
+    "en_changed": false,
+    "ja": "シルバーキャノンボール"
+  },
+  "entity.soulsweapons.chaos_monarch": {
+    "en": "Monarch of Chaos",
+    "en_changed": false,
+    "ja": "混沌の支配者"
+  },
+  "entity.soulsweapons.chaos_orb_entity": {
+    "en": "Chaos Orb",
+    "en_changed": false,
+    "ja": "カオスオーブ"
+  },
+  "entity.soulsweapons.chaos_skull": {
+    "en": "Chaos Skull",
+    "en_changed": false,
+    "ja": "カオススカル"
+  },
+  "entity.soulsweapons.charged_arrow_entity": {
+    "en": "Charged Arrow",
+    "en_changed": false,
+    "ja": "チャージアロー"
+  },
+  "entity.soulsweapons.comet_spear_entity": {
+    "en": "Comet Spear",
+    "en_changed": false,
+    "ja": "コメット・スピア"
+  },
+  "entity.soulsweapons.dark_sorcerer": {
+    "en": "Dark Sorcerer",
+    "en_changed": false,
+    "ja": "ダークソーサラー"
+  },
+  "entity.soulsweapons.day_stalker": {
+    "en": "Day Stalker",
+    "en_changed": false,
+    "ja": "デイストーカー"
+  },
+  "entity.soulsweapons.death_spiral": {
+    "en": "Death Spiral",
+    "en_changed": false,
+    "ja": "デス・スパイラル"
+  },
+  "entity.soulsweapons.dragon_staff_projectile": {
+    "en": "Dragon Staff Projectile",
+    "en_changed": false,
+    "ja": "ドラゴンスタッフの発射物"
+  },
+  "entity.soulsweapons.draugr_boss": {
+    "en": "Old Champion's Remains",
+    "en_changed": false,
+    "ja": "古の王者の遺品"
+  },
+  "entity.soulsweapons.draupnir_spear_entity": {
+    "en": "Draupnir Spear",
+    "en_changed": false,
+    "ja": "ドラウプニルの槍"
+  },
+  "entity.soulsweapons.evil_forlorn": {
+    "en": "Invading Forlorn",
+    "en_changed": false,
+    "ja": "邪悪なフォーローン"
+  },
+  "entity.soulsweapons.flame_pillar": {
+    "en": "Flame Pillar",
+    "en_changed": false,
+    "ja": "炎柱"
+  },
+  "entity.soulsweapons.fog_entity": {
+    "en": "Engulfing fog",
+    "en_changed": false,
+    "ja": "立ち込める霧"
+  },
+  "entity.soulsweapons.forlorn": {
+    "en": "Forlorn",
+    "en_changed": false,
+    "ja": "フォーローン"
+  },
+  "entity.soulsweapons.freyr_sword_entity": {
+    "en": "Sword of Freyr",
+    "en_changed": false,
+    "ja": "フレイの剣"
+  },
+  "entity.soulsweapons.frost_giant": {
+    "en": "Frost Giant",
+    "en_changed": false,
+    "ja": "フロストジャイアント"
+  },
+  "entity.soulsweapons.frozen_lightning": {
+    "en": "Frozen Lightning",
+    "en_changed": false,
+    "ja": "凍てつく雷"
+  },
+  "entity.soulsweapons.ghost_glaive": {
+    "en": "Ghost Glaive",
+    "en_changed": false,
+    "ja": "幽鬼のグレイヴ"
+  },
+  "entity.soulsweapons.growing_fireball": {
+    "en": "Conflagration",
+    "en_changed": false,
+    "ja": "大火災"
+  },
+  "entity.soulsweapons.holy_moonlight_pillar": {
+    "en": "Holy Moonlight Pillar",
+    "en_changed": false,
+    "ja": "聖なる月光の柱"
+  },
+  "entity.soulsweapons.horizontal_moonlight_projectile": {
+    "en": "Large Moonlight Wave",
+    "en_changed": false,
+    "ja": "大月波"
+  },
+  "entity.soulsweapons.kraken_slayer_projectile": {
+    "en": "Kraken Slayer Bolt",
+    "en_changed": false,
+    "ja": "クラーケン スレイヤー ボルト"
+  },
+  "entity.soulsweapons.leviathan_axe_entity": {
+    "en": "Leviathan Axe",
+    "en_changed": false,
+    "ja": "リヴァイアサンの斧"
+  },
+  "entity.soulsweapons.mjolnir_entity": {
+    "en": "Mjölnir",
+    "en_changed": false,
+    "ja": "ミョルニア"
+  },
+  "entity.soulsweapons.molten_metal": {
+    "en": "Molten Metal",
+    "en_changed": false,
+    "ja": "溶けた金属"
+  },
+  "entity.soulsweapons.moonknight": {
+    "en": "Fallen Icon",
+    "en_changed": false,
+    "ja": "堕落した象徴"
+  },
+  "entity.soulsweapons.moonknight_phase_2": {
+    "en": "Harbinger of Moonlight",
+    "en_changed": false,
+    "ja": "月光の先駆者"
+  },
+  "entity.soulsweapons.moonlight_arrow": {
+    "en": "Moonlight Arrow",
+    "en_changed": false,
+    "ja": "月光の矢"
+  },
+  "entity.soulsweapons.moonlight_projectile": {
+    "en": "Moonlight Spear",
+    "en_changed": false,
+    "ja": "月光の槍"
+  },
+  "entity.soulsweapons.moonveil_horizontal": {
+    "en": "Moonveil Horizontal Wave",
+    "en_changed": false,
+    "ja": "ムーンヴェール水平波"
+  },
+  "entity.soulsweapons.moonveil_vertical": {
+    "en": "Moonveil Vertical Wave",
+    "en_changed": false,
+    "ja": "ムーンヴェール垂直波"
+  },
+  "entity.soulsweapons.night_prowler": {
+    "en": "Night Prowler",
+    "en_changed": false,
+    "ja": "ナイトプロウラー"
+  },
+  "entity.soulsweapons.night_shade": {
+    "en": "Frenzied Shade",
+    "en_changed": false,
+    "ja": "フレンジード・シェイド"
+  },
+  "entity.soulsweapons.night_skull": {
+    "en": "Night Skull",
+    "en_changed": false,
+    "ja": "ナイトスカル"
+  },
+  "entity.soulsweapons.night_wave": {
+    "en": "Night Wave",
+    "en_changed": false,
+    "ja": "ナイトウェーブ"
+  },
+  "entity.soulsweapons.nights_edge": {
+    "en": "Night's Edge",
+    "en_changed": false,
+    "ja": "ナイツエッジ"
+  },
+  "entity.soulsweapons.no_drag_wither_skull": {
+    "en": "Wither Skull",
+    "en_changed": false,
+    "ja": "ウィザースカル"
+  },
+  "entity.soulsweapons.remnant": {
+    "en": "Remnant",
+    "en_changed": false,
+    "ja": "レムナント"
+  },
+  "entity.soulsweapons.returning_knight": {
+    "en": "Returning Knight",
+    "en_changed": false,
+    "ja": "帰還の騎士"
+  },
+  "entity.soulsweapons.rime_spectre": {
+    "en": "Rime Spectre",
+    "en_changed": false,
+    "ja": "ライム・スペクター"
+  },
+  "entity.soulsweapons.shadow_orb_entity": {
+    "en": "Shadow Orb",
+    "en_changed": false,
+    "ja": "シャドウオーブ"
+  },
+  "entity.soulsweapons.silver_bullet_entity": {
+    "en": "Silver Bullet",
+    "en_changed": false,
+    "ja": "銀の弾丸"
+  },
+  "entity.soulsweapons.soul_reaper_ghost": {
+    "en": "Familiar Ghost",
+    "en_changed": false,
+    "ja": "使い魔の幽霊"
+  },
+  "entity.soulsweapons.soulmass": {
+    "en": "Soulmass",
+    "en_changed": false,
+    "ja": "ソウルマス"
+  },
+  "entity.soulsweapons.sunlight_projectile_big": {
+    "en": "Sunlight Spear",
+    "en_changed": false,
+    "ja": "サンライトスピア"
+  },
+  "entity.soulsweapons.sunlight_projectile_small": {
+    "en": "Sunlight Wave",
+    "en_changed": false,
+    "ja": "サンライト・ウェーブ"
+  },
+  "entity.soulsweapons.swordspear_entity": {
+    "en": "Dragonslayer Swordspear",
+    "en_changed": false,
+    "ja": "竜狩りの剣槍"
+  },
+  "entity.soulsweapons.vertical_moonlight_projectile": {
+    "en": "Large Moonlight Wave",
+    "en_changed": false,
+    "ja": "大月波"
+  },
+  "entity.soulsweapons.vertical_sunlight_projectile": {
+    "en": "Large Sunlight Wave",
+    "en_changed": false,
+    "ja": "大きな太陽光波"
+  },
+  "entity.soulsweapons.warmth_entity": {
+    "en": "Sphere of Warmth",
+    "en_changed": false,
+    "ja": "温もりの球"
+  },
+  "entity.soulsweapons.warmup_lightning": {
+    "en": "Warmup Lightning",
+    "en_changed": false,
+    "ja": "ウォームアップライトニング"
+  },
+  "entity.soulsweapons.withered_demon": {
+    "en": "Withered Demon",
+    "en_changed": false,
+    "ja": "死せる悪魔"
+  },
+  "entity.soulsweapons.withered_wabbajack_projectile": {
+    "en": "Withered Wabbajack Projectile",
+    "en_changed": false,
+    "ja": "枯れたワバジャックの発射物"
+  },
+  "item.minecraft.lingering_potion.effect.chungus_tonic": {
+    "en": "§3Lingering Chungus Tonic§r",
+    "en_changed": false,
+    "ja": "§3チャンガスの妙薬の残留ポーション§r"
+  },
+  "item.minecraft.lingering_potion.effect.long_warding": {
+    "en": "Lingering Potion of Magical Warding",
+    "en_changed": false,
+    "ja": "魔法防御の残留ポーション"
+  },
+  "item.minecraft.lingering_potion.effect.strong_warding": {
+    "en": "Lingering Potion of Magical Warding",
+    "en_changed": false,
+    "ja": "魔法防御の残留ポーション"
+  },
+  "item.minecraft.lingering_potion.effect.tainted_ambrosia": {
+    "en": "§cLingering Tainted Ambrosia§r",
+    "en_changed": false,
+    "ja": "§c残存する汚染されたアンブロシア§r"
+  },
+  "item.minecraft.lingering_potion.effect.warding": {
+    "en": "Lingering Potion of Magical Warding",
+    "en_changed": false,
+    "ja": "魔法防御の残留ポーション"
+  },
+  "item.minecraft.potion.effect.chungus_tonic": {
+    "en": "§3Chungus Tonic§r",
+    "en_changed": false,
+    "ja": "§3チャンガスの妙薬§r"
+  },
+  "item.minecraft.potion.effect.long_warding": {
+    "en": "Potion of Magical Warding",
+    "en_changed": false,
+    "ja": "魔法の守りのポーション"
+  },
+  "item.minecraft.potion.effect.strong_warding": {
+    "en": "Potion of Magical Warding",
+    "en_changed": false,
+    "ja": "魔法防御のポーション"
+  },
+  "item.minecraft.potion.effect.tainted_ambrosia": {
+    "en": "§cTainted Ambrosia§r",
+    "en_changed": false,
+    "ja": "§c汚染されたアンブロシア§r"
+  },
+  "item.minecraft.potion.effect.warding": {
+    "en": "Potion of Magical Warding",
+    "en_changed": false,
+    "ja": "魔法防御のポーション"
+  },
+  "item.minecraft.splash_potion.effect.chungus_tonic": {
+    "en": "§3Splash Chungus Tonic§r",
+    "en_changed": false,
+    "ja": "§3チャンガスの妙薬のスプラッシュ・ポーション§r"
+  },
+  "item.minecraft.splash_potion.effect.long_warding": {
+    "en": "Splash Potion of Magical Warding",
+    "en_changed": false,
+    "ja": "魔法防御のスプラッシュポーション"
+  },
+  "item.minecraft.splash_potion.effect.strong_warding": {
+    "en": "Splash Potion of Magical Warding",
+    "en_changed": false,
+    "ja": "魔法防御のスプラッシュポーション"
+  },
+  "item.minecraft.splash_potion.effect.tainted_ambrosia": {
+    "en": "§cSplash Tainted Ambrosia§r",
+    "en_changed": false,
+    "ja": "§cスプラッシュ汚染されたアンブロシア§r"
+  },
+  "item.minecraft.splash_potion.effect.warding": {
+    "en": "Splash Potion of Magical Warding",
+    "en_changed": false,
+    "ja": "魔法防御のスプラッシュポーション"
+  },
+  "item.minecraft.tipped_arrow.effect.chungus_tonic": {
+    "en": "§3Arrow of Chungus Tonic§r",
+    "en_changed": false,
+    "ja": "§3チャンガスの妙薬の矢§r"
+  },
+  "item.minecraft.tipped_arrow.effect.long_warding": {
+    "en": "Arrow of Magical Warding",
+    "en_changed": false,
+    "ja": "魔法防御の矢"
+  },
+  "item.minecraft.tipped_arrow.effect.strong_warding": {
+    "en": "Arrow of Magical Warding",
+    "en_changed": false,
+    "ja": "魔法防御の矢"
+  },
+  "item.minecraft.tipped_arrow.effect.tainted_ambrosia": {
+    "en": "§cArrow of Tainted Ambrosia§r",
+    "en_changed": false,
+    "ja": "§c穢れたアンブロシアの矢§r"
+  },
+  "item.minecraft.tipped_arrow.effect.warding": {
+    "en": "Arrow of Magical Warding",
+    "en_changed": false,
+    "ja": "魔法防御の矢"
+  },
+  "item.soulsweapons.accursed_lord_boss_spawn_egg": {
+    "en": "The Decaying King Spawn Egg",
+    "en_changed": false,
+    "ja": "朽ち果てた王のスポーンエッグ"
+  },
+  "item.soulsweapons.arkenplate": {
+    "en": "Arkenplate",
+    "en_changed": false,
+    "ja": "アーケンプレート"
+  },
+  "item.soulsweapons.arkenstone": {
+    "en": "Arkenstone",
+    "en_changed": false,
+    "ja": "アーケンストーン"
+  },
+  "item.soulsweapons.big_chungus_spawn_egg": {
+    "en": "Moderately Sized Chungus Spawn Egg",
+    "en_changed": false,
+    "ja": "チャンガスのスポーンエッグ"
+  },
+  "item.soulsweapons.blood_vial": {
+    "en": "Blood Vial",
+    "en_changed": false,
+    "ja": "血の小瓶"
+  },
+  "item.soulsweapons.blood_vial_recipe_page": {
+    "en": "Recipe Page",
+    "en_changed": false,
+    "ja": "レシピページ"
+  },
+  "item.soulsweapons.bloodlust": {
+    "en": "Bloodlust",
+    "en_changed": false,
+    "ja": "血への渇望"
+  },
+  "item.soulsweapons.bloodthirster": {
+    "en": "Bloodthirster",
+    "en_changed": false,
+    "ja": "血に飢えた者"
+  },
+  "item.soulsweapons.bluemoon_greatsword": {
+    "en": "Bluemoon Greatsword",
+    "en_changed": false,
+    "ja": "ブルームーングレートソード"
+  },
+  "item.soulsweapons.bluemoon_shortsword": {
+    "en": "Bluemoon Shortsword",
+    "en_changed": false,
+    "ja": "ブルームーンショートソード"
+  },
+  "item.soulsweapons.blunderbuss": {
+    "en": "Hunter Blunderbuss",
+    "en_changed": false,
+    "ja": "ハンター・ブランダーバス"
+  },
+  "item.soulsweapons.boss_compass": {
+    "en": "Moonstone Compass",
+    "en_changed": false,
+    "ja": "ムーンストーンコンパス"
+  },
+  "item.soulsweapons.chaos_crown": {
+    "en": "Crown of Chaos",
+    "en_changed": false,
+    "ja": "カオスクラウン"
+  },
+  "item.soulsweapons.chaos_helmet": {
+    "en": "Helm of Chaos",
+    "en_changed": false,
+    "ja": "カオスのヘルム"
+  },
+  "item.soulsweapons.chaos_monarch_spawn_egg": {
+    "en": "Monarch of Chaos Spawn Egg",
+    "en_changed": false,
+    "ja": "混沌の支配者のスポーンエッグ"
+  },
+  "item.soulsweapons.chaos_orb": {
+    "en": "Chaos Orb",
+    "en_changed": false,
+    "ja": "カオスオーブ"
+  },
+  "item.soulsweapons.chaos_robes": {
+    "en": "Cape of Chaos",
+    "en_changed": false,
+    "ja": "混沌の岬"
+  },
+  "item.soulsweapons.chungus_disc": {
+    "en": "Big Chungus Music Disc",
+    "en_changed": false,
+    "ja": "ビッグ・チャンガス・ミュージック・ディスク"
+  },
+  "item.soulsweapons.chungus_disc.desc": {
+    "en": "Endigo - Big Chungus (Official Main Theme)",
+    "en_changed": false,
+    "ja": "Endigo - Big Chungus (公式メインテーマ)"
+  },
+  "item.soulsweapons.chungus_emerald": {
+    "en": "Chungus Emerald",
+    "en_changed": false,
+    "ja": "チャンガス エメラルド"
+  },
+  "item.soulsweapons.chungus_staff": {
+    "en": "Chungus Staff",
+    "en_changed": false,
+    "ja": "チャンガスの杖"
+  },
+  "item.soulsweapons.comet_spear": {
+    "en": "Comet Spear",
+    "en_changed": false,
+    "ja": "コメット・スピア"
+  },
+  "item.soulsweapons.crimson_ingot": {
+    "en": "Crimson Ingot",
+    "en_changed": false,
+    "ja": "クリムゾンインゴット"
+  },
+  "item.soulsweapons.crucible_sword": {
+    "en": "Crucible Sword",
+    "en_changed": false,
+    "ja": "るつぼの剣"
+  },
+  "item.soulsweapons.dark_moon_greatsword": {
+    "en": "Dark Moon Greatsword",
+    "en_changed": false,
+    "ja": "暗月の大剣"
+  },
+  "item.soulsweapons.dark_sorcerer_spawn_egg": {
+    "en": "Dark Sorcerer Spawn Egg",
+    "en_changed": false,
+    "ja": "ダークソーサラーのスポーンエッグ"
+  },
+  "item.soulsweapons.darkin_blade": {
+    "en": "The Darkin Blade",
+    "en_changed": false,
+    "ja": "ダーキンブレード"
+  },
+  "item.soulsweapons.darkin_scythe": {
+    "en": "The Darkin Scythe",
+    "en_changed": false,
+    "ja": "ダーキンサイズ"
+  },
+  "item.soulsweapons.darkin_scythe_pre": {
+    "en": "The Darkin Scythe",
+    "en_changed": false,
+    "ja": "ダーキンサイズ"
+  },
+  "item.soulsweapons.darkmoon_longbow": {
+    "en": "Darkmoon Longbow",
+    "en_changed": false,
+    "ja": "ダークムーンロングボウ"
+  },
+  "item.soulsweapons.dawnbreaker": {
+    "en": "Dawnbreaker",
+    "en_changed": false,
+    "ja": "ドーンブレイカー"
+  },
+  "item.soulsweapons.day_stalker_spawn_egg": {
+    "en": "Day Stalker Spawn Egg",
+    "en_changed": false,
+    "ja": "デイストーカーのスポーンエッグ"
+  },
+  "item.soulsweapons.demon_chunk": {
+    "en": "Demonite Chunk",
+    "en_changed": false,
+    "ja": "デモナイトチャンク"
+  },
+  "item.soulsweapons.demon_heart": {
+    "en": "Demon Heart",
+    "en_changed": false,
+    "ja": "デーモンハート"
+  },
+  "item.soulsweapons.dragon_staff": {
+    "en": "Dragon Staff",
+    "en_changed": false,
+    "ja": "ドラゴンスタッフ"
+  },
+  "item.soulsweapons.dragonbane": {
+    "en": "Dragonbane",
+    "en_changed": false,
+    "ja": "竜殺し"
+  },
+  "item.soulsweapons.dragonslayer_swordspear": {
+    "en": "Dragonslayer Swordspear",
+    "en_changed": false,
+    "ja": "竜狩りの剣槍"
+  },
+  "item.soulsweapons.draugr": {
+    "en": "Draugr",
+    "en_changed": false,
+    "ja": "ドラウグル"
+  },
+  "item.soulsweapons.draugr_boss_disc": {
+    "en": "Champion's Music Disc",
+    "en_changed": false,
+    "ja": "勇者の音楽ディスク"
+  },
+  "item.soulsweapons.draugr_boss_disc.desc": {
+    "en": "NoRestForWicked - Gladius ad Gladium",
+    "en_changed": false,
+    "ja": "NoRestForWicked - Gladius ad Gladium"
+  },
+  "item.soulsweapons.draugr_boss_spawn_egg": {
+    "en": "Old Champion Spawn Egg",
+    "en_changed": false,
+    "ja": "古の王者のスポーンエッグ"
+  },
+  "item.soulsweapons.draupnir_spear": {
+    "en": "Draupnir Spear",
+    "en_changed": false,
+    "ja": "ドラウプニルの槍"
+  },
+  "item.soulsweapons.empowered_dawnbreaker": {
+    "en": "Genesis Fracture",
+    "en_changed": false,
+    "ja": "ジェネシスフラクチャー"
+  },
+  "item.soulsweapons.enhanced_arkenplate": {
+    "en": "Infused Arkenplate",
+    "en_changed": false,
+    "ja": "充填されたアーケンプレート"
+  },
+  "item.soulsweapons.enhanced_withered_chest": {
+    "en": "Infused Hallowheart",
+    "en_changed": false,
+    "ja": "充填されたハロウハート"
+  },
+  "item.soulsweapons.essence_of_eventide": {
+    "en": "Essence of Eventide",
+    "en_changed": false,
+    "ja": "イーブンタイドのエッセンス"
+  },
+  "item.soulsweapons.essence_of_luminescence": {
+    "en": "Essence of Luminescence",
+    "en_changed": false,
+    "ja": "発光のエッセンス"
+  },
+  "item.soulsweapons.evil_forlorn_spawn_egg": {
+    "en": "Invading Forlorn Spawn Egg",
+    "en_changed": false,
+    "ja": "邪悪なフォーローンのスポーンエッグ"
+  },
+  "item.soulsweapons.excalibur": {
+    "en": "Excalibur",
+    "en_changed": false,
+    "ja": "エクスカリバー"
+  },
+  "item.soulsweapons.fallen_icon_disc": {
+    "en": "Fallen Icon Music Disc",
+    "en_changed": false,
+    "ja": "堕ちたイコンの音楽ディスク"
+  },
+  "item.soulsweapons.fallen_icon_disc.desc": {
+    "en": "NoRestForWicked - The Fallen Icon",
+    "en_changed": false,
+    "ja": "NoRestForWicked - The Fallen Icon"
+  },
+  "item.soulsweapons.featherlight": {
+    "en": "Featherlight",
+    "en_changed": false,
+    "ja": "フェザーライト"
+  },
+  "item.soulsweapons.forlorn_boots": {
+    "en": "Forlorn Boots",
+    "en_changed": false,
+    "ja": "孤独なブーツ"
+  },
+  "item.soulsweapons.forlorn_chestplate": {
+    "en": "Forlorn Chestplate",
+    "en_changed": false,
+    "ja": "孤独な胸当て"
+  },
+  "item.soulsweapons.forlorn_helmet": {
+    "en": "Forlorn Helmet",
+    "en_changed": false,
+    "ja": "孤独なヘルメット"
+  },
+  "item.soulsweapons.forlorn_leggings": {
+    "en": "Forlorn Leggings",
+    "en_changed": false,
+    "ja": "孤独なレギンス"
+  },
+  "item.soulsweapons.forlorn_scythe": {
+    "en": "Scythe of the Forlorn",
+    "en_changed": false,
+    "ja": "孤独の鎌"
+  },
+  "item.soulsweapons.forlorn_spawn_egg": {
+    "en": "Forlorn Spawn Egg",
+    "en_changed": false,
+    "ja": "フォーローンのスポーンエッグ"
+  },
+  "item.soulsweapons.frenzied_shade_disc": {
+    "en": "Shaded Music Disc",
+    "en_changed": false,
+    "ja": "シェイドの音楽ディスク"
+  },
+  "item.soulsweapons.frenzied_shade_disc.desc": {
+    "en": "NoRestForWicked - Frenzied Shade",
+    "en_changed": false,
+    "ja": "NoRestForWicked - Frenzied Shade"
+  },
+  "item.soulsweapons.freyr_sword": {
+    "en": "Sword of Freyr",
+    "en_changed": false,
+    "ja": "フレイの剣"
+  },
+  "item.soulsweapons.frost_giant_spawn_egg": {
+    "en": "Frost Giant Spawn Egg",
+    "en_changed": false,
+    "ja": "フロストジャイアントのスポーンエッグ"
+  },
+  "item.soulsweapons.frostmourne": {
+    "en": "Frostmourne",
+    "en_changed": false,
+    "ja": "フロストモーン"
+  },
+  "item.soulsweapons.galeforce": {
+    "en": "Galeforce",
+    "en_changed": false,
+    "ja": "ゲイルフォース"
+  },
+  "item.soulsweapons.gatling_gun": {
+    "en": "Gatling Gun",
+    "en_changed": false,
+    "ja": "ガトリング砲"
+  },
+  "item.soulsweapons.glaive_of_hodir": {
+    "en": "Glaive of Hodir",
+    "en_changed": false,
+    "ja": "ホーディルのグレイヴ"
+  },
+  "item.soulsweapons.glass_vial": {
+    "en": "Glass Vial",
+    "en_changed": false,
+    "ja": "ガラスの小瓶"
+  },
+  "item.soulsweapons.guts_sword": {
+    "en": "Heap of Raw Iron",
+    "en_changed": false,
+    "ja": "原鉄の山"
+  },
+  "item.soulsweapons.holy_greatsword": {
+    "en": "Ludwig's Holy Blade",
+    "en_changed": false,
+    "ja": "ルートヴィヒの聖剣"
+  },
+  "item.soulsweapons.holy_moonlight_greatsword": {
+    "en": "Holy Moonlight Greatsword",
+    "en_changed": false,
+    "ja": "聖月光の大剣"
+  },
+  "item.soulsweapons.holy_moonlight_sword": {
+    "en": "Holy Moonlight Sword",
+    "en_changed": false,
+    "ja": "聖月光の剣"
+  },
+  "item.soulsweapons.hunter_cannon": {
+    "en": "Hunter Cannon",
+    "en_changed": false,
+    "ja": "ハンターキャノン"
+  },
+  "item.soulsweapons.hunter_pistol": {
+    "en": "Hunter Pistol",
+    "en_changed": false,
+    "ja": "ハンターピストル"
+  },
+  "item.soulsweapons.iron_skull": {
+    "en": "Iron Skull",
+    "en_changed": false,
+    "ja": "アイアンスカル"
+  },
+  "item.soulsweapons.kirkhammer": {
+    "en": "Kirkhammer",
+    "en_changed": false,
+    "ja": "カークハンマー"
+  },
+  "item.soulsweapons.kraken_slayer": {
+    "en": "Kraken Slayer Spear Bow",
+    "en_changed": false,
+    "ja": "クラーケンスレイヤーボウ"
+  },
+  "item.soulsweapons.kraken_slayer_crossbow": {
+    "en": "Kraken Slayer Crossbow",
+    "en_changed": false,
+    "ja": "クラーケンスレイヤークロスボウ"
+  },
+  "item.soulsweapons.leviathan_axe": {
+    "en": "Leviathan Axe",
+    "en_changed": false,
+    "ja": "リヴァイアサンの斧"
+  },
+  "item.soulsweapons.lich_bane": {
+    "en": "Lich Bane",
+    "en_changed": false,
+    "ja": "リッチベイン"
+  },
+  "item.soulsweapons.lord_soul_dark": {
+    "en": "Lord Soul",
+    "en_changed": false,
+    "ja": "ロードソウル"
+  },
+  "item.soulsweapons.lord_soul_day_stalker": {
+    "en": "Lord Soul",
+    "en_changed": false,
+    "ja": "ロードソウル"
+  },
+  "item.soulsweapons.lord_soul_night_prowler": {
+    "en": "Lord Soul",
+    "en_changed": false,
+    "ja": "ロードソウル"
+  },
+  "item.soulsweapons.lord_soul_purple": {
+    "en": "Lord Soul",
+    "en_changed": false,
+    "ja": "ロードソウル"
+  },
+  "item.soulsweapons.lord_soul_red": {
+    "en": "Lord Soul",
+    "en_changed": false,
+    "ja": "ロードソウル"
+  },
+  "item.soulsweapons.lord_soul_rose": {
+    "en": "Lord Soul",
+    "en_changed": false,
+    "ja": "ロードソウル"
+  },
+  "item.soulsweapons.lord_soul_void": {
+    "en": "Lord Soul",
+    "en_changed": false,
+    "ja": "ロードソウル"
+  },
+  "item.soulsweapons.lord_soul_white": {
+    "en": "Lord Soul",
+    "en_changed": false,
+    "ja": "ロードソウル"
+  },
+  "item.soulsweapons.lost_soul": {
+    "en": "Lost Soul",
+    "en_changed": false,
+    "ja": "失われた魂"
+  },
+  "item.soulsweapons.master_sword": {
+    "en": "Master Sword",
+    "en_changed": false,
+    "ja": "マスターソード"
+  },
+  "item.soulsweapons.mehrunes_razor": {
+    "en": "Mehrunes' Razor",
+    "en_changed": false,
+    "ja": "メフルーンの剃刀"
+  },
+  "item.soulsweapons.mjolnir": {
+    "en": "Mjölnir",
+    "en_changed": false,
+    "ja": "ミョルニア"
+  },
+  "item.soulsweapons.molten_demon_heart": {
+    "en": "Molten Demon Heart",
+    "en_changed": false,
+    "ja": "溶けたデーモンハート"
+  },
+  "item.soulsweapons.moonknight_spawn_egg": {
+    "en": "Fallen Icon Spawn Egg",
+    "en_changed": false,
+    "ja": "堕落した象徴のスポーンエッグ"
+  },
+  "item.soulsweapons.moonlight_greatsword": {
+    "en": "Moonlight Greatsword",
+    "en_changed": false,
+    "ja": "月光の大剣"
+  },
+  "item.soulsweapons.moonlight_shortsword": {
+    "en": "Moonlight Shortsword",
+    "en_changed": false,
+    "ja": "月光のショートソード"
+  },
+  "item.soulsweapons.moonstone": {
+    "en": "Moonstone",
+    "en_changed": false,
+    "ja": "ムーンストーン"
+  },
+  "item.soulsweapons.moonstone_axe": {
+    "en": "Moonstone Axe",
+    "en_changed": false,
+    "ja": "ムーンストーンアックス"
+  },
+  "item.soulsweapons.moonstone_hoe": {
+    "en": "Moonstone Hoe",
+    "en_changed": false,
+    "ja": "ムーンストーンの鍬"
+  },
+  "item.soulsweapons.moonstone_pickaxe": {
+    "en": "Moonstone Pickaxe",
+    "en_changed": false,
+    "ja": "ムーンストーンのつるはし"
+  },
+  "item.soulsweapons.moonstone_ring": {
+    "en": "Lunar Ring",
+    "en_changed": false,
+    "ja": "月の輪"
+  },
+  "item.soulsweapons.moonstone_shovel": {
+    "en": "Moonstone Shovel",
+    "en_changed": false,
+    "ja": "ムーンストーンシャベル"
+  },
+  "item.soulsweapons.moonveil": {
+    "en": "Moonveil",
+    "en_changed": false,
+    "ja": "ムーンヴェール"
+  },
+  "item.soulsweapons.night_prowler_spawn_egg": {
+    "en": "Night Prowler Spawn Egg",
+    "en_changed": false,
+    "ja": "ナイトプロウラーのスポーンエッグ"
+  },
+  "item.soulsweapons.night_shade_spawn_egg": {
+    "en": "Frenzied Shade Spawn Egg",
+    "en_changed": false,
+    "ja": "フレンジード・シェイドのスポーンエッグ"
+  },
+  "item.soulsweapons.nightfall": {
+    "en": "Nightfall",
+    "en_changed": false,
+    "ja": "ナイトフォール"
+  },
+  "item.soulsweapons.nights_edge_item": {
+    "en": "Night's Edge",
+    "en_changed": false,
+    "ja": "ナイツエッジ"
+  },
+  "item.soulsweapons.pure_moonlight_greatsword": {
+    "en": "Pure Moonlight Greatsword",
+    "en_changed": false,
+    "ja": "純月光の大剣"
+  },
+  "item.soulsweapons.pure_moonlight_shortsword": {
+    "en": "Pure Moonlight Shortsword",
+    "en_changed": false,
+    "ja": "純月光のショートソード"
+  },
+  "item.soulsweapons.purified_blood_bucket": {
+    "en": "Bucket of Purified Blood",
+    "en_changed": false,
+    "ja": "精製された血のバケツ"
+  },
+  "item.soulsweapons.rageblade": {
+    "en": "Guinsoo's Rageblade",
+    "en_changed": false,
+    "ja": "ギンスーのレイジブレード"
+  },
+  "item.soulsweapons.remnant_spawn_egg": {
+    "en": "Remnant Spawn Egg",
+    "en_changed": false,
+    "ja": "レムナントのスポーンエッグ"
+  },
+  "item.soulsweapons.returning_knight_spawn_egg": {
+    "en": "Returning Knight Spawn Egg",
+    "en_changed": false,
+    "ja": "帰還の騎士のスポーンエッグ"
+  },
+  "item.soulsweapons.rime_spectre_spawn_egg": {
+    "en": "Rime Spectre Spawn Egg",
+    "en_changed": false,
+    "ja": "ライムスペクターのスポーンエッグ"
+  },
+  "item.soulsweapons.shadow_assassin_scythe": {
+    "en": "Shadow Assassin Scythe",
+    "en_changed": false,
+    "ja": "シャドウアサシンサイズ"
+  },
+  "item.soulsweapons.shard_of_uncertainty": {
+    "en": "Shard of Uncertainty",
+    "en_changed": false,
+    "ja": "未知の欠片"
+  },
+  "item.soulsweapons.silver_bullet": {
+    "en": "Infused Quicksilver Bullet",
+    "en_changed": false,
+    "ja": "充填されたクイックシルバーの弾丸"
+  },
+  "item.soulsweapons.silver_sword": {
+    "en": "Silver Sword",
+    "en_changed": false,
+    "ja": "銀の剣"
+  },
+  "item.soulsweapons.simons_blade": {
+    "en": "Simon's Blade",
+    "en_changed": false,
+    "ja": "サイモンの刃"
+  },
+  "item.soulsweapons.simons_bowblade": {
+    "en": "Simon's Bowblade",
+    "en_changed": false,
+    "ja": "サイモンの弓刃"
+  },
+  "item.soulsweapons.skofnung": {
+    "en": "Skofnung",
+    "en_changed": false,
+    "ja": "スコフヌング"
+  },
+  "item.soulsweapons.skofnung_stone": {
+    "en": "Skofnung Stone",
+    "en_changed": false,
+    "ja": "スコフヌング ストーン"
+  },
+  "item.soulsweapons.soul_ingot": {
+    "en": "Soul Infused Ingot",
+    "en_changed": false,
+    "ja": "魂が吹き込まれたインゴット"
+  },
+  "item.soulsweapons.soul_ingot_boots": {
+    "en": "Soul Ingot Boots",
+    "en_changed": false,
+    "ja": "ソウルインゴットブーツ"
+  },
+  "item.soulsweapons.soul_ingot_chestplate": {
+    "en": "Soul Ingot Chestplate",
+    "en_changed": false,
+    "ja": "ソウルインゴットチェストプレート"
+  },
+  "item.soulsweapons.soul_ingot_helmet": {
+    "en": "Soul Ingot Helmet",
+    "en_changed": false,
+    "ja": "ソウルインゴットヘルメット"
+  },
+  "item.soulsweapons.soul_ingot_leggings": {
+    "en": "Soul Ingot Leggings",
+    "en_changed": false,
+    "ja": "ソウルインゴットレギンス"
+  },
+  "item.soulsweapons.soul_reaper": {
+    "en": "Soul Reaper",
+    "en_changed": false,
+    "ja": "ソウルリーパー"
+  },
+  "item.soulsweapons.soul_reaper_ghost_spawn_egg": {
+    "en": "Familiar Ghost Spawn Egg",
+    "en_changed": false,
+    "ja": "使い魔の幽霊のスポーンエッグ"
+  },
+  "item.soulsweapons.soul_robes_boots": {
+    "en": "Dark Sorcerer Boots",
+    "en_changed": false,
+    "ja": "ダークソーサラーブーツ"
+  },
+  "item.soulsweapons.soul_robes_chestplate": {
+    "en": "Dark Sorcerer Robe",
+    "en_changed": false,
+    "ja": "ダークソーサラーローブ"
+  },
+  "item.soulsweapons.soul_robes_helmet": {
+    "en": "Dark Sorcerer Hood",
+    "en_changed": false,
+    "ja": "ダークソーサラーフード"
+  },
+  "item.soulsweapons.soul_robes_leggings": {
+    "en": "Dark Sorcerer Pants",
+    "en_changed": false,
+    "ja": "ダークソーサラーパンツ"
+  },
+  "item.soulsweapons.soulmass_spawn_egg": {
+    "en": "Soulmass Spawn Egg",
+    "en_changed": false,
+    "ja": "ソウルマスのスポーンエッグ"
+  },
+  "item.soulsweapons.sting": {
+    "en": "Sting",
+    "en_changed": false,
+    "ja": "スティング"
+  },
+  "item.soulsweapons.supernova": {
+    "en": "Supernova",
+    "en_changed": false,
+    "ja": "スーパーノヴァ"
+  },
+  "item.soulsweapons.test_item": {
+    "en": "Test Item",
+    "en_changed": false,
+    "ja": "テストアイテム"
+  },
+  "item.soulsweapons.tonitrus": {
+    "en": "Tonitrus",
+    "en_changed": false,
+    "ja": "トニトルス"
+  },
+  "item.soulsweapons.translucent_double_greatsword": {
+    "en": "Translucent Double-Edged Greatsword",
+    "en_changed": false,
+    "ja": "半透明の両刃の大剣"
+  },
+  "item.soulsweapons.translucent_glaive": {
+    "en": "Translucent Glaive",
+    "en_changed": false,
+    "ja": "半透明のグレイブ"
+  },
+  "item.soulsweapons.translucent_sword": {
+    "en": "Translucent Sword",
+    "en_changed": false,
+    "ja": "半透明の剣"
+  },
+  "item.soulsweapons.verglas": {
+    "en": "Verglas",
+    "en_changed": false,
+    "ja": "ベルグラス"
+  },
+  "item.soulsweapons.warmth_entity_spawn_egg": {
+    "en": "Sphere of Warmth Spawn Egg",
+    "en_changed": false,
+    "ja": "Sphere of Warmthのスポーンエッグ"
+  },
+  "item.soulsweapons.whirligig_sawblade": {
+    "en": "Whirligig Sawblade",
+    "en_changed": false,
+    "ja": "ワールウィッグ・ソーブレード"
+  },
+  "item.soulsweapons.withered_chest": {
+    "en": "Hallowheart",
+    "en_changed": false,
+    "ja": "ハロウハート"
+  },
+  "item.soulsweapons.withered_demon_heart": {
+    "en": "Withered Demon Heart",
+    "en_changed": false,
+    "ja": "枯れたデーモンハート"
+  },
+  "item.soulsweapons.withered_demon_spawn_egg": {
+    "en": "Withered Demon Spawn Egg",
+    "en_changed": false,
+    "ja": "枯れたデーモンのスポーンエッグ"
+  },
+  "item.soulsweapons.withered_wabbajack": {
+    "en": "Withered Wabbajack",
+    "en_changed": false,
+    "ja": "枯れたワバジャック"
+  },
+  "itemGroup.soulsweapons.general": {
+    "en": "Soulslike Weaponry Tab",
+    "en_changed": false,
+    "ja": "Soulslike Weaponryタブ"
+  },
+  "key.soulsweapons.collect_summons_soul_reaper": {
+    "en": "Collect summons to item",
+    "en_changed": false,
+    "ja": "召喚アイテムを回収する"
+  },
+  "key.soulsweapons.effect_shoot_moonlight": {
+    "en": "Lunar Herald shoot moonlight",
+    "en_changed": false,
+    "ja": "ルナーヘラルドが月光を放つ"
+  },
+  "key.soulsweapons.freyr_sword_stationary": {
+    "en": "Freyr Sword stationary or guarding",
+    "en_changed": false,
+    "ja": "フレイの剣を固定またはガード"
+  },
+  "key.soulsweapons.keybind_ability": {
+    "en": "Use item's special ability",
+    "en_changed": false,
+    "ja": "アイテムの特殊アビリティを使用"
+  },
+  "key.soulsweapons.parry": {
+    "en": "Parry with shield",
+    "en_changed": false,
+    "ja": "盾でパリィ"
+  },
+  "key.soulsweapons.return_freyr_sword": {
+    "en": "Return Freyr Sword to owner",
+    "en_changed": false,
+    "ja": "フレイの剣を持ち主に返す"
+  },
+  "key.soulsweapons.return_thrown_weapon": {
+    "en": "Call back 'Soulbound' weapon",
+    "en_changed": false,
+    "ja": "「ソウルバウンド」武器を呼び戻す"
+  },
+  "key.soulsweapons.show_lore": {
+    "en": "Show Item Lore",
+    "en_changed": false,
+    "ja": "アイテムの背景設定を表示"
+  },
+  "key.soulsweapons.show_tooltip": {
+    "en": "Show Item Tooltip",
+    "en_changed": false,
+    "ja": "アイテムのツールチップを表示"
+  },
+  "key.soulsweapons.switch_weapon": {
+    "en": "Transform Trick Weapon",
+    "en_changed": false,
+    "ja": "トリック・ウェポンの変形"
+  },
+  "soulsweapons.midnightconfig.recipeComment": {
+    "en": "Disable recipes for weapons",
+    "en_changed": false,
+    "ja": "武器のレシピを無効化"
+  },
+  "soulsweapons.midnightconfig.useComment": {
+    "en": "Disable usage of weapons",
+    "en_changed": false,
+    "ja": "武器の使用を無効化"
+  },
+  "soulsweapons.weapon.bossRespawnDisabled": {
+    "en": "§4This boss respawn mechanic has been disabled!§r",
+    "en_changed": false,
+    "ja": "§4このボスのリスポーン機構は無効化されています！§r"
+  },
+  "soulsweapons.weapon.collected_souls": {
+    "en": "Collected %s souls back to the ",
+    "en_changed": false,
+    "ja": "%s の魂を回収し、"
+  },
+  "soulsweapons.weapon.no_collected_souls": {
+    "en": "There were no bound allies to collect!",
+    "en_changed": false,
+    "ja": "回収する結びついた味方がいませんでした！"
+  },
+  "soulsweapons.weapon.no_freyr_sword": {
+    "en": "There is no Freyr Sword bound to you!",
+    "en_changed": false,
+    "ja": "あなたに結びついたフレイの剣がありません！"
+  },
+  "soulsweapons.weapon.no_soulbound_weapon": {
+    "en": "There is no 'Soulbound' weapon bound to you!",
+    "en_changed": false,
+    "ja": "あなたに結びついた「ソウルバウンド」武器がありません！"
+  },
+  "soulsweapons.weapon.on_cooldown": {
+    "en": "Can't cast this ability with the Cooldown effect!",
+    "en_changed": false,
+    "ja": "クールダウン効果中はこのアビリティを発動できません！"
+  },
+  "soulsweapons.weapon.out_of_range": {
+    "en": "Target is out of range!",
+    "en_changed": false,
+    "ja": "対象が範囲外です！"
+  },
+  "soulsweapons.weapon.useDisabled": {
+    "en": "§4This item is disabled!§r",
+    "en_changed": false,
+    "ja": "§4このアイテムは無効化されています！§r"
+  },
+  "subtitles.soulsweapons.big_chungus": {
+    "en": "Moderately Sized Chungus talks",
+    "en_changed": false,
+    "ja": "チャンガスが喋りだす"
+  },
+  "subtitles.soulsweapons.big_chungus_song": {
+    "en": "Big Chungus by Endigo starts playing",
+    "en_changed": false,
+    "ja": "Endigo の チャンガス が演奏開始"
+  },
+  "subtitles.soulsweapons.blinding_light_explosion": {
+    "en": "Blinding Light Explosion",
+    "en_changed": false,
+    "ja": "まばゆい光の爆発"
+  },
+  "subtitles.soulsweapons.blood_loss": {
+    "en": "Entity suffers blood loss",
+    "en_changed": false,
+    "ja": "エンティティが失血する"
+  },
+  "subtitles.soulsweapons.crit_hit": {
+    "en": "Disintegration",
+    "en_changed": false,
+    "ja": "崩壊"
+  },
+  "subtitles.soulsweapons.darkness_rise": {
+    "en": "Darkness rises",
+    "en_changed": false,
+    "ja": "闇が立ち上る"
+  },
+  "subtitles.soulsweapons.dawnbreaker_sound": {
+    "en": "Undead enemy explodes",
+    "en_changed": false,
+    "ja": "アンデッドの敵が爆発する"
+  },
+  "subtitles.soulsweapons.day_stalker_chaos_storm": {
+    "en": "Unleashes Chaos Storm",
+    "en_changed": false,
+    "ja": "カオスストームを解き放つ"
+  },
+  "subtitles.soulsweapons.day_stalker_decimate": {
+    "en": "Charges Decimate attack",
+    "en_changed": false,
+    "ja": "チャージデシメイト攻撃"
+  },
+  "subtitles.soulsweapons.day_stalker_pull": {
+    "en": "Attack pulls targets",
+    "en_changed": false,
+    "ja": "攻撃がターゲットを引き寄せる"
+  },
+  "subtitles.soulsweapons.day_stalker_radiance": {
+    "en": "Radiance explosion",
+    "en_changed": false,
+    "ja": "ラディアンスエクスプロージョン"
+  },
+  "subtitles.soulsweapons.day_stalker_spin_empowered": {
+    "en": "Empowered Flames Edge",
+    "en_changed": false,
+    "ja": "強化されたフレイムズエッジ"
+  },
+  "subtitles.soulsweapons.day_stalker_spin_normal": {
+    "en": "Flames Edge",
+    "en_changed": false,
+    "ja": "フレイムズエッジ"
+  },
+  "subtitles.soulsweapons.day_stalker_windup": {
+    "en": "Attack windup",
+    "en_changed": false,
+    "ja": "アタックワインドアップ"
+  },
+  "subtitles.soulsweapons.death_screams": {
+    "en": "Screams echoes",
+    "en_changed": false,
+    "ja": "悲鳴が響き渡る"
+  },
+  "subtitles.soulsweapons.decaying_king_death": {
+    "en": "The Decaying King dies",
+    "en_changed": false,
+    "ja": "朽ち果てた王が死亡"
+  },
+  "subtitles.soulsweapons.decaying_king_hurt": {
+    "en": "The Decaying King is in pain",
+    "en_changed": false,
+    "ja": "朽ち果てた王は苦しんでいる"
+  },
+  "subtitles.soulsweapons.decaying_king_idle": {
+    "en": "The Decaying King gasps after air",
+    "en_changed": false,
+    "ja": "朽ち果てた王は空気を吸って息を呑む"
+  },
+  "subtitles.soulsweapons.demon_damage": {
+    "en": "Withered Demon is in pain",
+    "en_changed": false,
+    "ja": "死せる悪魔は苦しんでいる"
+  },
+  "subtitles.soulsweapons.demon_death": {
+    "en": "Withered Demon dies",
+    "en_changed": false,
+    "ja": "死せる悪魔が死亡"
+  },
+  "subtitles.soulsweapons.demon_idle": {
+    "en": "Withered Demon snarls",
+    "en_changed": false,
+    "ja": "死せる悪魔がうなる"
+  },
+  "subtitles.soulsweapons.demon_walk": {
+    "en": "Withered Demon slithers",
+    "en_changed": false,
+    "ja": "死せる悪魔が這う"
+  },
+  "subtitles.soulsweapons.draugr_boss_song": {
+    "en": "Gladius ad Gladium by Wicked starts playing",
+    "en_changed": false,
+    "ja": "WickedによるGladius ad Gladiumが流れ始める"
+  },
+  "subtitles.soulsweapons.draugr_boss_song_mono": {
+    "en": "Gladius ad Gladium by Wicked starts playing",
+    "en_changed": false,
+    "ja": "WickedによるGladius ad Gladiumが流れ始める"
+  },
+  "subtitles.soulsweapons.engulf": {
+    "en": "Fog engulfs",
+    "en_changed": false,
+    "ja": "霧が立ち込める"
+  },
+  "subtitles.soulsweapons.fallen_icon_mono": {
+    "en": "Fallen Icon Theme by Wicked starts playing",
+    "en_changed": false,
+    "ja": "WickedによるFallen Icon Themeが流れ始める"
+  },
+  "subtitles.soulsweapons.fallen_icon_song": {
+    "en": "Fallen Icon Theme by Wicked starts playing",
+    "en_changed": false,
+    "ja": "WickedによるFallen Icon Themeが流れ始める"
+  },
+  "subtitles.soulsweapons.fart": {
+    "en": "Moderately Sized Chungus dies",
+    "en_changed": false,
+    "ja": "チャンガスが死亡"
+  },
+  "subtitles.soulsweapons.frenzied_shade_song": {
+    "en": "The Frenzied Shade by Wicked starts playing",
+    "en_changed": false,
+    "ja": "WickedによるThe Frenzied Shadeが流れ始める"
+  },
+  "subtitles.soulsweapons.frenzied_shade_song_mono": {
+    "en": "The Frenzied Shade by Wicked starts playing",
+    "en_changed": false,
+    "ja": "WickedによるThe Frenzied Shadeが流れ始める"
+  },
+  "subtitles.soulsweapons.gatling_gun_barrage": {
+    "en": "Gatling Gun shoots a barrage",
+    "en_changed": false,
+    "ja": "ガトリングガンが集中砲火を放つ"
+  },
+  "subtitles.soulsweapons.gatling_gun_startup": {
+    "en": "Gatling Gun starts up",
+    "en_changed": false,
+    "ja": "ガトリングガン起動"
+  },
+  "subtitles.soulsweapons.gatling_gun_stop": {
+    "en": "Gatling Gun stops",
+    "en_changed": false,
+    "ja": "ガトリングガンが止まる"
+  },
+  "subtitles.soulsweapons.hard_boss_death_long": {
+    "en": "Hard boss dies",
+    "en_changed": false,
+    "ja": "ハードボスが死ぬ"
+  },
+  "subtitles.soulsweapons.hard_boss_death_short": {
+    "en": "Hard boss dies",
+    "en_changed": false,
+    "ja": "ハードボスが死ぬ"
+  },
+  "subtitles.soulsweapons.hard_boss_spawn": {
+    "en": "Challenging boss was summoned",
+    "en_changed": false,
+    "ja": "強力なボスが召喚された"
+  },
+  "subtitles.soulsweapons.knight_charge_sword": {
+    "en": "Moonlight Sword charges up",
+    "en_changed": false,
+    "ja": "月光剣がチャージされる"
+  },
+  "subtitles.soulsweapons.knight_core_beam": {
+    "en": "Core Beam errupts",
+    "en_changed": false,
+    "ja": "コアビームが爆発する"
+  },
+  "subtitles.soulsweapons.knight_death": {
+    "en": "Death echoes",
+    "en_changed": false,
+    "ja": "死が響く"
+  },
+  "subtitles.soulsweapons.knight_death_laugh": {
+    "en": "Returning Knight laughs",
+    "en_changed": false,
+    "ja": "帰還の騎士が笑う"
+  },
+  "subtitles.soulsweapons.knight_hit": {
+    "en": "Metal is hit",
+    "en_changed": false,
+    "ja": "金属が当たる"
+  },
+  "subtitles.soulsweapons.knight_swipe": {
+    "en": "Nightfall swipes",
+    "en_changed": false,
+    "ja": "ナイトフォールの剣技"
+  },
+  "subtitles.soulsweapons.knight_sword_smash": {
+    "en": "Moonfall",
+    "en_changed": false,
+    "ja": "ムーンフォール"
+  },
+  "subtitles.soulsweapons.knight_thrust_sword": {
+    "en": "Sword thrust",
+    "en_changed": false,
+    "ja": "剣突き"
+  },
+  "subtitles.soulsweapons.moonlight_big": {
+    "en": "Moonlight projectile spawns",
+    "en_changed": false,
+    "ja": "月光発射体がスポーンする"
+  },
+  "subtitles.soulsweapons.moonlight_small": {
+    "en": "Small moonlight projectile spawns",
+    "en_changed": false,
+    "ja": "小さな月光発射体がスポーンする"
+  },
+  "subtitles.soulsweapons.moonveil_horizontal": {
+    "en": "A horizontal moonlight wave is unleashed",
+    "en_changed": false,
+    "ja": "水平方向の月光の波動が放たれる"
+  },
+  "subtitles.soulsweapons.moonveil_vertical": {
+    "en": "A vertical moonlight wave is unleashed",
+    "en_changed": false,
+    "ja": "垂直方向の月光の波動が放たれる"
+  },
+  "subtitles.soulsweapons.night_prowler_scream": {
+    "en": "Screams echo around you",
+    "en_changed": false,
+    "ja": "叫び声が周囲に響き渡る"
+  },
+  "subtitles.soulsweapons.night_shade_damage": {
+    "en": "Frenzied Shade is hurt",
+    "en_changed": false,
+    "ja": "フレンジード・シェイドが傷ついている"
+  },
+  "subtitles.soulsweapons.night_shade_death": {
+    "en": "Frenzied Shade dies",
+    "en_changed": false,
+    "ja": "フレンジード・シェイドが死亡"
+  },
+  "subtitles.soulsweapons.night_shade_idle": {
+    "en": "Frenzied Shade wheezes",
+    "en_changed": false,
+    "ja": "フレンジード・シェイドの喘鳴"
+  },
+  "subtitles.soulsweapons.night_skull_die": {
+    "en": "An entity curses you",
+    "en_changed": false,
+    "ja": "ある存在があなたを呪う"
+  },
+  "subtitles.soulsweapons.nightfall_bonk": {
+    "en": "Nightfall hits ground",
+    "en_changed": false,
+    "ja": "夜の帳が地面に降り注ぐ"
+  },
+  "subtitles.soulsweapons.overheat_charge": {
+    "en": "Day Stalker charges",
+    "en_changed": false,
+    "ja": "デイストーカーが溜める"
+  },
+  "subtitles.soulsweapons.partner_dies": {
+    "en": "Heartbreaking scream",
+    "en_changed": false,
+    "ja": "悲痛な叫び"
+  },
+  "subtitles.soulsweapons.posture_break": {
+    "en": "Posture has been broken",
+    "en_changed": false,
+    "ja": "体勢が崩れた"
+  },
+  "subtitles.soulsweapons.restore": {
+    "en": "Health was Restored",
+    "en_changed": false,
+    "ja": "体力が回復しました"
+  },
+  "subtitles.soulsweapons.scythe_swipe": {
+    "en": "Scythe swipe",
+    "en_changed": false,
+    "ja": "大鎌の一振り"
+  },
+  "subtitles.soulsweapons.sharpen": {
+    "en": "Sharpens blade",
+    "en_changed": false,
+    "ja": "刃を研ぐ"
+  },
+  "subtitles.soulsweapons.shield": {
+    "en": "Iron Stands Eternal",
+    "en_changed": false,
+    "ja": "アイアンスタンドエターナル"
+  },
+  "subtitles.soulsweapons.shock": {
+    "en": "Entities are being shocked",
+    "en_changed": false,
+    "ja": "エンティティが感電している"
+  },
+  "subtitles.soulsweapons.slice_target": {
+    "en": "A mod was sliced",
+    "en_changed": false,
+    "ja": "MODが切断されました"
+  },
+  "subtitles.soulsweapons.soulmass_idle": {
+    "en": "Distant screams",
+    "en_changed": false,
+    "ja": "遠くの叫び声"
+  },
+  "subtitles.soulsweapons.spawn_undead": {
+    "en": "Ghost Spawns",
+    "en_changed": false,
+    "ja": "ゴーストスポーン"
+  },
+  "subtitles.soulsweapons.stormveil_ambient": {
+    "en": "Stormveil sparks",
+    "en_changed": false,
+    "ja": "ストームヴェールが火花を散らす"
+  },
+  "subtitles.soulsweapons.stormveil_thorns": {
+    "en": "Stormveil electrocutes attacker",
+    "en_changed": false,
+    "ja": "ストームヴェールが攻撃者を感電させる"
+  },
+  "subtitles.soulsweapons.stormveil_trigger": {
+    "en": "Entity gains Stormveil effect",
+    "en_changed": false,
+    "ja": "エンティティがストームヴェール効果を得る"
+  },
+  "subtitles.soulsweapons.sword_hit_shield": {
+    "en": "Sword hits shield",
+    "en_changed": false,
+    "ja": "剣が盾に当たる"
+  },
+  "subtitles.soulsweapons.trick_weapon": {
+    "en": "Used Trick Weapon",
+    "en_changed": false,
+    "ja": "トリックウェポンを使う"
+  },
+  "subtitles.soulsweapons.trinity": {
+    "en": "Trinity explosion",
+    "en_changed": false,
+    "ja": "トリニティ爆発"
+  },
+  "subtitles.soulsweapons.umbral_trespass_sound": {
+    "en": "Umbral Trespass activates",
+    "en_changed": false,
+    "ja": "アンブラル・トレスパスが発動"
+  },
+  "subtitles.soulsweapons.warmth_buff": {
+    "en": "Sphere of Warmth buffs allies",
+    "en_changed": false,
+    "ja": "Sphere of Warmthは味方にバフを与える"
+  },
+  "subtitles.soulsweapons.warmth_die": {
+    "en": "Sphere of Warmth fades away",
+    "en_changed": false,
+    "ja": "Sphere of Warmthが消えていく"
+  },
+  "tag.block.soulsweapons.incorrect_crimson_ingot_tool": {
+    "en": "Incorrect Block for Crimson Ingot Tool",
+    "en_changed": false,
+    "ja": "深紅のインゴット製道具に不適切なブロック"
+  },
+  "tag.block.soulsweapons.incorrect_for_echo_shard_tool": {
+    "en": "Incorrect Block for Echo Shard Tool",
+    "en_changed": false,
+    "ja": "エコーシャード製道具に不適切なブロック"
+  },
+  "tag.block.soulsweapons.incorrect_for_iron_block_tool": {
+    "en": "Incorrect Block for Iron Block Tool",
+    "en_changed": false,
+    "ja": "鉄ブロック製道具に不適切なブロック"
+  },
+  "tag.block.soulsweapons.incorrect_for_lost_soul_durable_tool": {
+    "en": "Incorrect Block for Durable Lost Soul Tool",
+    "en_changed": false,
+    "ja": "耐久ロストソウル製道具に不適切なブロック"
+  },
+  "tag.block.soulsweapons.incorrect_for_lost_soul_tool": {
+    "en": "Incorrect Block for Lost Soul Tool",
+    "en_changed": false,
+    "ja": "ロストソウル製道具に不適切なブロック"
+  },
+  "tag.block.soulsweapons.incorrect_for_moonstone_or_verglas_tool": {
+    "en": "Incorrect Block for Moonstone or Verglas Tool",
+    "en_changed": false,
+    "ja": "ムーンストーンまたはヴェルグラス製道具に不適切なブロック"
+  },
+  "tag.block.soulsweapons.incorrect_for_moonstone_tool": {
+    "en": "Incorrect Block for Moonstone Tool",
+    "en_changed": false,
+    "ja": "ムーンストーン製道具に不適切なブロック"
+  },
+  "tag.block.soulsweapons.needs_crimson_ingot_tool": {
+    "en": "Block needs Crimson Ingot Tool",
+    "en_changed": false,
+    "ja": "深紅のインゴット製道具が必要なブロック"
+  },
+  "tag.block.soulsweapons.needs_echo_shard_tool": {
+    "en": "Block needs Echo Shard Tool",
+    "en_changed": false,
+    "ja": "エコーシャード製道具が必要なブロック"
+  },
+  "tag.block.soulsweapons.needs_iron_block_tool": {
+    "en": "Block needs Iron Block Tool",
+    "en_changed": false,
+    "ja": "鉄ブロック製道具が必要なブロック"
+  },
+  "tag.block.soulsweapons.needs_lost_soul_durable_tool": {
+    "en": "Block needs Durable Lost Soul Tool",
+    "en_changed": false,
+    "ja": "耐久ロストソウル製道具が必要なブロック"
+  },
+  "tag.block.soulsweapons.needs_lost_soul_tool": {
+    "en": "Block needs Lost Soul Tool",
+    "en_changed": false,
+    "ja": "ロストソウル製道具が必要なブロック"
+  },
+  "tag.block.soulsweapons.needs_moonstone_or_verglas_tool": {
+    "en": "Block needs Moonstone or Verglas Tool",
+    "en_changed": false,
+    "ja": "ムーンストーンまたはヴェルグラス製道具が必要なブロック"
+  },
+  "tag.block.soulsweapons.needs_moonstone_tool": {
+    "en": "Block needs Moonstone Tool",
+    "en_changed": false,
+    "ja": "ムーンストーン製道具が必要なブロック"
+  },
+  "tag.enchantments.soulsweapons.apply_fire": {
+    "en": "Enchants that apply fire",
+    "en_changed": false,
+    "ja": "発火を付与するエンチャント"
+  },
+  "tag.enchantments.soulsweapons.exclusive_set.bullet_collision": {
+    "en": "Bullet Collision Exclusive Set",
+    "en_changed": false,
+    "ja": "弾丸衝突の排他セット"
+  },
+  "tag.enchantments.soulsweapons.prevents_ammo_consume": {
+    "en": "Enchants preventing ammo consumption",
+    "en_changed": false,
+    "ja": "弾薬消費を防ぐエンチャント"
+  },
+  "tag.entity_type.c.bosses": {
+    "en": "Bosses",
+    "en_changed": false,
+    "ja": "ボス"
+  },
+  "tag.entity_type.c.dragons": {
+    "en": "Dragons",
+    "en_changed": false,
+    "ja": "ドラゴン"
+  },
+  "tag.entity_type.c.ranged_mobs": {
+    "en": "Ranged Mobs",
+    "en_changed": false,
+    "ja": "遠隔攻撃モブ"
+  },
+  "tag.entity_type.c.skeletons": {
+    "en": "Skeletons",
+    "en_changed": false,
+    "ja": "スケルトン"
+  },
+  "tag.item.c.demon_hearts": {
+    "en": "Demon Hearts",
+    "en_changed": false,
+    "ja": "悪魔の心臓"
+  },
+  "tag.item.c.lost_soul": {
+    "en": "Lost Souls",
+    "en_changed": false,
+    "ja": "ロストソウル"
+  },
+  "tag.item.c.silver_ingots": {
+    "en": "Silver Ingots",
+    "en_changed": false,
+    "ja": "銀インゴット"
+  },
+  "tag.item.soulsweapons.dragonbane_material": {
+    "en": "Dragonbane crafting materials",
+    "en_changed": false,
+    "ja": "竜殺しのクラフト素材"
+  },
+  "tag.item.soulsweapons.duo_boss_souls": {
+    "en": "Duo Boss Lord Souls",
+    "en_changed": false,
+    "ja": "デュオボスのロードソウル"
+  },
+  "tag.item.soulsweapons.enchantable.gun": {
+    "en": "Enchantable Guns",
+    "en_changed": false,
+    "ja": "エンチャント可能な銃"
+  },
+  "tag.item.soulsweapons.guns": {
+    "en": "Posture Breaking Guns",
+    "en_changed": false,
+    "ja": "体勢崩しの銃"
+  },
+  "tag.item.soulsweapons.heavy_weapons": {
+    "en": "Ultra Heavy Weapons",
+    "en_changed": false,
+    "ja": "超重量武器"
+  },
+  "tag.item.soulsweapons.lord_soul": {
+    "en": "Lord Souls",
+    "en_changed": false,
+    "ja": "ロードソウル"
+  },
+  "tag.item.soulsweapons.lost_soul_items_repair_ingredients": {
+    "en": "Lost Soul Items repair ingredients",
+    "en_changed": false,
+    "ja": "ロストソウルアイテムの修理素材"
+  },
+  "tag.item.soulsweapons.scythes": {
+    "en": "Scythes",
+    "en_changed": false,
+    "ja": "大鎌"
+  },
+  "tag.item.soulsweapons.soul_harvesting_weapons": {
+    "en": "Soul Harvesting Weapons",
+    "en_changed": false,
+    "ja": "魂を刈り取る武器"
+  },
+  "tag.item.soulsweapons.staves": {
+    "en": "Staves",
+    "en_changed": false,
+    "ja": "杖"
+  },
+  "tag.item.soulsweapons.summonable_weapons": {
+    "en": "Summonable Weapons",
+    "en_changed": false,
+    "ja": "召喚可能な武器"
+  },
+  "tag.item.soulsweapons.trick_weapons": {
+    "en": "Trick Weapons",
+    "en_changed": false,
+    "ja": "トリックウェポン"
+  },
+  "tag.item.soulsweapons.upgradable_moonlight_swords": {
+    "en": "Upgradable Moonlight Swords",
+    "en_changed": false,
+    "ja": "アップグレード可能な月光の剣"
+  },
+  "tag.mob_effect.c.damage_over_time": {
+    "en": "Damage over time effects",
+    "en_changed": false,
+    "ja": "継続ダメージ効果"
+  },
+  "tag.structure.soulsweapons.champions_graves": {
+    "en": "Champion's Graves",
+    "en_changed": false,
+    "ja": "勇者の墓"
+  },
+  "tag.structure.soulsweapons.decaying_kingdom": {
+    "en": "Decaying Kingdom",
+    "en_changed": false,
+    "ja": "朽ちゆく王国"
+  },
+  "tooltip.soulsweapons.arkenplate": {
+    "en": "Unbreakable",
+    "en_changed": false,
+    "ja": "不滅"
+  },
+  "tooltip.soulsweapons.arkenplate.aftershock": {
+    "en": "Aftershock",
+    "en_changed": false,
+    "ja": "アフターショック"
+  },
+  "tooltip.soulsweapons.arkenplate.aftershock.1": {
+    "en": "- Upon taking damage while under §c50% Health§r,",
+    "en_changed": false,
+    "ja": "- §c50% 体力§r 未満でダメージを受けると、"
+  },
+  "tooltip.soulsweapons.arkenplate.aftershock.2": {
+    "en": "trigger an explosion that knocks away enemies",
+    "en_changed": false,
+    "ja": "§3Unbreaking§rのレベルに応じた"
+  },
+  "tooltip.soulsweapons.arkenplate.aftershock.3": {
+    "en": "with strength based on §3Unbreaking§r level.",
+    "en_changed": false,
+    "ja": "強さで敵をなぎ払う爆発を引き起こす。"
+  },
+  "tooltip.soulsweapons.arkenplate.aftershock.4": {
+    "en": "When infused, affects targets with §3Weakness II§r.",
+    "en_changed": false,
+    "ja": "発動時、§3WeaknessII§rを敵に付与する。"
+  },
+  "tooltip.soulsweapons.arkenplate.mirror": {
+    "en": "Mirror",
+    "en_changed": false,
+    "ja": "鏡"
+  },
+  "tooltip.soulsweapons.arkenplate.mirror.1": {
+    "en": "- When your health is less than ",
+    "en_changed": false,
+    "ja": "- 体力が敵より低い場合、"
+  },
+  "tooltip.soulsweapons.arkenplate.mirror.2": {
+    "en": "bounce off all hostile projectiles.",
+    "en_changed": false,
+    "ja": "すべての敵の発射物を跳ね返します。"
+  },
+  "tooltip.soulsweapons.arkenplate_description_1": {
+    "en": "- When the user is under §c50% Health§r, gain",
+    "en_changed": false,
+    "ja": "- 使用者の§c体力が50%§r以下のとき、"
+  },
+  "tooltip.soulsweapons.arkenplate_description_2": {
+    "en": "§3Resistance II§r & §bMagic Resistance II§r.",
+    "en_changed": false,
+    "ja": "§3耐性II§r と §b魔法耐性II§r。"
+  },
+  "tooltip.soulsweapons.arkenplate_lore_1": {
+    "en": "One fateful night, the Arkenstone was stolen",
+    "en_changed": false,
+    "ja": "ある運命の夜、"
+  },
+  "tooltip.soulsweapons.arkenplate_lore_2": {
+    "en": "by a group of fanatics, ripped out of the ",
+    "en_changed": false,
+    "ja": "アーケンストーンは狂信者たちによって奪われ、 "
+  },
+  "tooltip.soulsweapons.arkenplate_lore_3": {
+    "en": "iron titans shell. As a result, the old",
+    "en_changed": false,
+    "ja": "鉄の巨人の体から引き抜かれた。"
+  },
+  "tooltip.soulsweapons.arkenplate_lore_4": {
+    "en": "champions' soul was banished.",
+    "en_changed": false,
+    "ja": "その結果、古の王者の魂は消え去った。"
+  },
+  "tooltip.soulsweapons.arkenstone.part_1": {
+    "en": "It is unknown how the Arkenstone came to be. Nevertheless,",
+    "en_changed": false,
+    "ja": "アーケンストーンがどのようにして誕生したのかは不明である。"
+  },
+  "tooltip.soulsweapons.arkenstone.part_2": {
+    "en": "it inherits the unique ability to contain close to infinite",
+    "en_changed": false,
+    "ja": "しかし、無限に近い量の魂のエネルギーを封じ込めるという"
+  },
+  "tooltip.soulsweapons.arkenstone.part_3": {
+    "en": "amounts of soul energy. In theory, that energy could fuel a",
+    "en_changed": false,
+    "ja": "特異な能力を受け継いでいる。"
+  },
+  "tooltip.soulsweapons.arkenstone.part_4": {
+    "en": "golem for centuries.",
+    "en_changed": false,
+    "ja": "そのエネルギーは何世紀にもわたってゴーレムに燃料を供給することができる。"
+  },
+  "tooltip.soulsweapons.armor.set_bonus": {
+    "en": "Full Set Bonus",
+    "en_changed": false,
+    "ja": "フルセットボーナス"
+  },
+  "tooltip.soulsweapons.armor.set_bonus.forlorn_armor_heal": {
+    "en": "- Heal whenever an entity dies near you",
+    "en_changed": false,
+    "ja": "・近くでエンティティが死亡するたびに回復する"
+  },
+  "tooltip.soulsweapons.armor.set_bonus.gain_effects": {
+    "en": "- Gain ",
+    "en_changed": false,
+    "ja": "・得る: "
+  },
+  "tooltip.soulsweapons.armor_breaker": {
+    "en": "Armor Breaker",
+    "en_changed": false,
+    "ja": "アーマーブレイカー"
+  },
+  "tooltip.soulsweapons.armor_breaker.1": {
+    "en": "- Deal bonus durability damage to the armor of the target",
+    "en_changed": false,
+    "ja": "・対象の防具に追加の耐久値ダメージを与える"
+  },
+  "tooltip.soulsweapons.arrow_storm": {
+    "en": "Arrow Storm",
+    "en_changed": false,
+    "ja": "アローストーム"
+  },
+  "tooltip.soulsweapons.arrow_storm_1": {
+    "en": "- Send out a storm cloud that rain down",
+    "en_changed": false,
+    "ja": "- 嵐の雲を発生させ、威力が低い"
+  },
+  "tooltip.soulsweapons.arrow_storm_2": {
+    "en": "barrages of lesser §3Moonlight Arrows§r.",
+    "en_changed": false,
+    "ja": "§3月光矢§rを放つ。"
+  },
+  "tooltip.soulsweapons.bane_of_arthropods": {
+    "en": "Spider's Bane",
+    "en_changed": false,
+    "ja": "スパイダーベイン"
+  },
+  "tooltip.soulsweapons.bane_of_arthropods_description_1": {
+    "en": "- Natural increased damage against §3Arthropods§r.",
+    "en_changed": false,
+    "ja": "- §3クモ§rに対する自然増加ダメージ。"
+  },
+  "tooltip.soulsweapons.bane_of_arthropods_description_2": {
+    "en": "Current bonus damage: ",
+    "en_changed": false,
+    "ja": "現在のボーナスダメージ: "
+  },
+  "tooltip.soulsweapons.blazing_blade": {
+    "en": "Blazing Blade",
+    "en_changed": false,
+    "ja": "ブレイジングブレード"
+  },
+  "tooltip.soulsweapons.blazing_blade_description_1": {
+    "en": "- Set mobs on fire for longer, scaling",
+    "en_changed": false,
+    "ja": "- Mob に長時間火をつけ、スケーリングします"
+  },
+  "tooltip.soulsweapons.blazing_blade_description_2": {
+    "en": "off of §6Fire Aspect§r level.",
+    "en_changed": false,
+    "ja": "§6火属性§rレベルが低い。"
+  },
+  "tooltip.soulsweapons.bleed": {
+    "en": "Bleed",
+    "en_changed": false,
+    "ja": "出血"
+  },
+  "tooltip.soulsweapons.bleed.1": {
+    "en": "- Apply %s bleed post hit. At max bleed buildup, the",
+    "en_changed": false,
+    "ja": "・命中後、出血を%s付与する。出血が最大まで蓄積すると、"
+  },
+  "tooltip.soulsweapons.bleed.2": {
+    "en": "target suffers §4Blood Loss§r, taking massive damage",
+    "en_changed": false,
+    "ja": "対象は§4失血§rに陥り、甚大なダメージを受ける"
+  },
+  "tooltip.soulsweapons.bleed.3": {
+    "en": "- §5Bloodthirsty§r effect increases this amount",
+    "en_changed": false,
+    "ja": "・§5血に飢えた§r効果はこの量を増加させる"
+  },
+  "tooltip.soulsweapons.blight": {
+    "en": "Blight",
+    "en_changed": false,
+    "ja": "ブライト"
+  },
+  "tooltip.soulsweapons.blight_description_1": {
+    "en": "- Apply §dBlight§r post hit, with amplifier",
+    "en_changed": false,
+    "ja": "- 命中後に§dBlight§rを与え、"
+  },
+  "tooltip.soulsweapons.blight_description_2": {
+    "en": "increasing by §f1§r each hit. At amplifier",
+    "en_changed": false,
+    "ja": "命中するごとに§f1§rずつ増加する。"
+  },
+  "tooltip.soulsweapons.blight_description_3": {
+    "en": "level over 10, applies §fDecay§r too.",
+    "en_changed": false,
+    "ja": "増加量が10を超えると§fDecay§rも適用される。"
+  },
+  "tooltip.soulsweapons.blight_description_4": {
+    "en": "- §dBlight§r increases damage taken in percent",
+    "en_changed": false,
+    "ja": "- §dBlight§rは対象のアーマー量に応じた"
+  },
+  "tooltip.soulsweapons.blight_description_5": {
+    "en": "based on the target's armor amount.",
+    "en_changed": false,
+    "ja": "割合で受けるダメージを増加させる。"
+  },
+  "tooltip.soulsweapons.blight_description_6": {
+    "en": "Bonus damage in % = (ln(amplifier) * armor / 6) * 10",
+    "en_changed": false,
+    "ja": "ボーナスダメージ (%) = (ln(増加量) * アーマー / 6) * 10"
+  },
+  "tooltip.soulsweapons.blood_vial_recipe_page.part_1": {
+    "en": "A torn page detailing how to create Blood Vials.",
+    "en_changed": false,
+    "ja": "血の小瓶の作り方を記した、破れたページ。"
+  },
+  "tooltip.soulsweapons.blood_vial_recipe_page.part_10": {
+    "en": "",
+    "en_changed": false,
+    "ja": ""
+  },
+  "tooltip.soulsweapons.blood_vial_recipe_page.part_11": {
+    "en": "It really is a wonder how the demon hearts can",
+    "en_changed": false,
+    "ja": "悪魔の心臓が一体どうやって、これほど"
+  },
+  "tooltip.soulsweapons.blood_vial_recipe_page.part_12": {
+    "en": "have all these valuable properties...",
+    "en_changed": false,
+    "ja": "貴重な性質を全て備えているのか、実に不思議だ…"
+  },
+  "tooltip.soulsweapons.blood_vial_recipe_page.part_2": {
+    "en": "",
+    "en_changed": false,
+    "ja": ""
+  },
+  "tooltip.soulsweapons.blood_vial_recipe_page.part_3": {
+    "en": "Crimson Obsidian will damage anything that stands",
+    "en_changed": false,
+    "ja": "深紅の黒曜石は、その上に立つあらゆるものに"
+  },
+  "tooltip.soulsweapons.blood_vial_recipe_page.part_4": {
+    "en": "on top of it and save it's blood inside it. After",
+    "en_changed": false,
+    "ja": "ダメージを与え、その血を内部に蓄える。"
+  },
+  "tooltip.soulsweapons.blood_vial_recipe_page.part_5": {
+    "en": "a little while and given enough blood has been stored,",
+    "en_changed": false,
+    "ja": "しばらくして十分な血が蓄えられると、"
+  },
+  "tooltip.soulsweapons.blood_vial_recipe_page.part_6": {
+    "en": "the purified blood can be filtered through the block",
+    "en_changed": false,
+    "ja": "その下に大釜を置くことで、精製された血を"
+  },
+  "tooltip.soulsweapons.blood_vial_recipe_page.part_7": {
+    "en": "by placing a cauldron under it. Using glass vials on",
+    "en_changed": false,
+    "ja": "ブロックを通して濾過できる。"
+  },
+  "tooltip.soulsweapons.blood_vial_recipe_page.part_8": {
+    "en": "this liquid will grant you a Blood Vial, a substance",
+    "en_changed": false,
+    "ja": "この液体にガラスの小瓶を使うと、血の小瓶が手に入る。"
+  },
+  "tooltip.soulsweapons.blood_vial_recipe_page.part_9": {
+    "en": "with great healing properties when used.",
+    "en_changed": false,
+    "ja": "使用すると優れた回復力を持つ物質だ。"
+  },
+  "tooltip.soulsweapons.bloodlust": {
+    "en": "Bloodlust",
+    "en_changed": false,
+    "ja": "血への渇望"
+  },
+  "tooltip.soulsweapons.bloodlust.1": {
+    "en": "- Press ability keybind to §cstab yourself§r, dealing",
+    "en_changed": false,
+    "ja": "・アビリティキーを押すと§c自らを刺し§r、"
+  },
+  "tooltip.soulsweapons.bloodlust.2": {
+    "en": "damage and bleed buildup to yourself while also",
+    "en_changed": false,
+    "ja": "自身にダメージと出血蓄積を与えると同時に"
+  },
+  "tooltip.soulsweapons.bloodlust.3": {
+    "en": "gaining §6Strength§r and §5Bloodthirsty§r effects",
+    "en_changed": false,
+    "ja": "§6筋力§rと§5血に飢えた§r効果を得る"
+  },
+  "tooltip.soulsweapons.chain_lightning": {
+    "en": "Chain Lightning",
+    "en_changed": false,
+    "ja": "連鎖する雷"
+  },
+  "tooltip.soulsweapons.chain_lightning.1": {
+    "en": "- Damage mobs near the main target with soul infused lightning",
+    "en_changed": false,
+    "ja": "・魂を宿した雷で、主対象の近くのモブにダメージを与える"
+  },
+  "tooltip.soulsweapons.chaos_crown": {
+    "en": "Emperor",
+    "en_changed": false,
+    "ja": "天皇"
+  },
+  "tooltip.soulsweapons.chaos_crown_description_1": {
+    "en": "- Equip to gain immunity to §5Decay§r,",
+    "en_changed": false,
+    "ja": "・装備すると§5腐敗§rへの免疫を得て、"
+  },
+  "tooltip.soulsweapons.chaos_crown_description_2": {
+    "en": " §dRegeneration§r while having §5Decay§r ",
+    "en_changed": false,
+    "ja": "§5腐敗§r中は§d再生§rを得る "
+  },
+  "tooltip.soulsweapons.chaos_crown_description_3": {
+    "en": "and %s point to the §2Luck§r attribute.",
+    "en_changed": false,
+    "ja": "さらに§2幸運§r属性に%sポイントを加える。"
+  },
+  "tooltip.soulsweapons.chaos_crown_lore_1": {
+    "en": "The ancients chose a scholar to be the intermediary",
+    "en_changed": false,
+    "ja": "古代人は古代人と魔族の仲介役として学者を選んだ。"
+  },
+  "tooltip.soulsweapons.chaos_crown_lore_2": {
+    "en": "between the ancients and the demons. Trust was built",
+    "en_changed": false,
+    "ja": "学者と魔王の間には"
+  },
+  "tooltip.soulsweapons.chaos_crown_lore_3": {
+    "en": "between him and the demon king, and he came to be",
+    "en_changed": false,
+    "ja": "信頼関係が築かれ、彼は最大の盟友"
+  },
+  "tooltip.soulsweapons.chaos_crown_lore_4": {
+    "en": "known as the Scholar of the Basal, the greatest ally.",
+    "en_changed": false,
+    "ja": "バサールの学者として知られるようになった。"
+  },
+  "tooltip.soulsweapons.chaos_helm_lore_1": {
+    "en": "Despite being immortal, the curse eats",
+    "en_changed": false,
+    "ja": "不死身であるにもかかわらず、呪いは心を蝕む。"
+  },
+  "tooltip.soulsweapons.chaos_helm_lore_2": {
+    "en": "away at your mind. The scholar would",
+    "en_changed": false,
+    "ja": "学者は自分が何者で、"
+  },
+  "tooltip.soulsweapons.chaos_helm_lore_3": {
+    "en": "soon forget who he was and what he was",
+    "en_changed": false,
+    "ja": "何のために戦っていたのか"
+  },
+  "tooltip.soulsweapons.chaos_helm_lore_4": {
+    "en": "fighting for.",
+    "en_changed": false,
+    "ja": "すぐに忘れてしまうだろう。"
+  },
+  "tooltip.soulsweapons.chaos_orb.1": {
+    "en": "All the colors of light and dark pass through",
+    "en_changed": false,
+    "ja": "光と闇のすべての光がこのオーブを通り抜ける。"
+  },
+  "tooltip.soulsweapons.chaos_orb.2": {
+    "en": "this orb. Throw it into the sky to summon",
+    "en_changed": false,
+    "ja": "これを空に投げれば、"
+  },
+  "tooltip.soulsweapons.chaos_orb.3": {
+    "en": "deities of night and day.",
+    "en_changed": false,
+    "ja": "夜と太陽の神々を召喚することができる。"
+  },
+  "tooltip.soulsweapons.chaos_robes": {
+    "en": "Corruption",
+    "en_changed": false,
+    "ja": "腐敗"
+  },
+  "tooltip.soulsweapons.chaos_robes_description_1": {
+    "en": "- Equip to §5Wither§r all nearby Grass",
+    "en_changed": false,
+    "ja": "- 装備すると§5衰弱§rの間、"
+  },
+  "tooltip.soulsweapons.chaos_robes_description_2": {
+    "en": "and Dirt blocks for a short duration.",
+    "en_changed": false,
+    "ja": "近くのすべての草と土のブロックを枯らす。"
+  },
+  "tooltip.soulsweapons.chaos_robes_description_3": {
+    "en": "- Every 2 seconds, apply §5Wither§r to",
+    "en_changed": false,
+    "ja": "- 2秒ごとに§5衰弱§rを"
+  },
+  "tooltip.soulsweapons.chaos_robes_description_4": {
+    "en": "nearby non-player entities.",
+    "en_changed": false,
+    "ja": "近くのエンティティに適用する。"
+  },
+  "tooltip.soulsweapons.chaos_robes_lore_1": {
+    "en": "Blinded by desperation as a mortally wounded",
+    "en_changed": false,
+    "ja": "瀕死の重傷を負い、"
+  },
+  "tooltip.soulsweapons.chaos_robes_lore_2": {
+    "en": "man, all the scholar could think of was the",
+    "en_changed": false,
+    "ja": "絶望にとらわれた学者が考えたのは、"
+  },
+  "tooltip.soulsweapons.chaos_robes_lore_3": {
+    "en": "potential for immortality through his curse",
+    "en_changed": false,
+    "ja": "腐敗の呪いによって不老不死になる"
+  },
+  "tooltip.soulsweapons.chaos_robes_lore_4": {
+    "en": "of decay.",
+    "en_changed": false,
+    "ja": "可能性だけだった。"
+  },
+  "tooltip.soulsweapons.chaos_storm": {
+    "en": "Chaos Storm",
+    "en_changed": false,
+    "ja": "カオスストーム"
+  },
+  "tooltip.soulsweapons.chaos_storm_description_1": {
+    "en": "- Charge sword to unleash §cFlame Pillars§r",
+    "en_changed": false,
+    "ja": "- 剣をチャージすると、自分の周囲に"
+  },
+  "tooltip.soulsweapons.chaos_storm_description_2": {
+    "en": "randomly around you.",
+    "en_changed": false,
+    "ja": "ランダムに§c炎の柱§rを放つ。"
+  },
+  "tooltip.soulsweapons.charge": {
+    "en": "Charging",
+    "en_changed": false,
+    "ja": "チャージ"
+  },
+  "tooltip.soulsweapons.charge_bonus_damage": {
+    "en": "Empowering Essence",
+    "en_changed": false,
+    "ja": "エンパワリングエッセンス"
+  },
+  "tooltip.soulsweapons.charge_bonus_damage_1": {
+    "en": "- Having charge increases base damage to a limit.",
+    "en_changed": false,
+    "ja": "- チャージを持つと基本ダメージが限界まで増加します。"
+  },
+  "tooltip.soulsweapons.charge_description_1": {
+    "en": "- Will add §bCharge§r to weapon post hit.",
+    "en_changed": false,
+    "ja": "- ヒット後の武器に§bCharge§r を追加します。"
+  },
+  "tooltip.soulsweapons.charge_description_2": {
+    "en": "Current §bCharge %§r & §bCharge§r added post hit: ",
+    "en_changed": false,
+    "ja": "現在の §bCharge %§r および 追加された§bCharge§r: "
+  },
+  "tooltip.soulsweapons.chungus_emerald.part_1": {
+    "en": "Use on Moderately Sized Chunguses to barter with them",
+    "en_changed": false,
+    "ja": "適度な大きさのチャンガスに使用して取引する"
+  },
+  "tooltip.soulsweapons.chungus_infused": {
+    "en": "Chungus Infused",
+    "en_changed": false,
+    "ja": "チャンガス注入"
+  },
+  "tooltip.soulsweapons.chungus_infused.1": {
+    "en": "- Gain §aChungus Tonic§r effect when the item is in your",
+    "en_changed": false,
+    "ja": "・このアイテムをインベントリに入れていると"
+  },
+  "tooltip.soulsweapons.chungus_infused.2": {
+    "en": "inventory, preventing §fModerately Sized Chunguses§r from",
+    "en_changed": false,
+    "ja": "§aチャンガスの妙薬§r効果を得て、§f適度な大きさのチャンガス§rに"
+  },
+  "tooltip.soulsweapons.chungus_infused.3": {
+    "en": "attacking you (given they aren't in aggressive state)",
+    "en_changed": false,
+    "ja": "攻撃されなくなる（敵対状態でない限り）"
+  },
+  "tooltip.soulsweapons.chungus_infused.4": {
+    "en": "- Use ability keybind to give yourself §bSpeed III§r and §eHaste III§r",
+    "en_changed": false,
+    "ja": "- Use to give yourself §bSpeed III§r and §eHaste III§r"
+  },
+  "tooltip.soulsweapons.chungus_infused.5": {
+    "en": "- Use on a §fModerately Sized Chungus§r to tame it, making",
+    "en_changed": false,
+    "ja": "・§f適度な大きさのチャンガス§rに使用してテイムすると、"
+  },
+  "tooltip.soulsweapons.chungus_infused.6": {
+    "en": "it fight for you and your life",
+    "en_changed": false,
+    "ja": "あなたのために戦ってくれるようになる"
+  },
+  "tooltip.soulsweapons.chungus_infused.7": {
+    "en": "- Use to shoot out a charged Chungus head that goes",
+    "en_changed": false,
+    "ja": "Acquired through chungus bartering"
+  },
+  "tooltip.soulsweapons.chungus_infused.8": {
+    "en": "through walls and detonates after %s ticks",
+    "en_changed": false,
+    "ja": "壁を貫通し、%sティック後に爆発する"
+  },
+  "tooltip.soulsweapons.chungus_infused.9": {
+    "en": "Acquired through chungus bartering",
+    "en_changed": false,
+    "ja": "チャンガスとの取引で入手"
+  },
+  "tooltip.soulsweapons.collect_1": {
+    "en": "Press V by default to collect the souls of your bound",
+    "en_changed": false,
+    "ja": "デフォルトで V を押すと、バインドされた魂を収集できます"
+  },
+  "tooltip.soulsweapons.collect_2": {
+    "en": "summons back into your Soul Harvesting Weapon if in hand.",
+    "en_changed": false,
+    "ja": "手元にある場合は、ソウルハーベスティングウェポンに戻します。"
+  },
+  "tooltip.soulsweapons.collect_3": {
+    "en": "This includes everything from Remnants to the Soulmasses.",
+    "en_changed": false,
+    "ja": "これには、レムナントからソウルマスまでのすべてが含まれます。"
+  },
+  "tooltip.soulsweapons.crit": {
+    "en": "Mortal Will",
+    "en_changed": false,
+    "ja": "定命の意志"
+  },
+  "tooltip.soulsweapons.crit_description_1": {
+    "en": "- Thrown spear damage is §6doubled§r against",
+    "en_changed": false,
+    "ja": "- 投げ槍のダメージは残り§c体力が20%§ｒ以下の"
+  },
+  "tooltip.soulsweapons.crit_description_2": {
+    "en": "targets with less than §c20% Health§r left.",
+    "en_changed": false,
+    "ja": "対象に対して§62倍§rになる。"
+  },
+  "tooltip.soulsweapons.demon_chunk.part_1": {
+    "en": "Use on the Blackstone Pedestal to summon a long, lost king",
+    "en_changed": false,
+    "ja": "ブラックストーンの台座に使用し、長らく失われし王を召喚する"
+  },
+  "tooltip.soulsweapons.demon_heart.part_1": {
+    "en": "At first contact, the ancient race befriended",
+    "en_changed": false,
+    "ja": "最初に接触したとき、古代の種族は"
+  },
+  "tooltip.soulsweapons.demon_heart.part_2": {
+    "en": "the demons, knowing only in secret how",
+    "en_changed": false,
+    "ja": "魔族と友好的になったが、魔族の本当の力が"
+  },
+  "tooltip.soulsweapons.demon_heart.part_3": {
+    "en": "powerful the demon heart truly was.",
+    "en_changed": false,
+    "ja": "どれほど強力なものであるかは密かにしか知られていなかった。"
+  },
+  "tooltip.soulsweapons.detonate_spears": {
+    "en": "Draupnir's Wail",
+    "en_changed": false,
+    "ja": "ドラウプニルの嘆き"
+  },
+  "tooltip.soulsweapons.detonate_spears_description_1": {
+    "en": "- Press ability keybind with this in hand to strike the ground,",
+    "en_changed": false,
+    "ja": "- これを持った状態でアビリティ・キーバインドを押すと地面を攻撃し、"
+  },
+  "tooltip.soulsweapons.detonate_spears_description_2": {
+    "en": "damaging all nearby mobs and detonating all previously",
+    "en_changed": false,
+    "ja": "近くにいる全てのMobにダメージを与え、爆発力を持つ§6ドラウプニルの槍§rが存在する場合、"
+  },
+  "tooltip.soulsweapons.detonate_spears_description_3": {
+    "en": "thrown §6Draupnir Spears§r that exist with explosion power ",
+    "en_changed": false,
+    "ja": "以前に投げられた全ての§6ドラウプニルの槍§§rを爆発させる。 "
+  },
+  "tooltip.soulsweapons.detonate_spears_description_4": {
+    "en": "At power level over 2, all nearby targets are",
+    "en_changed": false,
+    "ja": "パワーレベルが2を超えると、"
+  },
+  "tooltip.soulsweapons.detonate_spears_description_5": {
+    "en": "affected by §3Weakness§r as well.",
+    "en_changed": false,
+    "ja": "近くにいる全ての対象に§3Weakness§rの効果も与える。"
+  },
+  "tooltip.soulsweapons.detonate_spears_description_6": {
+    "en": "- Pressing while sneaking summons 8 §6Draupnir Spears§r from",
+    "en_changed": false,
+    "ja": "- スニーキング中に押すと、プレイヤーの周囲に"
+  },
+  "tooltip.soulsweapons.detonate_spears_description_7": {
+    "en": "the sky around the player instead.",
+    "en_changed": false,
+    "ja": "8本の §6ドラウプニルの槍§r を召喚します。"
+  },
+  "tooltip.soulsweapons.disable_heal": {
+    "en": "Thousand Cuts",
+    "en_changed": false,
+    "ja": "サウザンドカット"
+  },
+  "tooltip.soulsweapons.disable_heal_description_1": {
+    "en": "- Post hit will inflict §5Cursed Wounds§r, making",
+    "en_changed": false,
+    "ja": "- 命中後は§5Cursed Wounds§rを与え、"
+  },
+  "tooltip.soulsweapons.disable_heal_description_2": {
+    "en": "the target unable to heal for said time.",
+    "en_changed": false,
+    "ja": "対象はその間回復できなくなる。"
+  },
+  "tooltip.soulsweapons.disabled": {
+    "en": "§4Disabled§r",
+    "en_changed": false,
+    "ja": "§4無効§r"
+  },
+  "tooltip.soulsweapons.doom": {
+    "en": "Raw Hell Energy",
+    "en_changed": false,
+    "ja": "地獄の原始エネルギー"
+  },
+  "tooltip.soulsweapons.doom_description_1": {
+    "en": "- Has massive attack damage for the next",
+    "en_changed": false,
+    "ja": "- 次の攻撃に大ダメージを与え"
+  },
+  "tooltip.soulsweapons.doom_description_2": {
+    "en": "strike, then will go on cooldown.",
+    "en_changed": false,
+    "ja": "その後クールダウンに入ります。"
+  },
+  "tooltip.soulsweapons.doom_description_3": {
+    "en": "- Cooldown is reduced in the Nether",
+    "en_changed": false,
+    "ja": "・ネザーではクールダウンが短縮される"
+  },
+  "tooltip.soulsweapons.double_edged": {
+    "en": "Double Edged",
+    "en_changed": false,
+    "ja": "両刃"
+  },
+  "tooltip.soulsweapons.double_edged_description": {
+    "en": "",
+    "en_changed": false,
+    "ja": ""
+  },
+  "tooltip.soulsweapons.dragon_staff": {
+    "en": "Purified Mist",
+    "en_changed": false,
+    "ja": "浄化されたミスト"
+  },
+  "tooltip.soulsweapons.dragon_staff_description_1": {
+    "en": "- Shoot projectile that spawns §5Purified Dragon Mist§r.",
+    "en_changed": false,
+    "ja": "- §5浄化されたドラゴンミスト§rを生成する発射物を発射します。"
+  },
+  "tooltip.soulsweapons.dragon_staff_description_2": {
+    "en": "The mist will damage mobs, while healing players.",
+    "en_changed": false,
+    "ja": "ミストはMobにダメージを与え、プレイヤーを回復します。"
+  },
+  "tooltip.soulsweapons.dragons_bane": {
+    "en": "Dragon's Scourge",
+    "en_changed": false,
+    "ja": "竜の懲罰"
+  },
+  "tooltip.soulsweapons.dragons_bane.1": {
+    "en": "- Deal %s more damage against dragons",
+    "en_changed": false,
+    "ja": "・ドラゴンに対して%s多くダメージを与える"
+  },
+  "tooltip.soulsweapons.dragons_bane.2": {
+    "en": "Scales with Sweeping Edge level",
+    "en_changed": false,
+    "ja": "ダメージ耐性低下のレベルに応じて上昇する"
+  },
+  "tooltip.soulsweapons.draugr_info.part_1": {
+    "en": "Use on the Old Moon Altar to fight the Old Champion once again",
+    "en_changed": false,
+    "ja": "古の月の祭壇に使用し、古の勇者と再び戦う"
+  },
+  "tooltip.soulsweapons.early_combat": {
+    "en": "Shadow Step",
+    "en_changed": false,
+    "ja": "シャドウステップ"
+  },
+  "tooltip.soulsweapons.early_combat_description_1": {
+    "en": "- If not on cooldown, post hit, gain movement speed",
+    "en_changed": false,
+    "ja": "- クールダウン中でなければ、ヒット後、"
+  },
+  "tooltip.soulsweapons.early_combat_description_2": {
+    "en": "and bonus damage for this weapon.",
+    "en_changed": false,
+    "ja": "この武器の移動速度とボーナスダメージを得る。"
+  },
+  "tooltip.soulsweapons.early_combat_description_3": {
+    "en": "Time can be changed in config. Current time in seconds: ",
+    "en_changed": false,
+    "ja": "時間は設定で変更できます。現在の時刻（秒）："
+  },
+  "tooltip.soulsweapons.empowered": {
+    "en": "Empowered attacks left: ",
+    "en_changed": false,
+    "ja": "残りの強化攻撃: "
+  },
+  "tooltip.soulsweapons.essence_of_eventide.part_1": {
+    "en": "You feel a strong sense of longing, as if it",
+    "en_changed": false,
+    "ja": "何かに戻りたいと切望しているかのような、"
+  },
+  "tooltip.soulsweapons.essence_of_eventide.part_2": {
+    "en": "desperately wants to return to something.",
+    "en_changed": false,
+    "ja": "強い憧れを感じる。"
+  },
+  "tooltip.soulsweapons.essence_of_eventide.part_3": {
+    "en": "Perhaps bringing it to the Old Moon Altar",
+    "en_changed": false,
+    "ja": "もしかすると、これを古の月の祭壇に持って行けば"
+  },
+  "tooltip.soulsweapons.essence_of_eventide.part_4": {
+    "en": "may do something...",
+    "en_changed": false,
+    "ja": "何か起こるかもしれない…"
+  },
+  "tooltip.soulsweapons.essence_of_luminescence.part_1": {
+    "en": "The old champion could only listen in",
+    "en_changed": false,
+    "ja": "古の王者は、人々が未知の存在によって"
+  },
+  "tooltip.soulsweapons.essence_of_luminescence.part_2": {
+    "en": "horror from his tomb as his people were",
+    "en_changed": false,
+    "ja": "虐殺されるのを、墓の中から"
+  },
+  "tooltip.soulsweapons.essence_of_luminescence.part_3": {
+    "en": "slaughtered by unknown entities.",
+    "en_changed": false,
+    "ja": "恐怖におののきながら聞くことしかできなかった。"
+  },
+  "tooltip.soulsweapons.fast_pull": {
+    "en": "Swift Draw",
+    "en_changed": false,
+    "ja": "スウィフトドロー"
+  },
+  "tooltip.soulsweapons.fast_pull_1": {
+    "en": "- Pull speed is increased for this weapon.",
+    "en_changed": false,
+    "ja": "- この武器の引くスピードが増加します。"
+  },
+  "tooltip.soulsweapons.fast_pull_2": {
+    "en": "- Pull speed is increased for this weapon by ",
+    "en_changed": false,
+    "ja": "- この武器の引くスピードは次のように増加します。 "
+  },
+  "tooltip.soulsweapons.featherlight": {
+    "en": "Delicate Dragonglass",
+    "en_changed": false,
+    "ja": "繊細なドラゴングラス"
+  },
+  "tooltip.soulsweapons.featherlight_description_1": {
+    "en": "- Inscribed runes makes the weapon light, resulting in high",
+    "en_changed": false,
+    "ja": "- 刻まれたルーンによって武器が軽くなり、"
+  },
+  "tooltip.soulsweapons.featherlight_description_2": {
+    "en": "attack speed while gaining the benefits of a heavy greatsword.",
+    "en_changed": false,
+    "ja": "重い大剣の利点を獲得しつつ、攻撃速度が速くなる。"
+  },
+  "tooltip.soulsweapons.final_wounds": {
+    "en": "The Dagger of Final Wounds",
+    "en_changed": false,
+    "ja": "最期の傷の短剣"
+  },
+  "tooltip.soulsweapons.final_wounds.1": {
+    "en": "- There is a %s chance to deal bonus damage equal",
+    "en_changed": false,
+    "ja": "・%sの確率で、対象の欠損HPに等しい"
+  },
+  "tooltip.soulsweapons.final_wounds.2": {
+    "en": "to the targets missing health, capped at %s",
+    "en_changed": false,
+    "ja": "追加ダメージを与える（上限%s）"
+  },
+  "tooltip.soulsweapons.final_wounds.3": {
+    "en": "Chance reduced to %s to targets with over %d max health",
+    "en_changed": false,
+    "ja": "最大HPが%dを超える対象には確率が%sに低下する"
+  },
+  "tooltip.soulsweapons.final_wounds.4": {
+    "en": "- There is a %s chance to instantly kill the target",
+    "en_changed": false,
+    "ja": "・%sの確率で対象を即死させる"
+  },
+  "tooltip.soulsweapons.final_wounds.5": {
+    "en": "Chance reduced to %s to targets with over %d max health",
+    "en_changed": false,
+    "ja": "最大HPが%dを超える対象には確率が%sに低下する"
+  },
+  "tooltip.soulsweapons.firethorns": {
+    "en": "Firethorns",
+    "en_changed": false,
+    "ja": "炎の棘"
+  },
+  "tooltip.soulsweapons.firethorns.1": {
+    "en": "- Getting attacked while wielding the weapon has a chance",
+    "en_changed": false,
+    "ja": "・この武器を持っている間に攻撃されると、確率で"
+  },
+  "tooltip.soulsweapons.firethorns.2": {
+    "en": "to damage the attacker and set it on fire",
+    "en_changed": false,
+    "ja": "攻撃者にダメージを与え発火させる"
+  },
+  "tooltip.soulsweapons.flame_enraged": {
+    "en": "My Only Chance",
+    "en_changed": false,
+    "ja": "唯一のチャンス"
+  },
+  "tooltip.soulsweapons.flame_enraged_description": {
+    "en": "- Gain §4Strength§r when on §cFire§r post hit.",
+    "en_changed": false,
+    "ja": "- §c火炎§r ヒット後、§4攻撃力上昇§r を獲得します。"
+  },
+  "tooltip.soulsweapons.flameburst": {
+    "en": "Flameburst",
+    "en_changed": false,
+    "ja": "フレイムバースト"
+  },
+  "tooltip.soulsweapons.flameburst.1": {
+    "en": "- Use to summon §6Flame Pillars§r in a path ahead, leaving",
+    "en_changed": false,
+    "ja": "・使用すると前方の経路に§6炎の柱§rを召喚し、"
+  },
+  "tooltip.soulsweapons.flameburst.2": {
+    "en": "behind patches of §fMolten Metal§r, dealing fire damage",
+    "en_changed": false,
+    "ja": "§f溶けた金属§rの跡を残し、火炎ダメージを与えて"
+  },
+  "tooltip.soulsweapons.flameburst.3": {
+    "en": "and disabling wielded shields of entities walking over it",
+    "en_changed": false,
+    "ja": "その上を歩くエンティティが装備する盾を無効化する"
+  },
+  "tooltip.soulsweapons.freeze": {
+    "en": "Frost Runes",
+    "en_changed": false,
+    "ja": "フロストルーン"
+  },
+  "tooltip.soulsweapons.freeze_description": {
+    "en": "- Apply §bPermafrost§r on enemies post hit.",
+    "en_changed": false,
+    "ja": "- ヒット後の敵に§b永久凍結§r を適用します。"
+  },
+  "tooltip.soulsweapons.freyr_sword": {
+    "en": "Unburrowed Light",
+    "en_changed": false,
+    "ja": "消えない光"
+  },
+  "tooltip.soulsweapons.freyr_sword_description_1": {
+    "en": "- Use to summon the §bSword of Freyr§r to fight",
+    "en_changed": false,
+    "ja": "・使用すると§bフレイの剣§rを召喚し、"
+  },
+  "tooltip.soulsweapons.freyr_sword_description_2": {
+    "en": "by your side. Press %s or right click the",
+    "en_changed": false,
+    "ja": "あなたの傍らで共に戦う。%sを押すか、剣を"
+  },
+  "tooltip.soulsweapons.freyr_sword_description_3": {
+    "en": "sword to return the item to yourself. Press",
+    "en_changed": false,
+    "ja": "右クリックしてアイテムを自分に戻す。"
+  },
+  "tooltip.soulsweapons.freyr_sword_description_4": {
+    "en": "%s to switch between stationary & following.",
+    "en_changed": false,
+    "ja": "%sで静止と追従を切り替える。"
+  },
+  "tooltip.soulsweapons.freyr_sword_note_1": {
+    "en": "Only one Freyr Sword entity may excist at a time.",
+    "en_changed": false,
+    "ja": "フレイの剣エンティティは一度に1体しか存在できない。"
+  },
+  "tooltip.soulsweapons.freyr_sword_note_2": {
+    "en": "Quitting the game will permanently place it on that",
+    "en_changed": false,
+    "ja": "ゲームを終了すると、それはその場所に"
+  },
+  "tooltip.soulsweapons.freyr_sword_note_3": {
+    "en": "spot until someone picks it up and bounds to it again.",
+    "en_changed": false,
+    "ja": "誰かが拾って再び結びつけるまで永続的に留まる。"
+  },
+  "tooltip.soulsweapons.frost_moon": {
+    "en": "Frost Moon",
+    "en_changed": false,
+    "ja": "霜の月"
+  },
+  "tooltip.soulsweapons.frost_moon.1": {
+    "en": "- Use ability keybind to give yourself §3Frost Moon§r effect,",
+    "en_changed": false,
+    "ja": "・アビリティキーを使用すると自身に§3霜の月§r効果を付与し、"
+  },
+  "tooltip.soulsweapons.frost_moon.2": {
+    "en": "making you immune to freezing and powdered snow",
+    "en_changed": false,
+    "ja": "凍結と粉雪への免疫を得る"
+  },
+  "tooltip.soulsweapons.frost_moon.3": {
+    "en": "- While having §3Frost Moon§r effect, use the greatsword",
+    "en_changed": false,
+    "ja": "・§3霜の月§r効果中、この大剣を使用すると"
+  },
+  "tooltip.soulsweapons.frost_moon.4": {
+    "en": "to shoot out §3Moonlight Beams§r that apply §bPermafrost§r",
+    "en_changed": false,
+    "ja": "§3月光の光線§rを放ち、§b永久凍土§rを付与する"
+  },
+  "tooltip.soulsweapons.fury": {
+    "en": "Fury",
+    "en_changed": false,
+    "ja": "フューリー"
+  },
+  "tooltip.soulsweapons.fury_description": {
+    "en": "- Gain progressively more §6Haste§r post hit.",
+    "en_changed": false,
+    "ja": "- ヒット後の§6ヘイスト§r を徐々に獲得します。"
+  },
+  "tooltip.soulsweapons.galeforce": {
+    "en": "Cloudburst",
+    "en_changed": false,
+    "ja": "クラウドバースト"
+  },
+  "tooltip.soulsweapons.galeforce_description_1": {
+    "en": "- Grants §fSpeed§r after firing.",
+    "en_changed": false,
+    "ja": "- 発射後に§f移動速度上昇§rを付与します。"
+  },
+  "tooltip.soulsweapons.galeforce_description_2": {
+    "en": "- Press ability keybind to §fDash§r a direction,",
+    "en_changed": false,
+    "ja": "- キーバインド機能を押して §fDash§r 方向に移動します。"
+  },
+  "tooltip.soulsweapons.galeforce_description_3": {
+    "en": "firing an arrow at the player's last attacked",
+    "en_changed": false,
+    "ja": "最後に攻撃したターゲットに矢を放ち、"
+  },
+  "tooltip.soulsweapons.galeforce_description_4": {
+    "en": "target, dealing up to §c100%§r more damage based",
+    "en_changed": false,
+    "ja": "残り体力に応じて最大 §c100%§r の追加ダメージを与える"
+  },
+  "tooltip.soulsweapons.galeforce_description_5": {
+    "en": "on the target's missing health. If no target",
+    "en_changed": false,
+    "ja": "ターゲットがいない場合、"
+  },
+  "tooltip.soulsweapons.galeforce_description_6": {
+    "en": "is present, shoots an arrow in front instead.",
+    "en_changed": false,
+    "ja": "代わりに前方に矢を放つ。"
+  },
+  "tooltip.soulsweapons.ghost_glaive": {
+    "en": "Spectral Glaive",
+    "en_changed": false,
+    "ja": "幽鬼のグレイヴ"
+  },
+  "tooltip.soulsweapons.ghost_glaive.1": {
+    "en": "- Use to throw out a spectral glaive that goes",
+    "en_changed": false,
+    "ja": "・使用すると幽鬼のグレイヴを投げつけ、"
+  },
+  "tooltip.soulsweapons.ghost_glaive.2": {
+    "en": "through walls, damaging and applying %s",
+    "en_changed": false,
+    "ja": "壁を貫通しながらダメージを与え、通過した対象に"
+  },
+  "tooltip.soulsweapons.ghost_glaive.3": {
+    "en": "posture loss to targets it flies through",
+    "en_changed": false,
+    "ja": "体勢崩しを%s付与する"
+  },
+  "tooltip.soulsweapons.ghost_summoner": {
+    "en": "Children of the Grave",
+    "en_changed": false,
+    "ja": "墓の子供たち"
+  },
+  "tooltip.soulsweapons.ghost_summoner_description": {
+    "en": "- May raise §3Remnant§r companion when killing undead.",
+    "en_changed": false,
+    "ja": "- アンデッドを倒すと§3レムナント§r コンパニオンが発生する可能性があります。"
+  },
+  "tooltip.soulsweapons.glaive_dance": {
+    "en": "Glaive Dance",
+    "en_changed": false,
+    "ja": "グレイヴダンス"
+  },
+  "tooltip.soulsweapons.glaive_dance.1": {
+    "en": "- Attacking entities grants stacks of §fBlade Dance§r",
+    "en_changed": false,
+    "ja": "・エンティティを攻撃すると§f刃の舞§rのスタックを得る"
+  },
+  "tooltip.soulsweapons.glaive_dance.2": {
+    "en": "- Getting hit §creduces§r stacks of §fBlade Dance§r by 1",
+    "en_changed": false,
+    "ja": "・被弾すると§f刃の舞§rのスタックが1§c減少§rする"
+  },
+  "tooltip.soulsweapons.glaive_dance.3": {
+    "en": "- Stacks of §fBlade Dance§r increase attack speed and",
+    "en_changed": false,
+    "ja": "・§f刃の舞§rのスタックは、この武器の攻撃速度と"
+  },
+  "tooltip.soulsweapons.glaive_dance.4": {
+    "en": "damage for this weapon",
+    "en_changed": false,
+    "ja": "ダメージを上昇させる"
+  },
+  "tooltip.soulsweapons.glaive_dance.5": {
+    "en": "- At %s stacks, gain §fResistance§r and §eAbsorption§r",
+    "en_changed": false,
+    "ja": "・%sスタックで§f耐性§rと§e衝撃吸収§rを得る"
+  },
+  "tooltip.soulsweapons.glaive_dance.6": {
+    "en": "every %s seconds when not having §fCooldown§r effect",
+    "en_changed": false,
+    "ja": "every %s seconds when not having §fCooldown§r effect."
+  },
+  "tooltip.soulsweapons.glaive_dance.7": {
+    "en": "Every 3rd attack also causes an AOE sweep around you",
+    "en_changed": false,
+    "ja": "3回目の攻撃ごとに、自身の周囲に範囲薙ぎ払いも発生する"
+  },
+  "tooltip.soulsweapons.grand_skyfall": {
+    "en": "Grand Skyfall",
+    "en_changed": false,
+    "ja": "グランド スカイフォール"
+  },
+  "tooltip.soulsweapons.grand_skyfall_description_1": {
+    "en": "- Use in off-hand to §3Riptide§r the user,",
+    "en_changed": false,
+    "ja": "- ユーザーの §3Riptide§r に対してオフハンドで使用する、"
+  },
+  "tooltip.soulsweapons.grand_skyfall_description_2": {
+    "en": "then upon landing, smash the ground, damaging",
+    "en_changed": false,
+    "ja": "着地後、地面を叩きつけ、落下距離に応じて"
+  },
+  "tooltip.soulsweapons.grand_skyfall_description_3": {
+    "en": "all mobs in a radius based on falling distance.",
+    "en_changed": false,
+    "ja": "半径内のすべてのモブにダメージを与える。"
+  },
+  "tooltip.soulsweapons.gun_bullets_used": {
+    "en": "Bullets needed: ",
+    "en_changed": false,
+    "ja": "必要な弾丸: "
+  },
+  "tooltip.soulsweapons.gun_cooldown": {
+    "en": "Cooldown: ",
+    "en_changed": false,
+    "ja": "クールダウン： "
+  },
+  "tooltip.soulsweapons.gun_damage": {
+    "en": "Projectile damage: ",
+    "en_changed": false,
+    "ja": "投射物のダメージ: "
+  },
+  "tooltip.soulsweapons.gun_max_use_time": {
+    "en": "Max use time: ",
+    "en_changed": false,
+    "ja": "最大使用時間: "
+  },
+  "tooltip.soulsweapons.gun_posture_loss": {
+    "en": "Posture Loss applied per projectile: ",
+    "en_changed": false,
+    "ja": "発射ごとに適用される減衰: "
+  },
+  "tooltip.soulsweapons.gun_posture_loss_on_players": {
+    "en": "Only %s of it is applied on players",
+    "en_changed": false,
+    "ja": "プレイヤーにはその%sのみが適用される"
+  },
+  "tooltip.soulsweapons.haste": {
+    "en": "You're Mine",
+    "en_changed": false,
+    "ja": "あなたは私のもの"
+  },
+  "tooltip.soulsweapons.haste_description": {
+    "en": "- §9Sweeping Edge§r increases §6Haste§r cap.",
+    "en_changed": false,
+    "ja": "- §9スウィーピングエッジ§rは§6ヘイスト§rの上限を増加させます。"
+  },
+  "tooltip.soulsweapons.heavy_throw": {
+    "en": "Heavy Throw",
+    "en_changed": false,
+    "ja": "強投"
+  },
+  "tooltip.soulsweapons.heavy_throw_description": {
+    "en": "- Throw the axe to §bPermafrost§r all mobs hit.",
+    "en_changed": false,
+    "ja": "- 斧を永久凍結状態の敵に投げると、すべてのMobにヒットします。"
+  },
+  "tooltip.soulsweapons.heavy_weapon": {
+    "en": "Ultra Heavy",
+    "en_changed": false,
+    "ja": "ウルトラヘビー"
+  },
+  "tooltip.soulsweapons.heavy_weapon_description_1": {
+    "en": "- Gain §6Haste§r post hit while having §4Strength§r effect.",
+    "en_changed": false,
+    "ja": "- §4攻撃力上昇§r 効果を持ちながら、ヒット後に§6ヘイスト§r を獲得します。"
+  },
+  "tooltip.soulsweapons.heavy_weapon_description_2": {
+    "en": "- Landing with §fCalculated Fall§r effect triggers a",
+    "en_changed": false,
+    "ja": "- §f計算された落下§r 効果で着地すると、"
+  },
+  "tooltip.soulsweapons.heavy_weapon_description_3": {
+    "en": "unique ground detonation based on held weapon.",
+    "en_changed": false,
+    "ja": "手にした武器に応じた固有の爆発が起きる。"
+  },
+  "tooltip.soulsweapons.heavy_weapon_description_4": {
+    "en": "- Apply %s §fPosture Loss§r post hit.",
+    "en_changed": false,
+    "ja": "・命中後、§f体勢崩し§rを%s付与する。"
+  },
+  "tooltip.soulsweapons.heavy_weapon_description_5": {
+    "en": "- This weapon disables shields.",
+    "en_changed": false,
+    "ja": "・この武器は盾を無効化する。"
+  },
+  "tooltip.soulsweapons.infinity": {
+    "en": "Infinity",
+    "en_changed": false,
+    "ja": "無限"
+  },
+  "tooltip.soulsweapons.infinity_description": {
+    "en": "- Item is not lost when thrown.",
+    "en_changed": false,
+    "ja": "- 投げてもアイテムは失われません。"
+  },
+  "tooltip.soulsweapons.keybind_ability": {
+    "en": "Ability Keybind: ",
+    "en_changed": false,
+    "ja": "アビリティキーバインド: "
+  },
+  "tooltip.soulsweapons.life_guard": {
+    "en": "Life Guard",
+    "en_changed": false,
+    "ja": "ライフガード"
+  },
+  "tooltip.soulsweapons.life_guard.1": {
+    "en": "- %s of damage taken damages the item",
+    "en_changed": false,
+    "ja": "・受けたダメージの%sは、使用者ではなく"
+  },
+  "tooltip.soulsweapons.life_guard.2": {
+    "en": "instead of the user",
+    "en_changed": false,
+    "ja": "アイテムにダメージを与える"
+  },
+  "tooltip.soulsweapons.life_guard.3": {
+    "en": "- Upon taking lethal damage and while holding",
+    "en_changed": false,
+    "ja": "・致死ダメージを受けた時、これを持っていると"
+  },
+  "tooltip.soulsweapons.life_guard.4": {
+    "en": "this, there is a %s chance to negate all",
+    "en_changed": false,
+    "ja": "%sの確率で全てのダメージを無効化し、"
+  },
+  "tooltip.soulsweapons.life_guard.5": {
+    "en": "damage and cause an explosion around you",
+    "en_changed": false,
+    "ja": "自身の周囲に爆発を引き起こす"
+  },
+  "tooltip.soulsweapons.life_guard.6": {
+    "en": "This damages the stack by an additional %s",
+    "en_changed": false,
+    "ja": "これによりスタックに追加で%sのダメージを与える"
+  },
+  "tooltip.soulsweapons.life_steal": {
+    "en": "Life Steal",
+    "en_changed": false,
+    "ja": "ライフスティール"
+  },
+  "tooltip.soulsweapons.life_steal_description": {
+    "en": "- §cHeal§r every hit if item is not on cooldown",
+    "en_changed": false,
+    "ja": "- アイテムがクールダウン中でない場合、すべてのヒットを§cヒール§r"
+  },
+  "tooltip.soulsweapons.lightbringer": {
+    "en": "Lightbringer",
+    "en_changed": false,
+    "ja": "ライトブリンガー"
+  },
+  "tooltip.soulsweapons.lightbringer.1": {
+    "en": "- While holding the weapon, become immune to ",
+    "en_changed": false,
+    "ja": "・この武器を持っている間、"
+  },
+  "tooltip.soulsweapons.lightbringer.2": {
+    "en": "§1Darkness & Blindness§r, and instead gain",
+    "en_changed": false,
+    "ja": "§1暗闇と盲目§rへの免疫を得て、代わりに"
+  },
+  "tooltip.soulsweapons.lightbringer.3": {
+    "en": "§bSpeed, Night Vision & Strength§r",
+    "en_changed": false,
+    "ja": "§bSpeed、暗視、筋力§rを得る"
+  },
+  "tooltip.soulsweapons.lightbringer.4": {
+    "en": "Crawl out of the darkness, let the light guide you.",
+    "en_changed": false,
+    "ja": "闇から這い出よ、光に導かれよ。"
+  },
+  "tooltip.soulsweapons.lightbringer.5": {
+    "en": "In memory of Axel Herman.",
+    "en_changed": false,
+    "ja": "Axel Hermanを偲んで。"
+  },
+  "tooltip.soulsweapons.lightning": {
+    "en": "Lightning Call",
+    "en_changed": false,
+    "ja": "ライトニングコール"
+  },
+  "tooltip.soulsweapons.lightning_description_1": {
+    "en": "- Summon §eLightning§r on all nearby",
+    "en_changed": false,
+    "ja": "- 近くのすべてに§eLightning§rを召喚します"
+  },
+  "tooltip.soulsweapons.lightning_description_2": {
+    "en": "mobs when used off-hand.",
+    "en_changed": false,
+    "ja": "オフハンドで使用した場合のモブ。"
+  },
+  "tooltip.soulsweapons.lord_soul_dark.part_1": {
+    "en": "The last will of the old champion resides",
+    "en_changed": false,
+    "ja": "古き王者の最後の意志が"
+  },
+  "tooltip.soulsweapons.lord_soul_dark.part_2": {
+    "en": "in this soul.",
+    "en_changed": false,
+    "ja": "この魂に宿っている。 "
+  },
+  "tooltip.soulsweapons.lord_soul_dark.part_3": {
+    "en": "§o'Put me back. Let me protect my people.'§r",
+    "en_changed": false,
+    "ja": "§o「俺を戻せ。仲間を守らせてくれ」§r"
+  },
+  "tooltip.soulsweapons.lord_soul_day_stalker.part_1": {
+    "en": "Deity of the daylight. Long ago, a group",
+    "en_changed": false,
+    "ja": "太陽の神。 "
+  },
+  "tooltip.soulsweapons.lord_soul_day_stalker.part_2": {
+    "en": "of ancients prayed to her and her sister.",
+    "en_changed": false,
+    "ja": "はるか昔、古代の人々が彼女とその姉妹に祈りを捧げた。"
+  },
+  "tooltip.soulsweapons.lord_soul_night_prowler.part_1": {
+    "en": "Deity of night and dark. She promised",
+    "en_changed": false,
+    "ja": "夜と闇の神。"
+  },
+  "tooltip.soulsweapons.lord_soul_night_prowler.part_2": {
+    "en": "godhood if she was summoned. Destruction",
+    "en_changed": false,
+    "ja": "彼女は、召喚されれば神性を得ることを約束した。"
+  },
+  "tooltip.soulsweapons.lord_soul_night_prowler.part_3": {
+    "en": "and annihilation was what she gave.",
+    "en_changed": false,
+    "ja": "彼女が与えたのは破壊と消滅だった。"
+  },
+  "tooltip.soulsweapons.lord_soul_purple.part_1": {
+    "en": "A rare form of souls, thought to be extinct.",
+    "en_changed": false,
+    "ja": "絶滅したと考えられている珍しい形の魂。"
+  },
+  "tooltip.soulsweapons.lord_soul_purple.part_2": {
+    "en": "It's dark, but balanced color, suggests",
+    "en_changed": false,
+    "ja": "暗く、しかしバランスの取れた色は、"
+  },
+  "tooltip.soulsweapons.lord_soul_purple.part_3": {
+    "en": "the user has lived for centuries.",
+    "en_changed": false,
+    "ja": "使い手が何世紀も生きてきたことを示唆している。"
+  },
+  "tooltip.soulsweapons.lord_soul_red.part_1": {
+    "en": "Soul of the old, forgotten demon king. Even",
+    "en_changed": false,
+    "ja": "忘れ去られた古き魔王の魂。"
+  },
+  "tooltip.soulsweapons.lord_soul_red.part_2": {
+    "en": "when the heart was cursed with decay, his",
+    "en_changed": false,
+    "ja": "その精神が崩壊の呪いをかけられても、"
+  },
+  "tooltip.soulsweapons.lord_soul_red.part_3": {
+    "en": "soul never gave in as his undying hatred",
+    "en_changed": false,
+    "ja": "彼の魂は決して屈することなく、"
+  },
+  "tooltip.soulsweapons.lord_soul_red.part_4": {
+    "en": "for revenge still lingers on.",
+    "en_changed": false,
+    "ja": "復讐への不滅の憎悪は今なお続いている。"
+  },
+  "tooltip.soulsweapons.lord_soul_rose.part_1": {
+    "en": "A combination of many lost souls. What is",
+    "en_changed": false,
+    "ja": "多くの失われた魂の集合体。"
+  },
+  "tooltip.soulsweapons.lord_soul_rose.part_2": {
+    "en": "strange is how many of these souls are",
+    "en_changed": false,
+    "ja": "しかし、不思議なのは"
+  },
+  "tooltip.soulsweapons.lord_soul_rose.part_3": {
+    "en": "of the demon kind.",
+    "en_changed": false,
+    "ja": "その魂の多くが魔族の類であることだ。"
+  },
+  "tooltip.soulsweapons.lord_soul_void.part_1": {
+    "en": "Soul of an ancient one, corrupted by dark",
+    "en_changed": false,
+    "ja": "邪悪な魂のエネルギーに蝕まれた古代の魂は、"
+  },
+  "tooltip.soulsweapons.lord_soul_void.part_2": {
+    "en": "soul energy that would turn any sane soul to",
+    "en_changed": false,
+    "ja": "まともな魂であれば、時間の経過を感じさせない"
+  },
+  "tooltip.soulsweapons.lord_soul_void.part_3": {
+    "en": "a mindless husk, immune to the passage of time.",
+    "en_changed": false,
+    "ja": "心のない抜け殻と化してしまう。"
+  },
+  "tooltip.soulsweapons.lord_soul_white.part_1": {
+    "en": "True soul of the old champion. So",
+    "en_changed": false,
+    "ja": "古の英雄の真の魂。"
+  },
+  "tooltip.soulsweapons.lord_soul_white.part_2": {
+    "en": "powerful that it shattered the ",
+    "en_changed": false,
+    "ja": "その力は、魂を収めたアーケンストーンを"
+  },
+  "tooltip.soulsweapons.lord_soul_white.part_3": {
+    "en": "Arkenstone containing it.",
+    "en_changed": false,
+    "ja": "粉々にするほどだった。"
+  },
+  "tooltip.soulsweapons.lost_soul.part_1": {
+    "en": "It didn't take long for the discovery",
+    "en_changed": false,
+    "ja": "古代人が地下に足を踏み入れてから、"
+  },
+  "tooltip.soulsweapons.lost_soul.part_2": {
+    "en": "of soul energy after the ancients",
+    "en_changed": false,
+    "ja": "魂のエネルギーが発見されるまでに"
+  },
+  "tooltip.soulsweapons.lost_soul.part_3": {
+    "en": "traversed into the basal.",
+    "en_changed": false,
+    "ja": "そう時間はかからなかった。"
+  },
+  "tooltip.soulsweapons.lost_soul.part_4": {
+    "en": "There is an altar that seems to crave",
+    "en_changed": false,
+    "ja": "この力に似た何かを渇望しているらしい"
+  },
+  "tooltip.soulsweapons.lost_soul.part_5": {
+    "en": "something akin to this power...",
+    "en_changed": false,
+    "ja": "祭壇が存在する…"
+  },
+  "tooltip.soulsweapons.lucky": {
+    "en": "Lucky Rolls",
+    "en_changed": false,
+    "ja": "ラッキーロール"
+  },
+  "tooltip.soulsweapons.lucky_description_1": {
+    "en": "- §aLuck§r attribute increases chances for better rolls.",
+    "en_changed": false,
+    "ja": "・§a幸運§r属性は、より良い結果が出る確率を上昇させる。"
+  },
+  "tooltip.soulsweapons.luminate": {
+    "en": "Luminescence",
+    "en_changed": false,
+    "ja": "発光"
+  },
+  "tooltip.soulsweapons.luminate_description": {
+    "en": "- Lights up when hostiles are around",
+    "en_changed": false,
+    "ja": "- 敵が近くにいると発光します"
+  },
+  "tooltip.soulsweapons.lunar_herald": {
+    "en": "Herald of Moonlight",
+    "en_changed": false,
+    "ja": "月光の伝令"
+  },
+  "tooltip.soulsweapons.lunar_herald_description_1": {
+    "en": "- Use to gain the §dLunar Herald§r effect. Press ",
+    "en_changed": false,
+    "ja": "- §dLunar Herald§r 効果を得るために使用します。 "
+  },
+  "tooltip.soulsweapons.lunar_herald_description_2": {
+    "en": "to shoot moonlight beams with the effect.",
+    "en_changed": false,
+    "ja": "エフェクト付きの月光ビームを発射します。"
+  },
+  "tooltip.soulsweapons.lunar_herald_no_charge_1": {
+    "en": "Having the Lunar Herald effect removes the need",
+    "en_changed": false,
+    "ja": "Lunar Heraldの効果を持つことで、チャージが不要になり、"
+  },
+  "tooltip.soulsweapons.lunar_herald_no_charge_2": {
+    "en": "for charge and reduces the ability cooldown.",
+    "en_changed": false,
+    "ja": "アビリティのクールダウンが短縮される。"
+  },
+  "tooltip.soulsweapons.magic_damage": {
+    "en": "Spellblade",
+    "en_changed": false,
+    "ja": "スペルブレード"
+  },
+  "tooltip.soulsweapons.magic_damage_description_1": {
+    "en": "- While the target has over §c33% Health§r, deal",
+    "en_changed": false,
+    "ja": "- 対象の体力が §c33% 以上ある間、"
+  },
+  "tooltip.soulsweapons.magic_damage_description_2": {
+    "en": "bonus §9Magic Damage§r based on §6Fire Aspect§r",
+    "en_changed": false,
+    "ja": "§火属性§r レベルに応じてアーマーを貫通する"
+  },
+  "tooltip.soulsweapons.magic_damage_description_3": {
+    "en": "level that penetrates armor.",
+    "en_changed": false,
+    "ja": "追加§9魔法ダメージ§r を与える。"
+  },
+  "tooltip.soulsweapons.magic_damage_description_4": {
+    "en": "Current bonus §9Magic Damage§r post hit: ",
+    "en_changed": false,
+    "ja": "現在のヒット後の追加§9魔法ダメージ§r: "
+  },
+  "tooltip.soulsweapons.meridias_retribution": {
+    "en": "Meridia's Retribution",
+    "en_changed": false,
+    "ja": "メリディアの報復"
+  },
+  "tooltip.soulsweapons.meridias_retribution_description_1": {
+    "en": "- Killing §5Undead§r may cause an explosion that",
+    "en_changed": false,
+    "ja": "- §5アンデッド§r を倒すと爆発が起こる可能性があります。"
+  },
+  "tooltip.soulsweapons.meridias_retribution_description_2": {
+    "en": "damages, fears and sets nearby §5Undead§r on fire.",
+    "en_changed": false,
+    "ja": "損害を与え、恐怖を与え、近くの§5アンデッド§rを炎上させます。"
+  },
+  "tooltip.soulsweapons.mjolnir_lightning_call_description_1": {
+    "en": "- Use while sneaking to smash the ground,",
+    "en_changed": false,
+    "ja": "- スニーキング中に使用すると地面を砕き、"
+  },
+  "tooltip.soulsweapons.mjolnir_lightning_call_description_2": {
+    "en": "damaging nearby mobs and summoning §eLightning§r",
+    "en_changed": false,
+    "ja": "近くの敵にダメージを与え、"
+  },
+  "tooltip.soulsweapons.mjolnir_lightning_call_description_3": {
+    "en": "that spreads outwards from the user.",
+    "en_changed": false,
+    "ja": "使用者の外側に広がる§eLightning§rを召喚する。"
+  },
+  "tooltip.soulsweapons.mjolnir_throw": {
+    "en": "Divine Instrument",
+    "en_changed": false,
+    "ja": "神器"
+  },
+  "tooltip.soulsweapons.mjolnir_throw_description_1": {
+    "en": "- Throw the weapon at enemies, summoning",
+    "en_changed": false,
+    "ja": "- 武器を敵に投げつけ、"
+  },
+  "tooltip.soulsweapons.mjolnir_throw_description_2": {
+    "en": "lightning on them if the skies are clear.",
+    "en_changed": false,
+    "ja": "晴れていれば敵に稲妻を召喚する。"
+  },
+  "tooltip.soulsweapons.molten_edge": {
+    "en": "Molten Edge",
+    "en_changed": false,
+    "ja": "溶岩の刃"
+  },
+  "tooltip.soulsweapons.molten_edge.1": {
+    "en": "- Chance to set the target on fire post hit",
+    "en_changed": false,
+    "ja": "・命中後、確率で対象を発火させる"
+  },
+  "tooltip.soulsweapons.moonfall": {
+    "en": "Moonfall",
+    "en_changed": false,
+    "ja": "ムーンフォール"
+  },
+  "tooltip.soulsweapons.moonfall_description_1": {
+    "en": "- Charge the weapon and smash the ground, causing",
+    "en_changed": false,
+    "ja": "- 武器をチャージして地面を叩きつけ、"
+  },
+  "tooltip.soulsweapons.moonfall_description_2": {
+    "en": "ruptures down the aimed path with distance based",
+    "en_changed": false,
+    "ja": "狙った方向にダメージエンチャントレベルに応じた"
+  },
+  "tooltip.soulsweapons.moonfall_description_3": {
+    "en": "on damage enchant level.",
+    "en_changed": false,
+    "ja": "距離の亀裂を発生させる。"
+  },
+  "tooltip.soulsweapons.moonlight": {
+    "en": "Moonlight",
+    "en_changed": false,
+    "ja": "月光"
+  },
+  "tooltip.soulsweapons.moonlight_arrow": {
+    "en": "Moonlight Quiver",
+    "en_changed": false,
+    "ja": "ムーンライト・クイヴァー"
+  },
+  "tooltip.soulsweapons.moonlight_arrow_1": {
+    "en": "- Fires §3Moonlight Arrows§r that deal purely",
+    "en_changed": false,
+    "ja": "- 純粋な§3魔法ダメージ§rと§3貫通ダメージ§rを"
+  },
+  "tooltip.soulsweapons.moonlight_arrow_2": {
+    "en": "§3Magic Damage§r and §fPierce§r targets.",
+    "en_changed": false,
+    "ja": "与える §3月光矢§rを放つ。"
+  },
+  "tooltip.soulsweapons.moonlight_attack_description_1": {
+    "en": "- Attack to summon §3Moonlight Beams§r.",
+    "en_changed": false,
+    "ja": "- 攻撃すると§3Moonlight Beams§rを召喚します。"
+  },
+  "tooltip.soulsweapons.moonlight_attack_description_2": {
+    "en": "- Attack with §dLunar Herald§r effect to",
+    "en_changed": false,
+    "ja": "- §dLunar Herald§r効果で攻撃し、"
+  },
+  "tooltip.soulsweapons.moonlight_attack_description_3": {
+    "en": "increase the firerate of the projectiles.",
+    "en_changed": false,
+    "ja": "発射体の発射速度を上げます。"
+  },
+  "tooltip.soulsweapons.moonlight_description": {
+    "en": "- Use to summon §3Moonlight Beams§r.",
+    "en_changed": false,
+    "ja": "- §3Moonlight Beams§rを召喚するために使用します。"
+  },
+  "tooltip.soulsweapons.moonlight_greatsword.part_1": {
+    "en": "A greatsword originally made for the Herald",
+    "en_changed": false,
+    "ja": "もともとは古代人の"
+  },
+  "tooltip.soulsweapons.moonlight_greatsword.part_2": {
+    "en": "of Moonlight, the great guardian of the",
+    "en_changed": false,
+    "ja": "偉大な守護者である、"
+  },
+  "tooltip.soulsweapons.moonlight_greatsword.part_3": {
+    "en": "ancients.",
+    "en_changed": false,
+    "ja": "ルナーヘラルドのために作られた大剣。"
+  },
+  "tooltip.soulsweapons.need_charge": {
+    "en": "Potential",
+    "en_changed": false,
+    "ja": "ポテンシャル"
+  },
+  "tooltip.soulsweapons.need_charge_description_1": {
+    "en": "- This weapons needs §bCharge§r to use the ability.",
+    "en_changed": false,
+    "ja": "- この武器の能力を使用するには §bCharge§r が必要です。"
+  },
+  "tooltip.soulsweapons.need_charge_description_2": {
+    "en": "Upon usage, all §bCharge§r will be consumed.",
+    "en_changed": false,
+    "ja": "使用すると、すべての§bCharge§r が消費されます。"
+  },
+  "tooltip.soulsweapons.night_prowler": {
+    "en": "Night Stalker",
+    "en_changed": false,
+    "ja": "ナイトストーカー"
+  },
+  "tooltip.soulsweapons.night_prowler_description": {
+    "en": "- Massive §9Attack Damage§r during the §1Night§1.",
+    "en_changed": false,
+    "ja": "- §1夜§1に大きな§9攻撃ダメージ§r。"
+  },
+  "tooltip.soulsweapons.nightfall.part_1": {
+    "en": "A weapon made by twisting lost souls with",
+    "en_changed": false,
+    "ja": "失われた魂を闇のエネルギーでねじ曲げることによって作られた武器。"
+  },
+  "tooltip.soulsweapons.nightfall.part_2": {
+    "en": "dark energy. Wielding it would cause any",
+    "en_changed": false,
+    "ja": "それを振るえば、まともな人間なら"
+  },
+  "tooltip.soulsweapons.nightfall.part_3": {
+    "en": "sane being to be blinded by power.",
+    "en_changed": false,
+    "ja": "誰でも力に目がくらんでしまうだろう。"
+  },
+  "tooltip.soulsweapons.nights_edge": {
+    "en": "§cEdge§r of §3Night§r",
+    "en_changed": false,
+    "ja": "§cエッジ§r オブ §3ナイト§r"
+  },
+  "tooltip.soulsweapons.nights_edge_description_1": {
+    "en": "- Use to summon a line of §dEdges of Night§r.",
+    "en_changed": false,
+    "ja": "- §dエッジ オブ ナイト§rの光線を召喚するために使用します。"
+  },
+  "tooltip.soulsweapons.nights_edge_description_2": {
+    "en": "- Press keybind to summon a circle of",
+    "en_changed": false,
+    "ja": "- キーバインドを押すと、自分の周囲に"
+  },
+  "tooltip.soulsweapons.nights_edge_description_3": {
+    "en": "§dEdges of Night§r around yourself.",
+    "en_changed": false,
+    "ja": "§dエッジ オブ ナイト§rの円が召喚される。"
+  },
+  "tooltip.soulsweapons.obliterate": {
+    "en": "Obliterate",
+    "en_changed": false,
+    "ja": "消滅"
+  },
+  "tooltip.soulsweapons.obliterate_description": {
+    "en": "- Use to charge and shatter mobs ahead.",
+    "en_changed": false,
+    "ja": "- 前方の敵に突撃して打ち砕く。"
+  },
+  "tooltip.soulsweapons.off_hand_flight": {
+    "en": "Off-Hand Flight",
+    "en_changed": false,
+    "ja": "オフハンドフライト"
+  },
+  "tooltip.soulsweapons.off_hand_flight_description": {
+    "en": "- §3Riptides§r the user if item is in off-hand.",
+    "en_changed": false,
+    "ja": "- アイテムが手持ちにない場合、§3Riptimes§r がユーザーに適用されます。"
+  },
+  "tooltip.soulsweapons.omnivamp": {
+    "en": "Omnivamp",
+    "en_changed": false,
+    "ja": "オムニヴァンプ"
+  },
+  "tooltip.soulsweapons.omnivamp_description": {
+    "en": "- §cHeal§r for every mob hit with the weapons ability.",
+    "en_changed": false,
+    "ja": "- 武器アビリティでヒットしたMobごとに§c回復§r。"
+  },
+  "tooltip.soulsweapons.overheal": {
+    "en": "Overheal",
+    "en_changed": false,
+    "ja": "オーバーヒール"
+  },
+  "tooltip.soulsweapons.overheal_description": {
+    "en": "- At full health, gain a §eShield§r instead of heal",
+    "en_changed": false,
+    "ja": "- 体力が最大の時、回復をする代わりに§eシールド§rを獲得します"
+  },
+  "tooltip.soulsweapons.parry": {
+    "en": "Parry",
+    "en_changed": false,
+    "ja": "パリィ"
+  },
+  "tooltip.soulsweapons.parry_description_1": {
+    "en": "While this is in off-hand, press %s",
+    "en_changed": false,
+    "ja": "これをオフハンドに持っている間、%sを押すと"
+  },
+  "tooltip.soulsweapons.parry_description_2": {
+    "en": "to attempt a parry to §cPosture Break§r an",
+    "en_changed": false,
+    "ja": "パリィを試み、あなたにダメージを与えようとする"
+  },
+  "tooltip.soulsweapons.parry_description_3": {
+    "en": "opponent that tries to damage you.",
+    "en_changed": false,
+    "ja": "相手を§c体勢崩壊§rさせる。"
+  },
+  "tooltip.soulsweapons.permafrost": {
+    "en": "Icicle Explosion",
+    "en_changed": false,
+    "ja": "つららの爆発"
+  },
+  "tooltip.soulsweapons.permafrost_description_1": {
+    "en": "- §bPermafrosted§r enemies explode when they die",
+    "en_changed": false,
+    "ja": "- §b永久凍結§r の敵は死ぬと爆発し、"
+  },
+  "tooltip.soulsweapons.permafrost_description_2": {
+    "en": "damaging and spreading §bPermafrost§r to mobs nearby.",
+    "en_changed": false,
+    "ja": "近くのMobにダメージを与え、§b永久凍結§rを撒き散らす。"
+  },
+  "tooltip.soulsweapons.projectile_posture_loss": {
+    "en": "Posture Loss",
+    "en_changed": false,
+    "ja": "体勢崩し"
+  },
+  "tooltip.soulsweapons.projectile_posture_loss.1": {
+    "en": "- Projectiles apply %s posture loss on targets hit",
+    "en_changed": false,
+    "ja": "・投射物は命中した対象に体勢崩しを%s付与する"
+  },
+  "tooltip.soulsweapons.pure_moonlight_description": {
+    "en": "- Use to summon 3 §3Moonlight Beams§r in split directions.",
+    "en_changed": false,
+    "ja": "- 3つの§3月光ビーム§rを分割方向に召喚するために使用します。"
+  },
+  "tooltip.soulsweapons.rage": {
+    "en": "Rage",
+    "en_changed": false,
+    "ja": "怒り"
+  },
+  "tooltip.soulsweapons.rage_description": {
+    "en": "- Press ability keybind to gain §4Bloodthirsty§r effect and §cStrength§r.",
+    "en_changed": false,
+    "ja": "- アビリティ キーバインドを押すと、§4Bloodthirsty§r 効果と §c攻撃力上昇§r が得られます。"
+  },
+  "tooltip.soulsweapons.returning": {
+    "en": "Soulbound",
+    "en_changed": false,
+    "ja": "ソウルバウンド"
+  },
+  "tooltip.soulsweapons.returning_description_1": {
+    "en": "- Press keybind to return the thrown weapon to yourself.",
+    "en_changed": false,
+    "ja": "- キーバインドを押すと、投げた武器を自分に戻します。"
+  },
+  "tooltip.soulsweapons.returning_description_2": {
+    "en": "- Damage and effects trigger on collision on the way back.",
+    "en_changed": false,
+    "ja": "- 帰還途中の接触でダメージと効果が発動する。"
+  },
+  "tooltip.soulsweapons.returning_description_3": {
+    "en": "Walking over it will auto pick it up. Returning keybind: ",
+    "en_changed": false,
+    "ja": "その上を歩くと自動で拾います。 "
+  },
+  "tooltip.soulsweapons.reversal": {
+    "en": "Hex of Reversal",
+    "en_changed": false,
+    "ja": "逆転のヘクス"
+  },
+  "tooltip.soulsweapons.reversal_1": {
+    "en": "- Flip any §charmful§r status effect you get",
+    "en_changed": false,
+    "ja": "- クールダウン中でない場合、§有害§r なステータス効果を"
+  },
+  "tooltip.soulsweapons.reversal_2": {
+    "en": "with a third of the duration and half of",
+    "en_changed": false,
+    "ja": "3分の1の持続時間と"
+  },
+  "tooltip.soulsweapons.reversal_3": {
+    "en": "the amplifier when not on cooldown.",
+    "en_changed": false,
+    "ja": "半分の増幅率で反転させる。"
+  },
+  "tooltip.soulsweapons.reversal_4": {
+    "en": "Default effect if no opposite is found is regen.",
+    "en_changed": false,
+    "ja": "反対の効果がない場合、デフォルトは再生効果。"
+  },
+  "tooltip.soulsweapons.righteous": {
+    "en": "Righteous",
+    "en_changed": false,
+    "ja": "義人"
+  },
+  "tooltip.soulsweapons.righteous_description_1": {
+    "en": "- Does increased damage against §fUndead§r.",
+    "en_changed": false,
+    "ja": "- §fアンデッド§rに対して与えるダメージが増加します。"
+  },
+  "tooltip.soulsweapons.righteous_description_2": {
+    "en": "Scales with Fire Aspect, current bonus: ",
+    "en_changed": false,
+    "ja": "火属性によってスケール、現在のボーナス: "
+  },
+  "tooltip.soulsweapons.sawblade": {
+    "en": "Rip and Tear",
+    "en_changed": false,
+    "ja": "リップ・アンド・ティア"
+  },
+  "tooltip.soulsweapons.sawblade_description_1": {
+    "en": "- Use to decimate targets ahead.",
+    "en_changed": false,
+    "ja": "- 前方のターゲットを間引きするために使用します。"
+  },
+  "tooltip.soulsweapons.sawblade_description_2": {
+    "en": "- Make targets hit §cBleed§r.",
+    "en_changed": false,
+    "ja": "- ターゲットを§cBleed§r にヒットさせます。"
+  },
+  "tooltip.soulsweapons.scent_of_blood": {
+    "en": "Scent of Blood",
+    "en_changed": false,
+    "ja": "血の匂い"
+  },
+  "tooltip.soulsweapons.scent_of_blood.1": {
+    "en": "- Wielding this item around mobs suffering",
+    "en_changed": false,
+    "ja": "・§4失血§rに苦しむモブの周囲でこのアイテムを"
+  },
+  "tooltip.soulsweapons.scent_of_blood.2": {
+    "en": "§4Blood Loss§r grants you Strength effect",
+    "en_changed": false,
+    "ja": "持っていると筋力効果を得る"
+  },
+  "tooltip.soulsweapons.shard_of_uncertainty.part_1": {
+    "en": "It seems to perfectly fit in a certain pedestal...",
+    "en_changed": false,
+    "ja": "とある台座に完璧に収まっているようだが..."
+  },
+  "tooltip.soulsweapons.sharpen": {
+    "en": "Supernatural Sharpness",
+    "en_changed": false,
+    "ja": "驚異的な切れ味"
+  },
+  "tooltip.soulsweapons.sharpen_description_1": {
+    "en": "- Use the §5Skofnung Stone§r while this sword",
+    "en_changed": false,
+    "ja": "- この剣を手にした状態で§5Skofnung Stone§rを使用すると、"
+  },
+  "tooltip.soulsweapons.sharpen_description_2": {
+    "en": "is in hand to empower this weapon. It will then",
+    "en_changed": false,
+    "ja": "この武器は強化される。"
+  },
+  "tooltip.soulsweapons.sharpen_description_3": {
+    "en": "gain more attack damage and §cBleed§r post hit.",
+    "en_changed": false,
+    "ja": "その後、この剣の攻撃力と命中後の§cBleed§rが増加する。"
+  },
+  "tooltip.soulsweapons.shield": {
+    "en": "Iron Stands Eternal",
+    "en_changed": false,
+    "ja": "アイアンスタンドエターナル"
+  },
+  "tooltip.soulsweapons.shield_description": {
+    "en": "- Press ability keybind to gain §dResistence§r and §6Absorption§r.",
+    "en_changed": false,
+    "ja": "- アビリティ キーバインドを押して、§d耐性§r と §6吸収§r を獲得します。"
+  },
+  "tooltip.soulsweapons.show_item_info": {
+    "en": "Hold [%s] for Info",
+    "en_changed": false,
+    "ja": "[%s]を長押しで情報表示"
+  },
+  "tooltip.soulsweapons.show_item_lore": {
+    "en": "Hold [%s] for Lore",
+    "en_changed": false,
+    "ja": "[%s]を長押しで背景設定表示"
+  },
+  "tooltip.soulsweapons.skofnung_stone": {
+    "en": "Stoneshard",
+    "en_changed": false,
+    "ja": "ストーンシャード"
+  },
+  "tooltip.soulsweapons.skofnung_stone_description_1": {
+    "en": "- Using this will remove §5Harmful§r effects,",
+    "en_changed": false,
+    "ja": "- これを使用すると §5有害§r な効果を解除し、"
+  },
+  "tooltip.soulsweapons.skofnung_stone_description_2": {
+    "en": "while also empowering §fSkofnung§r if in hand.",
+    "en_changed": false,
+    "ja": "同時に手元にあれば §fSkofnung§r に力を与える。"
+  },
+  "tooltip.soulsweapons.skyward_strikes": {
+    "en": "Skyward Strikes",
+    "en_changed": false,
+    "ja": "スカイウォード・ストライク"
+  },
+  "tooltip.soulsweapons.skyward_strikes_description_1": {
+    "en": "- While at full §cHealth§r, use to",
+    "en_changed": false,
+    "ja": "- §c体力§r が満タンのとき、"
+  },
+  "tooltip.soulsweapons.skyward_strikes_description_2": {
+    "en": "shoot strong §3Moonlight Beams§r.",
+    "en_changed": false,
+    "ja": "強力な§3Moonlight Beam§rを発射する。"
+  },
+  "tooltip.soulsweapons.slow_pull": {
+    "en": "Heavy Haul",
+    "en_changed": false,
+    "ja": "ヘビーホール"
+  },
+  "tooltip.soulsweapons.slow_pull_1": {
+    "en": "- Pull speed is reduced for this weapon.",
+    "en_changed": false,
+    "ja": "- この武器の引くスピードは低下します。"
+  },
+  "tooltip.soulsweapons.slow_pull_2": {
+    "en": "- Pull speed is reduced for this weapon by ",
+    "en_changed": false,
+    "ja": "- この武器の引くスピードは次のように減少します。 "
+  },
+  "tooltip.soulsweapons.sonic_boom": {
+    "en": "Sonic Boom",
+    "en_changed": false,
+    "ja": "ソニックブーム"
+  },
+  "tooltip.soulsweapons.sonic_boom.1": {
+    "en": "- Use to shoot a §bSonic Boom§r towards your last",
+    "en_changed": false,
+    "ja": "・使用すると、最後に命中した対象が"
+  },
+  "tooltip.soulsweapons.sonic_boom.2": {
+    "en": "target hit if it is within %s blocks, otherwise",
+    "en_changed": false,
+    "ja": "%sブロック以内にいればそこへ§bソニックブーム§rを放ち、"
+  },
+  "tooltip.soulsweapons.sonic_boom.3": {
+    "en": "target nearest entity within %s blocks range",
+    "en_changed": false,
+    "ja": "いなければ%sブロック範囲内の最も近いエンティティを狙う"
+  },
+  "tooltip.soulsweapons.soul_release": {
+    "en": "Soul Release",
+    "en_changed": false,
+    "ja": "魂の解放"
+  },
+  "tooltip.soulsweapons.soul_release_description_1": {
+    "en": "- Use to summon familiar with strength",
+    "en_changed": false,
+    "ja": "- 強さを備えた使い魔を召喚するために使用します"
+  },
+  "tooltip.soulsweapons.soul_release_description_2": {
+    "en": "based on harvested souls.",
+    "en_changed": false,
+    "ja": "収穫された魂に基づいています。"
+  },
+  "tooltip.soulsweapons.soul_release_wither": {
+    "en": "Corrupted Release",
+    "en_changed": false,
+    "ja": "破損したリリース"
+  },
+  "tooltip.soulsweapons.soul_release_wither_description_1": {
+    "en": "- Use to release a §4Wither Skull§r with your harvested",
+    "en_changed": false,
+    "ja": "- 収穫した§4ウィザースカル§r を放ち、"
+  },
+  "tooltip.soulsweapons.soul_release_wither_description_2": {
+    "en": "souls, every 3rd shot is §fCharged§r. Use again",
+    "en_changed": false,
+    "ja": "3発目ごとに §fチャージ§r が発生する。"
+  },
+  "tooltip.soulsweapons.soul_release_wither_description_3": {
+    "en": "to detonate previous projectile early.",
+    "en_changed": false,
+    "ja": "もう一度使うと前の弾を早めに爆発させることができる。"
+  },
+  "tooltip.soulsweapons.soul_trap": {
+    "en": "Soul Trap",
+    "en_changed": false,
+    "ja": "魂の収穫"
+  },
+  "tooltip.soulsweapons.soul_trap_description": {
+    "en": "- Killing mobs harvests their souls.",
+    "en_changed": false,
+    "ja": "- 敵を倒すと彼らの魂が収穫されます。"
+  },
+  "tooltip.soulsweapons.soul_trap_kills": {
+    "en": "Souls Harvested: ",
+    "en_changed": false,
+    "ja": "収穫された魂: "
+  },
+  "tooltip.soulsweapons.storm_stomp": {
+    "en": "Storm Stomp",
+    "en_changed": false,
+    "ja": "ストームストンプ"
+  },
+  "tooltip.soulsweapons.storm_stomp_description": {
+    "en": "- Knocks away targets not hit by §eLightning§r.",
+    "en_changed": false,
+    "ja": "- §eLightning§r が当たらないターゲットを吹き飛ばします。"
+  },
+  "tooltip.soulsweapons.stormveil": {
+    "en": "Stormveil",
+    "en_changed": false,
+    "ja": "ストームヴェール"
+  },
+  "tooltip.soulsweapons.stormveil.1": {
+    "en": "- Use to give yourself the §bStormveil§r effect,",
+    "en_changed": false,
+    "ja": "・使用すると自身に§bストームヴェール§r効果を付与し、"
+  },
+  "tooltip.soulsweapons.stormveil.2": {
+    "en": "making you immune to §fLightning§r damage",
+    "en_changed": false,
+    "ja": "§f雷§rダメージへの免疫を得る"
+  },
+  "tooltip.soulsweapons.stormveil.3": {
+    "en": "- While having §bStormveil§r with this weapon,",
+    "en_changed": false,
+    "ja": "・この武器で§bストームヴェール§rを持っている間、"
+  },
+  "tooltip.soulsweapons.stormveil.4": {
+    "en": "post hit trigger §3Chain Lightning§r from the",
+    "en_changed": false,
+    "ja": "命中後、主対象から§3連鎖する雷§rを発動する"
+  },
+  "tooltip.soulsweapons.stormveil.5": {
+    "en": "main target",
+    "en_changed": false,
+    "ja": "主対象"
+  },
+  "tooltip.soulsweapons.stormveil.6": {
+    "en": "- With §bStormveil§r, use again to make your",
+    "en_changed": false,
+    "ja": "・§bストームヴェール§r中に再度使用すると、"
+  },
+  "tooltip.soulsweapons.stormveil.7": {
+    "en": "next attack trigger a §fLightning Strike§r on",
+    "en_changed": false,
+    "ja": "次の攻撃が対象に§f雷撃§rを発動し、"
+  },
+  "tooltip.soulsweapons.stormveil.8": {
+    "en": "the target, removing §bStormveil§r off yourself",
+    "en_changed": false,
+    "ja": "自身の§bストームヴェール§rを消費する"
+  },
+  "tooltip.soulsweapons.sword_slam": {
+    "en": "Sword Decimation",
+    "en_changed": false,
+    "ja": "剣の断絶"
+  },
+  "tooltip.soulsweapons.sword_slam_description": {
+    "en": "- Use to launch and smash the ground.",
+    "en_changed": false,
+    "ja": "- 発射して地面を叩き割る。"
+  },
+  "tooltip.soulsweapons.third_shot": {
+    "en": "Bring It Down",
+    "en_changed": false,
+    "ja": "ブリング・イット・ダウン"
+  },
+  "tooltip.soulsweapons.third_shot_1": {
+    "en": "- Every §b3rd§r shot is empowered, dealing",
+    "en_changed": false,
+    "ja": "- §b3発目§r ショットはすべて強化され、"
+  },
+  "tooltip.soulsweapons.third_shot_2": {
+    "en": " bonus true damage.",
+    "en_changed": false,
+    "ja": " 追加のTrueダメージを与える。"
+  },
+  "tooltip.soulsweapons.third_shot_3": {
+    "en": "True damage is reduced against other players by ",
+    "en_changed": false,
+    "ja": "他のプレイヤーに対する実際のダメージは次のように減少します "
+  },
+  "tooltip.soulsweapons.third_shot_4": {
+    "en": "- Quick Charge increases projectile damage.",
+    "en_changed": false,
+    "ja": "- クイックチャージは発射物のダメージを増加させます。"
+  },
+  "tooltip.soulsweapons.transformation": {
+    "en": "Inner Conflict",
+    "en_changed": false,
+    "ja": "精神の衝突"
+  },
+  "tooltip.soulsweapons.transformation_description_1": {
+    "en": "- Killing mobs harvests their souls, distinguishing",
+    "en_changed": false,
+    "ja": "- mobを殺すと、そのmobの魂が収穫され、そのmobがパッシブであるか、"
+  },
+  "tooltip.soulsweapons.transformation_description_2": {
+    "en": "§bBlue§r and §cRed§r souls based on whether the mob",
+    "en_changed": false,
+    "ja": "射撃武器を振り回しているか、敵対的なモンスターであるかによって、"
+  },
+  "tooltip.soulsweapons.transformation_description_3": {
+    "en": "was passive, wielding a ranged weapon, or whether the",
+    "en_changed": false,
+    "ja": "§bBlue§rと§cRed§rの魂が区別される。"
+  },
+  "tooltip.soulsweapons.transformation_description_4": {
+    "en": "mob was a hostile monster. Each number of souls increases",
+    "en_changed": false,
+    "ja": "魂の数に応じて武器のダメージが増加する。"
+  },
+  "tooltip.soulsweapons.transformation_description_5": {
+    "en": "the damage of the weapon. When reaching max number of",
+    "en_changed": false,
+    "ja": "魂の数が最大になると、アイテムは"
+  },
+  "tooltip.soulsweapons.transformation_description_6": {
+    "en": "souls, the item transforms based on the dominant soul type.",
+    "en_changed": false,
+    "ja": "優位な魂のタイプに基づいて変化する。"
+  },
+  "tooltip.soulsweapons.transformation_description_7": {
+    "en": "Enchants will carry over to the transforming weapon.",
+    "en_changed": false,
+    "ja": "エンチャントは変形武器にも引き継がれます。"
+  },
+  "tooltip.soulsweapons.transformation_description_8": {
+    "en": "Current status of souls harvested: ",
+    "en_changed": false,
+    "ja": "収集された魂の現在のステータス:"
+  },
+  "tooltip.soulsweapons.transient_moonlight": {
+    "en": "Transient Moonlight",
+    "en_changed": false,
+    "ja": "儚き月光"
+  },
+  "tooltip.soulsweapons.transient_moonlight.1": {
+    "en": "- Use to unleash a wide moonlight wave going",
+    "en_changed": false,
+    "ja": "・使用すると広範囲の月光の波動を放ち、"
+  },
+  "tooltip.soulsweapons.transient_moonlight.2": {
+    "en": "through blocks, damaging mobs it passes through",
+    "en_changed": false,
+    "ja": "ブロックを貫通しながら通過するモブにダメージを与える"
+  },
+  "tooltip.soulsweapons.transient_moonlight.3": {
+    "en": "- Use while sneaking to instead shoot out a",
+    "en_changed": false,
+    "ja": "・スニーク中に使用すると、代わりに"
+  },
+  "tooltip.soulsweapons.transient_moonlight.4": {
+    "en": "vertical wave",
+    "en_changed": false,
+    "ja": "垂直方向の波動を放つ"
+  },
+  "tooltip.soulsweapons.transparent": {
+    "en": "Transparent",
+    "en_changed": false,
+    "ja": "透明"
+  },
+  "tooltip.soulsweapons.transparent.1": {
+    "en": "- Use to turn the weapon invisible for others",
+    "en_changed": false,
+    "ja": "・使用すると他者からはこの武器が見えなくなる"
+  },
+  "tooltip.soulsweapons.trick_weapon": {
+    "en": "Trick Weapon",
+    "en_changed": false,
+    "ja": "トリックウェポン"
+  },
+  "tooltip.soulsweapons.trick_weapon_description_1": {
+    "en": "- Press %s to transform the weapon if in main hand.",
+    "en_changed": false,
+    "ja": "・メインハンドにある時、%sを押すと武器が変形する。"
+  },
+  "tooltip.soulsweapons.trick_weapon_description_2": {
+    "en": "Weapon to transform to: ",
+    "en_changed": false,
+    "ja": "変形先の武器: "
+  },
+  "tooltip.soulsweapons.umbral_trespass": {
+    "en": "Umbral Trespass",
+    "en_changed": false,
+    "ja": "アンブラル・トレスパス"
+  },
+  "tooltip.soulsweapons.umbral_trespass_description_1": {
+    "en": "- Use while in combat to enter the soul of the target.",
+    "en_changed": false,
+    "ja": "- 戦闘中に使用し、対象の魂に入り込む。"
+  },
+  "tooltip.soulsweapons.umbral_trespass_description_2": {
+    "en": "In this state, the user takes no damage. On dismount,",
+    "en_changed": false,
+    "ja": "この状態では、使用者はダメージを受けない。"
+  },
+  "tooltip.soulsweapons.umbral_trespass_description_3": {
+    "en": "the user leaps out, and the target is dealt heavy damage.",
+    "en_changed": false,
+    "ja": "解除時、使用者は飛び出し、対象に大ダメージを与える。"
+  },
+  "tooltip.soulsweapons.umbral_trespass_description_4": {
+    "en": "Will target last mob hit. Nothing happens if no mob has",
+    "en_changed": false,
+    "ja": "最後に命中したモブを対象とする。一定時間内にモブに"
+  },
+  "tooltip.soulsweapons.umbral_trespass_description_5": {
+    "en": "been hit within certain time or is already dead.",
+    "en_changed": false,
+    "ja": "命中していないか、既に死亡している場合は何も起こらない。"
+  },
+  "tooltip.soulsweapons.umbral_trespass_description_6": {
+    "en": "You must also be within a certain range of the target.",
+    "en_changed": false,
+    "ja": "また、対象の一定範囲内にいる必要がある。"
+  },
+  "tooltip.soulsweapons.veil_of_fire": {
+    "en": "Veil of Fire",
+    "en_changed": false,
+    "ja": "炎のベール"
+  },
+  "tooltip.soulsweapons.veil_of_fire_description_1": {
+    "en": "- Press ability keybind to unleash §dMeridia's Retribution§r",
+    "en_changed": false,
+    "ja": "- アビリティキーバインドを押すと §dメリディアの報復§rを放ち、"
+  },
+  "tooltip.soulsweapons.veil_of_fire_description_2": {
+    "en": "and apply §6Veil of Fire§r effect on yourself that will",
+    "en_changed": false,
+    "ja": "自分に§6炎のベール§rの効果を適用し、"
+  },
+  "tooltip.soulsweapons.veil_of_fire_description_3": {
+    "en": "continuously apply fire damage to nearby mobs.",
+    "en_changed": false,
+    "ja": "近くの敵に炎属性のダメージを与え続ける。"
+  },
+  "tooltip.soulsweapons.vengeful_fog": {
+    "en": "Vigorous Fog",
+    "en_changed": false,
+    "ja": "激しい霧"
+  },
+  "tooltip.soulsweapons.vengeful_fog_description_1": {
+    "en": "- Using while crouching concentrates the mist,",
+    "en_changed": false,
+    "ja": "・しゃがみながら使用するとミストが集中し、"
+  },
+  "tooltip.soulsweapons.vengeful_fog_description_2": {
+    "en": "spraying it out, damaging and applying §5Purified§r",
+    "en_changed": false,
+    "ja": "スプレーしてダメージを与え、§5浄化§rを付与します。"
+  },
+  "tooltip.soulsweapons.vengeful_fog_description_3": {
+    "en": "§5Dragon Mist§r effect to mobs.",
+    "en_changed": false,
+    "ja": "§5ドラゴンミスト§r Mobへの効果。"
+  },
+  "tooltip.soulsweapons.wabbajack": {
+    "en": "Hells Kitchen",
+    "en_changed": false,
+    "ja": "カオススタッフ"
+  },
+  "tooltip.soulsweapons.wabbajack_description": {
+    "en": "- Summon random projectiles with random effects.",
+    "en_changed": false,
+    "ja": "- ランダムな効果を持つランダムな発射物を召喚します。"
+  },
+  "tooltip.soulsweapons.weatherborn": {
+    "en": "Weatherborn",
+    "en_changed": false,
+    "ja": "ウェザーボーン"
+  },
+  "tooltip.soulsweapons.weatherborn_description": {
+    "en": "- This becomes empowered when it is §9Raining§r.",
+    "en_changed": false,
+    "ja": "- §9雨§rの場合に強化されます。"
+  },
+  "tooltip.soulsweapons.withered_armor.exalt": {
+    "en": "Exalt",
+    "en_changed": false,
+    "ja": "高揚"
+  },
+  "tooltip.soulsweapons.withered_armor.exalt.1": {
+    "en": "- Gain §dRegeneration§r while on fire.",
+    "en_changed": false,
+    "ja": "- 火災中に§dRegeneration§r を獲得します。"
+  },
+  "tooltip.soulsweapons.withered_armor.exalt.2": {
+    "en": "- Gain §cStrength§r with amplifier based",
+    "en_changed": false,
+    "ja": "- 失った体力に基づく増加量で"
+  },
+  "tooltip.soulsweapons.withered_armor.exalt.3": {
+    "en": "on missing health.",
+    "en_changed": false,
+    "ja": "§c攻撃力上昇§rを得る。"
+  },
+  "tooltip.soulsweapons.withered_armor.exalt.4": {
+    "en": "Amplifier: 1 (< 50%), 2 (< 25%)",
+    "en_changed": false,
+    "ja": "増加量: 1 (< 50%), 2 (< 25%)"
+  },
+  "tooltip.soulsweapons.withered_armor.fire_immune": {
+    "en": "Unburnable",
+    "en_changed": false,
+    "ja": "不燃"
+  },
+  "tooltip.soulsweapons.withered_armor.fire_immune.1": {
+    "en": "- Have permanent §6Fire Protection§r.",
+    "en_changed": false,
+    "ja": "- 恒久的な§6耐火§r。"
+  },
+  "tooltip.soulsweapons.withered_armor.infectious": {
+    "en": "Infectious",
+    "en_changed": false,
+    "ja": "感染"
+  },
+  "tooltip.soulsweapons.withered_armor.infectious.1": {
+    "en": "- Upon taking damage with §5Life Leach§r",
+    "en_changed": false,
+    "ja": "- §5ライフリーチ§rでダメージを受けた時"
+  },
+  "tooltip.soulsweapons.withered_armor.infectious.2": {
+    "en": "effect, infect the target with §fWither§r.",
+    "en_changed": false,
+    "ja": "効果として、ターゲットを§f衰弱§r に感染させます。"
+  },
+  "tooltip.soulsweapons.withered_armor.infectious.3": {
+    "en": "- While enhanced, also set the target on fire.",
+    "en_changed": false,
+    "ja": "- 強化中、ターゲットにも火をつけます。"
+  },
+  "tooltip.soulsweapons.withered_armor.unceasing": {
+    "en": "Unceasing",
+    "en_changed": false,
+    "ja": "絶え間なき"
+  },
+  "tooltip.soulsweapons.withered_armor.unceasing.1": {
+    "en": "- Become immune to the §fWither§r effect.",
+    "en_changed": false,
+    "ja": "・§f衰弱§r効果への免疫を得る。"
+  },
+  "tooltip.soulsweapons.withered_armor.unceasing.2": {
+    "en": "- Use ability keybind to gain §5Life Leach§r.",
+    "en_changed": false,
+    "ja": "- アビリティキーバインドを使用して§5ライフリーチ§rを獲得します。"
+  },
+  "tooltip.soulsweapons.withered_armor.unceasing.3": {
+    "en": "Heal continuously if your current",
+    "en_changed": false,
+    "ja": "現在のターゲットに時間経過ダメージ効果が"
+  },
+  "tooltip.soulsweapons.withered_armor.unceasing.4": {
+    "en": "target has a damage over time effect.",
+    "en_changed": false,
+    "ja": "ある場合、継続的に回復する。"
+  },
+  "tooltip.soulsweapons.withered_chest.lore.1": {
+    "en": "Distraught by the thought of being manipulated",
+    "en_changed": false,
+    "ja": "長年にわたって操られていたと考え、"
+  },
+  "tooltip.soulsweapons.withered_chest.lore.2": {
+    "en": "throughout all these years, the king confronted",
+    "en_changed": false,
+    "ja": "取り乱した王はかつての盟友と対峙した。"
+  },
+  "tooltip.soulsweapons.withered_chest.lore.3": {
+    "en": "his former friend. Little did he know, the end",
+    "en_changed": false,
+    "ja": "王は、魔族たちの終焉が"
+  },
+  "tooltip.soulsweapons.withered_chest.lore.4": {
+    "en": "of the demon race drew near.",
+    "en_changed": false,
+    "ja": "近づいているとも知らずに。"
+  },
+  "tooltip.soulsweapons.withered_chest.lore.enhanced.1": {
+    "en": "As the heart and aegis is filled with new",
+    "en_changed": false,
+    "ja": "心臓と庇護体が新たな活力と"
+  },
+  "tooltip.soulsweapons.withered_chest.lore.enhanced.2": {
+    "en": "vigor and power, the heart faintly beats",
+    "en_changed": false,
+    "ja": "パワーに満たされると、"
+  },
+  "tooltip.soulsweapons.withered_chest.lore.enhanced.3": {
+    "en": "yet again...",
+    "en_changed": false,
+    "ja": "再び心臓が微かに鼓動する..."
+  },
+  "tooltip.soulsweapons.withered_demon_heart.part_1": {
+    "en": "There is no beating, there is no blood. As the",
+    "en_changed": false,
+    "ja": "鼓動もなければ血もない。"
+  },
+  "tooltip.soulsweapons.withered_demon_heart.part_2": {
+    "en": "demon race was cursed by a great artifact long",
+    "en_changed": false,
+    "ja": "魔族族は大昔に偉大な"
+  },
+  "tooltip.soulsweapons.withered_demon_heart.part_3": {
+    "en": "ago, all life had been drained, yet so much",
+    "en_changed": false,
+    "ja": "アーティファクトによって呪われ、"
+  },
+  "tooltip.soulsweapons.withered_demon_heart.part_4": {
+    "en": "raw hatred and power remains.",
+    "en_changed": false,
+    "ja": "あらゆる生命が失われた。"
+  }
+}

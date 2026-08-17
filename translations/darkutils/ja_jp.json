@@ -1,0 +1,502 @@
+{
+  "__comment_advancements": {
+    "en": "Advancement titles and descriptions.",
+    "ja": "実績のタイトルと説明"
+  },
+  "__comment_blocks": {
+    "en": "Block names",
+    "ja": "ブロック名"
+  },
+  "__comment_creative_tabs": {
+    "en": "Creative Tabs",
+    "ja": "クリエイティブタブ"
+  },
+  "__comment_descriptions": {
+    "en": "Item and BlockItem description tooltips",
+    "ja": "アイテム・ブロックアイテムの説明ツールチップ"
+  },
+  "__comment_file": {
+    "en": "English Localization for Dark Utilities",
+    "ja": "Dark Utilitiesの英語ローカライズ"
+  },
+  "__comment_font_previews": {
+    "en": "Preview text for fonts. Should be a pangram.",
+    "ja": "フォントのプレビューテキスト。パングラムであるべき。"
+  },
+  "__comment_items": {
+    "en": "Items names",
+    "ja": "アイテム名"
+  },
+  "advancements.darkutils.adventure.galactic.description": {
+    "en": "Acquire the Galactic Tome.",
+    "ja": "銀河の書を入手する。"
+  },
+  "advancements.darkutils.adventure.galactic.title": {
+    "en": "Galactic Understanding",
+    "ja": "銀河の理解"
+  },
+  "advancements.darkutils.adventure.illager.description": {
+    "en": "Acquire the Illager Tome.",
+    "ja": "イリジャーの書を入手する。"
+  },
+  "advancements.darkutils.adventure.illager.title": {
+    "en": "Feeling Ill-ager",
+    "ja": "気分はイリジャー"
+  },
+  "advancements.darkutils.adventure.pigpen.description": {
+    "en": "Acquire the Pig Pen Tome.",
+    "ja": "豚小屋の書を入手する。"
+  },
+  "advancements.darkutils.adventure.pigpen.title": {
+    "en": "Taste of Knowledge",
+    "ja": "知識の味"
+  },
+  "advancements.darkutils.adventure.plate_ultra.description": {
+    "en": "Obtain the mysterious Ultra Vector Plate.",
+    "ja": "謎のウルトラベクタープレートを入手する。"
+  },
+  "advancements.darkutils.adventure.plate_ultra.title": {
+    "en": "Faster than Lightning",
+    "ja": "稲妻より速く"
+  },
+  "advancements.darkutils.adventure.runelic.description": {
+    "en": "Acquire the Runelic Tome.",
+    "ja": "ルーン文字の書を入手する。"
+  },
+  "advancements.darkutils.adventure.runelic.title": {
+    "en": "In Runes",
+    "ja": "ルーン文字で"
+  },
+  "block.darkutils.alert_plate": {
+    "en": "Alert Plate",
+    "ja": "アラートプレート"
+  },
+  "block.darkutils.blank_plate": {
+    "en": "Blank Plate",
+    "ja": "ブランクプレート"
+  },
+  "block.darkutils.damage_plate": {
+    "en": "Damage Plate",
+    "ja": "ダメージプレート"
+  },
+  "block.darkutils.damage_plate_maim": {
+    "en": "Maim Plate",
+    "ja": "マイムプレート"
+  },
+  "block.darkutils.damage_plate_player": {
+    "en": "Player Damage Plate",
+    "ja": "プレイヤーダメージプレート"
+  },
+  "block.darkutils.darkness_plate": {
+    "en": "Darkness Plate",
+    "ja": "暗闇プレート"
+  },
+  "block.darkutils.fatigue_plate": {
+    "en": "Fatigue Plate",
+    "ja": "疲労プレート"
+  },
+  "block.darkutils.filter_animal": {
+    "en": "Mob Filter (Animal)",
+    "ja": "モブフィルター（動物）"
+  },
+  "block.darkutils.filter_arthropod": {
+    "en": "Mob Filter (Arthropod)",
+    "ja": "モブフィルター（節足動物）"
+  },
+  "block.darkutils.filter_child": {
+    "en": "Mob Filter (Child)",
+    "ja": "モブフィルター（子供）"
+  },
+  "block.darkutils.filter_equipment": {
+    "en": "Mob Filter (Equipment)",
+    "ja": "モブフィルター（装備品）"
+  },
+  "block.darkutils.filter_fire_immune": {
+    "en": "Mob Filter (Fire Immune)",
+    "ja": "モブフィルター（耐火）"
+  },
+  "block.darkutils.filter_freeze_immune": {
+    "en": "Mob Filter (Freeze Immune)",
+    "ja": "モブフィルター（耐凍結）"
+  },
+  "block.darkutils.filter_golem": {
+    "en": "Mob Filter (Golem)",
+    "ja": "モブフィルター（ゴーレム）"
+  },
+  "block.darkutils.filter_hostile": {
+    "en": "Mob Filter (Hostile)",
+    "ja": "モブフィルター（敵対）"
+  },
+  "block.darkutils.filter_illager": {
+    "en": "Mob Filter (Illager)",
+    "ja": "モブフィルター（イリジャー）"
+  },
+  "block.darkutils.filter_named": {
+    "en": "Mob Filter (Named)",
+    "ja": "モブフィルター（名前付き）"
+  },
+  "block.darkutils.filter_passenger": {
+    "en": "Mob Filter (Passenger)",
+    "ja": "モブフィルター（乗り物）"
+  },
+  "block.darkutils.filter_pet": {
+    "en": "Mob Filter (Pet)",
+    "ja": "モブフィルター（ペット）"
+  },
+  "block.darkutils.filter_player": {
+    "en": "Mob Filter (Player)",
+    "ja": "モブフィルター（プレイヤー）"
+  },
+  "block.darkutils.filter_raider": {
+    "en": "Mob Filter (Raid)",
+    "ja": "モブフィルター（襲撃）"
+  },
+  "block.darkutils.filter_slime": {
+    "en": "Mob Filter (Slime)",
+    "ja": "モブフィルター（スライム）"
+  },
+  "block.darkutils.filter_undead": {
+    "en": "Mob Filter (Undead)",
+    "ja": "モブフィルター（アンデッド）"
+  },
+  "block.darkutils.filter_villager": {
+    "en": "Mob Filter (Villager)",
+    "ja": "モブフィルター（村人）"
+  },
+  "block.darkutils.filter_water": {
+    "en": "Mob Filter (Water)",
+    "ja": "モブフィルター（水生）"
+  },
+  "block.darkutils.flame_plate": {
+    "en": "Flame Plate",
+    "ja": "炎プレート"
+  },
+  "block.darkutils.frost_plate": {
+    "en": "Frost Plate",
+    "ja": "霜プレート"
+  },
+  "block.darkutils.hunger_plate": {
+    "en": "Hunger Plate",
+    "ja": "空腹プレート"
+  },
+  "block.darkutils.levitation_plate": {
+    "en": "Levitation Plate",
+    "ja": "浮遊プレート"
+  },
+  "block.darkutils.misfortune_plate": {
+    "en": "Misfortune Plate",
+    "ja": "不運プレート"
+  },
+  "block.darkutils.omen_plate": {
+    "en": "Ominous Plate",
+    "ja": "凶兆プレート"
+  },
+  "block.darkutils.poison_plate": {
+    "en": "Poison Plate",
+    "ja": "毒プレート"
+  },
+  "block.darkutils.redstone_randomizer": {
+    "en": "Redstone Randomizer",
+    "ja": "レッドストーンランダマイザー"
+  },
+  "block.darkutils.shielded_redstone": {
+    "en": "Shielded Redstone",
+    "ja": "シールドレッドストーン"
+  },
+  "block.darkutils.slowfall_plate": {
+    "en": "Slow Fall Plate",
+    "ja": "落下速度低下プレート"
+  },
+  "block.darkutils.slowness_plate": {
+    "en": "Slowness Plate",
+    "ja": "鈍化プレート"
+  },
+  "block.darkutils.vector_plate": {
+    "en": "Vector Plate",
+    "ja": "ベクタープレート"
+  },
+  "block.darkutils.vector_plate_extreme": {
+    "en": "Extreme Vector Plate",
+    "ja": "エクストリームベクタープレート"
+  },
+  "block.darkutils.vector_plate_fast": {
+    "en": "Fast Vector Plate",
+    "ja": "高速ベクタープレート"
+  },
+  "block.darkutils.vector_plate_ultra": {
+    "en": "Ultra Vector Plate",
+    "ja": "ウルトラベクタープレート"
+  },
+  "block.darkutils.weakness_plate": {
+    "en": "Weakness Plate",
+    "ja": "弱体化プレート"
+  },
+  "block.darkutils.wither_plate": {
+    "en": "Wither Plate",
+    "ja": "ウィザープレート"
+  },
+  "font.minecraft.alt.preview": {
+    "en": "Majik fox cub solved the waspy dragons quiz",
+    "ja": "Majik fox cub solved the waspy dragons quiz"
+  },
+  "font.minecraft.illageralt.preview": {
+    "en": "Grumpy wizards make a toxic brew for the jovial queen",
+    "ja": "Grumpy wizards make a toxic brew for the jovial queen"
+  },
+  "font.pigpen.pigpen.preview": {
+    "en": "Pigs rebuke overly exquisite fig jam with candor and zeal",
+    "ja": "Pigs rebuke overly exquisite fig jam with candor and zeal"
+  },
+  "font.runelic.runelic.preview": {
+    "en": "Sphinx of black quartz judge my vow",
+    "ja": "Sphinx of black quartz judge my vow"
+  },
+  "font.unown.unown.preview": {
+    "en": "Unown jars quickly befog the voxelized world map",
+    "ja": "Unown jars quickly befog the voxelized world map"
+  },
+  "item.darkutils.charm_portal": {
+    "en": "Portal Charm",
+    "ja": "ポータルのお守り"
+  },
+  "item.darkutils.charm_sleep": {
+    "en": "Sleep Charm",
+    "ja": "眠りのお守り"
+  },
+  "item.darkutils.charm_warding": {
+    "en": "Warding Charm",
+    "ja": "護りのお守り"
+  },
+  "item.darkutils.tome_enchanting": {
+    "en": "Tome of Enchanting",
+    "ja": "エンチャントの書"
+  },
+  "item.darkutils.tome_illager": {
+    "en": "Illager Tome",
+    "ja": "イリジャーの書"
+  },
+  "item.darkutils.tome_pigpen": {
+    "en": "Pig Pen Tome",
+    "ja": "豚小屋の書"
+  },
+  "item.darkutils.tome_runelic": {
+    "en": "Runelic Tome",
+    "ja": "ルーン文字の書"
+  },
+  "item.darkutils.tome_sga": {
+    "en": "Galactic Tome",
+    "ja": "銀河の書"
+  },
+  "item.darkutils.tome_shadows": {
+    "en": "Tome of Shadows",
+    "ja": "影の書"
+  },
+  "itemGroup.darkutils.creative_tab": {
+    "en": "Dark Utilities",
+    "ja": "Dark Utilities"
+  },
+  "tooltip.darkutils.alert_plate": {
+    "en": "Entities that step on it will glow.",
+    "ja": "踏んだエンティティを発光させる。"
+  },
+  "tooltip.darkutils.blank_plate": {
+    "en": "A flat tile with no effects.",
+    "ja": "何の効果もない平らなタイル。"
+  },
+  "tooltip.darkutils.charm_portal": {
+    "en": "Allows the user to travel quickly through portals.",
+    "ja": "ポータルを素早く通過できるようにする。"
+  },
+  "tooltip.darkutils.charm_sleep": {
+    "en": "Wards off the effects of insomnia.",
+    "ja": "不眠の効果を防ぐ。"
+  },
+  "tooltip.darkutils.charm_warding": {
+    "en": "Wards off negative status effects.",
+    "ja": "有害な状態効果を防ぐ。"
+  },
+  "tooltip.darkutils.damage_plate": {
+    "en": "Hurts anything that walks on it.",
+    "ja": "踏んだ相手にダメージを与える。"
+  },
+  "tooltip.darkutils.damage_plate_maim": {
+    "en": "Causes non-lethal damage to anything that walks on it.",
+    "ja": "踏んだ相手に致死性のないダメージを与える。"
+  },
+  "tooltip.darkutils.damage_plate_player": {
+    "en": "Causes player damage to anything that walks on it.",
+    "ja": "踏んだ相手にプレイヤーダメージを与える。"
+  },
+  "tooltip.darkutils.darkness_plate": {
+    "en": "Darkens vision of entities that step on it.",
+    "ja": "踏んだエンティティの視界を暗くする。"
+  },
+  "tooltip.darkutils.fatigue_plate": {
+    "en": "Fatigues entities that step on it.",
+    "ja": "踏んだエンティティを疲労させる。"
+  },
+  "tooltip.darkutils.filter_animal": {
+    "en": "A block only animals can pass through.",
+    "ja": "動物のみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_arthropod": {
+    "en": "A block only arthropods can pass through.",
+    "ja": "節足動物のみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_child": {
+    "en": "A block only children can pass through.",
+    "ja": "子供のみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_equipment": {
+    "en": "A block only mobs with equipment can pass through.",
+    "ja": "装備品を持つモブのみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_fire_immune": {
+    "en": "A block only fire immune mobs can pass through.",
+    "ja": "耐火モブのみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_freeze_immune": {
+    "en": "A block only freeze immune mobs can pass through.",
+    "ja": "耐凍結モブのみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_golem": {
+    "en": "A block only golems can pass through.",
+    "ja": "ゴーレムのみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_hostile": {
+    "en": "A block only hostile mobs can pass through.",
+    "ja": "敵対モブのみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_illager": {
+    "en": "A block only illagers can pass through.",
+    "ja": "イリジャーのみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_named": {
+    "en": "A block only named mobs can pass through.",
+    "ja": "名前付きモブのみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_passenger": {
+    "en": "A block only mounts, vehicles, and their passengers can pass through.",
+    "ja": "乗り物・搭乗物とその乗客のみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_pet": {
+    "en": "A block only pets can pass through.",
+    "ja": "ペットのみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_player": {
+    "en": "A block only players can pass through.",
+    "ja": "プレイヤーのみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_raider": {
+    "en": "A block only raid mobs can pass through.",
+    "ja": "襲撃モブのみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_slime": {
+    "en": "A block only slimes can pass through.",
+    "ja": "スライムのみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_undead": {
+    "en": "A block only undead mobs can pass through.",
+    "ja": "アンデッドモブのみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_villager": {
+    "en": "A block only villagers can pass through.",
+    "ja": "村人のみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.filter_water": {
+    "en": "A block only aquatic mobs can pass through.",
+    "ja": "水生モブのみが通り抜けられるブロック。"
+  },
+  "tooltip.darkutils.flame_plate": {
+    "en": "Burns entities that step on it.",
+    "ja": "踏んだエンティティを燃やす。"
+  },
+  "tooltip.darkutils.frost_plate": {
+    "en": "Entities that step on it will start to freeze.",
+    "ja": "踏んだエンティティが凍り始める。"
+  },
+  "tooltip.darkutils.hunger_plate": {
+    "en": "Hungers entities that step on it.",
+    "ja": "踏んだエンティティを空腹にする。"
+  },
+  "tooltip.darkutils.levitation_plate": {
+    "en": "Levitates entities that step on it.",
+    "ja": "踏んだエンティティを浮遊させる。"
+  },
+  "tooltip.darkutils.misfortune_plate": {
+    "en": "Entities that step on it will have bad luck.",
+    "ja": "踏んだエンティティに不運を与える。"
+  },
+  "tooltip.darkutils.omen_plate": {
+    "en": "A bad omen befalls entities that step on it.",
+    "ja": "踏んだエンティティに凶兆をもたらす。"
+  },
+  "tooltip.darkutils.poison_plate": {
+    "en": "Poisons entities that step on it.",
+    "ja": "踏んだエンティティを毒状態にする。"
+  },
+  "tooltip.darkutils.redstone_randomizer": {
+    "en": "Randomly outputs redstone signals.",
+    "ja": "ランダムにレッドストーン信号を出力する。"
+  },
+  "tooltip.darkutils.shielded_redstone": {
+    "en": "Emits a redstone signal in only one direction.",
+    "ja": "一方向のみにレッドストーン信号を放出する。"
+  },
+  "tooltip.darkutils.slowfall_plate": {
+    "en": "Entities that step on it will temporarily fall slowly.",
+    "ja": "踏んだエンティティが一時的にゆっくり落下するようになる。"
+  },
+  "tooltip.darkutils.slowness_plate": {
+    "en": "Slows entities that step on it.",
+    "ja": "踏んだエンティティを鈍化させる。"
+  },
+  "tooltip.darkutils.tome_enchanting": {
+    "en": "Refreshes enchanting options by using some EXP.",
+    "ja": "経験値を消費してエンチャント選択肢を更新する。"
+  },
+  "tooltip.darkutils.tome_illager": {
+    "en": "Transforms text into the Illager language.",
+    "ja": "テキストをイリジャー語に変換する。"
+  },
+  "tooltip.darkutils.tome_pigpen": {
+    "en": "Transforms text into the Pig Pen Cipher.",
+    "ja": "テキストを豚小屋暗号に変換する。"
+  },
+  "tooltip.darkutils.tome_runelic": {
+    "en": "Transforms text into Runelic.",
+    "ja": "テキストをルーン文字に変換する。"
+  },
+  "tooltip.darkutils.tome_sga": {
+    "en": "Transforms text into the Standard Galactic Alphabet.",
+    "ja": "テキストを標準銀河アルファベットに変換する。"
+  },
+  "tooltip.darkutils.tome_shadows": {
+    "en": "Allows entities and certain blocks to be hidden from view.",
+    "ja": "エンティティや特定のブロックを視界から隠せるようにする。"
+  },
+  "tooltip.darkutils.vector_plate": {
+    "en": "Lightly pushes mobs around.",
+    "ja": "モブを軽く押し動かす。"
+  },
+  "tooltip.darkutils.vector_plate_extreme": {
+    "en": "Rapidly pushes mobs around.",
+    "ja": "モブを激しく押し動かす。"
+  },
+  "tooltip.darkutils.vector_plate_fast": {
+    "en": "Quickly pushes mobs around.",
+    "ja": "モブを素早く押し動かす。"
+  },
+  "tooltip.darkutils.vector_plate_ultra": {
+    "en": "Pushes mobs around at lightning speeds.",
+    "ja": "モブを電光石火の速さで押し動かす。"
+  },
+  "tooltip.darkutils.weakness_plate": {
+    "en": "Weakens entities that step on it.",
+    "ja": "踏んだエンティティを弱体化させる。"
+  },
+  "tooltip.darkutils.wither_plate": {
+    "en": "Withers entities that step on it.",
+    "ja": "踏んだエンティティを衰弱させる。"
+  }
+}

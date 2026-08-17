@@ -1,0 +1,326 @@
+{
+  "_comment": {
+    "en": "Shapes",
+    "ja": "図形"
+  },
+  "config.buildguide.asyncEnabled": {
+    "en": "Asynchronous shape generation",
+    "ja": "非同期の図形生成"
+  },
+  "config.buildguide.asyncEnabledComment": {
+    "en": "Enable asynchronous (multithreaded) shape generation.",
+    "ja": "非同期（マルチスレッド）の図形生成を有効にする。"
+  },
+  "config.buildguide.persistenceEnabled": {
+    "en": "Shape persistence",
+    "ja": "図形の永続化"
+  },
+  "config.buildguide.persistenceEnabledComment": {
+    "en": "Allow shapes to be saved to a file so they can be restored after restarting the client.",
+    "ja": "図形をファイルに保存し、クライアント再起動後も復元できるようにする。"
+  },
+  "config.buildguide.shapeListRandomColorsDefaultEnabled": {
+    "en": "Shape list random colors",
+    "ja": "図形リストのランダムカラー"
+  },
+  "config.buildguide.shapeListRandomColorsDefaultEnabledComment": {
+    "en": "Enable random colors for new shapes added to the shape list by default.",
+    "ja": "図形リストに追加される新しい図形にデフォルトでランダムな色を有効にする。"
+  },
+  "error.buildguide.invalidvalue": {
+    "en": "Shape generation encountered an invalid value. Try less extreme values.",
+    "ja": "図形の生成で無効な値が検出されました。極端でない値を試してください。"
+  },
+  "key.buildguide.openbuildguide": {
+    "en": "Open Build Guide",
+    "ja": "Build Guideを開く"
+  },
+  "key.buildguide.setglobalorigin": {
+    "en": "Set global origin",
+    "ja": "全体原点を設定"
+  },
+  "key.buildguide.setorigin": {
+    "en": "Set origin",
+    "ja": "原点を設定"
+  },
+  "key.buildguide.toggleenable": {
+    "en": "Toggle enabled",
+    "ja": "有効化を切り替え"
+  },
+  "key.category.buildguide.buildguide": {
+    "en": "Build Guide",
+    "ja": "Build Guide"
+  },
+  "property.buildguide.addlength": {
+    "en": "Additional length",
+    "ja": "追加の長さ"
+  },
+  "property.buildguide.centredorigin": {
+    "en": "Centered origin",
+    "ja": "原点を中央に"
+  },
+  "property.buildguide.delta": {
+    "en": "Delta %s",
+    "ja": "デルタ %s"
+  },
+  "property.buildguide.depth": {
+    "en": "Depth",
+    "ja": "奥行き"
+  },
+  "property.buildguide.direction": {
+    "en": "Direction",
+    "ja": "方向"
+  },
+  "property.buildguide.dome": {
+    "en": "Dome",
+    "ja": "ドーム"
+  },
+  "property.buildguide.evenmode": {
+    "en": "Even mode",
+    "ja": "偶数モード"
+  },
+  "property.buildguide.halfwidth": {
+    "en": "Half-width",
+    "ja": "半幅"
+  },
+  "property.buildguide.halfwidthdir": {
+    "en": "%s half-width",
+    "ja": "%s半幅"
+  },
+  "property.buildguide.height": {
+    "en": "Height",
+    "ja": "高さ"
+  },
+  "property.buildguide.innerevenmode": {
+    "en": "Inner even mode",
+    "ja": "内側偶数モード"
+  },
+  "property.buildguide.innerradius": {
+    "en": "Inner radius",
+    "ja": "内半径"
+  },
+  "property.buildguide.invert": {
+    "en": "Invert",
+    "ja": "反転"
+  },
+  "property.buildguide.length": {
+    "en": "Length",
+    "ja": "長さ"
+  },
+  "property.buildguide.offset": {
+    "en": "%s offset",
+    "ja": "%sオフセット"
+  },
+  "property.buildguide.outerevenmode": {
+    "en": "Outer even mode",
+    "ja": "外側偶数モード"
+  },
+  "property.buildguide.outerradius": {
+    "en": "Outer radius",
+    "ja": "外半径"
+  },
+  "property.buildguide.radius": {
+    "en": "Radius",
+    "ja": "半径"
+  },
+  "property.buildguide.rotation": {
+    "en": "Rotation",
+    "ja": "回転"
+  },
+  "property.buildguide.semiaxis": {
+    "en": "%s semi-axis",
+    "ja": "%s半軸"
+  },
+  "property.buildguide.setendpoint": {
+    "en": "Set endpoint",
+    "ja": "終点を設定"
+  },
+  "property.buildguide.sides": {
+    "en": "Sides",
+    "ja": "辺の数"
+  },
+  "property.buildguide.steps": {
+    "en": "%s steps",
+    "ja": "%sステップ数"
+  },
+  "property.buildguide.walls": {
+    "en": "Walls",
+    "ja": "壁"
+  },
+  "property.buildguide.width": {
+    "en": "Width",
+    "ja": "幅"
+  },
+  "screen.buildguide.add": {
+    "en": "Add",
+    "ja": "追加"
+  },
+  "screen.buildguide.configuration": {
+    "en": "Configuration",
+    "ja": "設定"
+  },
+  "screen.buildguide.cubesize": {
+    "en": "Cube size",
+    "ja": "キューブサイズ"
+  },
+  "screen.buildguide.default": {
+    "en": "Default",
+    "ja": "デフォルト"
+  },
+  "screen.buildguide.delete": {
+    "en": "Delete",
+    "ja": "削除"
+  },
+  "screen.buildguide.depthtest": {
+    "en": "Depth test",
+    "ja": "深度テスト"
+  },
+  "screen.buildguide.enable": {
+    "en": "Enable",
+    "ja": "有効化"
+  },
+  "screen.buildguide.globalorigin": {
+    "en": "Global origin",
+    "ja": "全体原点"
+  },
+  "screen.buildguide.newshape": {
+    "en": "Add new shape",
+    "ja": "新しい図形を追加"
+  },
+  "screen.buildguide.numberofblocksshape": {
+    "en": "Number of blocks (shape)",
+    "ja": "ブロック数（図形）"
+  },
+  "screen.buildguide.numberofblockstotal": {
+    "en": "Number of blocks (total)",
+    "ja": "ブロック数（合計）"
+  },
+  "screen.buildguide.origin": {
+    "en": "Origin",
+    "ja": "原点"
+  },
+  "screen.buildguide.origincolour": {
+    "en": "Origin color",
+    "ja": "原点の色"
+  },
+  "screen.buildguide.rendering": {
+    "en": "Rendering",
+    "ja": "描画"
+  },
+  "screen.buildguide.selectedshape": {
+    "en": "Selected shape",
+    "ja": "選択中の図形"
+  },
+  "screen.buildguide.set": {
+    "en": "Set",
+    "ja": "設定"
+  },
+  "screen.buildguide.setglobalorigin": {
+    "en": "Set global origin",
+    "ja": "全体原点を設定"
+  },
+  "screen.buildguide.setorigin": {
+    "en": "Set origin",
+    "ja": "原点を設定"
+  },
+  "screen.buildguide.setrandom": {
+    "en": "Set random",
+    "ja": "ランダムに設定"
+  },
+  "screen.buildguide.shape": {
+    "en": "Shape",
+    "ja": "図形"
+  },
+  "screen.buildguide.shapecolour": {
+    "en": "Shape color",
+    "ja": "図形の色"
+  },
+  "screen.buildguide.shapelist": {
+    "en": "Shape list",
+    "ja": "図形リスト"
+  },
+  "screen.buildguide.shapeproperties": {
+    "en": "Shape properties",
+    "ja": "図形のプロパティ"
+  },
+  "screen.buildguide.shapes": {
+    "en": "Shapes",
+    "ja": "図形"
+  },
+  "screen.buildguide.title": {
+    "en": "Build Guide",
+    "ja": "Build Guide"
+  },
+  "screen.buildguide.toggle": {
+    "en": "Toggle",
+    "ja": "切り替え"
+  },
+  "screen.buildguide.visible": {
+    "en": "Visible",
+    "ja": "表示"
+  },
+  "screen.buildguide.visualisation": {
+    "en": "Visualization",
+    "ja": "可視化"
+  },
+  "shape.buildguide.catenary": {
+    "en": "Catenary",
+    "ja": "懸垂線"
+  },
+  "shape.buildguide.circle": {
+    "en": "Circle",
+    "ja": "円"
+  },
+  "shape.buildguide.cone": {
+    "en": "Cone",
+    "ja": "円錐"
+  },
+  "shape.buildguide.cuboid": {
+    "en": "Cuboid",
+    "ja": "直方体"
+  },
+  "shape.buildguide.ellipse": {
+    "en": "Ellipse",
+    "ja": "楕円"
+  },
+  "shape.buildguide.ellipsoid": {
+    "en": "Ellipsoid",
+    "ja": "楕円体"
+  },
+  "shape.buildguide.grid": {
+    "en": "Grid",
+    "ja": "グリッド"
+  },
+  "shape.buildguide.line": {
+    "en": "Line",
+    "ja": "直線"
+  },
+  "shape.buildguide.none": {
+    "en": "None",
+    "ja": "なし"
+  },
+  "shape.buildguide.parabola": {
+    "en": "Parabola",
+    "ja": "放物線"
+  },
+  "shape.buildguide.paraboloid": {
+    "en": "Paraboloid",
+    "ja": "放物面"
+  },
+  "shape.buildguide.polygon": {
+    "en": "Polygon",
+    "ja": "多角形"
+  },
+  "shape.buildguide.polygonalpyramid": {
+    "en": "Polygonal pyramid",
+    "ja": "角錐"
+  },
+  "shape.buildguide.sphere": {
+    "en": "Sphere",
+    "ja": "球"
+  },
+  "shape.buildguide.torus": {
+    "en": "Torus",
+    "ja": "トーラス"
+  }
+}

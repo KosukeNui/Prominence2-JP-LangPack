@@ -1,0 +1,62 @@
+{
+  "amecs.search.no_results": {
+    "en": "No results found",
+    "ja": "結果が見つかりません"
+  },
+  "amecs.search.placeholder": {
+    "en": "Search... (= to search by key, =%% for conflicts)",
+    "ja": "検索... (=でキー名検索、=%%で競合検索)"
+  },
+  "amecs.toggled.auto_jump": {
+    "en": "Auto Jump",
+    "ja": "自動ジャンプ"
+  },
+  "amecs.toggled.off": {
+    "en": "Disabled %s",
+    "ja": "%sを無効化しました"
+  },
+  "amecs.toggled.on": {
+    "en": "Enabled %s",
+    "ja": "%sを有効化しました"
+  },
+  "key.amecs.alternative_escape": {
+    "en": "Escape (Alternative Key)",
+    "ja": "Escape（代替キー）"
+  },
+  "key.amecs.toggle_auto_jump": {
+    "en": "Toggle Auto Jump",
+    "ja": "自動ジャンプの切り替え"
+  },
+  "key.amecs.toggle_cape": {
+    "en": "Toggle Cape",
+    "ja": "マントの表示切り替え"
+  },
+  "key.amecs.toggle_hat": {
+    "en": "Toggle Hat",
+    "ja": "帽子レイヤーの表示切り替え"
+  },
+  "key.amecs.toggle_jacket": {
+    "en": "Toggle Jacket",
+    "ja": "ジャケットレイヤーの表示切り替え"
+  },
+  "key.amecs.toggle_left_pants_leg": {
+    "en": "Toggle Left Pants Leg",
+    "ja": "左ズボンの裾の表示切り替え"
+  },
+  "key.amecs.toggle_left_sleeve": {
+    "en": "Toggle Left Sleeve",
+    "ja": "左袖の表示切り替え"
+  },
+  "key.amecs.toggle_right_pants_leg": {
+    "en": "Toggle Right Pants Leg",
+    "ja": "右ズボンの裾の表示切り替え"
+  },
+  "key.amecs.toggle_right_sleeve": {
+    "en": "Toggle Right Sleeve",
+    "ja": "右袖の表示切り替え"
+  },
+  "key.category.amecs.skin_layers": {
+    "en": "Amecs Skin Layers",
+    "ja": "Amecs スキンレイヤー"
+  }
+}

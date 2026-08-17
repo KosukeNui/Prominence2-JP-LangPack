@@ -1,0 +1,18 @@
+{
+  "entity.minecraft.villager.chefsdelight.delightchef": {
+    "en": "Chef",
+    "ja": "シェフ"
+  },
+  "entity.minecraft.villager.chefsdelight.delightcook": {
+    "en": "Cook",
+    "ja": "料理人"
+  },
+  "entity.minecraft.villager.delightchef": {
+    "en": "Chef",
+    "ja": "シェフ"
+  },
+  "entity.minecraft.villager.delightcook": {
+    "en": "Cook",
+    "ja": "料理人"
+  }
+}

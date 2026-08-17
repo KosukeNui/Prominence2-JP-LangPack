@@ -1,0 +1,17 @@
+{
+  "entity.tinyskeletons.baby_skeleton": {
+    "en": "Baby Skeleton",
+    "en_changed": false,
+    "ja": "スケルトンの子供"
+  },
+  "entity.tinyskeletons.baby_stray": {
+    "en": "Baby Stray",
+    "en_changed": false,
+    "ja": "ストレイの子供"
+  },
+  "entity.tinyskeletons.baby_wither_skeleton": {
+    "en": "Baby Wither Skeleton",
+    "en_changed": false,
+    "ja": "ウィザースケルトンの子供"
+  }
+}

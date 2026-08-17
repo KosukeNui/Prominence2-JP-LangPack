@@ -1,0 +1,38 @@
+{
+  "block.runes.crafting_altar": {
+    "en": "Rune Crafting Altar",
+    "ja": "ルーンクラフト祭壇"
+  },
+  "block.runes.crafting_altar.hint": {
+    "en": "Craft runes more cost-efficiently.",
+    "ja": "より低コストでルーンをクラフトできます。"
+  },
+  "gui.runes.rune_crafting": {
+    "en": "Rune Crafting",
+    "ja": "ルーンクラフト"
+  },
+  "item.runes.arcane_stone": {
+    "en": "Arcane Rune",
+    "ja": "アルケインルーン"
+  },
+  "item.runes.fire_stone": {
+    "en": "Fire Rune",
+    "ja": "炎のルーン"
+  },
+  "item.runes.frost_stone": {
+    "en": "Frost Rune",
+    "ja": "霜のルーン"
+  },
+  "item.runes.healing_stone": {
+    "en": "Healing Rune",
+    "ja": "治癒のルーン"
+  },
+  "item.runes.lightning_stone": {
+    "en": "Lightning Rune",
+    "ja": "雷のルーン"
+  },
+  "item.runes.soul_stone": {
+    "en": "Soul Rune",
+    "ja": "魂のルーン"
+  }
+}

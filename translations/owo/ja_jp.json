@@ -1,0 +1,260 @@
+{
+  "text.owo.config.applies_after_restart": {
+    "en": [
+      {
+        "color": "#FAEA48",
+        "text": "⏻ "
+      },
+      {
+        "color": "gray",
+        "text": "This option applies after a restart"
+      }
+    ],
+    "ja": [
+      {
+        "color": "#FAEA48",
+        "text": "⏻ "
+      },
+      {
+        "color": "gray",
+        "text": "このオプションは再起動後に適用されます"
+      }
+    ]
+  },
+  "text.owo.config.boolean_toggle.disabled": {
+    "en": [
+      "",
+      {
+        "color": "gray",
+        "text": "["
+      },
+      {
+        "color": "#EB1D36",
+        "text": "❌"
+      },
+      {
+        "color": "gray",
+        "text": "]"
+      },
+      " Disabled"
+    ],
+    "ja": [
+      "",
+      {
+        "color": "gray",
+        "text": "["
+      },
+      {
+        "color": "#EB1D36",
+        "text": "❌"
+      },
+      {
+        "color": "gray",
+        "text": "]"
+      },
+      " 無効"
+    ]
+  },
+  "text.owo.config.boolean_toggle.enabled": {
+    "en": [
+      "",
+      {
+        "color": "gray",
+        "text": "["
+      },
+      {
+        "color": "#28FFBF",
+        "text": "✔"
+      },
+      {
+        "color": "gray",
+        "text": "]"
+      },
+      " Enabled"
+    ],
+    "ja": [
+      "",
+      {
+        "color": "gray",
+        "text": "["
+      },
+      {
+        "color": "#28FFBF",
+        "text": "✔"
+      },
+      {
+        "color": "gray",
+        "text": "]"
+      },
+      " 有効"
+    ]
+  },
+  "text.owo.config.button.done": {
+    "en": "Done",
+    "ja": "完了"
+  },
+  "text.owo.config.button.exit_minecraft": {
+    "en": "Exit Minecraft",
+    "ja": "Minecraftを終了"
+  },
+  "text.owo.config.button.ignore_restart": {
+    "en": "Restart later",
+    "ja": "後で再起動"
+  },
+  "text.owo.config.button.range.edit_as_text": {
+    "en": "Edit as text",
+    "ja": "テキストで編集"
+  },
+  "text.owo.config.button.range.edit_with_slider": {
+    "en": "Edit with slider",
+    "ja": "スライダーで編集"
+  },
+  "text.owo.config.button.reload": {
+    "en": "Reload",
+    "ja": "再読み込み"
+  },
+  "text.owo.config.list.add_entry": {
+    "en": "Add entry",
+    "ja": "エントリを追加"
+  },
+  "text.owo.config.managed_by_server": {
+    "en": [
+      {
+        "color": "#EB1D36",
+        "text": "⚑ "
+      },
+      {
+        "color": "gray",
+        "text": "This option is being managed by the server\n   Disconnect to edit it"
+      }
+    ],
+    "ja": [
+      {
+        "color": "#EB1D36",
+        "text": "⚑ "
+      },
+      {
+        "color": "gray",
+        "text": "このオプションはサーバーによって管理されています\n   編集するには切断してください"
+      }
+    ]
+  },
+  "text.owo.config.must_restart": {
+    "en": "Some changes you made require a restart to apply",
+    "ja": "変更を適用するには再起動が必要な項目があります"
+  },
+  "text.owo.config.search": {
+    "en": "Search...",
+    "ja": "検索..."
+  },
+  "text.owo.config.search.matches": {
+    "en": "%d of %d",
+    "ja": "%d / %d"
+  },
+  "text.owo.config.search.no_matches": {
+    "en": "No matches",
+    "ja": "一致なし"
+  },
+  "text.owo.config.sections": {
+    "en": {
+      "text": "Sections",
+      "underlined": true
+    },
+    "ja": {
+      "text": "セクション",
+      "underlined": true
+    }
+  },
+  "text.owo.configure_hot_reload.choose_file": {
+    "en": "Choose file",
+    "ja": "ファイルを選択"
+  },
+  "text.owo.configure_hot_reload.choose_ui_model_source": {
+    "en": "Choose UI Model source",
+    "ja": "UIモデルのソースを選択"
+  },
+  "text.owo.configure_hot_reload.model": {
+    "en": [
+      {
+        "color": "yellow",
+        "text": "Model: "
+      },
+      {
+        "color": "gray",
+        "index": 0
+      }
+    ],
+    "ja": [
+      {
+        "color": "yellow",
+        "text": "モデル: "
+      },
+      {
+        "color": "gray",
+        "index": 0
+      }
+    ]
+  },
+  "text.owo.configure_hot_reload.reload_from": {
+    "en": [
+      {
+        "color": "yellow",
+        "text": "Reload from: "
+      },
+      {
+        "color": "gray",
+        "index": 0
+      }
+    ],
+    "ja": [
+      {
+        "color": "yellow",
+        "text": "再読み込み元: "
+      },
+      {
+        "color": "gray",
+        "index": 0
+      }
+    ]
+  },
+  "text.owo.configure_hot_reload.reload_from.unset": {
+    "en": "Unset",
+    "ja": "未設定"
+  },
+  "text.owo.configure_hot_reload.save": {
+    "en": "Save",
+    "ja": "保存"
+  },
+  "text.owo.configure_hot_reload.title": {
+    "en": "Configure Hot Reload",
+    "ja": "ホットリロード設定"
+  },
+  "text.owo.itemGroup.tab_template": {
+    "en": [
+      {
+        "index": 0
+      },
+      {
+        "color": "gray",
+        "text": " > "
+      },
+      {
+        "color": "dark_gray",
+        "index": 1
+      }
+    ],
+    "ja": [
+      {
+        "index": 0
+      },
+      {
+        "color": "gray",
+        "text": " > "
+      },
+      {
+        "color": "dark_gray",
+        "index": 1
+      }
+    ]
+  }
+}

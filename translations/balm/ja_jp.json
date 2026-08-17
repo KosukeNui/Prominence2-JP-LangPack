@@ -1,0 +1,142 @@
+{
+  "config.jade.plugin_balm.jade": {
+    "en": "Balm",
+    "ja": "Balm"
+  },
+  "disconnect.balm.mod_missing_on_client": {
+    "en": "You do not have %s installed. Please install %s version %s to play on this server.",
+    "ja": "%sがインストールされていません。このサーバーでプレイするには%sバージョン%sをインストールしてください。"
+  },
+  "disconnect.balm.mod_missing_on_server": {
+    "en": "The server does not have %s installed. Please remove the mod from your game or install it on the server as well.",
+    "ja": "サーバーに%sがインストールされていません。ゲームからこのMODを削除するか、サーバーにもインストールしてください。"
+  },
+  "disconnect.balm.mod_version_mismatch": {
+    "en": "Version mismatch for %s. The server expects version %s, but you currently have %s installed. Please install the correct version.",
+    "ja": "%sのバージョンが一致していません。サーバーはバージョン%sを要求していますが、現在バージョン%sがインストールされています。正しいバージョンをインストールしてください。"
+  },
+  "tag.item.balm.black_dyes": {
+    "en": "Black Dyes",
+    "ja": "黒色の染料"
+  },
+  "tag.item.balm.blue_dyes": {
+    "en": "Blue Dyes",
+    "ja": "青色の染料"
+  },
+  "tag.item.balm.brown_dyes": {
+    "en": "Brown Dyes",
+    "ja": "茶色の染料"
+  },
+  "tag.item.balm.cooking_oil": {
+    "en": "Cooking Oil",
+    "ja": "食用油"
+  },
+  "tag.item.balm.cyan_dyes": {
+    "en": "Cyan Dyes",
+    "ja": "シアンの染料"
+  },
+  "tag.item.balm.diamonds": {
+    "en": "Diamonds",
+    "ja": "ダイヤモンド"
+  },
+  "tag.item.balm.dyes": {
+    "en": "Dyes",
+    "ja": "染料"
+  },
+  "tag.item.balm.eggs": {
+    "en": "Eggs",
+    "ja": "卵"
+  },
+  "tag.item.balm.emeralds": {
+    "en": "Emeralds",
+    "ja": "エメラルド"
+  },
+  "tag.item.balm.gems": {
+    "en": "Gems",
+    "ja": "宝石"
+  },
+  "tag.item.balm.gold_nuggets": {
+    "en": "Gold Nuggets",
+    "ja": "金塊"
+  },
+  "tag.item.balm.gray_dyes": {
+    "en": "Gray Dyes",
+    "ja": "灰色の染料"
+  },
+  "tag.item.balm.green_dyes": {
+    "en": "Green Dyes",
+    "ja": "緑色の染料"
+  },
+  "tag.item.balm.ingots": {
+    "en": "Ingots",
+    "ja": "インゴット"
+  },
+  "tag.item.balm.iron_ingots": {
+    "en": "Iron Ingots",
+    "ja": "鉄インゴット"
+  },
+  "tag.item.balm.iron_nuggets": {
+    "en": "Iron Nuggets",
+    "ja": "鉄塊"
+  },
+  "tag.item.balm.light_blue_dyes": {
+    "en": "Light Blue Dyes",
+    "ja": "水色の染料"
+  },
+  "tag.item.balm.light_gray_dyes": {
+    "en": "Light Gray Dyes",
+    "ja": "明るい灰色の染料"
+  },
+  "tag.item.balm.lime_dyes": {
+    "en": "Lime Dyes",
+    "ja": "黄緑色の染料"
+  },
+  "tag.item.balm.magenta_dyes": {
+    "en": "Magenta Dyes",
+    "ja": "マゼンタの染料"
+  },
+  "tag.item.balm.nuggets": {
+    "en": "Nuggets",
+    "ja": "塊"
+  },
+  "tag.item.balm.orange_dyes": {
+    "en": "Orange Dyes",
+    "ja": "オレンジ色の染料"
+  },
+  "tag.item.balm.ores": {
+    "en": "Ores",
+    "ja": "鉱石"
+  },
+  "tag.item.balm.pink_dyes": {
+    "en": "Pink Dyes",
+    "ja": "ピンク色の染料"
+  },
+  "tag.item.balm.purple_dyes": {
+    "en": "Purple Dyes",
+    "ja": "紫色の染料"
+  },
+  "tag.item.balm.red_dyes": {
+    "en": "Red Dyes",
+    "ja": "赤色の染料"
+  },
+  "tag.item.balm.stones": {
+    "en": "Stones",
+    "ja": "石"
+  },
+  "tag.item.balm.white_dyes": {
+    "en": "White Dyes",
+    "ja": "白色の染料"
+  },
+  "tag.item.balm.wooden_chests": {
+    "en": "Wooden Chests",
+    "ja": "木のチェスト"
+  },
+  "tag.item.balm.wooden_rods": {
+    "en": "Wooden Rods",
+    "ja": "木の棒"
+  },
+  "tag.item.balm.yellow_dyes": {
+    "en": "Yellow Dyes",
+    "ja": "黄色の染料"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "badwithernocookiereloaded.general.tooltip": {
+    "en": "Global basic sounds and events you can cancel",
+    "en_changed": false,
+    "ja": "キャンセルできるグローバルな基本サウンドとイベント"
+  },
+  "badwithernocookiereloaded.localized settings.silenceus": {
+    "en": "Example: entity.sheep.step - use /listen for other sounds",
+    "en_changed": false,
+    "ja": "例: entity.sheep.step - 他のサウンドには /listen を使用してください"
+  },
+  "badwithernocookiereloaded.xtra.tooltip": {
+    "en": "Extra localized sounds that you can cancel",
+    "en_changed": false,
+    "ja": "キャンセルできる追加ローカライズサウンド"
+  },
+  "text.autoconfig.bwncr.option.general": {
+    "en": "General",
+    "ja": "一般"
+  },
+  "text.autoconfig.bwncr.option.general.debugMode": {
+    "en": "Debug Mode",
+    "ja": "デバッグモード"
+  },
+  "text.autoconfig.bwncr.option.general.silenceDragon": {
+    "en": "Silence Dragon",
+    "ja": "エンダードラゴンを無音化"
+  },
+  "text.autoconfig.bwncr.option.general.silenceLightning": {
+    "en": "Silence Lightning",
+    "ja": "雷を無音化"
+  },
+  "text.autoconfig.bwncr.option.general.silenceTrader": {
+    "en": "Silence Trader",
+    "ja": "行商人を無音化"
+  },
+  "text.autoconfig.bwncr.option.general.silenceUs": {
+    "en": "Silence Us",
+    "ja": "「Us」を無音化"
+  },
+  "text.autoconfig.bwncr.option.general.silenceWither": {
+    "en": "Silence Wither",
+    "ja": "ウィザーを無音化"
+  },
+  "text.autoconfig.bwncr.title": {
+    "en": "Bad Wither No Cookie - Reloaded",
+    "ja": "Bad Wither No Cookie - Reloaded"
+  }
+}

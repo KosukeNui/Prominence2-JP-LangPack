@@ -1,0 +1,210 @@
+{
+  "category.azurelib.binds": {
+    "en": "AzureLib Binds",
+    "ja": "AzureLib キー割り当て"
+  },
+  "config.azurelib.option.bool": {
+    "en": "Test Boolean",
+    "ja": "テスト用真偽値"
+  },
+  "config.azurelib.option.boolArray": {
+    "en": "Test Boolen Array",
+    "ja": "テスト用真偽値配列"
+  },
+  "config.azurelib.option.color": {
+    "en": "Test Color",
+    "ja": "テスト用カラー"
+  },
+  "config.azurelib.option.color2": {
+    "en": "Test Color ARGB",
+    "ja": "テスト用カラー（ARGB）"
+  },
+  "config.azurelib.option.disableOptifineWarning": {
+    "en": "Disable Optfine Warning",
+    "ja": "Optifine警告を無効化"
+  },
+  "config.azurelib.option.doubleNumber": {
+    "en": "Test Double Number",
+    "ja": "テスト用倍精度数値"
+  },
+  "config.azurelib.option.floatArray": {
+    "en": "Test Float Array",
+    "ja": "テスト用浮動小数点配列"
+  },
+  "config.azurelib.option.floatNumber": {
+    "en": "Test Float Number",
+    "ja": "テスト用浮動小数点数値"
+  },
+  "config.azurelib.option.genericwarning": {
+    "en": "Generic Warning",
+    "ja": "一般警告"
+  },
+  "config.azurelib.option.intArray": {
+    "en": "Test Int Array",
+    "ja": "テスト用整数配列"
+  },
+  "config.azurelib.option.longArray": {
+    "en": "Test Long Array",
+    "ja": "テスト用long配列"
+  },
+  "config.azurelib.option.longNumber": {
+    "en": "Test Long Number",
+    "ja": "テスト用long数値"
+  },
+  "config.azurelib.option.nestedTest": {
+    "en": "Test Nested",
+    "ja": "テスト用ネスト項目"
+  },
+  "config.azurelib.option.number": {
+    "en": "Test Number",
+    "ja": "テスト用数値"
+  },
+  "config.azurelib.option.string": {
+    "en": "Test String",
+    "ja": "テスト用文字列"
+  },
+  "config.azurelib.option.stringArray": {
+    "en": "Test String Array",
+    "ja": "テスト用文字列配列"
+  },
+  "config.azurelib.option.testEnum": {
+    "en": "Test Enum",
+    "ja": "テスト用列挙値"
+  },
+  "config.azurelib.option.testInt": {
+    "en": "Test Int",
+    "ja": "テスト用Int"
+  },
+  "config.azurelib.option.useVanillaUseKey": {
+    "en": "Toggle if AzureDooms Guns use Vanilla Use Key or Custom",
+    "ja": "AzureDoomsのガンがバニラの使用キーを使うかカスタムキーを使うか切り替え"
+  },
+  "config.screen.azurelib": {
+    "en": "AzureLib Config",
+    "ja": "AzureLib 設定"
+  },
+  "enchantment.azurelib.incendiaryenchantment": {
+    "en": "Incendiary Attachment",
+    "ja": "焼夷アタッチメント"
+  },
+  "enchantment.azurelib.incendiaryenchantment.desc": {
+    "en": "Allows bullets fired to light mobs on fire",
+    "ja": "発射した弾丸がモブに着火するようになる"
+  },
+  "header.azurelib.optifine": {
+    "en": "Warning: Optifine present on game client",
+    "ja": "警告: ゲームクライアントにOptifineが導入されています"
+  },
+  "key.azurelib.fire": {
+    "en": "Alternate Weapon FIre",
+    "ja": "武器の代替射撃"
+  },
+  "key.azurelib.reload": {
+    "en": "Reload Gun/Weapon",
+    "ja": "銃/武器のリロード"
+  },
+  "key.azurelib.scope": {
+    "en": "Scope Weapon",
+    "ja": "武器のスコープ照準"
+  },
+  "label.azurelib.open_mods_folder": {
+    "en": "Open Mods Folder",
+    "ja": "MODフォルダを開く"
+  },
+  "label.azurelib.optifine_alternatives": {
+    "en": "Optifine Alternatives",
+    "ja": "Optifineの代替手段"
+  },
+  "label.azurelib.proceed_anyway": {
+    "en": "Proceed Anyway",
+    "ja": "このまま続行する"
+  },
+  "message.azurelib.optifine": {
+    "en": "Warning: Optifine is unsupported by most mods, ranging from minor visual artifacts to game crashes. It's recommended to remove the mod to avoid these issues and more. This warning can be disabled in AzureLibs configs however you accept responsibility for any bugs or issues you encounter. If you needed Optifine for one reason or another, check PrismLauncher's Optifine Alternatives list:",
+    "ja": "警告: Optifineはほとんどのmodでサポートされておらず、軽微な表示崩れからゲームクラッシュまで様々な問題が発生する可能性があります。これらの問題を避けるため、Optifineの削除を推奨します。この警告はAzureLibの設定で無効化できますが、その場合発生するバグや問題については自己責任となります。何らかの理由でOptifineが必要な場合は、PrismLauncherのOptifine代替手段一覧を確認してください:"
+  },
+  "text.azurelib.error.character_value_empty": {
+    "en": "Character field cannot be empty!",
+    "ja": "文字フィールドを空にすることはできません！"
+  },
+  "text.azurelib.error.nan": {
+    "en": "Value '%s' is not a valid number!",
+    "ja": "値「%s」は有効な数値ではありません！"
+  },
+  "text.azurelib.error.num_bounds": {
+    "en": "Value '%s' is not from interval <%s;%s>!",
+    "ja": "値「%s」は範囲<%s;%s>に含まれていません！"
+  },
+  "text.azurelib.error.pattern_mismatch": {
+    "en": "Value '%s' does not match pattern \\%s\\!",
+    "ja": "値「%s」はパターン\\%s\\に一致しません！"
+  },
+  "text.azurelib.screen.color.alpha": {
+    "en": "Alpha: %s",
+    "ja": "アルファ: %s"
+  },
+  "text.azurelib.screen.color.blue": {
+    "en": "Blue: %s",
+    "ja": "青: %s"
+  },
+  "text.azurelib.screen.color.green": {
+    "en": "Green: %s",
+    "ja": "緑: %s"
+  },
+  "text.azurelib.screen.color.red": {
+    "en": "Red: %s",
+    "ja": "赤: %s"
+  },
+  "text.azurelib.screen.color_dialog": {
+    "en": "Select color",
+    "ja": "色を選択"
+  },
+  "text.azurelib.screen.dialog.cancel": {
+    "en": "Cancel",
+    "ja": "キャンセル"
+  },
+  "text.azurelib.screen.dialog.confirm": {
+    "en": "Confirm",
+    "ja": "確定"
+  },
+  "text.azurelib.screen.select_config": {
+    "en": "Select config",
+    "ja": "設定を選択"
+  },
+  "text.azurelib.value.add_element": {
+    "en": "Add element",
+    "ja": "要素を追加"
+  },
+  "text.azurelib.value.back": {
+    "en": "Back",
+    "ja": "戻る"
+  },
+  "text.azurelib.value.edit": {
+    "en": "Edit",
+    "ja": "編集"
+  },
+  "text.azurelib.value.false": {
+    "en": "False",
+    "ja": "偽"
+  },
+  "text.azurelib.value.revert.changes": {
+    "en": "Rollback changes",
+    "ja": "変更を巻き戻す"
+  },
+  "text.azurelib.value.revert.changes.dialog": {
+    "en": "Are you sure you want to discard your currently made changes?",
+    "ja": "現在行った変更を破棄してもよろしいですか？"
+  },
+  "text.azurelib.value.revert.default": {
+    "en": "Use default config",
+    "ja": "デフォルト設定を使用"
+  },
+  "text.azurelib.value.revert.default.dialog": {
+    "en": "Are you sure you want to reset config back to default values?",
+    "ja": "設定をデフォルト値にリセットしてもよろしいですか？"
+  },
+  "text.azurelib.value.true": {
+    "en": "True",
+    "ja": "真"
+  }
+}

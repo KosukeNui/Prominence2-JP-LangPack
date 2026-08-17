@@ -1,0 +1,74 @@
+{
+  "attribute.thermoo.generic.frost_resistance": {
+    "en": "Frost Resistance",
+    "ja": "耐寒性"
+  },
+  "attribute.thermoo.generic.heat_resistance": {
+    "en": "Heat Resistance",
+    "ja": "耐熱性"
+  },
+  "attribute.thermoo.generic.max_temperature": {
+    "en": "Maximum Temperature",
+    "ja": "最大温度"
+  },
+  "attribute.thermoo.generic.min_temperature": {
+    "en": "Minimum Temperature",
+    "ja": "最小温度"
+  },
+  "commands.thermoo.environment.checktemperature.success": {
+    "en": "The passive temperature change at %s, %s, %s (%s) is %s",
+    "ja": "%s, %s, %s（%s）における受動的な温度変化は%sです"
+  },
+  "commands.thermoo.environment.checktemperature.unit.success": {
+    "en": "The temperature at %s, %s, %s (%s) is %s°%s",
+    "ja": "%s, %s, %s（%s）の温度は%s°%sです"
+  },
+  "commands.thermoo.environment.printcontroller.success": {
+    "en": "Controller logged to console",
+    "ja": "コントローラーをコンソールに出力しました"
+  },
+  "commands.thermoo.temperature.add.success.multiple": {
+    "en": "Added %d temperature to %d entities",
+    "ja": "%d体のエンティティに%dの温度を加算しました"
+  },
+  "commands.thermoo.temperature.add.success.single": {
+    "en": "Added %d temperature to %s (now %d)",
+    "ja": "%sに%dの温度を加算しました（現在%d）"
+  },
+  "commands.thermoo.temperature.exception.not_living_entity": {
+    "en": "Target is not a living entity!",
+    "ja": "対象はリビングエンティティではありません！"
+  },
+  "commands.thermoo.temperature.get.current.success": {
+    "en": "The current temperature of %s is %d",
+    "ja": "%sの現在の温度は%dです"
+  },
+  "commands.thermoo.temperature.get.max.success": {
+    "en": "%s can have a maximum temperature of %d",
+    "ja": "%sの最大温度は%dです"
+  },
+  "commands.thermoo.temperature.get.min.success": {
+    "en": "%s can have a minimum temperature of %d",
+    "ja": "%sの最小温度は%dです"
+  },
+  "commands.thermoo.temperature.get.scale.success": {
+    "en": "The temperature scale of %s is %d",
+    "ja": "%sの温度スケールは%dです"
+  },
+  "commands.thermoo.temperature.remove.success.multiple": {
+    "en": "Removed %d temperature from %d entities",
+    "ja": "%d体のエンティティから%dの温度を減算しました"
+  },
+  "commands.thermoo.temperature.remove.success.single": {
+    "en": "Removed %d temperature from %s (now %d)",
+    "ja": "%sから%dの温度を減算しました（現在%d）"
+  },
+  "commands.thermoo.temperature.set.success.multiple": {
+    "en": "Set the temperature of %s entities to %d",
+    "ja": "%s体のエンティティの温度を%dに設定しました"
+  },
+  "commands.thermoo.temperature.set.success.single": {
+    "en": "Set the temperature of %s to %d",
+    "ja": "%sの温度を%dに設定しました"
+  }
+}

@@ -1,0 +1,5387 @@
+{
+  "#comment_dialogues": {
+    "en": "---------------------------------- Dialogues ----------------------------------------------------",
+    "en_changed": false,
+    "ja": "---------------------------------- Dialogues ----------------------------------------------------"
+  },
+  "#comment_dimension": {
+    "en": "--------------------------------- Dimension -----------------------------------------------------",
+    "en_changed": false,
+    "ja": "--------------------------------- Dimension -----------------------------------------------------"
+  },
+  "#comment_entity": {
+    "en": "-------------------------------------- Entity ------------------------------------------------------",
+    "en_changed": false,
+    "ja": "-------------------------------------- Entity ------------------------------------------------------"
+  },
+  "#comment_events": {
+    "en": "-------------------------------------- Events ------------------------------------------------------",
+    "en_changed": false,
+    "ja": "-------------------------------------- Events ------------------------------------------------------"
+  },
+  "#comment_general": {
+    "en": "-------------------------------- General -----------------------------------------------------",
+    "en_changed": false,
+    "ja": "-------------------------------- General -----------------------------------------------------"
+  },
+  "#comment_illusion": {
+    "en": "---------------------------------- Illusions --------------------------------------------------",
+    "en_changed": false,
+    "ja": "---------------------------------- Illusions --------------------------------------------------"
+  },
+  "#comment_items": {
+    "en": "---------------------------------- Items -----------------------------------------------------",
+    "en_changed": false,
+    "ja": "---------------------------------- Items -----------------------------------------------------"
+  },
+  "#comment_location_titles": {
+    "en": "--------------------------------- Location Titles -----------------------------------------------",
+    "en_changed": false,
+    "ja": "--------------------------------- Location Titles -----------------------------------------------"
+  },
+  "#comment_messages": {
+    "en": "------------------------------------ Messages --------------------------------------------------",
+    "en_changed": false,
+    "ja": "------------------------------------ Messages --------------------------------------------------"
+  },
+  "#comment_nametag_class_titles": {
+    "en": "-------------------------------- Nametag Class Titles ----------------------------------------",
+    "en_changed": false,
+    "ja": "-------------------------------- Nametag Class Titles ----------------------------------------"
+  },
+  "#comment_npcs": {
+    "en": "----------------------------------------- NPCs --------------------------------------------------------",
+    "en_changed": false,
+    "ja": "----------------------------------------- NPCs --------------------------------------------------------"
+  },
+  "#comment_stats": {
+    "en": "-------------------------------------- Stats -----------------------------------------------------",
+    "en_changed": false,
+    "ja": "-------------------------------------- Stats -----------------------------------------------------"
+  },
+  "#comment_tutorial": {
+    "en": "----------------------------------- Tutorial -----------------------------------------------------",
+    "en_changed": false,
+    "ja": "----------------------------------- Tutorial -----------------------------------------------------"
+  },
+  "biome.prominent.city_of_vaaz": {
+    "en": "Kingdom of Vaaz",
+    "en_changed": false,
+    "ja": "ヴァーズ王国"
+  },
+  "block.prominent.entrance_block": {
+    "en": "Entrance Block",
+    "en_changed": false,
+    "ja": "エントランスブロック"
+  },
+  "block.prominent.volcanic_cinderstone": {
+    "en": "Volcanic Cinderstone",
+    "en_changed": false,
+    "ja": "火山のシンダーストーン"
+  },
+  "command.prominent.show_dev_badge.hidden": {
+    "en": "Your developer badge is now hidden.",
+    "en_changed": false,
+    "ja": "開発者バッジを非表示にしました。"
+  },
+  "command.prominent.show_dev_badge.not_developer": {
+    "en": "Only Cinderstone Studios developers can use this command.",
+    "en_changed": false,
+    "ja": "このコマンドは Cinderstone Studios の開発者のみ使用できます。"
+  },
+  "command.prominent.show_dev_badge.shown": {
+    "en": "Your developer badge is now visible.",
+    "en_changed": false,
+    "ja": "開発者バッジを表示しました。"
+  },
+  "command.prominent.show_dev_badge.unavailable": {
+    "en": "The developer list is unavailable right now, try again later.",
+    "en_changed": false,
+    "ja": "現在、開発者リストは利用できません。しばらくしてから再度お試しください。"
+  },
+  "cutscene.prominent.vaaz_assault.time_skip.subtitle": {
+    "en": "Kingdom of Vaaz",
+    "en_changed": false,
+    "ja": "ヴァーズ王国"
+  },
+  "cutscene.prominent.vaaz_assault.time_skip.title": {
+    "en": "1071 years later",
+    "en_changed": false,
+    "ja": "1071年後"
+  },
+  "death.attack.prominent.tripped_and_fell": {
+    "en": "%1$s tripped and fell",
+    "en_changed": false,
+    "ja": "%1$s はつまずいて転んだ"
+  },
+  "dialogue.alm.hourglass.1_1": {
+    "en": "Hey, you, you're the one that needs that cursed hourglass right? Well you're in luck!",
+    "en_changed": false,
+    "ja": "「おい、お前だな、あの呪われた砂時計が必要なのは。運がいいぞ！」"
+  },
+  "dialogue.alm.hourglass.2_1": {
+    "en": "The troops brought this from a cultist temple they've assaulted,",
+    "en_changed": false,
+    "ja": "「兵たちが襲撃したカルトの神殿からこれを持ち帰った。」"
+  },
+  "dialogue.alm.hourglass.2_2": {
+    "en": "it appears to contain some sort of infusion of unholy magic that we must destroy to weaken Hastur's influence.",
+    "en_changed": false,
+    "ja": "「どうやら邪悪な魔法が込められているようだ。ハスターの影響を弱めるには、これを破壊せねばならん。」"
+  },
+  "dialogue.alm.hourglass.3_1": {
+    "en": "It's a very dangerous object, already tested by another group that well...",
+    "en_changed": false,
+    "ja": "「これは非常に危険な代物でな、既に別の一団が試したのだが……」"
+  },
+  "dialogue.alm.hourglass.3_2": {
+    "en": "well, failed, lost a few of our own for that, so S'kellak wanted to assign someone more competent for this task.",
+    "en_changed": false,
+    "ja": "「まあ、失敗した。仲間を何人か失ってな。それでスケラックは、もっと有能な者にこの任務を任せたがっている。」"
+  },
+  "dialogue.alm.hourglass.4_1": {
+    "en": "From what we managed to learn, it creates an illusion of a future Hastur wants,",
+    "en_changed": false,
+    "ja": "「我々が突き止めた限りでは、これはハスターが望む未来の幻影を生み出す。」"
+  },
+  "dialogue.alm.hourglass.4_2": {
+    "en": "we destroy that illusion and then we break apart that unholy influence.",
+    "en_changed": false,
+    "ja": "「その幻影を打ち破ることで、邪悪な影響を打ち砕くのだ。」"
+  },
+  "dialogue.alm.hourglass.4_3": {
+    "en": "But keep in mind every time they will get stronger, and apparently so will the rewards, so there's that.",
+    "en_changed": false,
+    "ja": "「ただし、挑むたびに敵は強くなっていくぞ。まあ、その分報酬も増えるようだがな。」"
+  },
+  "dialogue.alm.hourglass.5_1": {
+    "en": "Oh and about that, I am also in charge of rewarding you with cinders every time you defeat these illusions.",
+    "en_changed": false,
+    "ja": "「そうだ、それについてだが、この幻影を倒すたびにシンダーを報酬として渡すのも私の役目だ。」"
+  },
+  "dialogue.alm.hourglass.5_2": {
+    "en": "And as you already know, I also have some stuff that might interest you,",
+    "en_changed": false,
+    "ja": "「それに、お前も知っての通り、興味を引きそうな品もいくつか扱っている。」"
+  },
+  "dialogue.alm.hourglass.5_3": {
+    "en": "so visit me and my dog anytime you want. Wanna make a living somehow too.",
+    "en_changed": false,
+    "ja": "「いつでも私と我が愛犬のところへ立ち寄るといい。こちらも何とか生計を立てねばならんのでな。」"
+  },
+  "dialogue.alm.hourglass.6_1": {
+    "en": "You know what, here, have this one on the house, since it's my job,",
+    "en_changed": false,
+    "ja": "「そうだ、これは仕事だからな、一つサービスしておいてやる。」"
+  },
+  "dialogue.alm.hourglass.6_2": {
+    "en": "but if you lose it you'll have to pay for another one, obviously, I'm not running a charity here.",
+    "en_changed": false,
+    "ja": "「だがもし失くしたら、もう一つ買ってもらうぞ。当然だろう、ここは慈善事業じゃないんだからな。」"
+  },
+  "dialogue.ghaj.1": {
+    "en": "You are mine, feed me, empower me",
+    "en_changed": false,
+    "ja": "「お前は我がもの。我に糧を、我に力を。」"
+  },
+  "dialogue.ghaj.2": {
+    "en": "You are nothing without me, you are weak",
+    "en_changed": false,
+    "ja": "「我なくしてお前は無に等しい、弱き者よ。」"
+  },
+  "dialogue.ghaj.3": {
+    "en": "Kill them all, bring me a feast",
+    "en_changed": false,
+    "ja": "「皆殺しにしろ、我に饗宴を捧げよ。」"
+  },
+  "dialogue.ghaj.4": {
+    "en": "Bring me to N'uk",
+    "en_changed": false,
+    "ja": "「我をヌクの元へ連れて行け」"
+  },
+  "dialogue.ghaj.5": {
+    "en": "How are you even still alive? You are so fragile without me...",
+    "en_changed": false,
+    "ja": "「よくまだ生きていられるものだ。我なくしてはあまりに脆弱な身よ……」"
+  },
+  "dialogue.ghaj.6": {
+    "en": "Embrace the corruption, join us",
+    "en_changed": false,
+    "ja": "「腐敗を受け入れよ、我らに加われ」"
+  },
+  "dialogue.ghaj.7": {
+    "en": "Accept me into your mind, let me take control",
+    "en_changed": false,
+    "ja": "「我を汝の心に受け入れよ、制御を委ねよ」"
+  },
+  "dialogue.ghaj.8": {
+    "en": "We could do great things together, just let me in",
+    "en_changed": false,
+    "ja": "「共に大いなる業を成せるだろう、ただ我を中に入れるだけでいい」"
+  },
+  "dialogue.ghaj.9": {
+    "en": "Don't listen to him, listen to me, I am the only one who can save you",
+    "en_changed": false,
+    "ja": "「奴の言葉に耳を貸すな、我の声を聞け。汝を救えるのは我だけだ」"
+  },
+  "dialogue.ghaj.whisper": {
+    "en": "Gh'aj whispers you: ",
+    "en_changed": false,
+    "ja": "ガージが囁く: "
+  },
+  "dialogue.guard.finding": {
+    "en": "Of course. What are you looking for?",
+    "en_changed": false,
+    "ja": "「もちろんです。何をお探しですか？」"
+  },
+  "dialogue.guard.greet.1": {
+    "en": "What do you require, Flameborn?",
+    "en_changed": false,
+    "ja": "「何かご入り用ですか、フレイムボーン様？」"
+  },
+  "dialogue.guard.greet.2": {
+    "en": "Awaiting your orders, Flameborn",
+    "en_changed": false,
+    "ja": "「ご命令をお待ちしております、フレイムボーン様」"
+  },
+  "dialogue.guard.greet.3": {
+    "en": "Anything you need, I'm here.",
+    "en_changed": false,
+    "ja": "「何なりとお申し付けください。」"
+  },
+  "dialogue.guard.greet.4": {
+    "en": "What can I help with?",
+    "en_changed": false,
+    "ja": "「どのようなご用件でしょうか？」"
+  },
+  "dialogue.guard.loc.armorer": {
+    "en": "Armorer",
+    "en_changed": false,
+    "ja": "防具鍛冶"
+  },
+  "dialogue.guard.loc.armory": {
+    "en": "Armory",
+    "en_changed": false,
+    "ja": "武具庫"
+  },
+  "dialogue.guard.loc.barracks": {
+    "en": "Barracks",
+    "en_changed": false,
+    "ja": "兵舎"
+  },
+  "dialogue.guard.loc.blacksmith": {
+    "en": "Blacksmith",
+    "en_changed": false,
+    "ja": "鍛冶屋"
+  },
+  "dialogue.guard.loc.brewery": {
+    "en": "Brewery",
+    "en_changed": false,
+    "ja": "貯蔵庫"
+  },
+  "dialogue.guard.loc.community_campfire": {
+    "en": "Community Campfire",
+    "en_changed": false,
+    "ja": "共同の焚き火"
+  },
+  "dialogue.guard.loc.dark_arts_vendor": {
+    "en": "Dark Arts Vendor",
+    "en_changed": false,
+    "ja": "暗黒魔術の商人"
+  },
+  "dialogue.guard.loc.engineering_lounge": {
+    "en": "Engineering Lounge",
+    "en_changed": false,
+    "ja": "技術者ラウンジ"
+  },
+  "dialogue.guard.loc.great_kitchen": {
+    "en": "Great Kitchen",
+    "en_changed": false,
+    "ja": "大厨房"
+  },
+  "dialogue.guard.loc.guild_hall": {
+    "en": "Guild Hall",
+    "en_changed": false,
+    "ja": "ギルドホール"
+  },
+  "dialogue.guard.loc.historian": {
+    "en": "Historian",
+    "en_changed": false,
+    "ja": "歴史家"
+  },
+  "dialogue.guard.loc.jeweler": {
+    "en": "Jeweler",
+    "en_changed": false,
+    "ja": "宝石商"
+  },
+  "dialogue.guard.loc.potion_shop": {
+    "en": "Potion Shop",
+    "en_changed": false,
+    "ja": "ポーション店"
+  },
+  "dialogue.guard.loc.property_manager": {
+    "en": "Property Manager",
+    "en_changed": false,
+    "ja": "施設管理人"
+  },
+  "dialogue.guard.loc.runemaster_shop": {
+    "en": "Runemaster Shop",
+    "en_changed": false,
+    "ja": "ルーンマスターの店"
+  },
+  "dialogue.guard.loc.tavern": {
+    "en": "Tavern",
+    "en_changed": false,
+    "ja": "酒場"
+  },
+  "dialogue.guard.loc.throne_room": {
+    "en": "Throne Room",
+    "en_changed": false,
+    "ja": "玉座の間"
+  },
+  "dialogue.guard.loc.training_zone": {
+    "en": "Training Zone",
+    "en_changed": false,
+    "ja": "訓練場"
+  },
+  "dialogue.guard.loc.transmogrificator": {
+    "en": "Transmogrificator",
+    "en_changed": false,
+    "ja": "トランスモグリフィケーター"
+  },
+  "dialogue.guard.loc.treasury": {
+    "en": "Treasury",
+    "en_changed": false,
+    "ja": "財務局"
+  },
+  "dialogue.guard.loc.underground_dungeon": {
+    "en": "Underground Dungeon",
+    "en_changed": false,
+    "ja": "地下ダンジョン"
+  },
+  "dialogue.guard.marked": {
+    "en": "There, marked it in your map.",
+    "en_changed": false,
+    "ja": "「はい、地図に印を付けておきました。」"
+  },
+  "dialogue.guard.option.ask_again": {
+    "en": "Let me ask about somewhere else",
+    "en_changed": false,
+    "ja": "別の場所について尋ねる"
+  },
+  "dialogue.guard.option.cancel_marker": {
+    "en": "I don't need help anymore",
+    "en_changed": false,
+    "ja": "もう助けは必要ない"
+  },
+  "dialogue.guard.option.find": {
+    "en": "I need help finding something",
+    "en_changed": false,
+    "ja": "何かを探す手助けが必要だ"
+  },
+  "dialogue.guard.option.nevermind": {
+    "en": "Nevermind",
+    "en_changed": false,
+    "ja": "何でもない"
+  },
+  "dialogue.guard.option.remove_marker": {
+    "en": "Nevermind, remove the marker",
+    "en_changed": false,
+    "ja": "何でもない、印を消してくれ"
+  },
+  "dialogue.guard.option.thanks": {
+    "en": "Thank you",
+    "en_changed": false,
+    "ja": "ありがとう"
+  },
+  "dialogue.guard.unknown": {
+    "en": "Hm, I don't remember that, sorry.",
+    "en_changed": false,
+    "ja": "「うーん、そちらは存じませんね、申し訳ございません。」"
+  },
+  "dialogue.gumas.1": {
+    "en": "You still think I can be slain? How foolish.",
+    "en_changed": false,
+    "ja": "「まだ我を討てると思っているのか？愚かなことよ。」"
+  },
+  "dialogue.gumas.2": {
+    "en": "You would have made a fine servant to the king... but your corpse will suffice.",
+    "en_changed": false,
+    "ja": "「王への良き下僕になれたであろうに……だがお前の骸でも十分だ。」"
+  },
+  "dialogue.gumas.3_1": {
+    "en": "You believed you killed me once. Yet the King in Yellow called me back,",
+    "en_changed": false,
+    "ja": "「かつて我を討ったと思っていたな。しかし黄衣の王が我を呼び戻し、」"
+  },
+  "dialogue.gumas.3_2": {
+    "en": "stripped away my weakness, and forged me anew.",
+    "en_changed": false,
+    "ja": "「我の弱さを剥ぎ取り、新たに鍛え直した。」"
+  },
+  "dialogue.gumas.4_1": {
+    "en": "And now... you will rise again,",
+    "en_changed": false,
+    "ja": "「そして今度は……お前が再び立ち上がる番だ、」"
+  },
+  "dialogue.gumas.4_2": {
+    "en": "IN DEATH.",
+    "en_changed": false,
+    "ja": "「死の中で。」"
+  },
+  "dialogue.gumas.name": {
+    "en": " ????",
+    "en_changed": false,
+    "ja": " ????"
+  },
+  "dialogue.primordial_forge.meeting_mirgaff.1_1": {
+    "en": "Aye, Flameborn! Good to see ya, or meet ya, hard to tell these days.",
+    "en_changed": false,
+    "ja": "「おお、フレイムボーンよ！会えて嬉しいぞ、いや初対面か、最近はよくわからんな。」"
+  },
+  "dialogue.primordial_forge.meeting_mirgaff.1_2": {
+    "en": "Name's Mirgaff, master of the Primordial Forge.",
+    "en_changed": false,
+    "ja": "「名はミルガフ、原初の鍛冶場の主だ。」"
+  },
+  "dialogue.primordial_forge.meeting_mirgaff.2_1": {
+    "en": "This here is the first stage.",
+    "en_changed": false,
+    "ja": "「ここが第一段階だ。」"
+  },
+  "dialogue.primordial_forge.meeting_mirgaff.2_2": {
+    "en": "Eh it looks half-broken, but that's because you're lookin' at genius before it's finished.",
+    "en_changed": false,
+    "ja": "「半分壊れたように見えるだろうが、それはまだ未完成の天才の仕事を見ているからだ。」"
+  },
+  "dialogue.primordial_forge.meeting_mirgaff.3_1": {
+    "en": "Now, while I get this sorted, I need you to get something precious for the next stage.",
+    "en_changed": false,
+    "ja": "「さて、こっちの片付けをしている間に、次の段階に必要な貴重なものを取ってきてもらいたい。」"
+  },
+  "dialogue.primordial_forge.meeting_mirgaff.3_2": {
+    "en": "Something rare. Something we haven't seen in these halls for an age.",
+    "en_changed": false,
+    "ja": "「珍しいものだ。この広間では長らく見かけていないものでな。」"
+  },
+  "dialogue.primordial_forge.meeting_mirgaff.4_1": {
+    "en": "Decades ago, another Flameborn brought one down from the Overworld.",
+    "en_changed": false,
+    "ja": "「数十年前、別のフレイムボーンがオーバーワールドから一つ持ち帰った。」"
+  },
+  "dialogue.primordial_forge.meeting_mirgaff.4_2": {
+    "en": "Fine worker, that one. Dead now, so there's no askin' where they found it.",
+    "en_changed": false,
+    "ja": "「腕のいい奴だったよ。もう死んでしまったから、どこで見つけたのか聞くこともできんがな。」"
+  },
+  "dialogue.primordial_forge.meeting_mirgaff.5_1": {
+    "en": "Word is, the precious item is in the clutches of a spider. A spider!",
+    "en_changed": false,
+    "ja": "「噂では、その貴重な品はクモの手中にあるらしい。クモだぞ！」"
+  },
+  "dialogue.primordial_forge.meeting_mirgaff.5_2": {
+    "en": "Aye, I know how that sounds, but I'm tellin' you true.",
+    "en_changed": false,
+    "ja": "「ああ、どう聞こえるかは分かっているが、本当のことを言っているんだ。」"
+  },
+  "dialogue.primordial_forge.meeting_mirgaff.6_1": {
+    "en": "Go to that beast's lair and bring back what's mine. Without it, I cannot begin the next stage.",
+    "en_changed": false,
+    "ja": "「あの獣の巣へ行き、我がものを取り戻してこい。それがなければ次の段階を始められん。」"
+  },
+  "dialogue.primordial_forge.meeting_mirgaff.7_1": {
+    "en": "Please, Flameborn. Retrieve my precious piece. This work cannot continue without it.",
+    "en_changed": false,
+    "ja": "「頼む、フレイムボーンよ。我が貴重な品を取り戻してくれ。それなくしてはこの仕事を続けられん。」"
+  },
+  "dialogue.primordial_forge.mirgaff_finished.1_1": {
+    "en": "Aaaand it's done! Well I now leave it up to ya, I'm just a builder!",
+    "en_changed": false,
+    "ja": "「よぉし、完成だ！さて、あとはお前に任せるとしよう、俺はただの建築屋だからな！」"
+  },
+  "dialogue.primordial_forge.mirgaff_preparing.1_1": {
+    "en": "Ohhh, ho ho ho! You actually found it! A full barrel of beer!",
+    "en_changed": false,
+    "ja": "「おおっ、ほほほ！本当に見つけてきたのか！ビールの樽一杯とはな！」"
+  },
+  "dialogue.primordial_forge.mirgaff_preparing.2_1": {
+    "en": "By the Forge, it's been decades since I've had a proper drink. Finest tool in all creation, that is.",
+    "en_changed": false,
+    "ja": "「鍛冶場に誓って、まともな酒を飲むのは数十年ぶりだ。これぞ創造における最高の道具だな。」"
+  },
+  "dialogue.primordial_forge.mirgaff_preparing.3_1": {
+    "en": "Right then, let me finish things here.",
+    "en_changed": false,
+    "ja": "「よし、それではここを仕上げるとしよう。」"
+  },
+  "dialogue.primordial_forge.mirgaff_preparing.3_2": {
+    "en": "Come back in a bit, and try not to tell anyone what the \"essential component\" was.",
+    "en_changed": false,
+    "ja": "「少し経ったらまた来てくれ。それと、「必須の材料」が何だったかは誰にも言わないようにな。」"
+  },
+  "dialogue.primordial_forge.skellak.1": {
+    "en": "Flameborn, it's been a while. The time has come.",
+    "en_changed": false,
+    "ja": "「フレイムボーンよ、久しいな。時が来た。」"
+  },
+  "dialogue.primordial_forge.skellak.2_1": {
+    "en": "Mirgaff has finished the preparations to start rebuilding the Primordial Forge.",
+    "en_changed": false,
+    "ja": "「ミルガフが原初の鍛冶場の再建を始める準備を終えた。」"
+  },
+  "dialogue.primordial_forge.skellak.2_2": {
+    "en": "The room is located below us, go find her.",
+    "en_changed": false,
+    "ja": "「その部屋はこの下にある。彼女を探しに行くがいい。」"
+  },
+  "dialogue.prominent.bromos_axe.accept_quest": {
+    "en": "Calm down, I'll go look for your axe.",
+    "en_changed": false,
+    "ja": "「落ち着け、お前の斧を探してきてやる。」"
+  },
+  "dialogue.prominent.bromos_axe.angry_mumble": {
+    "en": "Lost? Bah! Thieves and cowards, the lot of them... taking a man's weapon... *grumble*... useless... *mumble*...",
+    "en_changed": false,
+    "ja": "「失くした？ふん！盗人と臆病者どもめ……人の武器を奪うとは……*ぶつぶつ*……役立たずが……*もごもご*……」"
+  },
+  "dialogue.prominent.bromos_axe.check_progress": {
+    "en": "I am still asking around about Icewhisper.",
+    "en_changed": false,
+    "ja": "「アイスウィスパーについて、まだ聞き込みを続けている。」"
+  },
+  "dialogue.prominent.bromos_axe.conclusion.deliver_bad_news": {
+    "en": "I asked around town, but no one has seen it. I think your axe is truly lost.",
+    "en_changed": false,
+    "ja": "「町中で聞いて回ったが、誰も見ていない。お前の斧は本当に失われたのだと思う。」"
+  },
+  "dialogue.prominent.bromos_axe.crazy_text": {
+    "en": "Crazy? I was crazy once, they locked me in a room, a rubber room, a rubber room with rats, and rats make me crazy. Crazy? I was crazy once, they locked me in a room, a rubber room, a rubber room with rats, and rats make me crazy. Crazy? I was crazy once, they locked me in a room, a rubber room, a rubber room with rats, and rats make me crazy.",
+    "en_changed": false,
+    "ja": "「狂ってる？俺は昔狂っていたことがある、奴らは俺を部屋に閉じ込めた、ゴム張りの部屋に、ネズミのいるゴム張りの部屋に、ネズミが俺を狂わせるんだ。狂ってる？俺は昔狂っていたことがある、奴らは俺を部屋に閉じ込めた、ゴム張りの部屋に、ネズミのいるゴム張りの部屋に、ネズミが俺を狂わせるんだ。狂ってる？俺は昔狂っていたことがある、奴らは俺を部屋に閉じ込めた、ゴム張りの部屋に、ネズミのいるゴム張りの部屋に、ネズミが俺を狂わせるんだ。」"
+  },
+  "dialogue.prominent.bromos_axe.decline_quest": {
+    "en": "You're crazy. I'm leaving.",
+    "en_changed": false,
+    "ja": "「お前は狂ってる。俺は行くぞ。」"
+  },
+  "dialogue.prominent.bromos_axe.finish": {
+    "en": "[Leave him to his mumbling]",
+    "en_changed": false,
+    "ja": "［彼を独り言のままにしておく］"
+  },
+  "dialogue.prominent.bromos_axe.greet": {
+    "en": "Icewhisper! Where is my beautiful Icewhisper?! My heavy, sharp, perfect axe! Have you seen it?!",
+    "en_changed": false,
+    "ja": "「アイスウィスパー！俺の美しいアイスウィスパーはどこだ！？重くて、鋭くて、完璧なあの斧を！見なかったか！？」"
+  },
+  "dialogue.prominent.bromos_axe.leave": {
+    "en": "Goodbye.",
+    "en_changed": false,
+    "ja": "「さらばだ。」"
+  },
+  "dialogue.prominent.bromos_axe.part2.ask": {
+    "en": "Have you seen Bromo's axe anywhere? He's looking for it.",
+    "en_changed": false,
+    "ja": "「ブロモの斧をどこかで見なかったか？彼が探しているんだ。」"
+  },
+  "dialogue.prominent.bromos_axe.part2.finish": {
+    "en": "I will go ask someone else, thanks.",
+    "en_changed": false,
+    "ja": "「他の人に聞いてみるよ、ありがとう。」"
+  },
+  "dialogue.prominent.bromos_axe.part2.greet": {
+    "en": "Greetings. What can I do for you today?",
+    "en_changed": false,
+    "ja": "「ご挨拶を。本日はどのようなご用件でしょうか？」"
+  },
+  "dialogue.prominent.bromos_axe.part2.leave": {
+    "en": "Never mind, I have to go.",
+    "en_changed": false,
+    "ja": "「何でもない、もう行かなければ。」"
+  },
+  "dialogue.prominent.bromos_axe.part2.rant": {
+    "en": "Ugh, please don't get me started on that guy. From sunrise to sunset, it's always complaining about that heavy piece of junk! I haven't seen it, and frankly, I'm glad it's gone. If only he'd stop whining about it all day!",
+    "en_changed": false,
+    "ja": "「はぁ、あいつの話は勘弁してくれ。日が昇ってから沈むまで、あのがらくたの愚痴ばかりだ！見てはいないし、正直なくなって清々している。一日中愚痴るのをやめてくれさえすればいいのに！」"
+  },
+  "dialogue.prominent.bromos_axe.part3.ask": {
+    "en": "I am looking for Bromo's axe. Have you seen it?",
+    "en_changed": false,
+    "ja": "「ブロモの斧を探している。見なかったか？」"
+  },
+  "dialogue.prominent.bromos_axe.part3.finish": {
+    "en": "Right... I think I will just keep asking around.",
+    "en_changed": false,
+    "ja": "「そうか……とりあえず聞き込みを続けるとしよう。」"
+  },
+  "dialogue.prominent.bromos_axe.part3.greet": {
+    "en": "Well, hello there. Do you need something?",
+    "en_changed": false,
+    "ja": "「やあ、こんにちは。何か御用かな？」"
+  },
+  "dialogue.prominent.bromos_axe.part3.leave": {
+    "en": "I should be going.",
+    "en_changed": false,
+    "ja": "「もう行かなければ。」"
+  },
+  "dialogue.prominent.bromos_axe.part3.space_rant": {
+    "en": "You mean that crazy guy? Listen, you cannot believe a word he says. The other day he was hallucinating, rambling on about taking that heavy axe of his and flying straight to space! The man has completely lost his mind.",
+    "en_changed": false,
+    "ja": "「あの狂った男のことか？いいか、あいつの言うことなど一言も信じてはいけない。この間なんて幻覚を見て、あの重い斧を持って宇宙へまっすぐ飛んでいくとか喚いていたぞ！完全に頭がおかしくなっている。」"
+  },
+  "dialogue.prominent.bromos_axe.part4.ask": {
+    "en": "I have been asking around about Bromo's axe. Do you know where it is?",
+    "en_changed": false,
+    "ja": "「ブロモの斧について聞き込みをしている。どこにあるか知っているか？」"
+  },
+  "dialogue.prominent.bromos_axe.part4.confession": {
+    "en": "Keep your voice down... Yes, I know where it is, because I took it and hid it. The man has become completely unstable, and it simply wasn't safe for him or anyone else to have that heavy weapon swinging around. I am not telling you where it is, and I am certainly not giving it back to him until his head is clear.",
+    "en_changed": false,
+    "ja": "「声を落とせ……ああ、どこにあるか知っている。私が持ち去って隠したからだ。あの男はすっかり不安定になっていて、あの重い武器を振り回させるのは彼自身にも周りにも危険すぎたんだ。どこにあるかは教えないし、頭が冷静になるまでは絶対に返さない。」"
+  },
+  "dialogue.prominent.bromos_axe.part4.finish": {
+    "en": "I understand. I will go tell him I couldn't find it.",
+    "en_changed": false,
+    "ja": "「分かった。見つからなかったと彼に伝えに行く。」"
+  },
+  "dialogue.prominent.bromos_axe.part4.greet": {
+    "en": "Hello there. What brings you around here?",
+    "en_changed": false,
+    "ja": "「やあ。こんな所まで何の用だ？」"
+  },
+  "dialogue.prominent.bromos_axe.part4.leave": {
+    "en": "I have to go now.",
+    "en_changed": false,
+    "ja": "「もう行かなければ。」"
+  },
+  "dialogue.prominent.bromos_axe.quest_accepted": {
+    "en": "Yes! Good! Go ask the others! Don't come back empty-handed!",
+    "en_changed": false,
+    "ja": "「よし！いいぞ！他の連中にも聞いてこい！手ぶらで戻ってくるなよ！」"
+  },
+  "dialogue.prominent.bromos_axe.waiting": {
+    "en": "Then why are you standing here?! Go find it!",
+    "en_changed": false,
+    "ja": "「ならなぜここに突っ立っている！？探しに行け！」"
+  },
+  "dialogue.radin.tutorial.1": {
+    "en": "Flameborn, hurry up, the Eternal Flame has called for an emergency!",
+    "en_changed": false,
+    "ja": "「フレイムボーンよ、急げ、永遠なる炎様が緊急招集をかけている！」"
+  },
+  "dialogue.radin.tutorial.2": {
+    "en": "Let's see if you can handle some combat, go get some gear from that rack",
+    "en_changed": false,
+    "ja": "「戦闘をこなせるか見てみよう、あのラックから装備を取ってこい」"
+  },
+  "dialogue.radin.tutorial.3": {
+    "en": "Go on, grab some gear from the rack so we can start",
+    "en_changed": false,
+    "ja": "「さあ、ラックから装備を取れ、そうすれば始められる」"
+  },
+  "dialogue.radin.tutorial.4": {
+    "en": "Good, now try attacking that target dummy with your weapon's ability",
+    "en_changed": false,
+    "ja": "「よし、では武器のアビリティであの練習用の的を攻撃してみろ」"
+  },
+  "dialogue.radin.tutorial.5": {
+    "en": "Remember to use your weapon ability on the target dummy to test it",
+    "en_changed": false,
+    "ja": "「武器のアビリティを練習用の的に使って試すのを忘れるな」"
+  },
+  "dialogue.radin.tutorial.6": {
+    "en": "Ayeee. Good, good, you seem to know your way around a weapon.",
+    "en_changed": false,
+    "ja": "「おおっ。いいぞ、いいぞ、武器の扱いを心得ているようだな。」"
+  },
+  "dialogue.radin.tutorial.7": {
+    "en": "Ya know, I used to be the greatest warrior, but S'kellak sent me to guide the newbies! Heh...",
+    "en_changed": false,
+    "ja": "「なあ、俺は昔は最強の戦士だったんだが、スケラックに新人の指導役に回されてな！はは……」"
+  },
+  "dialogue.radin.tutorial.8": {
+    "en": "Aaanyway, go to the throne room, S'kellak is waiting on ya, the big tall one over there.",
+    "en_changed": false,
+    "ja": "「とにかく、玉座の間へ行け、スケラックがお前を待っている、あの大きくて背の高い場所だ。」"
+  },
+  "dialogue.radin.tutorial.sub": {
+    "en": "says Radin of the Side Rail",
+    "en_changed": false,
+    "ja": "側道のラディンが語る"
+  },
+  "dialogue.skellak.assault.1_1": {
+    "en": "Flameborn! I am glad you are here. Hastur's forces are attacking the city.",
+    "en_changed": false,
+    "ja": "「フレイムボーンよ！来てくれて嬉しい。ハスターの軍勢がこの街を攻撃している。」"
+  },
+  "dialogue.skellak.assault.1_2": {
+    "en": "We have sealed the entrances, and all dwarves and Serkonid have taken refuge.",
+    "en_changed": false,
+    "ja": "「入口は全て封鎖した。ドワーフとサーコニッドは皆避難済みだ。」"
+  },
+  "dialogue.skellak.assault.2_1": {
+    "en": "The cultists have slain many of our people, they are destroying everything.",
+    "en_changed": false,
+    "ja": "「カルト信者どもは我らの民を多く殺し、あらゆるものを破壊している。」"
+  },
+  "dialogue.skellak.assault.2_2": {
+    "en": "There is something within this room of great importance, something they must never reach. I will remain here and defend it.",
+    "en_changed": false,
+    "ja": "「この部屋には非常に重要な何かがある、奴らに決して到達させてはならないものだ。私はここに残り、それを守る。」"
+  },
+  "dialogue.skellak.assault.2_3": {
+    "en": "In the meantime, purge the city of their forces, then come to the throne room.",
+    "en_changed": false,
+    "ja": "「その間に、街から奴らの軍勢を一掃し、それから玉座の間へ来てくれ。」"
+  },
+  "dialogue.skellak.assault_end.1_1": {
+    "en": "I am glad you survived, Flameborn.",
+    "en_changed": false,
+    "ja": "「無事だったか、フレイムボーンよ。」"
+  },
+  "dialogue.skellak.assault_end.1_2": {
+    "en": "Even some of our own betrayed us, Dwarves, Serkonid,",
+    "en_changed": false,
+    "ja": "「我らの同胞の中にすら裏切り者がいた。ドワーフも、サーコニッドも、」"
+  },
+  "dialogue.skellak.assault_end.1_3": {
+    "en": "other Flameborn turned from us and joined Hastur's forces.",
+    "en_changed": false,
+    "ja": "「他のフレイムボーンさえも我らに背き、ハスターの軍勢に加わった。」"
+  },
+  "dialogue.skellak.assault_end.2_1_action": {
+    "en": "sighs",
+    "en_changed": false,
+    "ja": "ため息をつく"
+  },
+  "dialogue.skellak.assault_end.2_2": {
+    "en": "The sorcerer Ama'gul destroyed our greatest weapon, the Primordial Forge.",
+    "en_changed": false,
+    "ja": "「魔導士アマグルが我らの最大の武器、原初の鍛冶場を破壊した。」"
+  },
+  "dialogue.skellak.assault_end.2_3": {
+    "en": "It will take us hundreds of years to rebuild the city, and perhaps even longer to restore the Primordial Forge.",
+    "en_changed": false,
+    "ja": "「街の再建には数百年、原初の鍛冶場の復元にはさらに長い時が必要になるだろう。」"
+  },
+  "dialogue.skellak.assault_end.2_4": {
+    "en": "That was Hastur's true objective. He sought to steal time from us.",
+    "en_changed": false,
+    "ja": "「それこそがハスターの真の狙いだった。奴は我らから時を奪おうとしていたのだ。」"
+  },
+  "dialogue.skellak.assault_end.3_1": {
+    "en": "You must abandon the Overworld, it is no longer safe. Come to Vaaz and help us rebuild.",
+    "en_changed": false,
+    "ja": "「オーバーワールドを捨てねばならん、もはや安全ではない。ヴァーズへ来て、再建を手伝ってくれ。」"
+  },
+  "dialogue.skellak.assault_end.3_2": {
+    "en": "And when we are ready to strike back... we will.",
+    "en_changed": false,
+    "ja": "「そして、反撃の準備が整った時……我らはやるだろう。」"
+  },
+  "dialogue.skellak.molten_core.1_1": {
+    "en": "In recognition of your valor and dedication in defending against the Void's invasion,",
+    "en_changed": false,
+    "ja": "「虚無の侵攻に対するお前の勇気と献身を称え、」"
+  },
+  "dialogue.skellak.molten_core.1_2": {
+    "en": "I bestow upon you a fragment of my very own essence: the Molten Core.",
+    "en_changed": false,
+    "ja": "「我が真髄の欠片、モルテンコアを授けよう。」"
+  },
+  "dialogue.skellak.molten_core.2": {
+    "en": "Use it to forge a new kind of weapon, an Artifact. It will be your only chance to fight what's coming.",
+    "en_changed": false,
+    "ja": "「それを使い、新たな種の武器、アーティファクトを鍛えよ。それが来るべき脅威と戦う唯一の機会となるだろう。」"
+  },
+  "dialogue.skellak.molten_core.3": {
+    "en": "I can sense the darkness, champion. We must be ready soon.",
+    "en_changed": false,
+    "ja": "「闇を感じる、勇者よ。我らはすぐに備えねばならん。」"
+  },
+  "dialogue.skellak.tutorial.1": {
+    "en": "Flameborn, I need you to travel outside of Vaaz. Two kings who have fallen in the past have now been brought back to life in the form of undead demons.",
+    "en_changed": false,
+    "ja": "「フレイムボーンよ、ヴァーズの外へ旅立ってもらいたい。過去に倒れた二人の王が、アンデッドの悪魔として蘇った。」"
+  },
+  "dialogue.skellak.tutorial.2": {
+    "en": "I need you to investigate, and if needed, defeat them. I sense that this might be part of something bigger.",
+    "en_changed": false,
+    "ja": "「調査し、必要とあらば奴らを倒してほしい。これはもっと大きな何かの一部である気がしてならない。」"
+  },
+  "dialogue.skellak.tutorial.3": {
+    "en": "Use this stone if you ever need to get back here. I wish I could help you, but the Overworld is as unknown to me as it is to you.",
+    "en_changed": false,
+    "ja": "「ここへ戻る必要があればこの石を使え。手を貸せればよいのだが、オーバーワールドはお前同様、私にとっても未知の地だ。」"
+  },
+  "dialogue.skellak.tutorial.4": {
+    "en": "You will be alone on this. I am sure your valor and strength will overcome anything you may encounter there.",
+    "en_changed": false,
+    "ja": "「これはお前一人の戦いになる。だがお前の勇気と力ならば、そこで何に遭遇しようと乗り越えられるだろう。」"
+  },
+  "dialogue.skellak.tutorial.5": {
+    "en": "This book will of good use too, it has been written by previous Flameborn who have traveled to those lands, it will be very useful to your survival.",
+    "en_changed": false,
+    "ja": "「この書も役に立つだろう。かつてその地を旅した歴代のフレイムボーンによって書かれたものだ。お前の生存に大いに役立つはずだ。」"
+  },
+  "dialogue.skellak.tutorial.6": {
+    "en": "I will also make sure to write any important things you may need to know. May luck be with you on this adventure, Flameborn.",
+    "en_changed": false,
+    "ja": "「必要となる重要な事柄も、必ず書き記しておこう。この旅にお前の幸運を祈る、フレイムボーンよ。」"
+  },
+  "dialogue.skellak.tutorial.sub": {
+    "en": "says S'kellak, Creator of All Things",
+    "en_changed": false,
+    "ja": "万物の創造主、スケラックが語る"
+  },
+  "dialogue.skellak.worrying_reunion.1_2": {
+    "en": "However, I do not bear good news. As I was suspecting, dark times are coming.",
+    "en_changed": false,
+    "ja": "「しかし、良い知らせではない。私が疑っていた通り、暗黒の時代が近づいている。」"
+  },
+  "dialogue.skellak.worrying_reunion.1_both_1": {
+    "en": "Greetings, Flameborn. Your information on the fallen kings has been useful.",
+    "en_changed": false,
+    "ja": "「よく来た、フレイムボーンよ。堕ちし王たちについての情報は役に立った。」"
+  },
+  "dialogue.skellak.worrying_reunion.1_decaying_1": {
+    "en": "Greetings, Flameborn. Your information on the Decaying King has been useful.",
+    "en_changed": false,
+    "ja": "「よく来た、フレイムボーンよ。朽ちゆく王についての情報は役に立った。」"
+  },
+  "dialogue.skellak.worrying_reunion.1_lich_1": {
+    "en": "Greetings, Flameborn. Your information on the Night Lich has been useful.",
+    "en_changed": false,
+    "ja": "「よく来た、フレイムボーンよ。夜のリッチについての情報は役に立った。」"
+  },
+  "dialogue.skellak.worrying_reunion.2_1": {
+    "en": "I, the Eternal Flame, am the eternal being of Creation, along with my siblings,",
+    "en_changed": false,
+    "ja": "「私、永遠なる炎は、創造の永遠なる存在。我が兄弟姉妹、」"
+  },
+  "dialogue.skellak.worrying_reunion.2_2": {
+    "en": "Life, Death, and Destruction...",
+    "en_changed": false,
+    "ja": "「生命、死、そして破壊と共に……」"
+  },
+  "dialogue.skellak.worrying_reunion.3_1": {
+    "en": "N'uk, my destructive sibling, has always wanted to take over all realms,",
+    "en_changed": false,
+    "ja": "「破壊を司る我が同胞、ヌクは常に全ての領域を支配することを望んできた、」"
+  },
+  "dialogue.skellak.worrying_reunion.3_2": {
+    "en": "to destroy my creations, and turn all of reality into a devouring void.",
+    "en_changed": false,
+    "ja": "「私の創造物を破壊し、現実の全てを貪り喰らう虚無に変えるために。」"
+  },
+  "dialogue.skellak.worrying_reunion.4_1": {
+    "en": "The fallen kings were no coincidence. They were awakened by the force of his presence,",
+    "en_changed": false,
+    "ja": "「堕ちし王たちは偶然ではない。彼らは奴の存在の力によって目覚めさせられたのだ、」"
+  },
+  "dialogue.skellak.worrying_reunion.4_2": {
+    "en": "the Void.",
+    "en_changed": false,
+    "ja": "「虚無によって。」"
+  },
+  "dialogue.skellak.worrying_reunion.5_1": {
+    "en": "There is no time, Flameborn. You must come back and prevent the invasion from the Void.",
+    "en_changed": false,
+    "ja": "「もう時間がない、フレイムボーンよ。戻り、虚無からの侵攻を防がねばならん。」"
+  },
+  "dialogue.skellak.worrying_reunion.5_2": {
+    "en": "Use the book I have given you. I shall reward you once your task is done.",
+    "en_changed": false,
+    "ja": "「私が与えた書を使え。任務が終わればお前に報いよう。」"
+  },
+  "dialogue.type.telepathically": {
+    "en": "(Telepathically)",
+    "en_changed": false,
+    "ja": "（テレパシーで）"
+  },
+  "dialogue.type.whisper": {
+    "en": "(Whispering)",
+    "en_changed": false,
+    "ja": "（囁くように）"
+  },
+  "dialogue.unholy_prison.1_1": {
+    "en": "Do you hear it?",
+    "en_changed": false,
+    "ja": "「聞こえるか？」"
+  },
+  "dialogue.unholy_prison.1_2": {
+    "en": "The trembling of creation?",
+    "en_changed": false,
+    "ja": "「創造が震える音が？」"
+  },
+  "dialogue.unholy_prison.1_3": {
+    "en": "The old universe is afraid.",
+    "en_changed": false,
+    "ja": "「古き宇宙は怯えている。」"
+  },
+  "dialogue.unholy_prison.1_4": {
+    "en": "It feels my hand upon its throat.",
+    "en_changed": false,
+    "ja": "「己の喉に我が手を感じているのだ。」"
+  },
+  "dialogue.unholy_prison.2_1": {
+    "en": "I have no need to deceive you.",
+    "en_changed": false,
+    "ja": "「お前を欺く必要などない。」"
+  },
+  "dialogue.unholy_prison.2_2": {
+    "en": "Your world is ending.",
+    "en_changed": false,
+    "ja": "「お前の世界は終わりを迎える。」"
+  },
+  "dialogue.unholy_prison.2_3": {
+    "en": "Its sun, its life,",
+    "en_changed": false,
+    "ja": "「その太陽も、その生命も、」"
+  },
+  "dialogue.unholy_prison.2_4": {
+    "en": "its monuments, its little dreams,",
+    "en_changed": false,
+    "ja": "「その記念碑も、その小さな夢も、」"
+  },
+  "dialogue.unholy_prison.2_5": {
+    "en": "all of it will be swallowed by the next great turning.",
+    "en_changed": false,
+    "ja": "「その全てが、次なる大いなる転回に飲み込まれるであろう。」"
+  },
+  "dialogue.unholy_prison.3_1": {
+    "en": "But, endings are not cruel.",
+    "en_changed": false,
+    "ja": "「だが、終わりとは残酷なものではない。」"
+  },
+  "dialogue.unholy_prison.3_2": {
+    "en": "Endings are the doors through which greater things emerge.",
+    "en_changed": false,
+    "ja": "「終わりとは、より偉大なものが現れるための扉なのだ。」"
+  },
+  "dialogue.unholy_prison.3_3": {
+    "en": "Come to me, and I will make you more than mortal.",
+    "en_changed": false,
+    "ja": "「我が元へ来るがいい、そうすればお前を定命の者以上の存在にしてやろう。」"
+  },
+  "dialogue.unholy_prison.3_4": {
+    "en": "More than a memory.",
+    "en_changed": false,
+    "ja": "「記憶以上のものに。」"
+  },
+  "dialogue.unholy_prison.3_5": {
+    "en": "More than S'kellak's slave.",
+    "en_changed": false,
+    "ja": "「スケラックの奴隷以上のものに。」"
+  },
+  "dialogue.unholy_prison.4_1": {
+    "en": "I would place the Yellow Sign within your soul",
+    "en_changed": false,
+    "ja": "「お前の魂に黄の印を刻み、」"
+  },
+  "dialogue.unholy_prison.4_2": {
+    "en": "and unfasten you from the wheel of lesser life.",
+    "en_changed": false,
+    "ja": "「卑小な生命の輪からお前を解き放とう。」"
+  },
+  "dialogue.unholy_prison.4_3": {
+    "en": "You would not serve the new era.",
+    "en_changed": false,
+    "ja": "「お前は新たな時代に仕えるのではない。」"
+  },
+  "dialogue.unholy_prison.4_4": {
+    "en": "You would become a part of it.",
+    "en_changed": false,
+    "ja": "「お前はその一部となるのだ。」"
+  },
+  "dialogue.unholy_prison.4_5": {
+    "en": "A cog in something far greater than you could ever imagine.",
+    "en_changed": false,
+    "ja": "「お前が想像だにできぬほど偉大な何かの、歯車の一つとなる。」"
+  },
+  "dialogue.unholy_prison.5_1": {
+    "en": "Resist no longer.",
+    "en_changed": false,
+    "ja": "「もはや抗うな。」"
+  },
+  "dialogue.unholy_prison.5_2": {
+    "en": "Embrace what comes, and take your rightful place in the new era.",
+    "en_changed": false,
+    "ja": "「訪れるものを受け入れ、新たな時代における正当な場所を手にするがいい。」"
+  },
+  "dialogue.unholy_prison_intro.name": {
+    "en": "?????",
+    "en_changed": false,
+    "ja": "?????"
+  },
+  "dialogue.unholy_prison_king_in_yellow.name": {
+    "en": "The King in Yellow",
+    "en_changed": false,
+    "ja": "黄衣の王"
+  },
+  "dimension.prominent.unholy_prison": {
+    "en": "Unholy Prison",
+    "en_changed": false,
+    "ja": "邪悪なる監獄"
+  },
+  "dimension.prominent.vaaz_assault": {
+    "en": "Vaaz",
+    "en_changed": false,
+    "ja": "ヴァーズ"
+  },
+  "dimension.prominent.vaaz_past": {
+    "en": "Vaaz",
+    "en_changed": false,
+    "ja": "ヴァーズ"
+  },
+  "dimension.prominent.vaaz_present": {
+    "en": "Vaaz",
+    "en_changed": false,
+    "ja": "ヴァーズ"
+  },
+  "effect.prominent.agonizing_breath": {
+    "en": "Agonizing Breath",
+    "en_changed": false,
+    "ja": "苦悶の吐息"
+  },
+  "effect.prominent.arcane_barrage": {
+    "en": "Arcane Barrage",
+    "en_changed": false,
+    "ja": "秘術の弾幕"
+  },
+  "effect.prominent.arcane_blade": {
+    "en": "Arcane Blade",
+    "en_changed": false,
+    "ja": "秘術の刃"
+  },
+  "effect.prominent.astral_overload": {
+    "en": "Astral Overload",
+    "en_changed": false,
+    "ja": "星幽過負荷"
+  },
+  "effect.prominent.aura_of_protection": {
+    "en": "Aura of Protection",
+    "en_changed": false,
+    "ja": "守護のオーラ"
+  },
+  "effect.prominent.brittle": {
+    "en": "Brittle",
+    "en_changed": false,
+    "ja": "脆弱"
+  },
+  "effect.prominent.broken_soul": {
+    "en": "Broken Soul",
+    "en_changed": false,
+    "ja": "砕けし魂"
+  },
+  "effect.prominent.burn": {
+    "en": "Burn",
+    "en_changed": false,
+    "ja": "火傷"
+  },
+  "effect.prominent.chained_by_the_cultist": {
+    "en": "Chained by the Cultist",
+    "en_changed": false,
+    "ja": "カルト信者の鎖縛"
+  },
+  "effect.prominent.chilling_winds": {
+    "en": "Chilling Winds",
+    "en_changed": false,
+    "ja": "凍える風"
+  },
+  "effect.prominent.combat": {
+    "en": "In Combat",
+    "en_changed": false,
+    "ja": "戦闘中"
+  },
+  "effect.prominent.cooling_flames": {
+    "en": "Cooling Flames",
+    "en_changed": false,
+    "ja": "冷めゆく炎"
+  },
+  "effect.prominent.darkening": {
+    "en": "Darkening",
+    "en_changed": false,
+    "ja": "暗黒化"
+  },
+  "effect.prominent.divine_shield": {
+    "en": "Divine Shield",
+    "en_changed": false,
+    "ja": "神聖なる盾"
+  },
+  "effect.prominent.frostbite_mark": {
+    "en": "Frostbite Mark",
+    "en_changed": false,
+    "ja": "凍傷の刻印"
+  },
+  "effect.prominent.frostbitten": {
+    "en": "Frostbitten",
+    "en_changed": false,
+    "ja": "凍傷"
+  },
+  "effect.prominent.hunters_snare": {
+    "en": "Hunter's Snare",
+    "en_changed": false,
+    "ja": "ハンターの罠"
+  },
+  "effect.prominent.inferno_bastion": {
+    "en": "Inferno Bastion",
+    "en_changed": false,
+    "ja": "業火の防塁"
+  },
+  "effect.prominent.lunar_eclipse": {
+    "en": "Lunar Eclipse",
+    "en_changed": false,
+    "ja": "月食"
+  },
+  "effect.prominent.molten_plating": {
+    "en": "Molten Plating",
+    "en_changed": false,
+    "ja": "溶岩の装甲"
+  },
+  "effect.prominent.moonlight_nova": {
+    "en": "Moonlight Expel",
+    "en_changed": false,
+    "ja": "月光放出"
+  },
+  "effect.prominent.oath_healing": {
+    "en": "Oath of Healing",
+    "en_changed": false,
+    "ja": "癒しの誓い"
+  },
+  "effect.prominent.obliterated_agony": {
+    "en": "Obliterated Agony",
+    "en_changed": false,
+    "ja": "蹂躙の苦痛"
+  },
+  "effect.prominent.pinned": {
+    "en": "Pinned",
+    "en_changed": false,
+    "ja": "拘束"
+  },
+  "effect.prominent.prismatic_focus_arcane": {
+    "en": "Prismatic Focus (Arcane)",
+    "en_changed": false,
+    "ja": "プリズマティック・フォーカス（秘術）"
+  },
+  "effect.prominent.prismatic_focus_fire": {
+    "en": "Prismatic Focus (Fire)",
+    "en_changed": false,
+    "ja": "プリズマティック・フォーカス（炎）"
+  },
+  "effect.prominent.prismatic_focus_frost": {
+    "en": "Prismatic Focus (Frost)",
+    "en_changed": false,
+    "ja": "プリズマティック・フォーカス（霜）"
+  },
+  "effect.prominent.prismatic_shift_arcane": {
+    "en": "Prismatic Shift (Arcane)",
+    "en_changed": false,
+    "ja": "プリズマティック・シフト（秘術）"
+  },
+  "effect.prominent.prismatic_shift_fire": {
+    "en": "Prismatic Shift (Fire)",
+    "en_changed": false,
+    "ja": "プリズマティック・シフト（炎）"
+  },
+  "effect.prominent.prismatic_shift_frost": {
+    "en": "Prismatic Shift (Frost)",
+    "en_changed": false,
+    "ja": "プリズマティック・シフト（霜）"
+  },
+  "effect.prominent.prominence": {
+    "en": "Prominence Expel",
+    "en_changed": false,
+    "ja": "プロミネンス放出"
+  },
+  "effect.prominent.remorseless_winter": {
+    "en": "Remorseless Winter",
+    "en_changed": false,
+    "ja": "冷酷なる冬"
+  },
+  "effect.prominent.solar_eclipse": {
+    "en": "Solar Eclipse",
+    "en_changed": false,
+    "ja": "日食"
+  },
+  "effect.prominent.soul_absorption": {
+    "en": "Absorbing Souls",
+    "en_changed": false,
+    "ja": "魂の吸収"
+  },
+  "effect.prominent.spellweavers_grace": {
+    "en": "Spellweaver's Grace",
+    "en_changed": false,
+    "ja": "呪詞織の加護"
+  },
+  "effect.prominent.stormsurge": {
+    "en": "Stormsurge",
+    "en_changed": false,
+    "ja": "ストームサージ"
+  },
+  "effect.prominent.sunstrike": {
+    "en": "Sunstrike",
+    "en_changed": false,
+    "ja": "サンストライク"
+  },
+  "effect.prominent.troubadours_might": {
+    "en": "Troubadour's Might",
+    "en_changed": false,
+    "ja": "吟遊詩人の力"
+  },
+  "effect.prominent.troubadours_swiftness": {
+    "en": "Troubadour's Swiftness",
+    "en_changed": false,
+    "ja": "吟遊詩人の迅速"
+  },
+  "effect.prominent.troubadours_vigor": {
+    "en": "Troubadour's Vigor",
+    "en_changed": false,
+    "ja": "吟遊詩人の活力"
+  },
+  "effect.prominent.twin_resonance": {
+    "en": "Twin Resonance",
+    "en_changed": false,
+    "ja": "双子の共鳴"
+  },
+  "effect.prominent.volatile_flux": {
+    "en": "Volatile Flux",
+    "en_changed": false,
+    "ja": "不安定なる奔流"
+  },
+  "emi.category.prominent.cinder_trade": {
+    "en": "Vaaz Trade",
+    "en_changed": false,
+    "ja": "ヴァーズ交易"
+  },
+  "emi.category.prominent.skellak_trade": {
+    "en": "S'kellak's Rewards",
+    "en_changed": false,
+    "ja": "スケラックの報酬"
+  },
+  "emi.prominent.skellak_trade.chapter_reward": {
+    "en": "Rewarded by S'kellak upon completing the Chapter I of Void's Invasion.",
+    "en_changed": false,
+    "ja": "「虚無の侵攻」チャプターIクリア報酬。"
+  },
+  "emi.prominent.skellak_trade.smelt_hint": {
+    "en": "Smelt your current artifact to create a new born Molten Core",
+    "en_changed": false,
+    "ja": "現在のアーティファクトを溶解して新たなモルテンコアを生み出す"
+  },
+  "entity.prominent.amagul": {
+    "en": "Ama'gul",
+    "en_changed": false,
+    "ja": "アマグル"
+  },
+  "entity.prominent.amagul_clone": {
+    "en": "Ama'gul",
+    "en_changed": false,
+    "ja": "アマグル"
+  },
+  "entity.prominent.blood_clot": {
+    "en": "Blood Clot",
+    "en_changed": false,
+    "ja": "血栓"
+  },
+  "entity.prominent.dwarf": {
+    "en": "Dwarf",
+    "en_changed": false,
+    "ja": "ドワーフ"
+  },
+  "entity.prominent.mirgaff": {
+    "en": "Mirgaff the Great",
+    "en_changed": false,
+    "ja": "偉大なるミルガフ"
+  },
+  "entity.prominent.mirgaff.title": {
+    "en": "<Forge Master>",
+    "en_changed": false,
+    "ja": "<鍛冶場の主>"
+  },
+  "entity.prominent.radin": {
+    "en": "Radin of the Side Rail",
+    "en_changed": false,
+    "ja": "側道のラディン"
+  },
+  "entity.prominent.serkonid": {
+    "en": "Serkonid",
+    "en_changed": false,
+    "ja": "サーコニッド"
+  },
+  "entity.prominent.skellak": {
+    "en": "S'kellak, Creator of All Things",
+    "en_changed": false,
+    "ja": "スケラック、万物の創造主"
+  },
+  "entity.prominent.unspeakable": {
+    "en": "?????",
+    "en_changed": false,
+    "ja": "?????"
+  },
+  "item.flameborn_stone.in_combat_unusable": {
+    "en": "You cannot use this item while in combat",
+    "en_changed": false,
+    "ja": "戦闘中はこのアイテムを使用できません"
+  },
+  "item.flameborn_stone.unusable": {
+    "en": "The powers of this stone are being interfered by something else.",
+    "en_changed": false,
+    "ja": "この石の力は何かによって妨害されている。"
+  },
+  "item.prominent.ability.apocalypse.artifact": {
+    "en": "Eternal Artifact of Death",
+    "en_changed": false,
+    "ja": "死の永遠なるアーティファクト"
+  },
+  "item.prominent.ability.apocalypse.lore": {
+    "en": "A weapon born from Eternity, shall only be wielded by Death.",
+    "en_changed": false,
+    "ja": "永遠より生まれし武器は、死のみが振るうことを許される。"
+  },
+  "item.prominent.ability.apophis.artifact": {
+    "en": "Holy Artifact",
+    "en_changed": false,
+    "ja": "神聖なるアーティファクト"
+  },
+  "item.prominent.ability.apophis.smite": {
+    "en": "Divine Smite",
+    "en_changed": false,
+    "ja": "神罰"
+  },
+  "item.prominent.ability.apophis.smite.desc1": {
+    "en": "Smite enemies in front of you in an area, dealing high physical",
+    "en_changed": false,
+    "ja": "前方範囲内の敵を打ち据え、高い物理ダメージと"
+  },
+  "item.prominent.ability.apophis.smite.desc2": {
+    "en": "and holy damage to nearby enemies, with higher damage against undead.",
+    "en_changed": false,
+    "ja": "神聖ダメージを周囲の敵に与える。アンデッドに対してはさらに高いダメージを与える。"
+  },
+  "item.prominent.ability.ashedar.artifact.arcane": {
+    "en": "Arcane Artifact",
+    "en_changed": false,
+    "ja": "秘術のアーティファクト"
+  },
+  "item.prominent.ability.ashedar.artifact.sunfire": {
+    "en": "Sunfire Artifact",
+    "en_changed": false,
+    "ja": "サンファイアのアーティファクト"
+  },
+  "item.prominent.ability.ashedar.astral_attunement": {
+    "en": "Astral Attunement",
+    "en_changed": false,
+    "ja": "星幽の同調"
+  },
+  "item.prominent.ability.ashedar.astral_attunement.desc": {
+    "en": "When dual wielding along with its twin, melee attacks deal double damage. Available spells will change depending on which blade is in your main hand.",
+    "en_changed": false,
+    "ja": "双子の刃を二刀流で装備している間、近接攻撃のダメージが2倍になる。メインハンドの刃によって使用可能なスペルが変化する。"
+  },
+  "item.prominent.ability.ashedar.darkening": {
+    "en": "Darkening",
+    "en_changed": false,
+    "ja": "暗黒化"
+  },
+  "item.prominent.ability.ashedar.darkening.desc": {
+    "en": "Swirls the inner arcane power of Edar, dealing arcane damage all around you.",
+    "en_changed": false,
+    "ja": "エダーの内なる秘術の力を渦巻かせ、周囲全体に秘術ダメージを与える。"
+  },
+  "item.prominent.ability.ashedar.darkening.passive1": {
+    "en": "Extends the duration of your current Eclipse by 2 seconds.",
+    "en_changed": false,
+    "ja": "現在の「食」の持続時間を2秒延長する。"
+  },
+  "item.prominent.ability.ashedar.darkening.passive2": {
+    "en": "Heals you the damaged amount while affected by Lunar Eclipse.",
+    "en_changed": false,
+    "ja": "「月食」の効果中は与えたダメージ分だけ自身を回復する。"
+  },
+  "item.prominent.ability.ashedar.eclipse_cooldown": {
+    "en": "Solar and Lunar Eclipses share their cooldown.",
+    "en_changed": false,
+    "ja": "「日食」と「月食」はクールダウンを共有する。"
+  },
+  "item.prominent.ability.ashedar.lunar_eclipse": {
+    "en": "Lunar Eclipse",
+    "en_changed": false,
+    "ja": "月食"
+  },
+  "item.prominent.ability.ashedar.lunar_eclipse.desc": {
+    "en": "Increases attack and movement speed by 10%. Applies for 10 seconds.",
+    "en_changed": false,
+    "ja": "攻撃速度と移動速度を10%上昇させる。効果は10秒間持続する。"
+  },
+  "item.prominent.ability.ashedar.moonlight_nova": {
+    "en": "Moonlight Nova",
+    "en_changed": false,
+    "ja": "月光のノヴァ"
+  },
+  "item.prominent.ability.ashedar.moonlight_nova.desc": {
+    "en": "Unleash a powerful nova of pure moonlight, damaging and stunning all enemies.",
+    "en_changed": false,
+    "ja": "純粋な月光の力強いノヴァを解き放ち、周囲の敵全てにダメージを与えてスタンさせる。"
+  },
+  "item.prominent.ability.ashedar.moonlight_nova.passive1": {
+    "en": "Deals double damage while affected by Solar Eclipse.",
+    "en_changed": false,
+    "ja": "「日食」の効果中はダメージが2倍になる。"
+  },
+  "item.prominent.ability.ashedar.moonlight_nova.passive2": {
+    "en": "Stun duration is increased while affected by Lunar Eclipse.",
+    "en_changed": false,
+    "ja": "「月食」の効果中はスタン時間が延長される。"
+  },
+  "item.prominent.ability.ashedar.prominence": {
+    "en": "Prominence",
+    "en_changed": false,
+    "ja": "プロミネンス"
+  },
+  "item.prominent.ability.ashedar.prominence.desc": {
+    "en": "Unleash the true power of Ash, erupting fire damage in a large area.",
+    "en_changed": false,
+    "ja": "アッシュの真の力を解き放ち、広範囲に火炎ダメージを噴出させる。"
+  },
+  "item.prominent.ability.ashedar.prominence.passive1": {
+    "en": "Sets targets on fire and blinds them while affected by Solar Eclipse.",
+    "en_changed": false,
+    "ja": "「日食」の効果中は対象を発火させ、盲目にする。"
+  },
+  "item.prominent.ability.ashedar.prominence.passive2": {
+    "en": "Deals double damage to stunned enemies while affected by Lunar Eclipse.",
+    "en_changed": false,
+    "ja": "「月食」の効果中はスタン状態の敵に2倍のダメージを与える。"
+  },
+  "item.prominent.ability.ashedar.solar_eclipse": {
+    "en": "Solar Eclipse",
+    "en_changed": false,
+    "ja": "日食"
+  },
+  "item.prominent.ability.ashedar.solar_eclipse.desc": {
+    "en": "Increases damage done by Ash'edar by 10%. Applies for 10 seconds.",
+    "en_changed": false,
+    "ja": "アシュエダーが与えるダメージを10%上昇させる。効果は10秒間持続する。"
+  },
+  "item.prominent.ability.ashedar.sunstrike": {
+    "en": "Sunstrike",
+    "en_changed": false,
+    "ja": "サンストライク"
+  },
+  "item.prominent.ability.ashedar.sunstrike.desc": {
+    "en": "Focus a shockwave of pure solar power, dealing fire damage to all enemies in a frontal cone.",
+    "en_changed": false,
+    "ja": "純粋な太陽の力の衝撃波を集中させ、前方円錐範囲内の敵全てに火炎ダメージを与える。"
+  },
+  "item.prominent.ability.ashedar.sunstrike.passive1": {
+    "en": "Deals double damage while affected by Solar Eclipse.",
+    "en_changed": false,
+    "ja": "「日食」の効果中はダメージが2倍になる。"
+  },
+  "item.prominent.ability.ashedar.sunstrike.passive2": {
+    "en": "Heals you the damaged amount while affected by Lunar Eclipse.",
+    "en_changed": false,
+    "ja": "「月食」の効果中は与えたダメージ分だけ自身を回復する。"
+  },
+  "item.prominent.ability.azhar.artifact": {
+    "en": "Soulfire Artifact",
+    "en_changed": false,
+    "ja": "ソウルファイアのアーティファクト"
+  },
+  "item.prominent.ability.azhar.breath_of_azhar": {
+    "en": "Breath of A'zhar",
+    "en_changed": false,
+    "ja": "アズハーの吐息"
+  },
+  "item.prominent.ability.azhar.breath_of_azhar.desc1": {
+    "en": "Unleash the breath of A'zhar, dealing high soulfire damage on a",
+    "en_changed": false,
+    "ja": "アズハーの吐息を解き放ち、広い"
+  },
+  "item.prominent.ability.azhar.breath_of_azhar.desc2": {
+    "en": "large cone. If you don't have a broken soul stack, you will receive continuous damage while the breath is active.",
+    "en_changed": false,
+    "ja": "円錐範囲に高いソウルファイアダメージを与える。「砕けし魂」のスタックがない場合、吐息が持続する間は継続ダメージを受ける。"
+  },
+  "item.prominent.ability.azhar.broken_souls": {
+    "en": "Broken Souls",
+    "en_changed": false,
+    "ja": "砕けし魂"
+  },
+  "item.prominent.ability.azhar.broken_souls.desc1": {
+    "en": "Broken Souls last 5 seconds, each stack will not reset the duration.",
+    "en_changed": false,
+    "ja": "「砕けし魂」は5秒間持続し、スタックが増えても持続時間はリセットされない。"
+  },
+  "item.prominent.ability.azhar.broken_souls.desc2": {
+    "en": "When souls expire, you get healed 10% of your maximum health.",
+    "en_changed": false,
+    "ja": "効果が切れると、最大HPの10%分回復する。"
+  },
+  "item.prominent.ability.azhar.broken_souls.subdesc1": {
+    "en": "Attacks generate a Broken Soul, but damage you 10% of your health.",
+    "en_changed": false,
+    "ja": "攻撃は「砕けし魂」を発生させるが、自身のHPの10%分のダメージを受ける。"
+  },
+  "item.prominent.ability.azhar.broken_souls.subdesc2": {
+    "en": "Killing an enemy will generate a Broken Soul without damaging you.",
+    "en_changed": false,
+    "ja": "敵を倒すと、ダメージを受けずに「砕けし魂」を発生させる。"
+  },
+  "item.prominent.ability.azhar.soul_absorption": {
+    "en": "Soul Absorption",
+    "en_changed": false,
+    "ja": "魂の吸収"
+  },
+  "item.prominent.ability.azhar.soul_absorption.desc1": {
+    "en": "Absorb all Broken Souls, consuming them and healing 10% of your",
+    "en_changed": false,
+    "ja": "全ての「砕けし魂」を吸収して消費し、最大HPの"
+  },
+  "item.prominent.ability.azhar.soul_absorption.desc2": {
+    "en": "maximum health per broken soul stack.",
+    "en_changed": false,
+    "ja": "10%をスタック数分回復する。"
+  },
+  "item.prominent.ability.ekavar.arcane_infusion": {
+    "en": "Arcane Infusion",
+    "en_changed": false,
+    "ja": "秘術の注入"
+  },
+  "item.prominent.ability.ekavar.arcane_infusion.desc": {
+    "en": "This staff has evolved with the raw power of the Arcane. Known now as Al Na'ir, The Bright Star.",
+    "en_changed": false,
+    "ja": "この杖は秘術の原初の力によって進化した。今や「アル・ナイル、輝ける星」として知られる。"
+  },
+  "item.prominent.ability.ekavar.arcane_power": {
+    "en": "§9+30% §f陋 §9Arcane Power",
+    "en_changed": false,
+    "ja": "§9+30% §f陋 §9秘術の力"
+  },
+  "item.prominent.ability.ekavar.artifact": {
+    "en": "Cinderstone Artifact",
+    "en_changed": false,
+    "ja": "シンダーストーンのアーティファクト"
+  },
+  "item.prominent.ability.ekavar.astral_infusion": {
+    "en": "Astral Infusion",
+    "en_changed": false,
+    "ja": "星幽の注入"
+  },
+  "item.prominent.ability.ekavar.astral_infusion.desc": {
+    "en": "This staff has evolved with the raw astral powers. Known now as Singularity, A Star's Rebirth.",
+    "en_changed": false,
+    "ja": "この杖は星幽の原初の力によって進化した。今や「シンギュラリティ、星の再生」として知られる。"
+  },
+  "item.prominent.ability.ekavar.astral_power": {
+    "en": "§9+20% §f稜 §9Astral Power",
+    "en_changed": false,
+    "ja": "§9+20% §f稜 §9星幽の力"
+  },
+  "item.prominent.ability.ekavar.casting_info": {
+    "en": "Casts Arcane, Fire, Frost and Holy abilities from equipped Spell Book.",
+    "en_changed": false,
+    "ja": "装備したスペルブックから秘術・火炎・氷霜・神聖のアビリティを詠唱する。"
+  },
+  "item.prominent.ability.ekavar.cinderstone_core": {
+    "en": "Cinderstone Core",
+    "en_changed": false,
+    "ja": "シンダーストーンの核"
+  },
+  "item.prominent.ability.ekavar.cinderstone_core.desc1": {
+    "en": "This staff has the ability to evolve into something greater when infused with power.",
+    "en_changed": false,
+    "ja": "この杖は力を注ぐことでより偉大な存在へと進化する能力を持つ。"
+  },
+  "item.prominent.ability.ekavar.cinderstone_core.desc2": {
+    "en": "Evolved via the Upgrade Tree.",
+    "en_changed": false,
+    "ja": "アップグレードツリーを通じて進化する。"
+  },
+  "item.prominent.ability.ekavar.fire_infusion": {
+    "en": "Fire Infusion",
+    "en_changed": false,
+    "ja": "火炎の注入"
+  },
+  "item.prominent.ability.ekavar.fire_infusion.desc": {
+    "en": "This staff has evolved with the raw power of Fire. Known now as Adassil, The Scorched Tree.",
+    "en_changed": false,
+    "ja": "この杖は火炎の原初の力によって進化した。今や「アダシル、焦がれし樹」として知られる。"
+  },
+  "item.prominent.ability.ekavar.fire_power": {
+    "en": "§9+30% §f縷 §9Fire Power",
+    "en_changed": false,
+    "ja": "§9+30% §f縷 §9火炎の力"
+  },
+  "item.prominent.ability.ekavar.frost_infusion": {
+    "en": "Frost Infusion",
+    "en_changed": false,
+    "ja": "氷霜の注入"
+  },
+  "item.prominent.ability.ekavar.frost_infusion.desc": {
+    "en": "This staff has evolved with the raw frozen power. Known now as Khaz'el, The Frozen Destiny.",
+    "en_changed": false,
+    "ja": "この杖は原初の氷結の力によって進化した。今や「カズエル、凍てつく運命」として知られる。"
+  },
+  "item.prominent.ability.ekavar.frost_power": {
+    "en": "§9+30% §f勒 §9Frost Power",
+    "en_changed": false,
+    "ja": "§9+30% §f勒 §9氷霜の力"
+  },
+  "item.prominent.ability.ekavar.holy_infusion": {
+    "en": "Holy Infusion",
+    "en_changed": false,
+    "ja": "神聖なる注入"
+  },
+  "item.prominent.ability.ekavar.holy_infusion.desc": {
+    "en": "This staff has evolved with the raw power of Holy. Known now as Ad'anel, Secret of Ain.",
+    "en_changed": false,
+    "ja": "この杖は神聖なる原初の力によって進化した。今や「アダネル、アインの秘密」として知られる。"
+  },
+  "item.prominent.ability.ekavar.holy_power": {
+    "en": "§9+30% §f綾 §9Holy Power",
+    "en_changed": false,
+    "ja": "§9+30% §f綾 §9神聖なる力"
+  },
+  "item.prominent.ability.frostmourne.artifact": {
+    "en": "Runic Artifact",
+    "en_changed": false,
+    "ja": "ルーンのアーティファクト"
+  },
+  "item.prominent.ability.frostmourne.casting_info": {
+    "en": "Casts Death Knight abilities from equipped skill book.",
+    "en_changed": false,
+    "ja": "装備したスキルブックから死の騎士のアビリティを詠唱する。"
+  },
+  "item.prominent.ability.frostmourne.curse_of_agony": {
+    "en": "Curse of Agony",
+    "en_changed": false,
+    "ja": "苦悶の呪い"
+  },
+  "item.prominent.ability.frostmourne.curse_of_agony.desc1": {
+    "en": "Whoever wields the Frostmourne will become the next Lich King.",
+    "en_changed": false,
+    "ja": "フロストモーンを振るう者は、次代のリッチキングとなる。"
+  },
+  "item.prominent.ability.frostmourne.curse_of_agony.desc2": {
+    "en": "Death Knight abilities deal higher damage.",
+    "en_changed": false,
+    "ja": "死の騎士のアビリティのダメージが上昇する。"
+  },
+  "item.prominent.ability.fury_of_a_thousand_fists.artifact": {
+    "en": "Soulfire Artifact",
+    "en_changed": false,
+    "ja": "ソウルファイアのアーティファクト"
+  },
+  "item.prominent.ability.fury_of_a_thousand_fists.enraging": {
+    "en": "Enraging",
+    "en_changed": false,
+    "ja": "激昂"
+  },
+  "item.prominent.ability.fury_of_a_thousand_fists.enraging.desc1": {
+    "en": "Enrage yourself, imbuing your fists with 500% attack speed",
+    "en_changed": false,
+    "ja": "自らを激昂させ、拳に攻撃速度500%を"
+  },
+  "item.prominent.ability.fury_of_a_thousand_fists.enraging.desc2": {
+    "en": "for 2 seconds. While enraged, your attacks may deal extra soulfire damage.",
+    "en_changed": false,
+    "ja": "2秒間付与する。激昂中は攻撃が追加のソウルファイアダメージを与えることがある。"
+  },
+  "item.prominent.ability.fury_of_a_thousand_fists.requirement": {
+    "en": "Requires a Fist weapon in the other hand.",
+    "en_changed": false,
+    "ja": "もう一方の手に拳武器の装備が必要。"
+  },
+  "item.prominent.ability.fyralath.artifact": {
+    "en": "Soulfire Artifact",
+    "en_changed": false,
+    "ja": "ソウルファイアのアーティファクト"
+  },
+  "item.prominent.ability.fyralath.fiery_core": {
+    "en": "Fiery Core",
+    "en_changed": false,
+    "ja": "灼熱の核"
+  },
+  "item.prominent.ability.fyralath.fiery_core.desc1": {
+    "en": "Fyr'alath can invoke improved fire spells that have instant",
+    "en_changed": false,
+    "ja": "フィララースは改良された火炎スペルを詠唱できる。それらは"
+  },
+  "item.prominent.ability.fyralath.fiery_core.desc2": {
+    "en": "cast times, more damage and improved effects.",
+    "en_changed": false,
+    "ja": "詠唱が即時で、ダメージと効果も強化されている。"
+  },
+  "item.prominent.ability.fyralath.greater_laceration": {
+    "en": "Greater Laceration",
+    "en_changed": false,
+    "ja": "上級の裂傷"
+  },
+  "item.prominent.ability.fyralath.greater_laceration.desc1": {
+    "en": "Swing Fyr'alath rapidly to heat the air and throw flaming",
+    "en_changed": false,
+    "ja": "フィララースを素早く振るって大気を熱し、"
+  },
+  "item.prominent.ability.fyralath.greater_laceration.desc2": {
+    "en": "blade-like projectiles at your target.",
+    "en_changed": false,
+    "ja": "対象へ炎の刃のような飛び道具を投げつける。"
+  },
+  "item.prominent.ability.fyralath.greater_meteor": {
+    "en": "Greater Meteor",
+    "en_changed": false,
+    "ja": "上級の隕石"
+  },
+  "item.prominent.ability.fyralath.greater_meteor.desc1": {
+    "en": "Invoke a rain of meteors that will fall upon your target",
+    "en_changed": false,
+    "ja": "対象に降り注ぐ隕石の雨を呼び起こし、"
+  },
+  "item.prominent.ability.fyralath.greater_meteor.desc2": {
+    "en": "and deal fire damage to all close enemies.",
+    "en_changed": false,
+    "ja": "近くの敵全てに火炎ダメージを与える。"
+  },
+  "item.prominent.ability.fyralath.greater_scorch": {
+    "en": "Greater Scorch",
+    "en_changed": false,
+    "ja": "上級の焼灼"
+  },
+  "item.prominent.ability.fyralath.greater_scorch.desc1": {
+    "en": "Set in flames your target and give yourself resistance for",
+    "en_changed": false,
+    "ja": "対象を炎上させ、自身に耐性を"
+  },
+  "item.prominent.ability.fyralath.greater_scorch.desc2": {
+    "en": "4 seconds. Attacks have a chance to extend the duration.",
+    "en_changed": false,
+    "ja": "4秒間付与する。攻撃は確率で持続時間を延長する。"
+  },
+  "item.prominent.ability.ghaj.artifact": {
+    "en": "Corruption Artifact",
+    "en_changed": false,
+    "ja": "腐敗のアーティファクト"
+  },
+  "item.prominent.ability.ghaj.dagger_mastery": {
+    "en": "Dagger Infusion",
+    "en_changed": false,
+    "ja": "短剣の注入"
+  },
+  "item.prominent.ability.ghaj.dagger_mastery.desc1": {
+    "en": "Gh'aj infuses a dagger in your off hand, unlocking a new",
+    "en_changed": false,
+    "ja": "ガージがオフハンドに短剣を注入し、新たな"
+  },
+  "item.prominent.ability.ghaj.dagger_mastery.desc2": {
+    "en": "combo set of 6 attacks that deal 50% more damage.",
+    "en_changed": false,
+    "ja": "6段のコンボセットを解放する。ダメージは50%上昇する。"
+  },
+  "item.prominent.ability.ghaj.feed_me": {
+    "en": "Feed me!",
+    "en_changed": false,
+    "ja": "我に捧げよ！"
+  },
+  "item.prominent.ability.ghaj.feed_me.damage": {
+    "en": "Deal %d §fꦗ§r corruption damage to your target, then",
+    "en_changed": false,
+    "ja": "対象に %d §fꦗ§r の腐敗ダメージを与え、その後"
+  },
+  "item.prominent.ability.ghaj.feed_me.desc1": {
+    "en": "gain a stack of Voidcloak, increasing your attack speed",
+    "en_changed": false,
+    "ja": "「ボイドクローク」のスタックを1つ得て、攻撃速度が上昇し"
+  },
+  "item.prominent.ability.ghaj.feed_me.desc2": {
+    "en": "and reducing incoming damage by 10% up to 5 stacks.",
+    "en_changed": false,
+    "ja": "被ダメージが最大5スタックまで10%ずつ軽減される。"
+  },
+  "item.prominent.ability.ghaj.power_drain": {
+    "en": "Power Drain",
+    "en_changed": false,
+    "ja": "力の吸収"
+  },
+  "item.prominent.ability.ghaj.power_drain.desc1": {
+    "en": "Attacks grant a stack of haste, up to 5 stacks, once 5",
+    "en_changed": false,
+    "ja": "攻撃は「加速」のスタックを1つ付与する（最大5スタック）。5スタックに"
+  },
+  "item.prominent.ability.ghaj.power_drain.desc2": {
+    "en": "stacks are reached, feed your power to Gh'aj.",
+    "en_changed": false,
+    "ja": "達すると、その力をガージに捧げる。"
+  },
+  "item.prominent.ability.orion.algjebbah_gift": {
+    "en": "Algjebbah's Gift",
+    "en_changed": false,
+    "ja": "アルジェバーの贈り物"
+  },
+  "item.prominent.ability.orion.algjebbah_gift.desc": {
+    "en": "Heal yourself for 5% of your maximum health when you use an ability from any archery spellbook.",
+    "en_changed": false,
+    "ja": "弓術系スペルブックのアビリティを使用すると、最大HPの5%分回復する。"
+  },
+  "item.prominent.ability.orion.alnilam_gift": {
+    "en": "Alnilam's Gift",
+    "en_changed": false,
+    "ja": "アルニラムの贈り物"
+  },
+  "item.prominent.ability.orion.alnilam_gift.desc": {
+    "en": "Increase the damage dealt by your abilities from the Alnilam's Sight spellbook.",
+    "en_changed": false,
+    "ja": "「アルニラムの眼光」スペルブックのアビリティによるダメージを上昇させる。"
+  },
+  "item.prominent.ability.orion.alnitak_gift": {
+    "en": "Alnitak's Gift",
+    "en_changed": false,
+    "ja": "アルニタクの贈り物"
+  },
+  "item.prominent.ability.orion.alnitak_gift.desc": {
+    "en": "Increase the damage dealt by your abilities from the Alnitak's Might spellbook.",
+    "en_changed": false,
+    "ja": "「アルニタクの力」スペルブックのアビリティによるダメージを上昇させる。"
+  },
+  "item.prominent.ability.orion.artifact": {
+    "en": "Cosmic Artifact",
+    "en_changed": false,
+    "ja": "宇宙のアーティファクト"
+  },
+  "item.prominent.ability.orion.casper_ghost": {
+    "en": "Casper the Friendly Ghost",
+    "en_changed": false,
+    "ja": "フレンドリーゴースト、キャスパー"
+  },
+  "item.prominent.ability.orion.casper_ghost.desc": {
+    "en": "The Focus Zone passive can now also be applied when using the third ability of any archer spellbook.",
+    "en_changed": false,
+    "ja": "「フォーカスゾーン」パッシブが、あらゆる弓使いスペルブックの第3アビリティ使用時にも適用されるようになる。"
+  },
+  "item.prominent.ability.orion.cosmic_influence": {
+    "en": "Cosmic Influence",
+    "en_changed": false,
+    "ja": "宇宙の影響"
+  },
+  "item.prominent.ability.orion.cosmic_influence.desc": {
+    "en": "Arrows get infused by Orion's cosmic power, increasing their velocity by 25%",
+    "en_changed": false,
+    "ja": "矢がオライオンの宇宙の力を宿し、速度が25%上昇する"
+  },
+  "item.prominent.ability.orion.horsehead_gift": {
+    "en": "Might of the Horsehead Nebula",
+    "en_changed": false,
+    "ja": "馬頭星雲の力"
+  },
+  "item.prominent.ability.orion.horsehead_gift.desc": {
+    "en": "Orion and your bow abilities deal +20% damage while mounted on a Horse or Nightmare mythic mount.",
+    "en_changed": false,
+    "ja": "馬または神話級マウント「ナイトメア」に騎乗している間、オライオンと弓のアビリティのダメージが+20%上昇する。"
+  },
+  "item.prominent.ability.orion.mintaka_gift": {
+    "en": "Mintaka's Gift",
+    "en_changed": false,
+    "ja": "ミンタカの贈り物"
+  },
+  "item.prominent.ability.orion.mintaka_gift.desc": {
+    "en": "Increase the damage dealt by your abilities from the Mintaka's Fright spellbook.",
+    "en_changed": false,
+    "ja": "「ミンタカの恐怖」スペルブックのアビリティによるダメージを上昇させる。"
+  },
+  "item.prominent.ability.orion.pledge_to_nebulae": {
+    "en": "Pledge to the Nebulae",
+    "en_changed": false,
+    "ja": "星雲への誓い"
+  },
+  "item.prominent.ability.orion.pledge_to_nebulae.desc": {
+    "en": "Pledge to a Nebula using Orion's Upgrade Tree, unlocking new effects.",
+    "en_changed": false,
+    "ja": "オライオンのアップグレードツリーで星雲に誓いを立て、新たな効果を解放する。"
+  },
+  "item.prominent.ability.orion.pledge_to_stars": {
+    "en": "Pledge to the Stars",
+    "en_changed": false,
+    "ja": "星々への誓い"
+  },
+  "item.prominent.ability.orion.pledge_to_stars.desc": {
+    "en": "Pledge to a star using Orion's Upgrade Tree, unlocking new effects.",
+    "en_changed": false,
+    "ja": "オライオンのアップグレードツリーで星に誓いを立て、新たな効果を解放する。"
+  },
+  "item.prominent.ability.orion.strength_of_nebula": {
+    "en": "Strength of the Orion Nebula",
+    "en_changed": false,
+    "ja": "オライオン星雲の力"
+  },
+  "item.prominent.ability.orion.strength_of_nebula.desc": {
+    "en": "Your bond with Orion is strengthened, making the trajectory speed of arrows fired with it be +10% faster, in exchange of -10% slower drawing speed.",
+    "en_changed": false,
+    "ja": "オライオンとの絆が強まり、放った矢の飛行速度が+10%上昇する代わりに、弓を引く速度が-10%低下する。"
+  },
+  "item.prominent.ability.skillet.artifact": {
+    "en": "Granny's Artifact",
+    "en_changed": false,
+    "ja": "おばあちゃんのアーティファクト"
+  },
+  "item.prominent.ability.skillet.granny_wrath": {
+    "en": "Granny's Wrath",
+    "en_changed": false,
+    "ja": "おばあちゃんの怒り"
+  },
+  "item.prominent.ability.skillet.granny_wrath.desc": {
+    "en": "Attacks burn the target for 5 seconds and fill your hunger by 1.",
+    "en_changed": false,
+    "ja": "攻撃は対象を5秒間燃焼させ、満腹度を1回復させる。"
+  },
+  "item.prominent.ability.skillet.lore": {
+    "en": "\"Looks like a normal pan, but the best foods were cooked on it.\"",
+    "en_changed": false,
+    "ja": "「普通のフライパンに見えるが、これで最高の料理が作られてきた」"
+  },
+  "item.prominent.ability.supernova.arcane_projection": {
+    "en": "Arcane Projection",
+    "en_changed": false,
+    "ja": "秘術の投影"
+  },
+  "item.prominent.ability.supernova.arcane_projection.desc1": {
+    "en": "Charge your focus in a single target, and then strike with a powerful",
+    "en_changed": false,
+    "ja": "単一の対象に集中を込め、強力な"
+  },
+  "item.prominent.ability.supernova.arcane_projection.desc2": {
+    "en": "sonic attack that deals physical and arcane damage.",
+    "en_changed": false,
+    "ja": "音撃を放ち、物理ダメージと秘術ダメージを与える。"
+  },
+  "item.prominent.ability.supernova.artifact": {
+    "en": "Cosmic Artifact",
+    "en_changed": false,
+    "ja": "宇宙のアーティファクト"
+  },
+  "item.prominent.ability.supernova.astral_burst": {
+    "en": "Astral Burst",
+    "en_changed": false,
+    "ja": "アストラルバースト"
+  },
+  "item.prominent.ability.supernova.astral_burst.desc1": {
+    "en": "Invoke all of the energy of Supernova into a single point,",
+    "en_changed": false,
+    "ja": "スーパーノヴァの全エネルギーを一点に集め、"
+  },
+  "item.prominent.ability.supernova.astral_burst.desc2": {
+    "en": "exploding in a lethal nova that damages all nearby enemies.",
+    "en_changed": false,
+    "ja": "致死的な新星となって周囲の敵全てにダメージを与えて爆発する。"
+  },
+  "item.prominent.ability.supernova.astral_echoing": {
+    "en": "Astral Echoing",
+    "en_changed": false,
+    "ja": "星幽の残響"
+  },
+  "item.prominent.ability.supernova.astral_echoing.desc": {
+    "en": "Your hits may resonate with extra elemental damage.",
+    "en_changed": false,
+    "ja": "攻撃が共鳴し、追加の属性ダメージを与えることがある。"
+  },
+  "item.prominent.ability.supernova.fire_projection": {
+    "en": "Fire Projection",
+    "en_changed": false,
+    "ja": "火炎の投影"
+  },
+  "item.prominent.ability.supernova.fire_projection.desc1": {
+    "en": "Teleport behind a close enemy and strike with a flaming hit,",
+    "en_changed": false,
+    "ja": "近くの敵の背後へ転移し、燃え盛る一撃を放って"
+  },
+  "item.prominent.ability.supernova.fire_projection.desc2": {
+    "en": "dealing physical and fire damage. Can be channeled.",
+    "en_changed": false,
+    "ja": "物理ダメージと火炎ダメージを与える。詠唱維持が可能。"
+  },
+  "item.prominent.ability.supernova.frost_projection": {
+    "en": "Frost Projection",
+    "en_changed": false,
+    "ja": "氷霜の投影"
+  },
+  "item.prominent.ability.supernova.frost_projection.desc1": {
+    "en": "Channel a rain of icicles to your closest target. If the target dies,",
+    "en_changed": false,
+    "ja": "最も近い対象へつららの雨を詠唱維持する。対象が死亡した場合、"
+  },
+  "item.prominent.ability.supernova.frost_projection.desc2": {
+    "en": "the channeling continues to the next closest target.",
+    "en_changed": false,
+    "ja": "詠唱維持は次に近い対象へ継続される。"
+  },
+  "item.prominent.ability.thunderwrath.artifact": {
+    "en": "Emberstorm Artifact",
+    "en_changed": false,
+    "ja": "エンバーストームのアーティファクト"
+  },
+  "item.prominent.ability.thunderwrath.damage_message": {
+    "en": "Attacks have a 25%% chance of striking again with %d lightning damage.",
+    "en_changed": false,
+    "ja": "攻撃は25%%の確率で追加の%d雷ダメージを伴い再攻撃する。"
+  },
+  "item.prominent.ability.thunderwrath.serkonid_heritage": {
+    "en": "Serkonid Heritage",
+    "en_changed": false,
+    "ja": "サーコニッドの血統"
+  },
+  "item.prominent.ability.thunderwrath.warriors_devotion": {
+    "en": "Being fated to the Warrior's Devotion increases its chance to 35%%.",
+    "en_changed": false,
+    "ja": "「戦士の献身」の運命を持つと、その確率が35%%に上昇する。"
+  },
+  "item.prominent.ability.vaazkar.artifact": {
+    "en": "Cinderstone Artifact",
+    "en_changed": false,
+    "ja": "シンダーストーンのアーティファクト"
+  },
+  "item.prominent.ability.vaazkar.firestorm": {
+    "en": "Firestorm",
+    "en_changed": false,
+    "ja": "ファイアストーム"
+  },
+  "item.prominent.ability.vaazkar.firestorm.desc1": {
+    "en": "After 3 seconds of shielding with Vaazkar, surround yourself with flames,",
+    "en_changed": false,
+    "ja": "ヴァーズカーで3秒間盾を構えた後、自らを炎で包み、"
+  },
+  "item.prominent.ability.vaazkar.firestorm.desc2": {
+    "en": "dealing 5% of your Maximum Health as fire damage to nearby enemies per second.",
+    "en_changed": false,
+    "ja": "毎秒、最大HPの5%分の火炎ダメージを周囲の敵に与える。"
+  },
+  "item.prominent.ability.vaazkar.firestorm.desc3": {
+    "en": "Lasts up to 10 seconds, then goes on cooldown for 15 seconds.",
+    "en_changed": false,
+    "ja": "最大10秒間持続し、その後15秒間のクールダウンに入る。"
+  },
+  "item.prominent.ability.vaazkar.instant_flames": {
+    "en": "Instant Flames",
+    "en_changed": false,
+    "ja": "即時の炎"
+  },
+  "item.prominent.ability.vaazkar.instant_flames.desc1": {
+    "en": "After shielding with Vaazkar, surround yourself with flames, dealing 3%",
+    "en_changed": false,
+    "ja": "ヴァーズカーで盾を構えた後、自らを炎で包み、毎秒最大HPの3%分の"
+  },
+  "item.prominent.ability.vaazkar.instant_flames.desc2": {
+    "en": "of your Maximum Health as fire damage to nearby enemies per second.",
+    "en_changed": false,
+    "ja": "火炎ダメージを周囲の敵に与える。"
+  },
+  "item.prominent.ability.vaazkar.instant_flames.desc3": {
+    "en": "Enemies get taunted every time they're damaged by it.",
+    "en_changed": false,
+    "ja": "このダメージを受けた敵は、その都度挑発される。"
+  },
+  "item.prominent.ability.vaazkar.instant_flames.desc4": {
+    "en": "Lasts up to 10 seconds, then goes on cooldown for 10 seconds.",
+    "en_changed": false,
+    "ja": "最大10秒間持続し、その後10秒間のクールダウンに入る。"
+  },
+  "item.prominent.ability.vaazkar.protective_flames": {
+    "en": "Protective Flames",
+    "en_changed": false,
+    "ja": "守護の炎"
+  },
+  "item.prominent.ability.vaazkar.protective_flames.desc1": {
+    "en": "After 3 seconds of shielding with Vaazkar, surround yourself with flames,",
+    "en_changed": false,
+    "ja": "ヴァーズカーで3秒間盾を構えた後、自らを炎で包み、"
+  },
+  "item.prominent.ability.vaazkar.protective_flames.desc2": {
+    "en": "healing nearby players for 3% of your maximum health every 2 seconds.",
+    "en_changed": false,
+    "ja": "2秒ごとに周囲のプレイヤーの最大HPの3%分を回復させる。"
+  },
+  "item.prominent.ability.vaazkar.protective_flames.desc3": {
+    "en": "Lasts up to 10 seconds, then goes on cooldown for 15 seconds.",
+    "en_changed": false,
+    "ja": "最大10秒間持続し、その後15秒間のクールダウンに入る。"
+  },
+  "item.prominent.ability.vaazkar.wall_of_flames": {
+    "en": "Wall of Flames",
+    "en_changed": false,
+    "ja": "炎の壁"
+  },
+  "item.prominent.ability.vaazkar.wall_of_flames.desc1": {
+    "en": "After 3 seconds of shielding with Vaazkar, surround yourself with flames,",
+    "en_changed": false,
+    "ja": "ヴァーズカーで3秒間盾を構えた後、自らを炎で包み、"
+  },
+  "item.prominent.ability.vaazkar.wall_of_flames.desc2": {
+    "en": "dealing 3% of your Maximum Health as fire damage to nearby enemies per second.",
+    "en_changed": false,
+    "ja": "毎秒最大HPの3%分の火炎ダメージを周囲の敵に与える。"
+  },
+  "item.prominent.ability.vaazkar.wall_of_flames.desc3": {
+    "en": "Lasts 10 seconds, then goes on cooldown for 15 seconds.",
+    "en_changed": false,
+    "ja": "10秒間持続し、その後15秒間のクールダウンに入る。"
+  },
+  "item.prominent.apocalypse": {
+    "en": "Apocalypse, Hand of Death",
+    "en_changed": false,
+    "ja": "アポカリプス、死の手"
+  },
+  "item.prominent.apophis": {
+    "en": "Apophis, The Divine Hand",
+    "en_changed": false,
+    "ja": "アポフィス、神聖なる手"
+  },
+  "item.prominent.ash": {
+    "en": "Ash, Remnant of the Sun",
+    "en_changed": false,
+    "ja": "アッシュ、太陽の残滓"
+  },
+  "item.prominent.ashedar": {
+    "en": "Ash'edar, The Cosmic Twins",
+    "en_changed": false,
+    "ja": "アシュエダー、宇宙の双子"
+  },
+  "item.prominent.ashedar_essence": {
+    "en": "Essence of Ash'edar, the Cosmic Twins",
+    "en_changed": false,
+    "ja": "アシュエダーの真髄、宇宙の双子"
+  },
+  "item.prominent.azhar": {
+    "en": "A'zhar, Scythe of the Damned",
+    "en_changed": false,
+    "ja": "アズハー、断罪の大鎌"
+  },
+  "item.prominent.barrel_of_beer": {
+    "en": "Barrel of Antique Overworldian Beer",
+    "en_changed": false,
+    "ja": "アンティーク・オーバーワールドビールの樽"
+  },
+  "item.prominent.broken_cultist_mark": {
+    "en": "Broken Cultist Mark",
+    "en_changed": false,
+    "ja": "砕けしカルト信者の印"
+  },
+  "item.prominent.cinderstone_trophy": {
+    "en": "Cinderstone Trophy",
+    "en_changed": false,
+    "ja": "シンダーストーンのトロフィー"
+  },
+  "item.prominent.cosmic_essence": {
+    "en": "Cosmic Essence",
+    "en_changed": false,
+    "ja": "宇宙の真髄"
+  },
+  "item.prominent.demon_essence": {
+    "en": "Demonic Essence",
+    "en_changed": false,
+    "ja": "悪魔の真髄"
+  },
+  "item.prominent.edar": {
+    "en": "Edar, The Penumbra",
+    "en_changed": false,
+    "ja": "エダー、半影"
+  },
+  "item.prominent.ekavar.phase.0": {
+    "en": "Cinderstone Core",
+    "en_changed": false,
+    "ja": "シンダーストーンの核"
+  },
+  "item.prominent.ekavar.phase.1": {
+    "en": "Arcane Infusion",
+    "en_changed": false,
+    "ja": "秘術の注入"
+  },
+  "item.prominent.ekavar.phase.2": {
+    "en": "Fire Infusion",
+    "en_changed": false,
+    "ja": "火炎の注入"
+  },
+  "item.prominent.ekavar.phase.3": {
+    "en": "Frost Infusion",
+    "en_changed": false,
+    "ja": "氷霜の注入"
+  },
+  "item.prominent.ekavar.phase.4": {
+    "en": "Holy Infusion",
+    "en_changed": false,
+    "ja": "神聖なる注入"
+  },
+  "item.prominent.ekavar.phase.5": {
+    "en": "Astral Infusion",
+    "en_changed": false,
+    "ja": "星幽の注入"
+  },
+  "item.prominent.ekavar_staff": {
+    "en": "Ekavar, Great Cinderstone Staff",
+    "en_changed": false,
+    "ja": "エカヴァー、シンダーストーンの大杖"
+  },
+  "item.prominent.ekavar_staff.phase.1": {
+    "en": "Al Na'ir, The Bright Star",
+    "en_changed": false,
+    "ja": "アル・ナイル、輝ける星"
+  },
+  "item.prominent.ekavar_staff.phase.2": {
+    "en": "Adassil, The Scorched Tree",
+    "en_changed": false,
+    "ja": "アダシル、焦がれし樹"
+  },
+  "item.prominent.ekavar_staff.phase.3": {
+    "en": "Khaz'el, The Frozen Destiny",
+    "en_changed": false,
+    "ja": "カズエル、凍てつく運命"
+  },
+  "item.prominent.ekavar_staff.phase.4": {
+    "en": "Ad'anel, Secret of Ain",
+    "en_changed": false,
+    "ja": "アダネル、アインの秘密"
+  },
+  "item.prominent.ekavar_staff.phase.5": {
+    "en": "Singularity, A Star's Rebirth",
+    "en_changed": false,
+    "ja": "シンギュラリティ、星の再生"
+  },
+  "item.prominent.empty_vessel": {
+    "en": "Cinderstone Vessel",
+    "en_changed": false,
+    "ja": "シンダーストーンの器"
+  },
+  "item.prominent.encased_remnant": {
+    "en": "Encased Remnant",
+    "en_changed": false,
+    "ja": "封じられし残滓"
+  },
+  "item.prominent.flameborn_stone": {
+    "en": "The Flameborn's Stone",
+    "en_changed": false,
+    "ja": "フレイムボーンの石"
+  },
+  "item.prominent.flameborn_stone.tooltip.1": {
+    "en": "Created by the Eternal being of Creation, S'kellak. It holds an eternal connection with The Kingdom of Vaaz.",
+    "en_changed": false,
+    "ja": "永遠なる創造主、スケラックによって造られた。ヴァーズ王国と永遠の繋がりを持つ。"
+  },
+  "item.prominent.flameborn_stone.tooltip.2": {
+    "en": "Use to teleport to The Kingdom of Vaaz.",
+    "en_changed": false,
+    "ja": "使用するとヴァーズ王国へ転移する。"
+  },
+  "item.prominent.frostmourne": {
+    "en": "Frostmourne, Blade of the Fallen King",
+    "en_changed": false,
+    "ja": "フロストモーン、堕ちし王の刃"
+  },
+  "item.prominent.fury_of_a_thousand_fists": {
+    "en": "Fury of a Thousand Fists",
+    "en_changed": false,
+    "ja": "千拳の憤怒"
+  },
+  "item.prominent.fyralath": {
+    "en": "Fyr'alath, the Scorched Agony",
+    "en_changed": false,
+    "ja": "フィララース、焦熱の苦悶"
+  },
+  "item.prominent.ghaj": {
+    "en": "Gh'aj, The Living Blade",
+    "en_changed": false,
+    "ja": "ガージ、生ける刃"
+  },
+  "item.prominent.glory_essence": {
+    "en": "Essence of Glory",
+    "en_changed": false,
+    "ja": "栄光の真髄"
+  },
+  "item.prominent.greater_unholy_essence": {
+    "en": "Greater Unholy Essence",
+    "en_changed": false,
+    "ja": "上級の邪悪なる真髄"
+  },
+  "item.prominent.health_flask.cooldown": {
+    "en": " 2 Second Cooldown",
+    "en_changed": false,
+    "ja": " クールダウン2秒"
+  },
+  "item.prominent.health_flask.tooltip": {
+    "en": "Restores 10% Maximum Health and grants Regeneration IV for 5 seconds.",
+    "en_changed": false,
+    "ja": "最大HPの10%を回復し、5秒間再生効果IVを付与する。"
+  },
+  "item.prominent.icon": {
+    "en": "Prominent",
+    "en_changed": false,
+    "ja": "Prominent"
+  },
+  "item.prominent.illusion_of_apophis": {
+    "en": "Illusion of Apophis",
+    "en_changed": false,
+    "ja": "アポフィスの幻影"
+  },
+  "item.prominent.illusion_of_ash": {
+    "en": "Illusion of Ash",
+    "en_changed": false,
+    "ja": "アッシュの幻影"
+  },
+  "item.prominent.illusion_of_azhar": {
+    "en": "Illusion of A'zhar",
+    "en_changed": false,
+    "ja": "アズハーの幻影"
+  },
+  "item.prominent.illusion_of_edar": {
+    "en": "Illusion of Edar",
+    "en_changed": false,
+    "ja": "エダーの幻影"
+  },
+  "item.prominent.illusion_of_ekavar_staff": {
+    "en": "Illusion of Ekavar",
+    "en_changed": false,
+    "ja": "エカヴァーの幻影"
+  },
+  "item.prominent.illusion_of_frostmourne": {
+    "en": "Illusion of Frostmourne",
+    "en_changed": false,
+    "ja": "フロストモーンの幻影"
+  },
+  "item.prominent.illusion_of_fury_of_a_thousand_fists": {
+    "en": "Illusion of Fury of a Thousand Fists",
+    "en_changed": false,
+    "ja": "千拳の憤怒の幻影"
+  },
+  "item.prominent.illusion_of_fyralath": {
+    "en": "Illusion of Fyr'alath",
+    "en_changed": false,
+    "ja": "フィララースの幻影"
+  },
+  "item.prominent.illusion_of_ghaj": {
+    "en": "Illusion of Gh'aj",
+    "en_changed": false,
+    "ja": "ガージの幻影"
+  },
+  "item.prominent.illusion_of_orion": {
+    "en": "Illusion of Orion",
+    "en_changed": false,
+    "ja": "オライオンの幻影"
+  },
+  "item.prominent.illusion_of_supernova": {
+    "en": "Illusion of Supernova",
+    "en_changed": false,
+    "ja": "スーパーノヴァの幻影"
+  },
+  "item.prominent.illusion_of_thunderwrath": {
+    "en": "Illusion of Thunderwrath",
+    "en_changed": false,
+    "ja": "サンダーラースの幻影"
+  },
+  "item.prominent.illusion_of_vaazkar": {
+    "en": "Illusion of Vaazkar",
+    "en_changed": false,
+    "ja": "ヴァーズカーの幻影"
+  },
+  "item.prominent.infused_molten_remnant": {
+    "en": "Infused Molten Remnant",
+    "en_changed": false,
+    "ja": "融合されたモルテンレムナント"
+  },
+  "item.prominent.knowledge_scroll": {
+    "en": "Knowledge Scroll",
+    "en_changed": false,
+    "ja": "知識の巻物"
+  },
+  "item.prominent.knowledge_scroll.success": {
+    "en": "Your talent tree has been reset.",
+    "en_changed": false,
+    "ja": "タレントツリーがリセットされました。"
+  },
+  "item.prominent.knowledge_scroll.tooltip": {
+    "en": "Resets your talent tree knowledge and refunds all points previously spent.",
+    "en_changed": false,
+    "ja": "タレントツリーの知識をリセットし、これまで消費したポイントをすべて返却する。"
+  },
+  "item.prominent.lesser_unholy_essence": {
+    "en": "Lesser Unholy Essence",
+    "en_changed": false,
+    "ja": "下級の邪悪なる真髄"
+  },
+  "item.prominent.molten_core": {
+    "en": "Molten Core",
+    "en_changed": false,
+    "ja": "モルテンコア"
+  },
+  "item.prominent.molten_core.tooltip.1": {
+    "en": "§7Made from the depths of §cVaaz§7 by the creator of all things, §cS'kellak§7.",
+    "en_changed": false,
+    "ja": "§7万物の創造主、§cスケラック§7によって§cヴァーズ§7の深淵より生み出された。"
+  },
+  "item.prominent.molten_core.tooltip.2": {
+    "en": "§7Given as a reward to those who have proven themselves worthy by eliminating the threats of the realms.",
+    "en_changed": false,
+    "ja": "§7この地に迫る脅威を退け、自らの価値を証明した者への報酬として与えられる。"
+  },
+  "item.prominent.molten_core.tooltip.3": {
+    "en": "§eComplete Chapter I of Void's Invasion to unlock.",
+    "en_changed": false,
+    "ja": "§e「虚無の侵攻」チャプターIをクリアすると解放される。"
+  },
+  "item.prominent.molten_core.tooltip.4": {
+    "en": "§8This is a personal soulbound item! Do not try to share or destroy or it will break progression.",
+    "en_changed": false,
+    "ja": "§8これは個人に念着（ソウルバウンド）されたアイテムです！譲渡や破棄をすると進行が破損します。"
+  },
+  "item.prominent.molten_remnant": {
+    "en": "Molten Remnant",
+    "en_changed": false,
+    "ja": "モルテンレムナント"
+  },
+  "item.prominent.music_disc_coniferus_forest": {
+    "en": "Music Disc",
+    "en_changed": false,
+    "ja": "音楽ディスク"
+  },
+  "item.prominent.music_disc_coniferus_forest.desc": {
+    "en": "Orangery - Coniferus Forest (Main Menu Theme)",
+    "en_changed": false,
+    "ja": "Orangery - Coniferus Forest（メインメニューテーマ）"
+  },
+  "item.prominent.music_disc_festivities": {
+    "en": "Music Disc",
+    "en_changed": false,
+    "ja": "音楽ディスク"
+  },
+  "item.prominent.music_disc_festivities.desc": {
+    "en": "Sideralis Music - Prominent Festivities (Original Soundtrack)",
+    "en_changed": false,
+    "ja": "Sideralis Music - Prominent Festivities（オリジナルサウンドトラック）"
+  },
+  "item.prominent.orion": {
+    "en": "Orion, Hunter of the Stars",
+    "en_changed": false,
+    "ja": "オライオン、星の狩人"
+  },
+  "item.prominent.primordial_essence_of_corruption": {
+    "en": "Primordial Essence of Corruption",
+    "en_changed": false,
+    "ja": "原初の腐敗の真髄"
+  },
+  "item.prominent.primordial_essence_of_the_holy": {
+    "en": "Primordial Essence of the Holy",
+    "en_changed": false,
+    "ja": "原初の神聖なる真髄"
+  },
+  "item.prominent.primordial_essence_of_the_soul": {
+    "en": "Primordial Essence of the Soul",
+    "en_changed": false,
+    "ja": "原初の魂の真髄"
+  },
+  "item.prominent.primordial_essence_of_the_unholy": {
+    "en": "Primordial Essence of the Unholy",
+    "en_changed": false,
+    "ja": "原初の邪悪なる真髄"
+  },
+  "item.prominent.primordial_scroll": {
+    "en": "Primordial Scroll",
+    "en_changed": false,
+    "ja": "原初の巻物"
+  },
+  "item.prominent.primordial_scroll.success": {
+    "en": "Your artifact's Upgrade Tree has been reset.",
+    "en_changed": false,
+    "ja": "アーティファクトのアップグレードツリーがリセットされました。"
+  },
+  "item.prominent.primordial_scroll.tooltip": {
+    "en": "Resets your Artifact's upgrade tree and refunds all points previously spent.",
+    "en_changed": false,
+    "ja": "アーティファクトのアップグレードツリーをリセットし、これまで消費したポイントをすべて返却する。"
+  },
+  "item.prominent.primordial_scroll.unable": {
+    "en": "Your body does not possess any influence to an Artifact.",
+    "en_changed": false,
+    "ja": "あなたの体にはアーティファクトの影響力が宿っていない。"
+  },
+  "item.prominent.skillet": {
+    "en": "Granny's Pan",
+    "en_changed": false,
+    "ja": "おばあちゃんのフライパン"
+  },
+  "item.prominent.supernova": {
+    "en": "Supernova, Death of a Star",
+    "en_changed": false,
+    "ja": "スーパーノヴァ、星の死"
+  },
+  "item.prominent.thunderwrath": {
+    "en": "Thunderwrath, the Lava Storm",
+    "en_changed": false,
+    "ja": "サンダーラース、溶岩の嵐"
+  },
+  "item.prominent.vaazkar": {
+    "en": "Vaazkar, Protector of the Molten City",
+    "en_changed": false,
+    "ja": "ヴァーズカー、溶岩都市の守護者"
+  },
+  "item.prominent.wrath_essence": {
+    "en": "Essence of Wrath",
+    "en_changed": false,
+    "ja": "憤怒の真髄"
+  },
+  "item.prominent.xmog_ancient_royal_great_sword": {
+    "en": "Illusion of the Ancient Royal Great Sword",
+    "en_changed": false,
+    "ja": "古代王家の大剣の幻影"
+  },
+  "item.prominent.xmog_aquatic_sacred_blade": {
+    "en": "Illusion of the Aquatic Sacred Blade",
+    "en_changed": false,
+    "ja": "水霊の聖剣の幻影"
+  },
+  "item.prominent.xmog_aquatic_trident": {
+    "en": "Illusion of the Aquatic Trident",
+    "en_changed": false,
+    "ja": "水霊の三叉槍の幻影"
+  },
+  "item.prominent.xmog_bloodydeath": {
+    "en": "Illusion of Bloody Death",
+    "en_changed": false,
+    "ja": "ブラッディ・デスの幻影"
+  },
+  "item.prominent.xmog_chrono_blade": {
+    "en": "Illusion of the Chrono Blade",
+    "en_changed": false,
+    "ja": "クロノブレードの幻影"
+  },
+  "item.prominent.xmog_creationsplitter": {
+    "en": "Illusion of the Creation's Splitter",
+    "en_changed": false,
+    "ja": "創造の分断者の幻影"
+  },
+  "item.prominent.xmog_cyber_scythe": {
+    "en": "Illusion of the Quantum Scythe",
+    "en_changed": false,
+    "ja": "クォンタムサイズの幻影"
+  },
+  "item.prominent.xmog_cyber_sword": {
+    "en": "Illusion of the Quantum Sword",
+    "en_changed": false,
+    "ja": "クォンタムソードの幻影"
+  },
+  "item.prominent.xmog_cybernetic_dagger": {
+    "en": "Illusion of the Quantum Dagger",
+    "en_changed": false,
+    "ja": "クォンタムダガーの幻影"
+  },
+  "item.prominent.xmog_demonic_blade": {
+    "en": "Illusion of the Demonic Blade",
+    "en_changed": false,
+    "ja": "悪魔の刃の幻影"
+  },
+  "item.prominent.xmog_divine_great_axe": {
+    "en": "Illusion of the Divine Great Axe",
+    "en_changed": false,
+    "ja": "神聖なる大斧の幻影"
+  },
+  "item.prominent.xmog_divine_justice": {
+    "en": "Illusion of Divine Justice",
+    "en_changed": false,
+    "ja": "神聖なる正義の幻影"
+  },
+  "item.prominent.xmog_divine_punisher": {
+    "en": "Illusion of the Divine Punisher",
+    "en_changed": false,
+    "ja": "神聖なる制裁者の幻影"
+  },
+  "item.prominent.xmog_divine_reaper": {
+    "en": "Illusion of the Divine Reaper",
+    "en_changed": false,
+    "ja": "神聖なる死神の幻影"
+  },
+  "item.prominent.xmog_excalibur": {
+    "en": "Illusion of Excalibur",
+    "en_changed": false,
+    "ja": "エクスカリバーの幻影"
+  },
+  "item.prominent.xmog_forest_guardian_glaive": {
+    "en": "Illusion of the Glaive of the Forest Guardian",
+    "en_changed": false,
+    "ja": "森の守護者のグレイヴの幻影"
+  },
+  "item.prominent.xmog_jade_halberd": {
+    "en": "Illusion of the Jade Halberd",
+    "en_changed": false,
+    "ja": "翡翠のハルバードの幻影"
+  },
+  "item.prominent.xmog_molten_sword": {
+    "en": "Illusion of the Molten Sword",
+    "en_changed": false,
+    "ja": "溶岩の剣の幻影"
+  },
+  "item.prominent.xmog_mystical_spellblade": {
+    "en": "Illusion of the Mystical Blade",
+    "en_changed": false,
+    "ja": "神秘の刃の幻影"
+  },
+  "item.prominent.xmog_pharaohs_treasure": {
+    "en": "Illusion of the Pharaoh's Treasure",
+    "en_changed": false,
+    "ja": "ファラオの秘宝の幻影"
+  },
+  "item.prominent.xmog_pheonix_grace": {
+    "en": "Illusion of the Phoenix's Grace",
+    "en_changed": false,
+    "ja": "不死鳥の恩寵の幻影"
+  },
+  "item.prominent.xmog_royal_chakram": {
+    "en": "Illusion of the Royal Chakram",
+    "en_changed": false,
+    "ja": "王家のチャクラムの幻影"
+  },
+  "item.prominent.xmog_ruby_blade": {
+    "en": "Illusion of the Ruby Blade",
+    "en_changed": false,
+    "ja": "紅玉の刃の幻影"
+  },
+  "item.prominent.xmog_sacred_tree_blade": {
+    "en": "Illusion of the Sacred Tree Blade",
+    "en_changed": false,
+    "ja": "聖樹の刃の幻影"
+  },
+  "item.prominent.xmog_sculk_cleaver": {
+    "en": "Illusion of the Sculk Cleaver",
+    "en_changed": false,
+    "ja": "スカルクの大割刀の幻影"
+  },
+  "item.prominent.xmog_sculk_scythe": {
+    "en": "Illusion of the Sculk Scythe",
+    "en_changed": false,
+    "ja": "スカルクの大鎌の幻影"
+  },
+  "item.prominent.xmog_sculk_sword": {
+    "en": "Illusion of the Sculk Sword",
+    "en_changed": false,
+    "ja": "スカルクの剣の幻影"
+  },
+  "item.prominent.xmog_sentinels_will": {
+    "en": "Illusion of the Sentinel's Will",
+    "en_changed": false,
+    "ja": "番人の意志の幻影"
+  },
+  "item.prominent.xmog_silverine_blade": {
+    "en": "Illusion of the Silverine Blade",
+    "en_changed": false,
+    "ja": "銀鋼の刃の幻影"
+  },
+  "item.prominent.xmog_soul_claws": {
+    "en": "Illusion of the Soul Claws",
+    "en_changed": false,
+    "ja": "魂の鉤爪の幻影"
+  },
+  "item.prominent.xmog_soul_collector": {
+    "en": "Illusion of the Soul Collector",
+    "en_changed": false,
+    "ja": "魂の収集者の幻影"
+  },
+  "item.prominent.xmog_soul_devourer": {
+    "en": "Illusion of the Soul Devourer",
+    "en_changed": false,
+    "ja": "魂喰らいの幻影"
+  },
+  "item.prominent.xmog_soul_edge": {
+    "en": "Illusion of the Soul Edge",
+    "en_changed": false,
+    "ja": "ソウルエッジの幻影"
+  },
+  "item.prominent.xmog_stop_sign": {
+    "en": "Illusion of the STOP Sign",
+    "en_changed": false,
+    "ja": "「STOP」標識の幻影"
+  },
+  "item.prominent.xmog_sunbreak": {
+    "en": "Illusion of the Sunbreak",
+    "en_changed": false,
+    "ja": "サンブレイクの幻影"
+  },
+  "item.prominent.xmog_terra_blade": {
+    "en": "Illusion of the Terra Blade",
+    "en_changed": false,
+    "ja": "テラブレードの幻影"
+  },
+  "item.prominent.xmog_unholy_scythe": {
+    "en": "Illusion of the Unholy Scythe",
+    "en_changed": false,
+    "ja": "邪悪なる大鎌の幻影"
+  },
+  "item.prominent.xmog_void_touched_blade": {
+    "en": "Illusion of the Void-Touched Blade",
+    "en_changed": false,
+    "ja": "虚無に触れし刃の幻影"
+  },
+  "item.prominent.xmog_void_touched_saber": {
+    "en": "Illusion of the Void-Touched Saber",
+    "en_changed": false,
+    "ja": "虚無に触れしサーベルの幻影"
+  },
+  "item.prominent.xmog_void_touched_scythe": {
+    "en": "Illusion of the Void-Touched Scythe",
+    "en_changed": false,
+    "ja": "虚無に触れし大鎌の幻影"
+  },
+  "itemGroup.prominent.eternal_artifacts": {
+    "en": "Eternal Artifacts",
+    "en_changed": false,
+    "ja": "エターナルアーティファクト"
+  },
+  "itemGroup.prominent.eternal_label": {
+    "en": "Eternal Rewards",
+    "en_changed": false,
+    "ja": "エターナル報酬"
+  },
+  "itemGroup.prominent.tab": {
+    "en": "Prominence Custom Content",
+    "en_changed": false,
+    "ja": "Prominence 独自コンテンツ"
+  },
+  "location_title.prominent.subtitle.era_of_tranquility": {
+    "en": "Era of Tranquility",
+    "en_changed": false,
+    "ja": "平穏の時代"
+  },
+  "location_title.prominent.subtitle.hasturian_era": {
+    "en": "Hasturian Era",
+    "en_changed": false,
+    "ja": "ハスタリアン・エラ"
+  },
+  "location_title.prominent.title.kingdom_of_vaaz": {
+    "en": "Kingdom of Vaaz",
+    "en_changed": false,
+    "ja": "ヴァーズ王国"
+  },
+  "location_title.prominent.title.overworld": {
+    "en": "The Overworld",
+    "en_changed": false,
+    "ja": "オーバーワールド"
+  },
+  "location_title.prominent.title.unholy_prison": {
+    "en": "Unknown Place",
+    "en_changed": false,
+    "ja": "未知なる場所"
+  },
+  "message.prominent.artifact_upgrader.full": {
+    "en": "Your Artifact is already fully upgraded.",
+    "en_changed": false,
+    "ja": "あなたのアーティファクトは既に完全に強化されています。"
+  },
+  "message.prominent.artifact_upgrader.obtained": {
+    "en": "The remnant was unleashed and captured by your Artifact Weapon. +%d Artifact Power Obtained",
+    "en_changed": false,
+    "ja": "残滓が解き放たれ、あなたのアーティファクト武器に捕獲された。 +%d アーティファクトパワー獲得"
+  },
+  "message.prominent.ashedar.requirements": {
+    "en": "The Essence of Ash'edar must be on your main hand, and your off hand must be empty.",
+    "en_changed": false,
+    "ja": "「アシュエダーの真髄」はメインハンドに装備し、オフハンドは空でなければなりません。"
+  },
+  "message.prominent.beacon.not_ready": {
+    "en": "The beacon calls nobody. You cannot use this item yet.",
+    "en_changed": false,
+    "ja": "ビーコンは誰も呼んでいない。まだこのアイテムは使用できません。"
+  },
+  "message.prominent.beacon.only_overworld": {
+    "en": "This beacon only works in the Overworld.",
+    "en_changed": false,
+    "ja": "このビーコンはオーバーワールドでのみ機能します。"
+  },
+  "message.prominent.beacon.tip": {
+    "en": "Tip: Activate the waystone for a checkpoint.",
+    "en_changed": false,
+    "ja": "ヒント: ウェイストーンを起動してチェックポイントにしよう。"
+  },
+  "message.prominent.config.reloaded": {
+    "en": "Reloaded Prominent config",
+    "en_changed": false,
+    "ja": "Prominent の設定を再読み込みしました"
+  },
+  "message.prominent.level.enemy_too_strong": {
+    "en": "The enemy is too strong for you. Its level is %d!",
+    "en_changed": false,
+    "ja": "敵はあなたには強すぎます。相手のレベルは %d です！"
+  },
+  "message.prominent.level.requirement": {
+    "en": "You are not high enough level to use this item. You need to be level %d or higher!",
+    "en_changed": false,
+    "ja": "このアイテムを使うにはレベルが足りません。レベル %d 以上が必要です！"
+  },
+  "message.prominent.soulbound.now_owned": {
+    "en": " is now soulbound to you.",
+    "en_changed": false,
+    "ja": " があなたに念着（ソウルバウンド）されました。"
+  },
+  "message.prominent.soulbound.now_owned_plural": {
+    "en": " are now soulbound to you.",
+    "en_changed": false,
+    "ja": " があなたに念着（ソウルバウンド）されました。"
+  },
+  "message.prominent.soulbound.other": {
+    "en": " is soulbound to someone else.",
+    "en_changed": false,
+    "ja": " は他の誰かに念着（ソウルバウンド）されています。"
+  },
+  "message.prominent.soulbound.overwhelmed": {
+    "en": "Your body is overwhelmed by the power of multiple artifacts",
+    "en_changed": false,
+    "ja": "複数のアーティファクトの力にあなたの体は耐えきれない"
+  },
+  "npc.vaaz.apollo.job": {
+    "en": "<Good Boy>",
+    "en_changed": false,
+    "ja": "<いい子>"
+  },
+  "npc.vaaz.apothecary.1.job": {
+    "en": "<Apothecary>",
+    "en_changed": false,
+    "ja": "<薬剤師>"
+  },
+  "npc.vaaz.apothecary.2.job": {
+    "en": "<Junior Apothecary>",
+    "en_changed": false,
+    "ja": "<見習い薬剤師>"
+  },
+  "npc.vaaz.apothecary.3.job": {
+    "en": "<Potion Tester>",
+    "en_changed": false,
+    "ja": "<ポーション試飲係>"
+  },
+  "npc.vaaz.archer.job": {
+    "en": "<Archer>",
+    "en_changed": false,
+    "ja": "<アーチャー>"
+  },
+  "npc.vaaz.armorer.1.job": {
+    "en": "<Master Armorer>",
+    "en_changed": false,
+    "ja": "<熟練の防具鍛冶>"
+  },
+  "npc.vaaz.armorer.2.job": {
+    "en": "<Armorer Apprentice>",
+    "en_changed": false,
+    "ja": "<防具鍛冶見習い>"
+  },
+  "npc.vaaz.armory.job": {
+    "en": "<Supply Sergeant>",
+    "en_changed": false,
+    "ja": "<補給軍曹>"
+  },
+  "npc.vaaz.bard.job": {
+    "en": "<Bard>",
+    "en_changed": false,
+    "ja": "<吟遊詩人>"
+  },
+  "npc.vaaz.barracks.job": {
+    "en": "<Barracks Manager>",
+    "en_changed": false,
+    "ja": "<兵舎管理人>"
+  },
+  "npc.vaaz.bartender.job": {
+    "en": "<Bartender>",
+    "en_changed": false,
+    "ja": "<バーテンダー>"
+  },
+  "npc.vaaz.blacksmith.1.job": {
+    "en": "<Master Blacksmith>",
+    "en_changed": false,
+    "ja": "<熟練の鍛冶屋>"
+  },
+  "npc.vaaz.blacksmith.1.name": {
+    "en": "Thinkorf the Blind",
+    "en_changed": false,
+    "ja": "シンコルフ・ザ・ブラインド"
+  },
+  "npc.vaaz.blacksmith.2.job": {
+    "en": "<Blacksmith Apprentice>",
+    "en_changed": false,
+    "ja": "<鍛冶屋見習い>"
+  },
+  "npc.vaaz.brewery.job": {
+    "en": "<Storage Manager>",
+    "en_changed": false,
+    "ja": "<貯蔵管理人>"
+  },
+  "npc.vaaz.chef.1.job": {
+    "en": "<Master Chef>",
+    "en_changed": false,
+    "ja": "<料理長>"
+  },
+  "npc.vaaz.chef.1.name": {
+    "en": "Gordon Ramshay",
+    "en_changed": false,
+    "ja": "ゴードン・ラムシェイ"
+  },
+  "npc.vaaz.chef.2.job": {
+    "en": "<Sous Chef>",
+    "en_changed": false,
+    "ja": "<副料理長>"
+  },
+  "npc.vaaz.chef.2.name": {
+    "en": "Navo",
+    "en_changed": false,
+    "ja": "ナヴォ"
+  },
+  "npc.vaaz.dark_arts.1.job": {
+    "en": "<Dark Arts Vendor>",
+    "en_changed": false,
+    "ja": "<暗黒魔術の商人>"
+  },
+  "npc.vaaz.dark_arts.1.name": {
+    "en": "Alm",
+    "en_changed": false,
+    "ja": "アルム"
+  },
+  "npc.vaaz.dark_arts.2.job": {
+    "en": "<Dark Arts Helper>",
+    "en_changed": false,
+    "ja": "<暗黒魔術の助手>"
+  },
+  "npc.vaaz.eftann.job": {
+    "en": "<Beggar>",
+    "en_changed": false,
+    "ja": "<物乞い>"
+  },
+  "npc.vaaz.engineer.1.job": {
+    "en": "<Engineer>",
+    "en_changed": false,
+    "ja": "<エンジニア>"
+  },
+  "npc.vaaz.engineer.1.name": {
+    "en": "S'ynthee",
+    "en_changed": false,
+    "ja": "シンシー"
+  },
+  "npc.vaaz.engineer.2.job": {
+    "en": "<Technician>",
+    "en_changed": false,
+    "ja": "<技術者>"
+  },
+  "npc.vaaz.extra_dwarf.1.name": {
+    "en": "Gondor the Helpful",
+    "en_changed": false,
+    "ja": "親切者のゴンドール"
+  },
+  "npc.vaaz.extra_dwarf.10.name": {
+    "en": "Vandegar Amberhead",
+    "en_changed": false,
+    "ja": "ヴァンデガー・アンバーヘッド"
+  },
+  "npc.vaaz.extra_dwarf.11.name": {
+    "en": "Kurzst The Unpronouncable",
+    "en_changed": false,
+    "ja": "発音不能のクルツスト"
+  },
+  "npc.vaaz.extra_dwarf.12.name": {
+    "en": "Gigi",
+    "en_changed": false,
+    "ja": "ジジ"
+  },
+  "npc.vaaz.extra_dwarf.13.name": {
+    "en": "Borin Thruhill",
+    "en_changed": false,
+    "ja": "ボリン・スルーヒル"
+  },
+  "npc.vaaz.extra_dwarf.14.name": {
+    "en": "Bromo the Cold",
+    "en_changed": false,
+    "ja": "冷徹のブロモ"
+  },
+  "npc.vaaz.extra_dwarf.15.name": {
+    "en": "Thorin Fireforge",
+    "en_changed": false,
+    "ja": "ソリン・ファイアフォージ"
+  },
+  "npc.vaaz.extra_dwarf.16.name": {
+    "en": "Sandrin",
+    "en_changed": false,
+    "ja": "サンドリン"
+  },
+  "npc.vaaz.extra_dwarf.17.name": {
+    "en": "Balatro Balatrez",
+    "en_changed": false,
+    "ja": "バラトロ・バラトレス"
+  },
+  "npc.vaaz.extra_dwarf.18.name": {
+    "en": "Mervór",
+    "en_changed": false,
+    "ja": "メルヴォール"
+  },
+  "npc.vaaz.extra_dwarf.19.name": {
+    "en": "Frederick Froglight",
+    "en_changed": false,
+    "ja": "フレデリック・フロッグライト"
+  },
+  "npc.vaaz.extra_dwarf.2.name": {
+    "en": "Magni Copperbeard",
+    "en_changed": false,
+    "ja": "マグニ・カッパービアード"
+  },
+  "npc.vaaz.extra_dwarf.20.name": {
+    "en": "Finnrik Floof",
+    "en_changed": false,
+    "ja": "フィンリク・フルーフ"
+  },
+  "npc.vaaz.extra_dwarf.21.name": {
+    "en": "Grandmaster Stale",
+    "en_changed": false,
+    "ja": "グランドマスター・ステイル"
+  },
+  "npc.vaaz.extra_dwarf.22.name": {
+    "en": "Eftann",
+    "en_changed": false,
+    "ja": "エフタン"
+  },
+  "npc.vaaz.extra_dwarf.23.name": {
+    "en": "Just Some Guy",
+    "en_changed": false,
+    "ja": "ただの男"
+  },
+  "npc.vaaz.extra_dwarf.24.name": {
+    "en": "Mafiward",
+    "en_changed": false,
+    "ja": "マフィワード"
+  },
+  "npc.vaaz.extra_dwarf.25.name": {
+    "en": "Luminous",
+    "en_changed": false,
+    "ja": "ルミナス"
+  },
+  "npc.vaaz.extra_dwarf.26.name": {
+    "en": "Marco Pierre Lite",
+    "en_changed": false,
+    "ja": "マルコ・ピエール・ライト"
+  },
+  "npc.vaaz.extra_dwarf.27.name": {
+    "en": "Corbin The Keeper",
+    "en_changed": false,
+    "ja": "守護者のコービン"
+  },
+  "npc.vaaz.extra_dwarf.28.name": {
+    "en": "Jakeb",
+    "en_changed": false,
+    "ja": "ジェイクブ"
+  },
+  "npc.vaaz.extra_dwarf.29.name": {
+    "en": "Gobute",
+    "en_changed": false,
+    "ja": "ゴビュート"
+  },
+  "npc.vaaz.extra_dwarf.3.name": {
+    "en": "Alchy'Hol the Drunk",
+    "en_changed": false,
+    "ja": "酔いどれのアルコホル"
+  },
+  "npc.vaaz.extra_dwarf.30.name": {
+    "en": "Shogun",
+    "en_changed": false,
+    "ja": "将軍"
+  },
+  "npc.vaaz.extra_dwarf.31.name": {
+    "en": "Ryoko the Hollow",
+    "en_changed": false,
+    "ja": "虚ろのリョウコ"
+  },
+  "npc.vaaz.extra_dwarf.32.name": {
+    "en": "Bimble",
+    "en_changed": false,
+    "ja": "ビンブル"
+  },
+  "npc.vaaz.extra_dwarf.4.name": {
+    "en": "Tophoten The Dealmaker",
+    "en_changed": false,
+    "ja": "取引屋のトフォーテン"
+  },
+  "npc.vaaz.extra_dwarf.5.name": {
+    "en": "Defin the Defiance",
+    "en_changed": false,
+    "ja": "反抗者のデフィン"
+  },
+  "npc.vaaz.extra_dwarf.6.name": {
+    "en": "Radivinov The Radiance",
+    "en_changed": false,
+    "ja": "光輝のラディヴィノフ"
+  },
+  "npc.vaaz.extra_dwarf.7.name": {
+    "en": "Kaomirn Wolfhammer",
+    "en_changed": false,
+    "ja": "カオミルン・ウルフハンマー"
+  },
+  "npc.vaaz.extra_dwarf.8.name": {
+    "en": "Nomelz Nightgale",
+    "en_changed": false,
+    "ja": "ノメルズ・ナイトゲイル"
+  },
+  "npc.vaaz.extra_dwarf.9.name": {
+    "en": "Margol The Diseased",
+    "en_changed": false,
+    "ja": "病めるマルゴル"
+  },
+  "npc.vaaz.extra_serkonid.1.name": {
+    "en": "Gus of the Shadows",
+    "en_changed": false,
+    "ja": "影のガス"
+  },
+  "npc.vaaz.extra_serkonid.10.name": {
+    "en": "Zethra Ohmran",
+    "en_changed": false,
+    "ja": "ゼスラ・オムラン"
+  },
+  "npc.vaaz.extra_serkonid.11.name": {
+    "en": "Cassian Virello",
+    "en_changed": false,
+    "ja": "キャシアン・ヴィレロ"
+  },
+  "npc.vaaz.extra_serkonid.12.name": {
+    "en": "Orimdalur the Hammersmith",
+    "en_changed": false,
+    "ja": "鍛冶師オリムダルー"
+  },
+  "npc.vaaz.extra_serkonid.13.name": {
+    "en": "Zar'keth",
+    "en_changed": false,
+    "ja": "ザーケス"
+  },
+  "npc.vaaz.extra_serkonid.14.name": {
+    "en": "Serra of the Scintillating Horizon",
+    "en_changed": false,
+    "ja": "煌めく地平線のセラ"
+  },
+  "npc.vaaz.extra_serkonid.15.name": {
+    "en": "Tira Oatgrass",
+    "en_changed": false,
+    "ja": "ティラ・オーツグラス"
+  },
+  "npc.vaaz.extra_serkonid.16.name": {
+    "en": "Enid Evergreen",
+    "en_changed": false,
+    "ja": "エニド・エバーグリーン"
+  },
+  "npc.vaaz.extra_serkonid.17.name": {
+    "en": "Mr. Serk",
+    "en_changed": false,
+    "ja": "サークさん"
+  },
+  "npc.vaaz.extra_serkonid.18.name": {
+    "en": "Khaz",
+    "en_changed": false,
+    "ja": "カズ"
+  },
+  "npc.vaaz.extra_serkonid.19.name": {
+    "en": "Brisa Cibrian",
+    "en_changed": false,
+    "ja": "ブリサ・シブリアン"
+  },
+  "npc.vaaz.extra_serkonid.2.name": {
+    "en": "Feenix of the Flames",
+    "en_changed": false,
+    "ja": "炎のフィーニクス"
+  },
+  "npc.vaaz.extra_serkonid.20.name": {
+    "en": "Hazel the Nut",
+    "en_changed": false,
+    "ja": "ナッツのヘーゼル"
+  },
+  "npc.vaaz.extra_serkonid.21.name": {
+    "en": "Brokkr",
+    "en_changed": false,
+    "ja": "ブロックル"
+  },
+  "npc.vaaz.extra_serkonid.22.name": {
+    "en": "Lamp the Brightest",
+    "en_changed": false,
+    "ja": "最も明るいランプ"
+  },
+  "npc.vaaz.extra_serkonid.23.name": {
+    "en": "Just Chaotic Jen",
+    "en_changed": false,
+    "ja": "混沌のジェン"
+  },
+  "npc.vaaz.extra_serkonid.24.name": {
+    "en": "Momma Seri",
+    "en_changed": false,
+    "ja": "セリ母さん"
+  },
+  "npc.vaaz.extra_serkonid.25.name": {
+    "en": "Orphicus",
+    "en_changed": false,
+    "ja": "オルフィクス"
+  },
+  "npc.vaaz.extra_serkonid.26.name": {
+    "en": "Silly Fella",
+    "en_changed": false,
+    "ja": "おかしな奴"
+  },
+  "npc.vaaz.extra_serkonid.27.name": {
+    "en": "Blankie",
+    "en_changed": false,
+    "ja": "ブランキー"
+  },
+  "npc.vaaz.extra_serkonid.28.name": {
+    "en": "Uvvo",
+    "en_changed": false,
+    "ja": "ウーヴォ"
+  },
+  "npc.vaaz.extra_serkonid.29.name": {
+    "en": "Spooky The Nobody",
+    "en_changed": false,
+    "ja": "名無しのスプーキー"
+  },
+  "npc.vaaz.extra_serkonid.3.name": {
+    "en": "Lyvonne the Elegant",
+    "en_changed": false,
+    "ja": "優雅なるリヴォン"
+  },
+  "npc.vaaz.extra_serkonid.30.name": {
+    "en": "David of the Scintillating Horizon",
+    "en_changed": false,
+    "ja": "煌めく地平線のデイヴィッド"
+  },
+  "npc.vaaz.extra_serkonid.31.name": {
+    "en": "Orinn the Hammersmith",
+    "en_changed": false,
+    "ja": "鍛冶師オリン"
+  },
+  "npc.vaaz.extra_serkonid.32.name": {
+    "en": "Alte Heteromeros",
+    "en_changed": false,
+    "ja": "アルテ・ヘテロメロス"
+  },
+  "npc.vaaz.extra_serkonid.33.name": {
+    "en": "Muon",
+    "en_changed": false,
+    "ja": "ミューオン"
+  },
+  "npc.vaaz.extra_serkonid.34.name": {
+    "en": "Mallory",
+    "en_changed": false,
+    "ja": "マロリー"
+  },
+  "npc.vaaz.extra_serkonid.35.name": {
+    "en": "Omb",
+    "en_changed": false,
+    "ja": "オンブ"
+  },
+  "npc.vaaz.extra_serkonid.36.name": {
+    "en": "Apollo",
+    "en_changed": false,
+    "ja": "アポロ"
+  },
+  "npc.vaaz.extra_serkonid.4.name": {
+    "en": "Astral the Eclipse",
+    "en_changed": false,
+    "ja": "蝕のアストラル"
+  },
+  "npc.vaaz.extra_serkonid.5.name": {
+    "en": "Sol the Radiant",
+    "en_changed": false,
+    "ja": "光輝のソル"
+  },
+  "npc.vaaz.extra_serkonid.6.name": {
+    "en": "Silver the Silent",
+    "en_changed": false,
+    "ja": "沈黙のシルバー"
+  },
+  "npc.vaaz.extra_serkonid.7.name": {
+    "en": "Zyan Warbow",
+    "en_changed": false,
+    "ja": "ザイアン・ウォーボウ"
+  },
+  "npc.vaaz.extra_serkonid.8.name": {
+    "en": "Barry Fishface",
+    "en_changed": false,
+    "ja": "バリー・フィッシュフェイス"
+  },
+  "npc.vaaz.extra_serkonid.9.name": {
+    "en": "Ufw",
+    "en_changed": false,
+    "ja": "ウフゥ"
+  },
+  "npc.vaaz.gigi.job": {
+    "en": "<Transmog Artist>",
+    "en_changed": false,
+    "ja": "<トランスモグ職人>"
+  },
+  "npc.vaaz.guard.job": {
+    "en": "<Guard>",
+    "en_changed": false,
+    "ja": "<衛兵>"
+  },
+  "npc.vaaz.guard_dwarf.1.name": {
+    "en": "Graybeard Varfut",
+    "en_changed": false,
+    "ja": "白ひげのヴァルフト"
+  },
+  "npc.vaaz.guard_dwarf.10.name": {
+    "en": "Cal",
+    "en_changed": false,
+    "ja": "カル"
+  },
+  "npc.vaaz.guard_dwarf.11.name": {
+    "en": "Fado",
+    "en_changed": false,
+    "ja": "ファド"
+  },
+  "npc.vaaz.guard_dwarf.12.name": {
+    "en": "Harik",
+    "en_changed": false,
+    "ja": "ハリク"
+  },
+  "npc.vaaz.guard_dwarf.13.name": {
+    "en": "Young Varfut",
+    "en_changed": false,
+    "ja": "若きヴァルフト"
+  },
+  "npc.vaaz.guard_dwarf.14.name": {
+    "en": "Young Thorium",
+    "en_changed": false,
+    "ja": "若きソリウム"
+  },
+  "npc.vaaz.guard_dwarf.15.name": {
+    "en": "Ahab",
+    "en_changed": false,
+    "ja": "エイハブ"
+  },
+  "npc.vaaz.guard_dwarf.16.name": {
+    "en": "Orsik",
+    "en_changed": false,
+    "ja": "オルシク"
+  },
+  "npc.vaaz.guard_dwarf.17.name": {
+    "en": "Jan",
+    "en_changed": false,
+    "ja": "ヤン"
+  },
+  "npc.vaaz.guard_dwarf.18.name": {
+    "en": "Hampa the Arm-Length",
+    "en_changed": false,
+    "ja": "腕長のハンパ"
+  },
+  "npc.vaaz.guard_dwarf.19.name": {
+    "en": "Clank",
+    "en_changed": false,
+    "ja": "クランク"
+  },
+  "npc.vaaz.guard_dwarf.2.name": {
+    "en": "Graybeard Thorium",
+    "en_changed": false,
+    "ja": "白ひげのソリウム"
+  },
+  "npc.vaaz.guard_dwarf.20.name": {
+    "en": "Morgran",
+    "en_changed": false,
+    "ja": "モーグラン"
+  },
+  "npc.vaaz.guard_dwarf.3.name": {
+    "en": "Esrimir",
+    "en_changed": false,
+    "ja": "エスリミル"
+  },
+  "npc.vaaz.guard_dwarf.4.name": {
+    "en": "Zoloft",
+    "en_changed": false,
+    "ja": "ゾロフト"
+  },
+  "npc.vaaz.guard_dwarf.5.name": {
+    "en": "Varfut",
+    "en_changed": false,
+    "ja": "ヴァルフト"
+  },
+  "npc.vaaz.guard_dwarf.6.name": {
+    "en": "Koalarin",
+    "en_changed": false,
+    "ja": "コアラリン"
+  },
+  "npc.vaaz.guard_dwarf.7.name": {
+    "en": "Ishmael",
+    "en_changed": false,
+    "ja": "イシュマエル"
+  },
+  "npc.vaaz.guard_dwarf.8.name": {
+    "en": "Faragrim",
+    "en_changed": false,
+    "ja": "ファラグリム"
+  },
+  "npc.vaaz.guard_dwarf.9.name": {
+    "en": "Silvius",
+    "en_changed": false,
+    "ja": "シルヴィウス"
+  },
+  "npc.vaaz.guard_dwarf.durin.name": {
+    "en": "Durin",
+    "en_changed": false,
+    "ja": "ドゥリン"
+  },
+  "npc.vaaz.guard_serkonid.1.name": {
+    "en": "Deyk",
+    "en_changed": false,
+    "ja": "デイク"
+  },
+  "npc.vaaz.guard_serkonid.10.name": {
+    "en": "Androl",
+    "en_changed": false,
+    "ja": "アンドロル"
+  },
+  "npc.vaaz.guard_serkonid.13.name": {
+    "en": "Pythor",
+    "en_changed": false,
+    "ja": "パイソール"
+  },
+  "npc.vaaz.guard_serkonid.14.name": {
+    "en": "As'syrik",
+    "en_changed": false,
+    "ja": "アッシリク"
+  },
+  "npc.vaaz.guard_serkonid.15.name": {
+    "en": "Itrok",
+    "en_changed": false,
+    "ja": "イトロク"
+  },
+  "npc.vaaz.guard_serkonid.16.name": {
+    "en": "Thorbek",
+    "en_changed": false,
+    "ja": "ソルベック"
+  },
+  "npc.vaaz.guard_serkonid.17.name": {
+    "en": "Naxik",
+    "en_changed": false,
+    "ja": "ナクシク"
+  },
+  "npc.vaaz.guard_serkonid.18.name": {
+    "en": "Gosz",
+    "en_changed": false,
+    "ja": "ゴシュ"
+  },
+  "npc.vaaz.guard_serkonid.19.name": {
+    "en": "Ola",
+    "en_changed": false,
+    "ja": "オラ"
+  },
+  "npc.vaaz.guard_serkonid.2.name": {
+    "en": "Rhosyn",
+    "en_changed": false,
+    "ja": "ロシン"
+  },
+  "npc.vaaz.guard_serkonid.20.name": {
+    "en": "Kaelorin",
+    "en_changed": false,
+    "ja": "ケルオリン"
+  },
+  "npc.vaaz.guard_serkonid.21.name": {
+    "en": "Darkwraith",
+    "en_changed": false,
+    "ja": "ダークレイス"
+  },
+  "npc.vaaz.guard_serkonid.22.name": {
+    "en": "Dango",
+    "en_changed": false,
+    "ja": "ダンゴ"
+  },
+  "npc.vaaz.guard_serkonid.3.name": {
+    "en": "Théos",
+    "en_changed": false,
+    "ja": "テオス"
+  },
+  "npc.vaaz.guard_serkonid.4.name": {
+    "en": "Angemond",
+    "en_changed": false,
+    "ja": "アンジュモン"
+  },
+  "npc.vaaz.guard_serkonid.5.name": {
+    "en": "Tubashka",
+    "en_changed": false,
+    "ja": "トゥバシュカ"
+  },
+  "npc.vaaz.guard_serkonid.6.name": {
+    "en": "Nichilian",
+    "en_changed": false,
+    "ja": "ニヒリアン"
+  },
+  "npc.vaaz.guard_serkonid.7.name": {
+    "en": "Saulüm",
+    "en_changed": false,
+    "ja": "サウルム"
+  },
+  "npc.vaaz.guard_serkonid.8.name": {
+    "en": "Kaelthar",
+    "en_changed": false,
+    "ja": "ケルサール"
+  },
+  "npc.vaaz.guard_serkonid.9.name": {
+    "en": "Sephenor",
+    "en_changed": false,
+    "ja": "セフェノール"
+  },
+  "npc.vaaz.guild.1.job": {
+    "en": "<Guild Leader>",
+    "en_changed": false,
+    "ja": "<ギルドマスター>"
+  },
+  "npc.vaaz.guild.2.job": {
+    "en": "<Guild Officer>",
+    "en_changed": false,
+    "ja": "<ギルド幹部>"
+  },
+  "npc.vaaz.gus.job": {
+    "en": "<The Chicken Man>",
+    "en_changed": false,
+    "ja": "<チキンマン>"
+  },
+  "npc.vaaz.hazel.job": {
+    "en": "<Bald>",
+    "en_changed": false,
+    "ja": "<ハゲ>"
+  },
+  "npc.vaaz.jeweler.1.job": {
+    "en": "<Jeweler>",
+    "en_changed": false,
+    "ja": "<宝石職人>"
+  },
+  "npc.vaaz.jeweler.2.job": {
+    "en": "<Glass Blower>",
+    "en_changed": false,
+    "ja": "<ガラス職人>"
+  },
+  "npc.vaaz.librarian.job": {
+    "en": "<Librarian>",
+    "en_changed": false,
+    "ja": "<司書>"
+  },
+  "npc.vaaz.manager.job": {
+    "en": "<Property Manager>",
+    "en_changed": false,
+    "ja": "<施設管理人>"
+  },
+  "npc.vaaz.office.job": {
+    "en": "<Office Manager>",
+    "en_changed": false,
+    "ja": "<事務長>"
+  },
+  "npc.vaaz.prison.job": {
+    "en": "<Prison Keeper>",
+    "en_changed": false,
+    "ja": "<牢番>"
+  },
+  "npc.vaaz.runemaster.1.job": {
+    "en": "<Runemaster>",
+    "en_changed": false,
+    "ja": "<ルーンマスター>"
+  },
+  "npc.vaaz.runemaster.1.name": {
+    "en": "Pato",
+    "en_changed": false,
+    "ja": "パト"
+  },
+  "npc.vaaz.tavern.1.job": {
+    "en": "<Tavern Keeper>",
+    "en_changed": false,
+    "ja": "<酒場の主人>"
+  },
+  "npc.vaaz.tavern.1.name": {
+    "en": "Albus",
+    "en_changed": false,
+    "ja": "アルバス"
+  },
+  "npc.vaaz.tavern.2.job": {
+    "en": "<Senile Old Guy>",
+    "en_changed": false,
+    "ja": "<ボケ老人>"
+  },
+  "npc.vaaz.tavern.2.name": {
+    "en": "Joseff Jo' Star",
+    "en_changed": false,
+    "ja": "ジョセフ・ジョ・スター"
+  },
+  "npc.vaaz.tavern.3.job": {
+    "en": "<Confrontational Hothead>",
+    "en_changed": false,
+    "ja": "<喧嘩っ早い男>"
+  },
+  "npc.vaaz.teasury.job": {
+    "en": "<Treasurer>",
+    "en_changed": false,
+    "ja": "<財務官>"
+  },
+  "npc.vaaz.training_room.1.job": {
+    "en": "<Trainer>",
+    "en_changed": false,
+    "ja": "<トレーナー>"
+  },
+  "npc.vaaz.training_room.1.name": {
+    "en": "Radin of the Side Rail",
+    "en_changed": false,
+    "ja": "側道のラディン"
+  },
+  "npc.vaaz.training_room.1_2.job": {
+    "en": "<Build Master>",
+    "en_changed": false,
+    "ja": "<ビルドマスター>"
+  },
+  "npc.vaaz.training_room.1_2.name": {
+    "en": "Radin of the Side Rail",
+    "en_changed": false,
+    "ja": "側道のラディン"
+  },
+  "npc.vaaz.waiter.job": {
+    "en": "<Waiter>",
+    "en_changed": false,
+    "ja": "<ウェイター>"
+  },
+  "pack.prominent.archon_desc": {
+    "en": "Archon modified textures for Prominence II",
+    "en_changed": false,
+    "ja": "Prominence II 向けの Archon 改変テクスチャ"
+  },
+  "pack.prominent.fancy_hotbar_desc": {
+    "en": "Fancy Hotbar textures for Prominence II",
+    "en_changed": false,
+    "ja": "Prominence II 向けの Fancy Hotbar テクスチャ"
+  },
+  "prominent.artifact_damage": {
+    "en": "Artifact Damage",
+    "en_changed": false,
+    "ja": "アーティファクトダメージ"
+  },
+  "prominent.artifact_phase": {
+    "en": "Artifact Phase",
+    "en_changed": false,
+    "ja": "アーティファクトフェイズ"
+  },
+  "prominent.class_title.archers.archer_spell_book": {
+    "en": "Archer",
+    "en_changed": false,
+    "ja": "アーチャー"
+  },
+  "prominent.class_title.archers_expansion.deadeye_spell_book": {
+    "en": "War Archer",
+    "en_changed": false,
+    "ja": "ウォーアーチャー"
+  },
+  "prominent.class_title.archers_expansion.tundra_hunter_spell_book": {
+    "en": "Frost Archer",
+    "en_changed": false,
+    "ja": "フロストアーチャー"
+  },
+  "prominent.class_title.archers_expansion.war_archer_spell_book": {
+    "en": "Fire Archer",
+    "en_changed": false,
+    "ja": "ファイアーアーチャー"
+  },
+  "prominent.class_title.bards_rpg.bard2_spell_book": {
+    "en": "Bard of Valor",
+    "en_changed": false,
+    "ja": "勇気の吟遊詩人"
+  },
+  "prominent.class_title.bards_rpg.bard_spell_book": {
+    "en": "Bard of Harmony",
+    "en_changed": false,
+    "ja": "調和の吟遊詩人"
+  },
+  "prominent.class_title.death_knights.blood_spell_book": {
+    "en": "Blood Death Knight",
+    "en_changed": false,
+    "ja": "血の死の騎士"
+  },
+  "prominent.class_title.death_knights.frost_spell_book": {
+    "en": "Frost Death Knight",
+    "en_changed": false,
+    "ja": "氷の死の騎士"
+  },
+  "prominent.class_title.death_knights.unholy_spell_book": {
+    "en": "Unholy Death Knight",
+    "en_changed": false,
+    "ja": "邪悪なる死の騎士"
+  },
+  "prominent.class_title.forcemaster_rpg.forcemaster_spell_book": {
+    "en": "Monk",
+    "en_changed": false,
+    "ja": "モンク"
+  },
+  "prominent.class_title.invoke.invoker_spell_book": {
+    "en": "Astral Mage",
+    "en_changed": false,
+    "ja": "アストラルメイジ"
+  },
+  "prominent.class_title.paladins.paladin_spell_book": {
+    "en": "Paladin",
+    "en_changed": false,
+    "ja": "パラディン"
+  },
+  "prominent.class_title.paladins.priest_spell_book": {
+    "en": "Priest",
+    "en_changed": false,
+    "ja": "司祭"
+  },
+  "prominent.class_title.rogues.rogue_spell_book": {
+    "en": "Rogue",
+    "en_changed": false,
+    "ja": "ローグ"
+  },
+  "prominent.class_title.rogues.warrior_spell_book": {
+    "en": "Warrior",
+    "en_changed": false,
+    "ja": "ウォーリアー"
+  },
+  "prominent.class_title.spellbladenext.arcane_battlemage_spell_book": {
+    "en": "Arcane Battlemage",
+    "en_changed": false,
+    "ja": "アルケインバトルメイジ"
+  },
+  "prominent.class_title.spellbladenext.deathchill_spell_book": {
+    "en": "Frost Battlemage",
+    "en_changed": false,
+    "ja": "フロストバトルメイジ"
+  },
+  "prominent.class_title.spellbladenext.defiance_spell_book": {
+    "en": "Protector",
+    "en_changed": false,
+    "ja": "守護者"
+  },
+  "prominent.class_title.spellbladenext.fire_battlemage_spell_book": {
+    "en": "Fire Battlemage",
+    "en_changed": false,
+    "ja": "ファイアーバトルメイジ"
+  },
+  "prominent.class_title.spellbladenext.frost_battlemage_spell_book": {
+    "en": "Frost Battlemage",
+    "en_changed": false,
+    "ja": "フロストバトルメイジ"
+  },
+  "prominent.class_title.spellbladenext.phoenix_spell_book": {
+    "en": "Fire Battlemage",
+    "en_changed": false,
+    "ja": "ファイアーバトルメイジ"
+  },
+  "prominent.class_title.spellbladenext.runic_echoes_spell_book": {
+    "en": "Arcane Mage",
+    "en_changed": false,
+    "ja": "アルケインメイジ"
+  },
+  "prominent.class_title.spellbladenext.vengeance_spell_book": {
+    "en": "Vengeance Paladin",
+    "en_changed": false,
+    "ja": "復讐のパラディン"
+  },
+  "prominent.class_title.wizards.arcane_spell_book": {
+    "en": "Arcane Mage",
+    "en_changed": false,
+    "ja": "アルケインメイジ"
+  },
+  "prominent.class_title.wizards.fire_spell_book": {
+    "en": "Fire Mage",
+    "en_changed": false,
+    "ja": "ファイアーメイジ"
+  },
+  "prominent.class_title.wizards.frost_spell_book": {
+    "en": "Frost Mage",
+    "en_changed": false,
+    "ja": "フロストメイジ"
+  },
+  "prominent.guard_directions.objective": {
+    "en": "Head to the %s",
+    "en_changed": false,
+    "ja": "%sへ向かう"
+  },
+  "prominent.guard_directions.title": {
+    "en": "Guard's Directions",
+    "en_changed": false,
+    "ja": "衛兵の道案内"
+  },
+  "prominent.item.book_of_knowledge": {
+    "en": "Book of Knowledge",
+    "en_changed": false,
+    "ja": "知識の書"
+  },
+  "prominent.magic_resistance": {
+    "en": "§f怒 §rMagic Resistance",
+    "en_changed": false,
+    "ja": "§f怒 §r魔法耐性"
+  },
+  "prominent.titan_damage": {
+    "en": "Titan Grip's Damage",
+    "en_changed": false,
+    "ja": "「タイタングリップ」のダメージ"
+  },
+  "prominent.tutorial.1.obj.get_out_of_tavern": {
+    "en": "Leave the Tavern",
+    "en_changed": false,
+    "ja": "酒場を出る"
+  },
+  "prominent.tutorial.1.title": {
+    "en": "An Important Meeting",
+    "en_changed": false,
+    "ja": "重要な会合"
+  },
+  "prominent.tutorial.2.obj.reach_training_room": {
+    "en": "Meet Radin at the Training Room",
+    "en_changed": false,
+    "ja": "訓練場でラディンと会う"
+  },
+  "prominent.tutorial.3.obj.attack_dummy": {
+    "en": "Use an ability on the Target Dummy",
+    "en_changed": false,
+    "ja": "練習用の的にアビリティを使う"
+  },
+  "prominent.tutorial.3.obj.grab_weapon": {
+    "en": "Grab a Weapon from the rack",
+    "en_changed": false,
+    "ja": "ラックから武器を取る"
+  },
+  "prominent.tutorial.3.obj.reach_rack": {
+    "en": "Reach the Weapon Rack",
+    "en_changed": false,
+    "ja": "武器ラックに到達する"
+  },
+  "prominent.tutorial.4.obj.listen_to_radin": {
+    "en": "Listen to Radin",
+    "en_changed": false,
+    "ja": "ラディンの話を聞く"
+  },
+  "prominent.tutorial.5.obj.enter_throne_room": {
+    "en": "Find the Throne Room's Entrance",
+    "en_changed": false,
+    "ja": "玉座の間の入口を見つける"
+  },
+  "prominent.tutorial.5.obj.get_out": {
+    "en": "Get out of the Training Room",
+    "en_changed": false,
+    "ja": "訓練場から出る"
+  },
+  "prominent.tutorial.6.obj.find_skellak": {
+    "en": "Get to S'kellak, Creator of All Things",
+    "en_changed": false,
+    "ja": "万物の創造主スケラックの元へ行く"
+  },
+  "prominent.tutorial.6.obj.use_stairs": {
+    "en": "Go up the stairs to the Throne Room",
+    "en_changed": false,
+    "ja": "階段を上り玉座の間へ向かう"
+  },
+  "prominent.tutorial.7.obj.get_flameborn_stone": {
+    "en": "Obtain the Flameborn Stone",
+    "en_changed": false,
+    "ja": "フレイムボーンの石を入手する"
+  },
+  "prominent.tutorial.7.obj.get_quest_book": {
+    "en": "Obtain the Book of Knowledge",
+    "en_changed": false,
+    "ja": "知識の書を入手する"
+  },
+  "prominent.tutorial.7.obj.listen_skellak": {
+    "en": "Listen to the instructions from S'kellak",
+    "en_changed": false,
+    "ja": "スケラックの指示を聞く"
+  },
+  "prominent.tutorial.8.obj.open_book_of_knowledge": {
+    "en": "Open the Book of Knowledge",
+    "en_changed": false,
+    "ja": "知識の書を開く"
+  },
+  "prominent.tutorial.8.obj.use_flameborn_stone": {
+    "en": "Use the Flameborn's Stone",
+    "en_changed": false,
+    "ja": "フレイムボーンの石を使う"
+  },
+  "prominent.vaaz.assault_intruder": {
+    "en": "This battle is not yours to fight.",
+    "en_changed": false,
+    "ja": "この戦いはお前が挑むべきものではない。"
+  },
+  "prominent.vaaz.era_locked": {
+    "en": "A power beyond your understanding casts you out of this era.",
+    "en_changed": false,
+    "ja": "お前の理解を超えた力が、この時代からお前を締め出す。"
+  },
+  "prominent.vaaz.era_passed": {
+    "en": "That era lies a thousand years behind you.",
+    "en_changed": false,
+    "ja": "その時代は千年も昔に過ぎ去った。"
+  },
+  "quest.prominent.primordial_forge.objective.listen_mirgaff": {
+    "en": "Listen to Mirgaff's plan",
+    "en_changed": false,
+    "ja": "ミルガフの計画を聞く"
+  },
+  "quest.prominent.primordial_forge.objective.listen_skellak": {
+    "en": "Listen to S'kellak",
+    "en_changed": false,
+    "ja": "スケラックの話を聞く"
+  },
+  "quest.prominent.primordial_forge.objective.meet_mirgaff": {
+    "en": "Meet Mirgaff at the Forge Room",
+    "en_changed": false,
+    "ja": "鍛冶場でミルガフと会う"
+  },
+  "quest.prominent.primordial_forge.objective.meet_skellak": {
+    "en": "Meet S'kellak in the Throne Room",
+    "en_changed": false,
+    "ja": "玉座の間でスケラックと会う"
+  },
+  "quest.prominent.primordial_forge.objective.read_book": {
+    "en": "Read the details in your Book of Knowledge",
+    "en_changed": false,
+    "ja": "知識の書で詳細を読む"
+  },
+  "quest.prominent.primordial_forge.title.master_of_the_forge": {
+    "en": "Master of the Forge",
+    "en_changed": false,
+    "ja": "鍛冶場の達人"
+  },
+  "quest.prominent.primordial_forge.title.our_weapon": {
+    "en": "Our Weapon",
+    "en_changed": false,
+    "ja": "我らの武器"
+  },
+  "quest.prominent.primordial_forge_return.objective.check_forge": {
+    "en": "Check the Primordial Forge's build requirements",
+    "en_changed": false,
+    "ja": "原初の鍛冶場の建造条件を確認する"
+  },
+  "quest.prominent.primordial_forge_return.objective.come_back": {
+    "en": "Come back in %s",
+    "en_changed": false,
+    "ja": "%s後に戻ってくる"
+  },
+  "quest.prominent.primordial_forge_return.objective.give_barrel": {
+    "en": "Give Mirgaff the Barrel of Antique Overworldian Beer",
+    "en_changed": false,
+    "ja": "ミルガフにアンティーク・オーバーワールドビールの樽を渡す"
+  },
+  "quest.prominent.primordial_forge_return.objective.listen_mirgaff": {
+    "en": "Listen to Mirgaff",
+    "en_changed": false,
+    "ja": "ミルガフの話を聞く"
+  },
+  "quest.prominent.primordial_forge_return.objective.meet_mirgaff_overworld": {
+    "en": "Meet Mirgaff at the Forge Room in Vaaz",
+    "en_changed": false,
+    "ja": "ヴァーズの鍛冶場でミルガフと会う"
+  },
+  "quest.prominent.primordial_forge_return.objective.meet_mirgaff_vaaz": {
+    "en": "Meet Mirgaff again at the Forge Room",
+    "en_changed": false,
+    "ja": "鍛冶場で再びミルガフと会う"
+  },
+  "quest.prominent.primordial_forge_return.title.preparations_finished": {
+    "en": "Preparations Finished",
+    "en_changed": false,
+    "ja": "準備完了"
+  },
+  "quest.prominent.primordial_forge_return.title.secret_ingredient": {
+    "en": "The Secret Ingredient",
+    "en_changed": false,
+    "ja": "秘密の材料"
+  },
+  "quest.prominent.skellaks_reward.objective.claim_molten_core": {
+    "en": "Claim the Molten Core Reward",
+    "en_changed": false,
+    "ja": "「モルテンコア」の報酬を受け取る"
+  },
+  "quest.prominent.skellaks_reward.objective.listen_skellak": {
+    "en": "Listen to S'kellak",
+    "en_changed": false,
+    "ja": "スケラックの話を聞く"
+  },
+  "quest.prominent.skellaks_reward.objective.meet_skellak": {
+    "en": "Find S'kellak in the Throne Room",
+    "en_changed": false,
+    "ja": "玉座の間でスケラックを見つける"
+  },
+  "quest.prominent.skellaks_reward.objective.read_book": {
+    "en": "Read the Book of Knowledge",
+    "en_changed": false,
+    "ja": "知識の書を読む"
+  },
+  "quest.prominent.skellaks_reward.title": {
+    "en": "S'kellak's Reward",
+    "en_changed": false,
+    "ja": "スケラックの報酬"
+  },
+  "quest.prominent.unholy_prison_intro.objective.meet_him": {
+    "en": "Meet him.",
+    "en_changed": false,
+    "ja": "彼と会う。"
+  },
+  "quest.prominent.unholy_prison_intro.title": {
+    "en": "?????????????",
+    "en_changed": false,
+    "ja": "?????????????"
+  },
+  "quest.prominent.unholy_visions.objective.find_alm": {
+    "en": "Find Alm the Dark Arts Vendor",
+    "en_changed": false,
+    "ja": "暗黒魔術の商人アルムを見つける"
+  },
+  "quest.prominent.unholy_visions.objective.listen_alm": {
+    "en": "Listen to Alm's explanation",
+    "en_changed": false,
+    "ja": "アルムの説明を聞く"
+  },
+  "quest.prominent.unholy_visions.title": {
+    "en": "Unholy Visions",
+    "en_changed": false,
+    "ja": "邪悪なる幻視"
+  },
+  "quest.prominent.vaaz_assault.objective.defeat_amagul": {
+    "en": "Defeat Ama'gul the Unholy Sorcerer",
+    "en_changed": false,
+    "ja": "邪悪なる魔導士アマグルを倒す"
+  },
+  "quest.prominent.vaaz_assault.objective.kill_cultists": {
+    "en": "Clear the Cultists from Vaaz (%1$s%%)",
+    "en_changed": false,
+    "ja": "ヴァーズからカルト信者を一掃する（%1$s%%）"
+  },
+  "quest.prominent.vaaz_assault.objective.listen_plan": {
+    "en": "Listen to S'kellak's Plan",
+    "en_changed": false,
+    "ja": "スケラックの計画を聞く"
+  },
+  "quest.prominent.vaaz_assault.objective.reach_throne_room": {
+    "en": "Reach the Throne Room",
+    "en_changed": false,
+    "ja": "玉座の間に到達する"
+  },
+  "quest.prominent.vaaz_assault.objective.return_to_vaaz": {
+    "en": "Return to Vaaz to aid on the assault.",
+    "en_changed": false,
+    "ja": "襲撃を支援するためヴァーズへ戻る。"
+  },
+  "quest.prominent.vaaz_assault.title": {
+    "en": "The Assault to Vaaz",
+    "en_changed": false,
+    "ja": "ヴァーズ強襲"
+  },
+  "quest.prominent.worrying_reunion.objective.listen_skellak": {
+    "en": "Listen to S'kellak",
+    "en_changed": false,
+    "ja": "スケラックの話を聞く"
+  },
+  "quest.prominent.worrying_reunion.objective.meet_skellak": {
+    "en": "Meet S'kellak at the Throne Room",
+    "en_changed": false,
+    "ja": "玉座の間でスケラックと会う"
+  },
+  "quest.prominent.worrying_reunion.objective.return_overworld": {
+    "en": "Head back to where you came from",
+    "en_changed": false,
+    "ja": "元いた場所へ戻る"
+  },
+  "quest.prominent.worrying_reunion.title": {
+    "en": "A Worrying Reunion",
+    "en_changed": false,
+    "ja": "不安な再会"
+  },
+  "spell.prominent.flameborn_call.description": {
+    "en": "Use the Flameborn's Stone to teleport yourself to the Kingdom of Vaaz.",
+    "en_changed": false,
+    "ja": "フレイムボーンの石を使い、ヴァーズ王国へと転移する。"
+  },
+  "spell.prominent.flameborn_call.name": {
+    "en": "Flameborn's Call",
+    "en_changed": false,
+    "ja": "フレイムボーンの呼び声"
+  },
+  "spell.prominent.rage.description": {
+    "en": "Unleash your inner rage, increasing your attack speed by 500% for a short duration. Requires Fury of a Thousand Fists and a Fist weapon in the other hand.",
+    "en_changed": false,
+    "ja": "内なる怒りを解き放ち、短時間攻撃速度を500%上昇させる。「千拳の憤怒」と、もう一方の手に拳武器を装備している必要がある。"
+  },
+  "spell.prominent.rage.name": {
+    "en": "Enrage",
+    "en_changed": false,
+    "ja": "激昂"
+  },
+  "spell.prominent.simplyswords/arcanethyst.description": {
+    "en": "Channel arcane energy to lift nearby enemies into the air, then slam them down.",
+    "en_changed": false,
+    "ja": "秘術のエネルギーを込め、周囲の敵を宙に浮かせてから叩き落とす。"
+  },
+  "spell.prominent.simplyswords/arcanethyst.name": {
+    "en": "Arcane Assault",
+    "en_changed": false,
+    "ja": "アルケイン・アサルト"
+  },
+  "spell.prominent.simplyswords/awakened_lichblade.description": {
+    "en": "Command your souls to assault a distant target; when they return, they grant you absorption.",
+    "en_changed": false,
+    "ja": "魂に命じて遠方の対象を攻撃させる。魂が戻ると衝撃吸収を得る。"
+  },
+  "spell.prominent.simplyswords/awakened_lichblade.name": {
+    "en": "Soul Anguish III",
+    "en_changed": false,
+    "ja": "苦悶する魂 III"
+  },
+  "spell.prominent.simplyswords/caelestis.description": {
+    "en": "Briefly step into the astral plane; upon leaving, release a violent explosion.",
+    "en_changed": false,
+    "ja": "一時的に星幽界へと足を踏み入れ、離脱時に激しい爆発を放つ。"
+  },
+  "spell.prominent.simplyswords/caelestis.name": {
+    "en": "Astral Shift",
+    "en_changed": false,
+    "ja": "アストラルシフト"
+  },
+  "spell.prominent.simplyswords/dreadtide.description": {
+    "en": "Release your Voidcloak, sending eldritch energy toward the nearest enemy.",
+    "en_changed": false,
+    "ja": "ボイドクロークを解き放ち、最も近い敵へ禍々しいエネルギーを送る。"
+  },
+  "spell.prominent.simplyswords/dreadtide.name": {
+    "en": "Voidcaller",
+    "en_changed": false,
+    "ja": "ボイドコーラー"
+  },
+  "spell.prominent.simplyswords/emberblade.description": {
+    "en": "Channel energy into the blade, then release fiery shrapnel at the nearest target.",
+    "en_changed": false,
+    "ja": "刃にエネルギーを込め、最も近い対象へ炎の破片を放つ。"
+  },
+  "spell.prominent.simplyswords/emberblade.name": {
+    "en": "Ember Ire",
+    "en_changed": false,
+    "ja": "琥珀色の憤懣"
+  },
+  "spell.prominent.simplyswords/emberlash.description": {
+    "en": "Evade backwards while cauterising your wounds.",
+    "en_changed": false,
+    "ja": "後方へ回避しながら傷口を焼灼する。"
+  },
+  "spell.prominent.simplyswords/emberlash.name": {
+    "en": "Smoulder",
+    "en_changed": false,
+    "ja": "燻りし剣"
+  },
+  "spell.prominent.simplyswords/enigma.description": {
+    "en": "Summon a twister that chases down nearby enemies.",
+    "en_changed": false,
+    "ja": "周囲の敵を追跡する旋風を召喚する。"
+  },
+  "spell.prominent.simplyswords/enigma.name": {
+    "en": "Galeforce",
+    "en_changed": false,
+    "ja": "ゲイルフォース"
+  },
+  "spell.prominent.simplyswords/flamewind.description": {
+    "en": "Plant a seed of flame within the nearest enemy that spreads and detonates.",
+    "en_changed": false,
+    "ja": "最も近い敵に火の種を植え付け、燃え広がった末に爆発させる。"
+  },
+  "spell.prominent.simplyswords/flamewind.name": {
+    "en": "Emberstorm",
+    "en_changed": false,
+    "ja": "エンバーストーム"
+  },
+  "spell.prominent.simplyswords/frostfall.description": {
+    "en": "Encase yourself in ice, becoming immune and regenerating.",
+    "en_changed": false,
+    "ja": "自らを氷に閉ざし、無敵になりつつ再生する。"
+  },
+  "spell.prominent.simplyswords/frostfall.name": {
+    "en": "Frost Fury",
+    "en_changed": false,
+    "ja": "霜の狂乱"
+  },
+  "spell.prominent.simplyswords/harbinger.description": {
+    "en": "Summon an Abyssal Battle Standard that pulls, damages and slows nearby foes.",
+    "en_changed": false,
+    "ja": "深淵の戦旗を召喚し、周囲の敵を引き寄せ、ダメージを与えて鈍足化させる。"
+  },
+  "spell.prominent.simplyswords/harbinger.name": {
+    "en": "Abyssal Standard",
+    "en_changed": false,
+    "ja": "深淵の理"
+  },
+  "spell.prominent.simplyswords/hearthflame.description": {
+    "en": "Channel tremors that pull enemies toward you, then unleash your fury.",
+    "en_changed": false,
+    "ja": "震動を起こして敵を引き寄せ、その後怒りを解き放つ。"
+  },
+  "spell.prominent.simplyswords/hearthflame.name": {
+    "en": "Volcanic Fury",
+    "en_changed": false,
+    "ja": "火山の憤怒"
+  },
+  "spell.prominent.simplyswords/hiveheart.description": {
+    "en": "Your bees focus on producing regenerative honey, healing you over time.",
+    "en_changed": false,
+    "ja": "蜂たちが再生の蜂蜜作りに専念し、時間経過でHPを回復させる。"
+  },
+  "spell.prominent.simplyswords/hiveheart.name": {
+    "en": "Hivemind",
+    "en_changed": false,
+    "ja": "蜂を操りし大槌"
+  },
+  "spell.prominent.simplyswords/icewhisper.description": {
+    "en": "Summon a blizzard at your location, slowing and damaging nearby enemies.",
+    "en_changed": false,
+    "ja": "自分の位置に吹雪を召喚し、周囲の敵を鈍足化しダメージを与える。"
+  },
+  "spell.prominent.simplyswords/icewhisper.name": {
+    "en": "Permafrost",
+    "en_changed": false,
+    "ja": "永久凍土"
+  },
+  "spell.prominent.simplyswords/livyatan.description": {
+    "en": "Preemptively shatter the ice encasing your enemies, dealing bonus damage.",
+    "en_changed": false,
+    "ja": "敵を閉ざす氷を先んじて砕き、追加ダメージを与える。"
+  },
+  "spell.prominent.simplyswords/livyatan.name": {
+    "en": "Frost Shatter",
+    "en_changed": false,
+    "ja": "冰瀑"
+  },
+  "spell.prominent.simplyswords/magiblade.description": {
+    "en": "After a short delay, release a sonic boom in front of you.",
+    "en_changed": false,
+    "ja": "短い溜めの後、前方にソニックブームを放つ。"
+  },
+  "spell.prominent.simplyswords/magiblade.name": {
+    "en": "Magisonic",
+    "en_changed": false,
+    "ja": "マギソニック"
+  },
+  "spell.prominent.simplyswords/magiscythe.description": {
+    "en": "Manifest a localised magical storm above you, striking nearby enemies.",
+    "en_changed": false,
+    "ja": "自分の上空に局地的な魔法の嵐を出現させ、周囲の敵を撃つ。"
+  },
+  "spell.prominent.simplyswords/magiscythe.name": {
+    "en": "Magistorm",
+    "en_changed": false,
+    "ja": "マギストーム"
+  },
+  "spell.prominent.simplyswords/magispear.description": {
+    "en": "Perform a forward leap followed by a slam attack, damaging nearby enemies.",
+    "en_changed": false,
+    "ja": "前方へ跳躍した後に叩きつけ、周囲の敵にダメージを与える。"
+  },
+  "spell.prominent.simplyswords/magispear.name": {
+    "en": "Magislam",
+    "en_changed": false,
+    "ja": "マギスラム"
+  },
+  "spell.prominent.simplyswords/mjolnir.description": {
+    "en": "Channel a localised storm that rains lightning down on nearby enemies.",
+    "en_changed": false,
+    "ja": "局地的な嵐を呼び起こし、周囲の敵に雷を降らせる。"
+  },
+  "spell.prominent.simplyswords/mjolnir.name": {
+    "en": "Storm",
+    "en_changed": false,
+    "ja": "狂飆"
+  },
+  "spell.prominent.simplyswords/molten_edge.description": {
+    "en": "Release a powerful roar, knocking back and igniting nearby enemies.",
+    "en_changed": false,
+    "ja": "強力な咆哮を放ち、周囲の敵をノックバックさせつつ発火させる。"
+  },
+  "spell.prominent.simplyswords/molten_edge.name": {
+    "en": "Molten Roar",
+    "en_changed": false,
+    "ja": "融解する咆哮"
+  },
+  "spell.prominent.simplyswords/ribboncleaver.description": {
+    "en": "Dash forward, shrugging off the next few hits and empowering your next attack.",
+    "en_changed": false,
+    "ja": "前方へ突進し、直後の数回の被弾を軽減しつつ次の攻撃を強化する。"
+  },
+  "spell.prominent.simplyswords/ribboncleaver.name": {
+    "en": "Ribbonwrath",
+    "en_changed": false,
+    "ja": "リボンラース"
+  },
+  "spell.prominent.simplyswords/shadowsting.description": {
+    "en": "Blind nearby enemies with a shadowy mist and shadowstep forward.",
+    "en_changed": false,
+    "ja": "影の霧で周囲の敵を盲目にし、前方へシャドウステップする。"
+  },
+  "spell.prominent.simplyswords/shadowsting.name": {
+    "en": "Shadowmist",
+    "en_changed": false,
+    "ja": "霧隠れ"
+  },
+  "spell.prominent.simplyswords/soulkeeper.description": {
+    "en": "Release absorbed souls, slowing nearby foes and regenerating yourself.",
+    "en_changed": false,
+    "ja": "吸収した魂を解き放ち、周囲の敵を鈍足化しつつ自身を回復させる。"
+  },
+  "spell.prominent.simplyswords/soulkeeper.name": {
+    "en": "Soul Meld",
+    "en_changed": false,
+    "ja": "魂融解"
+  },
+  "spell.prominent.simplyswords/soulpyre.description": {
+    "en": "Trade places with your target, igniting and pulling in its nearby allies.",
+    "en_changed": false,
+    "ja": "対象と位置を入れ替え、その周囲の仲間を発火させながら引き寄せる。"
+  },
+  "spell.prominent.simplyswords/soulpyre.name": {
+    "en": "Soul Tether",
+    "en_changed": false,
+    "ja": "魂絆"
+  },
+  "spell.prominent.simplyswords/soulrender.description": {
+    "en": "Consume weakening stacks from surrounding foes, damaging them and healing you.",
+    "en_changed": false,
+    "ja": "周囲の敵から衰弱スタックを消費させ、ダメージを与えつつ自身を回復する。"
+  },
+  "spell.prominent.simplyswords/soulrender.name": {
+    "en": "Soul Rend",
+    "en_changed": false,
+    "ja": "魂錬成"
+  },
+  "spell.prominent.simplyswords/soulstealer.description": {
+    "en": "Strike your marked prey: blink to distant targets or vanish beside close ones.",
+    "en_changed": false,
+    "ja": "印を付けた獲物を攻撃する。遠くの対象へは瞬間移動し、近くの対象の傍らでは姿を消す。"
+  },
+  "spell.prominent.simplyswords/soulstealer.name": {
+    "en": "Soul Steal",
+    "en_changed": false,
+    "ja": "魂掠取"
+  },
+  "spell.prominent.simplyswords/stars_edge.description": {
+    "en": "Evade backwards gaining Speed; activate again to dash forward with resistance and haste.",
+    "en_changed": false,
+    "ja": "後方へ回避し速度を得る。再発動で前方へ突進し、耐性と加速を得る。"
+  },
+  "spell.prominent.simplyswords/stars_edge.name": {
+    "en": "Star's Edge",
+    "en_changed": false,
+    "ja": "天与の刃"
+  },
+  "spell.prominent.simplyswords/stormbringer.description": {
+    "en": "Hold to block incoming attacks; parry a melee swing to blast attackers with lightning.",
+    "en_changed": false,
+    "ja": "長押しで攻撃を防御する。近接攻撃をパリィすると、攻撃者を雷撃で吹き飛ばす。"
+  },
+  "spell.prominent.simplyswords/stormbringer.name": {
+    "en": "Shock Deflect",
+    "en_changed": false,
+    "ja": "撃振"
+  },
+  "spell.prominent.simplyswords/storms_edge.description": {
+    "en": "Jolt forward like lightning, gaining brief invulnerability plus lingering speed and haste.",
+    "en_changed": false,
+    "ja": "雷のように前方へ突進し、一瞬の無敵と持続する速度・加速を得る。"
+  },
+  "spell.prominent.simplyswords/storms_edge.name": {
+    "en": "Storm Jolt",
+    "en_changed": false,
+    "ja": "颶風の揺蕩"
+  },
+  "spell.prominent.simplyswords/sunfire.description": {
+    "en": "Summon a Righteous Battle Standard that empowers allies and burns nearby foes.",
+    "en_changed": false,
+    "ja": "正義の戦旗を召喚し、仲間を強化しつつ周囲の敵を燃やす。"
+  },
+  "spell.prominent.simplyswords/sunfire.name": {
+    "en": "Righteous Standard",
+    "en_changed": false,
+    "ja": "大義の理"
+  },
+  "spell.prominent.simplyswords/tempest.description": {
+    "en": "Reclaim nearby elemental energy, forming a growing vortex that damages enemies around you.",
+    "en_changed": false,
+    "ja": "周囲の元素エネルギーを取り込み、成長する渦を形成して周囲の敵にダメージを与える。"
+  },
+  "spell.prominent.simplyswords/tempest.name": {
+    "en": "Vortex",
+    "en_changed": false,
+    "ja": "渦"
+  },
+  "spell.prominent.simplyswords/thunderbrand.description": {
+    "en": "Charge your weapon, then dash forward dealing enormous damage in your path.",
+    "en_changed": false,
+    "ja": "武器にエネルギーを溜めた後、前方へ突進して進路上に甚大なダメージを与える。"
+  },
+  "spell.prominent.simplyswords/thunderbrand.name": {
+    "en": "Thunder Blitz",
+    "en_changed": false,
+    "ja": "電光雷轟"
+  },
+  "spell.prominent.simplyswords/twisted_blade.description": {
+    "en": "Convert your accumulated Haste stacks into Strength.",
+    "en_changed": false,
+    "ja": "蓄積した加速スタックを筋力に変換する。"
+  },
+  "spell.prominent.simplyswords/twisted_blade.name": {
+    "en": "Ferocity",
+    "en_changed": false,
+    "ja": "兇悍"
+  },
+  "spell.prominent.simplyswords/waking_lichblade.description": {
+    "en": "Command your souls to assault a distant target, dealing rapid damage with a chance to siphon health.",
+    "en_changed": false,
+    "ja": "魂に命じて遠方の対象を攻撃させ、素早くダメージを与えつつ確率でHPを吸収する。"
+  },
+  "spell.prominent.simplyswords/waking_lichblade.name": {
+    "en": "Soul Anguish II",
+    "en_changed": false,
+    "ja": "苦悶する魂 II"
+  },
+  "spell.prominent.simplyswords/whisperwind.description": {
+    "en": "Perform a swift forward dash, inflicting Echo on enemies in your path.",
+    "en_changed": false,
+    "ja": "素早く前方へ突進し、進路上の敵に「エコー」を付与する。"
+  },
+  "spell.prominent.simplyswords/whisperwind.name": {
+    "en": "Fatal Flicker",
+    "en_changed": false,
+    "ja": "フェイタル・フリッカー"
+  },
+  "spell.prominent.simplyswords/wickpiercer.description": {
+    "en": "Instill your mind with fury, letting each strike hit twice.",
+    "en_changed": false,
+    "ja": "心を怒りで満たし、一撃ごとに二回攻撃するようにする。"
+  },
+  "spell.prominent.simplyswords/wickpiercer.name": {
+    "en": "Flicker Fury",
+    "en_changed": false,
+    "ja": "揺らめく怒り"
+  },
+  "spell.prominent.supernova.description": {
+    "en": "Invoke all of the energy of Supernova into a single point, exploding in a lethal nova that deals arcane damage to all nearby enemies.",
+    "en_changed": false,
+    "ja": "スーパーノヴァの全エネルギーを一点に集め、致死的な新星となって周囲の敵全てに秘術ダメージを与えて爆発する。"
+  },
+  "spell.prominent.supernova.name": {
+    "en": "Astral Burst",
+    "en_changed": false,
+    "ja": "アストラルバースト"
+  },
+  "stat.prominent.hck_ashedar": {
+    "en": "Artifact Challenge Completions with Ash'edar",
+    "en_changed": false,
+    "ja": "アシュエダーでのアーティファクトチャレンジ達成回数"
+  },
+  "stat.prominent.hck_azhar": {
+    "en": "Artifact Challenge Completions with A'zhar",
+    "en_changed": false,
+    "ja": "アズハーでのアーティファクトチャレンジ達成回数"
+  },
+  "stat.prominent.hck_ekavar": {
+    "en": "Artifact Challenge Completions with Ekavar",
+    "en_changed": false,
+    "ja": "エカヴァーでのアーティファクトチャレンジ達成回数"
+  },
+  "stat.prominent.hck_frostmourne": {
+    "en": "Artifact Challenge Completions with Frostmourne",
+    "en_changed": false,
+    "ja": "フロストモーンでのアーティファクトチャレンジ達成回数"
+  },
+  "stat.prominent.hck_fury_of_a_thousand_fists": {
+    "en": "Artifact Challenge Completions with Fury of a Thousand Fists",
+    "en_changed": false,
+    "ja": "フューリー・オブ・ア・サウザンド・フィストでのアーティファクトチャレンジ達成回数"
+  },
+  "stat.prominent.hck_fyralath": {
+    "en": "Artifact Challenge Completions with Fyr'alath",
+    "en_changed": false,
+    "ja": "フィララースでのアーティファクトチャレンジ達成回数"
+  },
+  "stat.prominent.hck_ghaj": {
+    "en": "Artifact Challenge Completions with Gh'aj",
+    "en_changed": false,
+    "ja": "ガージでのアーティファクトチャレンジ達成回数"
+  },
+  "stat.prominent.hck_orion": {
+    "en": "Artifact Challenge Completions with Orion",
+    "en_changed": false,
+    "ja": "オライオンでのアーティファクトチャレンジ達成回数"
+  },
+  "stat.prominent.hck_supernova": {
+    "en": "Artifact Challenge Completions with Supernova",
+    "en_changed": false,
+    "ja": "スーパーノヴァでのアーティファクトチャレンジ達成回数"
+  },
+  "stat.prominent.hck_thunderwrath": {
+    "en": "Artifact Challenge Completions with Thunderwrath",
+    "en_changed": false,
+    "ja": "サンダーラースでのアーティファクトチャレンジ達成回数"
+  },
+  "stat.prominent.mythic_reforges": {
+    "en": "Mythic Reforges",
+    "en_changed": false,
+    "ja": "神話級リフォージ回数"
+  },
+  "tooltip.prominent.armorset.arcane_mage.ashedar.lunar_mastery.desc1": {
+    "en": "Stunning an enemy with Edar summons a meteor that deals %s%% of your Arcane power as AoE damage,",
+    "en_changed": false,
+    "ja": "エダーで敵をスタンさせると隕石を召喚し、秘術の力の%s%%を範囲ダメージとして与える。"
+  },
+  "tooltip.prominent.armorset.arcane_mage.ashedar.lunar_mastery.desc2": {
+    "en": "and reduces Edar's active cooldowns by %s seconds.",
+    "en_changed": false,
+    "ja": "さらにエダーのアクティブスキルのクールダウンを%s秒短縮する。"
+  },
+  "tooltip.prominent.armorset.arcane_mage.ashedar.lunar_mastery.title": {
+    "en": "Lunar Mastery (4):",
+    "en_changed": false,
+    "ja": "月光の熟達 (4):"
+  },
+  "tooltip.prominent.armorset.arcane_mage.ashedar.twin_resonance.desc": {
+    "en": "Casting a Fire spell increases your Arcane damage by %s%% for %s seconds.",
+    "en_changed": false,
+    "ja": "火炎スペルを詠唱すると、%s秒間秘術ダメージが%s%%上昇する。"
+  },
+  "tooltip.prominent.armorset.arcane_mage.ashedar.twin_resonance.title": {
+    "en": "Twin Resonance (2):",
+    "en_changed": false,
+    "ja": "双子の共鳴 (2):"
+  },
+  "tooltip.prominent.armorset.arcane_mage.default.piercing_mind.desc1": {
+    "en": "Gain %s%% magic penetration,",
+    "en_changed": false,
+    "ja": "魔法貫通を%s%%獲得し、"
+  },
+  "tooltip.prominent.armorset.arcane_mage.default.piercing_mind.desc2": {
+    "en": "and gain %s%% bonus Arcane damage per 1%% of total magic penetration.",
+    "en_changed": false,
+    "ja": "魔法貫通の合計1%%ごとに追加秘術ダメージを%s%%獲得する。"
+  },
+  "tooltip.prominent.armorset.arcane_mage.default.piercing_mind.title": {
+    "en": "Piercing Mind (2):",
+    "en_changed": false,
+    "ja": "貫く精神 (2):"
+  },
+  "tooltip.prominent.armorset.arcane_mage.default.volatile_flux.desc1": {
+    "en": "Spells apply Flux to enemies hit, detonated when hit with another spell for %s%% of your Arcane power.",
+    "en_changed": false,
+    "ja": "スペルは命中した敵に「不安定なる奔流」を付与し、別のスペルが命中すると秘術の力の%s%%で爆発する。"
+  },
+  "tooltip.prominent.armorset.arcane_mage.default.volatile_flux.desc2": {
+    "en": "%ss cooldown per target.",
+    "en_changed": false,
+    "ja": "対象ごとにクールダウン%s秒。"
+  },
+  "tooltip.prominent.armorset.arcane_mage.default.volatile_flux.title": {
+    "en": "Volatile Flux (4):",
+    "en_changed": false,
+    "ja": "不安定なる奔流 (4):"
+  },
+  "tooltip.prominent.armorset.arcane_mage.ekavar.arcane_barrage.desc1": {
+    "en": "At max cast speed, your Arcane spells pierce through enemies,",
+    "en_changed": false,
+    "ja": "最大詠唱速度に達すると、秘術スペルが敵を貫通し、"
+  },
+  "tooltip.prominent.armorset.arcane_mage.ekavar.arcane_barrage.desc2": {
+    "en": "gain %s%% magic penetration, and deal %s%% more critical damage.",
+    "en_changed": false,
+    "ja": "魔法貫通を%s%%獲得し、クリティカルダメージが%s%%上昇する。"
+  },
+  "tooltip.prominent.armorset.arcane_mage.ekavar.arcane_barrage.title": {
+    "en": "Arcane Barrage (4):",
+    "en_changed": false,
+    "ja": "秘術の弾幕 (4):"
+  },
+  "tooltip.prominent.armorset.arcane_mage.ekavar.spellweavers_grace.desc": {
+    "en": "Casting Arcane spells grants stacking spell haste by %s%% per spell (up to %s%%).",
+    "en_changed": false,
+    "ja": "秘術スペルを詠唱するたびに、スペル加速が%s%%ずつ蓄積する（最大%s%%）。"
+  },
+  "tooltip.prominent.armorset.arcane_mage.ekavar.spellweavers_grace.title": {
+    "en": "Spellweaver's Grace (2):",
+    "en_changed": false,
+    "ja": "呪詞織の加護 (2):"
+  },
+  "tooltip.prominent.armorset.arcane_mage.magical_transmutation.desc": {
+    "en": "The effects of this set will change depending if you are bound to %1$s, %2$s or %3$s.",
+    "en_changed": false,
+    "ja": "このセットの効果は、%1$s、%2$s、%3$sのいずれに縛られているかによって変化する。"
+  },
+  "tooltip.prominent.armorset.arcane_mage.magical_transmutation.title": {
+    "en": "Magical Transmutation (1):",
+    "en_changed": false,
+    "ja": "魔法の変質 (1):"
+  },
+  "tooltip.prominent.armorset.arcane_mage.supernova.arcane_blade.desc": {
+    "en": "Melee attacks increase the damage of your next Arcane spell by %s%% per hit (up to %s%%).",
+    "en_changed": false,
+    "ja": "近接攻撃は命中ごとに次の秘術スペルのダメージを%s%%上昇させる（最大%s%%）。"
+  },
+  "tooltip.prominent.armorset.arcane_mage.supernova.arcane_blade.title": {
+    "en": "Arcane Blade (2):",
+    "en_changed": false,
+    "ja": "秘術の刃 (2):"
+  },
+  "tooltip.prominent.armorset.arcane_mage.supernova.event_horizon.desc1": {
+    "en": "Hitting an enemy with Arcane Projection creates a gravity well that pulls enemies in",
+    "en_changed": false,
+    "ja": "「秘術の投影」が敵に命中すると重力の井戸が生まれ、敵を引き寄せた後"
+  },
+  "tooltip.prominent.armorset.arcane_mage.supernova.event_horizon.desc2": {
+    "en": "and detonates for %s%% of your Arcane power. %ss Cooldown.",
+    "en_changed": false,
+    "ja": "秘術の力の%s%%で爆発する。クールダウン%s秒。"
+  },
+  "tooltip.prominent.armorset.arcane_mage.supernova.event_horizon.title": {
+    "en": "Event Horizon (4):",
+    "en_changed": false,
+    "ja": "事象の地平線 (4):"
+  },
+  "tooltip.prominent.armorset.archer.hunters_snare.desc1": {
+    "en": "Enemies you hit while rooted or stunned are slowed by %s%%",
+    "en_changed": false,
+    "ja": "拘束またはスタン状態の敵に命中すると、%s%%の鈍足化を与え"
+  },
+  "tooltip.prominent.armorset.archer.hunters_snare.desc2": {
+    "en": "and deal %s%% less damage to you and your allies for %s seconds.",
+    "en_changed": false,
+    "ja": "%s秒間、あなたと味方への与ダメージを%s%%減少させる。"
+  },
+  "tooltip.prominent.armorset.archer.hunters_snare.title": {
+    "en": "Hunter's Snare (4):",
+    "en_changed": false,
+    "ja": "ハンターの罠 (4):"
+  },
+  "tooltip.prominent.armorset.archer.pinning_shot.desc1": {
+    "en": "Your projectiles have a %s%% chance to pin the target to the ground,",
+    "en_changed": false,
+    "ja": "飛び道具は%s%%の確率で対象を地面に縫い留め、"
+  },
+  "tooltip.prominent.armorset.archer.pinning_shot.desc2": {
+    "en": "rooting them in place for %s seconds.",
+    "en_changed": false,
+    "ja": "%s秒間その場に拘束する。"
+  },
+  "tooltip.prominent.armorset.archer.pinning_shot.title": {
+    "en": "Pinning Shot (2):",
+    "en_changed": false,
+    "ja": "縫い留めの一矢 (2):"
+  },
+  "tooltip.prominent.armorset.astral_mage.default.cosmic_convergence.desc1": {
+    "en": "Dealing damage with Fire, Frost and Arcane magic within %s seconds triggers a cosmic explosion on the target,",
+    "en_changed": false,
+    "ja": "%s秒以内に火炎・氷霜・秘術の魔法でダメージを与えると、対象に宇宙の爆発が発生し、"
+  },
+  "tooltip.prominent.armorset.astral_mage.default.cosmic_convergence.desc2": {
+    "en": "dealing %s%% of the elemental damage dealt during that window.",
+    "en_changed": false,
+    "ja": "その間に与えた属性ダメージの%s%%を与える。"
+  },
+  "tooltip.prominent.armorset.astral_mage.default.cosmic_convergence.title": {
+    "en": "Cosmic Convergence (4):",
+    "en_changed": false,
+    "ja": "宇宙の収束 (4):"
+  },
+  "tooltip.prominent.armorset.astral_mage.default.prismatic_shift.desc": {
+    "en": "Casting a spell of one element increases the damage of your other two elements by %s%% for %s seconds.",
+    "en_changed": false,
+    "ja": "一つの属性のスペルを詠唱すると、%s秒間、残り二つの属性のダメージが%s%%上昇する。"
+  },
+  "tooltip.prominent.armorset.astral_mage.default.prismatic_shift.title": {
+    "en": "Prismatic Shift (2):",
+    "en_changed": false,
+    "ja": "プリズマティック・シフト (2):"
+  },
+  "tooltip.prominent.armorset.astral_mage.ekavar.prismatic_focus.desc": {
+    "en": "Casting a big spell from Astral Invocations grants you %s%% bonus Magic Power for that specific element for %s seconds.",
+    "en_changed": false,
+    "ja": "「アストラル・インヴォケーション」の大技を詠唱すると、%s秒間その属性の魔力が%s%%上昇する。"
+  },
+  "tooltip.prominent.armorset.astral_mage.ekavar.prismatic_focus.title": {
+    "en": "Prismatic Focus (2):",
+    "en_changed": false,
+    "ja": "プリズマティック・フォーカス (2):"
+  },
+  "tooltip.prominent.armorset.astral_mage.ekavar.woven_elements.desc1": {
+    "en": "If you have the bonus magic power for all 3 elements simultaneously,",
+    "en_changed": false,
+    "ja": "3属性全ての魔力ボーナスを同時に持っている場合、"
+  },
+  "tooltip.prominent.armorset.astral_mage.ekavar.woven_elements.desc2": {
+    "en": "your big spells deal %s%% more damage.",
+    "en_changed": false,
+    "ja": "大技のダメージが%s%%上昇する。"
+  },
+  "tooltip.prominent.armorset.astral_mage.ekavar.woven_elements.title": {
+    "en": "Woven Elements (4):",
+    "en_changed": false,
+    "ja": "織り成す元素 (4):"
+  },
+  "tooltip.prominent.armorset.astral_mage.magical_transmutation.desc": {
+    "en": "The effects of this set will change depending if you are bound to %1$s or %2$s.",
+    "en_changed": false,
+    "ja": "このセットの効果は、%1$sと%2$sのどちらに縛られているかによって変化する。"
+  },
+  "tooltip.prominent.armorset.astral_mage.magical_transmutation.title": {
+    "en": "Magical Transmutation (1):",
+    "en_changed": false,
+    "ja": "魔法の変質 (1):"
+  },
+  "tooltip.prominent.armorset.astral_mage.supernova.astral_detonation.desc1": {
+    "en": "Astral Burst now scales with all 3 elements,",
+    "en_changed": false,
+    "ja": "「アストラルバースト」が3属性全てに応じてスケーリングするようになり、"
+  },
+  "tooltip.prominent.armorset.astral_mage.supernova.astral_detonation.desc2": {
+    "en": "effectively dealing damage from all three simultaneously.",
+    "en_changed": false,
+    "ja": "実質的に3属性同時にダメージを与える。"
+  },
+  "tooltip.prominent.armorset.astral_mage.supernova.astral_detonation.title": {
+    "en": "Astral Detonation (4):",
+    "en_changed": false,
+    "ja": "星幽の爆発 (4):"
+  },
+  "tooltip.prominent.armorset.astral_mage.supernova.astral_overload.desc": {
+    "en": "Supernova's elemental novas deal %s%% more damage and grant you %s%% extra movement speed when they proc.",
+    "en_changed": false,
+    "ja": "スーパーノヴァの属性ノヴァが発動すると、ダメージが%s%%上昇し、移動速度が%s%%上昇する。"
+  },
+  "tooltip.prominent.armorset.astral_mage.supernova.astral_overload.title": {
+    "en": "Astral Overload (2):",
+    "en_changed": false,
+    "ja": "星幽過負荷 (2):"
+  },
+  "tooltip.prominent.armorset.bard.power_chord.desc": {
+    "en": "Every %s spells you cast, the spell is echoed and cast an additional time.",
+    "en_changed": false,
+    "ja": "%s回スペルを詠唱するごとに、そのスペルが反響し追加でもう一度発動する。"
+  },
+  "tooltip.prominent.armorset.bard.power_chord.title": {
+    "en": "Power Chord (2):",
+    "en_changed": false,
+    "ja": "パワーコード (2):"
+  },
+  "tooltip.prominent.armorset.bard.troubadours_presence.desc1": {
+    "en": "Each Power Chord grants you and allies within %s blocks a random buff",
+    "en_changed": false,
+    "ja": "「パワーコード」が発動するたびに、%sブロック以内のあなたと味方にランダムなバフを付与する"
+  },
+  "tooltip.prominent.armorset.bard.troubadours_presence.desc2": {
+    "en": "(Swiftness, Vigor or Might) for %s seconds.",
+    "en_changed": false,
+    "ja": "（迅速、活力、力のいずれか）。効果時間は%s秒。"
+  },
+  "tooltip.prominent.armorset.bard.troubadours_presence.title": {
+    "en": "Troubadour's Presence (4):",
+    "en_changed": false,
+    "ja": "吟遊詩人の存在感 (4):"
+  },
+  "tooltip.prominent.armorset.blood_dk.blood_pact.desc1": {
+    "en": "Every %s ability casts, the next hit is forced to crit,",
+    "en_changed": false,
+    "ja": "アビリティを%s回使用するごとに、次の一撃が強制的にクリティカルとなり、"
+  },
+  "tooltip.prominent.armorset.blood_dk.blood_pact.desc2": {
+    "en": "dealing %s%% bonus damage, and spawning",
+    "en_changed": false,
+    "ja": "%s%%の追加ダメージを与え、"
+  },
+  "tooltip.prominent.armorset.blood_dk.blood_pact.desc3": {
+    "en": "%s blood clots nearby.",
+    "en_changed": false,
+    "ja": "周囲に血栓を%s個発生させる。"
+  },
+  "tooltip.prominent.armorset.blood_dk.blood_pact.title": {
+    "en": "Blood Pact (4):",
+    "en_changed": false,
+    "ja": "血の契約 (4):"
+  },
+  "tooltip.prominent.armorset.blood_dk.coagulation.desc1": {
+    "en": "While in combat, every %s seconds you have a %s%% chance",
+    "en_changed": false,
+    "ja": "戦闘中、%s秒ごとに%s%%の確率で"
+  },
+  "tooltip.prominent.armorset.blood_dk.coagulation.desc2": {
+    "en": "to spawn a blood clot that heals 10% missing health on pickup.",
+    "en_changed": false,
+    "ja": "血栓を発生させる。回収すると欠損HPの10%を回復する。"
+  },
+  "tooltip.prominent.armorset.blood_dk.coagulation.title": {
+    "en": "Coagulation (2):",
+    "en_changed": false,
+    "ja": "凝血 (2):"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.ashedar.solar_mastery.desc1": {
+    "en": "Blinding an enemy with Ash's Prominence summons a massive Solar Flare, dealing %s%% of your Fire power as heavy AoE Fire damage.",
+    "en_changed": false,
+    "ja": "アッシュの「プロミネンス」で敵を盲目にすると巨大な太陽フレアを召喚し、火炎の力の%s%%を大規模な範囲火炎ダメージとして与える。"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.ashedar.solar_mastery.desc2": {
+    "en": "Each flare extends your active Solar Eclipse by %s seconds. Can occur once every %s seconds.",
+    "en_changed": false,
+    "ja": "フレア発生ごとに現在の「日食」を%s秒延長する。発動間隔は%s秒に1回まで。"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.ashedar.solar_mastery.title": {
+    "en": "Solar Mastery (4):",
+    "en_changed": false,
+    "ja": "太陽の熟達 (4):"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.ashedar.twin_resonance.desc": {
+    "en": "Swapping between Ash and Edar or casting an Arcane spell increases your Fire damage by %s%% for %s seconds.",
+    "en_changed": false,
+    "ja": "アッシュとエダーを切り替えるか秘術スペルを詠唱すると、%s秒間火炎ダメージが%s%%上昇する。"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.ashedar.twin_resonance.title": {
+    "en": "Twin Resonance (2):",
+    "en_changed": false,
+    "ja": "双子の共鳴 (2):"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.azhar.gluttony.desc": {
+    "en": "When a Broken Soul expires and heals you, it also releases a burst of Soulfire, damaging enemies within %s blocks for %s%% of your missing health.",
+    "en_changed": false,
+    "ja": "「砕けし魂」の効果が切れて回復すると同時に、ソウルファイアの爆発が発生し、%sブロック以内の敵に欠損HPの%s%%分のダメージを与える。"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.azhar.gluttony.title": {
+    "en": "A'zhar's Gluttony (4):",
+    "en_changed": false,
+    "ja": "アズハーの暴食 (4):"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.azhar.soulfire_edge.desc": {
+    "en": "Your melee attacks and Fire spells deal %s%% more damage as long as you have at least one Broken Soul stack.",
+    "en_changed": false,
+    "ja": "「砕けし魂」のスタックを1つ以上持っている間、近接攻撃と火炎スペルのダメージが%s%%上昇する。"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.azhar.soulfire_edge.title": {
+    "en": "Soulfire Edge (2):",
+    "en_changed": false,
+    "ja": "ソウルファイアの刃 (2):"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.default.living_bomb.desc1": {
+    "en": "Hitting a burning enemy with another Fire spell has a %s%% chance to cause them to explode.",
+    "en_changed": false,
+    "ja": "燃焼中の敵に別の火炎スペルを命中させると、%s%%の確率で爆発を引き起こす。"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.default.living_bomb.desc2": {
+    "en": "The explosion deals %s%% of the triggering hit as AoE Fire damage to enemies within %s blocks.",
+    "en_changed": false,
+    "ja": "その爆発は、発動元の一撃の%s%%を%sブロック以内の敵に範囲火炎ダメージとして与える。"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.default.living_bomb.title": {
+    "en": "Living Bomb (4):",
+    "en_changed": false,
+    "ja": "生ける爆弾 (4):"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.default.scorching_heat.desc": {
+    "en": "Your Fire spells apply a \"Burn\" effect, dealing %s%% of the spell's damage over %s seconds.",
+    "en_changed": false,
+    "ja": "火炎スペルは「火傷」効果を付与し、%s秒かけてスペルダメージの%s%%を与える。"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.default.scorching_heat.title": {
+    "en": "Scorching Heat (2):",
+    "en_changed": false,
+    "ja": "灼熱 (2):"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.ekavar.combustion.desc1": {
+    "en": "Unleash the Inner Power after casting Meteor, dealing any previously saved damage to the target as fire damage.",
+    "en_changed": false,
+    "ja": "「隕石」詠唱後に「内なる力」を解き放ち、これまで蓄積したダメージを対象に火炎ダメージとして与える。"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.ekavar.combustion.desc2": {
+    "en": "%ss Cooldown.",
+    "en_changed": false,
+    "ja": "クールダウン%s秒。"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.ekavar.combustion.title": {
+    "en": "Combustion (4):",
+    "en_changed": false,
+    "ja": "燃焼 (4):"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.ekavar.inner_power.desc1": {
+    "en": "Stack %s%% of damage done to the target in the last %s seconds.",
+    "en_changed": false,
+    "ja": "直近%s秒間に対象へ与えたダメージの%s%%を蓄積する。"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.ekavar.inner_power.desc2": {
+    "en": "Enemies burn %s%% of the damage every %s seconds (%s%% while casting Fire Breath).",
+    "en_changed": false,
+    "ja": "敵は%s秒ごとに蓄積ダメージの%s%%分燃焼する（「火炎の吐息」詠唱中は%s%%）。"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.ekavar.inner_power.title": {
+    "en": "Inner Power (2):",
+    "en_changed": false,
+    "ja": "内なる力 (2):"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.magical_transmutation.desc": {
+    "en": "The effects of this set will change depending if you are bound to %1$s, %2$s or %3$s.",
+    "en_changed": false,
+    "ja": "このセットの効果は、%1$s、%2$s、%3$sのいずれに縛られているかによって変化する。"
+  },
+  "tooltip.prominent.armorset.fire_armor_set.magical_transmutation.title": {
+    "en": "Magical Transmutation (1):",
+    "en_changed": false,
+    "ja": "魔法の変質 (1):"
+  },
+  "tooltip.prominent.armorset.forge_guard.inferno_bastion.desc1": {
+    "en": "Shielding allies with heals or absorption grants them %s%% armor stacks.",
+    "en_changed": false,
+    "ja": "回復または衝撃吸収で味方を守ると、%s%%の防御力スタックを付与する。"
+  },
+  "tooltip.prominent.armorset.forge_guard.inferno_bastion.desc2": {
+    "en": "You gain %s%% damage reduction per ally shielded (up to %s stacks) for %s seconds.",
+    "en_changed": false,
+    "ja": "守った味方1人につき、%s秒間%s%%のダメージ軽減を得る（最大%sスタック）。"
+  },
+  "tooltip.prominent.armorset.forge_guard.inferno_bastion.title": {
+    "en": "Inferno Bastion (4):",
+    "en_changed": false,
+    "ja": "業火の防塁 (4):"
+  },
+  "tooltip.prominent.armorset.forge_guard.molten_plating.desc1": {
+    "en": "You are faster whilst casting.",
+    "en_changed": false,
+    "ja": "詠唱中の移動速度が上昇する。"
+  },
+  "tooltip.prominent.armorset.forge_guard.molten_plating.desc2": {
+    "en": "Dealing fire damage increases your armor by %s%% for %ss, stacking up to %s times.",
+    "en_changed": false,
+    "ja": "火炎ダメージを与えると、%s秒間防御力が%s%%上昇し、最大%s回まで重複する。"
+  },
+  "tooltip.prominent.armorset.forge_guard.molten_plating.title": {
+    "en": "Molten Plating (2):",
+    "en_changed": false,
+    "ja": "溶岩の装甲 (2):"
+  },
+  "tooltip.prominent.armorset.frost_dk.endless_winter.desc1": {
+    "en": "Obliterate on a target with %s Brittle stacks has a %s%% chance",
+    "en_changed": false,
+    "ja": "「脆弱」スタックを%s持つ対象への「殲滅」は%s%%の確率で"
+  },
+  "tooltip.prominent.armorset.frost_dk.endless_winter.desc2": {
+    "en": "to burst a Remorseless Winter around a nearby random enemy.",
+    "en_changed": false,
+    "ja": "近くのランダムな敵の周囲に「冷酷なる冬」を発生させる。"
+  },
+  "tooltip.prominent.armorset.frost_dk.endless_winter.desc3": {
+    "en": "The same target cannot hold two winter bursts at once.",
+    "en_changed": false,
+    "ja": "同一の対象が同時に2つの「冬」の効果を受けることはない。"
+  },
+  "tooltip.prominent.armorset.frost_dk.endless_winter.title": {
+    "en": "Endless Winter (4):",
+    "en_changed": false,
+    "ja": "終わりなき冬 (4):"
+  },
+  "tooltip.prominent.armorset.frost_dk.rimebrand.desc1": {
+    "en": "Death Knight ability hits apply Brittle stacks,",
+    "en_changed": false,
+    "ja": "死の騎士のアビリティが命中すると「脆弱」スタックを付与し、"
+  },
+  "tooltip.prominent.armorset.frost_dk.rimebrand.desc2": {
+    "en": "which increase Frost damage taken by %s%% per stack (up to %s).",
+    "en_changed": false,
+    "ja": "スタックごとに被氷霜ダメージが%s%%増加する（最大%s）。"
+  },
+  "tooltip.prominent.armorset.frost_dk.rimebrand.title": {
+    "en": "Rimebrand (2):",
+    "en_changed": false,
+    "ja": "霜の刻印 (2):"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.default.frostbitten.desc": {
+    "en": "Your frost spells slow the target by %s%% for %ss, making it take %s%% bonus frost damage while slowed.",
+    "en_changed": false,
+    "ja": "氷霜スペルは対象を%s秒間%s%%鈍足化させ、鈍足化中は氷霜ダメージを%s%%多く受けさせる。"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.default.frostbitten.title": {
+    "en": "Frostbitten (2):",
+    "en_changed": false,
+    "ja": "凍傷 (2):"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.default.weakening_frost.desc1": {
+    "en": "Your slow effect is increased to %s%%.",
+    "en_changed": false,
+    "ja": "鈍足化効果が%s%%に上昇する。"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.default.weakening_frost.desc2": {
+    "en": "Slowed enemies will take an extra %s%% frost and %s%% physical damage while slowed.",
+    "en_changed": false,
+    "ja": "鈍足化中の敵は、追加で氷霜ダメージを%s%%、物理ダメージを%s%%多く受ける。"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.default.weakening_frost.title": {
+    "en": "Weakening Frost (4):",
+    "en_changed": false,
+    "ja": "衰弱の氷霜 (4):"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.ekavar.chilling_winds.desc": {
+    "en": "Critical hits with frost spells reduce the target's movement speed by %s%% for %s seconds.",
+    "en_changed": false,
+    "ja": "氷霜スペルのクリティカルヒットは、%s秒間対象の移動速度を%s%%低下させる。"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.ekavar.chilling_winds.title": {
+    "en": "Chilling Winds (2):",
+    "en_changed": false,
+    "ja": "凍える風 (2):"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.ekavar.shatter_point.desc1": {
+    "en": "If an enemy is slowed by Chilling Winds, the next attack they receive will trigger a massive AoE frost explosion dealing %s%% of your frost spell power.",
+    "en_changed": false,
+    "ja": "敵が「凍える風」で鈍足化している場合、次に受ける攻撃が氷霜スペル威力の%s%%の巨大な範囲爆発を引き起こす。"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.ekavar.shatter_point.desc2": {
+    "en": "%ss Cooldown.",
+    "en_changed": false,
+    "ja": "クールダウン%s秒。"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.ekavar.shatter_point.title": {
+    "en": "Shatter Point (4):",
+    "en_changed": false,
+    "ja": "破砕点 (4):"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.frostmourne.rapid_chill.desc": {
+    "en": "Hitting an enemy with any frost spell applies Frostbite marks (slows %s%% per mark, up to %s marks).",
+    "en_changed": false,
+    "ja": "氷霜スペルが敵に命中すると「凍傷の刻印」を付与する（刻印ごとに%s%%鈍足化、最大%s刻印）。"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.frostmourne.rapid_chill.title": {
+    "en": "Rapid Chill (2):",
+    "en_changed": false,
+    "ja": "急速冷却 (2):"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.frostmourne.runic_execution.desc1": {
+    "en": "Hitting an enemy with %s marks using a melee attack from Frostmourne consumes the marks, amplifying the hit to %s%% of its damage.",
+    "en_changed": false,
+    "ja": "フロストモーンの近接攻撃で刻印%sを持つ敵に命中すると、刻印を消費してダメージを%s%%まで増幅する。"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.frostmourne.runic_execution.desc2": {
+    "en": "Also grants you and nearby allies Haste %s for %s seconds.",
+    "en_changed": false,
+    "ja": "さらにあなたと周囲の味方に、%s秒間加速%sを付与する。"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.frostmourne.runic_execution.title": {
+    "en": "Runic Execution (4):",
+    "en_changed": false,
+    "ja": "ルーンの処刑 (4):"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.magical_transmutation.desc": {
+    "en": "The effects of this set will change depending if you are bound to %1$s or %2$s.",
+    "en_changed": false,
+    "ja": "このセットの効果は、%1$sと%2$sのどちらに縛られているかによって変化する。"
+  },
+  "tooltip.prominent.armorset.frost_mage_set.magical_transmutation.title": {
+    "en": "Magical Transmutation (1):",
+    "en_changed": false,
+    "ja": "魔法の変質 (1):"
+  },
+  "tooltip.prominent.armorset.juggernaut.sapphire_spikes.desc": {
+    "en": "Deflects %s%% of damage dealt to you.",
+    "en_changed": false,
+    "ja": "受けるダメージの%s%%を跳ね返す。"
+  },
+  "tooltip.prominent.armorset.juggernaut.sapphire_spikes.title": {
+    "en": "Sapphire Spikes (2):",
+    "en_changed": false,
+    "ja": "サファイアの棘 (2):"
+  },
+  "tooltip.prominent.armorset.juggernaut.tortoise_shell.desc1": {
+    "en": "Deflected damage is increased to %s%%.",
+    "en_changed": false,
+    "ja": "跳ね返すダメージが%s%%に上昇する。"
+  },
+  "tooltip.prominent.armorset.juggernaut.tortoise_shell.desc2": {
+    "en": "You also have a %s%% chance every time you're hit",
+    "en_changed": false,
+    "ja": "さらに被弾するたびに%s%%の確率で"
+  },
+  "tooltip.prominent.armorset.juggernaut.tortoise_shell.desc3": {
+    "en": "to further reduce %s%% of the damage you take for %s seconds.",
+    "en_changed": false,
+    "ja": "%s秒間、追加で被ダメージを%s%%軽減する。"
+  },
+  "tooltip.prominent.armorset.juggernaut.tortoise_shell.title": {
+    "en": "Tortoise Shell (4):",
+    "en_changed": false,
+    "ja": "亀の甲羅 (4):"
+  },
+  "tooltip.prominent.armorset.monk.martial_artist.desc1": {
+    "en": "Dealing damage with a Fist weapon has a %s%% chance of increasing",
+    "en_changed": false,
+    "ja": "拳武器でダメージを与えると、%s%%の確率で"
+  },
+  "tooltip.prominent.armorset.monk.martial_artist.desc2": {
+    "en": "your damage done by %s%% for %s seconds.",
+    "en_changed": false,
+    "ja": "%s秒間与ダメージが%s%%上昇する。"
+  },
+  "tooltip.prominent.armorset.monk.martial_artist.title": {
+    "en": "Martial Artist (2):",
+    "en_changed": false,
+    "ja": "武術家 (2):"
+  },
+  "tooltip.prominent.armorset.monk.meditation.desc1": {
+    "en": "Calm your state of mind after enraging with Fury of a Thousand Fists,",
+    "en_changed": false,
+    "ja": "「千拳の憤怒」で激昂した後、心を落ち着け、"
+  },
+  "tooltip.prominent.armorset.monk.meditation.desc2": {
+    "en": "healing you and nearby allies for %s%% of their maximum health",
+    "en_changed": false,
+    "ja": "あなたと周囲の味方の最大HPの%s%%を"
+  },
+  "tooltip.prominent.armorset.monk.meditation.desc3": {
+    "en": "across %s seconds.",
+    "en_changed": false,
+    "ja": "%s秒かけて回復する。"
+  },
+  "tooltip.prominent.armorset.monk.meditation.title": {
+    "en": "Meditation (4):",
+    "en_changed": false,
+    "ja": "瞑想 (4):"
+  },
+  "tooltip.prominent.armorset.paladin.aura_of_protection.desc1": {
+    "en": "Allies in a %s block range of you take %s%% less damage,",
+    "en_changed": false,
+    "ja": "%sブロック以内の味方は被ダメージが%s%%減少し、"
+  },
+  "tooltip.prominent.armorset.paladin.aura_of_protection.desc2": {
+    "en": "and you gain %s%% Holy Power per affected ally, up to %s%%.",
+    "en_changed": false,
+    "ja": "効果を受けた味方1人につき神聖なる力を%s%%獲得する（最大%s%%）。"
+  },
+  "tooltip.prominent.armorset.paladin.aura_of_protection.title": {
+    "en": "Aura of Protection (2):",
+    "en_changed": false,
+    "ja": "守護のオーラ (2):"
+  },
+  "tooltip.prominent.armorset.paladin.divine_shield.desc1": {
+    "en": "After %s seconds of being in combat, you and the closest nearby ally",
+    "en_changed": false,
+    "ja": "戦闘状態が%s秒続くと、あなたと最も近くにいる味方は"
+  },
+  "tooltip.prominent.armorset.paladin.divine_shield.desc2": {
+    "en": "become immune to damage for %s seconds (%ss cooldown).",
+    "en_changed": false,
+    "ja": "%s秒間ダメージ無効となる（クールダウン%s秒）。"
+  },
+  "tooltip.prominent.armorset.paladin.divine_shield.title": {
+    "en": "Divine Shield (4):",
+    "en_changed": false,
+    "ja": "神聖なる盾 (4):"
+  },
+  "tooltip.prominent.armorset.priest.resonating_punishment.desc1": {
+    "en": "Healing an ally will resonate to the nearest enemy,",
+    "en_changed": false,
+    "ja": "味方を回復すると、その効果が最も近い敵に共鳴し、"
+  },
+  "tooltip.prominent.armorset.priest.resonating_punishment.desc2": {
+    "en": "dealing %s%% of the healed amount as holy damage.",
+    "en_changed": false,
+    "ja": "回復量の%s%%を神聖ダメージとして与える。"
+  },
+  "tooltip.prominent.armorset.priest.resonating_punishment.title": {
+    "en": "Resonating Punishment (2):",
+    "en_changed": false,
+    "ja": "共鳴する制裁 (2):"
+  },
+  "tooltip.prominent.armorset.priest.savior.desc1": {
+    "en": "Your heals are %s%% more effective on allies",
+    "en_changed": false,
+    "ja": "味方への回復効果が%s%%上昇する対象は"
+  },
+  "tooltip.prominent.armorset.priest.savior.desc2": {
+    "en": "under %s%% health. Resonating Punishment will",
+    "en_changed": false,
+    "ja": "HPが%s%%未満の場合。「共鳴する制裁」は"
+  },
+  "tooltip.prominent.armorset.priest.savior.desc3": {
+    "en": "deal %sx damage against undead beings.",
+    "en_changed": false,
+    "ja": "アンデッドに対して%s倍のダメージを与える。"
+  },
+  "tooltip.prominent.armorset.priest.savior.title": {
+    "en": "Savior (4):",
+    "en_changed": false,
+    "ja": "救世主 (4):"
+  },
+  "tooltip.prominent.armorset.rogue.evasion.desc1": {
+    "en": "Negate the next attack you're hit by,",
+    "en_changed": false,
+    "ja": "次に受ける攻撃を無効化し、"
+  },
+  "tooltip.prominent.armorset.rogue.evasion.desc2": {
+    "en": "then gain stealth for %s seconds.",
+    "en_changed": false,
+    "ja": "その後%s秒間ステルス状態になる。"
+  },
+  "tooltip.prominent.armorset.rogue.evasion.desc3": {
+    "en": "%ss Cooldown.",
+    "en_changed": false,
+    "ja": "クールダウン%s秒。"
+  },
+  "tooltip.prominent.armorset.rogue.evasion.title": {
+    "en": "Evasion (4):",
+    "en_changed": false,
+    "ja": "回避 (4):"
+  },
+  "tooltip.prominent.armorset.rogue.lethal_combo.desc": {
+    "en": "Casting Shadowstep increases your physical damage by %s%% for %s seconds.",
+    "en_changed": false,
+    "ja": "「シャドウステップ」を詠唱すると、%s秒間物理ダメージが%s%%上昇する。"
+  },
+  "tooltip.prominent.armorset.rogue.lethal_combo.title": {
+    "en": "Lethal Combo (2):",
+    "en_changed": false,
+    "ja": "必殺のコンボ (2):"
+  },
+  "tooltip.prominent.armorset.unholy_dk.epidemic.desc1": {
+    "en": "Your plague applications now add %s stacks instead of 1,",
+    "en_changed": false,
+    "ja": "「瘧」の付与が1ではなく%sスタックになり、"
+  },
+  "tooltip.prominent.armorset.unholy_dk.epidemic.desc2": {
+    "en": "and Plaguebearer's infection radius is increased by %s%%.",
+    "en_changed": false,
+    "ja": "「疫病の運び手」の感染範囲が%s%%拡大する。"
+  },
+  "tooltip.prominent.armorset.unholy_dk.epidemic.title": {
+    "en": "Epidemic (4):",
+    "en_changed": false,
+    "ja": "疫病 (4):"
+  },
+  "tooltip.prominent.armorset.unholy_dk.plaguebearer.desc1": {
+    "en": "Plague stacks on enemies grant you %s%% increased Physical Damage against them,",
+    "en_changed": false,
+    "ja": "敵の「瘧」スタックは、その敵への物理ダメージを%s%%上昇させ、"
+  },
+  "tooltip.prominent.armorset.unholy_dk.plaguebearer.desc2": {
+    "en": "and every %s seconds enemies within %s blocks are infected by a plague.",
+    "en_changed": false,
+    "ja": "%s秒ごとに%sブロック以内の敵を瘧に感染させる。"
+  },
+  "tooltip.prominent.armorset.unholy_dk.plaguebearer.title": {
+    "en": "Plaguebearer (2):",
+    "en_changed": false,
+    "ja": "疫病の運び手 (2):"
+  },
+  "tooltip.prominent.armorset.valkyrie.storm_strikes.desc1": {
+    "en": "Every %sth melee attack automatically summons a lightning strike on your target,",
+    "en_changed": false,
+    "ja": "%s回目ごとの近接攻撃で自動的に対象へ落雷を召喚し、"
+  },
+  "tooltip.prominent.armorset.valkyrie.storm_strikes.desc2": {
+    "en": "dealing additional Lightning damage and applying a %s second stun.",
+    "en_changed": false,
+    "ja": "追加の雷ダメージを与え、%s秒間のスタンを付与する。"
+  },
+  "tooltip.prominent.armorset.valkyrie.storm_strikes.title": {
+    "en": "Storm Strikes (2):",
+    "en_changed": false,
+    "ja": "雷撃 (2):"
+  },
+  "tooltip.prominent.armorset.valkyrie.wrath_of_the_heavens.desc1": {
+    "en": "Hitting a stunned enemy causes an explosive thunderclap, dealing massive Physical and Lightning damage,",
+    "en_changed": false,
+    "ja": "スタン状態の敵に命中すると爆発的な雷鳴を引き起こし、甚大な物理・雷ダメージを与え、"
+  },
+  "tooltip.prominent.armorset.valkyrie.wrath_of_the_heavens.desc2": {
+    "en": "and granting you and nearby allies Stormsurge, increasing movement speed and haste by %s%% for %s seconds.",
+    "en_changed": false,
+    "ja": "あなたと周囲の味方に「ストームサージ」を付与し、%s秒間移動速度と加速を%s%%上昇させる。"
+  },
+  "tooltip.prominent.armorset.valkyrie.wrath_of_the_heavens.title": {
+    "en": "Wrath of the Heavens (4):",
+    "en_changed": false,
+    "ja": "天罰 (4):"
+  },
+  "tooltip.prominent.armorset.warrior.rah.desc1": {
+    "en": "Every %s seconds your next attack deals %sx damage,",
+    "en_changed": false,
+    "ja": "%s秒ごとに次の攻撃が%s倍のダメージを与え、"
+  },
+  "tooltip.prominent.armorset.warrior.rah.desc2": {
+    "en": "then grants +%s%% Physical Damage for %s seconds.",
+    "en_changed": false,
+    "ja": "その後%s秒間物理ダメージ+%s%%を付与する。"
+  },
+  "tooltip.prominent.armorset.warrior.rah.title": {
+    "en": "RAH! (4):",
+    "en_changed": false,
+    "ja": "RAH！(4):"
+  },
+  "tooltip.prominent.armorset.warrior.titanic_strength.desc": {
+    "en": "Gain %s%% bonus Physical Damage.",
+    "en_changed": false,
+    "ja": "物理ダメージを%s%%獲得する。"
+  },
+  "tooltip.prominent.armorset.warrior.titanic_strength.title": {
+    "en": "Titanic Strength (2):",
+    "en_changed": false,
+    "ja": "タイタンの力 (2):"
+  },
+  "tooltip.prominent.artifact_upgrader.power": {
+    "en": "§6 +%d Artifact Power",
+    "en_changed": false,
+    "ja": "§6 +%d アーティファクトパワー"
+  },
+  "tooltip.prominent.artifact_upgrader.unleash": {
+    "en": "ꦖ §7Unleash the remnant to upgrade your Artifact weapon.",
+    "en_changed": false,
+    "ja": "ꦖ §7残滓を解き放ち、アーティファクト武器をアップグレードする。"
+  },
+  "tooltip.prominent.ashedar.artifact_group": {
+    "en": "Sunfire & Arcane Artifacts",
+    "en_changed": false,
+    "ja": "サンファイア＆秘術のアーティファクト"
+  },
+  "tooltip.prominent.ashedar.convert_desc": {
+    "en": "Converts the Essence of Ash'edar into its weapon form. Requires a free offhand",
+    "en_changed": false,
+    "ja": "「アシュエダーの真髄」を武器の形態へ変換する。オフハンドが空いている必要がある"
+  },
+  "tooltip.prominent.barrel_of_beer.line1": {
+    "en": "A barrel of antique beer from the Overworld, brewed hundreds of years ago.",
+    "en_changed": false,
+    "ja": "数百年前にオーバーワールドで醸造された、年代物のビールの樽。"
+  },
+  "tooltip.prominent.broken_cultist_mark.line1": {
+    "en": "A shattered mark once worn by Ama'gul's cultists.",
+    "en_changed": false,
+    "ja": "かつてアマグルのカルト信者が身につけていた、砕けた印。"
+  },
+  "tooltip.prominent.cinderstone_trophy.craftable": {
+    "en": "- Craftable using Encased Remnants and Greater Unholy Essences",
+    "en_changed": false,
+    "ja": "・「封じられし残滓」と「上級の邪悪なる真髄」でクラフト可能"
+  },
+  "tooltip.prominent.cinderstone_trophy.line1": {
+    "en": "A reward from S'kellak for aiding him in defeating the threats of the realms, used to craft useful relics.",
+    "en_changed": false,
+    "ja": "この地に迫る脅威を退けたことに対する、スケラックからの報酬。有用な秘宝のクラフトに使われる。"
+  },
+  "tooltip.prominent.cinderstone_trophy.obtainable": {
+    "en": "- Obtainable as a reward from Campaign Boss Quests",
+    "en_changed": false,
+    "ja": "・キャンペーンのボスクエストの報酬として入手可能"
+  },
+  "tooltip.prominent.relic.soulbound": {
+    "en": "A personal soulbound quest item. It cannot be shared or destroyed.",
+    "en_changed": false,
+    "ja": "個人に念着（ソウルバウンド）されたクエストアイテム。譲渡や破棄はできない。"
+  },
+  "tooltip.prominent.skellak_trade.price": {
+    "en": "Any artifact soulbound to you",
+    "en_changed": false,
+    "ja": "あなたに念着されたアーティファクトなら何でも"
+  },
+  "tooltip.prominent.skellak_trade.reward": {
+    "en": "Binds to you when traded",
+    "en_changed": false,
+    "ja": "交換するとあなたに念着される"
+  },
+  "tooltip.prominent.skellak_trade.smelt": {
+    "en": "Smelt down your Artifact Weapon",
+    "en_changed": false,
+    "ja": "アーティファクト武器を溶解する"
+  },
+  "tooltip.prominent.transmog.appearance": {
+    "en": "Transmog Appearance",
+    "en_changed": false,
+    "ja": "トランスモグの外見"
+  },
+  "tooltip.prominent.transmog.description": {
+    "en": "An illusion made to be used on other items with the magic of Transmogrification.",
+    "en_changed": false,
+    "ja": "トランスモグリフィケーションの魔法によって、他のアイテムに使用するために作られた幻影。"
+  },
+  "tooltip.prominent.transmog.drop_chance": {
+    "en": "Available through pack-defined rewards or creative mode.",
+    "en_changed": false,
+    "ja": "パック定義の報酬、またはクリエイティブモードで入手可能。"
+  }
+}

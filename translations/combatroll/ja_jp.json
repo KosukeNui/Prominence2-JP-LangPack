@@ -1,0 +1,133 @@
+{
+  "attribute.name.combat_roll.count": {
+    "en": "Extra Roll",
+    "en_changed": false,
+    "ja": "エクストラロール"
+  },
+  "attribute.name.combat_roll.distance": {
+    "en": "Roll Distance",
+    "en_changed": false,
+    "ja": "ロール距離"
+  },
+  "attribute.name.combat_roll.recharge": {
+    "en": "Roll Recharge",
+    "en_changed": false,
+    "ja": "ロールリチャージ"
+  },
+  "combatroll.mod_name": {
+    "en": "Combat Roll",
+    "ja": "Combat Roll"
+  },
+  "enchantment.combatroll.acrobat": {
+    "en": "Acrobat",
+    "en_changed": false,
+    "ja": "アクロバット"
+  },
+  "enchantment.combatroll.acrobat.desc": {
+    "en": "Reduces the cooldown time between your rolls",
+    "en_changed": false,
+    "ja": "ロール間のクールダウン時間を短縮します。"
+  },
+  "enchantment.combatroll.longfooted": {
+    "en": "Longfooted",
+    "en_changed": false,
+    "ja": "ロングフット"
+  },
+  "enchantment.combatroll.longfooted.desc": {
+    "en": "Increases the distance of your rolls",
+    "en_changed": false,
+    "ja": "ロールの距離が伸びます。"
+  },
+  "enchantment.combatroll.multi_roll": {
+    "en": "Multi-Roll",
+    "en_changed": false,
+    "ja": "マルチロール"
+  },
+  "enchantment.combatroll.multi_roll.desc": {
+    "en": "Grants extra rolls",
+    "en_changed": false,
+    "ja": "追加のロールを付与します。"
+  },
+  "gui.combatroll.close": {
+    "en": "Close",
+    "en_changed": false,
+    "ja": "閉じる"
+  },
+  "gui.combatroll.config_menu": {
+    "en": "Combat Roll config",
+    "en_changed": false,
+    "ja": "Combat Rollのコンフィグ"
+  },
+  "gui.combatroll.corner": {
+    "en": "Corner",
+    "en_changed": false,
+    "ja": "角"
+  },
+  "gui.combatroll.hud": {
+    "en": "Move the arrow",
+    "en_changed": false,
+    "ja": "矢印を移動します"
+  },
+  "gui.combatroll.reset": {
+    "en": "Reset",
+    "en_changed": false,
+    "ja": "リセット"
+  },
+  "gui.combatroll.settings": {
+    "en": "Settings",
+    "en_changed": false,
+    "ja": "設定"
+  },
+  "keybinds.combatroll.roll": {
+    "en": "Roll",
+    "en_changed": false,
+    "ja": "ロール"
+  },
+  "text.autoconfig.combatroll.option.client.hudArrowColor": {
+    "en": "Arrow color",
+    "en_changed": false,
+    "ja": "矢印の色"
+  },
+  "text.autoconfig.combatroll.option.client.hudBackgroundOpacity": {
+    "en": "Arrow background opacity",
+    "en_changed": false,
+    "ja": "矢印の背景の不透明度"
+  },
+  "text.autoconfig.combatroll.option.client.keybindingLabelPosition": {
+    "en": "Keybinding label position",
+    "ja": "キー割り当てラベルの位置"
+  },
+  "text.autoconfig.combatroll.option.client.playCooldownFlash": {
+    "en": "Flash arrow when cooldown ready",
+    "en_changed": false,
+    "ja": "クールダウンの準備ができたら矢印が点滅します。"
+  },
+  "text.autoconfig.combatroll.option.client.playCooldownSound": {
+    "en": "Play cooldown ready sound",
+    "en_changed": false,
+    "ja": "クールダウン準備完了音を再生します。"
+  },
+  "text.autoconfig.combatroll.option.client.playRollSound": {
+    "en": "Play roll sound",
+    "en_changed": false,
+    "ja": "ロールの音を流します。"
+  },
+  "text.autoconfig.combatroll.option.client.showHUDInCreative": {
+    "en": "Show Arrow in Creative mode",
+    "en_changed": false,
+    "ja": "クリエイティブモードで矢印を表示します。"
+  },
+  "text.autoconfig.combatroll.option.client.showKeybinding": {
+    "en": "Show keybinding on HUD",
+    "ja": "HUDにキー割り当てを表示"
+  },
+  "text.autoconfig.combatroll.option.client.showWhenFull": {
+    "en": "Show Arrow when full",
+    "en_changed": false,
+    "ja": "いっぱいの場合は矢印を表示します。"
+  },
+  "text.autoconfig.combatroll.title": {
+    "en": "Combat Roll",
+    "ja": "Combat Roll"
+  }
+}

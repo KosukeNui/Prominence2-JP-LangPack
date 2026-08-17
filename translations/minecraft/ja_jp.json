@@ -1,0 +1,562 @@
+{
+  "key.categories.leawind_third_person": {
+    "en": "Leawind's Third Person",
+    "ja": "Leawind's Third Person"
+  },
+  "key.leawind_third_person.adjust_position": {
+    "en": "Hold to adjust camera position",
+    "ja": "長押しでカメラ位置を調整"
+  },
+  "key.leawind_third_person.force_aiming": {
+    "en": "Hold to force aiming",
+    "ja": "長押しで強制的にエイミング"
+  },
+  "key.leawind_third_person.open_config_menu": {
+    "en": "Open configuration menu",
+    "ja": "設定メニューを開く"
+  },
+  "key.leawind_third_person.toggle_aiming": {
+    "en": "Short press to toggle aiming state",
+    "ja": "短押しでエイミング状態を切り替え"
+  },
+  "key.leawind_third_person.toggle_mod_enable": {
+    "en": "Toggle mod enable",
+    "ja": "MODの有効/無効を切り替え"
+  },
+  "key.leawind_third_person.toggle_pitch_lock": {
+    "en": "Toggle pitch lock",
+    "ja": "ピッチロックを切り替え"
+  },
+  "key.leawind_third_person.toggle_side": {
+    "en": "Toggle camera to the other side",
+    "ja": "カメラを反対側に切り替え"
+  },
+  "leawind_third_person.button.sync_to_aiming_mode": {
+    "en": "Synchronize with aiming mode",
+    "ja": "エイミングモードと同期"
+  },
+  "leawind_third_person.button.sync_to_aiming_mode.desc": {
+    "en": "Synchronize the settings from aiming mode。",
+    "ja": "エイミングモードの設定と同期する。"
+  },
+  "leawind_third_person.button.sync_to_aiming_mode.text": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.button.sync_to_normal_mode": {
+    "en": "Synchronize with normal mode",
+    "ja": "通常モードと同期"
+  },
+  "leawind_third_person.button.sync_to_normal_mode.desc": {
+    "en": "Synchronize the settings from normal mode。",
+    "ja": "通常モードの設定と同期する。"
+  },
+  "leawind_third_person.button.sync_to_normal_mode.text": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.option.adjusting_camera_offset_smooth_halflife": {
+    "en": "Smoothness for adjusting camera offset",
+    "ja": "カメラオフセット調整のスムーズさ"
+  },
+  "leawind_third_person.option.adjusting_camera_offset_smooth_halflife.desc": {
+    "en": "Smoothness for changes in camera offset as the mouse moves while adjusting the camera.",
+    "ja": "カメラ調整中にマウスを動かした際の、カメラオフセット変化のスムーズさ。"
+  },
+  "leawind_third_person.option.adjusting_distance_smooth_halflife": {
+    "en": "Smoothness for adjusting camera distance",
+    "ja": "カメラ距離調整のスムーズさ"
+  },
+  "leawind_third_person.option.adjusting_distance_smooth_halflife.desc": {
+    "en": "Smoothness for changes in camera-to-player distance when adjusting the camera.",
+    "ja": "カメラ調整中における、カメラとプレイヤーの距離変化のスムーズさ。"
+  },
+  "leawind_third_person.option.aiming_fov_divisor": {
+    "en": "FOV zoom factor when aiming",
+    "ja": "エイミング時のFOVズーム倍率"
+  },
+  "leawind_third_person.option.aiming_fov_divisor.desc": {
+    "en": "FOV zoom factor when aiming. The distance between the camera and the player will also change accordingly.",
+    "ja": "エイミング時のFOVズーム倍率。カメラとプレイヤーの距離もこれに応じて変化する。"
+  },
+  "leawind_third_person.option.allow_double_tap_sprint": {
+    "en": "Allow double-tap sprinting",
+    "ja": "ダブルタップでのスプリントを許可"
+  },
+  "leawind_third_person.option.allow_double_tap_sprint.desc": {
+    "en": "In third person mode, allow the vanilla double-tap sprinting feature",
+    "ja": "三人称視点でも、バニラのダブルタップスプリント機能を許可する"
+  },
+  "leawind_third_person.option.auto_rotate_interacting": {
+    "en": "Automatically rotate when interacting",
+    "ja": "操作時に自動で回転"
+  },
+  "leawind_third_person.option.auto_rotate_interacting.desc": {
+    "en": "When pressing the interact key (attack|use|select), the player will automatically rotate.",
+    "ja": "操作キー（攻撃|使用|選択）を押すと、プレイヤーが自動的に回転する。"
+  },
+  "leawind_third_person.option.auto_turn_body_drawing_a_bow": {
+    "en": "Automatically turn sideways when drawing a bow",
+    "ja": "弓を引く時に自動で横向きになる"
+  },
+  "leawind_third_person.option.auto_turn_body_drawing_a_bow.desc": {
+    "en": "Automatically turn sideways when drawing a bow, with the hand holding the bow in front and the hand pulling the string behind.",
+    "ja": "弓を引く時に自動的に体を横に向け、弓を持つ手を前に、弦を引く手を後ろにする。"
+  },
+  "leawind_third_person.option.available_distance_count": {
+    "en": "Number of available distances",
+    "ja": "使用可能な距離段階の数"
+  },
+  "leawind_third_person.option.available_distance_count.desc": {
+    "en": "Use the mouse wheel to adjust the camera-to-player distance. This option represents the number of distance levels.",
+    "ja": "マウスホイールでカメラとプレイヤーの距離を調整する。このオプションは距離段階の数を表す。"
+  },
+  "leawind_third_person.option.camera_distance_max": {
+    "en": "Maximum Distance Factor",
+    "ja": "最大距離係数"
+  },
+  "leawind_third_person.option.camera_distance_max.desc": {
+    "en": "The maximum distance from the player when adjusting with the mouse wheel.",
+    "ja": "マウスホイールで調整する際のプレイヤーからの最大距離。"
+  },
+  "leawind_third_person.option.camera_distance_min": {
+    "en": "Minimum Distance Factor",
+    "ja": "最小距離係数"
+  },
+  "leawind_third_person.option.camera_distance_min.desc": {
+    "en": "The minimum distance factor from the player when adjusting with the mouse wheel.",
+    "ja": "マウスホイールで調整する際のプレイヤーからの最小距離係数。"
+  },
+  "leawind_third_person.option.camera_distance_mode": {
+    "en": "Camera distance mode",
+    "ja": "カメラ距離モード"
+  },
+  "leawind_third_person.option.camera_distance_mode.desc": {
+    "en": "You will find the difference when adjusting the camera offset.",
+    "ja": "カメラオフセットを調整すると違いがわかる。"
+  },
+  "leawind_third_person.option.camera_distance_mode.plane": {
+    "en": "Plane distance",
+    "ja": "平面距離"
+  },
+  "leawind_third_person.option.camera_distance_mode.straight": {
+    "en": "Straight distance",
+    "ja": "直線距離"
+  },
+  "leawind_third_person.option.camera_offset_smooth_halflife": {
+    "en": "Camera offset smoothness",
+    "ja": "カメラオフセットのスムーズさ"
+  },
+  "leawind_third_person.option.camera_offset_smooth_halflife.desc": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.option.camera_ray_trace_length": {
+    "en": "Camera ray trace distance",
+    "ja": "カメラのレイトレース距離"
+  },
+  "leawind_third_person.option.camera_ray_trace_length.desc": {
+    "en": "When the targeted object exceeds this distance while aiming, the player's line of sight will be parallel to the camera's line of sight.",
+    "ja": "エイミング中、対象物がこの距離を超えると、プレイヤーの視線はカメラの視線と平行になる。"
+  },
+  "leawind_third_person.option.center_offset_when_flying": {
+    "en": "Automatically center when flying",
+    "ja": "飛行中は自動的に中央寄せ"
+  },
+  "leawind_third_person.option.center_offset_when_flying.desc": {
+    "en": "When the entity the camera is attached to is flying with elytra, do not use camera offset.",
+    "ja": "カメラが追従するエンティティがエリトラで飛行している時、カメラオフセットを使用しない。"
+  },
+  "leawind_third_person.option.config_screen_api": {
+    "en": "Config Screen API",
+    "ja": "設定画面API"
+  },
+  "leawind_third_person.option.config_screen_api.desc": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.option.determine_aim_mode_by_animation": {
+    "en": "Determine aiming mode by animation",
+    "ja": "アニメーションでエイミングモードを判定"
+  },
+  "leawind_third_person.option.determine_aim_mode_by_animation.desc": {
+    "en": "When specific animation is played, automatically enter aiming mode.",
+    "ja": "特定のアニメーションが再生された時、自動的にエイミングモードに入る。"
+  },
+  "leawind_third_person.option.disable_third_person_bob_view": {
+    "en": "Disable third person view bobbing",
+    "ja": "三人称視点のビューボビングを無効化"
+  },
+  "leawind_third_person.option.disable_third_person_bob_view.desc": {
+    "en": "In third person, disable view bobbing",
+    "ja": "三人称視点でビューボビングを無効化する"
+  },
+  "leawind_third_person.option.distance_smooth_halflife": {
+    "en": "Distance smoothness",
+    "ja": "距離のスムーズさ"
+  },
+  "leawind_third_person.option.distance_smooth_halflife.desc": {
+    "en": "Time for the camera to move away from the player.",
+    "ja": "カメラがプレイヤーから離れていく時間。"
+  },
+  "leawind_third_person.option.do_not_rotate_when_eating": {
+    "en": "Do not rotate when eating",
+    "ja": "食事中は回転しない"
+  },
+  "leawind_third_person.option.do_not_rotate_when_eating.desc": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.option.enable_target_entity_predict": {
+    "en": "Enable target entity prediction when aiming",
+    "ja": "エイミング時の対象エンティティ予測を有効化"
+  },
+  "leawind_third_person.option.enable_target_entity_predict.desc": {
+    "en": "When aiming, predict the target entity you want to shoot, calculate the player's rotation based on this, for better aiming at the target.",
+    "ja": "エイミング時、狙いたい対象エンティティを予測し、これに基づいてプレイヤーの向きを計算し、より正確に狙えるようにする。"
+  },
+  "leawind_third_person.option.flying_smooth_halflife": {
+    "en": "Smoothness for camera following player during flight",
+    "ja": "飛行中にカメラがプレイヤーに追従するスムーズさ"
+  },
+  "leawind_third_person.option.flying_smooth_halflife.desc": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.option.gaze_opacity": {
+    "en": "Gaze opacity",
+    "ja": "視線先の不透明度"
+  },
+  "leawind_third_person.option.gaze_opacity.desc": {
+    "en": "When crosshair on entity, set entity opacity to this value.",
+    "ja": "照準がエンティティに合っている時、そのエンティティの不透明度をこの値に設定する。"
+  },
+  "leawind_third_person.option.hide_crosshair_when_flying": {
+    "en": "Hide crosshair when flying",
+    "ja": "飛行中は照準を隠す"
+  },
+  "leawind_third_person.option.hide_crosshair_when_flying.desc": {
+    "en": "Hide crosshair when flying.",
+    "ja": "飛行中は照準を隠す。"
+  },
+  "leawind_third_person.option.hold_to_aim_item_pattern_expressions": {
+    "en": "Automatically aim when held",
+    "ja": "保持時に自動でエイミング"
+  },
+  "leawind_third_person.option.hold_to_aim_item_pattern_expressions.desc": {
+    "en": "When the player's left or right hand is holding an item that matches any rule, automatically enter aiming mode.",
+    "ja": "プレイヤーの左手または右手がいずれかのルールに一致するアイテムを持っている時、自動的にエイミングモードに入る。"
+  },
+  "leawind_third_person.option.is_centered": {
+    "en": "Player Centered",
+    "ja": "プレイヤーを中央に配置"
+  },
+  "leawind_third_person.option.is_centered.desc": {
+    "en": "Whether the player is in the center of the screen.",
+    "ja": "プレイヤーを画面中央に配置するかどうか。"
+  },
+  "leawind_third_person.option.is_mod_enabled": {
+    "en": "Is this mod enabled?",
+    "ja": "このMODを有効にするか？"
+  },
+  "leawind_third_person.option.is_mod_enabled.desc": {
+    "en": "Disabling this will show the original third-person perspective, but you can still open the configuration screen with a key.",
+    "ja": "これを無効にすると元の三人称視点が表示されるが、キーで設定画面を開くことは引き続き可能。"
+  },
+  "leawind_third_person.option.lock_camera_pitch_angle": {
+    "en": "Lock camera pitch angle",
+    "ja": "カメラのピッチ角をロック"
+  },
+  "leawind_third_person.option.lock_camera_pitch_angle.desc": {
+    "en": "After locking, it is impossible to rotate up and down.",
+    "ja": "ロックすると上下に回転できなくなる。"
+  },
+  "leawind_third_person.option.max_distance": {
+    "en": "Maximum Camera-Player Distance Factor",
+    "ja": "カメラとプレイヤーの最大距離係数"
+  },
+  "leawind_third_person.option.max_distance.desc": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.option.normal_rotate_mode": {
+    "en": "Normal Rotate Mode",
+    "ja": "通常時の回転モード"
+  },
+  "leawind_third_person.option.normal_rotate_mode.camera_crosshair": {
+    "en": "Turn to Camera Crosshair",
+    "ja": "カメラの照準方向に向く"
+  },
+  "leawind_third_person.option.normal_rotate_mode.desc": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.option.normal_rotate_mode.interest_point": {
+    "en": "Turn to Interest Point",
+    "ja": "注視点の方向に向く"
+  },
+  "leawind_third_person.option.normal_rotate_mode.moving_direction": {
+    "en": "Turn to Moving Direction",
+    "ja": "移動方向に向く"
+  },
+  "leawind_third_person.option.normal_rotate_mode.none": {
+    "en": "None",
+    "ja": "なし"
+  },
+  "leawind_third_person.option.normal_rotate_mode.parallel_with_camera": {
+    "en": "Parallel With Camera",
+    "ja": "カメラと平行"
+  },
+  "leawind_third_person.option.offset_center": {
+    "en": "Y Offset when Centered",
+    "ja": "中央寄せ時のYオフセット"
+  },
+  "leawind_third_person.option.offset_center.desc": {
+    "en": "Long-pressing specific keys can center the view. When centered, the X offset is fixed at 0, and the player is in the middle of the screen. This option adjusts the Y offset at this time.",
+    "ja": "特定のキーを長押しすると視点を中央寄せできる。中央寄せ時はXオフセットが0に固定され、プレイヤーが画面中央に位置する。このオプションはその際のYオフセットを調整する。"
+  },
+  "leawind_third_person.option.offset_x": {
+    "en": "X Offset",
+    "ja": "Xオフセット"
+  },
+  "leawind_third_person.option.offset_x.desc": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.option.offset_y": {
+    "en": "Y Offset",
+    "ja": "Yオフセット"
+  },
+  "leawind_third_person.option.offset_y.desc": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.option.player_fade_out_enabled": {
+    "en": "Enable player fade-out",
+    "ja": "プレイヤーのフェードアウトを有効化"
+  },
+  "leawind_third_person.option.player_fade_out_enabled.desc": {
+    "en": "When player blocks the sight, make the player semi-transparent.",
+    "ja": "プレイヤーが視界を遮る時、プレイヤーを半透明にする。"
+  },
+  "leawind_third_person.option.player_invisible_threshold": {
+    "en": "Player invisible threshold",
+    "ja": "プレイヤー非表示の閾値"
+  },
+  "leawind_third_person.option.player_invisible_threshold.desc": {
+    "en": "When camera is close enough, player becomes invisible.",
+    "ja": "カメラが十分近づくと、プレイヤーが非表示になる。"
+  },
+  "leawind_third_person.option.render_crosshair_when_aiming": {
+    "en": "Display crosshair when aiming",
+    "ja": "エイミング時に照準を表示"
+  },
+  "leawind_third_person.option.render_crosshair_when_aiming.desc": {
+    "en": "Display crosshair in aiming mode.",
+    "ja": "エイミングモード中に照準を表示する。"
+  },
+  "leawind_third_person.option.render_crosshair_when_not_aiming": {
+    "en": "Display crosshair when not aiming",
+    "ja": "エイミングしていない時に照準を表示"
+  },
+  "leawind_third_person.option.render_crosshair_when_not_aiming.desc": {
+    "en": "Display crosshair in non-aiming mode.",
+    "ja": "非エイミングモード中に照準を表示する。"
+  },
+  "leawind_third_person.option.rotate_center_height_offset": {
+    "en": "Rotate center height offset",
+    "ja": "回転中心の高さオフセット"
+  },
+  "leawind_third_person.option.rotate_center_height_offset.desc": {
+    "en": "Offset the rotation center height.",
+    "ja": "回転中心の高さをオフセットする。"
+  },
+  "leawind_third_person.option.skip_vanilla_second_person_camera": {
+    "en": "Skip vanilla second person",
+    "ja": "バニラの二人称視点をスキップ"
+  },
+  "leawind_third_person.option.skip_vanilla_second_person_camera.desc": {
+    "en": "Only first-person and third-person perspectives are retained",
+    "ja": "一人称視点と三人称視点のみを保持する"
+  },
+  "leawind_third_person.option.smooth_halflife_horizon": {
+    "en": "Horizontal smoothness",
+    "ja": "水平方向のスムーズさ"
+  },
+  "leawind_third_person.option.smooth_halflife_horizon.desc": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.option.smooth_halflife_vertical": {
+    "en": "Vertical smoothness",
+    "ja": "垂直方向のスムーズさ"
+  },
+  "leawind_third_person.option.smooth_halflife_vertical.desc": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.option.t2f_transition_halflife": {
+    "en": "Transition smooth factor",
+    "ja": "遷移のスムーズ係数"
+  },
+  "leawind_third_person.option.t2f_transition_halflife.desc": {
+    "en": "Smoothness when transition from third-person to first-person.",
+    "ja": "三人称視点から一人称視点への遷移時のスムーズさ。"
+  },
+  "leawind_third_person.option.temp_first_person_in_narrow_space": {
+    "en": "Enter first-person in narrow space",
+    "ja": "狭い空間で一人称視点に入る"
+  },
+  "leawind_third_person.option.temp_first_person_in_narrow_space.desc": {
+    "en": "Temporarily enter first person while player is in narrow space.",
+    "ja": "プレイヤーが狭い空間にいる間、一時的に一人称視点に入る。"
+  },
+  "leawind_third_person.option.use_camera_pick_in_creative": {
+    "en": "Use camera pick in creative mode",
+    "ja": "クリエイティブモードでカメラのピック位置を使用"
+  },
+  "leawind_third_person.option.use_camera_pick_in_creative.desc": {
+    "en": "In creative mode, the player's line of sight will not be obstructed, and the crosshair indicates the interaction point.",
+    "ja": "クリエイティブモードでは、プレイヤーの視線が遮られず、照準は操作位置を示す。"
+  },
+  "leawind_third_person.option.use_to_aim_item_pattern_expressions": {
+    "en": "Automatically aim when used",
+    "ja": "使用時に自動でエイミング"
+  },
+  "leawind_third_person.option.use_to_aim_item_pattern_expressions.desc": {
+    "en": "When the item the player is using matches any rule, automatically enter aiming mode.",
+    "ja": "プレイヤーが使用しているアイテムがいずれかのルールに一致する時、自動的にエイミングモードに入る。"
+  },
+  "leawind_third_person.option.use_to_first_person_pattern_expressions": {
+    "en": "Temporarily enter first person when used",
+    "ja": "使用時に一時的に一人称視点に入る"
+  },
+  "leawind_third_person.option.use_to_first_person_pattern_expressions.desc": {
+    "en": "When the item the player is using matches any rule, temporarily enter first-person view.",
+    "ja": "プレイヤーが使用しているアイテムがいずれかのルールに一致する時、一時的に一人称視点に入る。"
+  },
+  "leawind_third_person.option_category.camera_offset": {
+    "en": "Camera Offset",
+    "ja": "カメラオフセット"
+  },
+  "leawind_third_person.option_category.camera_offset.desc": {
+    "en": "Adjust parameters like camera offset.",
+    "ja": "カメラオフセット等のパラメータを調整する。"
+  },
+  "leawind_third_person.option_category.common": {
+    "en": "Common",
+    "ja": "一般"
+  },
+  "leawind_third_person.option_category.common.desc": {
+    "en": "Commonly used configs.",
+    "ja": "よく使う設定。"
+  },
+  "leawind_third_person.option_category.item_predicates": {
+    "en": "Item Predicates",
+    "ja": "アイテム条件式"
+  },
+  "leawind_third_person.option_category.item_predicates.desc": {
+    "en": "Item predicates to match items. Reference to https://leawind.github.io/Third-Person/en-US/?search=Item+Predicate",
+    "ja": "アイテムに一致させるための条件式。参考: https://leawind.github.io/Third-Person/en-US/?search=Item+Predicate"
+  },
+  "leawind_third_person.option_category.other": {
+    "en": "Other",
+    "ja": "その他"
+  },
+  "leawind_third_person.option_category.other.desc": {
+    "en": "Other configs not commonly used.",
+    "ja": "あまり使わないその他の設定。"
+  },
+  "leawind_third_person.option_category.smoothness": {
+    "en": "Smoothness",
+    "ja": "スムーズさ"
+  },
+  "leawind_third_person.option_category.smoothness.desc": {
+    "en": "Adjust smoothness effect",
+    "ja": "スムーズさの効果を調整する"
+  },
+  "leawind_third_person.option_group.adjusting_camera": {
+    "en": "When adjusting Camera",
+    "ja": "カメラ調整時"
+  },
+  "leawind_third_person.option_group.adjusting_camera.desc": {
+    "en": "By default, holding Z allows you to use the mouse to adjust the camera's offset and distance.",
+    "ja": "デフォルトでは、Zキーを押しながらマウスでカメラのオフセットと距離を調整できる。"
+  },
+  "leawind_third_person.option_group.aiming_mode": {
+    "en": "Aiming Mode",
+    "ja": "エイミングモード"
+  },
+  "leawind_third_person.option_group.aiming_mode.desc": {
+    "en": "When aiming with bow, crossbow, trident, etc.",
+    "ja": "弓・クロスボウ・トライデント等でエイミングしている時。"
+  },
+  "leawind_third_person.option_group.behavior_interacting": {
+    "en": "Player Rotation During Interaction",
+    "ja": "操作中のプレイヤーの向き"
+  },
+  "leawind_third_person.option_group.behavior_interacting.desc": {
+    "en": "How the player rotates when pressing the interact key (attack|use|select).",
+    "ja": "操作キー（攻撃|使用|選択）を押した時にプレイヤーがどう向きを変えるか。"
+  },
+  "leawind_third_person.option_group.camera_distance_adjustment": {
+    "en": "Camera Distance Factor Adjustment",
+    "ja": "カメラ距離係数の調整"
+  },
+  "leawind_third_person.option_group.camera_distance_adjustment.desc": {
+    "en": "Adjust the camera-to-player distance factor using the mouse wheel when holding specific keys in third-person mode. This setting determines the adjustment range.",
+    "ja": "三人称視点で特定のキーを押しながらマウスホイールでカメラとプレイヤーの距離係数を調整する。この設定は調整可能な範囲を決定する。"
+  },
+  "leawind_third_person.option_group.crosshair": {
+    "en": "Crosshair",
+    "ja": "照準"
+  },
+  "leawind_third_person.option_group.crosshair.desc": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.option_group.normal_mode": {
+    "en": "Normal Mode",
+    "ja": "通常モード"
+  },
+  "leawind_third_person.option_group.normal_mode.desc": {
+    "en": "When not aiming.",
+    "ja": "エイミングしていない時。"
+  },
+  "leawind_third_person.option_group.player_fade_out": {
+    "en": "Player Entity Fade Out",
+    "ja": "プレイヤーエンティティのフェードアウト"
+  },
+  "leawind_third_person.option_group.player_fade_out.desc": {
+    "en": "Fade out the player in tight spaces to avoid obstructing the view.",
+    "ja": "狭い空間で視界を遮らないよう、プレイヤーをフェードアウトさせる。"
+  },
+  "leawind_third_person.option_group.player_rotation": {
+    "en": "Player Entity Rotation",
+    "ja": "プレイヤーエンティティの回転"
+  },
+  "leawind_third_person.option_group.player_rotation.desc": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.text.description": {
+    "en": "A practical, smooth, feature-rich third-person mod.",
+    "ja": "実用的でスムーズ、機能豊富な三人称視点MOD。"
+  },
+  "leawind_third_person.text.placeholder": {
+    "en": "",
+    "ja": ""
+  },
+  "leawind_third_person.text.title": {
+    "en": "Leawind's Third Person",
+    "ja": "Leawind's Third Person"
+  },
+  "modmenu.descriptionTranslation.leawind_third_person": {
+    "en": "A practical, smooth, feature-rich third-person mod.",
+    "ja": "実用的でスムーズ、機能豊富な三人称視点MOD。"
+  },
+  "modmenu.nameTranslation.leawind_third_person": {
+    "en": "Leawind's Third Person",
+    "ja": "Leawind's Third Person"
+  }
+}

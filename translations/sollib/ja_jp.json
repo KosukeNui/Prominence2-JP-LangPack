@@ -1,0 +1,26 @@
+{
+  "gui.sollib.badge": {
+    "en": "Sol",
+    "ja": "Sol"
+  },
+  "gui.sollib.config.configs": {
+    "en": "Configs",
+    "ja": "設定一覧"
+  },
+  "gui.sollib.config.open": {
+    "en": "Open",
+    "ja": "開く"
+  },
+  "gui.sollib.config.reload": {
+    "en": "Reload",
+    "ja": "再読み込み"
+  },
+  "gui.sollib.config.reset": {
+    "en": "Reset",
+    "ja": "リセット"
+  },
+  "gui.sollib.config.save": {
+    "en": "Save",
+    "ja": "保存"
+  }
+}

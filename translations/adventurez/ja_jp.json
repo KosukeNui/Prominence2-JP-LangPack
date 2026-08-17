@@ -1,0 +1,742 @@
+{
+  "adventurez.advancements.blackstone_golem.description": {
+    "en": "Kill the Blackrocky Golem",
+    "ja": "ブラックストーンゴーレムを倒す"
+  },
+  "adventurez.advancements.blackstone_golem.title": {
+    "en": "Blackstone Golem",
+    "ja": "ブラックストーンゴーレム"
+  },
+  "adventurez.advancements.gilded_netherite_armor.description": {
+    "en": "Get a full suit of gilded netherite armor",
+    "ja": "金箔ネザライト装備一式を入手する"
+  },
+  "adventurez.advancements.gilded_netherite_armor.title": {
+    "en": "Fully Gilded Netherite Armor",
+    "ja": "フル金箔ネザライト装備"
+  },
+  "adventurez.advancements.the_eye.description": {
+    "en": "Kill the ruler of the End",
+    "ja": "エンドの支配者を倒す"
+  },
+  "adventurez.advancements.the_eye.title": {
+    "en": "The Eye",
+    "ja": "ジ・アイ"
+  },
+  "adventurez.advancements.void_shadow.description": {
+    "en": "Overcome the depths of the Void",
+    "ja": "ヴォイドの深淵を乗り越える"
+  },
+  "adventurez.advancements.void_shadow.title": {
+    "en": "Void Shadow",
+    "ja": "ヴォイドシャドウ"
+  },
+  "adventurez.container.shadowchest": {
+    "en": "Shadow Chest",
+    "ja": "シャドウチェスト"
+  },
+  "block.adventurez.chiseled_polished_blackstone_holder": {
+    "en": "Chiseled Polished Blackstone Holder",
+    "ja": "模様入り磨かれたブラックストーンのホルダー"
+  },
+  "block.adventurez.chiseled_polished_blackstone_holder.tooltip": {
+    "en": "§7Place 4 Blocks in Circle",
+    "ja": "§7ブロックを円形に4つ設置"
+  },
+  "block.adventurez.chiseled_polished_blackstone_holder.tooltip2": {
+    "en": "§7(With a radius of 5 Blocks)",
+    "ja": "§7（半径5ブロック）"
+  },
+  "block.adventurez.chiseled_polished_blackstone_holder.tooltip3": {
+    "en": "§7Put Gilded Blackstone Shards inside",
+    "ja": "§7金箔ブラックストーンの欠片を中に入れる"
+  },
+  "block.adventurez.piglin_flag": {
+    "en": "Piglin Flag",
+    "ja": "ピグリンの旗"
+  },
+  "block.adventurez.piglin_flag.tooltip": {
+    "en": "§7Charging Time (2:00)",
+    "ja": "§7充電時間 (2:00)"
+  },
+  "block.adventurez.piglin_flag.tooltip2": {
+    "en": "§7Fully Charged:",
+    "ja": "§7充電完了時:"
+  },
+  "block.adventurez.piglin_flag.tooltip3": {
+    "en": "§7Calms attacking Piglins when Player gets close",
+    "ja": "§7プレイヤーが近づくと襲ってくるピグリンを鎮める"
+  },
+  "block.adventurez.shadow_chest": {
+    "en": "Shadow Chest",
+    "ja": "シャドウチェスト"
+  },
+  "category.adventurez.keybind": {
+    "en": "AdventureZ Keybinds",
+    "ja": "AdventureZ キーバインド"
+  },
+  "death.attack.amethyst_shard": {
+    "en": "%1$s was pierced by shards",
+    "ja": "%1$sは破片に貫かれた"
+  },
+  "death.attack.fire_breath": {
+    "en": "%1$s burned to death by fire breath",
+    "ja": "%1$sはブレスの炎で焼き尽くされた"
+  },
+  "death.attack.rock": {
+    "en": "%1$s was crushed by a rock",
+    "ja": "%1$sは岩に押しつぶされた"
+  },
+  "death.attack.tiny_eye": {
+    "en": "%1$s was hit too hard by a tiny eye",
+    "ja": "%1$sは小さな目に強く打たれた"
+  },
+  "death.attack.void_bullet": {
+    "en": "%1$s got voided",
+    "ja": "%1$sはヴォイドに飲まれた"
+  },
+  "effect.adventurez.blackstoned_heart": {
+    "en": "Blackstoned",
+    "ja": "石化"
+  },
+  "effect.adventurez.fame": {
+    "en": "Fame",
+    "ja": "名声"
+  },
+  "effect.adventurez.withering": {
+    "en": "Withering",
+    "ja": "衰弱侵食"
+  },
+  "entity.adventurez.amethyst_golem": {
+    "en": "Amethyst Golem",
+    "ja": "アメジストゴーレム"
+  },
+  "entity.adventurez.amethyst_shard": {
+    "en": "Amethyst Shard",
+    "ja": "アメジストの破片"
+  },
+  "entity.adventurez.blackstone_golem": {
+    "en": "Blackstone Golem",
+    "ja": "ブラックストーンゴーレム"
+  },
+  "entity.adventurez.blaze_guardian": {
+    "en": "Blaze Guardian",
+    "ja": "ブレイズガーディアン"
+  },
+  "entity.adventurez.blaze_guardian_shield": {
+    "en": "Blaze Guardian Shield",
+    "ja": "ブレイズガーディアンのシールド"
+  },
+  "entity.adventurez.brown_fungus": {
+    "en": "Brown Fungus",
+    "ja": "茶色のキノコ"
+  },
+  "entity.adventurez.deer": {
+    "en": "Deer",
+    "ja": "シカ"
+  },
+  "entity.adventurez.desert_rhino": {
+    "en": "Desert Rhino",
+    "ja": "砂漠のサイ"
+  },
+  "entity.adventurez.dragon": {
+    "en": "Dragon",
+    "ja": "ドラゴン"
+  },
+  "entity.adventurez.ender_whale": {
+    "en": "Ender Whale",
+    "ja": "エンダークジラ"
+  },
+  "entity.adventurez.enderwarthog": {
+    "en": "Enderwarthog",
+    "ja": "エンダーイボイノシシ"
+  },
+  "entity.adventurez.fire_breath": {
+    "en": "Fire Breath",
+    "ja": "ファイアブレス"
+  },
+  "entity.adventurez.gilded_blackstone_shard": {
+    "en": "Gilded Blackstone Shard",
+    "ja": "金箔ブラックストーンの欠片"
+  },
+  "entity.adventurez.iguana": {
+    "en": "Iguana",
+    "ja": "イグアナ"
+  },
+  "entity.adventurez.mammoth": {
+    "en": "Mammoth",
+    "ja": "マンモス"
+  },
+  "entity.adventurez.mini_blackstone_golem": {
+    "en": "Mini Blackstone Golem",
+    "ja": "ミニブラックストーンゴーレム"
+  },
+  "entity.adventurez.necromancer": {
+    "en": "Withered Necromancer",
+    "ja": "衰弱したネクロマンサー"
+  },
+  "entity.adventurez.nightmare": {
+    "en": "Nightmare",
+    "ja": "ナイトメア"
+  },
+  "entity.adventurez.orc": {
+    "en": "Orc",
+    "ja": "オーク"
+  },
+  "entity.adventurez.piglin_beast": {
+    "en": "Piglin Beast",
+    "ja": "ピグリンビースト"
+  },
+  "entity.adventurez.red_fungus": {
+    "en": "Red Fungus",
+    "ja": "赤いキノコ"
+  },
+  "entity.adventurez.shaman": {
+    "en": "Shaman",
+    "ja": "シャーマン"
+  },
+  "entity.adventurez.skeleton_vanguard": {
+    "en": "Skeleton Vanguard",
+    "ja": "スケルトンヴァンガード"
+  },
+  "entity.adventurez.soul_reaper": {
+    "en": "Soul Reaper",
+    "ja": "ソウルリーパー"
+  },
+  "entity.adventurez.summoner": {
+    "en": "Summoner",
+    "ja": "サモナー"
+  },
+  "entity.adventurez.the_eye": {
+    "en": "The Eye",
+    "ja": "ジ・アイ"
+  },
+  "entity.adventurez.thrown_rock": {
+    "en": "Rock",
+    "ja": "岩"
+  },
+  "entity.adventurez.tiny_eye": {
+    "en": "Tiny Eye",
+    "ja": "小さな目"
+  },
+  "entity.adventurez.void_bullet": {
+    "en": "Void Bullet",
+    "ja": "ヴォイドの弾"
+  },
+  "entity.adventurez.void_cloud": {
+    "en": "Void Cloud",
+    "ja": "ヴォイドの雲"
+  },
+  "entity.adventurez.void_fragment": {
+    "en": "Void Fragment",
+    "ja": "ヴォイドフラグメント"
+  },
+  "entity.adventurez.void_orb": {
+    "en": "Void Orb",
+    "ja": "ヴォイドオーブ"
+  },
+  "entity.adventurez.void_shade": {
+    "en": "Void Shade",
+    "ja": "ヴォイドシェイド"
+  },
+  "entity.adventurez.void_shadow": {
+    "en": "Void Shadow",
+    "ja": "ヴォイドシャドウ"
+  },
+  "entity.adventurez.wither_puppet": {
+    "en": "Wither Puppet",
+    "ja": "ウィザーパペット"
+  },
+  "item.adventurez.blackstone_golem_arm": {
+    "en": "Blackstone's Arm",
+    "ja": "ブラックストーンの腕"
+  },
+  "item.adventurez.blackstone_golem_arm.tooltip": {
+    "en": "§7Hold Right Click to Charge Arm",
+    "ja": "§7右クリック長押しで腕をチャージ"
+  },
+  "item.adventurez.blackstone_golem_heart": {
+    "en": "Blackstone Golem Heart",
+    "ja": "ブラックストーンゴーレムの心臓"
+  },
+  "item.adventurez.blackstone_golem_heart.tooltip": {
+    "en": "§7Replace your own heart with it; Shift + Right click",
+    "ja": "§7自分の心臓と入れ替える; シフト+右クリック"
+  },
+  "item.adventurez.chorus_fruit_on_a_stick": {
+    "en": "Chorus Fruit on a Stick",
+    "ja": "棒付きコーラスフルーツ"
+  },
+  "item.adventurez.cooked_ender_whale_meat": {
+    "en": "Cooked Ender Whale Meat",
+    "ja": "焼いたエンダークジラの肉"
+  },
+  "item.adventurez.cooked_iguana_meat": {
+    "en": "Cooked Iguana Meat",
+    "ja": "焼いたイグアナの肉"
+  },
+  "item.adventurez.cooked_mammoth_meat": {
+    "en": "Cooked Mammoth Meat",
+    "ja": "焼いたマンモスの肉"
+  },
+  "item.adventurez.cooked_rhino_meat": {
+    "en": "Cooked Rhino Meat",
+    "ja": "焼いたサイの肉"
+  },
+  "item.adventurez.cooked_venison": {
+    "en": "Cooked Venison",
+    "ja": "焼いた鹿肉"
+  },
+  "item.adventurez.cooked_warthog_meat": {
+    "en": "Cooked Warthog Meat",
+    "ja": "焼いたイボイノシシの肉"
+  },
+  "item.adventurez.dragon_saddle": {
+    "en": "Dragon Saddle",
+    "ja": "ドラゴンのサドル"
+  },
+  "item.adventurez.enchanted_book.tooltip": {
+    "en": "§cOver Enchanted is incompatible with AdventureZ",
+    "ja": "§cOver EnchantedはAdventureZと互換性がありません"
+  },
+  "item.adventurez.enchanted_book.tooltip2": {
+    "en": "§cEnchanting feature of this book is disabled",
+    "ja": "§cこの本のエンチャント機能は無効化されています"
+  },
+  "item.adventurez.ender_flute": {
+    "en": "Ender Flute",
+    "ja": "エンダーフルート"
+  },
+  "item.adventurez.ender_flute.tooltip": {
+    "en": "§7Call nearby Ender Whales by playing it",
+    "ja": "§7演奏すると近くのエンダークジラを呼び寄せる"
+  },
+  "item.adventurez.ender_whale_meat": {
+    "en": "Ender Whale Meat",
+    "ja": "エンダークジラの肉"
+  },
+  "item.adventurez.ender_whale_skin": {
+    "en": "Ender Whale Skin",
+    "ja": "エンダークジラの皮"
+  },
+  "item.adventurez.gilded_blackstone_shard": {
+    "en": "Gilded Blackstone Shard",
+    "ja": "金箔ブラックストーンの欠片"
+  },
+  "item.adventurez.gilded_blackstone_shard.tooltip": {
+    "en": "§7Placeable in the Stone Holder",
+    "ja": "§7ストーンホルダーに設置可能"
+  },
+  "item.adventurez.gilded_netherite_armor.tooltip": {
+    "en": "§7Full Set Effect",
+    "ja": "§7フルセット効果"
+  },
+  "item.adventurez.gilded_netherite_armor.tooltip2": {
+    "en": "§7Activated when on fire",
+    "ja": "§7炎上時に発動"
+  },
+  "item.adventurez.gilded_netherite_armor.tooltip3": {
+    "en": "§9Fire Resistance (1:00)",
+    "ja": "§9耐火 (1:00)"
+  },
+  "item.adventurez.gilded_netherite_armor.tooltip4": {
+    "en": "§cRecharge (1:00)",
+    "ja": "§c再チャージ (1:00)"
+  },
+  "item.adventurez.gilded_netherite_boots": {
+    "en": "Gilded Netherite Boots",
+    "ja": "金箔ネザライトブーツ"
+  },
+  "item.adventurez.gilded_netherite_chestplate": {
+    "en": "Gilded Netherite Chestplate",
+    "ja": "金箔ネザライトチェストプレート"
+  },
+  "item.adventurez.gilded_netherite_fragment": {
+    "en": "Gilded Netherite Fragment",
+    "ja": "金箔ネザライトフラグメント"
+  },
+  "item.adventurez.gilded_netherite_fragment.tooltip": {
+    "en": "§7Upgrade Material for the Netherite Armor",
+    "ja": "§7ネザライト装備のアップグレード素材"
+  },
+  "item.adventurez.gilded_netherite_helmet": {
+    "en": "Gilded Netherite Helmet",
+    "ja": "金箔ネザライトヘルメット"
+  },
+  "item.adventurez.gilded_netherite_leggings": {
+    "en": "Gilded Netherite Leggings",
+    "ja": "金箔ネザライトレギンス"
+  },
+  "item.adventurez.gilded_upgrade": {
+    "en": "Gilded Upgrade",
+    "ja": "金箔アップグレード"
+  },
+  "item.adventurez.gilded_upgrade_smithing_template": {
+    "en": "Gilded Upgrade Smithing Template",
+    "ja": "金箔アップグレードスミステンプレート"
+  },
+  "item.adventurez.handbook": {
+    "en": "Handbook",
+    "ja": "手引書"
+  },
+  "item.adventurez.iguana_hide": {
+    "en": "Iguana Hide",
+    "ja": "イグアナの皮"
+  },
+  "item.adventurez.iguana_meat": {
+    "en": "Iguana Meat",
+    "ja": "イグアナの肉"
+  },
+  "item.adventurez.item_group": {
+    "en": "AdventureZ",
+    "ja": "AdventureZ"
+  },
+  "item.adventurez.ivory_arrow": {
+    "en": "Ivory Arrow",
+    "ja": "象牙の矢"
+  },
+  "item.adventurez.mammoth_fur": {
+    "en": "Mammoth Fur",
+    "ja": "マンモスの毛皮"
+  },
+  "item.adventurez.mammoth_meat": {
+    "en": "Mammoth Meat",
+    "ja": "マンモスの肉"
+  },
+  "item.adventurez.mammoth_tusk": {
+    "en": "Mammoth Tusk",
+    "ja": "マンモスの牙"
+  },
+  "item.adventurez.moreinfo.tooltip": {
+    "en": "§8Hold §6Shift §8For More Info",
+    "ja": "§8§6シフト§8を押すと詳細情報を表示"
+  },
+  "item.adventurez.orc_skin": {
+    "en": "Orc Skin",
+    "ja": "オークの皮"
+  },
+  "item.adventurez.patchouli_book.tooltip": {
+    "en": "§cPatchouli mod is missing",
+    "ja": "§cPatchouli MODが見つかりません"
+  },
+  "item.adventurez.prime_eye": {
+    "en": "Prime Eye",
+    "ja": "プライムアイ"
+  },
+  "item.adventurez.prime_eye.tooltip": {
+    "en": "§7Fill up at Smithing Table",
+    "ja": "§7金床で満たす"
+  },
+  "item.adventurez.raw_venison": {
+    "en": "Raw Venison",
+    "ja": "生の鹿肉"
+  },
+  "item.adventurez.rhino_leather": {
+    "en": "Rhino Leather",
+    "ja": "サイの革"
+  },
+  "item.adventurez.rhino_meat": {
+    "en": "Rhino Meat",
+    "ja": "サイの肉"
+  },
+  "item.adventurez.smithing_template.gilded_upgrade.additions_slot_description": {
+    "en": "Add Gilded Netherite Fragment",
+    "ja": "金箔ネザライトフラグメントを追加"
+  },
+  "item.adventurez.source_stone": {
+    "en": "Source Stone",
+    "ja": "ソースストーン"
+  },
+  "item.adventurez.source_stone.tooltip": {
+    "en": "§7Right click: Shoot bullet; +Shift: Phase trough blocks",
+    "ja": "§7右クリック: 弾を発射; +シフト: ブロックをすり抜ける"
+  },
+  "item.adventurez.spawn_amethyst_golem": {
+    "en": "Amethyst Golem Spawn Egg",
+    "ja": "アメジストゴーレムのスポーンエッグ"
+  },
+  "item.adventurez.spawn_blackstone_golem": {
+    "en": "Blackstone Golem Spawn Egg",
+    "ja": "ブラックストーンゴーレムのスポーンエッグ"
+  },
+  "item.adventurez.spawn_blaze_guardian": {
+    "en": "Blaze Guardian Spawn Egg",
+    "ja": "ブレイズガーディアンのスポーンエッグ"
+  },
+  "item.adventurez.spawn_brown_fungus": {
+    "en": "Brown Fungus Spawn Egg",
+    "ja": "茶色のキノコのスポーンエッグ"
+  },
+  "item.adventurez.spawn_deer": {
+    "en": "Deer Spawn Egg",
+    "ja": "シカのスポーンエッグ"
+  },
+  "item.adventurez.spawn_desert_rhino": {
+    "en": "Desert Rhino Spawn Egg",
+    "ja": "砂漠のサイのスポーンエッグ"
+  },
+  "item.adventurez.spawn_dragon": {
+    "en": "Dragon Spawn Egg",
+    "ja": "ドラゴンのスポーンエッグ"
+  },
+  "item.adventurez.spawn_ender_whale": {
+    "en": "Ender Whale Spawn Egg",
+    "ja": "エンダークジラのスポーンエッグ"
+  },
+  "item.adventurez.spawn_enderwarthog": {
+    "en": "Enderwarthog Spawn Egg",
+    "ja": "エンダーイボイノシシのスポーンエッグ"
+  },
+  "item.adventurez.spawn_iguana": {
+    "en": "Iguana Spawn Egg",
+    "ja": "イグアナのスポーンエッグ"
+  },
+  "item.adventurez.spawn_mammoth": {
+    "en": "Mammoth Spawn Egg",
+    "ja": "マンモスのスポーンエッグ"
+  },
+  "item.adventurez.spawn_mini_blackstone_golem": {
+    "en": "Mini Blackstone Golem Spawn Egg",
+    "ja": "ミニブラックストーンゴーレムのスポーンエッグ"
+  },
+  "item.adventurez.spawn_necromancer": {
+    "en": "Withered Necromancer Spawn Egg",
+    "ja": "衰弱したネクロマンサーのスポーンエッグ"
+  },
+  "item.adventurez.spawn_nightmare": {
+    "en": "Nightmare Spawn Egg",
+    "ja": "ナイトメアのスポーンエッグ"
+  },
+  "item.adventurez.spawn_orc": {
+    "en": "Orc Spawn Egg",
+    "ja": "オークのスポーンエッグ"
+  },
+  "item.adventurez.spawn_piglin_beast": {
+    "en": "Piglin Beast Spawn Egg",
+    "ja": "ピグリンビーストのスポーンエッグ"
+  },
+  "item.adventurez.spawn_red_fungus": {
+    "en": "Red Fungus Spawn Egg",
+    "ja": "赤いキノコのスポーンエッグ"
+  },
+  "item.adventurez.spawn_shaman": {
+    "en": "Shaman Spawn Egg",
+    "ja": "シャーマンのスポーンエッグ"
+  },
+  "item.adventurez.spawn_skeleton_vanguard": {
+    "en": "Skeleton Vanguard Spawn Egg",
+    "ja": "スケルトンヴァンガードのスポーンエッグ"
+  },
+  "item.adventurez.spawn_soul_reaper": {
+    "en": "Soul Reaper Spawn Egg",
+    "ja": "ソウルリーパーのスポーンエッグ"
+  },
+  "item.adventurez.spawn_summoner": {
+    "en": "Summoner Spawn Egg",
+    "ja": "サモナーのスポーンエッグ"
+  },
+  "item.adventurez.spawn_the_eye": {
+    "en": "The Eye Spawn Egg",
+    "ja": "ジ・アイのスポーンエッグ"
+  },
+  "item.adventurez.spawn_void_fragment": {
+    "en": "Void Fragment Spawn Egg",
+    "ja": "ヴォイドフラグメントのスポーンエッグ"
+  },
+  "item.adventurez.spawn_void_shade": {
+    "en": "Void Shade Spawn Egg",
+    "ja": "ヴォイドシェイドのスポーンエッグ"
+  },
+  "item.adventurez.spawn_void_shadow": {
+    "en": "Void Shadow Spawn Egg",
+    "ja": "ヴォイドシャドウのスポーンエッグ"
+  },
+  "item.adventurez.spawn_wither_puppet": {
+    "en": "Wither Puppet Spawn Egg",
+    "ja": "ウィザーパペットのスポーンエッグ"
+  },
+  "item.adventurez.warthog_meat": {
+    "en": "Warthog Meat",
+    "ja": "イボイノシシの肉"
+  },
+  "item.adventurez.warthog_shell_piece": {
+    "en": "Warthog Shell Piece",
+    "ja": "イボイノシシの甲殻片"
+  },
+  "item.minecraft.smithing_template.gilded_upgrade.applies_to": {
+    "en": "Netherite Armor",
+    "ja": "ネザライト装備"
+  },
+  "item.minecraft.smithing_template.gilded_upgrade.ingredients": {
+    "en": "Gilded Netherite Fragment",
+    "ja": "金箔ネザライトフラグメント"
+  },
+  "item.smithing_template.gilded_upgrade.base_slot_description": {
+    "en": "Add netherite armor",
+    "ja": "ネザライト装備を追加"
+  },
+  "key.adventurez.dragonfirebreath": {
+    "en": "Dragon Fire Breath",
+    "ja": "ドラゴンのファイアブレス"
+  },
+  "key.adventurez.dragonflydown": {
+    "en": "Dragon Fly Down",
+    "ja": "ドラゴンの降下"
+  },
+  "text.autoconfig.adventurez.category.misc": {
+    "en": "Misc Settings",
+    "ja": "その他の設定"
+  },
+  "text.autoconfig.adventurez.category.spawn_setting": {
+    "en": "Spawn Settings",
+    "ja": "スポーン設定"
+  },
+  "text.autoconfig.adventurez.option.allow_all_items_on_holder": {
+    "en": "Allow all items on holder",
+    "ja": "ホルダーへの全アイテム設置を許可"
+  },
+  "text.autoconfig.adventurez.option.allow_blackstone_golem_summoning": {
+    "en": "Allow Blackstone Golem Summoning Ritual",
+    "ja": "ブラックストーンゴーレム召喚儀式を許可"
+  },
+  "text.autoconfig.adventurez.option.allow_dragon_hatching": {
+    "en": "Allow Dragon Hatching",
+    "ja": "ドラゴンの孵化を許可"
+  },
+  "text.autoconfig.adventurez.option.allow_ender_dragon_nether_portal": {
+    "en": "Allow Dragon Nether Portal Usage",
+    "ja": "エンダードラゴンのネザーポータル使用を許可"
+  },
+  "text.autoconfig.adventurez.option.allow_extra_tooltips": {
+    "en": "Allow Extra Tooltips",
+    "ja": "追加ツールチップを許可"
+  },
+  "text.autoconfig.adventurez.option.allow_gilded_blackstone_shard_throw": {
+    "en": "Allow Gilded Blackstone Shard Throw",
+    "ja": "金箔ブラックストーンの欠片の投擲を許可"
+  },
+  "text.autoconfig.adventurez.option.allow_guardian_spawner_spawn": {
+    "en": "Allow Blaze Guardian Spawner Spawn",
+    "ja": "ブレイズガーディアンスポナーの生成を許可"
+  },
+  "text.autoconfig.adventurez.option.allow_other_dragon_hatching": {
+    "en": "Allow Other Dragon Hatching",
+    "ja": "他のドラゴンの孵化を許可"
+  },
+  "text.autoconfig.adventurez.option.allow_source_stone_tp": {
+    "en": "Allow Source Stone Teleport",
+    "ja": "ソースストーンのテレポートを許可"
+  },
+  "text.autoconfig.adventurez.option.allow_special_enchant_loot": {
+    "en": "Allow Special Enchant Loot",
+    "ja": "特殊エンチャントの戦利品を許可"
+  },
+  "text.autoconfig.adventurez.option.allow_the_eye_summoning": {
+    "en": "Allow The Eye Summoning Ritual",
+    "ja": "ジ・アイ召喚儀式を許可"
+  },
+  "text.autoconfig.adventurez.option.amethyst_golem_spawn_chance": {
+    "en": "Amethyst Golem Geode Spawn Chance",
+    "ja": "晶洞でのアメジストゴーレムの出現確率"
+  },
+  "text.autoconfig.adventurez.option.blaze_guardian_spawn_weight": {
+    "en": "Blaze Guardian Spawn Weight",
+    "ja": "ブレイズガーディアンのスポーン重み"
+  },
+  "text.autoconfig.adventurez.option.deer_spawn_weight": {
+    "en": "Deer Spawn Weight",
+    "ja": "シカのスポーン重み"
+  },
+  "text.autoconfig.adventurez.option.desert_rhino_spawn_weight": {
+    "en": "Desert Rhino Spawn Weight",
+    "ja": "砂漠のサイのスポーン重み"
+  },
+  "text.autoconfig.adventurez.option.desert_rhino_well_spawn_chance": {
+    "en": "Desert Rhino Well Spawn Chance",
+    "ja": "井戸での砂漠のサイの出現確率"
+  },
+  "text.autoconfig.adventurez.option.ender_whale_spawn_weight": {
+    "en": "Ender Whale Spawn Weight",
+    "ja": "エンダークジラのスポーン重み"
+  },
+  "text.autoconfig.adventurez.option.enderwarthog_spawn_weight": {
+    "en": "Enderwarthog Spawn Weight",
+    "ja": "エンダーイボイノシシのスポーン重み"
+  },
+  "text.autoconfig.adventurez.option.fungus_spawn_weight": {
+    "en": "Fungus Spawn Weight",
+    "ja": "キノコのスポーン重み"
+  },
+  "text.autoconfig.adventurez.option.gilded_netherite_armor_dodge_chance": {
+    "en": "Gilded Netherite Armor Dodge  Chance",
+    "ja": "金箔ネザライト装備の回避確率"
+  },
+  "text.autoconfig.adventurez.option.gilded_netherite_armor_effect_duration": {
+    "en": "Gilded Netherite Armor Effect Duration",
+    "ja": "金箔ネザライト装備の効果持続時間"
+  },
+  "text.autoconfig.adventurez.option.heavy_dragon_flight": {
+    "en": "Heavy Dragon Flight",
+    "ja": "重いドラゴン飛行"
+  },
+  "text.autoconfig.adventurez.option.iguana_spawn_weight": {
+    "en": "Iguana Spawn Weight",
+    "ja": "イグアナのスポーン重み"
+  },
+  "text.autoconfig.adventurez.option.mammoth_spawn_weight": {
+    "en": "Mammoth Spawn Weight",
+    "ja": "マンモスのスポーン重み"
+  },
+  "text.autoconfig.adventurez.option.mini_blackstone_golem_spawn_weight": {
+    "en": "Mini Blackstone Golem Spawn Weight",
+    "ja": "ミニブラックストーンゴーレムのスポーン重み"
+  },
+  "text.autoconfig.adventurez.option.necromancer_spawn_weight": {
+    "en": "Necromancer Spawn Weight",
+    "ja": "ネクロマンサーのスポーン重み"
+  },
+  "text.autoconfig.adventurez.option.nightmare_spawn_weight": {
+    "en": "Nightmare + Reaper Spawn Weight",
+    "ja": "ナイトメア＋リーパーのスポーン重み"
+  },
+  "text.autoconfig.adventurez.option.orc_spawn_weight": {
+    "en": "Orc Spawn Weight",
+    "ja": "オークのスポーン重み"
+  },
+  "text.autoconfig.adventurez.option.piglin_beast_attack_piglin_spawn_chance": {
+    "en": "Piglin Beast Attack Piglin Spawn Chance",
+    "ja": "ピグリンビーストによるピグリン襲撃出現確率"
+  },
+  "text.autoconfig.adventurez.option.piglin_beast_ore_spawn_chance": {
+    "en": "Piglin Beast Ore Spawn Chance",
+    "ja": "ピグリンビーストの鉱石出現確率"
+  },
+  "text.autoconfig.adventurez.option.resummoned_ender_dragon_drops_egg": {
+    "en": "Resummoned Ender Dragon Drops Egg",
+    "ja": "再召喚されたエンダードラゴンが卵をドロップする"
+  },
+  "text.autoconfig.adventurez.option.shaman_spawn_weight": {
+    "en": "Shaman Spawn Weight",
+    "ja": "シャーマンのスポーン重み"
+  },
+  "text.autoconfig.adventurez.option.stoned_heart_amplifier": {
+    "en": "Stoned Heart Amplifier",
+    "ja": "石化ハートの増幅値"
+  },
+  "text.autoconfig.adventurez.option.stoned_heart_duration": {
+    "en": "Stoned Heart Duration",
+    "ja": "石化ハートの持続時間"
+  },
+  "text.autoconfig.adventurez.option.summoner_thunder_spawn_chance": {
+    "en": "Summoner Thunder Spawn Chance",
+    "ja": "サモナーの落雷出現確率"
+  },
+  "text.autoconfig.adventurez.option.warthog_rare_chance": {
+    "en": "Enderwarthog Rare Chance",
+    "ja": "エンダーイボイノシシのレア出現率"
+  },
+  "text.autoconfig.adventurez.title": {
+    "en": "AdventureZ Config",
+    "ja": "AdventureZ 設定"
+  }
+}

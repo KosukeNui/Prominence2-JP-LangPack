@@ -1,0 +1,522 @@
+{
+  "attribute.name.generic.armor.desc": {
+    "en": "Increases physical damage reduction.",
+    "ja": "物理ダメージ軽減量を増加させる。"
+  },
+  "attribute.name.generic.armor_toughness.desc": {
+    "en": "Reduces the effectiveness of enemy armor reduction.",
+    "ja": "敵の防御力減少効果を弱める。"
+  },
+  "attribute.name.generic.attack_damage.desc": {
+    "en": "Physical damage dealt with a fully charged attack.",
+    "ja": "フルチャージ攻撃で与える物理ダメージ。"
+  },
+  "attribute.name.generic.attack_knockback.desc": {
+    "en": "How far your melee attacks knock back foes, in half-blocks.",
+    "ja": "近接攻撃で敵をノックバックさせる距離（0.5ブロック単位）。"
+  },
+  "attribute.name.generic.attack_speed.desc": {
+    "en": "How many fully charged attacks you can execute per second.",
+    "ja": "1秒間に実行できるフルチャージ攻撃の回数。"
+  },
+  "attribute.name.generic.knockback_resistance.desc": {
+    "en": "How much knockback you ignore.",
+    "ja": "ノックバックをどれだけ無視するか。"
+  },
+  "attribute.name.generic.luck.desc": {
+    "en": "Increases the likelihood of good things happening.",
+    "ja": "良いことが起こる確率を上昇させる。"
+  },
+  "attribute.name.generic.max_health.desc": {
+    "en": "How many hit points you can have.",
+    "ja": "保持できる体力の量。"
+  },
+  "attribute.name.generic.movement_speed.desc": {
+    "en": "Movement speed while walking.",
+    "ja": "歩行時の移動速度。"
+  },
+  "comment_id": {
+    "en": "Damage Sources",
+    "ja": "ダメージソース"
+  },
+  "death.attack.zenith_attributes:bleeding": {
+    "en": "%1$s bled out",
+    "ja": "%1$sは出血により力尽きた"
+  },
+  "death.attack.zenith_attributes:bleeding.item": {
+    "en": "%1$s bled out due to %2$s's %3$s",
+    "ja": "%1$sは%2$sの%3$sによる出血で力尽きた"
+  },
+  "death.attack.zenith_attributes:bleeding.player": {
+    "en": "%1$s bled out whilst trying to escape %2$s",
+    "ja": "%1$sは%2$sから逃げようとして出血により力尽きた"
+  },
+  "death.attack.zenith_attributes:cold_damage": {
+    "en": "%1$s was frozen to death",
+    "ja": "%1$sは凍死した"
+  },
+  "death.attack.zenith_attributes:cold_damage.item": {
+    "en": "%1$s was frozen to death by %2$s using %3$s",
+    "ja": "%1$sは%3$sを使った%2$sに凍死させられた"
+  },
+  "death.attack.zenith_attributes:cold_damage.player": {
+    "en": "%1$s was frozen to death whilst fighting %2$s",
+    "ja": "%1$sは%2$sとの戦いの中で凍死した"
+  },
+  "death.attack.zenith_attributes:current_hp_damage": {
+    "en": "%1$s was struck down",
+    "ja": "%1$sは打ち倒された"
+  },
+  "death.attack.zenith_attributes:current_hp_damage.item": {
+    "en": "%1$s was struck down by %2$s using %3$s",
+    "ja": "%1$sは%3$sを使った%2$sに打ち倒された"
+  },
+  "death.attack.zenith_attributes:current_hp_damage.player": {
+    "en": "%1$s was struck down whilst fighting %2$s",
+    "ja": "%1$sは%2$sとの戦いの中で打ち倒された"
+  },
+  "death.attack.zenith_attributes:detonation": {
+    "en": "%1$s was detonated by flame",
+    "ja": "%1$sは炎により爆発した"
+  },
+  "death.attack.zenith_attributes:detonation.item": {
+    "en": "%1$s was detonated by flame",
+    "ja": "%1$sは炎により爆発した"
+  },
+  "death.attack.zenith_attributes:detonation.player": {
+    "en": "%1$s was detonated by flame",
+    "ja": "%1$sは炎により爆発した"
+  },
+  "death.attack.zenith_attributes:fire_damage": {
+    "en": "%1$s was scorched to death",
+    "ja": "%1$sは焼き尽くされて死亡した"
+  },
+  "death.attack.zenith_attributes:fire_damage.item": {
+    "en": "%1$s was scorched to death by %2$s using %3$s",
+    "ja": "%1$sは%3$sを使った%2$sに焼き尽くされた"
+  },
+  "death.attack.zenith_attributes:fire_damage.player": {
+    "en": "%1$s was scorched to death whilst fighting %2$s",
+    "ja": "%1$sは%2$sとの戦いの中で焼き尽くされた"
+  },
+  "effect.minecraft.fire_resistance.desc": {
+    "en": "Makes you immune to fire damage.",
+    "ja": "炎によるダメージを無効化する。"
+  },
+  "effect.minecraft.instant_damage.desc": {
+    "en": "Instantly causes a bit of magic damage.",
+    "ja": "即座にわずかな魔法ダメージを与える。"
+  },
+  "effect.minecraft.instant_health.desc": {
+    "en": "Instantly restores a bit of your health.",
+    "ja": "即座に体力をわずかに回復する。"
+  },
+  "effect.minecraft.invisibility.desc": {
+    "en": "Makes you invisible, excluding equipment.",
+    "ja": "装備を除き、姿を透明にする。"
+  },
+  "effect.minecraft.jump_boost.desc": {
+    "en": "Increases jump height.",
+    "ja": "跳躍力を上昇させる。"
+  },
+  "effect.minecraft.night_vision.desc": {
+    "en": "Allows you to see in the dark.",
+    "ja": "暗闇でも視界が見えるようになる。"
+  },
+  "effect.minecraft.poison.desc": {
+    "en": "Periodically inflicts non-lethal damage.",
+    "ja": "定期的に致死性のないダメージを与える。"
+  },
+  "effect.minecraft.regeneration.desc": {
+    "en": "Causes you to regenerate health over time.",
+    "ja": "時間経過で体力を再生する。"
+  },
+  "effect.minecraft.water_breathing.desc": {
+    "en": "Causes you to be unable to drown.",
+    "ja": "溺れなくなる。"
+  },
+  "effect.zenith_attributes.bleeding": {
+    "en": "Bleeding",
+    "ja": "出血"
+  },
+  "effect.zenith_attributes.bleeding.desc": {
+    "en": "Inflicts damage every two seconds.",
+    "ja": "2秒ごとにダメージを与える。"
+  },
+  "effect.zenith_attributes.bleeding.description": {
+    "en": "Inflicts damage every two seconds.",
+    "ja": "2秒ごとにダメージを与える。"
+  },
+  "effect.zenith_attributes.detonation": {
+    "en": "Flaming Detonation",
+    "ja": "炎の爆発"
+  },
+  "effect.zenith_attributes.detonation.desc": {
+    "en": "On expiry, inflicts damage based on remaining fire ticks.",
+    "ja": "効果が切れる時、残っている炎上tick数に応じたダメージを与える。"
+  },
+  "effect.zenith_attributes.detonation.description": {
+    "en": "On expiry, inflicts damage based on remaining fire ticks.",
+    "ja": "効果が切れる時、残っている炎上tick数に応じたダメージを与える。"
+  },
+  "effect.zenith_attributes.flying": {
+    "en": "Flying",
+    "ja": "飛行"
+  },
+  "effect.zenith_attributes.flying.desc": {
+    "en": "Grants Creative Flight.",
+    "ja": "クリエイティブ飛行を付与する。"
+  },
+  "effect.zenith_attributes.flying.description": {
+    "en": "Grant Creative Flight.",
+    "ja": "クリエイティブ飛行を付与する。"
+  },
+  "effect.zenith_attributes.grievous": {
+    "en": "Grievous Wounds",
+    "ja": "重傷"
+  },
+  "effect.zenith_attributes.grievous.desc": {
+    "en": "Decreases healing received.",
+    "ja": "受けるHP回復量を低下させる。"
+  },
+  "effect.zenith_attributes.grievous.description": {
+    "en": "Decreases healing received.",
+    "ja": "受けるHP回復量を低下させる。"
+  },
+  "effect.zenith_attributes.knowledge": {
+    "en": "Ancient Knowledge",
+    "ja": "古の知識"
+  },
+  "effect.zenith_attributes.knowledge.desc": {
+    "en": "Increases experience gained from kills and blocks.",
+    "ja": "モブの討伐・ブロックの破壊で得られる経験値を増加させる。"
+  },
+  "effect.zenith_attributes.knowledge.description": {
+    "en": "Increases experience gained from kills and blocks.",
+    "ja": "モブの討伐・ブロックの破壊で得られる経験値を増加させる。"
+  },
+  "effect.zenith_attributes.sundering": {
+    "en": "Sundering",
+    "ja": "破砕"
+  },
+  "effect.zenith_attributes.sundering.desc": {
+    "en": "Increases damage received.",
+    "ja": "受けるダメージを増加させる。"
+  },
+  "effect.zenith_attributes.sundering.description": {
+    "en": "Increases damage received.",
+    "ja": "受けるダメージを増加させる。"
+  },
+  "effect.zenith_attributes.vitality": {
+    "en": "Bursting Vitality",
+    "ja": "みなぎる活力"
+  },
+  "effect.zenith_attributes.vitality.desc": {
+    "en": "Increases healing received.",
+    "ja": "受けるHP回復量を増加させる。"
+  },
+  "effect.zenith_attributes.vitality.description": {
+    "en": "Increases healing received.",
+    "ja": "受けるHP回復量を増加させる。"
+  },
+  "item.modifiers.both_hands": {
+    "en": "When Held:",
+    "ja": "手に持っている時:"
+  },
+  "porting_lib.block_reach.desc": {
+    "en": "How far you can interact with blocks, in blocks.",
+    "ja": "ブロックを操作できる距離（ブロック単位）。"
+  },
+  "porting_lib.entity_gravity.desc": {
+    "en": "Acceleration towrds the ground, in blocks/s²",
+    "ja": "地面方向への加速度（ブロック/秒²）"
+  },
+  "porting_lib.entity_reach.desc": {
+    "en": "How far you can interact with entities, in blocks.",
+    "ja": "エンティティを操作できる距離（ブロック単位）。"
+  },
+  "porting_lib.name_tag_distance.desc": {
+    "en": "How far away another player must be to see your name.",
+    "ja": "他のプレイヤーの名前が見える距離。"
+  },
+  "porting_lib.step_height_addition.desc": {
+    "en": "How many blocks you may step up without jumping.",
+    "ja": "ジャンプせずに登れる段差のブロック数。"
+  },
+  "porting_lib.swim_speed.desc": {
+    "en": "How fast you swim, relative to normal.",
+    "ja": "通常時と比較した水泳速度。"
+  },
+  "zenith_attributes.adv.base": {
+    "en": "[Entity: %s | Item: %s]",
+    "ja": "[エンティティ: %s | アイテム: %s]"
+  },
+  "zenith_attributes.adv.sharpness_bonus": {
+    "en": "[Sharp: +%s]",
+    "ja": "[鋭さ: +%s]"
+  },
+  "zenith_attributes.gui.addition": {
+    "en": "Addition: %s",
+    "ja": "加算: %s"
+  },
+  "zenith_attributes.gui.attributes": {
+    "en": "Attributes",
+    "ja": "ステータス"
+  },
+  "zenith_attributes.gui.base": {
+    "en": "Base: %s",
+    "ja": "基礎値: %s"
+  },
+  "zenith_attributes.gui.current": {
+    "en": "Current: %s",
+    "ja": "現在値: %s"
+  },
+  "zenith_attributes.gui.formula.base": {
+    "en": "Base",
+    "ja": "基礎値"
+  },
+  "zenith_attributes.gui.formula.value": {
+    "en": "Value",
+    "ja": "値"
+  },
+  "zenith_attributes.gui.max": {
+    "en": "Max: %s",
+    "ja": "最大値: %s"
+  },
+  "zenith_attributes.gui.min": {
+    "en": "Min: %s",
+    "ja": "最小値: %s"
+  },
+  "zenith_attributes.gui.modifiers": {
+    "en": "Modifiers",
+    "ja": "修正子"
+  },
+  "zenith_attributes.gui.multiply_base": {
+    "en": "Multiply Base: %s",
+    "ja": "基礎値倍率: %s"
+  },
+  "zenith_attributes.gui.multiply_total": {
+    "en": "Multiply Total: %s",
+    "ja": "合計倍率: %s"
+  },
+  "zenith_attributes.gui.no_modifiers": {
+    "en": "No Modifiers",
+    "ja": "修正子なし"
+  },
+  "zenith_attributes.gui.press_shift": {
+    "en": "Hold Shift for more info.",
+    "ja": "シフトを押すと詳細情報を表示。"
+  },
+  "zenith_attributes.gui.show_attributes": {
+    "en": "Show Attributes",
+    "ja": "ステータスを表示"
+  },
+  "zenith_attributes.modifier.bool": {
+    "en": "%s %s",
+    "ja": "%s %s"
+  },
+  "zenith_attributes.modifier.plus": {
+    "en": "+%s %s",
+    "ja": "+%s %s"
+  },
+  "zenith_attributes.modifier.take": {
+    "en": "-%s %s",
+    "ja": "-%s %s"
+  },
+  "zenith_attributes.value.boolean.disabled": {
+    "en": "Disabled",
+    "ja": "無効"
+  },
+  "zenith_attributes.value.boolean.enable": {
+    "en": "Enables",
+    "ja": "有効化"
+  },
+  "zenith_attributes.value.boolean.enabled": {
+    "en": "Enabled",
+    "ja": "有効"
+  },
+  "zenith_attributes.value.boolean.force_disable": {
+    "en": "Forcibly Disables",
+    "ja": "強制無効化"
+  },
+  "zenith_attributes.value.boolean.invalid": {
+    "en": "Invalid",
+    "ja": "無効な値"
+  },
+  "zenith_attributes.value.flat": {
+    "en": "%s",
+    "ja": "%s"
+  },
+  "zenith_attributes.value.percent": {
+    "en": "%s%%",
+    "ja": "%s%%"
+  },
+  "zenith_attributes:armor_pierce": {
+    "en": "Armor Pierce",
+    "ja": "アーマーピアス"
+  },
+  "zenith_attributes:armor_pierce.desc": {
+    "en": "Flat reduction to the target's armor value.",
+    "ja": "対象の防御力の値を固定量減少させる。"
+  },
+  "zenith_attributes:armor_shred": {
+    "en": "Armor Shred",
+    "ja": "アーマーシュレッド"
+  },
+  "zenith_attributes:armor_shred.desc": {
+    "en": "Percentage reduction to the target's armor value.",
+    "ja": "対象の防御力の値を割合で減少させる。"
+  },
+  "zenith_attributes:arrow_damage": {
+    "en": "Arrow Damage",
+    "ja": "矢のダメージ"
+  },
+  "zenith_attributes:arrow_damage.desc": {
+    "en": "Damage multiplier for arrows. Tridents are arrows.",
+    "ja": "矢のダメージ倍率。トライデントも矢として扱われる。"
+  },
+  "zenith_attributes:arrow_velocity": {
+    "en": "Arrow Velocity",
+    "ja": "矢の速度"
+  },
+  "zenith_attributes:arrow_velocity.desc": {
+    "en": "Speed multiplier for arrows. Arrow damage scales with velocity.",
+    "ja": "矢の速度倍率。矢のダメージは速度に応じて変動する。"
+  },
+  "zenith_attributes:cold_damage": {
+    "en": "Cold Damage",
+    "ja": "冷気ダメージ"
+  },
+  "zenith_attributes:cold_damage.desc": {
+    "en": "Bonus magic damage applied on melee attacks, and slows enemies hit.",
+    "ja": "近接攻撃時に追加の魔法ダメージを与え、命中した敵を鈍化させる。"
+  },
+  "zenith_attributes:creative_flight": {
+    "en": "Creative Flight",
+    "ja": "クリエイティブ飛行"
+  },
+  "zenith_attributes:creative_flight.desc": {
+    "en": "If you can fly as if in Creative Mode.",
+    "ja": "クリエイティブモードのように飛行できるかどうか。"
+  },
+  "zenith_attributes:crit_chance": {
+    "en": "Crit Chance",
+    "ja": "クリティカル率"
+  },
+  "zenith_attributes:crit_chance.desc": {
+    "en": "The chance any damage you deal critically strikes, dealing extra damage based on your Crit Damage.",
+    "ja": "与えるダメージがクリティカルヒットする確率。クリティカルダメージに応じて追加ダメージを与える。"
+  },
+  "zenith_attributes:crit_damage": {
+    "en": "Crit Damage",
+    "ja": "クリティカルダメージ"
+  },
+  "zenith_attributes:crit_damage.desc": {
+    "en": "Damage multiplier for critical hits, including vanilla jump crits.",
+    "ja": "クリティカルヒット（バニラのジャンプクリティカル含む）のダメージ倍率。"
+  },
+  "zenith_attributes:current_hp_damage": {
+    "en": "Current HP Damage",
+    "ja": "現在HPダメージ"
+  },
+  "zenith_attributes:current_hp_damage.desc": {
+    "en": "Bonus physical damage applied on melee attacks, based on the target's health.",
+    "ja": "対象の残り体力に応じて、近接攻撃時に追加の物理ダメージを与える。"
+  },
+  "zenith_attributes:dodge_chance": {
+    "en": "Dodge Chance",
+    "ja": "回避率"
+  },
+  "zenith_attributes:dodge_chance.desc": {
+    "en": "Chance to dodge a melee attack or a projectile.",
+    "ja": "近接攻撃や飛び道具を回避する確率。"
+  },
+  "zenith_attributes:draw_speed": {
+    "en": "Draw Speed",
+    "ja": "構え速度"
+  },
+  "zenith_attributes:draw_speed.desc": {
+    "en": "How fast you draw ranged weapons, such as bows, crossbows, or tridents.",
+    "ja": "弓・クロスボウ・トライデントなどの遠隔武器を構える速度。"
+  },
+  "zenith_attributes:elytra_flight": {
+    "en": "Elytra Flight",
+    "ja": "エリトラ飛行"
+  },
+  "zenith_attributes:elytra_flight.desc": {
+    "en": "If you can fly as if wearing an Elytra.",
+    "ja": "エリトラを装備しているかのように飛行できるかどうか。"
+  },
+  "zenith_attributes:experience_gained": {
+    "en": "Experience Gained",
+    "ja": "獲得経験値"
+  },
+  "zenith_attributes:experience_gained.desc": {
+    "en": "Multiplier on how much experience you gain from breaking blocks and killing mobs.",
+    "ja": "ブロックの破壊やモブの討伐で得られる経験値の倍率。"
+  },
+  "zenith_attributes:fire_damage": {
+    "en": "Fire Damage",
+    "ja": "炎ダメージ"
+  },
+  "zenith_attributes:fire_damage.desc": {
+    "en": "Bonus magic damage applied on melee attacks, and burns enemies hit.",
+    "ja": "近接攻撃時に追加の魔法ダメージを与え、命中した敵を炎上させる。"
+  },
+  "zenith_attributes:ghost_health": {
+    "en": "Ghost Health",
+    "ja": "ゴーストヘルス"
+  },
+  "zenith_attributes:ghost_health.desc": {
+    "en": "Not Yet Implemented",
+    "ja": "未実装"
+  },
+  "zenith_attributes:healing_received": {
+    "en": "Healing Received",
+    "ja": "受ける回復量"
+  },
+  "zenith_attributes:healing_received.desc": {
+    "en": "Multiplier on all incoming healing.",
+    "ja": "受ける全ての回復量の倍率。"
+  },
+  "zenith_attributes:life_steal": {
+    "en": "Life Steal",
+    "ja": "ライフスティール"
+  },
+  "zenith_attributes:life_steal.desc": {
+    "en": "Percentage of post-mitigation damage which will heal you.",
+    "ja": "軽減後ダメージのうち、自分を回復させる割合。"
+  },
+  "zenith_attributes:mining_speed": {
+    "en": "Mining Speed",
+    "ja": "採掘速度"
+  },
+  "zenith_attributes:mining_speed.desc": {
+    "en": "How fast you mine blocks, compared to normal.",
+    "ja": "通常時と比較したブロックの採掘速度。"
+  },
+  "zenith_attributes:overheal": {
+    "en": "Overheal",
+    "ja": "オーバーヒール"
+  },
+  "zenith_attributes:overheal.desc": {
+    "en": "Percentage of post-mitigation damage which will grant you an absorption shield.",
+    "ja": "軽減後ダメージのうち、衝撃吸収シールドを付与する割合。"
+  },
+  "zenith_attributes:prot_pierce": {
+    "en": "Protection Pierce",
+    "ja": "プロテクションピアス"
+  },
+  "zenith_attributes:prot_pierce.desc": {
+    "en": "Flat reduction to the target's protection point total.",
+    "ja": "対象の防御ポイント合計を固定量減少させる。"
+  },
+  "zenith_attributes:prot_shred": {
+    "en": "Protection Shred",
+    "ja": "プロテクションシュレッド"
+  },
+  "zenith_attributes:prot_shred.desc": {
+    "en": "Percentage reduction to the target's protection point total.",
+    "ja": "対象の防御ポイント合計を割合で減少させる。"
+  }
+}

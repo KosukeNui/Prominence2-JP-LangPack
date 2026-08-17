@@ -1,0 +1,470 @@
+{
+  "biome.rpg-minibosses.guild_hall": {
+    "en": "Guild Hideout",
+    "ja": "ギルドの隠れ家"
+  },
+  "block.rpg-minibosses.poster_jugg": {
+    "en": "Wanted Poster (Juggernaut)",
+    "ja": "指名手配ポスター（ジャガーノート）"
+  },
+  "block.rpg-minibosses.poster_mage": {
+    "en": "Wanted Poster (Fire Mage)",
+    "ja": "指名手配ポスター（ファイアメイジ）"
+  },
+  "block.rpg-minibosses.poster_merc": {
+    "en": "Wanted Poster (Mercenary)",
+    "ja": "指名手配ポスター（マーセナリー）"
+  },
+  "block.rpg-minibosses.poster_rogue": {
+    "en": "Wanted Poster (Rogue)",
+    "ja": "指名手配ポスター（ローグ）"
+  },
+  "block.rpg-minibosses.poster_templar": {
+    "en": "Wanted Poster (Templar)",
+    "ja": "指名手配ポスター（テンプラー）"
+  },
+  "effect.rpg-minibosses.arctic_armor": {
+    "en": "Arctic Armor",
+    "ja": "アークティックアーマー"
+  },
+  "effect.rpg-minibosses.dark_matter": {
+    "en": "Dark Matter",
+    "ja": "ダークマター"
+  },
+  "effect.rpg-minibosses.feather": {
+    "en": "Phoenix Down",
+    "ja": "フェニックスダウン"
+  },
+  "effect.rpg-minibosses.magus_barrier": {
+    "en": "Magus' Barrier",
+    "ja": "マグスのバリア"
+  },
+  "effect.rpg-minibosses.petrified": {
+    "en": "Petrified",
+    "ja": "石化"
+  },
+  "effect.rpg-minibosses.shrapnel": {
+    "en": "Shrapnel",
+    "ja": "破片"
+  },
+  "entity.rpg-minibosses.archmage_fire": {
+    "en": "Forsaken Fire Mage",
+    "ja": "見捨てられたファイアメイジ"
+  },
+  "entity.rpg-minibosses.archmage_fire.name.1": {
+    "en": "Dena Lorenni",
+    "ja": "デナ・ロレンニ"
+  },
+  "entity.rpg-minibosses.archmage_fire.name.2": {
+    "en": "Igna Phoenix",
+    "ja": "イグナ・フェニックス"
+  },
+  "entity.rpg-minibosses.archmage_fire.name.3": {
+    "en": "Minara Anemina",
+    "ja": "ミナラ・アネミナ"
+  },
+  "entity.rpg-minibosses.archmage_fire.name.4": {
+    "en": "Ultima Thule",
+    "ja": "ウルティマ・トゥーレ"
+  },
+  "entity.rpg-minibosses.dark_matter": {
+    "en": "Dark Orb",
+    "ja": "ダークオーブ"
+  },
+  "entity.rpg-minibosses.gemini_alpha": {
+    "en": "Gemini Alpha",
+    "ja": "ジェミニ・アルファ"
+  },
+  "entity.rpg-minibosses.gemini_beta": {
+    "en": "Gemini Beta",
+    "ja": "ジェミニ・ベータ"
+  },
+  "entity.rpg-minibosses.juggernaut": {
+    "en": "Forsaken Juggernaut",
+    "ja": "見捨てられたジャガーノート"
+  },
+  "entity.rpg-minibosses.juggernaut.name.1": {
+    "en": "Jonah Unchained",
+    "ja": "ジョナ・アンチェインド"
+  },
+  "entity.rpg-minibosses.juggernaut.name.2": {
+    "en": "Xandro Blooddrinker",
+    "ja": "ザンドロ・ブラッドドリンカー"
+  },
+  "entity.rpg-minibosses.juggernaut.name.3": {
+    "en": "Bolt Brownfur",
+    "ja": "ボルト・ブラウンファー"
+  },
+  "entity.rpg-minibosses.juggernaut.name.4": {
+    "en": "Damoi Tui",
+    "ja": "ダモイ・トゥイ"
+  },
+  "entity.rpg-minibosses.magus": {
+    "en": "Forsaken Magus",
+    "ja": "見捨てられたマグス"
+  },
+  "entity.rpg-minibosses.mercenary": {
+    "en": "Forsaken Mercenary",
+    "ja": "見捨てられたマーセナリー"
+  },
+  "entity.rpg-minibosses.mercenary.name.1": {
+    "en": "Armios Bell",
+    "ja": "アルミオス・ベル"
+  },
+  "entity.rpg-minibosses.mercenary.name.2": {
+    "en": "Zacharie Desmarais",
+    "ja": "ザカリー・デマレ"
+  },
+  "entity.rpg-minibosses.mercenary.name.3": {
+    "en": "Ainsley Varrich",
+    "ja": "エインズリー・ヴァリッチ"
+  },
+  "entity.rpg-minibosses.mercenary.name.4": {
+    "en": "Oyra Ona",
+    "ja": "オイラ・オナ"
+  },
+  "entity.rpg-minibosses.minor_archmage_fire": {
+    "en": "Lesser Fire Mage",
+    "ja": "下級ファイアメイジ"
+  },
+  "entity.rpg-minibosses.minor_archmage_fire.name.1": {
+    "en": "Dena Lorenni",
+    "ja": "デナ・ロレンニ"
+  },
+  "entity.rpg-minibosses.minor_archmage_fire.name.2": {
+    "en": "Igna Phoenix",
+    "ja": "イグナ・フェニックス"
+  },
+  "entity.rpg-minibosses.minor_archmage_fire.name.3": {
+    "en": "Minara Anemina",
+    "ja": "ミナラ・アネミナ"
+  },
+  "entity.rpg-minibosses.minor_archmage_fire.name.4": {
+    "en": "Ultima Thule",
+    "ja": "ウルティマ・トゥーレ"
+  },
+  "entity.rpg-minibosses.minor_juggernaut": {
+    "en": "Lesser Juggernaut",
+    "ja": "下級ジャガーノート"
+  },
+  "entity.rpg-minibosses.minor_juggernaut.name.1": {
+    "en": "Jonah Unchained",
+    "ja": "ジョナ・アンチェインド"
+  },
+  "entity.rpg-minibosses.minor_juggernaut.name.2": {
+    "en": "Xandro Blooddrinker",
+    "ja": "ザンドロ・ブラッドドリンカー"
+  },
+  "entity.rpg-minibosses.minor_juggernaut.name.3": {
+    "en": "Bolt Brownfur",
+    "ja": "ボルト・ブラウンファー"
+  },
+  "entity.rpg-minibosses.minor_juggernaut.name.4": {
+    "en": "Damoi Tui",
+    "ja": "ダモイ・トゥイ"
+  },
+  "entity.rpg-minibosses.minor_mercenary": {
+    "en": "Lesser Mercenary",
+    "ja": "下級マーセナリー"
+  },
+  "entity.rpg-minibosses.minor_mercenary.name.1": {
+    "en": "Armios Bell",
+    "ja": "アルミオス・ベル"
+  },
+  "entity.rpg-minibosses.minor_mercenary.name.2": {
+    "en": "Zacharie Desmarais",
+    "ja": "ザカリー・デマレ"
+  },
+  "entity.rpg-minibosses.minor_mercenary.name.3": {
+    "en": "Ainsley Varrich",
+    "ja": "エインズリー・ヴァリッチ"
+  },
+  "entity.rpg-minibosses.minor_mercenary.name.4": {
+    "en": "Oyra Ona",
+    "ja": "オイラ・オナ"
+  },
+  "entity.rpg-minibosses.minor_templar": {
+    "en": "Lesser Templar",
+    "ja": "下級テンプラー"
+  },
+  "entity.rpg-minibosses.minor_templar.name.1": {
+    "en": "Aurelio Voidsinger",
+    "ja": "アウレリオ・ヴォイドシンガー"
+  },
+  "entity.rpg-minibosses.minor_templar.name.2": {
+    "en": "Eoin Greyfur",
+    "ja": "エオン・グレイファー"
+  },
+  "entity.rpg-minibosses.minor_templar.name.3": {
+    "en": "Baracus Phraxisanct",
+    "ja": "バラカス・フラクシサンクト"
+  },
+  "entity.rpg-minibosses.minor_templar.name.4": {
+    "en": "Tinevin Highdove",
+    "ja": "ティネヴィン・ハイダヴ"
+  },
+  "entity.rpg-minibosses.minor_trickster": {
+    "en": "Lesser Rogue",
+    "ja": "下級ローグ"
+  },
+  "entity.rpg-minibosses.minor_trickster.name.1": {
+    "en": "Ash Lessard",
+    "ja": "アッシュ・レサード"
+  },
+  "entity.rpg-minibosses.minor_trickster.name.2": {
+    "en": "Ulysses Morvant",
+    "ja": "ユリシーズ・モルヴァン"
+  },
+  "entity.rpg-minibosses.minor_trickster.name.3": {
+    "en": "Thom Imperial",
+    "ja": "トム・インペリアル"
+  },
+  "entity.rpg-minibosses.minor_trickster.name.4": {
+    "en": "Ion Darkshroud",
+    "ja": "イオン・ダークシュラウド"
+  },
+  "entity.rpg-minibosses.templar": {
+    "en": "Forsaken Templar",
+    "ja": "見捨てられたテンプラー"
+  },
+  "entity.rpg-minibosses.templar.name.1": {
+    "en": "Aurelio Voidsinger ",
+    "ja": "アウレリオ・ヴォイドシンガー"
+  },
+  "entity.rpg-minibosses.templar.name.2": {
+    "en": "Eoin Greyfur",
+    "ja": "エオン・グレイファー"
+  },
+  "entity.rpg-minibosses.templar.name.3": {
+    "en": "Baracus Phraxisanct",
+    "ja": "バラカス・フラクシサンクト"
+  },
+  "entity.rpg-minibosses.templar.name.4": {
+    "en": "Tinevin Highdove",
+    "ja": "ティネヴィン・ハイダヴ"
+  },
+  "entity.rpg-minibosses.trickster": {
+    "en": "Forsaken Rogue",
+    "ja": "見捨てられたローグ"
+  },
+  "entity.rpg-minibosses.trickster.name.1": {
+    "en": "Ash Lessard",
+    "ja": "アッシュ・レサード"
+  },
+  "entity.rpg-minibosses.trickster.name.2": {
+    "en": "Ulysses Morvant",
+    "ja": "ユリシーズ・モルヴァン"
+  },
+  "entity.rpg-minibosses.trickster.name.3": {
+    "en": "Thom Imperial",
+    "ja": "トム・インペリアル"
+  },
+  "entity.rpg-minibosses.trickster.name.4": {
+    "en": "Ion Darkshroud",
+    "ja": "イオン・ダークシュラウド"
+  },
+  "item.rpg-minibosses.abberraths_hooves": {
+    "en": "Abberath's Hooves",
+    "ja": "アバラスの蹄"
+  },
+  "item.rpg-minibosses.filled_map.ancient_trials": {
+    "en": "Ancient Trial Explorer Map",
+    "ja": "古代の試練探検地図"
+  },
+  "item.rpg-minibosses.forsaken_archmage_fire_spawn_egg": {
+    "en": "Forsaken Fire Mage Spawn Egg",
+    "ja": "見捨てられたファイアメイジのスポーンエッグ"
+  },
+  "item.rpg-minibosses.forsaken_juggernaut_spawn_egg": {
+    "en": "Forsaken Juggernaut Spawn Egg",
+    "ja": "見捨てられたジャガーノートのスポーンエッグ"
+  },
+  "item.rpg-minibosses.forsaken_magus_spawn_egg": {
+    "en": "Forsaken Magus Spawn Egg",
+    "ja": "見捨てられたマグスのスポーンエッグ"
+  },
+  "item.rpg-minibosses.forsaken_mercenary_spawn_egg": {
+    "en": "Forsaken Mercenary Spawn Egg",
+    "ja": "見捨てられたマーセナリーのスポーンエッグ"
+  },
+  "item.rpg-minibosses.forsaken_minor_archmage_fire_spawn_egg": {
+    "en": "Lesser Fire Mage Spawn Egg",
+    "ja": "下級ファイアメイジのスポーンエッグ"
+  },
+  "item.rpg-minibosses.forsaken_minor_juggernaut_spawn_egg": {
+    "en": "Lesser Juggernaut Spawn Egg",
+    "ja": "下級ジャガーノートのスポーンエッグ"
+  },
+  "item.rpg-minibosses.forsaken_minor_mercenary_spawn_egg": {
+    "en": "Lesser Mercenary Spawn Egg",
+    "ja": "下級マーセナリーのスポーンエッグ"
+  },
+  "item.rpg-minibosses.forsaken_minor_templar_spawn_egg": {
+    "en": "Lesser Templar Spawn Egg",
+    "ja": "下級テンプラーのスポーンエッグ"
+  },
+  "item.rpg-minibosses.forsaken_minor_trickster_spawn_egg": {
+    "en": "Lesser Rogue Spawn Egg",
+    "ja": "下級ローグのスポーンエッグ"
+  },
+  "item.rpg-minibosses.forsaken_templar_spawn_egg": {
+    "en": "Forsaken Templar Spawn Egg",
+    "ja": "見捨てられたテンプラーのスポーンエッグ"
+  },
+  "item.rpg-minibosses.forsaken_trickster_spawn_egg": {
+    "en": "Forsaken Rogue Spawn Egg",
+    "ja": "見捨てられたローグのスポーンエッグ"
+  },
+  "item.rpg-minibosses.gemini_alpha_spawn_egg": {
+    "en": "Gemini Alpha Spawn Egg",
+    "ja": "ジェミニ・アルファのスポーンエッグ"
+  },
+  "item.rpg-minibosses.gemini_beta_spawn_egg": {
+    "en": "Gemini Beta Spawn Egg",
+    "ja": "ジェミニ・ベータのスポーンエッグ"
+  },
+  "item.rpg-minibosses.gemini_fragment": {
+    "en": "Gemini Fragment",
+    "ja": "ジェミニの欠片"
+  },
+  "item.rpg-minibosses.juggernaut_chest": {
+    "en": "Juggernaut Chestplate",
+    "ja": "ジャガーノートのチェストプレート"
+  },
+  "item.rpg-minibosses.juggernaut_feet": {
+    "en": "Juggernaut Boots",
+    "ja": "ジャガーノートのブーツ"
+  },
+  "item.rpg-minibosses.juggernaut_head": {
+    "en": "Juggernaut Helmet",
+    "ja": "ジャガーノートのヘルメット"
+  },
+  "item.rpg-minibosses.juggernaut_legs": {
+    "en": "Juggernaut Leggings",
+    "ja": "ジャガーノートのレギンス"
+  },
+  "item.rpg-minibosses.lavos_horn": {
+    "en": "Lavos' Horn",
+    "ja": "ラヴォスの角"
+  },
+  "item.rpg-minibosses.poster_jugg": {
+    "en": "Wanted Poster (Juggernaut)",
+    "ja": "指名手配ポスター（ジャガーノート）"
+  },
+  "item.rpg-minibosses.poster_mage": {
+    "en": "Wanted Poster (Fire Mage)",
+    "ja": "指名手配ポスター（ファイアメイジ）"
+  },
+  "item.rpg-minibosses.poster_merc": {
+    "en": "Wanted Poster (Mercenary)",
+    "ja": "指名手配ポスター（マーセナリー）"
+  },
+  "item.rpg-minibosses.poster_rogue": {
+    "en": "Wanted Poster (Rogue)",
+    "ja": "指名手配ポスター（ローグ）"
+  },
+  "item.rpg-minibosses.poster_templar": {
+    "en": "Wanted Poster (Templar)",
+    "ja": "指名手配ポスター（テンプラー）"
+  },
+  "item.rpg-minibosses.tabula_rasa": {
+    "en": "Tabula Rasa",
+    "ja": "タブラ・ラサ"
+  },
+  "item.rpg-minibosses.trickster_chest": {
+    "en": "Trickster Garb",
+    "ja": "トリックスターの衣"
+  },
+  "item.rpg-minibosses.trickster_feet": {
+    "en": "Trickster Boots",
+    "ja": "トリックスターのブーツ"
+  },
+  "item.rpg-minibosses.trickster_head": {
+    "en": "Trickster Hood",
+    "ja": "トリックスターのフード"
+  },
+  "item.rpg-minibosses.trickster_legs": {
+    "en": "Trickster Leggings",
+    "ja": "トリックスターのレギンス"
+  },
+  "item.rpg-minibosses.whispering_ice": {
+    "en": "Whispering Ice",
+    "ja": "囁く氷"
+  },
+  "itemGroup.rpg-minibosses.armors": {
+    "en": "ANARCHY Armors",
+    "ja": "ANARCHY 防具"
+  },
+  "itemGroup.rpg-minibosses.eggs": {
+    "en": "ANARCHY",
+    "ja": "ANARCHY"
+  },
+  "spell.rpg-minibosses.abberrath_nova.description": {
+    "en": "Release a Fire Nova every time you sprint 4 meters, dealing {damage} fire damage.",
+    "ja": "4メートルスプリントするたびにファイアノヴァを放出し、{damage}の炎ダメージを与える。"
+  },
+  "spell.rpg-minibosses.abberrath_nova.name": {
+    "en": "Abberath's Fury",
+    "ja": "アバラスの怒り"
+  },
+  "spell.rpg-minibosses.ice_storm.description": {
+    "en": "Conjure an Ice Storm over a target location, lasting 4 seconds. Each projectile deals {damage} Frost Damage.",
+    "ja": "対象地点にアイスストームを4秒間召喚する。投射物1つあたり{damage}の氷ダメージを与える。"
+  },
+  "spell.rpg-minibosses.ice_storm.name": {
+    "en": "Ice Storm",
+    "ja": "アイスストーム"
+  },
+  "stat.rpg-minibosses.benevolence": {
+    "en": "Benevolence",
+    "ja": "慈悲"
+  },
+  "stat.rpg-minibosses.infamy": {
+    "en": "Infamy",
+    "ja": "悪名"
+  },
+  "structure.ancient_trials.dungeon_trial": {
+    "en": "Ancient Trial Dungeon",
+    "ja": "古代の試練ダンジョン"
+  },
+  "structure.rpg-minibosses.desert_camp": {
+    "en": "Sandy Vagrant Camp",
+    "ja": "砂地の放浪者キャンプ"
+  },
+  "structure.rpg-minibosses.plains_camp": {
+    "en": "Pristine Vagrant Camp",
+    "ja": "清らかな放浪者キャンプ"
+  },
+  "structure.rpg-minibosses.snowy_camp": {
+    "en": "Snowy Vagrant Camp",
+    "ja": "雪の放浪者キャンプ"
+  },
+  "structure.rpg-minibosses.wanted": {
+    "en": "Wanted Board",
+    "ja": "指名手配掲示板"
+  },
+  "subtitles.rpg-minibosses.anticipation": {
+    "en": "Anticipation",
+    "ja": "予感"
+  },
+  "text.rpg-minibosses.abberraths_hooves": {
+    "en": "The Goat King's stampede turned all into ash.",
+    "ja": "山羊の王のスタンピードは全てを灰に変えた。"
+  },
+  "text.rpg-minibosses.petrified": {
+    "en": "This long forgotten adventurer seems to be petrified...",
+    "ja": "この長らく忘れられた冒険者は石化しているようだ…"
+  },
+  "text.rpg-minibosses.petrified2": {
+    "en": "Perhaps further investigation will do something...",
+    "ja": "さらに調べれば何かが起こるかもしれない…"
+  },
+  "text.rpg-minibosses.spare": {
+    "en": "Right-click to spare and recruit the adventurer",
+    "ja": "右クリックで冒険者を見逃し、仲間にする"
+  },
+  "text.rpg-minibosses.whispering_ice": {
+    "en": "Your darkest thoughts are the cracks through which The Nightmare crawls.",
+    "ja": "お前の最も暗い想いこそが、ナイトメアが這い出る亀裂となる。"
+  }
+}

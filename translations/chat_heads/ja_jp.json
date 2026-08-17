@@ -1,0 +1,148 @@
+{
+  "modmenu.descriptionTranslation.chat_heads": {
+    "en": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "en_changed": false,
+    "ja": "チャット相手を見て確認しましょう！\nチャットメッセージの横にプレイヤーの頭のアイコンを追加します。"
+  },
+  "text.autoconfig.chat_heads.option.detectNameAliases": {
+    "en": "Auto-detect Name Aliases",
+    "en_changed": false,
+    "ja": "エイリアスを自動検出する"
+  },
+  "text.autoconfig.chat_heads.option.detectNameAliases.@Tooltip": {
+    "en": "This will look for responses to /realname commands on\nEssentialsX servers and automatically add an alias for it.",
+    "en_changed": false,
+    "ja": "このオプションは、EssentialsXサーバー上で/realnameコマンドへの応答を検索し、自動的にエイリアスを追加します。"
+  },
+  "text.autoconfig.chat_heads.option.drawShadow": {
+    "en": "Render Shadow",
+    "ja": "影を描画"
+  },
+  "text.autoconfig.chat_heads.option.explanation": {
+    "en": "\"UUIDs\"? \"Heuristics\"?",
+    "en_changed": false,
+    "ja": "「UUID」?「ヒューリスティック」?"
+  },
+  "text.autoconfig.chat_heads.option.explanation.@Tooltip": {
+    "en": "Normally, servers tell us who sent a message,\ni.e. the sender's UUID. However, many servers do not.\nThey can even send fake UUIDs. In these cases we need to use\na heuristic, i.e. we guess by the message content.\nThis heuristic is not perfect, so it might mismatch heads.",
+    "en_changed": false,
+    "ja": "通常、サーバーはメッセージの送信者が誰なのか、\nつまり送信者のUUIDを伝えてくれます。\nしかし、そうでないサーバーもあり、偽のUUIDを伝えてくることもあります。\nその場合、ヒューリスティックを用いてメッセージ内容から推測する必要があります。\nこのヒューリスティックは完璧ではないため、アイコンが一致しないことがあります。"
+  },
+  "text.autoconfig.chat_heads.option.handleSystemMessages": {
+    "en": "Handle system messages",
+    "en_changed": false,
+    "ja": "システムメッセージの処理"
+  },
+  "text.autoconfig.chat_heads.option.handleSystemMessages.@Tooltip": {
+    "en": "Whether heads can be added to \"pure\" server messages.\nNote that many servers (e.g. running the FreedomChat plugin)\nturn player messages into server messages!\nOnly disable this option if you know what you are doing!",
+    "en_changed": false,
+    "ja": "頭を「純粋な」サーバーメッセージに追加するかどうかです。\n多くのサーバー（例えばFreedomChatプラグインを導入している場合）は\nプレイヤーメッセージをサーバーメッセージに変えてしまうことに注意してください！\nこのオプションを無効化するには何を行っているかを理解した場合のみにしてください！"
+  },
+  "text.autoconfig.chat_heads.option.nameAliases": {
+    "en": "Name Aliases",
+    "en_changed": false,
+    "ja": "ニックネーム"
+  },
+  "text.autoconfig.chat_heads.option.nameAliases.@Tooltip": {
+    "en": "Some servers allow setting nicknames which can't automatically be matched.\nHere you can manually match those nicknames to their profile name, like:\nnickname -> profilename",
+    "en_changed": false,
+    "ja": "自動的に一致させられないニックネームを設定できるサーバーもあります。\n以下のように、手動でニックネームをプロフィール名に対応させられます：\nニックネーム -> プロフィール名"
+  },
+  "text.autoconfig.chat_heads.option.offsetNonPlayerText": {
+    "en": "Offset non-player chat text",
+    "en_changed": false,
+    "ja": "プレイヤーのチャット以外のテキストを字下げ"
+  },
+  "text.autoconfig.chat_heads.option.offsetNonPlayerText.@Tooltip": {
+    "en": "All text will be aligned if enabled\nOnly applies to \"Before Line\" rendering",
+    "en_changed": false,
+    "ja": "有効にするとすべてのテキストの開始位置を揃えます"
+  },
+  "text.autoconfig.chat_heads.option.renderPosition": {
+    "en": "Render Position",
+    "en_changed": false,
+    "ja": "描画位置"
+  },
+  "text.autoconfig.chat_heads.option.renderPosition.@Tooltip": {
+    "en": "Where to render the chat heads\n\nNote: \"Before Name\" may be incompatible with certain mods.\nFor Caxton and Modern UI, \"Before Line\" will automatically be used.",
+    "en_changed": false,
+    "ja": "チャットの頭をどこに描画するか\n\n注意：「名前の前」は特定のmodと競合する可能性があります。\nCaxtonとModern UIでは、自動的に「行の前」が使用されます。"
+  },
+  "text.autoconfig.chat_heads.option.renderPosition.BEFORE_LINE": {
+    "en": "Before Line",
+    "en_changed": false,
+    "ja": "行の前"
+  },
+  "text.autoconfig.chat_heads.option.renderPosition.BEFORE_NAME": {
+    "en": "Before Name",
+    "en_changed": false,
+    "ja": "名前の前"
+  },
+  "text.autoconfig.chat_heads.option.senderDetection": {
+    "en": "Sender Detection",
+    "en_changed": false,
+    "ja": "送信者の識別"
+  },
+  "text.autoconfig.chat_heads.option.senderDetection.@Tooltip": {
+    "en": "For most servers \"UUID and heuristic\" works fine.\nIf the server sends fake UUIDs, \"Heuristic only\"\nhas to be used.",
+    "en_changed": false,
+    "ja": "ほとんどのサーバーでは「両方」でうまく機能します。\nサーバーが偽のUUIDを伝える場合には\n「ヒューリスティックのみ」を使用する必要があります。"
+  },
+  "text.autoconfig.chat_heads.option.senderDetection.HEURISTIC_ONLY": {
+    "en": "Heuristic only",
+    "en_changed": false,
+    "ja": "ヒューリスティックのみ"
+  },
+  "text.autoconfig.chat_heads.option.senderDetection.UUID_AND_HEURISTIC": {
+    "en": "UUID and heuristic",
+    "en_changed": false,
+    "ja": "両方"
+  },
+  "text.autoconfig.chat_heads.option.senderDetection.UUID_ONLY": {
+    "en": "UUID only",
+    "en_changed": false,
+    "ja": "UUIDのみ"
+  },
+  "text.autoconfig.chat_heads.option.smartHeuristics": {
+    "en": "Smart heuristics",
+    "en_changed": false,
+    "ja": "スマートヒューリスティック"
+  },
+  "text.autoconfig.chat_heads.option.smartHeuristics.@Tooltip": {
+    "en": "Turn off heuristics if the server is known to send UUIDs.\n(Applies to the \"UUID and heuristic\" sender detection)",
+    "en_changed": false,
+    "ja": "サーバーがUUIDを伝えることが既知の場合、\nヒューリスティックを無効にします。\n（送信者の識別が「両方」のときに適用されます。）"
+  },
+  "text.autoconfig.chat_heads.option.threeDeeNess": {
+    "en": "3Dness",
+    "ja": "立体感"
+  },
+  "text.autoconfig.chat_heads.option.threeDeeNess.@Tooltip": {
+    "en": "Renders the hat layer slightly bigger\nto make chat heads appear less flat.\nThis can cause some rendering issues.\nJoin a world to see a preview!",
+    "ja": "帽子レイヤーをわずかに大きく描画し、\nチャットヘッドが平坦に見えないようにします。\n描画に問題が発生する場合があります。\nワールドに参加してプレビューを確認してください！"
+  },
+  "text.autoconfig.chat_heads.title": {
+    "en": "Chat Heads",
+    "ja": "Chat Heads"
+  },
+  "text.chat_heads.config.error.cloth_config_curseforge_link": {
+    "en": "Open Cloth Config page on CurseForge",
+    "en_changed": false,
+    "ja": "CurseForgeでCloth Configのページを開く"
+  },
+  "text.chat_heads.config.error.cloth_config_modrinth_link": {
+    "en": "Open Cloth Config page on Modrinth",
+    "en_changed": false,
+    "ja": "ModrinthでCloth Configのページを開く"
+  },
+  "text.chat_heads.config.error.no_cloth_config": {
+    "en": "Cloth Config is not installed!",
+    "en_changed": false,
+    "ja": "Cloth Configがインストールされていません"
+  },
+  "text.chat_heads.config.error.title": {
+    "en": "Couldn't open config menu",
+    "en_changed": false,
+    "ja": "設定画面を開けません！"
+  }
+}

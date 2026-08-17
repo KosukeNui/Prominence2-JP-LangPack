@@ -1,0 +1,10 @@
+{
+  "selectWorld.cherishedworlds.favorite": {
+    "en": "Add to Favorites",
+    "ja": "お気に入りに追加"
+  },
+  "selectWorld.cherishedworlds.unfavorite": {
+    "en": "Remove from Favorites",
+    "ja": "お気に入りから削除"
+  }
+}

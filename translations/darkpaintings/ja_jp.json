@@ -1,0 +1,402 @@
+{
+  "comment_absolem": {
+    "en": "Paintings by Absolem Jackdaw",
+    "ja": "Paintings by Absolem Jackdaw"
+  },
+  "comment_axeonlotl": {
+    "en": "Paintings by Axeonlotl",
+    "ja": "Paintings by Axeonlotl"
+  },
+  "comment_darkhax": {
+    "en": "Paintings by Darkhax",
+    "ja": "Paintings by Darkhax"
+  },
+  "comment_furydev": {
+    "en": "Paintings by FuryDev",
+    "ja": "Paintings by FuryDev"
+  },
+  "comment_localization": {
+    "en": "Please do not localize comments, titles, or author names.",
+    "ja": "Please do not localize comments, titles, or author names."
+  },
+  "comment_mmg28rtt": {
+    "en": "Paintings by mmg28rtt",
+    "ja": "Paintings by mmg28rtt"
+  },
+  "comment_punpudle": {
+    "en": "Paintings by Punpudle",
+    "ja": "Paintings by Punpudle"
+  },
+  "comment_superkat32": {
+    "en": "Paintings by Superkat32",
+    "ja": "Paintings by Superkat32"
+  },
+  "comment_vydax": {
+    "en": "Paintings by VydaX",
+    "ja": "Paintings by VydaX"
+  },
+  "comment_wouter": {
+    "en": "Paintings by Wouter",
+    "ja": "Paintings by Wouter"
+  },
+  "painting.darkpaintings.a_distant_light.author": {
+    "en": "Wouter",
+    "ja": "Wouter"
+  },
+  "painting.darkpaintings.a_distant_light.title": {
+    "en": "A Distant Light",
+    "ja": "A Distant Light"
+  },
+  "painting.darkpaintings.acorn.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.acorn.title": {
+    "en": "Acorn",
+    "ja": "Acorn"
+  },
+  "painting.darkpaintings.afternoon_volcano.author": {
+    "en": "Axeonlotl",
+    "ja": "Axeonlotl"
+  },
+  "painting.darkpaintings.afternoon_volcano.title": {
+    "en": "Afternoon Volcano",
+    "ja": "Afternoon Volcano"
+  },
+  "painting.darkpaintings.antler_maze.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.antler_maze.title": {
+    "en": "Antler Maze",
+    "ja": "Antler Maze"
+  },
+  "painting.darkpaintings.bubbles.author": {
+    "en": "Wouter",
+    "ja": "Wouter"
+  },
+  "painting.darkpaintings.bubbles.title": {
+    "en": "Bubbles",
+    "ja": "Bubbles"
+  },
+  "painting.darkpaintings.chimnee.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.chimnee.title": {
+    "en": "Chimnee",
+    "ja": "Chimnee"
+  },
+  "painting.darkpaintings.cottage_by_the_river.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.cottage_by_the_river.title": {
+    "en": "Cottage By The River",
+    "ja": "Cottage By The River"
+  },
+  "painting.darkpaintings.crimson_taiga.author": {
+    "en": "Axeonlotl",
+    "ja": "Axeonlotl"
+  },
+  "painting.darkpaintings.crimson_taiga.title": {
+    "en": "Crimson Taiga",
+    "ja": "Crimson Taiga"
+  },
+  "painting.darkpaintings.daybreak.author": {
+    "en": "Darkhax",
+    "ja": "Darkhax"
+  },
+  "painting.darkpaintings.daybreak.title": {
+    "en": "Daybreak",
+    "ja": "Daybreak"
+  },
+  "painting.darkpaintings.enderman.author": {
+    "en": "Axeonlotl",
+    "ja": "Axeonlotl"
+  },
+  "painting.darkpaintings.enderman.title": {
+    "en": "EnderMan",
+    "ja": "EnderMan"
+  },
+  "painting.darkpaintings.fall_forest.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.fall_forest.title": {
+    "en": "Fall Forest",
+    "ja": "Fall Forest"
+  },
+  "painting.darkpaintings.foreck_skull.author": {
+    "en": "Foreck & Absolem Jackdaw",
+    "ja": "Foreck & Absolem Jackdaw"
+  },
+  "painting.darkpaintings.foreck_skull.title": {
+    "en": "Skull",
+    "ja": "Skull"
+  },
+  "painting.darkpaintings.hoot.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.hoot.title": {
+    "en": "Hoot",
+    "ja": "Hoot"
+  },
+  "painting.darkpaintings.in_the_air.author": {
+    "en": "Darkhax",
+    "ja": "Darkhax"
+  },
+  "painting.darkpaintings.in_the_air.title": {
+    "en": "In The Air",
+    "ja": "In The Air"
+  },
+  "painting.darkpaintings.kerstball.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.kerstball.title": {
+    "en": "Kerstball",
+    "ja": "Kerstball"
+  },
+  "painting.darkpaintings.last_dreams_at_candyland.author": {
+    "en": "Punpudle",
+    "ja": "Punpudle"
+  },
+  "painting.darkpaintings.last_dreams_at_candyland.title": {
+    "en": "Last Dreams at Candyland",
+    "ja": "Last Dreams at Candyland"
+  },
+  "painting.darkpaintings.lumberjack.author": {
+    "en": "Wouter",
+    "ja": "Wouter"
+  },
+  "painting.darkpaintings.lumberjack.title": {
+    "en": "Lumberjack",
+    "ja": "Lumberjack"
+  },
+  "painting.darkpaintings.mr_moon.author": {
+    "en": "Darkhax",
+    "ja": "Darkhax"
+  },
+  "painting.darkpaintings.mr_moon.title": {
+    "en": "Mr. Moon",
+    "ja": "Mr. Moon"
+  },
+  "painting.darkpaintings.nighttime_calico.author": {
+    "en": "Superkat32",
+    "ja": "Superkat32"
+  },
+  "painting.darkpaintings.nighttime_calico.title": {
+    "en": "Nighttime Calico",
+    "ja": "Nighttime Calico"
+  },
+  "painting.darkpaintings.oceanic_view.author": {
+    "en": "Axeonlotl",
+    "ja": "Axeonlotl"
+  },
+  "painting.darkpaintings.oceanic_view.title": {
+    "en": "Oceanic View",
+    "ja": "Oceanic View"
+  },
+  "painting.darkpaintings.omens_wing.author": {
+    "en": "Darkhax",
+    "ja": "Darkhax"
+  },
+  "painting.darkpaintings.omens_wing.title": {
+    "en": "Omens Wing",
+    "ja": "Omens Wing"
+  },
+  "painting.darkpaintings.planets.author": {
+    "en": "mmg28rtt",
+    "ja": "mmg28rtt"
+  },
+  "painting.darkpaintings.planets.title": {
+    "en": "Planets",
+    "ja": "Planets"
+  },
+  "painting.darkpaintings.pumkin.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.pumkin.title": {
+    "en": "Pumkin",
+    "ja": "Pumkin"
+  },
+  "painting.darkpaintings.salmon_run.author": {
+    "en": "Superkat32",
+    "ja": "Superkat32"
+  },
+  "painting.darkpaintings.salmon_run.title": {
+    "en": "Salmon Run",
+    "ja": "Salmon Run"
+  },
+  "painting.darkpaintings.santa_moon.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.santa_moon.title": {
+    "en": "Santa Moon",
+    "ja": "Santa Moon"
+  },
+  "painting.darkpaintings.scarlet_moon.author": {
+    "en": "Darkhax",
+    "ja": "Darkhax"
+  },
+  "painting.darkpaintings.scarlet_moon.title": {
+    "en": "Scarlet Moon",
+    "ja": "Scarlet Moon"
+  },
+  "painting.darkpaintings.seavibe.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.seavibe.title": {
+    "en": "Seavibe",
+    "ja": "Seavibe"
+  },
+  "painting.darkpaintings.shroom.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.shroom.title": {
+    "en": "Shroom",
+    "ja": "Shroom"
+  },
+  "painting.darkpaintings.silent_watcher.author": {
+    "en": "Darkhax",
+    "ja": "Darkhax"
+  },
+  "painting.darkpaintings.silent_watcher.title": {
+    "en": "Silent Watcher",
+    "ja": "Silent Watcher"
+  },
+  "painting.darkpaintings.sir_ramfrez_yarn_paradise.author": {
+    "en": "Punpudle",
+    "ja": "Punpudle"
+  },
+  "painting.darkpaintings.sir_ramfrez_yarn_paradise.title": {
+    "en": "Sir Ramirez's Yarn Paradise",
+    "ja": "Sir Ramirez's Yarn Paradise"
+  },
+  "painting.darkpaintings.skyblock.author": {
+    "en": "Darkhax",
+    "ja": "Darkhax"
+  },
+  "painting.darkpaintings.skyblock.title": {
+    "en": "Skyblock",
+    "ja": "Skyblock"
+  },
+  "painting.darkpaintings.snail_aboard.author": {
+    "en": "Superkat32",
+    "ja": "Superkat32"
+  },
+  "painting.darkpaintings.snail_aboard.title": {
+    "en": "Snail Aboard",
+    "ja": "Snail Aboard"
+  },
+  "painting.darkpaintings.snowman_scenery.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.snowman_scenery.title": {
+    "en": "Snowman Scenery",
+    "ja": "Snowman Scenery"
+  },
+  "painting.darkpaintings.summer_heat.author": {
+    "en": "Wouter",
+    "ja": "Wouter"
+  },
+  "painting.darkpaintings.summer_heat.title": {
+    "en": "Summer Heat",
+    "ja": "Summer Heat"
+  },
+  "painting.darkpaintings.sunset.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.sunset.title": {
+    "en": "Sunset",
+    "ja": "Sunset"
+  },
+  "painting.darkpaintings.tetromino.author": {
+    "en": "Darkhax",
+    "ja": "Darkhax"
+  },
+  "painting.darkpaintings.tetromino.title": {
+    "en": "Tetromino",
+    "ja": "Tetromino"
+  },
+  "painting.darkpaintings.the_most_sweet_candy.author": {
+    "en": "Punpudle",
+    "ja": "Punpudle"
+  },
+  "painting.darkpaintings.the_most_sweet_candy.title": {
+    "en": "The Most Sweet Candy",
+    "ja": "The Most Sweet Candy"
+  },
+  "painting.darkpaintings.the_secret_neighborhood.author": {
+    "en": "Punpudle",
+    "ja": "Punpudle"
+  },
+  "painting.darkpaintings.the_secret_neighborhood.title": {
+    "en": "The Secret Neighborhood",
+    "ja": "The Secret Neighborhood"
+  },
+  "painting.darkpaintings.the_tower.author": {
+    "en": "Wouter",
+    "ja": "Wouter"
+  },
+  "painting.darkpaintings.the_tower.title": {
+    "en": "The Tower",
+    "ja": "The Tower"
+  },
+  "painting.darkpaintings.the_wheel.author": {
+    "en": "VydaX",
+    "ja": "VydaX"
+  },
+  "painting.darkpaintings.the_wheel.title": {
+    "en": "The Wheel",
+    "ja": "The Wheel"
+  },
+  "painting.darkpaintings.turkey.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.turkey.title": {
+    "en": "Turkey",
+    "ja": "Turkey"
+  },
+  "painting.darkpaintings.village.author": {
+    "en": "FuryDev",
+    "ja": "FuryDev"
+  },
+  "painting.darkpaintings.village.title": {
+    "en": "Village",
+    "ja": "Village"
+  },
+  "painting.darkpaintings.watching_the_sunset.author": {
+    "en": "Axeonlotl",
+    "ja": "Axeonlotl"
+  },
+  "painting.darkpaintings.watching_the_sunset.title": {
+    "en": "Watching The Sunset",
+    "ja": "Watching The Sunset"
+  },
+  "painting.darkpaintings.waterway.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.waterway.title": {
+    "en": "Waterway",
+    "ja": "Waterway"
+  },
+  "painting.darkpaintings.whale_dream.author": {
+    "en": "Absolem Jackdaw",
+    "ja": "Absolem Jackdaw"
+  },
+  "painting.darkpaintings.whale_dream.title": {
+    "en": "Whale Dream",
+    "ja": "Whale Dream"
+  }
+}

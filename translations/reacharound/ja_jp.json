@@ -1,0 +1,166 @@
+{
+  "reacharound.config": {
+    "en": "Reacharound Config",
+    "ja": "Reacharound 設定"
+  },
+  "reacharound.config.animation": {
+    "en": "Animation",
+    "ja": "アニメーション"
+  },
+  "reacharound.config.animation.duration": {
+    "en": "Duration",
+    "ja": "持続時間"
+  },
+  "reacharound.config.animation.fadeInterpolation": {
+    "en": "Fade Interpolation",
+    "ja": "フェード補間"
+  },
+  "reacharound.config.animation.interpolation": {
+    "en": "Move Interpolation",
+    "ja": "移動補間"
+  },
+  "reacharound.config.animation.interpolation.cubic": {
+    "en": "Cubic",
+    "ja": "三次"
+  },
+  "reacharound.config.animation.interpolation.linear": {
+    "en": "Linear",
+    "ja": "線形"
+  },
+  "reacharound.config.animation.interpolation.none": {
+    "en": "None",
+    "ja": "なし"
+  },
+  "reacharound.config.animation.interpolation.quadratic": {
+    "en": "Quadratic",
+    "ja": "二次"
+  },
+  "reacharound.config.indicator.axis": {
+    "en": "Axis",
+    "ja": "軸"
+  },
+  "reacharound.config.indicator.axis.both": {
+    "en": "Both",
+    "ja": "両方"
+  },
+  "reacharound.config.indicator.axis.horizontal": {
+    "en": "Horizontal",
+    "ja": "水平"
+  },
+  "reacharound.config.indicator.axis.vertical": {
+    "en": "Vertical",
+    "ja": "垂直"
+  },
+  "reacharound.config.indicator.color": {
+    "en": "Color 2D",
+    "ja": "色 2D"
+  },
+  "reacharound.config.indicator.colorObstructed": {
+    "en": "Color 2D (Obstructed)",
+    "ja": "色 2D（遮蔽時）"
+  },
+  "reacharound.config.indicator.colorOutline": {
+    "en": "Color 3D Outline",
+    "ja": "色 3D 輪郭"
+  },
+  "reacharound.config.indicator.colorOutlineObstructed": {
+    "en": "Color 3D Outline (Obstructed)",
+    "ja": "色 3D 輪郭（遮蔽時）"
+  },
+  "reacharound.config.indicator.colorSolid": {
+    "en": "Color 3D Solid",
+    "ja": "色 3D 塗りつぶし"
+  },
+  "reacharound.config.indicator.colorSolidObstructed": {
+    "en": "Color 3D Solid (Obstructed)",
+    "ja": "色 3D 塗りつぶし（遮蔽時）"
+  },
+  "reacharound.config.indicator.disabled": {
+    "en": "Disabled",
+    "ja": "無効"
+  },
+  "reacharound.config.indicator.enabled": {
+    "en": "Enabled",
+    "ja": "有効"
+  },
+  "reacharound.config.indicator.horizontal": {
+    "en": "Custom Horizontal Indicator",
+    "ja": "カスタム水平インジケーター"
+  },
+  "reacharound.config.indicator.offhand": {
+    "en": "Allow placing with Offhand",
+    "ja": "サブハンドでの設置を許可"
+  },
+  "reacharound.config.indicator.offsetX": {
+    "en": "Offset X",
+    "ja": "Xオフセット"
+  },
+  "reacharound.config.indicator.offsetY": {
+    "en": "Offset Y",
+    "ja": "Yオフセット"
+  },
+  "reacharound.config.indicator.render2d": {
+    "en": "Render 2D",
+    "ja": "2D描画"
+  },
+  "reacharound.config.indicator.render3d": {
+    "en": "Render 3D",
+    "ja": "3D描画"
+  },
+  "reacharound.config.indicator.style2d": {
+    "en": "Style",
+    "ja": "スタイル"
+  },
+  "reacharound.config.indicator.style2d.custom": {
+    "en": "Custom",
+    "ja": "カスタム"
+  },
+  "reacharound.config.indicator.style2d.default": {
+    "en": "Default",
+    "ja": "デフォルト"
+  },
+  "reacharound.config.indicator.style2d.quark": {
+    "en": "Quark",
+    "ja": "Quark"
+  },
+  "reacharound.config.indicator.style3d": {
+    "en": "Style",
+    "ja": "スタイル"
+  },
+  "reacharound.config.indicator.style3d.both": {
+    "en": "Both",
+    "ja": "両方"
+  },
+  "reacharound.config.indicator.style3d.outline": {
+    "en": "Outline",
+    "ja": "輪郭"
+  },
+  "reacharound.config.indicator.style3d.solid": {
+    "en": "Solid",
+    "ja": "塗りつぶし"
+  },
+  "reacharound.config.indicator.vertical": {
+    "en": "Custom Vertical Indicator",
+    "ja": "カスタム垂直インジケーター"
+  },
+  "reacharound.config.indicator2d": {
+    "en": "Indicator 2D",
+    "ja": "インジケーター 2D"
+  },
+  "reacharound.config.indicator3d": {
+    "en": "Indicator 3D",
+    "ja": "インジケーター 3D"
+  },
+  "reacharound.config.options": {
+    "en": "Options",
+    "ja": "オプション"
+  },
+  "reacharound.keybinding.category": {
+    "en": "Reacharound",
+    "ja": "Reacharound"
+  },
+  "reacharound.keybinding.toggle": {
+    "en": "Toggle Reacharound",
+    "ja": "Reacharoundを切り替え"
+  }
+}

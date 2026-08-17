@@ -1,0 +1,1216 @@
+{
+  "ametrine_armor.description": {
+    "en": "Set Bonus: Arcane Aura %s",
+    "ja": "セットボーナス: 秘術のオーラ %s"
+  },
+  "ametrine_tool.description": {
+    "en": "Levitates enemy on hit.",
+    "ja": "攻撃時に敵を浮遊させる。"
+  },
+  "aquamarine_armor.description": {
+    "en": "Set Bonus: Ice Shield %s",
+    "ja": "セットボーナス: 氷のシールド %s"
+  },
+  "aquamarine_tool.description": {
+    "en": "Freezes enemy on hit.",
+    "ja": "攻撃時に敵を凍結させる。"
+  },
+  "block.mythicupgrades.ametrine_block": {
+    "en": "Block of Ametrine",
+    "ja": "アメトリンブロック"
+  },
+  "block.mythicupgrades.ametrine_crystal_block": {
+    "en": "Block of Ametrine Crystal",
+    "ja": "アメトリンクリスタルブロック"
+  },
+  "block.mythicupgrades.ametrine_crystal_cluster": {
+    "en": "Ametrine Crystal Cluster",
+    "ja": "アメトリンクリスタルの塊"
+  },
+  "block.mythicupgrades.ametrine_ore": {
+    "en": "Ametrine Ore",
+    "ja": "アメトリン鉱石"
+  },
+  "block.mythicupgrades.aquamarine_block": {
+    "en": "Block of Aquamarine",
+    "ja": "アクアマリンブロック"
+  },
+  "block.mythicupgrades.aquamarine_crystal_block": {
+    "en": "Block of Aquamarine Crystal",
+    "ja": "アクアマリンクリスタルブロック"
+  },
+  "block.mythicupgrades.aquamarine_crystal_cluster": {
+    "en": "Aquamarine Crystal Cluster",
+    "ja": "アクアマリンクリスタルの塊"
+  },
+  "block.mythicupgrades.aquamarine_ore": {
+    "en": "Aquamarine Ore",
+    "ja": "アクアマリン鉱石"
+  },
+  "block.mythicupgrades.deepslate_aquamarine_ore": {
+    "en": "Deepslate Aquamarine Ore",
+    "ja": "深層岩アクアマリン鉱石"
+  },
+  "block.mythicupgrades.deepslate_peridot_ore": {
+    "en": "Deepslate Peridot Ore",
+    "ja": "深層岩ペリドット鉱石"
+  },
+  "block.mythicupgrades.deepslate_sapphire_ore": {
+    "en": "Deepslate Sapphire Ore",
+    "ja": "深層岩サファイア鉱石"
+  },
+  "block.mythicupgrades.deepslate_topaz_ore": {
+    "en": "Deepslate Topaz Ore",
+    "ja": "深層岩トパーズ鉱石"
+  },
+  "block.mythicupgrades.jade_block": {
+    "en": "Block of Jade",
+    "ja": "ヒスイブロック"
+  },
+  "block.mythicupgrades.jade_crystal_block": {
+    "en": "Block of Jade Crystal",
+    "ja": "ヒスイクリスタルブロック"
+  },
+  "block.mythicupgrades.jade_crystal_cluster": {
+    "en": "Jade Crystal Cluster",
+    "ja": "ヒスイクリスタルの塊"
+  },
+  "block.mythicupgrades.jade_ore": {
+    "en": "Jade Ore",
+    "ja": "ヒスイ鉱石"
+  },
+  "block.mythicupgrades.necoium_block": {
+    "en": "Block of Necoium",
+    "ja": "ネコイウムブロック"
+  },
+  "block.mythicupgrades.necoium_ore": {
+    "en": "Necoium Ore",
+    "ja": "ネコイウム鉱石"
+  },
+  "block.mythicupgrades.peridot_block": {
+    "en": "Block of Peridot",
+    "ja": "ペリドットブロック"
+  },
+  "block.mythicupgrades.peridot_crystal_block": {
+    "en": "Block of Peridot Crystal",
+    "ja": "ペリドットクリスタルブロック"
+  },
+  "block.mythicupgrades.peridot_crystal_cluster": {
+    "en": "Peridot Crystal Cluster",
+    "ja": "ペリドットクリスタルの塊"
+  },
+  "block.mythicupgrades.peridot_ore": {
+    "en": "Peridot Ore",
+    "ja": "ペリドット鉱石"
+  },
+  "block.mythicupgrades.raw_necoium_block": {
+    "en": "Block of Raw Necoium",
+    "ja": "ネコイウムの原石ブロック"
+  },
+  "block.mythicupgrades.ruby_block": {
+    "en": "Block of Ruby",
+    "ja": "ルビーブロック"
+  },
+  "block.mythicupgrades.ruby_crystal_block": {
+    "en": "Block of Ruby Crystal",
+    "ja": "ルビークリスタルブロック"
+  },
+  "block.mythicupgrades.ruby_crystal_cluster": {
+    "en": "Ruby Crystal Cluster",
+    "ja": "ルビークリスタルの塊"
+  },
+  "block.mythicupgrades.ruby_ore": {
+    "en": "Ruby Ore",
+    "ja": "ルビー鉱石"
+  },
+  "block.mythicupgrades.sapphire_block": {
+    "en": "Block of Sapphire",
+    "ja": "サファイアブロック"
+  },
+  "block.mythicupgrades.sapphire_crystal_block": {
+    "en": "Block of Sapphire Crystal",
+    "ja": "サファイアクリスタルブロック"
+  },
+  "block.mythicupgrades.sapphire_crystal_cluster": {
+    "en": "Sapphire Crystal Cluster",
+    "ja": "サファイアクリスタルの塊"
+  },
+  "block.mythicupgrades.sapphire_ore": {
+    "en": "Sapphire Ore",
+    "ja": "サファイア鉱石"
+  },
+  "block.mythicupgrades.topaz_block": {
+    "en": "Block of Topaz",
+    "ja": "トパーズブロック"
+  },
+  "block.mythicupgrades.topaz_crystal_block": {
+    "en": "Block of Topaz Crystal",
+    "ja": "トパーズクリスタルブロック"
+  },
+  "block.mythicupgrades.topaz_crystal_cluster": {
+    "en": "Topaz Crystal Cluster",
+    "ja": "トパーズクリスタルの塊"
+  },
+  "block.mythicupgrades.topaz_ore": {
+    "en": "Topaz Ore",
+    "ja": "トパーズ鉱石"
+  },
+  "death.attack.deflecting": {
+    "en": "%s has received enough deflected damage from %s to pass away.",
+    "ja": "%sは%sから反射されたダメージを受けて命を落とした。"
+  },
+  "death.attack.deflecting.item": {
+    "en": "%s has received enough deflected damage from %s to pass away with help of %s.",
+    "ja": "%sは%sから%sの助けを借りて反射されたダメージを受けて命を落とした。"
+  },
+  "death.attack.percentage": {
+    "en": "%s has received enough magic percentage damage to pass away while fighting with %s.",
+    "ja": "%sは%sとの戦闘で割合魔法ダメージを受けて命を落とした。"
+  },
+  "death.attack.percentage.item": {
+    "en": "%s has received enough magic percentage damage to pass away while fighting with %s holding %s.",
+    "ja": "%sは%sを持った%sとの戦闘で割合魔法ダメージを受けて命を落とした。"
+  },
+  "defaultArmorTooltip.description": {
+    "en": "Wear full set of armor to gain power-ups!",
+    "ja": "フルセットの防具を装備してパワーアップを得よう！"
+  },
+  "effect.mythicupgrades.arcane_aura": {
+    "en": "Arcane Aura",
+    "ja": "秘術のオーラ"
+  },
+  "effect.mythicupgrades.bouncer": {
+    "en": "Bouncer",
+    "ja": "バウンサー"
+  },
+  "effect.mythicupgrades.damage_deflection": {
+    "en": "Damage Deflection",
+    "ja": "ダメージ反射"
+  },
+  "effect.mythicupgrades.freeze": {
+    "en": "Freeze",
+    "ja": "凍結"
+  },
+  "effect.mythicupgrades.ice_shield": {
+    "en": "Ice Shield",
+    "ja": "氷のシールド"
+  },
+  "effect.mythicupgrades.item_mastery": {
+    "en": "Item Mastery",
+    "ja": "アイテムマスタリー"
+  },
+  "effect.mythicupgrades.poisonous_thorns": {
+    "en": "Poisonous Thorns",
+    "ja": "毒の棘"
+  },
+  "effect.mythicupgrades.spelunker": {
+    "en": "Spelunker",
+    "ja": "スペランカー"
+  },
+  "item.mythicupgrades.ametrine": {
+    "en": "Ametrine",
+    "ja": "アメトリン"
+  },
+  "item.mythicupgrades.ametrine_axe": {
+    "en": "Ametrine Axe",
+    "ja": "アメトリンの斧"
+  },
+  "item.mythicupgrades.ametrine_boots": {
+    "en": "Ametrine Boots",
+    "ja": "アメトリンのブーツ"
+  },
+  "item.mythicupgrades.ametrine_chestplate": {
+    "en": "Ametrine Chestplate",
+    "ja": "アメトリンのチェストプレート"
+  },
+  "item.mythicupgrades.ametrine_crystal_shard": {
+    "en": "Ametrine Crystal Shard",
+    "ja": "アメトリンクリスタルの欠片"
+  },
+  "item.mythicupgrades.ametrine_helmet": {
+    "en": "Ametrine Helmet",
+    "ja": "アメトリンのヘルメット"
+  },
+  "item.mythicupgrades.ametrine_hoe": {
+    "en": "Ametrine Hoe",
+    "ja": "アメトリンのクワ"
+  },
+  "item.mythicupgrades.ametrine_ingot": {
+    "en": "Ametrine Ingot",
+    "ja": "アメトリンインゴット"
+  },
+  "item.mythicupgrades.ametrine_leggings": {
+    "en": "Ametrine Leggings",
+    "ja": "アメトリンのレギンス"
+  },
+  "item.mythicupgrades.ametrine_pickaxe": {
+    "en": "Ametrine Pickaxe",
+    "ja": "アメトリンのツルハシ"
+  },
+  "item.mythicupgrades.ametrine_potion": {
+    "en": "Ametrine Potion",
+    "ja": "アメトリンポーション"
+  },
+  "item.mythicupgrades.ametrine_shovel": {
+    "en": "Ametrine Shovel",
+    "ja": "アメトリンのシャベル"
+  },
+  "item.mythicupgrades.ametrine_sword": {
+    "en": "Ametrine Sword",
+    "ja": "アメトリンの剣"
+  },
+  "item.mythicupgrades.ametrine_upgrade_smithing_template": {
+    "en": "Smithing Template",
+    "ja": "スミステンプレート"
+  },
+  "item.mythicupgrades.aquamarine": {
+    "en": "Aquamarine",
+    "ja": "アクアマリン"
+  },
+  "item.mythicupgrades.aquamarine_axe": {
+    "en": "Aquamarine Axe",
+    "ja": "アクアマリンの斧"
+  },
+  "item.mythicupgrades.aquamarine_boots": {
+    "en": "Aquamarine Boots",
+    "ja": "アクアマリンのブーツ"
+  },
+  "item.mythicupgrades.aquamarine_chestplate": {
+    "en": "Aquamarine Chestplate",
+    "ja": "アクアマリンのチェストプレート"
+  },
+  "item.mythicupgrades.aquamarine_crystal_shard": {
+    "en": "Aquamarine Crystal Shard",
+    "ja": "アクアマリンクリスタルの欠片"
+  },
+  "item.mythicupgrades.aquamarine_helmet": {
+    "en": "Aquamarine Helmet",
+    "ja": "アクアマリンのヘルメット"
+  },
+  "item.mythicupgrades.aquamarine_hoe": {
+    "en": "Aquamarine Hoe",
+    "ja": "アクアマリンのクワ"
+  },
+  "item.mythicupgrades.aquamarine_ingot": {
+    "en": "Aquamarine Ingot",
+    "ja": "アクアマリンインゴット"
+  },
+  "item.mythicupgrades.aquamarine_leggings": {
+    "en": "Aquamarine Leggings",
+    "ja": "アクアマリンのレギンス"
+  },
+  "item.mythicupgrades.aquamarine_pickaxe": {
+    "en": "Aquamarine Pickaxe",
+    "ja": "アクアマリンのツルハシ"
+  },
+  "item.mythicupgrades.aquamarine_potion": {
+    "en": "Aquamarine Potion",
+    "ja": "アクアマリンポーション"
+  },
+  "item.mythicupgrades.aquamarine_shovel": {
+    "en": "Aquamarine Shovel",
+    "ja": "アクアマリンのシャベル"
+  },
+  "item.mythicupgrades.aquamarine_sword": {
+    "en": "Aquamarine Sword",
+    "ja": "アクアマリンの剣"
+  },
+  "item.mythicupgrades.aquamarine_upgrade_smithing_template": {
+    "en": "Smithing Template",
+    "ja": "スミステンプレート"
+  },
+  "item.mythicupgrades.jade": {
+    "en": "Jade",
+    "ja": "ヒスイ"
+  },
+  "item.mythicupgrades.jade_axe": {
+    "en": "Jade Axe",
+    "ja": "ヒスイの斧"
+  },
+  "item.mythicupgrades.jade_boots": {
+    "en": "Jade Boots",
+    "ja": "ヒスイのブーツ"
+  },
+  "item.mythicupgrades.jade_chestplate": {
+    "en": "Jade Chestplate",
+    "ja": "ヒスイのチェストプレート"
+  },
+  "item.mythicupgrades.jade_crystal_shard": {
+    "en": "Jade Crystal Shard",
+    "ja": "ヒスイクリスタルの欠片"
+  },
+  "item.mythicupgrades.jade_helmet": {
+    "en": "Jade Helmet",
+    "ja": "ヒスイのヘルメット"
+  },
+  "item.mythicupgrades.jade_hoe": {
+    "en": "Jade Hoe",
+    "ja": "ヒスイのクワ"
+  },
+  "item.mythicupgrades.jade_ingot": {
+    "en": "Jade Ingot",
+    "ja": "ヒスイインゴット"
+  },
+  "item.mythicupgrades.jade_leggings": {
+    "en": "Jade Leggings",
+    "ja": "ヒスイのレギンス"
+  },
+  "item.mythicupgrades.jade_pickaxe": {
+    "en": "Jade Pickaxe",
+    "ja": "ヒスイのツルハシ"
+  },
+  "item.mythicupgrades.jade_potion": {
+    "en": "Jade Potion",
+    "ja": "ヒスイポーション"
+  },
+  "item.mythicupgrades.jade_shovel": {
+    "en": "Jade Shovel",
+    "ja": "ヒスイのシャベル"
+  },
+  "item.mythicupgrades.jade_sword": {
+    "en": "Jade Sword",
+    "ja": "ヒスイの剣"
+  },
+  "item.mythicupgrades.jade_upgrade_smithing_template": {
+    "en": "Smithing Template",
+    "ja": "スミステンプレート"
+  },
+  "item.mythicupgrades.necoium_ingot": {
+    "en": "Necoium Ingot",
+    "ja": "ネコイウムインゴット"
+  },
+  "item.mythicupgrades.peridot": {
+    "en": "Peridot",
+    "ja": "ペリドット"
+  },
+  "item.mythicupgrades.peridot_axe": {
+    "en": "Peridot Axe",
+    "ja": "ペリドットの斧"
+  },
+  "item.mythicupgrades.peridot_boots": {
+    "en": "Peridot Boots",
+    "ja": "ペリドットのブーツ"
+  },
+  "item.mythicupgrades.peridot_chestplate": {
+    "en": "Peridot Chestplate",
+    "ja": "ペリドットのチェストプレート"
+  },
+  "item.mythicupgrades.peridot_crystal_shard": {
+    "en": "Peridot Crystal Shard",
+    "ja": "ペリドットクリスタルの欠片"
+  },
+  "item.mythicupgrades.peridot_helmet": {
+    "en": "Peridot Helmet",
+    "ja": "ペリドットのヘルメット"
+  },
+  "item.mythicupgrades.peridot_hoe": {
+    "en": "Peridot Hoe",
+    "ja": "ペリドットのクワ"
+  },
+  "item.mythicupgrades.peridot_ingot": {
+    "en": "Peridot Ingot",
+    "ja": "ペリドットインゴット"
+  },
+  "item.mythicupgrades.peridot_leggings": {
+    "en": "Peridot Leggings",
+    "ja": "ペリドットのレギンス"
+  },
+  "item.mythicupgrades.peridot_pickaxe": {
+    "en": "Peridot Pickaxe",
+    "ja": "ペリドットのツルハシ"
+  },
+  "item.mythicupgrades.peridot_potion": {
+    "en": "Peridot Potion",
+    "ja": "ペリドットポーション"
+  },
+  "item.mythicupgrades.peridot_shovel": {
+    "en": "Peridot Shovel",
+    "ja": "ペリドットのシャベル"
+  },
+  "item.mythicupgrades.peridot_sword": {
+    "en": "Peridot Sword",
+    "ja": "ペリドットの剣"
+  },
+  "item.mythicupgrades.peridot_upgrade_smithing_template": {
+    "en": "Smithing Template",
+    "ja": "スミステンプレート"
+  },
+  "item.mythicupgrades.raw_necoium": {
+    "en": "Raw Necoium",
+    "ja": "ネコイウムの原石"
+  },
+  "item.mythicupgrades.ruby": {
+    "en": "Ruby",
+    "ja": "ルビー"
+  },
+  "item.mythicupgrades.ruby_axe": {
+    "en": "Ruby Axe",
+    "ja": "ルビーの斧"
+  },
+  "item.mythicupgrades.ruby_boots": {
+    "en": "Ruby Boots",
+    "ja": "ルビーのブーツ"
+  },
+  "item.mythicupgrades.ruby_chestplate": {
+    "en": "Ruby Chestplate",
+    "ja": "ルビーのチェストプレート"
+  },
+  "item.mythicupgrades.ruby_crystal_shard": {
+    "en": "Ruby Crystal Shard",
+    "ja": "ルビークリスタルの欠片"
+  },
+  "item.mythicupgrades.ruby_helmet": {
+    "en": "Ruby Helmet",
+    "ja": "ルビーのヘルメット"
+  },
+  "item.mythicupgrades.ruby_hoe": {
+    "en": "Ruby Hoe",
+    "ja": "ルビーのクワ"
+  },
+  "item.mythicupgrades.ruby_ingot": {
+    "en": "Ruby Ingot",
+    "ja": "ルビーインゴット"
+  },
+  "item.mythicupgrades.ruby_leggings": {
+    "en": "Ruby Leggings",
+    "ja": "ルビーのレギンス"
+  },
+  "item.mythicupgrades.ruby_pickaxe": {
+    "en": "Ruby Pickaxe",
+    "ja": "ルビーのツルハシ"
+  },
+  "item.mythicupgrades.ruby_potion": {
+    "en": "Ruby Potion",
+    "ja": "ルビーポーション"
+  },
+  "item.mythicupgrades.ruby_shovel": {
+    "en": "Ruby Shovel",
+    "ja": "ルビーのシャベル"
+  },
+  "item.mythicupgrades.ruby_sword": {
+    "en": "Ruby Sword",
+    "ja": "ルビーの剣"
+  },
+  "item.mythicupgrades.ruby_upgrade_smithing_template": {
+    "en": "Smithing Template",
+    "ja": "スミステンプレート"
+  },
+  "item.mythicupgrades.sapphire": {
+    "en": "Sapphire",
+    "ja": "サファイア"
+  },
+  "item.mythicupgrades.sapphire_axe": {
+    "en": "Sapphire Axe",
+    "ja": "サファイアの斧"
+  },
+  "item.mythicupgrades.sapphire_boots": {
+    "en": "Sapphire Boots",
+    "ja": "サファイアのブーツ"
+  },
+  "item.mythicupgrades.sapphire_chestplate": {
+    "en": "Sapphire Chestplate",
+    "ja": "サファイアのチェストプレート"
+  },
+  "item.mythicupgrades.sapphire_crystal_shard": {
+    "en": "Sapphire Crystal Shard",
+    "ja": "サファイアクリスタルの欠片"
+  },
+  "item.mythicupgrades.sapphire_helmet": {
+    "en": "Sapphire Helmet",
+    "ja": "サファイアのヘルメット"
+  },
+  "item.mythicupgrades.sapphire_hoe": {
+    "en": "Sapphire Hoe",
+    "ja": "サファイアのクワ"
+  },
+  "item.mythicupgrades.sapphire_ingot": {
+    "en": "Sapphire Ingot",
+    "ja": "サファイアインゴット"
+  },
+  "item.mythicupgrades.sapphire_leggings": {
+    "en": "Sapphire Leggings",
+    "ja": "サファイアのレギンス"
+  },
+  "item.mythicupgrades.sapphire_pickaxe": {
+    "en": "Sapphire Pickaxe",
+    "ja": "サファイアのツルハシ"
+  },
+  "item.mythicupgrades.sapphire_potion": {
+    "en": "Sapphire Potion",
+    "ja": "サファイアポーション"
+  },
+  "item.mythicupgrades.sapphire_shovel": {
+    "en": "Sapphire Shovel",
+    "ja": "サファイアのシャベル"
+  },
+  "item.mythicupgrades.sapphire_sword": {
+    "en": "Sapphire Sword",
+    "ja": "サファイアの剣"
+  },
+  "item.mythicupgrades.sapphire_upgrade_smithing_template": {
+    "en": "Smithing Template",
+    "ja": "スミステンプレート"
+  },
+  "item.mythicupgrades.smithing_template.ametrine_upgrade.additions_slot_description": {
+    "en": "Add Ametrine Ingot",
+    "ja": "アメトリンインゴットを追加"
+  },
+  "item.mythicupgrades.smithing_template.ametrine_upgrade.applies_to": {
+    "en": "Netherite Equipment",
+    "ja": "ネザライト装備"
+  },
+  "item.mythicupgrades.smithing_template.ametrine_upgrade.base_slot_description": {
+    "en": "Add netherite armor, weapon, or tool",
+    "ja": "ネザライトの防具・武器・道具を追加"
+  },
+  "item.mythicupgrades.smithing_template.ametrine_upgrade.ingredients": {
+    "en": "Ametrine Ingot",
+    "ja": "アメトリンインゴット"
+  },
+  "item.mythicupgrades.smithing_template.aquamarine_upgrade.additions_slot_description": {
+    "en": "Add Aquamarine Ingot",
+    "ja": "アクアマリンインゴットを追加"
+  },
+  "item.mythicupgrades.smithing_template.aquamarine_upgrade.applies_to": {
+    "en": "Netherite Equipment",
+    "ja": "ネザライト装備"
+  },
+  "item.mythicupgrades.smithing_template.aquamarine_upgrade.base_slot_description": {
+    "en": "Add netherite armor, weapon, or tool",
+    "ja": "ネザライトの防具・武器・道具を追加"
+  },
+  "item.mythicupgrades.smithing_template.aquamarine_upgrade.ingredients": {
+    "en": "Aquamarine Ingot",
+    "ja": "アクアマリンインゴット"
+  },
+  "item.mythicupgrades.smithing_template.jade_upgrade.additions_slot_description": {
+    "en": "Add Jade Ingot",
+    "ja": "ヒスイインゴットを追加"
+  },
+  "item.mythicupgrades.smithing_template.jade_upgrade.applies_to": {
+    "en": "Netherite Equipment",
+    "ja": "ネザライト装備"
+  },
+  "item.mythicupgrades.smithing_template.jade_upgrade.base_slot_description": {
+    "en": "Add netherite armor, weapon, or tool",
+    "ja": "ネザライトの防具・武器・道具を追加"
+  },
+  "item.mythicupgrades.smithing_template.jade_upgrade.ingredients": {
+    "en": "Jade Ingot",
+    "ja": "ヒスイインゴット"
+  },
+  "item.mythicupgrades.smithing_template.peridot_upgrade.additions_slot_description": {
+    "en": "Add Peridot Ingot",
+    "ja": "ペリドットインゴットを追加"
+  },
+  "item.mythicupgrades.smithing_template.peridot_upgrade.applies_to": {
+    "en": "Netherite Equipment",
+    "ja": "ネザライト装備"
+  },
+  "item.mythicupgrades.smithing_template.peridot_upgrade.base_slot_description": {
+    "en": "Add netherite armor, weapon, or tool",
+    "ja": "ネザライトの防具・武器・道具を追加"
+  },
+  "item.mythicupgrades.smithing_template.peridot_upgrade.ingredients": {
+    "en": "Peridot Ingot",
+    "ja": "ペリドットインゴット"
+  },
+  "item.mythicupgrades.smithing_template.ruby_upgrade.additions_slot_description": {
+    "en": "Add Ruby Ingot",
+    "ja": "ルビーインゴットを追加"
+  },
+  "item.mythicupgrades.smithing_template.ruby_upgrade.applies_to": {
+    "en": "Netherite Equipment",
+    "ja": "ネザライト装備"
+  },
+  "item.mythicupgrades.smithing_template.ruby_upgrade.base_slot_description": {
+    "en": "Add netherite armor, weapon, or tool",
+    "ja": "ネザライトの防具・武器・道具を追加"
+  },
+  "item.mythicupgrades.smithing_template.ruby_upgrade.ingredients": {
+    "en": "Ruby Ingot",
+    "ja": "ルビーインゴット"
+  },
+  "item.mythicupgrades.smithing_template.sapphire_upgrade.additions_slot_description": {
+    "en": "Add Sapphire Ingot",
+    "ja": "サファイアインゴットを追加"
+  },
+  "item.mythicupgrades.smithing_template.sapphire_upgrade.applies_to": {
+    "en": "Netherite Equipment",
+    "ja": "ネザライト装備"
+  },
+  "item.mythicupgrades.smithing_template.sapphire_upgrade.base_slot_description": {
+    "en": "Add netherite armor, weapon, or tool",
+    "ja": "ネザライトの防具・武器・道具を追加"
+  },
+  "item.mythicupgrades.smithing_template.sapphire_upgrade.ingredients": {
+    "en": "Sapphire Ingot",
+    "ja": "サファイアインゴット"
+  },
+  "item.mythicupgrades.smithing_template.topaz_upgrade.additions_slot_description": {
+    "en": "Add Topaz Ingot",
+    "ja": "トパーズインゴットを追加"
+  },
+  "item.mythicupgrades.smithing_template.topaz_upgrade.applies_to": {
+    "en": "Netherite Equipment",
+    "ja": "ネザライト装備"
+  },
+  "item.mythicupgrades.smithing_template.topaz_upgrade.base_slot_description": {
+    "en": "Add netherite armor, weapon, or tool",
+    "ja": "ネザライトの防具・武器・道具を追加"
+  },
+  "item.mythicupgrades.smithing_template.topaz_upgrade.ingredients": {
+    "en": "Topaz Ingot",
+    "ja": "トパーズインゴット"
+  },
+  "item.mythicupgrades.topaz": {
+    "en": "Topaz",
+    "ja": "トパーズ"
+  },
+  "item.mythicupgrades.topaz_axe": {
+    "en": "Topaz Axe",
+    "ja": "トパーズの斧"
+  },
+  "item.mythicupgrades.topaz_boots": {
+    "en": "Topaz Boots",
+    "ja": "トパーズのブーツ"
+  },
+  "item.mythicupgrades.topaz_chestplate": {
+    "en": "Topaz Chestplate",
+    "ja": "トパーズのチェストプレート"
+  },
+  "item.mythicupgrades.topaz_crystal_shard": {
+    "en": "Topaz Crystal Shard",
+    "ja": "トパーズクリスタルの欠片"
+  },
+  "item.mythicupgrades.topaz_helmet": {
+    "en": "Topaz Helmet",
+    "ja": "トパーズのヘルメット"
+  },
+  "item.mythicupgrades.topaz_hoe": {
+    "en": "Topaz Hoe",
+    "ja": "トパーズのクワ"
+  },
+  "item.mythicupgrades.topaz_ingot": {
+    "en": "Topaz Ingot",
+    "ja": "トパーズインゴット"
+  },
+  "item.mythicupgrades.topaz_leggings": {
+    "en": "Topaz Leggings",
+    "ja": "トパーズのレギンス"
+  },
+  "item.mythicupgrades.topaz_pickaxe": {
+    "en": "Topaz Pickaxe",
+    "ja": "トパーズのツルハシ"
+  },
+  "item.mythicupgrades.topaz_potion": {
+    "en": "Topaz Potion",
+    "ja": "トパーズポーション"
+  },
+  "item.mythicupgrades.topaz_shovel": {
+    "en": "Topaz Shovel",
+    "ja": "トパーズのシャベル"
+  },
+  "item.mythicupgrades.topaz_sword": {
+    "en": "Topaz Sword",
+    "ja": "トパーズの剣"
+  },
+  "item.mythicupgrades.topaz_upgrade_smithing_template": {
+    "en": "Smithing Template",
+    "ja": "スミステンプレート"
+  },
+  "jade_armor.description": {
+    "en": "Set Bonus: Speed %s and Jump Boost %s",
+    "ja": "セットボーナス: 速度上昇 %s と跳躍力上昇 %s"
+  },
+  "jade_tool.description": {
+    "en": "Provides Jump Boost on hit.",
+    "ja": "攻撃時に跳躍力上昇を付与する。"
+  },
+  "pack.mythicupgrades.32x": {
+    "en": "Mythic Upgrades 32x",
+    "ja": "Mythic Upgrades 32x"
+  },
+  "peridot_armor.description": {
+    "en": "Set Bonus: Poisonous Thorns %s",
+    "ja": "セットボーナス: 毒の棘 %s"
+  },
+  "peridot_tool.description": {
+    "en": "Poisons enemy on hit.",
+    "ja": "攻撃時に敵を毒状態にする。"
+  },
+  "ruby_armor.description": {
+    "en": "Set Bonus: Spelunker %s",
+    "ja": "セットボーナス: スペランカー %s"
+  },
+  "ruby_tool.description": {
+    "en": "Provides Haste when in main hand.",
+    "ja": "メインハンドに持っている時に採掘速度上昇を付与する。"
+  },
+  "sapphire_armor.description": {
+    "en": "Set Bonus: Damage Deflection %s",
+    "ja": "セットボーナス: ダメージ反射 %s"
+  },
+  "sapphire_tool.description": {
+    "en": "Deals additional damage equal to %d%% of target's max health.",
+    "ja": "対象の最大体力の%d%%に相当する追加ダメージを与える。"
+  },
+  "text.config.mythicupgrades-config.category.ametrineConfig": {
+    "en": [
+      {
+        "bold": true,
+        "color": "dark_purple",
+        "text": "Ametrine"
+      }
+    ],
+    "ja": [
+      {
+        "bold": true,
+        "color": "dark_purple",
+        "text": "アメトリン"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.category.aquamarineConfig": {
+    "en": [
+      {
+        "bold": true,
+        "color": "aqua",
+        "text": "Aquamarine"
+      }
+    ],
+    "ja": [
+      {
+        "bold": true,
+        "color": "aqua",
+        "text": "アクアマリン"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.category.jadeConfig": {
+    "en": [
+      {
+        "bold": true,
+        "color": "dark_green",
+        "text": "Jade"
+      }
+    ],
+    "ja": [
+      {
+        "bold": true,
+        "color": "dark_green",
+        "text": "ヒスイ"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.category.peridotConfig": {
+    "en": [
+      {
+        "bold": true,
+        "color": "green",
+        "text": "Peridot"
+      }
+    ],
+    "ja": [
+      {
+        "bold": true,
+        "color": "green",
+        "text": "ペリドット"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.category.rubyConfig": {
+    "en": [
+      {
+        "bold": true,
+        "color": "red",
+        "text": "Ruby"
+      }
+    ],
+    "ja": [
+      {
+        "bold": true,
+        "color": "red",
+        "text": "ルビー"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.category.sapphireConfig": {
+    "en": [
+      {
+        "bold": true,
+        "color": "dark_blue",
+        "text": "Sapphire"
+      }
+    ],
+    "ja": [
+      {
+        "bold": true,
+        "color": "dark_blue",
+        "text": "サファイア"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.category.topazConfig": {
+    "en": [
+      {
+        "bold": true,
+        "color": "gold",
+        "text": "Topaz"
+      }
+    ],
+    "ja": [
+      {
+        "bold": true,
+        "color": "gold",
+        "text": "トパーズ"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.ametrineConfig.arcane_aura_amplifier": {
+    "en": [
+      {
+        "color": "dark_purple",
+        "text": "Armor's Arcane Aura's Levitation Amplifier"
+      }
+    ],
+    "ja": [
+      {
+        "color": "dark_purple",
+        "text": "防具の秘術のオーラの浮遊増幅値"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.ametrineConfig.arcane_aura_duration": {
+    "en": [
+      {
+        "color": "dark_purple",
+        "text": "Armor's Arcane Aura Duration"
+      }
+    ],
+    "ja": [
+      {
+        "color": "dark_purple",
+        "text": "防具の秘術のオーラの持続時間"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.ametrineConfig.tools_levitation_amplifier": {
+    "en": [
+      {
+        "color": "dark_purple",
+        "text": "Tools' Levitation Amplifier"
+      }
+    ],
+    "ja": [
+      {
+        "color": "dark_purple",
+        "text": "道具の浮遊増幅値"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.ametrineConfig.tools_levitation_duration": {
+    "en": [
+      {
+        "color": "dark_purple",
+        "text": "Tools' Levitation Duration"
+      }
+    ],
+    "ja": [
+      {
+        "color": "dark_purple",
+        "text": "道具の浮遊持続時間"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.aquamarineConfig.ice_shield_amplifier": {
+    "en": [
+      {
+        "color": "aqua",
+        "text": "Armor's Ice Shield Amplifier"
+      }
+    ],
+    "ja": [
+      {
+        "color": "aqua",
+        "text": "防具の氷のシールドの増幅値"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.aquamarineConfig.ice_shield_duration": {
+    "en": [
+      {
+        "color": "aqua",
+        "text": "Armor's Ice Shield Slowness Duration"
+      }
+    ],
+    "ja": [
+      {
+        "color": "aqua",
+        "text": "防具の氷のシールドの鈍化持続時間"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.aquamarineConfig.tools_freeze_duration": {
+    "en": [
+      {
+        "color": "aqua",
+        "text": "Tools' Freeze Duration"
+      }
+    ],
+    "ja": [
+      {
+        "color": "aqua",
+        "text": "道具の凍結持続時間"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.jadeConfig.jump_boost_amplifier": {
+    "en": [
+      {
+        "color": "dark_green",
+        "text": "Armor's Jump Boost Amplifier"
+      }
+    ],
+    "ja": [
+      {
+        "color": "dark_green",
+        "text": "防具の跳躍力上昇の増幅値"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.jadeConfig.speed_amplifier": {
+    "en": [
+      {
+        "color": "dark_green",
+        "text": "Armor's Speed Amplifier"
+      }
+    ],
+    "ja": [
+      {
+        "color": "dark_green",
+        "text": "防具の速度上昇の増幅値"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.jadeConfig.tools_bouncer_amplifier": {
+    "en": [
+      {
+        "color": "dark_green",
+        "text": "Tools' Bouncer Amplifier"
+      }
+    ],
+    "ja": [
+      {
+        "color": "dark_green",
+        "text": "道具のバウンサーの増幅値"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.jadeConfig.tools_bouncer_duration": {
+    "en": [
+      {
+        "color": "dark_green",
+        "text": "Tools' Bouncer Duration"
+      }
+    ],
+    "ja": [
+      {
+        "color": "dark_green",
+        "text": "道具のバウンサーの持続時間"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.peridotConfig.poisonous_thorns_amplifier": {
+    "en": [
+      {
+        "color": "green",
+        "text": "Armor's Poisonous Thorns Amplifier"
+      }
+    ],
+    "ja": [
+      {
+        "color": "green",
+        "text": "防具の毒の棘の増幅値"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.peridotConfig.poisonous_thorns_poison_duration": {
+    "en": [
+      {
+        "color": "green",
+        "text": "Armor's Poisonous Thorns' Poison Duration"
+      }
+    ],
+    "ja": [
+      {
+        "color": "green",
+        "text": "防具の毒の棘の毒持続時間"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.peridotConfig.tools_poison_amplifier": {
+    "en": [
+      {
+        "color": "green",
+        "text": "Tools' Poison Amplifier"
+      }
+    ],
+    "ja": [
+      {
+        "color": "green",
+        "text": "道具の毒の増幅値"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.peridotConfig.tools_poison_duration": {
+    "en": [
+      {
+        "color": "green",
+        "text": "Tools' Poison Duration"
+      }
+    ],
+    "ja": [
+      {
+        "color": "green",
+        "text": "道具の毒の持続時間"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.rubyConfig.spelunker_amplifier": {
+    "en": [
+      {
+        "color": "red",
+        "text": "Spelunker Amplifier"
+      }
+    ],
+    "ja": [
+      {
+        "color": "red",
+        "text": "スペランカーの増幅値"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.rubyConfig.tools_haste_amplifier": {
+    "en": [
+      {
+        "color": "red",
+        "text": "Tools' Haste Amplifier"
+      }
+    ],
+    "ja": [
+      {
+        "color": "red",
+        "text": "道具の採掘速度上昇の増幅値"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.sapphireConfig.damage_deflection_amplifier": {
+    "en": [
+      {
+        "color": "blue",
+        "text": "Armor's Damage Deflection Amplifier"
+      }
+    ],
+    "ja": [
+      {
+        "color": "blue",
+        "text": "防具のダメージ反射の増幅値"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.sapphireConfig.tools_percentage_damage_percent": {
+    "en": [
+      {
+        "color": "blue",
+        "text": "Tools' Damage  (% from target's max. health)"
+      }
+    ],
+    "ja": [
+      {
+        "color": "blue",
+        "text": "道具のダメージ（対象の最大体力に対する割合）"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.topazConfig.item_mastery_amplifier": {
+    "en": [
+      {
+        "color": "gold",
+        "text": "Armor's Item Mastery Amplifier"
+      }
+    ],
+    "ja": [
+      {
+        "color": "gold",
+        "text": "防具のアイテムマスタリーの増幅値"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.option.topazConfig.topaz_tools_fire_seconds": {
+    "en": [
+      {
+        "color": "gold",
+        "text": "Time entities hit with topaz tools will burn for"
+      }
+    ],
+    "ja": [
+      {
+        "color": "gold",
+        "text": "トパーズの道具で攻撃された敵が燃える秒数"
+      }
+    ]
+  },
+  "text.config.mythicupgrades-config.title": {
+    "en": [
+      {
+        "bold": true,
+        "color": "aqua",
+        "text": "Mythic Upgrades Config"
+      }
+    ],
+    "ja": [
+      {
+        "bold": true,
+        "color": "aqua",
+        "text": "Mythic Upgrades 設定"
+      }
+    ]
+  },
+  "topaz_armor.description": {
+    "en": "Set Bonus: Protection, Item Mastery %s and Fire Resistance",
+    "ja": "セットボーナス: 防御力上昇、アイテムマスタリー %s、耐火"
+  },
+  "topaz_tool.description": {
+    "en": "Has 3x durability and higher stats, burns enemies on hit and smelts mined loot.",
+    "ja": "耐久度3倍・ステータス上昇に加え、攻撃時に敵を燃やし、採掘した素材を精錬する。"
+  },
+  "upgrade.mythicupgrades.ametrine_upgrade": {
+    "en": "Ametrine Upgrade",
+    "ja": "アメトリンアップグレード"
+  },
+  "upgrade.mythicupgrades.aquamarine_upgrade": {
+    "en": "Aquamarine Upgrade",
+    "ja": "アクアマリンアップグレード"
+  },
+  "upgrade.mythicupgrades.jade_upgrade": {
+    "en": "Jade Upgrade",
+    "ja": "ヒスイアップグレード"
+  },
+  "upgrade.mythicupgrades.peridot_upgrade": {
+    "en": "Peridot Upgrade",
+    "ja": "ペリドットアップグレード"
+  },
+  "upgrade.mythicupgrades.ruby_upgrade": {
+    "en": "Ruby Upgrade",
+    "ja": "ルビーアップグレード"
+  },
+  "upgrade.mythicupgrades.sapphire_upgrade": {
+    "en": "Sapphire Upgrade",
+    "ja": "サファイアアップグレード"
+  },
+  "upgrade.mythicupgrades.topaz_upgrade": {
+    "en": "Topaz Upgrade",
+    "ja": "トパーズアップグレード"
+  }
+}

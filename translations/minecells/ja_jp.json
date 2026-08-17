@@ -1,0 +1,3162 @@
+{
+  "advancements.minecells.black_bridge": {
+    "en": "Finally, a moment of rest...",
+    "en_changed": false,
+    "ja": "「ようやく、一息つける…」"
+  },
+  "advancements.minecells.black_bridge.description": {
+    "en": "Reach the Black Bridge",
+    "en_changed": false,
+    "ja": "黒の橋に到達する"
+  },
+  "advancements.minecells.cell_crafter": {
+    "en": "A crafter that runs on cells...",
+    "en_changed": false,
+    "ja": "「セルで動くクラフター…」"
+  },
+  "advancements.minecells.cell_crafter.description": {
+    "en": "Use a Cell Crafter",
+    "en_changed": false,
+    "ja": "セルクラフターを使用する"
+  },
+  "advancements.minecells.concierge": {
+    "en": "Steam rolled",
+    "en_changed": false,
+    "ja": "「轢き潰された」"
+  },
+  "advancements.minecells.concierge.description": {
+    "en": "Defeat the Concierge",
+    "en_changed": false,
+    "ja": "コンシェルジュを倒す"
+  },
+  "advancements.minecells.conjunctivius": {
+    "en": "Something in your eye?",
+    "en_changed": false,
+    "ja": "「目に何か入ってる？」"
+  },
+  "advancements.minecells.conjunctivius.description": {
+    "en": "Defeat the Conjunctivius",
+    "en_changed": false,
+    "ja": "膨眼の魔物を倒す"
+  },
+  "advancements.minecells.elevator": {
+    "en": "Get pancaked!",
+    "en_changed": false,
+    "ja": "「ぺしゃんこにされろ！」"
+  },
+  "advancements.minecells.elevator.description": {
+    "en": "Squash someone while riding an elevator",
+    "en_changed": false,
+    "ja": "エレベーターに乗って誰かを押し潰す"
+  },
+  "advancements.minecells.elite": {
+    "en": "Elite enemy!",
+    "en_changed": false,
+    "ja": "「エリート敵！」"
+  },
+  "advancements.minecells.elite.description": {
+    "en": "Summon an Elite enemy using an Elite Obelisk",
+    "en_changed": false,
+    "ja": "エリートオベリスクでエリート敵を召喚する"
+  },
+  "advancements.minecells.insufferable_crypt": {
+    "en": "Even the rats avoid this place",
+    "en_changed": false,
+    "ja": "「ネズミすらこの場所を避ける」"
+  },
+  "advancements.minecells.insufferable_crypt.description": {
+    "en": "Reach the Insufferable Crypt",
+    "en_changed": false,
+    "ja": "納骨堂に到達する"
+  },
+  "advancements.minecells.prison": {
+    "en": "Behind bars",
+    "en_changed": false,
+    "ja": "「鉄格子の向こう」"
+  },
+  "advancements.minecells.prison.description": {
+    "en": "Enter the Prisoners' Quarters",
+    "en_changed": false,
+    "ja": "囚人区画に入る"
+  },
+  "advancements.minecells.promenade": {
+    "en": "Love the serenity...",
+    "en_changed": false,
+    "ja": "「この静けさがたまらない…」"
+  },
+  "advancements.minecells.promenade.description": {
+    "en": "Reach the Promenade of The Condemned",
+    "en_changed": false,
+    "ja": "罪人の道に到達する"
+  },
+  "advancements.minecells.ramparts": {
+    "en": "A room with a view!",
+    "en_changed": false,
+    "ja": "「眺めの良い部屋！」"
+  },
+  "advancements.minecells.ramparts.description": {
+    "en": "Reach the Ramparts",
+    "en_changed": false,
+    "ja": "塁壁に到達する"
+  },
+  "advancements.minecells.respawn_boss": {
+    "en": "Never enough",
+    "en_changed": false,
+    "ja": "「まだ足りない」"
+  },
+  "advancements.minecells.respawn_boss.description": {
+    "en": "Respawn a Mine Cells boss",
+    "en_changed": false,
+    "ja": "Mine Cellsのボスをリスポーンさせる"
+  },
+  "advancements.minecells.root": {
+    "en": "Mine Cells",
+    "en_changed": false,
+    "ja": "Mine Cells"
+  },
+  "advancements.minecells.root.description": {
+    "en": "Find a portal to the Prisoners' Quarters",
+    "en_changed": false,
+    "ja": "囚人区画へのポータルを見つける"
+  },
+  "advancements.minecells.unlock.fall_from_the_ramparts": {
+    "en": "Fall from the Ramparts",
+    "en_changed": false,
+    "ja": "塁壁から落下する"
+  },
+  "advancements.minecells.unlock.fall_from_the_ramparts.description": {
+    "en": "Fall from the Ramparts",
+    "en_changed": false,
+    "ja": "塁壁から落下する"
+  },
+  "advancements.minecells.unlock.have_64_cells": {
+    "en": "Have a full stack of Monster Cells in your inventory",
+    "en_changed": false,
+    "ja": "インベントリにモンスターセルをフルスタック所持する"
+  },
+  "advancements.minecells.unlock.have_64_cells.description": {
+    "en": "Have a full stack of Monster Cells in your inventory",
+    "en_changed": false,
+    "ja": "インベントリにモンスターセルをフルスタック所持する"
+  },
+  "advancements.minecells.unlock.kill_10_buzzcutters": {
+    "en": "Kill 10 Buzzcutters",
+    "en_changed": false,
+    "ja": "バズカッターを10体倒す"
+  },
+  "advancements.minecells.unlock.kill_10_buzzcutters.description": {
+    "en": "Kill 10 Buzzcutters",
+    "en_changed": false,
+    "ja": "バズカッターを10体倒す"
+  },
+  "advancements.minecells.unlock.kill_10_inquisitors": {
+    "en": "Kill 10 Inquisitors",
+    "en_changed": false,
+    "ja": "尋問官を10体倒す"
+  },
+  "advancements.minecells.unlock.kill_10_inquisitors.description": {
+    "en": "Kill 10 Inquisitors",
+    "en_changed": false,
+    "ja": "尋問官を10体倒す"
+  },
+  "advancements.minecells.unlock.kill_10_shieldbearers": {
+    "en": "Kill 10 Shieldbearers",
+    "en_changed": false,
+    "ja": "盾持ちを10体倒す"
+  },
+  "advancements.minecells.unlock.kill_10_shieldbearers.description": {
+    "en": "Kill 10 Shieldbearers",
+    "en_changed": false,
+    "ja": "盾持ちを10体倒す"
+  },
+  "advancements.minecells.unlock.kill_15_runners": {
+    "en": "Kill 15 Runners",
+    "en_changed": false,
+    "ja": "ランナーを15体倒す"
+  },
+  "advancements.minecells.unlock.kill_15_runners.description": {
+    "en": "Kill 15 Runners",
+    "en_changed": false,
+    "ja": "ランナーを15体倒す"
+  },
+  "advancements.minecells.unlock.kill_15_undead_archers": {
+    "en": "Kill 15 Undead Archers",
+    "en_changed": false,
+    "ja": "アンデッドの射手を15体倒す"
+  },
+  "advancements.minecells.unlock.kill_15_undead_archers.description": {
+    "en": "Kill 15 Undead Archers",
+    "en_changed": false,
+    "ja": "アンデッドの射手を15体倒す"
+  },
+  "advancements.minecells.unlock.kill_20_grenadiers": {
+    "en": "Kill 20 Grenadiers",
+    "en_changed": false,
+    "ja": "擲弾兵を20体倒す"
+  },
+  "advancements.minecells.unlock.kill_20_grenadiers.description": {
+    "en": "Kill 20 Grenadiers",
+    "en_changed": false,
+    "ja": "擲弾兵を20体倒す"
+  },
+  "advancements.minecells.unlock.kill_30_leaping_zombies": {
+    "en": "Kill 30 Leaping Zombies",
+    "en_changed": false,
+    "ja": "跳躍ゾンビを30体倒す"
+  },
+  "advancements.minecells.unlock.kill_30_leaping_zombies.description": {
+    "en": "Kill 30 Leaping Zombies",
+    "en_changed": false,
+    "ja": "跳躍ゾンビを30体倒す"
+  },
+  "advancements.minecells.unlock.kill_30_shieldbearers": {
+    "en": "Kill 30 Shieldbearers",
+    "en_changed": false,
+    "ja": "盾持ちを30体倒す"
+  },
+  "advancements.minecells.unlock.kill_30_shieldbearers.description": {
+    "en": "Kill 30 Shieldbearers",
+    "en_changed": false,
+    "ja": "盾持ちを30体倒す"
+  },
+  "advancements.minecells.unlock.kill_50_undead_archers": {
+    "en": "Kill 50 Undead Archers",
+    "en_changed": false,
+    "ja": "アンデッドの射手を50体倒す"
+  },
+  "advancements.minecells.unlock.kill_50_undead_archers.description": {
+    "en": "Kill 50 Undead Archers",
+    "en_changed": false,
+    "ja": "アンデッドの射手を50体倒す"
+  },
+  "advancements.minecells.unlock.kill_a_leaping_zombie": {
+    "en": "Kill a Leaping Zombie",
+    "en_changed": false,
+    "ja": "跳躍ゾンビを1体倒す"
+  },
+  "advancements.minecells.unlock.kill_a_leaping_zombie.description": {
+    "en": "Kill a Leaping Zombie",
+    "en_changed": false,
+    "ja": "跳躍ゾンビを1体倒す"
+  },
+  "advancements.minecells.unlock.kill_concierge": {
+    "en": "Kill the Concierge",
+    "en_changed": false,
+    "ja": "コンシェルジュを倒す"
+  },
+  "advancements.minecells.unlock.kill_concierge.description": {
+    "en": "Kill the Concierge",
+    "en_changed": false,
+    "ja": "コンシェルジュを倒す"
+  },
+  "advancements.minecells.unlock.kill_conjunctivius": {
+    "en": "Kill Conjunctivius",
+    "en_changed": false,
+    "ja": "膨眼の魔物を倒す"
+  },
+  "advancements.minecells.unlock.kill_conjunctivius.description": {
+    "en": "Kill Conjunctivius",
+    "en_changed": false,
+    "ja": "膨眼の魔物を倒す"
+  },
+  "advancements.minecells.unlock.run_in_the_promenade": {
+    "en": "Run in the Promenade of The Condemned",
+    "en_changed": false,
+    "ja": "罪人の道を走る"
+  },
+  "advancements.minecells.unlock.run_in_the_promenade.description": {
+    "en": "Run in the Promenade of The Condemned",
+    "en_changed": false,
+    "ja": "罪人の道を走る"
+  },
+  "advancements.minecells.vine_rune": {
+    "en": "Jack and the beanstalk",
+    "en_changed": false,
+    "ja": "「ジャックと豆の木」"
+  },
+  "advancements.minecells.vine_rune.description": {
+    "en": "Obtain a Vine Rune and use it on a Runic Vine Plant",
+    "en_changed": false,
+    "ja": "ツタのルーンを入手し、ルーンのツタ苗に使用する"
+  },
+  "biome.minecells.black_bridge": {
+    "en": "Black Bridge",
+    "en_changed": false,
+    "ja": "黒の橋"
+  },
+  "biome.minecells.insufferable_crypt": {
+    "en": "Insufferable Crypt",
+    "en_changed": false,
+    "ja": "納骨堂"
+  },
+  "biome.minecells.prison": {
+    "en": "Prisoners' Quarters",
+    "en_changed": false,
+    "ja": "囚人区画"
+  },
+  "biome.minecells.promenade": {
+    "en": "Promenade of The Condemned",
+    "en_changed": false,
+    "ja": "罪人の道"
+  },
+  "biome.minecells.ramparts": {
+    "en": "Ramparts",
+    "en_changed": false,
+    "ja": "塁壁"
+  },
+  "block.minecells.alchemy_equipment_0": {
+    "en": "Alchemical Equipment",
+    "en_changed": false,
+    "ja": "錬金術の器具"
+  },
+  "block.minecells.alchemy_equipment_1": {
+    "en": "Spilled Alchemical Vials",
+    "en_changed": false,
+    "ja": "こぼれた錬金術の小瓶"
+  },
+  "block.minecells.alchemy_equipment_2": {
+    "en": "Alchemical Vials",
+    "en_changed": false,
+    "ja": "錬金術の小瓶"
+  },
+  "block.minecells.ancient_sewage": {
+    "en": "Ancient Sewage",
+    "en_changed": false,
+    "ja": "古の汚水"
+  },
+  "block.minecells.arrow_sign": {
+    "en": "Arrow Sign",
+    "en_changed": false,
+    "ja": "矢印標識"
+  },
+  "block.minecells.barrier_rune": {
+    "en": "Barrier Rune",
+    "en_changed": false,
+    "ja": "障壁のルーン"
+  },
+  "block.minecells.beam_placer": {
+    "en": "Beam Placer",
+    "en_changed": false,
+    "ja": "ビーム設置機"
+  },
+  "block.minecells.big_chain": {
+    "en": "Big Chain",
+    "en_changed": false,
+    "ja": "大きな鎖"
+  },
+  "block.minecells.biome_banner": {
+    "en": "Flag",
+    "en_changed": false,
+    "ja": "旗"
+  },
+  "block.minecells.black_bridge_doorway": {
+    "en": "Black Bridge Doorway",
+    "en_changed": false,
+    "ja": "黒の橋出入口"
+  },
+  "block.minecells.black_bridge_flag": {
+    "en": "Black Bridge Flag",
+    "en_changed": false,
+    "ja": "黒の橋旗"
+  },
+  "block.minecells.black_ribbon_flag": {
+    "en": "Black Ribbon Flag",
+    "en_changed": false,
+    "ja": "黒リボン旗"
+  },
+  "block.minecells.bloomrock": {
+    "en": "Bloomrock",
+    "en_changed": false,
+    "ja": "ブルームロック"
+  },
+  "block.minecells.bloomrock_brick_slab": {
+    "en": "Bloomrock Brick Slab",
+    "en_changed": false,
+    "ja": "ブルームロックレンガハーフブロック"
+  },
+  "block.minecells.bloomrock_brick_stairs": {
+    "en": "Bloomrock Brick Stairs",
+    "en_changed": false,
+    "ja": "ブルームロックレンガ階段"
+  },
+  "block.minecells.bloomrock_brick_wall": {
+    "en": "Bloomrock Brick Wall",
+    "en_changed": false,
+    "ja": "ブルームロックレンガ塀"
+  },
+  "block.minecells.bloomrock_bricks": {
+    "en": "Bloomrock Bricks",
+    "en_changed": false,
+    "ja": "ブルームロックレンガ"
+  },
+  "block.minecells.bloomrock_slab": {
+    "en": "Bloomrock Slab",
+    "en_changed": false,
+    "ja": "ブルームロックハーフブロック"
+  },
+  "block.minecells.bloomrock_stairs": {
+    "en": "Bloomrock Stairs",
+    "en_changed": false,
+    "ja": "ブルームロック階段"
+  },
+  "block.minecells.bloomrock_tile_slab": {
+    "en": "Bloomrock Tile Slab",
+    "en_changed": false,
+    "ja": "ブルームロックタイルハーフブロック"
+  },
+  "block.minecells.bloomrock_tile_stairs": {
+    "en": "Bloomrock Tile Stairs",
+    "en_changed": false,
+    "ja": "ブルームロックタイル階段"
+  },
+  "block.minecells.bloomrock_tile_wall": {
+    "en": "Bloomrock Tile Wall",
+    "en_changed": false,
+    "ja": "ブルームロックタイル塀"
+  },
+  "block.minecells.bloomrock_tiles": {
+    "en": "Bloomrock Tiles",
+    "en_changed": false,
+    "ja": "ブルームロックタイル"
+  },
+  "block.minecells.bloomrock_wall": {
+    "en": "Bloomrock Wall",
+    "en_changed": false,
+    "ja": "ブルームロック塀"
+  },
+  "block.minecells.bloomrock_wilted_grass_block": {
+    "en": "Bloomrock Wilted Grass Block",
+    "en_changed": false,
+    "ja": "ブルームロック萎れた草ブロック"
+  },
+  "block.minecells.blue_ribbon_flag": {
+    "en": "Blue Ribbon Flag",
+    "en_changed": false,
+    "ja": "青リボン旗"
+  },
+  "block.minecells.boss_barrier_controller": {
+    "en": "Boss Barrier Controller",
+    "en_changed": false,
+    "ja": "ボス障壁コントローラー"
+  },
+  "block.minecells.boss_entry_barrier_controller": {
+    "en": "Boss Entry Barrier Controller",
+    "en_changed": false,
+    "ja": "ボス突入障壁コントローラー"
+  },
+  "block.minecells.brittle_barrel": {
+    "en": "Brittle Barrel",
+    "en_changed": false,
+    "ja": "脆い樽"
+  },
+  "block.minecells.broken_cage": {
+    "en": "Broken Cage",
+    "en_changed": false,
+    "ja": "壊れた檻"
+  },
+  "block.minecells.brown_ribbon_flag": {
+    "en": "Brown Ribbon Flag",
+    "en_changed": false,
+    "ja": "茶リボン旗"
+  },
+  "block.minecells.cage": {
+    "en": "Cage",
+    "en_changed": false,
+    "ja": "檻"
+  },
+  "block.minecells.cell_crafter": {
+    "en": "Cell Crafter",
+    "en_changed": false,
+    "ja": "セルクラフター"
+  },
+  "block.minecells.cell_crafter.category.decoration": {
+    "en": "Decoration recipes",
+    "en_changed": false,
+    "ja": "装飾レシピ"
+  },
+  "block.minecells.cell_crafter.category.gear": {
+    "en": "Gear recipes",
+    "en_changed": false,
+    "ja": "ギアレシピ"
+  },
+  "block.minecells.cell_crafter.category.other": {
+    "en": "Other recipes",
+    "en_changed": false,
+    "ja": "その他レシピ"
+  },
+  "block.minecells.cell_crafter.craft": {
+    "en": "Craft",
+    "en_changed": false,
+    "ja": "クラフト"
+  },
+  "block.minecells.cell_crafter.not_enough_ingredients": {
+    "en": "You don't have all the necessary ingredients",
+    "en_changed": false,
+    "ja": "必要な材料が揃っていません"
+  },
+  "block.minecells.cell_crafter.not_enough_of_this_item": {
+    "en": "You don't have enough of this item",
+    "en_changed": false,
+    "ja": "このアイテムが不足しています"
+  },
+  "block.minecells.cell_crafter.requirement": {
+    "en": "Requirement",
+    "en_changed": false,
+    "ja": "必要条件"
+  },
+  "block.minecells.cell_crafter.return": {
+    "en": "Return",
+    "en_changed": false,
+    "ja": "戻る"
+  },
+  "block.minecells.cell_crafter.scroll_down": {
+    "en": "Scroll Down",
+    "en_changed": false,
+    "ja": "下にスクロール"
+  },
+  "block.minecells.cell_crafter.scroll_up": {
+    "en": "Scroll Up",
+    "en_changed": false,
+    "ja": "上にスクロール"
+  },
+  "block.minecells.cell_crafter.select_recipe": {
+    "en": "Select Recipe",
+    "en_changed": false,
+    "ja": "レシピを選択"
+  },
+  "block.minecells.cell_crafter.view_recipes": {
+    "en": "View Recipes",
+    "en_changed": false,
+    "ja": "レシピを見る"
+  },
+  "block.minecells.cell_forge": {
+    "en": "Cell Forge",
+    "en_changed": false,
+    "ja": "セルフォージ"
+  },
+  "block.minecells.chain_pile": {
+    "en": "Chain Pile",
+    "en_changed": false,
+    "ja": "鎖の山"
+  },
+  "block.minecells.chain_pile_block": {
+    "en": "Chain Pile Block",
+    "en_changed": false,
+    "ja": "鎖の山ブロック"
+  },
+  "block.minecells.concierge_box": {
+    "en": "Concierge Box",
+    "en_changed": false,
+    "ja": "コンシェルジュの箱"
+  },
+  "block.minecells.conditional_barrier": {
+    "en": "Conditional Barrier",
+    "en_changed": false,
+    "ja": "条件付き障壁"
+  },
+  "block.minecells.conjunctivius_box": {
+    "en": "Conjunctivius Box",
+    "en_changed": false,
+    "ja": "膨眼の魔物の箱"
+  },
+  "block.minecells.corpse": {
+    "en": "Corpse",
+    "en_changed": false,
+    "ja": "死体"
+  },
+  "block.minecells.cracked_bloomrock_brick_slab": {
+    "en": "Cracked Bloomrock Brick Slab",
+    "en_changed": false,
+    "ja": "ひび割れたブルームロックレンガハーフブロック"
+  },
+  "block.minecells.cracked_bloomrock_brick_stairs": {
+    "en": "Cracked Bloomrock Brick Stairs",
+    "en_changed": false,
+    "ja": "ひび割れたブルームロックレンガ階段"
+  },
+  "block.minecells.cracked_bloomrock_brick_wall": {
+    "en": "Cracked Bloomrock Brick Wall",
+    "en_changed": false,
+    "ja": "ひび割れたブルームロックレンガ塀"
+  },
+  "block.minecells.cracked_bloomrock_bricks": {
+    "en": "Cracked Bloomrock Bricks",
+    "en_changed": false,
+    "ja": "ひび割れたブルームロックレンガ"
+  },
+  "block.minecells.cracked_prison_brick_slab": {
+    "en": "Cracked Prison Brick Slab",
+    "en_changed": false,
+    "ja": "ひび割れた牢獄レンガハーフブロック"
+  },
+  "block.minecells.cracked_prison_brick_stairs": {
+    "en": "Cracked Prison Brick Stairs",
+    "en_changed": false,
+    "ja": "ひび割れた牢獄レンガ階段"
+  },
+  "block.minecells.cracked_prison_brick_wall": {
+    "en": "Cracked Prison Brick Wall",
+    "en_changed": false,
+    "ja": "ひび割れた牢獄レンガ塀"
+  },
+  "block.minecells.cracked_prison_bricks": {
+    "en": "Cracked Prison Bricks",
+    "en_changed": false,
+    "ja": "ひび割れた牢獄レンガ"
+  },
+  "block.minecells.crate": {
+    "en": "Crate",
+    "en_changed": false,
+    "ja": "木箱"
+  },
+  "block.minecells.cyan_ribbon_flag": {
+    "en": "Cyan Ribbon Flag",
+    "en_changed": false,
+    "ja": "シアンリボン旗"
+  },
+  "block.minecells.doorway_frame": {
+    "en": "Doorway Frame",
+    "en_changed": false,
+    "ja": "出入口の枠"
+  },
+  "block.minecells.elevator_assembler": {
+    "en": "Elevator Assembler",
+    "en_changed": false,
+    "ja": "エレベーター組立機"
+  },
+  "block.minecells.flag_pole": {
+    "en": "Flag Pole",
+    "en_changed": false,
+    "ja": "旗支柱"
+  },
+  "block.minecells.flowing_ancient_sewage": {
+    "en": "Ancient Sewage",
+    "en_changed": false,
+    "ja": "古の汚水"
+  },
+  "block.minecells.flowing_sewage": {
+    "en": "Sewage",
+    "en_changed": false,
+    "ja": "汚水"
+  },
+  "block.minecells.gray_ribbon_flag": {
+    "en": "Gray Ribbon Flag",
+    "en_changed": false,
+    "ja": "灰色リボン旗"
+  },
+  "block.minecells.green_ribbon_flag": {
+    "en": "Green Ribbon Flag",
+    "en_changed": false,
+    "ja": "緑リボン旗"
+  },
+  "block.minecells.hanged_corpse": {
+    "en": "Hanged Corpse",
+    "en_changed": false,
+    "ja": "吊るされた死体"
+  },
+  "block.minecells.hanged_rotting_corpse": {
+    "en": "Hanged Rotting Corpse",
+    "en_changed": false,
+    "ja": "吊るされた腐乱した死体"
+  },
+  "block.minecells.hanged_skeleton": {
+    "en": "Hanged Skeleton",
+    "en_changed": false,
+    "ja": "吊るされたスケルトン"
+  },
+  "block.minecells.hardstone": {
+    "en": "Hardstone",
+    "en_changed": false,
+    "ja": "硬石"
+  },
+  "block.minecells.insufferable_crypt_doorway": {
+    "en": "Insufferable Crypt Doorway",
+    "en_changed": false,
+    "ja": "納骨堂出入口"
+  },
+  "block.minecells.insufferable_crypt_flag": {
+    "en": "Insufferable Crypt Flag",
+    "en_changed": false,
+    "ja": "納骨堂旗"
+  },
+  "block.minecells.king_statue": {
+    "en": "King Statue",
+    "en_changed": false,
+    "ja": "王の像"
+  },
+  "block.minecells.kingdom_portal_core": {
+    "en": "BREAK ME!",
+    "en_changed": false,
+    "ja": "壊せ！"
+  },
+  "block.minecells.kings_crest_flag": {
+    "en": "King's Crest Flag",
+    "en_changed": false,
+    "ja": "王の紋章旗"
+  },
+  "block.minecells.large_black_ribbon_flag": {
+    "en": "Large Black Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きな黒リボン旗"
+  },
+  "block.minecells.large_blue_ribbon_flag": {
+    "en": "Large Blue Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きな青リボン旗"
+  },
+  "block.minecells.large_brown_ribbon_flag": {
+    "en": "Large Brown Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きな茶リボン旗"
+  },
+  "block.minecells.large_cyan_ribbon_flag": {
+    "en": "Large Cyan Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きなシアンリボン旗"
+  },
+  "block.minecells.large_gray_ribbon_flag": {
+    "en": "Large Gray Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きな灰色リボン旗"
+  },
+  "block.minecells.large_green_ribbon_flag": {
+    "en": "Large Green Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きな緑リボン旗"
+  },
+  "block.minecells.large_light_blue_ribbon_flag": {
+    "en": "Large Light Blue Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きなライト青リボン旗"
+  },
+  "block.minecells.large_light_gray_ribbon_flag": {
+    "en": "Large Light Gray Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きなライト灰色リボン旗"
+  },
+  "block.minecells.large_lime_ribbon_flag": {
+    "en": "Large Lime Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きな黄緑リボン旗"
+  },
+  "block.minecells.large_magenta_ribbon_flag": {
+    "en": "Large Magenta Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きなマゼンタリボン旗"
+  },
+  "block.minecells.large_orange_ribbon_flag": {
+    "en": "Large Orange Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きなオレンジリボン旗"
+  },
+  "block.minecells.large_pink_ribbon_flag": {
+    "en": "Large Pink Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きなピンクリボン旗"
+  },
+  "block.minecells.large_purple_ribbon_flag": {
+    "en": "Large Purple Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きな紫リボン旗"
+  },
+  "block.minecells.large_red_ribbon_flag": {
+    "en": "Large Red Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きな赤リボン旗"
+  },
+  "block.minecells.large_white_ribbon_flag": {
+    "en": "Large White Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きな白リボン旗"
+  },
+  "block.minecells.large_yellow_ribbon_flag": {
+    "en": "Large Yellow Ribbon Flag",
+    "en_changed": false,
+    "ja": "大きな黄色リボン旗"
+  },
+  "block.minecells.light_blue_ribbon_flag": {
+    "en": "Light Blue Ribbon Flag",
+    "en_changed": false,
+    "ja": "ライト青リボン旗"
+  },
+  "block.minecells.light_gray_ribbon_flag": {
+    "en": "Light Gray Ribbon Flag",
+    "en_changed": false,
+    "ja": "ライト灰色リボン旗"
+  },
+  "block.minecells.lime_ribbon_flag": {
+    "en": "Lime Ribbon Flag",
+    "en_changed": false,
+    "ja": "黄緑リボン旗"
+  },
+  "block.minecells.magenta_ribbon_flag": {
+    "en": "Magenta Ribbon Flag",
+    "en_changed": false,
+    "ja": "マゼンタリボン旗"
+  },
+  "block.minecells.orange_putrid_sapling": {
+    "en": "Orange Putrid Sapling",
+    "en_changed": false,
+    "ja": "オレンジ腐った苗木"
+  },
+  "block.minecells.orange_ribbon_flag": {
+    "en": "Orange Ribbon Flag",
+    "en_changed": false,
+    "ja": "オレンジリボン旗"
+  },
+  "block.minecells.orange_wilted_hanging_leaves": {
+    "en": "Orange Wilted Hanging Leaves",
+    "en_changed": false,
+    "ja": "オレンジ萎れた垂れ下がる葉"
+  },
+  "block.minecells.orange_wilted_leaves": {
+    "en": "Orange Wilted Leaves",
+    "en_changed": false,
+    "ja": "オレンジ萎れた葉"
+  },
+  "block.minecells.orange_wilted_wall_leaves": {
+    "en": "Orange Wilted Wall Leaves",
+    "en_changed": false,
+    "ja": "オレンジ萎れた壁掛けの葉"
+  },
+  "block.minecells.overworld_doorway": {
+    "en": "Overworld Doorway",
+    "en_changed": false,
+    "ja": "オーバーワールド出入口"
+  },
+  "block.minecells.pink_ribbon_flag": {
+    "en": "Pink Ribbon Flag",
+    "en_changed": false,
+    "ja": "ピンクリボン旗"
+  },
+  "block.minecells.player_barrier_controller": {
+    "en": "Player Barrier Controller",
+    "en_changed": false,
+    "ja": "プレイヤー障壁コントローラー"
+  },
+  "block.minecells.prison_box": {
+    "en": "Prison Box",
+    "en_changed": false,
+    "ja": "牢獄箱"
+  },
+  "block.minecells.prison_brick_slab": {
+    "en": "Prison Brick Slab",
+    "en_changed": false,
+    "ja": "牢獄レンガハーフブロック"
+  },
+  "block.minecells.prison_brick_stairs": {
+    "en": "Prison Brick Stairs",
+    "en_changed": false,
+    "ja": "牢獄レンガ階段"
+  },
+  "block.minecells.prison_brick_wall": {
+    "en": "Prison Brick Wall",
+    "en_changed": false,
+    "ja": "牢獄レンガ塀"
+  },
+  "block.minecells.prison_bricks": {
+    "en": "Prison Bricks",
+    "en_changed": false,
+    "ja": "牢獄レンガ"
+  },
+  "block.minecells.prison_cobblestone": {
+    "en": "Prison Cobblestone",
+    "en_changed": false,
+    "ja": "牢獄丸石"
+  },
+  "block.minecells.prison_cobblestone_slab": {
+    "en": "Prison Cobblestone Slab",
+    "en_changed": false,
+    "ja": "牢獄丸石ハーフブロック"
+  },
+  "block.minecells.prison_cobblestone_stairs": {
+    "en": "Prison Cobblestone Stairs",
+    "en_changed": false,
+    "ja": "牢獄丸石階段"
+  },
+  "block.minecells.prison_cobblestone_wall": {
+    "en": "Prison Cobblestone Wall",
+    "en_changed": false,
+    "ja": "牢獄丸石塀"
+  },
+  "block.minecells.prison_doorway": {
+    "en": "Prisoners' Quarters Doorway",
+    "en_changed": false,
+    "ja": "囚人区画出入口"
+  },
+  "block.minecells.prison_stone": {
+    "en": "Prison Stone",
+    "en_changed": false,
+    "ja": "牢獄石"
+  },
+  "block.minecells.prison_stone_button": {
+    "en": "Prison Stone Button",
+    "en_changed": false,
+    "ja": "牢獄石ボタン"
+  },
+  "block.minecells.prison_stone_pressure_plate": {
+    "en": "Prison Stone Pressure Plate",
+    "en_changed": false,
+    "ja": "牢獄石感圧板"
+  },
+  "block.minecells.prison_stone_slab": {
+    "en": "Prison Stone Slab",
+    "en_changed": false,
+    "ja": "牢獄石ハーフブロック"
+  },
+  "block.minecells.prison_stone_stairs": {
+    "en": "Prison Stone Stairs",
+    "en_changed": false,
+    "ja": "牢獄石階段"
+  },
+  "block.minecells.prison_stone_wall": {
+    "en": "Prison Stone Wall",
+    "en_changed": false,
+    "ja": "牢獄石塀"
+  },
+  "block.minecells.prison_torch": {
+    "en": "Prison Torch",
+    "en_changed": false,
+    "ja": "牢獄松明"
+  },
+  "block.minecells.promenade_doorway": {
+    "en": "Promenade of The Condemned Doorway",
+    "en_changed": false,
+    "ja": "罪人の道出入口"
+  },
+  "block.minecells.promenade_of_the_condemned_flag": {
+    "en": "Promenade Of The Condemned Flag",
+    "en_changed": false,
+    "ja": "罪人の道旗"
+  },
+  "block.minecells.promenade_torch": {
+    "en": "Promenade Torch",
+    "en_changed": false,
+    "ja": "遊歩道松明"
+  },
+  "block.minecells.purple_ribbon_flag": {
+    "en": "Purple Ribbon Flag",
+    "en_changed": false,
+    "ja": "紫リボン旗"
+  },
+  "block.minecells.putrid_board_block": {
+    "en": "Putrid Board Block",
+    "en_changed": false,
+    "ja": "腐った板ブロック"
+  },
+  "block.minecells.putrid_board_slab": {
+    "en": "Putrid Board Slab",
+    "en_changed": false,
+    "ja": "腐った板ハーフブロック"
+  },
+  "block.minecells.putrid_board_stairs": {
+    "en": "Putrid Board Stairs",
+    "en_changed": false,
+    "ja": "腐った板階段"
+  },
+  "block.minecells.putrid_boards": {
+    "en": "Putrid Boards",
+    "en_changed": false,
+    "ja": "腐った板"
+  },
+  "block.minecells.putrid_button": {
+    "en": "Putrid Button",
+    "en_changed": false,
+    "ja": "腐ったボタン"
+  },
+  "block.minecells.putrid_door": {
+    "en": "Putrid Door",
+    "en_changed": false,
+    "ja": "腐ったドア"
+  },
+  "block.minecells.putrid_fence": {
+    "en": "Putrid Fence",
+    "en_changed": false,
+    "ja": "腐ったフェンス"
+  },
+  "block.minecells.putrid_fence_gate": {
+    "en": "Putrid Fence Gate",
+    "en_changed": false,
+    "ja": "腐ったフェンスゲート"
+  },
+  "block.minecells.putrid_log": {
+    "en": "Putrid Log",
+    "en_changed": false,
+    "ja": "腐った原木"
+  },
+  "block.minecells.putrid_planks": {
+    "en": "Putrid Planks",
+    "en_changed": false,
+    "ja": "腐った板材"
+  },
+  "block.minecells.putrid_pressure_plate": {
+    "en": "Putrid Pressure Plate",
+    "en_changed": false,
+    "ja": "腐った感圧板"
+  },
+  "block.minecells.putrid_sapling": {
+    "en": "Putrid Sapling",
+    "en_changed": false,
+    "ja": "腐った苗木"
+  },
+  "block.minecells.putrid_sign": {
+    "en": "Putrid Sign",
+    "en_changed": false,
+    "ja": "腐った看板"
+  },
+  "block.minecells.putrid_slab": {
+    "en": "Putrid Slab",
+    "en_changed": false,
+    "ja": "腐ったハーフブロック"
+  },
+  "block.minecells.putrid_stairs": {
+    "en": "Putrid Stairs",
+    "en_changed": false,
+    "ja": "腐った階段"
+  },
+  "block.minecells.putrid_trapdoor": {
+    "en": "Putrid Trapdoor",
+    "en_changed": false,
+    "ja": "腐ったトラップドア"
+  },
+  "block.minecells.putrid_wall_sign": {
+    "en": "Putrid Wall Sign",
+    "en_changed": false,
+    "ja": "腐った壁掛け看板"
+  },
+  "block.minecells.putrid_wood": {
+    "en": "Putrid Wood",
+    "en_changed": false,
+    "ja": "腐った木材"
+  },
+  "block.minecells.ramparts_doorway": {
+    "en": "Ramparts Doorway",
+    "en_changed": false,
+    "ja": "塁壁出入口"
+  },
+  "block.minecells.ramparts_flag": {
+    "en": "Ramparts Flag",
+    "en_changed": false,
+    "ja": "塁壁旗"
+  },
+  "block.minecells.ramparts_torch": {
+    "en": "Ramparts Torch",
+    "en_changed": false,
+    "ja": "塁壁松明"
+  },
+  "block.minecells.red_putrid_sapling": {
+    "en": "Red Putrid Sapling",
+    "en_changed": false,
+    "ja": "赤腐った苗木"
+  },
+  "block.minecells.red_ribbon_flag": {
+    "en": "Red Ribbon Flag",
+    "en_changed": false,
+    "ja": "赤リボン旗"
+  },
+  "block.minecells.red_wilted_hanging_leaves": {
+    "en": "Red Wilted Hanging Leaves",
+    "en_changed": false,
+    "ja": "赤萎れた垂れ下がる葉"
+  },
+  "block.minecells.red_wilted_leaves": {
+    "en": "Red Wilted Leaves",
+    "en_changed": false,
+    "ja": "赤萎れた葉"
+  },
+  "block.minecells.red_wilted_wall_leaves": {
+    "en": "Red Wilted Wall Leaves",
+    "en_changed": false,
+    "ja": "赤萎れた壁掛けの葉"
+  },
+  "block.minecells.return_stone": {
+    "en": "Return Stone",
+    "en_changed": false,
+    "ja": "帰還の石"
+  },
+  "block.minecells.return_stone.title": {
+    "en": "Return to the surface",
+    "en_changed": false,
+    "ja": "地上へ帰還する"
+  },
+  "block.minecells.rift": {
+    "en": "Rift",
+    "en_changed": false,
+    "ja": "裂け目"
+  },
+  "block.minecells.rift.description": {
+    "en": "Return to Overworld",
+    "en_changed": false,
+    "ja": "オーバーワールドへ帰還する"
+  },
+  "block.minecells.rotting_corpse": {
+    "en": "Rotting Corpse",
+    "en_changed": false,
+    "ja": "腐乱した死体"
+  },
+  "block.minecells.runic_vine": {
+    "en": "Runic Vine",
+    "en_changed": false,
+    "ja": "ルーンのツタ"
+  },
+  "block.minecells.runic_vine_plant": {
+    "en": "Runic Vine Plant",
+    "en_changed": false,
+    "ja": "ルーンのツタ苗"
+  },
+  "block.minecells.runic_vine_plant.message": {
+    "en": "Requires Vine Rune to activate",
+    "en_changed": false,
+    "ja": "起動には「ツタのルーン」が必要"
+  },
+  "block.minecells.runic_vine_stone": {
+    "en": "Runic Vine Stone",
+    "en_changed": false,
+    "ja": "ルーンのツタの石"
+  },
+  "block.minecells.sewage": {
+    "en": "Sewage",
+    "en_changed": false,
+    "ja": "汚水"
+  },
+  "block.minecells.shocker_box": {
+    "en": "Shocker Box",
+    "en_changed": false,
+    "ja": "ショッカーの箱"
+  },
+  "block.minecells.shockwave_flame": {
+    "en": "Shockwave Flame",
+    "en_changed": false,
+    "ja": "衝撃波の炎"
+  },
+  "block.minecells.shockwave_flame_player": {
+    "en": "Player's Shockwave Flame",
+    "en_changed": false,
+    "ja": "プレイヤーの衝撃波の炎"
+  },
+  "block.minecells.skeleton": {
+    "en": "Skeleton",
+    "en_changed": false,
+    "ja": "スケルトン"
+  },
+  "block.minecells.small_crate": {
+    "en": "Small Crate",
+    "en_changed": false,
+    "ja": "小さな木箱"
+  },
+  "block.minecells.small_prison_brick_slab": {
+    "en": "Small Prison Brick Slab",
+    "en_changed": false,
+    "ja": "小さな牢獄レンガハーフブロック"
+  },
+  "block.minecells.small_prison_brick_stairs": {
+    "en": "Small Prison Brick Stairs",
+    "en_changed": false,
+    "ja": "小さな牢獄レンガ階段"
+  },
+  "block.minecells.small_prison_brick_wall": {
+    "en": "Small Prison Brick Wall",
+    "en_changed": false,
+    "ja": "小さな牢獄レンガ塀"
+  },
+  "block.minecells.small_prison_bricks": {
+    "en": "Small Prison Bricks",
+    "en_changed": false,
+    "ja": "小さな牢獄レンガ"
+  },
+  "block.minecells.solid_barrier_rune": {
+    "en": "Solid Barrier Rune",
+    "en_changed": false,
+    "ja": "固定障壁のルーン"
+  },
+  "block.minecells.spawner_rune": {
+    "en": "Spawner Rune",
+    "en_changed": false,
+    "ja": "スポナーのルーン"
+  },
+  "block.minecells.spikes": {
+    "en": "Spikes",
+    "en_changed": false,
+    "ja": "棘"
+  },
+  "block.minecells.stripped_putrid_log": {
+    "en": "Stripped Putrid Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだ腐った原木"
+  },
+  "block.minecells.stripped_putrid_wood": {
+    "en": "Stripped Putrid Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだ腐った木材"
+  },
+  "block.minecells.torn_kings_crest_flag": {
+    "en": "Torn King's Crest Flag",
+    "en_changed": false,
+    "ja": "破れた王の紋章旗"
+  },
+  "block.minecells.unbreakable_cell_crafter": {
+    "en": "Unbreakable Cell Crafter",
+    "en_changed": false,
+    "ja": "破壊不能なセルクラフター"
+  },
+  "block.minecells.unbreakable_chain": {
+    "en": "Unbreakable Chain",
+    "en_changed": false,
+    "ja": "破壊不能な鎖"
+  },
+  "block.minecells.unbreakable_doorway_frame": {
+    "en": "Doorway Frame",
+    "en_changed": false,
+    "ja": "出入口の枠"
+  },
+  "block.minecells.white_ribbon_flag": {
+    "en": "White Ribbon Flag",
+    "en_changed": false,
+    "ja": "白リボン旗"
+  },
+  "block.minecells.wilted_grass_block": {
+    "en": "Wilted Grass Block",
+    "en_changed": false,
+    "ja": "萎れた草ブロック"
+  },
+  "block.minecells.wilted_hanging_leaves": {
+    "en": "Wilted Hanging Leaves",
+    "en_changed": false,
+    "ja": "萎れた垂れ下がる葉"
+  },
+  "block.minecells.wilted_leaves": {
+    "en": "Wilted Leaves",
+    "en_changed": false,
+    "ja": "萎れた葉"
+  },
+  "block.minecells.wilted_wall_leaves": {
+    "en": "Wilted Wall Leaves",
+    "en_changed": false,
+    "ja": "萎れた壁掛けの葉"
+  },
+  "block.minecells.yellow_ribbon_flag": {
+    "en": "Yellow Ribbon Flag",
+    "en_changed": false,
+    "ja": "黄色リボン旗"
+  },
+  "book.minecells.categories.bosses": {
+    "en": "Bosses",
+    "en_changed": false,
+    "ja": "ボス"
+  },
+  "book.minecells.categories.bosses_description": {
+    "en": "The most powerful monsters found in the various dimensions of Mine Cells. Brutal and difficult to beat, but might give you some of the best loot out there.",
+    "en_changed": false,
+    "ja": "Mine Cellsの各ディメンションに存在する、最も強力なモンスターたち。凶暴で倒すのは困難だが、屈指の戦利品を与えてくれるかもしれない。"
+  },
+  "book.minecells.categories.dimensions": {
+    "en": "Dimensions",
+    "en_changed": false,
+    "ja": "ディメンション"
+  },
+  "book.minecells.categories.dimensions_description": {
+    "en": "The dungeon-dimensions that are accessible through the mysterious Doorways.",
+    "en_changed": false,
+    "ja": "謎めいた出入口を通じてアクセスできる、ダンジョン形式のディメンション。"
+  },
+  "book.minecells.categories.items": {
+    "en": "Core items & mechanics",
+    "en_changed": false,
+    "ja": "中核アイテムとメカニクス"
+  },
+  "book.minecells.categories.items_description": {
+    "en": "Notable items with special functions, and other core mechanics of Mine Cells.",
+    "en_changed": false,
+    "ja": "特殊な機能を持つ注目のアイテムと、Mine Cellsのその他の中核的なメカニクス。"
+  },
+  "book.minecells.categories.mobs": {
+    "en": "Monsters",
+    "en_changed": false,
+    "ja": "モンスター"
+  },
+  "book.minecells.categories.mobs_description": {
+    "en": "Monsters found in Mine Cells' dimensions. Surely none of them used to be human... right?",
+    "en_changed": false,
+    "ja": "Mine Cellsのディメンションに生息するモンスターたち。まさか、かつて人間だった者などいないよな……？"
+  },
+  "book.minecells.categories.weapons": {
+    "en": "Weapons",
+    "en_changed": false,
+    "ja": "武器"
+  },
+  "book.minecells.categories.weapons_description": {
+    "en": "Mine Cells weapons",
+    "en_changed": false,
+    "ja": "Mine Cellsの武器"
+  },
+  "book.minecells.common.accessible_from": {
+    "en": "Accessible from:",
+    "en_changed": false,
+    "ja": "アクセス元:"
+  },
+  "book.minecells.common.found_in": {
+    "en": "Found in:",
+    "en_changed": false,
+    "ja": "発見場所:"
+  },
+  "book.minecells.common.grants_access_to": {
+    "en": "Grants access to:",
+    "en_changed": false,
+    "ja": "アクセスを許可する先:"
+  },
+  "book.minecells.common.important_content": {
+    "en": "Important content:",
+    "en_changed": false,
+    "ja": "重要なコンテンツ:"
+  },
+  "book.minecells.common.leads_to": {
+    "en": "Leads to:",
+    "en_changed": false,
+    "ja": "到達先:"
+  },
+  "book.minecells.common.summons": {
+    "en": "Summons:",
+    "en_changed": false,
+    "ja": "召喚するもの:"
+  },
+  "book.minecells.common.tips": {
+    "en": "Tips",
+    "en_changed": false,
+    "ja": "ヒント"
+  },
+  "book.minecells.description": {
+    "en": "Mysterious doorways to otherworldly dungeons have been appearing all over the world.<br>They seem to resemble areas from the world of $(l:https://dead-cells.com)Dead Cells$()...<br><br>Just how many secrets do these dungeons hide...?",
+    "en_changed": false,
+    "ja": "異世界のダンジョンへと繋がる謎めいた出入口が、世界中に出現し始めている。<br>それらはどうやら$(l:https://dead-cells.com)Dead Cells$()の世界の場所に似ているようだ……<br><br>これらのダンジョンには、一体どれほどの秘密が隠されているのだろうか……？"
+  },
+  "book.minecells.entries.bosses.concierge.description0": {
+    "en": "The Concierge guards the Black Bridge, not letting anyone into or out of the Ramparts. Once a corrupt prison guard, his function remains the same, but is now driven by the effects of a mutating disease.",
+    "en_changed": false,
+    "ja": "コンシェルジュは黒の橋を守り、誰も塁壁への出入りをさせない。かつては堕落した看守だった彼は、今もその役割を果たし続けているが、それは変異する病の影響によって突き動かされている。"
+  },
+  "book.minecells.entries.bosses.concierge.description1": {
+    "en": "He mostly attacks at close range at first, knocking you back with his massive fist or activating a damaging aura. He will also use his gauntlets to send powerful shockwaves engulfing the entire bridge in flames.<br><br>Once you've damaged him enough he'll start leaping towards you, trying to crush you with his weight. His attacks become faster and more aggressive as his health decreases",
+    "en_changed": false,
+    "ja": "序盤は主に近距離で攻撃してくる。巨大な拳でノックバックさせたり、ダメージを与えるオーラを発動させたりする。また、籠手を使って強力な衝撃波を放ち、橋全体を炎で包み込むこともある。<br><br>十分にダメージを与えると、彼は跳びかかってきて自身の体重で押し潰そうとしてくる。HPが減少するにつれて、その攻撃はより速く、より攻撃的になっていく"
+  },
+  "book.minecells.entries.bosses.conjunctivius.description0": {
+    "en": "This monster emerged from a pile of mutated bodies, and eventually grew into her current size. She has been chained in her crypt in the hopes of that preventing her from wreaking any more havoc.",
+    "en_changed": false,
+    "ja": "この怪物は変異した死体の山から生まれ、やがて現在の大きさまで成長した。これ以上の惨劇を防ぐことを願って、彼女は自身の納骨堂に鎖で繋がれている。"
+  },
+  "book.minecells.entries.bosses.conjunctivius.description1": {
+    "en": "The Conjunctivius will try to break from her chains to dash into you, which is signaled by a red particle beam. She also shoots toxic green tears from her eye in later stages of the battle.<br><br>Once she reaches a certain health threshold, she will become invulnerable and summon a few tentacles to aid her in battle. Once those are defeated, she will become vulnerable again.",
+    "en_changed": false,
+    "ja": "膨眼の魔物は鎖を引きちぎってこちらへ突進しようとする。これは赤いパーティクルビームで予告される。戦闘の後半になると、彼女は目から有毒な緑色の涙を放つようにもなる。<br><br>一定のHPまで減少すると彼女は無敵になり、戦闘を助けるためにいくつかの触手を召喚する。それらを倒すと、再び攻撃を受けられるようになる。"
+  },
+  "book.minecells.entries.dimensions.black_bridge.description": {
+    "en": "Finally, somewhere where you can rest after crossing the Ramparts, right?<br><br>Time for rest will come when you defeat the guardian of this place. A former prison guard, mutated by a mysterious disease, just like everyone and everything else in these cursed dungeons.",
+    "en_changed": false,
+    "ja": "塁壁を越えて、ようやく休める場所に辿り着いたと思うだろう？<br><br>休息の時は、この場所の守護者を倒した時に訪れる。この呪われたダンジョンの他の誰も彼もと同じように、謎の病に変異した元看守だ。"
+  },
+  "book.minecells.entries.dimensions.black_bridge.title0": {
+    "en": "Black Bridge",
+    "en_changed": false,
+    "ja": "黒の橋"
+  },
+  "book.minecells.entries.dimensions.black_bridge.title1": {
+    "en": "",
+    "en_changed": false,
+    "ja": ""
+  },
+  "book.minecells.entries.dimensions.insufferable_crypt.description": {
+    "en": "What used to be a storage room has been repurposed as a holding cell for a creature that appeared out of nowhere and began to grow uncontrollably. <br><br>It's suspected that the monster feeds on human flesh and hasn't been fed in a while... which might be the reason why she stopped growing... for now...",
+    "en_changed": false,
+    "ja": "かつて貯蔵室だった場所は、どこからともなく現れ制御不能に成長し始めた生物を収容する牢として転用された。<br><br>この怪物は人肉を食らうと疑われているが、しばらく餌を与えられていないようだ……それが、彼女の成長が止まっている理由なのかもしれない……今のところは……"
+  },
+  "book.minecells.entries.dimensions.insufferable_crypt.title0": {
+    "en": "Insufferable Crypt",
+    "en_changed": false,
+    "ja": "納骨堂"
+  },
+  "book.minecells.entries.dimensions.insufferable_crypt.title1": {
+    "en": "",
+    "en_changed": false,
+    "ja": ""
+  },
+  "book.minecells.entries.dimensions.overworld.description": {
+    "en": "The main world, where your journey begins. Strange door-like portals have appeared all over here, it may be worth to investigate their destinations...",
+    "en_changed": false,
+    "ja": "旅の始まりとなるメインの世界。この場所には奇妙な扉のようなポータルがあちこちに出現している。その行き先を調べる価値はあるかもしれない……"
+  },
+  "book.minecells.entries.dimensions.overworld.title0": {
+    "en": "Overworld",
+    "en_changed": false,
+    "ja": "オーバーワールド"
+  },
+  "book.minecells.entries.dimensions.overworld.title1": {
+    "en": "",
+    "en_changed": false,
+    "ja": ""
+  },
+  "book.minecells.entries.dimensions.prison.description": {
+    "en": "The Prison was where criminals and people who showed symptoms of any mutation or disease were thrown. Some of those less unfortunate who survived in these cells are still dwelling around here to this day.",
+    "en_changed": false,
+    "ja": "牢獄は、犯罪者や変異・病の症状を示した者たちが投げ込まれた場所だった。この監房で生き延びた比較的運の良かった者たちの一部は、今日もなおこの周辺に留まっている。"
+  },
+  "book.minecells.entries.dimensions.prison.title0": {
+    "en": "Prisoners' Quarters",
+    "en_changed": false,
+    "ja": "囚人区画"
+  },
+  "book.minecells.entries.dimensions.prison.title1": {
+    "en": "",
+    "en_changed": false,
+    "ja": ""
+  },
+  "book.minecells.entries.dimensions.promenade.description": {
+    "en": "The charming countryside atmosphere of the forest has given way to a... less wholesome ambience.<br><br>The Promenade is an area where enemies attack you from all sides out in the open.<br><br>The dangers of this biome are worth taking on, as it houses the Vine Rune, which is required to reach other zones.",
+    "en_changed": false,
+    "ja": "魅力的な田園風の森の雰囲気は……あまり健全とは言えない空気に取って代わられている。<br><br>罪人の道は、開けた場所で四方八方から敵に攻撃される地域だ。<br><br>このバイオームの危険を冒す価値はある。なぜならここには、他の区域へ到達するために必要な「ツタのルーン」が存在するからだ。"
+  },
+  "book.minecells.entries.dimensions.promenade.title0": {
+    "en": "Promenade",
+    "en_changed": false,
+    "ja": "罪人の道"
+  },
+  "book.minecells.entries.dimensions.promenade.title1": {
+    "en": "of the Condemned",
+    "en_changed": false,
+    "ja": ""
+  },
+  "book.minecells.entries.dimensions.ramparts.description": {
+    "en": "This series of walls and towers used to be a resting spot for guards once they couldn't handle the overfilled prisons. The beautiful sunset doesn't match the current vibe of this place, though. <br><br>The ramparts are full of dangerous monsters. If you manage to get to the end, don't think your fight here is over. There will be one more former guard waiting for you...",
+    "en_changed": false,
+    "ja": "この一連の城壁と塔は、看守たちが過密状態の牢獄に対処しきれなくなった際の休憩場所だった。しかし美しい夕焼けは、この場所の現在の雰囲気とはそぐわない。<br><br>塁壁は危険なモンスターで溢れている。最後まで辿り着けたとしても、ここでの戦いが終わったと思ってはいけない。もう一人、元看守がお前を待ち構えているのだから……"
+  },
+  "book.minecells.entries.dimensions.ramparts.title0": {
+    "en": "Ramparts",
+    "en_changed": false,
+    "ja": "塁壁"
+  },
+  "book.minecells.entries.dimensions.ramparts.title1": {
+    "en": "",
+    "en_changed": false,
+    "ja": ""
+  },
+  "book.minecells.entries.items.doorway.description0": {
+    "en": "Doorways are the primary method of accessing the dimensions of Mine Cells.<br><br>Doorways to Prisoners' Quarters can be found randomly in the Overworld, and can be broken, crafted, and placed elsewhere.",
+    "en_changed": false,
+    "ja": "出入口は、Mine Cellsのディメンションにアクセスするための主要な手段である。<br><br>囚人区画への出入口はオーバーワールドにランダムで出現し、破壊・クラフトして別の場所に設置することができる。"
+  },
+  "book.minecells.entries.items.doorway.description1": {
+    "en": "Hovering over a Doorway will display its coordinates, which are always rounded to multiples of 1024.<br><br>Two Doorways with the same displayed coordinates will always lead to the same area.<br><br>Doorways will always remember the coordinates they displayed when they were first placed/found. Picking the doorways up and placing them anywhere else will not change the coordinates bound to that Doorway item.",
+    "en_changed": false,
+    "ja": "出入口にカーソルを合わせると座標が表示される。この座標は常に1024の倍数に丸められる。<br><br>同じ座標が表示される2つの出入口は、常に同じエリアへと繋がる。<br><br>出入口は、最初に設置・発見された時に表示された座標を常に記憶する。出入口を回収して別の場所に設置しても、そのアイテムに紐付けられた座標は変化しない。"
+  },
+  "book.minecells.entries.items.doorway.description2": {
+    "en": "- Holding a Doorway in your hand will display a tooltip with the coordinates that would be bound to it if you placed it at your feet. It will also tell if you've already visited the area it would lead to.<br>- Place a Doorway in a crafting grid to clear its bound coordinates<br>- Craft a Doorway with bound coordinates and one without them to clone these coordinates",
+    "en_changed": false,
+    "ja": "・出入口を手に持つと、足元に設置した場合に紐付けられる座標がツールチップに表示される。また、その行き先のエリアを既に訪れているかどうかも表示される。<br>・クラフトグリッドに出入口を置くと、紐付けられた座標をクリアできる<br>・座標が紐付けられた出入口と、紐付けられていない出入口を組み合わせてクラフトすると、その座標を複製できる"
+  },
+  "book.minecells.entries.items.doorway.dimensional_rune.description": {
+    "en": "Dimensional Runes can be used to change the destination of a Doorway in the Overworld.<br>They're granted when you first enter a Mine Cells dimension, but can also be crafted.<br><br>You can only use it if you've already visited the rune's dimension through a Doorway with the same coordinates as the one you want to change.",
+    "en_changed": false,
+    "ja": "次元のルーンは、オーバーワールドにある出入口の行き先を変更するために使用できる。<br>Mine Cellsのディメンションに初めて入った際に付与されるが、クラフトすることも可能。<br><br>変更したい出入口と同じ座標を持つ出入口を通じて、そのルーンのディメンションを既に訪れている場合にのみ使用できる。"
+  },
+  "book.minecells.entries.items.doorway.dimensional_rune.title": {
+    "en": "Dimensional Runes",
+    "en_changed": false,
+    "ja": "次元のルーン"
+  },
+  "book.minecells.entries.items.doorway.title": {
+    "en": "Doorways",
+    "en_changed": false,
+    "ja": "出入口"
+  },
+  "book.minecells.entries.items.elevator.description0": {
+    "en": "Mine Cells' elevators are a great and stylish way to travel vertically.<br>Stand on the platform and right-click it to activate.",
+    "en_changed": false,
+    "ja": "Mine Cellsのエレベーターは、垂直方向に移動するための優れたスタイリッシュな手段だ。<br>プラットフォームの上に立ち、右クリックすると起動する。"
+  },
+  "book.minecells.entries.items.elevator.description1": {
+    "en": "Crouching will make you drop down through the elevator. Be careful, you might get squashed if you're not careful!<br><br>You can create your own elevators, by crafting Elevator Assemblers, and placing two of them surrounded by chains on two sides, like shown on the next page.<br><br>Player-made elevators can be destroyed with an axe or by breaking the chains at the platform's height.",
+    "en_changed": false,
+    "ja": "しゃがむとエレベーターをすり抜けて落下する。気を付けないと押し潰されるかもしれないので注意すること！<br><br>エレベーター組立機をクラフトし、次のページで示すように鎖で囲んだ2つを両側に設置することで、自分だけのエレベーターを作ることができる。<br><br>プレイヤーが作ったエレベーターは、斧で破壊するか、プラットフォームの高さで鎖を破壊することで壊せる。"
+  },
+  "book.minecells.entries.items.elevator.description2": {
+    "en": "You can call the elevators by emitting a redstone signal at the same level you placed an Assembler!",
+    "en_changed": false,
+    "ja": "組立機を設置した高さでレッドストーン信号を発すると、エレベーターを呼び出すことができる！"
+  },
+  "book.minecells.entries.items.elevator.multiblock_title": {
+    "en": "Assembling an elevator",
+    "en_changed": false,
+    "ja": "エレベーターの組み立て"
+  },
+  "book.minecells.entries.items.elevator.title": {
+    "en": "Elevators",
+    "en_changed": false,
+    "ja": "エレベーター"
+  },
+  "book.minecells.entries.items.vine_rune.description0": {
+    "en": "The Vine Rune is a useful rune that can be used to access otherwise hidden areas.<br><br>It's found in the Promenade of the Condemned. The path in that area should take you directly to the rune's location, as long as you follow the signs.",
+    "en_changed": false,
+    "ja": "ツタのルーンは、他の方法ではアクセスできない隠されたエリアにアクセスするために使える便利なルーンだ。<br><br>罪人の道で発見できる。看板に従っていけば、その道はルーンの場所まで直接連れて行ってくれるはずだ。"
+  },
+  "book.minecells.entries.items.vine_rune.description1": {
+    "en": "You can use the Vine Rune on a Runic Vine Plant, shown above, to create a vine that will open up new places for you to explore.",
+    "en_changed": false,
+    "ja": "上記のルーンのツタ苗にツタのルーンを使用すると、新たな探索場所を開くツタを作り出せる。"
+  },
+  "book.minecells.entries.mobs.buzzcutter": {
+    "en": "These strange bird-like creatures often appear in groups, fly around and attack you with their fangs from up close.",
+    "en_changed": false,
+    "ja": "これらの奇妙な鳥のような生物は、しばしば群れで現れ、飛び回りながら近距離で牙による攻撃を仕掛けてくる。"
+  },
+  "book.minecells.entries.mobs.grenadier": {
+    "en": "Throws explosive bulbs from large distances, and with great accuracy.",
+    "en_changed": false,
+    "ja": "遠距離から高い精度で爆発球根を投げつけてくる。"
+  },
+  "book.minecells.entries.mobs.inquisitor": {
+    "en": "Throws magic orbs at their enemies. These orbs penetrate walls and deal damage to the hit target.",
+    "en_changed": false,
+    "ja": "敵に魔法の球を投げつける。この球は壁を貫通し、命中した対象にダメージを与える。"
+  },
+  "book.minecells.entries.mobs.leaping_zombie": {
+    "en": "A very common enemy, quite eager to jump at you.",
+    "en_changed": false,
+    "ja": "非常によく見かける敵で、しきりに飛びかかってくる。"
+  },
+  "book.minecells.entries.mobs.mutated_bat": {
+    "en": "Flies around unpredictably, before striking you with a dash attack. Very fragile.",
+    "en_changed": false,
+    "ja": "予測不能に飛び回った後、突進攻撃を仕掛けてくる。非常に脆い。"
+  },
+  "book.minecells.entries.mobs.protector": {
+    "en": "Sends protective rays to nearby monsters, making them invulnerable for a short period of time. Completely harmless on its own.",
+    "en_changed": false,
+    "ja": "周囲のモンスターに防護光線を送り、短時間無敵にする。単体では全く無害。"
+  },
+  "book.minecells.entries.mobs.runner": {
+    "en": "Packs a heavy punch with its arm-blades. Will teleport to you if you try to run away.",
+    "en_changed": false,
+    "ja": "腕の刃で強烈な一撃を放つ。逃げようとすると瞬間移動で追いかけてくる。"
+  },
+  "book.minecells.entries.mobs.sewers_tentacle": {
+    "en": "These tentacles spend most of their time underground. They will either move right under your feet and strike, or perform a long sweep attack.",
+    "en_changed": false,
+    "ja": "これらの触手はほとんどの時間を地中で過ごす。足元に移動してきて攻撃するか、長い薙ぎ払い攻撃を行う。"
+  },
+  "book.minecells.entries.mobs.shieldbearer": {
+    "en": "Cannot be attacked from the front. Periodically charges at you with its shield.",
+    "en_changed": false,
+    "ja": "正面からは攻撃できない。定期的に盾で突進してくる。"
+  },
+  "book.minecells.entries.mobs.sweeper": {
+    "en": "Seems to have a molten piece of metal stuck to its hand. The Sweeper can use it to sweep a flaming shockwave in your direction.",
+    "en_changed": false,
+    "ja": "手に溶けた金属片がくっついているようだ。スイーパーはそれを使い、こちらへ向けて燃え盛る衝撃波を薙ぎ払える。"
+  },
+  "book.minecells.entries.mobs.undead_archer": {
+    "en": "Just a common archer, now undead. Attacks with a bow and tries to stay back.",
+    "en_changed": false,
+    "ja": "ただのありふれた射手が、今やアンデッドと化した者。弓で攻撃し、距離を取ろうとする。"
+  },
+  "book.minecells.entries.weapons.assassins_dagger": {
+    "en": "The Assassin's Dagger is a quick little weapon. It deals critical damage if you backstab an enemy (that is, hit it when it's not facing you).",
+    "en_changed": false,
+    "ja": "アサシンの短剣は素早い小型武器だ。敵を背後から刺す（つまり、こちらを向いていない時に攻撃する）と会心の一撃を与える。"
+  },
+  "book.minecells.entries.weapons.assault_shield": {
+    "en": "The Assault Shield launches you forward when you start using it, dealing damage and knocking back enemies.<br><br>It has a longer cooldown than other shields due to this special effect.",
+    "en_changed": false,
+    "ja": "アサルトシールドは、使用を開始すると前方へ飛び出し、敵にダメージを与えてノックバックさせる。<br><br>この特殊効果のため、他の盾よりもクールダウンが長い。"
+  },
+  "book.minecells.entries.weapons.balanced_blade": {
+    "en": "The Balanced Blade deals a little more damage each time you attack. It reaches its max damage after 10 consecutive attacks, dealing more than double its base damage.<br><br>The damage \"stacks\" get reset if you get hit or if too much time passes between attacks.",
+    "en_changed": false,
+    "ja": "バランスの剣は、攻撃するたびに少しずつダメージが増加する。10回連続攻撃すると最大ダメージに達し、基本ダメージの2倍以上を与える。<br><br>被弾するか、攻撃の間隔が空きすぎると、ダメージの「スタック」はリセットされる。"
+  },
+  "book.minecells.entries.weapons.blood_sword": {
+    "en": "The Blood Sword applies Bleeding to enemies. Applying this effect when it's already active will increase its level. At 7 stacks, Bleeding gets reset to 0, but deals instant damage.<br><br>The bottled Blood needed to craft this item can be collected from Spikes in the Promenade.",
+    "en_changed": false,
+    "ja": "血の剣は敵に出血を付与する。既に発動している状態でこの効果を付与すると、そのレベルが上昇する。7スタックに達すると出血は0にリセットされるが、即座にダメージを与える。<br><br>このアイテムのクラフトに必要な瓶詰めの血は、罪人の道の棘から集めることができる。"
+  },
+  "book.minecells.entries.weapons.bloodthirsty_shield": {
+    "en": "The Bloodthirsty Shield applies bleeding on nearby enemies when you parry an attack.",
+    "en_changed": false,
+    "ja": "血に飢えた盾は、攻撃をパリィすると周囲の敵に出血を付与する。"
+  },
+  "book.minecells.entries.weapons.bow_and_endless_quiver": {
+    "en": "This bow works like the Infinity enchantment - using it doesn't require arrows.",
+    "en_changed": false,
+    "ja": "この弓は無限のエンチャントのように機能する。使用に矢を必要としない。"
+  },
+  "book.minecells.entries.weapons.broadsword": {
+    "en": "A slow and heavy-hitting sword. Nothing less, nothing more.",
+    "en_changed": false,
+    "ja": "遅いが強打を放つ剣。それ以上でも以下でもない。"
+  },
+  "book.minecells.entries.weapons.crowbar": {
+    "en": "The Crowbar allows you to instantly break doors. After doing so it will deal critical damage for a short period of time.",
+    "en_changed": false,
+    "ja": "バールを使うとドアを即座に破壊できる。破壊した後、短時間会心の一撃を与えるようになる。"
+  },
+  "book.minecells.entries.weapons.cudgel": {
+    "en": "The Cudgel applies a short stun effect when you block an enemy's attack.<br><br>The stun lasts longer if you parry the attack instead.",
+    "en_changed": false,
+    "ja": "こん棒は、敵の攻撃をブロックすると短時間のスタン効果を付与する。<br><br>攻撃をパリィした場合は、スタンの持続時間がより長くなる。"
+  },
+  "book.minecells.entries.weapons.cursed_sword": {
+    "en": "The Cursed Sword is a very powerful weapon, but its power comes at a cost.<br><br>If you get hit while holding it, you will instantly die, no matter how much health you have and how little damage you would have normally taken.",
+    "en_changed": false,
+    "ja": "呪われた剣は非常に強力な武器だが、その力には代償が伴う。<br><br>これを持っている間に被弾すると、HPがどれだけ残っていようと、通常ならわずかなダメージしか受けないはずでも、即座に死んでしまう。"
+  },
+  "book.minecells.entries.weapons.electric_whip": {
+    "en": "This whip electrifies enemies in a short distance in front of you.<br><br>This electricity can spread to nearby enemies, so the more enemies you can find in a group, the better the efficiency of this weapon.",
+    "en_changed": false,
+    "ja": "この鞭は、前方の短い距離にいる敵を感電させる。<br><br>この電気は周囲の敵にも広がるため、敵が群れているほどこの武器の効率は高くなる。"
+  },
+  "book.minecells.entries.weapons.explosive_crossbow": {
+    "en": "The Explosive Crossbow fires bolts that create a small but deadly explosion when they land.<br><br>This weapon requires Explosive Bolts to shoot.",
+    "en_changed": false,
+    "ja": "爆発クロスボウは、着弾すると小さいが致命的な爆発を起こすボルトを発射する。<br><br>この武器の発射には爆発ボルトが必要。"
+  },
+  "book.minecells.entries.weapons.firebrands": {
+    "en": "A single use projectile, setting fire on enemies and blocks it hits.",
+    "en_changed": false,
+    "ja": "使い切りの投擲物で、命中した敵とブロックを発火させる。"
+  },
+  "book.minecells.entries.weapons.flint": {
+    "en": "A blunt weapon resembling the Concierge's gauntlet. Charging it will let you send a line of flames in front of you.",
+    "en_changed": false,
+    "ja": "コンシェルジュの籠手に似た鈍器。チャージすると前方に一直線の炎を放てる。"
+  },
+  "book.minecells.entries.weapons.frost_blast": {
+    "en": "Charge the Frost Blast up to freeze enemies in a cone in front of you. Freezing enemies will make them stop moving and will interrupt their attacks until they take damage or thaw out naturally.",
+    "en_changed": false,
+    "ja": "フロストブラストをチャージすると、前方の円錐範囲の敵を凍結させる。凍結した敵は動きを止め、ダメージを受けるか自然に解凍するまで攻撃を中断される。"
+  },
+  "book.minecells.entries.weapons.greed_shield": {
+    "en": "The Greed Shield has a chance to drop some goodies when you parry a melee attack.<br><br>These include: gold and iron nuggets and bars, emeralds, and diamonds!",
+    "en_changed": false,
+    "ja": "強欲の盾は、近接攻撃をパリィすると確率でお宝がドロップする。<br><br>金塊や鉄塊・インゴット、エメラルド、ダイヤモンドなどが含まれる！"
+  },
+  "book.minecells.entries.weapons.hattoris_katana": {
+    "en": "Hattori's Katana can be charged to perform an instant dash attack, dealing damage to all enemies in your path and teleporting you forward.",
+    "en_changed": false,
+    "ja": "ハットリの刀はチャージすると即座に突進攻撃を行い、進路上の全ての敵にダメージを与えつつ前方へ瞬間移動する。"
+  },
+  "book.minecells.entries.weapons.heavy_crossbow": {
+    "en": "The Heavy Crossbow is a slow and heavy weapon.<br><br>It loads 3 arrows from your inventory, and fires them as multiple little bolts in front of you in a short-range cone.<br><br>The more bolts hit the enemy, the more damage is dealt.",
+    "en_changed": false,
+    "ja": "重クロスボウは、遅くて重量のある武器だ。<br><br>インベントリから矢を3本装填し、前方の近距離円錐範囲に複数の小さなボルトとして発射する。<br><br>敵に命中するボルトが多いほど、より多くのダメージを与える。"
+  },
+  "book.minecells.entries.weapons.ice_bow": {
+    "en": "The Ice Bow fires arrows that freeze the enemies on hit.<br><br>Requires Ice Arrows to shoot.",
+    "en_changed": false,
+    "ja": "氷の弓は、命中すると敵を凍結させる矢を発射する。<br><br>発射には氷の矢が必要。"
+  },
+  "book.minecells.entries.weapons.ice_shield": {
+    "en": "The Ice Shield slows down enemies when you block an attack.<br><br>If you parry the attack, it will freeze them instead.",
+    "en_changed": false,
+    "ja": "氷の盾は、攻撃をブロックすると敵を鈍足化させる。<br><br>攻撃をパリィした場合は、代わりに凍結させる。"
+  },
+  "book.minecells.entries.weapons.infantry_bow": {
+    "en": "This Bow deals critical damage if the hit enemy is in near-melee range.",
+    "en_changed": false,
+    "ja": "この弓は、命中した敵が近接範囲内にいる場合、会心の一撃を与える。"
+  },
+  "book.minecells.entries.weapons.lightning_bolt": {
+    "en": "Focus the Lightning Bolt on an enemy to deal continuous damage and apply electricity.<br><br>The longer you hold, the more damage you deal. However - after a certain time, you will also hurt yourself.",
+    "en_changed": false,
+    "ja": "稲妻を敵に集中させると、継続ダメージを与えつつ感電させる。<br><br>長く保持するほど多くのダメージを与える。しかし、一定時間を過ぎると自分自身も傷つけてしまう。"
+  },
+  "book.minecells.entries.weapons.marksmans_bow": {
+    "en": "The Marksman's Bow deals critical damage to enemies that are far away from you.",
+    "en_changed": false,
+    "ja": "精鋭射手の弓は、遠く離れた敵に会心の一撃を与える。"
+  },
+  "book.minecells.entries.weapons.multiple_nocks_bow": {
+    "en": "The Multiple-Nocks Bow uses up to 3 arrows (less if you don't have enough) and shoots them in front of you, in a horizontal plane.",
+    "en_changed": false,
+    "ja": "多矢筈の弓は、最大3本の矢を使用し（不足している場合はそれ以下）、前方の水平面に発射する。"
+  },
+  "book.minecells.entries.weapons.nerves_of_steel": {
+    "en": "This fancy bow deals critical damage if you release the arrow at the right time.<br><br>You should do so right after you hear a sound while holding the bow drawn.",
+    "en_changed": false,
+    "ja": "この洒落た弓は、適切なタイミングで矢を放つと会心の一撃を与える。<br><br>弓を引き絞っている間に音が聞こえたら、その直後に放つとよい。"
+  },
+  "book.minecells.entries.weapons.nutcracker": {
+    "en": "The Nutcracker is a slow and heavy weapon that deals additional damage to enemies who are Frozen or Stunned",
+    "en_changed": false,
+    "ja": "くるみ割りは、凍結またはスタン状態の敵に追加ダメージを与える、遅くて重量のある武器だ"
+  },
+  "book.minecells.entries.weapons.phaser": {
+    "en": "Using the phaser will teleport you behind one of the nearby enemies, briefly stunning it.<br><br>If you attack an enemy within a few seconds of using the Phaser, your attack will deal additional damage.",
+    "en_changed": false,
+    "ja": "フェイザーを使用すると、近くの敵の背後へ瞬間移動し、短時間スタンさせる。<br><br>フェイザー使用後数秒以内に敵を攻撃すると、その攻撃は追加ダメージを与える。"
+  },
+  "book.minecells.entries.weapons.quick_bow": {
+    "en": "Hold the Quick Bow drawn to continuously fire arrows.",
+    "en_changed": false,
+    "ja": "クイックボウを引き絞ったまま保持すると、矢を連続で発射する。"
+  },
+  "book.minecells.entries.weapons.rampart": {
+    "en": "This shield makes you invulnerable for a short amount of time after parrying an attack.",
+    "en_changed": false,
+    "ja": "この盾は、攻撃をパリィした後、短時間無敵にしてくれる。"
+  },
+  "book.minecells.entries.weapons.spite_sword": {
+    "en": "The Spite Sword deals a bit more damage if you've recently taken a hit yourself.",
+    "en_changed": false,
+    "ja": "悪意の剣は、最近自分が被弾していた場合、少し多くダメージを与える。"
+  },
+  "book.minecells.entries.weapons.tentacle": {
+    "en": "While the Tentacle can be used to slap enemies, and it isn't the weakest of weapons, its main use is not an offensive one.<br><br>Using this item, you can pull yourself towards enemies and terrain, allowing you to perform some crazy maneuvers.",
+    "en_changed": false,
+    "ja": "触手は敵を叩くために使うこともでき、決して最弱の武器ではないが、その主な用途は攻撃ではない。<br><br>このアイテムを使うと、敵や地形へ自らを引き寄せ、大胆な機動を行うことができる。"
+  },
+  "book.minecells.entries.weapons.throwing_knife": {
+    "en": "A single-use projectile that applies bleeding.",
+    "en_changed": false,
+    "ja": "使い切りの投擲物で、出血を付与する。"
+  },
+  "book.minecells.name": {
+    "en": "Mine Cells Guidebook",
+    "en_changed": false,
+    "ja": "Mine Cells ガイドブック"
+  },
+  "chat.minecells.obelisk_item_message": {
+    "en": "Requires %s to activate",
+    "en_changed": false,
+    "ja": "起動には%sが必要"
+  },
+  "chat.minecells.stuck_message": {
+    "en": "\nIt seems that you got stuck in one of Mine Cells' dimensions. You have been teleported to your spawnpoint.",
+    "en_changed": false,
+    "ja": "\nMine Cellsのディメンションのいずれかで動けなくなったようです。スポーン地点へ転送されました。"
+  },
+  "chat.minecells.suffocation_fix_message": {
+    "en": "You have been teleported to your spawnpoint! This may be related to a dimension being reset, or you just got stuck in a wall",
+    "en_changed": false,
+    "ja": "スポーン地点へ転送されました！ディメンションのリセットに関連している可能性があります。あるいは単に壁に埋まってしまっただけかもしれません"
+  },
+  "chat.minecells.version_mismatch": {
+    "en": "It seems like you have installed a new version of Mine Cells! Here's what you should do after updating the mod:\n",
+    "en_changed": false,
+    "ja": "Mine Cellsの新しいバージョンをインストールしたようです！MODを更新した後に行うべきことは次の通りです:\n"
+  },
+  "chat.minecells.version_mismatch.insufferable_crypt": {
+    "en": " - Reset the \"minecells:insufferable_crypt\" dimension",
+    "en_changed": false,
+    "ja": " - 「minecells:insufferable_crypt」ディメンションをリセットする"
+  },
+  "chat.minecells.version_mismatch.link": {
+    "en": "\n\nClick here for a guide on updating Mine Cells",
+    "en_changed": false,
+    "ja": "\n\nMine Cellsの更新ガイドはこちらをクリック"
+  },
+  "chat.minecells.version_mismatch.prison": {
+    "en": " - Reset the \"minecells:prison\" dimension",
+    "en_changed": false,
+    "ja": " - 「minecells:prison」ディメンションをリセットする"
+  },
+  "chat.minecells.version_mismatch.promenade": {
+    "en": " - Reset the \"minecells:promenade\" dimension",
+    "en_changed": false,
+    "ja": " - 「minecells:promenade」ディメンションをリセットする"
+  },
+  "chat.minecells.wipe_success": {
+    "en": "All Mine Cells data has been wiped.",
+    "en_changed": false,
+    "ja": "全てのMine Cellsデータが消去されました。"
+  },
+  "chat.minecells.wipe_try": {
+    "en": [
+      "\n",
+      {
+        "color": "#FF1111",
+        "text": "WARNING: "
+      },
+      "This command will wipe the Mine Cells data of all players. Execute it again to proceed.\n"
+    ],
+    "en_changed": false,
+    "ja": [
+      "\n",
+      {
+        "color": "#FF1111",
+        "text": "警告: "
+      },
+      "このコマンドは全プレイヤーのMine Cellsデータを消去します。続行するには再度実行してください。\n"
+    ]
+  },
+  "death.attack.minecells.aura": {
+    "en": "%1$s didn't respect %2$s's boundaries",
+    "en_changed": false,
+    "ja": "%1$s は %2$s の距離感を尊重しなかった"
+  },
+  "death.attack.minecells.backstab": {
+    "en": "%1$s was backstabbed by %2$s",
+    "en_changed": false,
+    "ja": "%1$s は %2$s に背中を刺された"
+  },
+  "death.attack.minecells.bleeding": {
+    "en": "%1$s bled to death",
+    "en_changed": false,
+    "ja": "%1$s は出血多量で死亡した"
+  },
+  "death.attack.minecells.cursed": {
+    "en": "%1$s succumbed to a curse",
+    "en_changed": false,
+    "ja": "%1$s は呪いに屈した"
+  },
+  "death.attack.minecells.cursed.player": {
+    "en": "%1$s succumbed to a curse",
+    "en_changed": false,
+    "ja": "%1$s は呪いに屈した"
+  },
+  "death.attack.minecells.elevator": {
+    "en": "%1$s turned into a pancake",
+    "en_changed": false,
+    "ja": "%1$s はぺしゃんこになった"
+  },
+  "death.attack.minecells.elevator.player": {
+    "en": "%1$s got squashed by %2$s",
+    "en_changed": false,
+    "ja": "%1$s は %2$s に押し潰された"
+  },
+  "death.attack.minecells.grenade": {
+    "en": "%s was blown up by %s",
+    "en_changed": false,
+    "ja": "%s は %s に吹き飛ばされた"
+  },
+  "death.attack.minecells.katana": {
+    "en": "%1$s was sliced by %2$s",
+    "en_changed": false,
+    "ja": "%1$s は %2$s に斬られた"
+  },
+  "dimension.minecells.black_bridge": {
+    "en": "Black Bridge",
+    "en_changed": false,
+    "ja": "黒の橋"
+  },
+  "dimension.minecells.insufferable_crypt": {
+    "en": "Insufferable Crypt",
+    "en_changed": false,
+    "ja": "納骨堂"
+  },
+  "dimension.minecells.prison": {
+    "en": "Prisoners' Quarters",
+    "en_changed": false,
+    "ja": "囚人区画"
+  },
+  "dimension.minecells.promenade": {
+    "en": "Promenade of The Condemned",
+    "en_changed": false,
+    "ja": "罪人の道"
+  },
+  "dimension.minecells.ramparts": {
+    "en": "Ramparts",
+    "en_changed": false,
+    "ja": "塁壁"
+  },
+  "dimension.minecraft.overworld": {
+    "en": "Overworld",
+    "en_changed": false,
+    "ja": "オーバーワールド"
+  },
+  "effect.minecells.assassins_strength": {
+    "en": "Assassination",
+    "en_changed": false,
+    "ja": "暗殺"
+  },
+  "effect.minecells.bleeding": {
+    "en": "Bleeding",
+    "en_changed": false,
+    "ja": "出血"
+  },
+  "effect.minecells.cursed": {
+    "en": "Cursed",
+    "en_changed": false,
+    "ja": "呪い"
+  },
+  "effect.minecells.disarmed": {
+    "en": "Disarmed",
+    "en_changed": false,
+    "ja": "武装解除"
+  },
+  "effect.minecells.electrified": {
+    "en": "Electrified",
+    "en_changed": false,
+    "ja": "感電"
+  },
+  "effect.minecells.frozen": {
+    "en": "Frozen",
+    "en_changed": false,
+    "ja": "凍結"
+  },
+  "effect.minecells.protected": {
+    "en": "Protected",
+    "en_changed": false,
+    "ja": "保護"
+  },
+  "effect.minecells.stunned": {
+    "en": "Stunned",
+    "en_changed": false,
+    "ja": "スタン"
+  },
+  "emi.category.minecells.cell_crafter": {
+    "en": "Cell Crafting",
+    "en_changed": false,
+    "ja": "セルクラフト"
+  },
+  "entity.minecells.big_grenade": {
+    "en": "Big Grenade",
+    "en_changed": false,
+    "ja": "大型手榴弾"
+  },
+  "entity.minecells.buzzcutter": {
+    "en": "Buzzcutter",
+    "en_changed": false,
+    "ja": "バズカッター"
+  },
+  "entity.minecells.concierge": {
+    "en": "Concierge",
+    "en_changed": false,
+    "ja": "コンシェルジュ"
+  },
+  "entity.minecells.concierge_obelisk": {
+    "en": "Concierge Spawn Obelisk",
+    "en_changed": false,
+    "ja": "コンシェルジュ召喚オベリスク"
+  },
+  "entity.minecells.conjunctivius": {
+    "en": "Conjunctivius",
+    "en_changed": false,
+    "ja": "膨眼の魔物"
+  },
+  "entity.minecells.conjunctivius_obelisk": {
+    "en": "Conjunctivius Spawn Obelisk",
+    "en_changed": false,
+    "ja": "膨眼の魔物召喚オベリスク"
+  },
+  "entity.minecells.conjunctivius_projectile": {
+    "en": "Conjunctivius Projectile",
+    "en_changed": false,
+    "ja": "膨眼の魔物の投射物"
+  },
+  "entity.minecells.custom_arrow.endless": {
+    "en": "Endless Arrow",
+    "en_changed": false,
+    "ja": "無限の矢"
+  },
+  "entity.minecells.custom_arrow.explosive_bolt": {
+    "en": "Explosive Bolt",
+    "en_changed": false,
+    "ja": "爆発ボルト"
+  },
+  "entity.minecells.custom_arrow.firebrands": {
+    "en": "Firebrands",
+    "en_changed": false,
+    "ja": "ファイアブランド"
+  },
+  "entity.minecells.custom_arrow.heavy_bolt": {
+    "en": "Heavy Bolt",
+    "en_changed": false,
+    "ja": "重ボルト"
+  },
+  "entity.minecells.custom_arrow.ice": {
+    "en": "Ice Arrow",
+    "en_changed": false,
+    "ja": "氷の矢"
+  },
+  "entity.minecells.custom_arrow.infantry": {
+    "en": "Infantry Bow Arrow",
+    "en_changed": false,
+    "ja": "歩兵の弓の矢"
+  },
+  "entity.minecells.custom_arrow.marksman": {
+    "en": "Marksman's Bow Arrow",
+    "en_changed": false,
+    "ja": "精鋭射手の弓の矢"
+  },
+  "entity.minecells.custom_arrow.multiple_nocks": {
+    "en": "Multiple-Nocks Bow Arrow",
+    "en_changed": false,
+    "ja": "多矢筈の弓の矢"
+  },
+  "entity.minecells.custom_arrow.nerves_of_steel": {
+    "en": "Nerves of Steel Arrow",
+    "en_changed": false,
+    "ja": "鋼の神経の矢"
+  },
+  "entity.minecells.custom_arrow.quick": {
+    "en": "Quick Bow Arrow",
+    "en_changed": false,
+    "ja": "クイックボウの矢"
+  },
+  "entity.minecells.custom_arrow.throwing_knife": {
+    "en": "Throwing Knife",
+    "en_changed": false,
+    "ja": "投げナイフ"
+  },
+  "entity.minecells.disgusting_worm": {
+    "en": "Disgusting Worm",
+    "en_changed": false,
+    "ja": "気味悪い虫"
+  },
+  "entity.minecells.disgusting_worm_egg": {
+    "en": "Disgusting Worm Egg",
+    "en_changed": false,
+    "ja": "気味悪い虫の卵"
+  },
+  "entity.minecells.elevator": {
+    "en": "Elevator (Right Click to Activate)",
+    "en_changed": false,
+    "ja": "エレベーター（右クリックで起動）"
+  },
+  "entity.minecells.elite": {
+    "en": "ELITE",
+    "en_changed": false,
+    "ja": "エリート"
+  },
+  "entity.minecells.elite_obelisk": {
+    "en": "Elite Obelisk",
+    "en_changed": false,
+    "ja": "エリートオベリスク"
+  },
+  "entity.minecells.grenade": {
+    "en": "Grenade",
+    "en_changed": false,
+    "ja": "手榴弾"
+  },
+  "entity.minecells.grenadier": {
+    "en": "Grenadier",
+    "en_changed": false,
+    "ja": "擲弾兵"
+  },
+  "entity.minecells.inquisitor": {
+    "en": "Inquisitor",
+    "en_changed": false,
+    "ja": "尋問官"
+  },
+  "entity.minecells.kamikaze": {
+    "en": "Kamikaze",
+    "en_changed": false,
+    "ja": "カミカゼ"
+  },
+  "entity.minecells.leaping_zombie": {
+    "en": "Leaping Zombie",
+    "en_changed": false,
+    "ja": "跳躍ゾンビ"
+  },
+  "entity.minecells.magic_orb": {
+    "en": "Magic Orb",
+    "en_changed": false,
+    "ja": "魔法の球"
+  },
+  "entity.minecells.mutated_bat": {
+    "en": "Mutated Bat",
+    "en_changed": false,
+    "ja": "変異コウモリ"
+  },
+  "entity.minecells.protector": {
+    "en": "Protector",
+    "en_changed": false,
+    "ja": "プロテクター"
+  },
+  "entity.minecells.rancid_rat": {
+    "en": "Rancid Rat",
+    "en_changed": false,
+    "ja": "腐ったネズミ"
+  },
+  "entity.minecells.runner": {
+    "en": "Runner",
+    "en_changed": false,
+    "ja": "ランナー"
+  },
+  "entity.minecells.scorpion": {
+    "en": "Scorpion",
+    "en_changed": false,
+    "ja": "サソリ"
+  },
+  "entity.minecells.scorpion_spit": {
+    "en": "Scorpion Spit",
+    "en_changed": false,
+    "ja": "サソリの毒液"
+  },
+  "entity.minecells.sewers_tentacle": {
+    "en": "Sewer's Tentacle",
+    "en_changed": false,
+    "ja": "下水の触手"
+  },
+  "entity.minecells.shieldbearer": {
+    "en": "Shieldbearer",
+    "en_changed": false,
+    "ja": "盾持ち"
+  },
+  "entity.minecells.shocker": {
+    "en": "Shocker",
+    "en_changed": false,
+    "ja": "ショッカー"
+  },
+  "entity.minecells.spawner_rune": {
+    "en": "Spawner Rune",
+    "en_changed": false,
+    "ja": "スポナーのルーン"
+  },
+  "entity.minecells.sweeper": {
+    "en": "Sweeper",
+    "en_changed": false,
+    "ja": "スイーパー"
+  },
+  "entity.minecells.tentacle_weapon": {
+    "en": "Tentacle Weapon",
+    "en_changed": false,
+    "ja": "触手武器"
+  },
+  "entity.minecells.undead_archer": {
+    "en": "Undead Archer",
+    "en_changed": false,
+    "ja": "アンデッドの射手"
+  },
+  "gui.minecells.doorway_selection.boss": {
+    "en": "Boss Dungeon",
+    "en_changed": false,
+    "ja": "ボスダンジョン"
+  },
+  "gui.minecells.doorway_selection.buttons.apply_everyone": {
+    "en": "Open portal for everyone",
+    "en_changed": false,
+    "ja": "全員のためにポータルを開く"
+  },
+  "gui.minecells.doorway_selection.buttons.apply_only_me": {
+    "en": "Open portal for myself only",
+    "en_changed": false,
+    "ja": "自分だけのためにポータルを開く"
+  },
+  "gui.minecells.doorway_selection.buttons.close": {
+    "en": "Close portal",
+    "en_changed": false,
+    "ja": "ポータルを閉じる"
+  },
+  "gui.minecells.doorway_selection.locked": {
+    "en": "Locked - requirements:",
+    "en_changed": false,
+    "ja": "ロック中 - 必要条件:"
+  },
+  "gui.minecells.doorway_selection.requirement.advancement.vine_rune": {
+    "en": "Obtain the Vine Rune in Promenade",
+    "en_changed": false,
+    "ja": "罪人の道でツタのルーンを入手する"
+  },
+  "gui.minecells.doorway_selection.requirement.visit": {
+    "en": "Access from %s",
+    "en_changed": false,
+    "ja": "%s からアクセス"
+  },
+  "gui.minecells.doorway_selection.title": {
+    "en": "Select a dimension",
+    "en_changed": false,
+    "ja": "ディメンションを選択"
+  },
+  "item.minecells.ability_cooldown": {
+    "en": "Cooldown: %ss",
+    "en_changed": false,
+    "ja": "クールダウン: %s秒"
+  },
+  "item.minecells.ability_damage": {
+    "en": "Damage: %sHP",
+    "en_changed": false,
+    "ja": "ダメージ: %sHP"
+  },
+  "item.minecells.ancient_sewage_bucket": {
+    "en": "Ancient Sewage Bucket",
+    "en_changed": false,
+    "ja": "古の汚水入りバケツ"
+  },
+  "item.minecells.arcane_goo": {
+    "en": "Arcane Goo",
+    "en_changed": false,
+    "ja": "アルケインの粘液"
+  },
+  "item.minecells.assassins_dagger": {
+    "en": "Assassin's Dagger",
+    "en_changed": false,
+    "ja": "アサシンの短剣"
+  },
+  "item.minecells.assassins_dagger.description": {
+    "en": "Deals critical damage when hitting enemies in the back",
+    "en_changed": false,
+    "ja": "背後の敵に命中すると会心の一撃を与える"
+  },
+  "item.minecells.assault_shield": {
+    "en": "Assault Shield",
+    "en_changed": false,
+    "ja": "アサルトシールド"
+  },
+  "item.minecells.assault_shield.description": {
+    "en": "Blocking launches you forward",
+    "en_changed": false,
+    "ja": "ブロックすると前方へ飛び出す"
+  },
+  "item.minecells.balanced_blade": {
+    "en": "Balanced Blade",
+    "en_changed": false,
+    "ja": "バランスの剣"
+  },
+  "item.minecells.balanced_blade.description": {
+    "en": "Deals more damage with each consecutive attack. Max at 10 stacks",
+    "en_changed": false,
+    "ja": "連続攻撃するたびにダメージが上昇する。最大10スタック"
+  },
+  "item.minecells.biome_banner": {
+    "en": "Flag",
+    "en_changed": false,
+    "ja": "旗"
+  },
+  "item.minecells.biome_banner.insufferable_crypt": {
+    "en": "Insufferable Crypt",
+    "en_changed": false,
+    "ja": "納骨堂"
+  },
+  "item.minecells.biome_banner.king_crest": {
+    "en": "King's Crest",
+    "en_changed": false,
+    "ja": "王の紋章"
+  },
+  "item.minecells.biome_banner.promenade_of_the_condemned": {
+    "en": "Promenade of the Condemned",
+    "en_changed": false,
+    "ja": "罪人の道"
+  },
+  "item.minecells.biome_banner.torn_king_crest": {
+    "en": "Torn King's Crest",
+    "en_changed": false,
+    "ja": "破れた王の紋章"
+  },
+  "item.minecells.black_bridge_dimensional_rune": {
+    "en": [
+      "",
+      {
+        "color": "#623CC9",
+        "text": "Black Bridge "
+      },
+      "Dimensional Rune"
+    ],
+    "en_changed": false,
+    "ja": [
+      "",
+      {
+        "color": "#623CC9",
+        "text": "黒の橋 "
+      },
+      "次元のルーン"
+    ]
+  },
+  "item.minecells.black_bridge_doorway": {
+    "en": [
+      "",
+      {
+        "color": "#623CC9",
+        "text": "Black Bridge "
+      },
+      "Doorway"
+    ],
+    "en_changed": false,
+    "ja": [
+      "",
+      {
+        "color": "#623CC9",
+        "text": "黒の橋 "
+      },
+      "出入口"
+    ]
+  },
+  "item.minecells.blank_rune": {
+    "en": "Blank Rune",
+    "en_changed": false,
+    "ja": "空白のルーン"
+  },
+  "item.minecells.blood_bottle": {
+    "en": "Blood Bottle",
+    "en_changed": false,
+    "ja": "血の瓶"
+  },
+  "item.minecells.blood_sword": {
+    "en": "Blood Sword",
+    "en_changed": false,
+    "ja": "血の剣"
+  },
+  "item.minecells.blood_sword.description": {
+    "en": "Applies Bleeding to enemies. The effect stacks up to level 3",
+    "en_changed": false,
+    "ja": "敵に出血を付与する。効果はレベル3までスタックする"
+  },
+  "item.minecells.bloodthirsty_shield": {
+    "en": "Bloodthirsty Shield",
+    "en_changed": false,
+    "ja": "血に飢えた盾"
+  },
+  "item.minecells.bloodthirsty_shield.description": {
+    "en": "Parrying applies bleeding to nearby enemies",
+    "en_changed": false,
+    "ja": "パリィすると周囲の敵に出血を付与する"
+  },
+  "item.minecells.boss_stem_cell": {
+    "en": "Boss Stem Cell",
+    "en_changed": false,
+    "ja": "ボスの幹細胞"
+  },
+  "item.minecells.bow.cooldown": {
+    "en": "Cooldown: %ss",
+    "en_changed": false,
+    "ja": "クールダウン: %s秒"
+  },
+  "item.minecells.bow.crit_damage": {
+    "en": "Critical Damage: +%sHP",
+    "en_changed": false,
+    "ja": "会心ダメージ: +%sHP"
+  },
+  "item.minecells.bow.damage": {
+    "en": "Damage: %sHP",
+    "en_changed": false,
+    "ja": "ダメージ: %sHP"
+  },
+  "item.minecells.bow.draw_time": {
+    "en": "Draw time: %ss",
+    "en_changed": false,
+    "ja": "引き絞り時間: %s秒"
+  },
+  "item.minecells.bow_and_endless_quiver": {
+    "en": "Bow and Endless Quiver",
+    "en_changed": false,
+    "ja": "弓と無限の矢筒"
+  },
+  "item.minecells.bow_and_endless_quiver.description": {
+    "en": "Doesn't require arrows to shoot",
+    "en_changed": false,
+    "ja": "矢を必要とせず射撃できる"
+  },
+  "item.minecells.broadsword": {
+    "en": "Broadsword",
+    "en_changed": false,
+    "ja": "ブロードソード"
+  },
+  "item.minecells.buzzcutter_fang": {
+    "en": "Buzzcutter Fang",
+    "en_changed": false,
+    "ja": "バズカッターの牙"
+  },
+  "item.minecells.buzzcutter_spawn_egg": {
+    "en": "Buzzcutter Spawn Egg",
+    "en_changed": false,
+    "ja": "バズカッタースポーンエッグ"
+  },
+  "item.minecells.cell_holder": {
+    "en": "Cell Holder",
+    "en_changed": false,
+    "ja": "セルホルダー"
+  },
+  "item.minecells.cell_holder.cell_count": {
+    "en": [
+      {
+        "color": "#46D4FF",
+        "text": "Stored Cells: "
+      },
+      {
+        "index": 0
+      }
+    ],
+    "en_changed": false,
+    "ja": [
+      {
+        "color": "#46D4FF",
+        "text": "格納セル数: "
+      },
+      {
+        "index": 0
+      }
+    ]
+  },
+  "item.minecells.cell_holder.empty": {
+    "en": [
+      {
+        "color": "gray",
+        "text": "Empty. \nClick with Monster Cells to store them."
+      }
+    ],
+    "en_changed": false,
+    "ja": [
+      {
+        "color": "gray",
+        "text": "空。\nモンスターセルを持ってクリックすると格納できる。"
+      }
+    ]
+  },
+  "item.minecells.cell_holder.full": {
+    "en": [
+      {
+        "color": "gray",
+        "text": "Right-click to take them out"
+      }
+    ],
+    "en_changed": false,
+    "ja": [
+      {
+        "color": "gray",
+        "text": "右クリックで取り出す"
+      }
+    ]
+  },
+  "item.minecells.cell_infused_steel": {
+    "en": "Cell-infused Steel",
+    "en_changed": false,
+    "ja": "セル注入鋼"
+  },
+  "item.minecells.charged_interdimensional_rune": {
+    "en": "Unobtainable Rune",
+    "en_changed": false,
+    "ja": "入手不可能なルーン"
+  },
+  "item.minecells.concierge_respawn_rune": {
+    "en": "Concierge Respawn Rune",
+    "en_changed": false,
+    "ja": "コンシェルジュのリスポーンルーン"
+  },
+  "item.minecells.conjunctivius_respawn_rune": {
+    "en": "Conjunctivius Respawn Rune",
+    "en_changed": false,
+    "ja": "膨眼の魔物のリスポーンルーン"
+  },
+  "item.minecells.cooked_sewer_calamari": {
+    "en": "Cooked Sewer Calamari",
+    "en_changed": false,
+    "ja": "焼いた下水イカ"
+  },
+  "item.minecells.crit_damage": {
+    "en": "Critical Damage: +%sHP",
+    "en_changed": false,
+    "ja": "会心ダメージ: +%sHP"
+  },
+  "item.minecells.crowbar": {
+    "en": "Crowbar",
+    "en_changed": false,
+    "ja": "バール"
+  },
+  "item.minecells.crowbar.description": {
+    "en": "Deals critical damage after breaking a door",
+    "en_changed": false,
+    "ja": "ドアを破壊した後、会心の一撃を与える"
+  },
+  "item.minecells.cudgel": {
+    "en": "Cudgel",
+    "en_changed": false,
+    "ja": "こん棒"
+  },
+  "item.minecells.cudgel.description": {
+    "en": "Stuns enemies briefly",
+    "en_changed": false,
+    "ja": "敵を短時間スタンさせる"
+  },
+  "item.minecells.cursed_sword": {
+    "en": "Cursed Sword",
+    "en_changed": false,
+    "ja": "呪われた剣"
+  },
+  "item.minecells.cursed_sword.description": {
+    "en": "One hit and you're dead",
+    "en_changed": false,
+    "ja": "一撃で死に至る"
+  },
+  "item.minecells.dimensional_rune.not_visited": {
+    "en": "You can only use this rune to access an area you have already visited",
+    "en_changed": false,
+    "ja": "このルーンは、既に訪れたことのあるエリアへのアクセスにのみ使用できます"
+  },
+  "item.minecells.dimensional_rune.only_usable_in_overworld": {
+    "en": "You can only use this rune in the Overworld",
+    "en_changed": false,
+    "ja": "このルーンはオーバーワールドでのみ使用できます"
+  },
+  "item.minecells.dimensional_rune.tooltip": {
+    "en": "Use on a Doorway in the Overworld\nto change its destination",
+    "en_changed": false,
+    "ja": "オーバーワールドの出入口に使用すると\n行き先を変更できる"
+  },
+  "item.minecells.disgusting_worm_spawn_egg": {
+    "en": "Disgusting Worm Spawn Egg",
+    "en_changed": false,
+    "ja": "気味悪い虫スポーンエッグ"
+  },
+  "item.minecells.electric_whip": {
+    "en": "Electric Whip",
+    "en_changed": false,
+    "ja": "電撃鞭"
+  },
+  "item.minecells.electric_whip.description": {
+    "en": "Electrifies enemies in front of you",
+    "en_changed": false,
+    "ja": "前方の敵を感電させる"
+  },
+  "item.minecells.elevator_mechanism": {
+    "en": "Elevator Mechanism",
+    "en_changed": false,
+    "ja": "エレベーター機構"
+  },
+  "item.minecells.explosive_bolt": {
+    "en": "Explosive Bolt",
+    "en_changed": false,
+    "ja": "爆発ボルト"
+  },
+  "item.minecells.explosive_bulb": {
+    "en": "Explosive Bulb",
+    "en_changed": false,
+    "ja": "爆発球根"
+  },
+  "item.minecells.explosive_crossbow": {
+    "en": "Explosive Crossbow",
+    "en_changed": false,
+    "ja": "爆発クロスボウ"
+  },
+  "item.minecells.explosive_crossbow.description": {
+    "en": "Bolts explode on hit. Ammo: Explosive Bolts",
+    "en_changed": false,
+    "ja": "ボルトは命中すると爆発する。弾薬: 爆発ボルト"
+  },
+  "item.minecells.firebrands": {
+    "en": "Firebrands",
+    "en_changed": false,
+    "ja": "ファイアブランド"
+  },
+  "item.minecells.firebrands.description": {
+    "en": "Sets targets on fire",
+    "en_changed": false,
+    "ja": "対象を発火させる"
+  },
+  "item.minecells.flint": {
+    "en": "The Flint",
+    "en_changed": false,
+    "ja": "火打ち石"
+  },
+  "item.minecells.flint.description": {
+    "en": "Send a shockwave in front of you",
+    "en_changed": false,
+    "ja": "前方に衝撃波を放つ"
+  },
+  "item.minecells.frost_blast": {
+    "en": "Frost Blast",
+    "en_changed": false,
+    "ja": "フロストブラスト"
+  },
+  "item.minecells.frost_blast.description": {
+    "en": "Freeze enemies in front of you",
+    "en_changed": false,
+    "ja": "前方の敵を凍結させる"
+  },
+  "item.minecells.greed_shield": {
+    "en": "Greed Shield",
+    "en_changed": false,
+    "ja": "強欲の盾"
+  },
+  "item.minecells.greed_shield.description": {
+    "en": "Parrying melee attacks has a chance to drop some goodies",
+    "en_changed": false,
+    "ja": "近接攻撃をパリィすると、確率でお宝がドロップする"
+  },
+  "item.minecells.grenadier_spawn_egg": {
+    "en": "Grenadier Spawn Egg",
+    "en_changed": false,
+    "ja": "擲弾兵スポーンエッグ"
+  },
+  "item.minecells.guts": {
+    "en": "Guts",
+    "en_changed": false,
+    "ja": "臓物"
+  },
+  "item.minecells.hattoris_katana": {
+    "en": "Hattori's Katana",
+    "en_changed": false,
+    "ja": "ハットリの刀"
+  },
+  "item.minecells.hattoris_katana.description": {
+    "en": "Slash through enemies in front of you",
+    "en_changed": false,
+    "ja": "前方の敵を斬り抜ける"
+  },
+  "item.minecells.health_flask": {
+    "en": "Health Flask",
+    "en_changed": false,
+    "ja": "体力の水筒"
+  },
+  "item.minecells.health_flask.tooltip": {
+    "en": "Restores %s HP. Removes Bleeding and Poison.",
+    "en_changed": false,
+    "ja": "%s HP回復する。出血と毒を解除する。"
+  },
+  "item.minecells.heavy_crossbow": {
+    "en": "Heavy Crossbow",
+    "en_changed": false,
+    "ja": "重クロスボウ"
+  },
+  "item.minecells.heavy_crossbow.description": {
+    "en": "Loads up to 3 arrows to deal heavy, short-ranged damage",
+    "en_changed": false,
+    "ja": "最大3本の矢を装填し、近距離に大ダメージを与える"
+  },
+  "item.minecells.hold": {
+    "en": "Hold ",
+    "en_changed": false,
+    "ja": "長押し"
+  },
+  "item.minecells.ice_arrow": {
+    "en": "Ice Arrow",
+    "en_changed": false,
+    "ja": "氷の矢"
+  },
+  "item.minecells.ice_bow": {
+    "en": "Ice Bow",
+    "en_changed": false,
+    "ja": "氷の弓"
+  },
+  "item.minecells.ice_bow.description": {
+    "en": "Freezes targets. Ammo: Ice Arrows",
+    "en_changed": false,
+    "ja": "対象を凍結させる。弾薬: 氷の矢"
+  },
+  "item.minecells.ice_shield": {
+    "en": "Ice Shield",
+    "en_changed": false,
+    "ja": "氷の盾"
+  },
+  "item.minecells.ice_shield.description": {
+    "en": "Slows blocked enemies and freezes parried ones",
+    "en_changed": false,
+    "ja": "ブロックした敵を鈍足化し、パリィした敵を凍結させる"
+  },
+  "item.minecells.infantry_bow": {
+    "en": "Infantry Bow",
+    "en_changed": false,
+    "ja": "歩兵の弓"
+  },
+  "item.minecells.infantry_bow.description": {
+    "en": "Deals critical damage to targets in near-melee range",
+    "en_changed": false,
+    "ja": "近接範囲内の対象に会心の一撃を与える"
+  },
+  "item.minecells.infected_flesh": {
+    "en": "Infected Flesh",
+    "en_changed": false,
+    "ja": "感染した肉塊"
+  },
+  "item.minecells.inquisitor_spawn_egg": {
+    "en": "Inquisitor Spawn Egg",
+    "en_changed": false,
+    "ja": "尋問官スポーンエッグ"
+  },
+  "item.minecells.insufferable_crypt_dimensional_rune": {
+    "en": [
+      "",
+      {
+        "color": "#FF4CF4",
+        "text": "Insufferable Crypt "
+      },
+      "Dimensional Rune"
+    ],
+    "en_changed": false,
+    "ja": [
+      "",
+      {
+        "color": "#FF4CF4",
+        "text": "納骨堂 "
+      },
+      "次元のルーン"
+    ]
+  },
+  "item.minecells.insufferable_crypt_doorway": {
+    "en": [
+      "",
+      {
+        "color": "#FF4CF4",
+        "text": "Insufferable Crypt "
+      },
+      "Doorway"
+    ],
+    "en_changed": false,
+    "ja": [
+      "",
+      {
+        "color": "#FF4CF4",
+        "text": "納骨堂 "
+      },
+      "出入口"
+    ]
+  },
+  "item.minecells.kamikaze_spawn_egg": {
+    "en": "Kamikaze Spawn Egg",
+    "en_changed": false,
+    "ja": "カミカゼスポーンエッグ"
+  },
+  "item.minecells.leaping_zombie_spawn_egg": {
+    "en": "Leaping Zombie Spawn Egg",
+    "en_changed": false,
+    "ja": "跳躍ゾンビスポーンエッグ"
+  },
+  "item.minecells.lightning_bolt": {
+    "en": "Lightning Bolt",
+    "en_changed": false,
+    "ja": "稲妻"
+  },
+  "item.minecells.lightning_bolt.description": {
+    "en": "Focuses lightning on a single enemy, dealing more damage over time",
+    "en_changed": false,
+    "ja": "単一の敵に雷を集中させ、時間経過でダメージが増加する"
+  },
+  "item.minecells.marksmans_bow": {
+    "en": "Marksman's Bow",
+    "en_changed": false,
+    "ja": "精鋭射手の弓"
+  },
+  "item.minecells.marksmans_bow.description": {
+    "en": "Deals critical damage to targets far away",
+    "en_changed": false,
+    "ja": "遠方の対象に会心の一撃を与える"
+  },
+  "item.minecells.metal_shards": {
+    "en": "Metal Shards",
+    "en_changed": false,
+    "ja": "金属片"
+  },
+  "item.minecells.molten_chunk": {
+    "en": "Molten Chunk",
+    "en_changed": false,
+    "ja": "溶岩の塊"
+  },
+  "item.minecells.monster_cell": {
+    "en": "Monster Cell",
+    "en_changed": false,
+    "ja": "モンスターセル"
+  },
+  "item.minecells.monsters_eye": {
+    "en": "Monster's Eye",
+    "en_changed": false,
+    "ja": "モンスターの目"
+  },
+  "item.minecells.multiple_nocks_bow": {
+    "en": "Multiple-Nocks Bow",
+    "en_changed": false,
+    "ja": "多矢筈の弓"
+  },
+  "item.minecells.multiple_nocks_bow.description": {
+    "en": "Fires 3 arrows at once",
+    "en_changed": false,
+    "ja": "一度に3本の矢を放つ"
+  },
+  "item.minecells.mutated_bat_spawn_egg": {
+    "en": "Mutated Bat Spawn Egg",
+    "en_changed": false,
+    "ja": "変異コウモリスポーンエッグ"
+  },
+  "item.minecells.nerves_of_steel": {
+    "en": "Nerves of Steel",
+    "en_changed": false,
+    "ja": "鋼の神経"
+  },
+  "item.minecells.nerves_of_steel.description": {
+    "en": "Deals critical damage if you fire at the right time",
+    "en_changed": false,
+    "ja": "適切なタイミングで発射すると会心の一撃を与える"
+  },
+  "item.minecells.nutcracker": {
+    "en": "Nutcracker",
+    "en_changed": false,
+    "ja": "くるみ割り"
+  },
+  "item.minecells.nutcracker.description": {
+    "en": "Deals critical damage to Frozen and Stunned enemies",
+    "en_changed": false,
+    "ja": "凍結・スタン状態の敵に会心の一撃を与える"
+  },
+  "item.minecells.phaser": {
+    "en": "Phaser",
+    "en_changed": false,
+    "ja": "フェイザー"
+  },
+  "item.minecells.phaser.description": {
+    "en": "Teleport to a nearby enemy, stunning it briefly. Your next attack deals additional damage",
+    "en_changed": false,
+    "ja": "近くの敵へ瞬間移動し、短時間スタンさせる。次の攻撃は追加ダメージを与える"
+  },
+  "item.minecells.prison_dimensional_rune": {
+    "en": [
+      "",
+      {
+        "color": "#54EF88",
+        "text": "Prisoners' Quarters "
+      },
+      "Dimensional Rune"
+    ],
+    "en_changed": false,
+    "ja": [
+      "",
+      {
+        "color": "#54EF88",
+        "text": "囚人区画 "
+      },
+      "次元のルーン"
+    ]
+  },
+  "item.minecells.prison_doorway": {
+    "en": [
+      "",
+      {
+        "color": "#54EF88",
+        "text": "Prisoners' Quarters "
+      },
+      "Doorway"
+    ],
+    "en_changed": false,
+    "ja": [
+      "",
+      {
+        "color": "#54EF88",
+        "text": "囚人区画 "
+      },
+      "出入口"
+    ]
+  },
+  "item.minecells.prison_doorway.bound": {
+    "en": "Bound coordinates: %s",
+    "en_changed": false,
+    "ja": "紐付けられた座標: %s"
+  },
+  "item.minecells.prison_doorway.description": {
+    "en": "Place against an empty 3x3 wall",
+    "en_changed": false,
+    "ja": "空の3x3の壁に対して設置する"
+  },
+  "item.minecells.prison_doorway.not_bound": {
+    "en": "Coordinates not bound",
+    "en_changed": false,
+    "ja": "座標が紐付けられていません"
+  },
+  "item.minecells.prison_doorway.not_visited": {
+    "en": "%s not yet visited near area: %s",
+    "en_changed": false,
+    "ja": "%s はまだ訪れていません。近くのエリア: %s"
+  },
+  "item.minecells.prison_doorway.visited": {
+    "en": "%s already visited near area: %s",
+    "en_changed": false,
+    "ja": "%s は既に訪れています。近くのエリア: %s"
+  },
+  "item.minecells.promenade_dimensional_rune": {
+    "en": [
+      "",
+      {
+        "color": "#93FFF7",
+        "text": "Promenade of The Condemned "
+      },
+      "Dimensional Rune"
+    ],
+    "en_changed": false,
+    "ja": [
+      "",
+      {
+        "color": "#93FFF7",
+        "text": "罪人の道 "
+      },
+      "次元のルーン"
+    ]
+  },
+  "item.minecells.promenade_doorway": {
+    "en": [
+      "",
+      {
+        "color": "#93FFF7",
+        "text": "Promenade of The Condemned "
+      },
+      "Doorway"
+    ],
+    "en_changed": false,
+    "ja": [
+      "",
+      {
+        "color": "#93FFF7",
+        "text": "罪人の道 "
+      },
+      "出入口"
+    ]
+  },
+  "item.minecells.protector_spawn_egg": {
+    "en": "Protector Spawn Egg",
+    "en_changed": false,
+    "ja": "プロテクタースポーンエッグ"
+  },
+  "item.minecells.quick_bow": {
+    "en": "Quick Bow",
+    "en_changed": false,
+    "ja": "クイックボウ"
+  },
+  "item.minecells.quick_bow.description": {
+    "en": "Shoots arrows continuously",
+    "en_changed": false,
+    "ja": "矢を連続で発射する"
+  },
+  "item.minecells.rampart": {
+    "en": "Rampart",
+    "en_changed": false,
+    "ja": "塁壁の盾"
+  },
+  "item.minecells.rampart.description": {
+    "en": "Parries make you invulnerable for a short time",
+    "en_changed": false,
+    "ja": "パリィすると短時間無敵になる"
+  },
+  "item.minecells.ramparts_dimensional_rune": {
+    "en": [
+      "",
+      {
+        "color": "#FFC540",
+        "text": "Ramparts "
+      },
+      "Dimensional Rune"
+    ],
+    "en_changed": false,
+    "ja": [
+      "",
+      {
+        "color": "#FFC540",
+        "text": "塁壁 "
+      },
+      "次元のルーン"
+    ]
+  },
+  "item.minecells.ramparts_doorway": {
+    "en": [
+      "",
+      {
+        "color": "#FFC540",
+        "text": "Ramparts "
+      },
+      "Doorway"
+    ],
+    "en_changed": false,
+    "ja": [
+      "",
+      {
+        "color": "#FFC540",
+        "text": "塁壁 "
+      },
+      "出入口"
+    ]
+  },
+  "item.minecells.rancid_rat_spawn_egg": {
+    "en": "Rancid Rat Spawn Egg",
+    "en_changed": false,
+    "ja": "腐ったネズミスポーンエッグ"
+  },
+  "item.minecells.reset_rune": {
+    "en": "Reset Rune",
+    "en_changed": false,
+    "ja": "リセットのルーン"
+  },
+  "item.minecells.reset_rune.tooltip": {
+    "en": "Reset the Spawner Runes in a dimension",
+    "en_changed": false,
+    "ja": "ディメンション内のスポナーのルーンをリセットする"
+  },
+  "item.minecells.runner_spawn_egg": {
+    "en": "Runner Spawn Egg",
+    "en_changed": false,
+    "ja": "ランナースポーンエッグ"
+  },
+  "item.minecells.scorpion_spawn_egg": {
+    "en": "Scorpion Spawn Egg",
+    "en_changed": false,
+    "ja": "サソリスポーンエッグ"
+  },
+  "item.minecells.sewage_bucket": {
+    "en": "Sewage Bucket",
+    "en_changed": false,
+    "ja": "汚水入りバケツ"
+  },
+  "item.minecells.sewer_calamari": {
+    "en": "Sewer Calamari",
+    "en_changed": false,
+    "ja": "下水イカ"
+  },
+  "item.minecells.sewers_tentacle_spawn_egg": {
+    "en": "Sewer's Tentacle Spawn Egg",
+    "en_changed": false,
+    "ja": "下水の触手スポーンエッグ"
+  },
+  "item.minecells.shield.cooldown": {
+    "en": "Cooldown: %ss",
+    "en_changed": false,
+    "ja": "クールダウン: %s秒"
+  },
+  "item.minecells.shield.damage_reduction": {
+    "en": "Blocking reduces damage by %s%%",
+    "en_changed": false,
+    "ja": "ブロックでダメージを%s%%軽減"
+  },
+  "item.minecells.shield.parry_damage": {
+    "en": "Parry Damage: %sHP",
+    "en_changed": false,
+    "ja": "パリィダメージ: %sHP"
+  },
+  "item.minecells.shieldbearer_spawn_egg": {
+    "en": "Shieldbearer Spawn Egg",
+    "en_changed": false,
+    "ja": "盾持ちスポーンエッグ"
+  },
+  "item.minecells.shocker_spawn_egg": {
+    "en": "Shocker Spawn Egg",
+    "en_changed": false,
+    "ja": "ショッカースポーンエッグ"
+  },
+  "item.minecells.special_ability_hold": {
+    "en": "Hold [Right Click] to use ability: %sHP (%ss cooldown)",
+    "en_changed": false,
+    "ja": "[右クリック]長押しでアビリティ使用: %sHP（クールダウン%s秒）"
+  },
+  "item.minecells.speical_ability_press": {
+    "en": "Press [Right Click] to use ability: %sHP (%ss cooldown)",
+    "en_changed": false,
+    "ja": "[右クリック]でアビリティ使用: %sHP（クールダウン%s秒）"
+  },
+  "item.minecells.spite_sword": {
+    "en": "Spite Sword",
+    "en_changed": false,
+    "ja": "悪意の剣"
+  },
+  "item.minecells.spite_sword.description": {
+    "en": "Deals critical damage If you've recently taken damage",
+    "en_changed": false,
+    "ja": "最近ダメージを受けた場合、会心の一撃を与える"
+  },
+  "item.minecells.sweeper_spawn_egg": {
+    "en": "Sweeper Spawn Egg",
+    "en_changed": false,
+    "ja": "スイーパースポーンエッグ"
+  },
+  "item.minecells.tentacle": {
+    "en": "Conjunctivius's Tentacle",
+    "en_changed": false,
+    "ja": "膨眼の魔物の触手"
+  },
+  "item.minecells.tentacle.description": {
+    "en": "Swing the tentacle, pulling yourself towards its target",
+    "en_changed": false,
+    "ja": "触手を振るい、対象へ引き寄せられる"
+  },
+  "item.minecells.throwing_knife": {
+    "en": "Throwing Knife",
+    "en_changed": false,
+    "ja": "投げナイフ"
+  },
+  "item.minecells.throwing_knife.description": {
+    "en": "Applies Bleeding",
+    "en_changed": false,
+    "ja": "出血を付与する"
+  },
+  "item.minecells.transposition_core": {
+    "en": "Transposition Core",
+    "en_changed": false,
+    "ja": "転置の中枢"
+  },
+  "item.minecells.undead_archer_spawn_egg": {
+    "en": "Undead Archer Spawn Egg",
+    "en_changed": false,
+    "ja": "アンデッドの射手スポーンエッグ"
+  },
+  "item.minecells.vine_rune": {
+    "en": "Vine Rune",
+    "en_changed": false,
+    "ja": "ツタのルーン"
+  },
+  "itemGroup.minecells.minecells": {
+    "en": [
+      {
+        "color": "#46D4FF",
+        "text": "Mine Cells"
+      }
+    ],
+    "en_changed": false,
+    "ja": [
+      {
+        "color": "#46D4FF",
+        "text": "Mine Cells"
+      }
+    ]
+  },
+  "itemGroup.minecells.minecells.button.discord": {
+    "en": "Join Mim1q's Discord",
+    "en_changed": false,
+    "ja": "Mim1qのDiscordに参加する"
+  },
+  "itemGroup.minecells.minecells.button.kofi": {
+    "en": "Support my mods on Ko-Fi",
+    "en_changed": false,
+    "ja": "Ko-FiでMODを支援する"
+  },
+  "itemGroup.minecells.minecells.button.wiki": {
+    "en": "Read the Wiki",
+    "en_changed": false,
+    "ja": "Wikiを読む"
+  },
+  "itemGroup.minecells.minecells.tab.combat": {
+    "en": "Combat",
+    "en_changed": false,
+    "ja": "戦闘"
+  },
+  "itemGroup.minecells.minecells.tab.general": {
+    "en": "General",
+    "en_changed": false,
+    "ja": "一般"
+  },
+  "itemGroup.minecells.minecells.tab.spawn_eggs": {
+    "en": "Spawn Eggs",
+    "en_changed": false,
+    "ja": "スポーンエッグ"
+  },
+  "options.minecells.screenshake": {
+    "en": "Mine Cells Screen Shake",
+    "en_changed": false,
+    "ja": "Mine Cells 画面の揺れ"
+  },
+  "options.minecells.screenshake.tooltip": {
+    "en": "Modify the global intensity of screen shake events added by Mine Cells.\nIndividual events can be tweaked in the minecells-client.json5 file.\n0% disables all Mine Cells screen shakes.",
+    "en_changed": false,
+    "ja": "Mine Cellsが追加する画面の揺れイベントの全体的な強度を変更します。\n個別のイベントはminecells-client.json5ファイルで調整できます。\n0%にすると全てのMine Cellsの画面の揺れが無効になります。"
+  },
+  "toast.minecells.recipe_unlocked": {
+    "en": "New Cell Crafter Recipe:",
+    "en_changed": false,
+    "ja": "新しいセルクラフターレシピ:"
+  },
+  "travelerstitles.minecells.black_bridge": {
+    "en": "Black Bridge",
+    "en_changed": false,
+    "ja": "黒の橋"
+  },
+  "travelerstitles.minecells.insufferable_crypt": {
+    "en": "Insufferable Crypt",
+    "en_changed": false,
+    "ja": "納骨堂"
+  },
+  "travelerstitles.minecells.prison": {
+    "en": "Prisoners' Quarters",
+    "en_changed": false,
+    "ja": "囚人区画"
+  },
+  "travelerstitles.minecells.promenade": {
+    "en": "Promenade of The Condemned",
+    "en_changed": false,
+    "ja": "罪人の道"
+  },
+  "travelerstitles.minecells.ramparts": {
+    "en": "Ramparts",
+    "en_changed": false,
+    "ja": "塁壁"
+  }
+}

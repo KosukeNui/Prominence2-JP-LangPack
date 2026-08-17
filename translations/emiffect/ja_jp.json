@@ -1,0 +1,186 @@
+{
+  "effect.minecraft.absorption.description": {
+    "en": "Adds some damaging absorbing hearts (which can't be regenerated); higher levels give more absorption.",
+    "ja": "ダメージを吸収する（再生しない）ハートを追加する。レベルが高いほど吸収量が増加する。"
+  },
+  "effect.minecraft.bad_omen.description": {
+    "en": "Causes an ominous event upon entering a village or the trial chambers; higher levels increase the event difficulty.",
+    "ja": "村や試練の間に入ると不穏なイベントを発生させる。レベルが高いほどイベントの難易度が上昇する。"
+  },
+  "effect.minecraft.bad_omen_legacy.description": {
+    "en": "Causes an illager raid to start upon entering a village; higher levels increase the raid difficulty.",
+    "ja": "村に入るとイリジャーの襲撃を発生させる。レベルが高いほど襲撃の難易度が上昇する。"
+  },
+  "effect.minecraft.blindness.description": {
+    "en": "Impairs vision and disables the ability to sprint and critical hit.",
+    "ja": "視界を悪化させ、ダッシュとクリティカルヒットを無効化する。"
+  },
+  "effect.minecraft.conduit_power.description": {
+    "en": "Increases underwater visibility and mining speed, prevents drowning.",
+    "ja": "水中での視界と採掘速度を向上させ、溺れなくなる。"
+  },
+  "effect.minecraft.darkness.description": {
+    "en": "Adds a pulsating darkening affect to the players screen and pulsating black fog.",
+    "ja": "プレイヤーの画面に脈打つ暗転効果と、脈打つ黒い霧を追加する。"
+  },
+  "effect.minecraft.dolphins_grace.description": {
+    "en": "Drastically increases swimming speed. Effect given by dolphins.",
+    "ja": "泳ぐ速度を大幅に上昇させる。イルカから付与される効果。"
+  },
+  "effect.minecraft.fire_resistance.description": {
+    "en": "Grants immunity to fire damage as well as damage from lava.",
+    "ja": "炎と溶岩によるダメージへの耐性を付与する。"
+  },
+  "effect.minecraft.glowing.description": {
+    "en": "Marks affected entities with an outline glow, allowing them to be seen through blocks.",
+    "ja": "対象のエンティティに輪郭の発光を付け、ブロック越しでも見えるようにする。"
+  },
+  "effect.minecraft.haste.description": {
+    "en": "Increases mining and attack speed; higher levels increase both stats further.",
+    "ja": "採掘速度と攻撃速度を上昇させる。レベルが高いほど両方の効果が増加する。"
+  },
+  "effect.minecraft.health_boost.description": {
+    "en": "Increases maximum health; higher levels give more additional hearts.",
+    "ja": "最大体力を上昇させる。レベルが高いほど追加されるハートが増加する。"
+  },
+  "effect.minecraft.hero_of_the_village.description": {
+    "en": "Gives discounts on trades with villagers, and makes villagers throw items at the player depending on their profession.",
+    "ja": "村人との取引が割引され、村人が職業に応じてアイテムをプレイヤーに投げるようになる。"
+  },
+  "effect.minecraft.hunger.description": {
+    "en": "Increases food exhaustion; higher levels cause to starve quicker.",
+    "ja": "満腹度の消耗を増加させる。レベルが高いほど早く空腹になる。"
+  },
+  "effect.minecraft.infested.description": {
+    "en": "Gives affected entities a 10% chance to spawn between 1 and 2 silverfish when hurt.",
+    "ja": "対象のエンティティがダメージを受けた際、10%%の確率で1～2体のシルバーフィッシュを湧かせるようにする。"
+  },
+  "effect.minecraft.instant_damage.description": {
+    "en": "Damages living entities, heals undead; higher levels increase the effect potency.",
+    "ja": "生物にダメージを与え、アンデッドを回復する。レベルが高いほど効果が増加する。"
+  },
+  "effect.minecraft.instant_health.description": {
+    "en": "Heals living entities, damages undead; higher levels increase the effect potency.",
+    "ja": "生物を回復し、アンデッドにダメージを与える。レベルが高いほど効果が増加する。"
+  },
+  "effect.minecraft.invisibility.description": {
+    "en": "Grants invisibility, making the user invisible and reducing its detection range. Held or worn items will still be visible. Higher levels further decrease the detection range",
+    "ja": "透明化を付与し、使用者を見えなくして検知範囲を縮小する。持っている・装備しているアイテムは見える。レベルが高いほど検知範囲がさらに縮小する"
+  },
+  "effect.minecraft.jump_boost.description": {
+    "en": "Increases jump height and reduces fall damage; higher levels increase both effects.",
+    "ja": "跳躍力を上昇させ、落下ダメージを軽減する。レベルが高いほど両方の効果が増加する。"
+  },
+  "effect.minecraft.levitation.description": {
+    "en": "Make affected entities float upwards.",
+    "ja": "対象のエンティティを上に浮かせる。"
+  },
+  "effect.minecraft.luck.description": {
+    "en": "Can increase chances of high-quality and more loot; higher levels increase the chances of better loot.",
+    "ja": "高品質でより多くの戦利品を得る確率を上昇させる。レベルが高いほど良い戦利品を得る確率が増加する。"
+  },
+  "effect.minecraft.mining_fatigue.description": {
+    "en": "Decreases mining and attack speed; higher levels decrease both stats further.",
+    "ja": "採掘速度と攻撃速度を低下させる。レベルが高いほど両方の数値がさらに低下する。"
+  },
+  "effect.minecraft.nausea.description": {
+    "en": "Wobbles and warps the screen.",
+    "ja": "画面を揺らして歪ませる。"
+  },
+  "effect.minecraft.night_vision.description": {
+    "en": "Improves vision in dark areas and underwater.",
+    "ja": "暗い場所や水中での視界を改善する。"
+  },
+  "effect.minecraft.oozing.description": {
+    "en": "Makes affected entities spawn two slimes upon death.",
+    "ja": "対象のエンティティが死亡時にスライムを2体生成するようにする。"
+  },
+  "effect.minecraft.poison.description": {
+    "en": "Inflicts non lethal damage over time; higher levels do more damage per second. Does not affect undeads.",
+    "ja": "時間経過で致死性のないダメージを与える。レベルが高いほど毎秒のダメージが増加する。アンデッドには効果がない。"
+  },
+  "effect.minecraft.raid_omen.description": {
+    "en": "Starts a raid at the location the effect was gained, once the effect expires. Lasts 30 seconds.",
+    "ja": "効果が切れた時、効果を得た場所で襲撃を開始する。30秒間持続する。"
+  },
+  "effect.minecraft.regeneration.description": {
+    "en": "Regenerates health over time; higher levels make health regenerate quicker.",
+    "ja": "時間経過で体力を再生する。レベルが高いほど体力の再生が速くなる。"
+  },
+  "effect.minecraft.resistance.description": {
+    "en": "Provides 20% damage reduction per level.",
+    "ja": "レベルごとに20%%のダメージ軽減を付与する。"
+  },
+  "effect.minecraft.saturation.description": {
+    "en": "Restores hunger and saturation.",
+    "ja": "満腹度と隠し満腹度を回復する。"
+  },
+  "effect.minecraft.slow_falling.description": {
+    "en": "Decreases falling speed and negates fall damage.",
+    "ja": "落下速度を低下させ、落下ダメージを無効化する。"
+  },
+  "effect.minecraft.slowness.description": {
+    "en": "Decreases walking speed; higher levels make the user slower and decrease their field of view.",
+    "ja": "歩行速度を低下させる。レベルが高いほど使用者が遅くなり、視野が狭くなる。"
+  },
+  "effect.minecraft.speed.description": {
+    "en": "Increases walking speed; higher levels make the user faster and increase their field of view.",
+    "ja": "歩行速度を上昇させる。レベルが高いほど使用者が速くなり、視野が広くなる。"
+  },
+  "effect.minecraft.strength.description": {
+    "en": "Increases melee damage; higher levels increase the damage boost power.",
+    "ja": "近接ダメージを上昇させる。レベルが高いほどダメージ増加量が上昇する。"
+  },
+  "effect.minecraft.trial_omen.description": {
+    "en": "Transforms nearby trial spawners into ominous trial spawners. Last 15 minutes tiles the levels of the original Bad Omen effect.",
+    "ja": "近くの試練用スポナーを不吉な試練用スポナーに変える。元の不吉な予感のレベルに応じて15分間持続する。"
+  },
+  "effect.minecraft.unluck.description": {
+    "en": "Can reduce chances of high-quality and more loot; higher levels reduce the chance of good loot.",
+    "ja": "高品質でより多くの戦利品を得る確率を低下させる。レベルが高いほど良い戦利品を得る確率が低下する。"
+  },
+  "effect.minecraft.water_breathing.description": {
+    "en": "Prevents drowning and allows to breathe underwater.",
+    "ja": "溺れなくなり、水中で呼吸できるようになる。"
+  },
+  "effect.minecraft.weakness.description": {
+    "en": "Decreases melee damage; higher levels decrease damage dealt further.",
+    "ja": "近接ダメージを低下させる。レベルが高いほど与えるダメージがさらに低下する。"
+  },
+  "effect.minecraft.weaving.description": {
+    "en": "Makes affected entities spread cobweb blocks upon death.",
+    "ja": "対象のエンティティが死亡時にクモの巣ブロックを撒き散らすようにする。"
+  },
+  "effect.minecraft.wind_charged.description": {
+    "en": "Makes affected entities emit a burst of wind on death.",
+    "ja": "対象のエンティティが死亡時に風の爆発を放出するようにする。"
+  },
+  "effect.minecraft.wither.description": {
+    "en": "Inflicts lethal damage over time; higher levels do more damage per second.",
+    "ja": "時間経過で致死性のダメージを与える。レベルが高いほど毎秒のダメージが増加する。"
+  },
+  "emi.category.emiffect.status_effect_info": {
+    "en": "Status Effect Info",
+    "ja": "状態効果情報"
+  },
+  "info.emiffect.desc_not_found": {
+    "en": "The effect appears to have no descriptions...",
+    "ja": "この効果には説明がないようです…"
+  },
+  "tooltip.emiffect.beneficial": {
+    "en": "Beneficial",
+    "ja": "有益"
+  },
+  "tooltip.emiffect.color": {
+    "en": "Color: %s",
+    "ja": "色: %s"
+  },
+  "tooltip.emiffect.harmful": {
+    "en": "Harmful",
+    "ja": "有害"
+  },
+  "tooltip.emiffect.neutral": {
+    "en": "Neutral",
+    "ja": "中立"
+  }
+}

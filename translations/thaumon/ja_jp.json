@@ -1,0 +1,566 @@
+{
+  "block.thaumon.alchemists_greatwood_bookshelf": {
+    "en": "Alchemists' Greatwood Bookshelf",
+    "ja": "錬金術師のグレートウッドの本棚"
+  },
+  "block.thaumon.alchemists_silverwood_bookshelf": {
+    "en": "Alchemists' Silverwood Bookshelf",
+    "ja": "錬金術師のシルバーウッドの本棚"
+  },
+  "block.thaumon.amber": {
+    "en": "Amber Block",
+    "ja": "琥珀ブロック"
+  },
+  "block.thaumon.amber_brick_slab": {
+    "en": "Amber Brick Slab",
+    "ja": "琥珀レンガのハーフブロック"
+  },
+  "block.thaumon.amber_brick_stairs": {
+    "en": "Amber Brick Stairs",
+    "ja": "琥珀レンガの階段"
+  },
+  "block.thaumon.amber_bricks": {
+    "en": "Amber Bricks",
+    "ja": "琥珀レンガ"
+  },
+  "block.thaumon.amber_slab": {
+    "en": "Amber Slab",
+    "ja": "琥珀のハーフブロック"
+  },
+  "block.thaumon.amber_stairs": {
+    "en": "Amber Stairs",
+    "ja": "琥珀の階段"
+  },
+  "block.thaumon.amberglass": {
+    "en": "Amberglass",
+    "ja": "琥珀ガラス"
+  },
+  "block.thaumon.amberglass_pane": {
+    "en": "Amberglass Pane",
+    "ja": "琥珀ガラス板"
+  },
+  "block.thaumon.ancient_lantern": {
+    "en": "Ancient Lantern",
+    "ja": "古代のランタン"
+  },
+  "block.thaumon.ancient_stone": {
+    "en": "Ancient Stone",
+    "ja": "古代石"
+  },
+  "block.thaumon.ancient_stone_brick_slab": {
+    "en": "Ancient Stone Brick Slab",
+    "ja": "古代石レンガのハーフブロック"
+  },
+  "block.thaumon.ancient_stone_brick_stairs": {
+    "en": "Ancient Stone Brick Stairs",
+    "ja": "古代石レンガの階段"
+  },
+  "block.thaumon.ancient_stone_brick_wall": {
+    "en": "Ancient Stone Brick Wall",
+    "ja": "古代石レンガの塀"
+  },
+  "block.thaumon.ancient_stone_bricks": {
+    "en": "Ancient Stone Bricks",
+    "ja": "古代石レンガ"
+  },
+  "block.thaumon.ancient_stone_button": {
+    "en": "Ancient Stone Button",
+    "ja": "古代石のボタン"
+  },
+  "block.thaumon.ancient_stone_door": {
+    "en": "Ancient Stone Door",
+    "ja": "古代石の扉"
+  },
+  "block.thaumon.ancient_stone_pillar": {
+    "en": "Ancient Stone Pillar",
+    "ja": "古代石の柱"
+  },
+  "block.thaumon.ancient_stone_pressure_plate": {
+    "en": "Ancient Stone Pressure Plate",
+    "ja": "古代石の感圧板"
+  },
+  "block.thaumon.ancient_stone_slab": {
+    "en": "Ancient Stone Slab",
+    "ja": "古代石のハーフブロック"
+  },
+  "block.thaumon.ancient_stone_stairs": {
+    "en": "Ancient Stone Stairs",
+    "ja": "古代石の階段"
+  },
+  "block.thaumon.ancient_stone_tile_slab": {
+    "en": "Ancient Stone Tile Slab",
+    "ja": "古代石タイルのハーフブロック"
+  },
+  "block.thaumon.ancient_stone_tile_stairs": {
+    "en": "Ancient Stone Tile Stairs",
+    "ja": "古代石タイルの階段"
+  },
+  "block.thaumon.ancient_stone_tiles": {
+    "en": "Ancient Stone Tiles",
+    "ja": "古代石タイル"
+  },
+  "block.thaumon.ancient_stone_wall": {
+    "en": "Ancient Stone Wall",
+    "ja": "古代石の塀"
+  },
+  "block.thaumon.ancient_stone_window": {
+    "en": "Ancient Stone Window",
+    "ja": "古代石の窓"
+  },
+  "block.thaumon.ancient_stone_window_pane": {
+    "en": "Ancient Stone Window Pane",
+    "ja": "古代石の窓ガラス"
+  },
+  "block.thaumon.arcane_brick_slab": {
+    "en": "Arcane Stone Brick Slab",
+    "ja": "アルケインストーンレンガのハーフブロック"
+  },
+  "block.thaumon.arcane_brick_stairs": {
+    "en": "Arcane Stone Brick Stairs",
+    "ja": "アルケインストーンレンガの階段"
+  },
+  "block.thaumon.arcane_brick_wall": {
+    "en": "Arcane Stone Brick Wall",
+    "ja": "アルケインストーンレンガの塀"
+  },
+  "block.thaumon.arcane_lantern": {
+    "en": "Arcane Lantern",
+    "ja": "アルケインランタン"
+  },
+  "block.thaumon.arcane_stone": {
+    "en": "Arcane Stone",
+    "ja": "アルケインストーン"
+  },
+  "block.thaumon.arcane_stone_bricks": {
+    "en": "Arcane Stone Bricks",
+    "ja": "アルケインストーンレンガ"
+  },
+  "block.thaumon.arcane_stone_button": {
+    "en": "Arcane Stone Button",
+    "ja": "アルケインストーンのボタン"
+  },
+  "block.thaumon.arcane_stone_pillar": {
+    "en": "Arcane Stone Pillar",
+    "ja": "アルケインストーンの柱"
+  },
+  "block.thaumon.arcane_stone_pressure_plate": {
+    "en": "Arcane Stone Pressure Plate",
+    "ja": "アルケインストーンの感圧板"
+  },
+  "block.thaumon.arcane_stone_slab": {
+    "en": "Arcane Stone Slab",
+    "ja": "アルケインストーンのハーフブロック"
+  },
+  "block.thaumon.arcane_stone_stairs": {
+    "en": "Arcane Stone Stairs",
+    "ja": "アルケインストーンの階段"
+  },
+  "block.thaumon.arcane_stone_tiles": {
+    "en": "Arcane Stone Tiles",
+    "ja": "アルケインストーンタイル"
+  },
+  "block.thaumon.arcane_stone_wall": {
+    "en": "Arcane Stone Wall",
+    "ja": "アルケインストーンの塀"
+  },
+  "block.thaumon.arcane_stone_window": {
+    "en": "Arcane Stone Window",
+    "ja": "アルケインストーンの窓"
+  },
+  "block.thaumon.arcane_stone_window_pane": {
+    "en": "Arcane Stone Window Pane",
+    "ja": "アルケインストーンの窓ガラス"
+  },
+  "block.thaumon.arcane_tile_slab": {
+    "en": "Arcane Stone Tile Slab",
+    "ja": "アルケインストーンタイルのハーフブロック"
+  },
+  "block.thaumon.arcane_tile_stairs": {
+    "en": "Arcane Stone Tile Stairs",
+    "ja": "アルケインストーンタイルの階段"
+  },
+  "block.thaumon.carved_eldritch_stone": {
+    "en": "Carved Eldritch Stone",
+    "ja": "彫刻されたエルドリッチストーン"
+  },
+  "block.thaumon.chiseled_ancient_stone": {
+    "en": "Chiseled Ancient Stone",
+    "ja": "模様入り古代石"
+  },
+  "block.thaumon.chiseled_eldritch_stone": {
+    "en": "Chiseled Eldritch Stone",
+    "ja": "模様入りエルドリッチストーン"
+  },
+  "block.thaumon.classic_greatwood_bookshelf": {
+    "en": "Classic Greatwood Bookshelf",
+    "ja": "クラシックなグレートウッドの本棚"
+  },
+  "block.thaumon.classic_silverwood_bookshelf": {
+    "en": "Classic Silverwood Bookshelf",
+    "ja": "クラシックなシルバーウッドの本棚"
+  },
+  "block.thaumon.cracked_ancient_stone_bricks": {
+    "en": "Cracked Ancient Stone Bricks",
+    "ja": "ひび割れた古代石レンガ"
+  },
+  "block.thaumon.crystal_lamp": {
+    "en": "Crystal Lamp",
+    "ja": "クリスタルランプ"
+  },
+  "block.thaumon.crystal_stand": {
+    "en": "Crystal Stand",
+    "ja": "クリスタルスタンド"
+  },
+  "block.thaumon.dusty_greatwood_bookshelf": {
+    "en": "Dusty Greatwood Bookshelf",
+    "ja": "埃をかぶったグレートウッドの本棚"
+  },
+  "block.thaumon.dusty_silverwood_bookshelf": {
+    "en": "Dusty Silverwood Bookshelf",
+    "ja": "埃をかぶったシルバーウッドの本棚"
+  },
+  "block.thaumon.eldritch_lantern": {
+    "en": "Eldritch Lantern",
+    "ja": "エルドリッチランタン"
+  },
+  "block.thaumon.eldritch_stone": {
+    "en": "Eldritch Stone",
+    "ja": "エルドリッチストーン"
+  },
+  "block.thaumon.eldritch_stone_brick_slab": {
+    "en": "Eldritch Stone Brick Slab",
+    "ja": "エルドリッチストーンレンガのハーフブロック"
+  },
+  "block.thaumon.eldritch_stone_brick_stairs": {
+    "en": "Eldritch Stone Brick Stairs",
+    "ja": "エルドリッチストーンレンガの階段"
+  },
+  "block.thaumon.eldritch_stone_brick_wall": {
+    "en": "Eldritch Stone Brick Wall",
+    "ja": "エルドリッチストーンレンガの塀"
+  },
+  "block.thaumon.eldritch_stone_bricks": {
+    "en": "Eldritch Stone Bricks",
+    "ja": "エルドリッチストーンレンガ"
+  },
+  "block.thaumon.eldritch_stone_capstone": {
+    "en": "Eldritch Stone Capstone",
+    "ja": "エルドリッチストーンの笠石"
+  },
+  "block.thaumon.eldritch_stone_facade": {
+    "en": "Eldritch Stone Façade",
+    "ja": "エルドリッチストーンの化粧板"
+  },
+  "block.thaumon.eldritch_stone_pillar": {
+    "en": "Eldritch Stone Pillar",
+    "ja": "エルドリッチストーンの柱"
+  },
+  "block.thaumon.eldritch_stone_slab": {
+    "en": "Eldritch Stone Slab",
+    "ja": "エルドリッチストーンのハーフブロック"
+  },
+  "block.thaumon.eldritch_stone_stairs": {
+    "en": "Eldritch Stone Stairs",
+    "ja": "エルドリッチストーンの階段"
+  },
+  "block.thaumon.eldritch_stone_tile_slab": {
+    "en": "Eldritch Stone Tile Slab",
+    "ja": "エルドリッチストーンタイルのハーフブロック"
+  },
+  "block.thaumon.eldritch_stone_tile_stairs": {
+    "en": "Eldritch Stone Tile Stairs",
+    "ja": "エルドリッチストーンタイルの階段"
+  },
+  "block.thaumon.eldritch_stone_tiles": {
+    "en": "Eldritch Stone Tiles",
+    "ja": "エルドリッチストーンタイル"
+  },
+  "block.thaumon.eldritch_stone_wall": {
+    "en": "Eldritch Stone Wall",
+    "ja": "エルドリッチストーンの塀"
+  },
+  "block.thaumon.eldritch_stone_window": {
+    "en": "Eldritch Stone Window",
+    "ja": "エルドリッチストーンの窓"
+  },
+  "block.thaumon.eldritch_stone_window_pane": {
+    "en": "Eldritch Stone Window Pane",
+    "ja": "エルドリッチストーンの窓ガラス"
+  },
+  "block.thaumon.empty_greatwood_bookshelf": {
+    "en": "Empty Greatwood Bookshelf",
+    "ja": "空のグレートウッドの本棚"
+  },
+  "block.thaumon.empty_silverwood_bookshelf": {
+    "en": "Empty Silverwood Bookshelf",
+    "ja": "空のシルバーウッドの本棚"
+  },
+  "block.thaumon.engraved_ancient_stone": {
+    "en": "Engraved Ancient Stone",
+    "ja": "彫り込まれた古代石"
+  },
+  "block.thaumon.engraved_eldritch_stone": {
+    "en": "Engraved Eldritch Stone",
+    "ja": "彫り込まれたエルドリッチストーン"
+  },
+  "block.thaumon.gilded_greatwood_door": {
+    "en": "Gilded Greatwood Door",
+    "ja": "金装飾のグレートウッドの扉"
+  },
+  "block.thaumon.gilded_greatwood_trapdoor": {
+    "en": "Gilded Greatwood Trapdoor",
+    "ja": "金装飾のグレートウッドのトラップドア"
+  },
+  "block.thaumon.greatwood_bookshelf": {
+    "en": "Greatwood Bookshelf",
+    "ja": "グレートウッドの本棚"
+  },
+  "block.thaumon.greatwood_button": {
+    "en": "Greatwood Button",
+    "ja": "グレートウッドのボタン"
+  },
+  "block.thaumon.greatwood_door": {
+    "en": "Greatwood Door",
+    "ja": "グレートウッドの扉"
+  },
+  "block.thaumon.greatwood_fence": {
+    "en": "Greatwood Fence",
+    "ja": "グレートウッドのフェンス"
+  },
+  "block.thaumon.greatwood_fence_gate": {
+    "en": "Greatwood Fence Gate",
+    "ja": "グレートウッドのフェンスゲート"
+  },
+  "block.thaumon.greatwood_grimoire_bookshelf": {
+    "en": "Greatwood Grimoire Bookshelf",
+    "ja": "グレートウッドの魔導書棚"
+  },
+  "block.thaumon.greatwood_leaves": {
+    "en": "Greatwood Leaves",
+    "ja": "グレートウッドの葉"
+  },
+  "block.thaumon.greatwood_log": {
+    "en": "Greatwood Log",
+    "ja": "グレートウッドの原木"
+  },
+  "block.thaumon.greatwood_log_post": {
+    "en": "Greatwood Post",
+    "ja": "グレートウッドの支柱"
+  },
+  "block.thaumon.greatwood_log_wall": {
+    "en": "Greatwood Wall",
+    "ja": "グレートウッドの壁"
+  },
+  "block.thaumon.greatwood_planks": {
+    "en": "Greatwood Planks",
+    "ja": "グレートウッドの板材"
+  },
+  "block.thaumon.greatwood_pressure_plate": {
+    "en": "Greatwood Pressure Plate",
+    "ja": "グレートウッドの感圧板"
+  },
+  "block.thaumon.greatwood_slab": {
+    "en": "Greatwood Slab",
+    "ja": "グレートウッドのハーフブロック"
+  },
+  "block.thaumon.greatwood_stairs": {
+    "en": "Greatwood Stairs",
+    "ja": "グレートウッドの階段"
+  },
+  "block.thaumon.greatwood_trapdoor": {
+    "en": "Greatwood Trapdoor",
+    "ja": "グレートウッドのトラップドア"
+  },
+  "block.thaumon.greatwood_window": {
+    "en": "Greatwood Window",
+    "ja": "グレートウッドの窓"
+  },
+  "block.thaumon.greatwood_window_pane": {
+    "en": "Greatwood Window Pane",
+    "ja": "グレートウッドの窓ガラス"
+  },
+  "block.thaumon.greatwood_wood": {
+    "en": "Greatwood Bark",
+    "ja": "グレートウッドの樹皮"
+  },
+  "block.thaumon.grimoire": {
+    "en": "Grimoire",
+    "ja": "魔導書"
+  },
+  "block.thaumon.grimoire_stack": {
+    "en": "Grimoire Stack",
+    "ja": "魔導書の山"
+  },
+  "block.thaumon.inlaid_ancient_stone": {
+    "en": "Inlaid Ancient Stone",
+    "ja": "象嵌された古代石"
+  },
+  "block.thaumon.inlaid_arcane_stone": {
+    "en": "Inlaid Arcane Stone",
+    "ja": "象嵌されたアルケインストーン"
+  },
+  "block.thaumon.inlaid_eldritch_stone": {
+    "en": "Inlaid Eldritch Stone",
+    "ja": "象嵌されたエルドリッチストーン"
+  },
+  "block.thaumon.large_arcane_brick_slab": {
+    "en": "Large Arcane Stone Brick Slab",
+    "ja": "大アルケインストーンレンガのハーフブロック"
+  },
+  "block.thaumon.large_arcane_brick_stairs": {
+    "en": "Large Arcane Stone Brick Stairs",
+    "ja": "大アルケインストーンレンガの階段"
+  },
+  "block.thaumon.large_arcane_brick_wall": {
+    "en": "Large Arcane Stone Brick Wall",
+    "ja": "大アルケインストーンレンガの塀"
+  },
+  "block.thaumon.large_arcane_stone_bricks": {
+    "en": "Large Arcane Stone Bricks",
+    "ja": "大アルケインストーンレンガ"
+  },
+  "block.thaumon.polished_ancient_stone": {
+    "en": "Polished Ancient Stone",
+    "ja": "磨かれた古代石"
+  },
+  "block.thaumon.polished_ancient_stone_slab": {
+    "en": "Polished Ancient Stone Slab",
+    "ja": "磨かれた古代石のハーフブロック"
+  },
+  "block.thaumon.polished_ancient_stone_stairs": {
+    "en": "Polished Ancient Stone Stairs",
+    "ja": "磨かれた古代石の階段"
+  },
+  "block.thaumon.research_notes": {
+    "en": "Research Notes",
+    "ja": "研究ノート"
+  },
+  "block.thaumon.retort": {
+    "en": "Alchemical Retort",
+    "ja": "錬金レトルト"
+  },
+  "block.thaumon.runic_ancient_stone": {
+    "en": "Runic Ancient Stone",
+    "ja": "ルーン刻印古代石"
+  },
+  "block.thaumon.runic_arcane_stone": {
+    "en": "Runic Arcane Stone",
+    "ja": "ルーン刻印アルケインストーン"
+  },
+  "block.thaumon.runic_arcane_tiles": {
+    "en": "Runic Arcane Stone Tiles",
+    "ja": "ルーン刻印アルケインストーンタイル"
+  },
+  "block.thaumon.silverwood_bookshelf": {
+    "en": "Silverwood Bookshelf",
+    "ja": "シルバーウッドの本棚"
+  },
+  "block.thaumon.silverwood_button": {
+    "en": "Silverwood Button",
+    "ja": "シルバーウッドのボタン"
+  },
+  "block.thaumon.silverwood_door": {
+    "en": "Silverwood Door",
+    "ja": "シルバーウッドの扉"
+  },
+  "block.thaumon.silverwood_fence": {
+    "en": "Silverwood Fence",
+    "ja": "シルバーウッドのフェンス"
+  },
+  "block.thaumon.silverwood_fence_gate": {
+    "en": "Silverwood Fence Gate",
+    "ja": "シルバーウッドのフェンスゲート"
+  },
+  "block.thaumon.silverwood_grimoire_bookshelf": {
+    "en": "Silverwood Grimoire Bookshelf",
+    "ja": "シルバーウッドの魔導書棚"
+  },
+  "block.thaumon.silverwood_leaf_post": {
+    "en": "Silverwood Leaf Post",
+    "ja": "シルバーウッドの葉の支柱"
+  },
+  "block.thaumon.silverwood_leaf_wall": {
+    "en": "Silverwood Hedge",
+    "ja": "シルバーウッドの生垣"
+  },
+  "block.thaumon.silverwood_leaves": {
+    "en": "Silverwood Leaves",
+    "ja": "シルバーウッドの葉"
+  },
+  "block.thaumon.silverwood_log": {
+    "en": "Silverwood Log",
+    "ja": "シルバーウッドの原木"
+  },
+  "block.thaumon.silverwood_log_post": {
+    "en": "Silverwood Post",
+    "ja": "シルバーウッドの支柱"
+  },
+  "block.thaumon.silverwood_log_wall": {
+    "en": "Silverwood Wall",
+    "ja": "シルバーウッドの壁"
+  },
+  "block.thaumon.silverwood_planks": {
+    "en": "Silverwood Planks",
+    "ja": "シルバーウッドの板材"
+  },
+  "block.thaumon.silverwood_pressure_plate": {
+    "en": "Silverwood Pressure Plate",
+    "ja": "シルバーウッドの感圧板"
+  },
+  "block.thaumon.silverwood_slab": {
+    "en": "Silverwood Slab",
+    "ja": "シルバーウッドのハーフブロック"
+  },
+  "block.thaumon.silverwood_stairs": {
+    "en": "Silverwood Stairs",
+    "ja": "シルバーウッドの階段"
+  },
+  "block.thaumon.silverwood_trapdoor": {
+    "en": "Silverwood Trapdoor",
+    "ja": "シルバーウッドのトラップドア"
+  },
+  "block.thaumon.silverwood_window": {
+    "en": "Silverwood Window",
+    "ja": "シルバーウッドの窓"
+  },
+  "block.thaumon.silverwood_window_pane": {
+    "en": "Silverwood Window Pane",
+    "ja": "シルバーウッドの窓ガラス"
+  },
+  "block.thaumon.silverwood_wood": {
+    "en": "Silverwood Bark",
+    "ja": "シルバーウッドの樹皮"
+  },
+  "block.thaumon.tiled_ancient_stone": {
+    "en": "Tiled Ancient Stone",
+    "ja": "タイル張りの古代石"
+  },
+  "block.thaumon.tiled_arcane_stone": {
+    "en": "Tiled Arcane Stone",
+    "ja": "タイル張りのアルケインストーン"
+  },
+  "block.thaumon.vial_rack": {
+    "en": "Vial Rack",
+    "ja": "小瓶ラック"
+  },
+  "block.thaumon.witch_cauldron": {
+    "en": "Witch Cauldron",
+    "ja": "魔女の大釜"
+  },
+  "item.thaumon.mutagen": {
+    "en": "Mutagen",
+    "ja": "ミュータゲン"
+  },
+  "itemgroup.thaumon.thaumon_item_group": {
+    "en": "Thaumon",
+    "ja": "Thaumon"
+  },
+  "tooltip.thaumon.canbeplaced": {
+    "en": "Can be placed",
+    "ja": "設置可能"
+  },
+  "tooltip.thaumon.mutagen": {
+    "en": "Also known as \"salis mundus\"",
+    "ja": "別名「サリス・ムンディ」"
+  }
+}

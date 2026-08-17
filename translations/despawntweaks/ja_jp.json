@@ -1,0 +1,22 @@
+{
+  "despawntweaks.configuration.Structures": {
+    "en": "Structures",
+    "ja": "建造物"
+  },
+  "despawntweaks.configuration.StructuresMods": {
+    "en": "StructuresMods",
+    "ja": "建造物対象MOD一覧"
+  },
+  "despawntweaks.configuration.allowEquipmentDrops": {
+    "en": "allowEquipmentDrops",
+    "ja": "装備ドロップを許可"
+  },
+  "despawntweaks.configuration.allowMobsSpawnedBySpawnersToDespawn": {
+    "en": "allowMobsSpawnedBySpawnersToDespawn",
+    "ja": "スポナー産モブのデスポーンを許可"
+  },
+  "despawntweaks.configuration.enableLetMeDespawnOptimization": {
+    "en": "enableLetMeDespawnOptimization",
+    "ja": "デスポーン最適化を有効化"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "block.merequester.requester": {
+    "en": "ME Requester",
+    "ja": "MEリクエスター"
+  },
+  "gui.merequester.no_requesters": {
+    "en": "No ME Requesters found!",
+    "ja": "MEリクエスターが見つかりません！"
+  },
+  "gui.merequester.requester_terminal": {
+    "en": "ME Requ. Terminal",
+    "ja": "MEリクエスト端末"
+  },
+  "item.merequester.requester_terminal": {
+    "en": "ME Requester Terminal",
+    "ja": "MEリクエスター端末"
+  },
+  "itemGroup.merequester.tab": {
+    "en": "ME Requester",
+    "ja": "ME Requester"
+  },
+  "merequester.midnightconfig.IDLE_ENERGY": {
+    "en": "Requester idle energy drain",
+    "ja": "リクエスターのアイドル時エネルギー消費"
+  },
+  "merequester.midnightconfig.REQUESTS": {
+    "en": "Requests per Requester",
+    "ja": "リクエスターあたりのリクエスト数"
+  },
+  "merequester.midnightconfig.REQUIRE_CHANNEL": {
+    "en": "Requester requires channel",
+    "ja": "リクエスターにチャンネルを要求"
+  },
+  "merequester.midnightconfig.title": {
+    "en": "ME Requester Config",
+    "ja": "ME Requester 設定"
+  },
+  "tooltip.merequester.amount": {
+    "en": "Amount to Stock",
+    "ja": "在庫確保数"
+  },
+  "tooltip.merequester.batch": {
+    "en": "Batch Size",
+    "ja": "バッチサイズ"
+  },
+  "tooltip.merequester.enter_to_submit": {
+    "en": "%s to submit",
+    "ja": "%sで送信"
+  },
+  "tooltip.merequester.export": {
+    "en": "Exporting",
+    "ja": "搬出中"
+  },
+  "tooltip.merequester.export_desc": {
+    "en": "The Requester is trying to export the crafting results to the system. If the Requester has this status for a long time, there is no available space for the export.",
+    "ja": "リクエスターはクラフト結果をシステムに搬出しようとしています。この状態が長く続く場合、搬出先の空きがありません。"
+  },
+  "tooltip.merequester.idle": {
+    "en": "Idling",
+    "ja": "待機中"
+  },
+  "tooltip.merequester.idle_desc": {
+    "en": "The Requester is idling when the requested amount is already reached or there is no crafting pattern for this item or fluid.",
+    "ja": "要求量に既に達しているか、そのアイテムまたは液体のクラフトパターンがない場合、リクエスターは待機状態になります。"
+  },
+  "tooltip.merequester.link": {
+    "en": "Crafting",
+    "ja": "クラフト中"
+  },
+  "tooltip.merequester.link_desc": {
+    "en": "The system is currently crafting the requested item or fluid.",
+    "ja": "システムは現在、要求されたアイテムまたは液体をクラフトしています。"
+  },
+  "tooltip.merequester.locked": {
+    "en": "Locked! Request in progress.",
+    "ja": "ロック中！リクエスト処理中。"
+  },
+  "tooltip.merequester.missing": {
+    "en": "Missing Ingredients",
+    "ja": "素材不足"
+  },
+  "tooltip.merequester.missing_desc": {
+    "en": "The system is missing ingredients to craft the requested item or fluid. The process is continued when the ingredients are available.",
+    "ja": "システムは要求されたアイテムまたは液体をクラフトするための素材が不足しています。素材が利用可能になると処理が続行されます。"
+  },
+  "tooltip.merequester.requester_desc": {
+    "en": "Automatically keeps items and fluids in stock by requesting new crafts when needed. Has to be connected to an ME network and can be accessed from an ME Requester Terminal. Will lose its configuration when broken. Settings can be copied with a Memory Card.",
+    "ja": "必要に応じて新しいクラフトを要求し、アイテムや液体の在庫を自動的に維持します。MEネットワークに接続する必要があり、MEリクエスター端末からアクセスできます。破壊すると設定が失われます。設定はメモリーカードでコピーできます。"
+  },
+  "tooltip.merequester.shift_for_more": {
+    "en": "%s for more",
+    "ja": "%sで詳細表示"
+  },
+  "tooltip.merequester.status": {
+    "en": "Request Status",
+    "ja": "リクエスト状態"
+  },
+  "tooltip.merequester.submit": {
+    "en": "Submit Changes",
+    "ja": "変更を送信"
+  },
+  "tooltip.merequester.toggle": {
+    "en": "Toggle Request",
+    "ja": "リクエストを切り替え"
+  },
+  "tooltip.merequester.whole_number": {
+    "en": "Must be whole number!",
+    "ja": "整数で入力してください！"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Use /locate structure betterdeserttemples:desert_temple instead!": {
+    "en": "Use /locate structure betterdeserttemples:desert_temple instead!",
+    "ja": "代わりに /locate structure betterdeserttemples:desert_temple を使用してください！"
+  },
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue": {
+    "en": "Apply Mining Fatigue",
+    "ja": "採掘速度低下を適用"
+  },
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue.@Tooltip[0]": {
+    "en": "Whether or not mining fatigue is applied to players in the temple",
+    "ja": "寺院内のプレイヤーに採掘速度低下を適用するかどうか"
+  },
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue.@Tooltip[1]": {
+    "en": "if it has not yet been cleared.",
+    "ja": "（まだクリアされていない場合）。"
+  },
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.disableVanillaPyramids": {
+    "en": "Disable Vanilla Pyramids",
+    "ja": "バニラのピラミッドを無効化"
+  },
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.disableVanillaPyramids.@Tooltip": {
+    "en": "Whether or not vanilla desert pyramids should be disabled.",
+    "ja": "バニラの砂漠ピラミッドを無効化するかどうか。"
+  },
+  "text.autoconfig.betterdeserttemples-fabric-1_20.title": {
+    "en": "YUNG's Better Desert Temples",
+    "ja": "YUNG's Better Desert Temples"
+  }
+}

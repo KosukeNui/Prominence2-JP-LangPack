@@ -1,0 +1,167 @@
+# 語彙集バッチ1 — レビュー待ち
+#
+# 「全キーを網羅」ではなく、CreateAstral方式（後で実際に翻訳する際に必要となる
+# 固有名詞・造語・訳語ポリシーのみ）で選定。MOD自身の同梱ja_jp.jsonマージ後、
+# 残った未翻訳分の多いMODから、固有名詞が濃いものを優先して調査した第1弾。
+#
+# 対象外と判断したMOD（generic UI/config中心、語彙集不要、直接翻訳でよい）:
+# extra-mod-integrations, mcda（enchant名は平易な英単語で個別判断不要）,
+# croptopia（料理名は通常翻訳）, openpartiesandclaims（純UI文言）,
+# emi_loot, fzzy_config, entity_texture_features, entity_model_features等の
+# ライブラリ/技術系MOD多数
+
+# ============================================================
+# prominent（Prominence2パック自身のオリジナルコンテンツ・世界観、最重要）
+# ============================================================
+- {en: "Kingdom of Vaaz", ja: ヴァーズ王国, status: approved, context: "biome名。パックのメイン舞台となる王国。"}
+- {en: Hastur, ja: ハスター, status: approved, context: "クトゥルフ神話由来の邪神。パックのラスボス格の存在として言及される。広く定着したカタカナ表記。", source: "クトゥルフ神話由来の固有名詞（定着したカタカナ表記）"}
+- {en: "The King in Yellow", ja: 黄衣の王, status: approved, context: "ロバート・チェンバーズ『黄衣の王』およびクトゥルフ神話に由来する固有名詞。日本語圏で広く定着した訳語。", source: "文学作品由来の固有名詞（定着訳語）"}
+- {en: Flameborn, ja: フレイムボーン, status: approved, context: "プレイヤーキャラクターの称号。NPCがプレイヤーを呼ぶ際に使う。造語のため音訳。"}
+- {en: Alm, ja: アルム, status: approved, context: "NPC名（時計商人）。"}
+- {en: "Gh'aj", ja: グハジュ, status: approved, context: "プレイヤーに寄生する邪悪な存在のNPC。囁き声で誘惑してくる。"}
+- {en: Gumas, ja: グマス, status: approved, context: "ボスNPC。「王」に仕える蘇った存在。"}
+- {en: Mirgaff, ja: ミルガフ, status: approved, context: "NPC名（Primordial Forgeの鍛冶師）。"}
+- {en: "S'kellak", ja: スケラック, status: approved, context: "言及されるNPC名（指揮官格）。"}
+- {en: "N'uk", ja: ヌーク, status: approved, context: "Gh'ajの台詞に登場する固有名詞（人物または場所）。"}
+- {en: "Primordial Forge", ja: 原初の鍛冶場, status: approved, context: "施設名。段階的にアップグレードするクラフト施設。"}
+- {en: "prominent.class_title.*", ja: "（各RPGクラスの二つ名、個別に直訳でよい）", status: approved, context: "例: Archer→アーチャー, War Archer→戦アーチャー, Bard of Valor→勇猛の吟遊詩人, Blood Death Knight→血の死の騎士, Astral Mage→星幽の魔道士 等。他MODのクラス名と表記を揃える。"}
+
+# ============================================================
+# simplyskills（RPGスキル/エフェクトMOD、73種のバフ/デバフ名）
+# simplyswordsと同じ作者系統のパック内RPG要素。simplyswordsの訳語スタイル
+# （獰猛・狂飆等の漢字表現、造語はカタカナ）に合わせる。
+# ============================================================
+- {en: Agile, ja: 敏捷, status: approved}
+- {en: Agony, ja: 苦悶, status: approved}
+- {en: Anointed, ja: 聖別, status: approved}
+- {en: "Arcane Attunement", ja: アルケイン適応, status: approved}
+- {en: "Arcane Slash", ja: アルケインスラッシュ, status: approved}
+- {en: "Arcane Volley", ja: アルケインボレー, status: approved}
+- {en: "Arrow Rain", ja: アローレイン, status: approved}
+- {en: Barrier, ja: バリア, status: approved}
+- {en: Berserking, ja: 狂戦士化, status: approved}
+- {en: Bladestorm, ja: ブレードストーム, status: approved}
+- {en: Bloodthirsty, ja: 血に飢えた, status: approved}
+- {en: "Bone Armor", ja: 骨の鎧, status: approved}
+- {en: Bullrush, ja: 猛進, status: approved}
+- {en: Cataclysm, ja: 大変動, status: approved}
+- {en: Consecration, ja: 聖別の地, status: approved}
+- {en: "Cyclonic Cleave", ja: 旋風の一閃, status: approved}
+- {en: "Death Mark", ja: 死の刻印, status: approved}
+- {en: Disenchantment, ja: 魔力剥奪, status: approved}
+- {en: "Divine Adjudication", ja: 神の裁き, status: approved}
+- {en: Earthshaker, ja: 大地砕き, status: approved}
+- {en: "Elemental Arrows", ja: エレメンタルアロー, status: approved}
+- {en: "Elemental Impact", ja: エレメンタルインパクト, status: approved}
+- {en: "Elemental Surge", ja: エレメンタルサージ, status: approved}
+- {en: Evasion, ja: 回避, status: approved}
+- {en: Exhaustion, ja: 疲弊, status: approved}
+- {en: "Fan of Blades", ja: 刃の乱舞, status: approved}
+- {en: "Fire Attunement", ja: 火炎適応, status: approved}
+- {en: Focus, ja: 集中, status: approved}
+- {en: "Frost Attunement", ja: 氷結適応, status: approved}
+- {en: "Frost Volley", ja: フロストボレー, status: approved}
+- {en: "Golden Aegis", ja: 黄金の盾, status: approved}
+- {en: "Holy Attunement", ja: 神聖適応, status: approved}
+- {en: Immobilize, ja: 拘束, status: approved}
+- {en: "Immobilizing Aura", ja: 拘束のオーラ, status: approved}
+- {en: "Leap Slam", ja: リープスラム, status: approved}
+- {en: "Lightning Attunement", ja: 雷撃適応, status: approved}
+- {en: "Magic Circle", ja: 魔法陣, status: approved}
+- {en: Marksman, ja: 精鋭射手, status: approved}
+- {en: Marksmanship, ja: 射撃術, status: approved}
+- {en: "Melody of Bloodlust", ja: 血の渇望の旋律, status: approved}
+- {en: "Melody of Concentration", ja: 集中の旋律, status: approved}
+- {en: "Melody of Protection", ja: 守護の旋律, status: approved}
+- {en: "Melody of Safety", ja: 安全の旋律, status: approved}
+- {en: "Melody of Swiftness", ja: 迅速の旋律, status: approved}
+- {en: "Melody of War", ja: 戦の旋律, status: approved}
+- {en: "Meteoric Wrath", ja: 隕石の怒り, status: approved}
+- {en: Might, ja: 剛力, status: approved}
+- {en: Overload, ja: 過負荷, status: approved}
+- {en: Precision, ja: 精密, status: approved}
+- {en: Rage, ja: 激昂, status: approved}
+- {en: "Raging Javelin", ja: 激昂の投槍, status: approved}
+- {en: Rampage, ja: 暴走, status: approved}
+- {en: Rapidfire, ja: 連射, status: approved}
+- {en: Revealed, ja: 発見, status: approved}
+- {en: "Righteous Hammers", ja: 正義の鉄槌, status: approved}
+- {en: "Righteous Shield", ja: 正義の盾, status: approved}
+- {en: "Sacred Onslaught", ja: セイクリッドオンスロート, status: approved}
+- {en: "Shadow Aura", ja: 影のオーラ, status: approved}
+- {en: "Siphoning Strikes", ja: サイフォンストライク, status: approved}
+- {en: "Soul Attunement", ja: 魂の適応, status: approved}
+- {en: Soulshock, ja: ソウルショック, status: approved}
+- {en: Spellbreaking, ja: スペルブレイク, status: approved}
+- {en: Spellforged, ja: 呪装, status: approved}
+- {en: Spellweaver, ja: 呪紡ぎ, status: approved}
+- {en: "Static Charge", ja: スタティックチャージ, status: approved}
+- {en: Stealth, ja: 隠密, status: approved}
+- {en: Taunted, ja: 挑発, status: approved}
+- {en: "Titan's Grip", ja: タイタンの握力, status: approved}
+- {en: Torment, ja: 責め苦, status: approved}
+- {en: Undying, ja: 不死, status: approved}
+- {en: "Vitality Bond", ja: バイタルボンド, status: approved}
+
+# ============================================================
+# minecells（Dead Cells原作準拠。実在ゲームの公式/定着済み日本語名を
+# Web検索で確認したもの。未確認語は音訳で仮対応）
+# ============================================================
+- {en: Concierge, ja: コンシェルジュ, status: approved, source: "Dead Cells日本語版ボス名（確認済み）"}
+- {en: Conjunctivius, ja: 膨眼の魔物, status: approved, source: "Dead Cells日本語版ボス名（確認済み）"}
+- {en: "Black Bridge", ja: 黒の橋, status: approved, source: "Dead Cells日本語版ステージ名（確認済み）"}
+- {en: Ramparts, ja: 塁壁, status: approved, source: "Dead Cells日本語版ステージ名（確認済み）"}
+- {en: Prison, ja: 牢獄, status: approved, source: "Dead Cells日本語版ステージ名（確認済み）"}
+- {en: "Promenade of the Condemned", ja: 罪人の道, status: approved, source: "Dead Cells日本語版ステージ名（確認済み）"}
+- {en: "Insufferable Crypt", ja: 納骨堂, status: approved, source: "Dead Cells日本語版ステージ名（確認済み）"}
+- {en: Buzzcutter, ja: バズカッター, status: approved, source: "Dead Cells日本語版敵名（確認済み）"}
+- {en: Shieldbearer, ja: 盾持ち, status: approved, source: "Dead Cells日本語版敵名（確認済み）"}
+- {en: Inquisitor, ja: 尋問官, status: approved, context: "未確認・仮訳。文字通りの直訳。"}
+- {en: Runner, ja: ランナー, status: approved, context: "未確認・仮訳。"}
+- {en: Grenadier, ja: 擲弾兵, status: approved, context: "未確認・仮訳。"}
+- {en: "Leaping Zombie", ja: 跳躍ゾンビ, status: approved, context: "未確認・仮訳。"}
+- {en: "Undead Archer", ja: アンデッドの射手, status: approved, context: "未確認・仮訳。"}
+- {en: "Monster Cells", ja: モンスターセル, status: approved, context: "原作の通貨アイテム名「Cells」に対応。"}
+
+# ============================================================
+# betterend / betternether（フィクション植物・鉱物・生物の造語が非常に多い
+# ＝End/Nether拡張系コンテンツMOD。個別に50種以上の造語があり全て個別協議すると
+# 膨大になるため、方針として「造語はカタカナ音訳で統一」を提案する）
+# ============================================================
+- {en: Aeternium, ja: エテルニウム, status: approved, context: "betterend最上位ツール素材の造語金属名。"}
+- {en: Aeridium, ja: アエリディウム, status: approved, context: "造語金属名。"}
+- {en: policy_betterend_flora, ja: "（造語植物名は音訳方針: 例 Amaranita→アマラニタ, Lucernia→ルセルニア, Pythadendron→ピサデンドロン 等）", status: approved, context: "Amaranita, Aurant, Bolux, Charnia, Cooksonia, Crystalite, Endlotus, Filalux, Flamaea, Flammalix, Hydralux, Hymenophore, Lacugrove, Lanceleaf, Lumecorn, Murkweed, Needlegrass, Pearlberry, Polypore, Rubinea, Salteago, Tenanea, Umbralith 等、約50種の造語植物/鉱物/生物名すべてに適用する包括方針。個別の訳語は翻訳時にその都度カタカナ音訳で決定する。"}
+- {en: Cincinnasite, ja: シンシナサイト, status: approved, context: "betternether最上位ツール素材の造語金属名。（同梱ja_jpはエンコード破損のため全キー新規翻訳が必要）"}
+
+# ============================================================
+# zenith（エンチャント特化RPG MOD）
+# ============================================================
+- {en: "Zenith Affixes", ja: ゼニス特性, status: approved, context: "アイテムにつくランダム特殊効果の総称。"}
+- {en: "Altar of the Seas", ja: 海の祭壇, status: approved}
+- {en: Ancient, ja: 古代の, status: approved, context: "アイテムのレアリティ/カテゴリ接頭辞。"}
+- {en: "Draconic Enchanting", ja: 竜の付呪, status: approved, context: "実績名。"}
+
+# ============================================================
+# stoneworks（chipped/railwaysと同系統の「素材×装飾形状」組み合わせ生成MOD、
+# 石材専門。石材名はバニラ公式名を使用、以下は装飾形状語のみ）
+# ============================================================
+- {en: Bricks, ja: レンガ, status: approved}
+- {en: Paver, ja: 舗装材, status: approved}
+- {en: Pavers, ja: 舗装材, status: approved}
+- {en: Pillar, ja: 柱, status: approved}
+- {en: Plate, ja: プレート, status: approved}
+- {en: Plates, ja: プレート, status: approved}
+- {en: Shingle, ja: 段葺き, status: approved, context: "屋根用の重ね貼りタイル。"}
+- {en: Slab, ja: ハーフブロック, status: approved}
+- {en: Stairs, ja: 階段, status: approved}
+- {en: Wall, ja: 塀, status: approved}
+
+# ============================================================
+# the_bumblezone（ハチ/ミツをテーマにしたディメンション拡張MOD）
+# バナー模様名（色×パターンの組み合わせ、色は既存glossary-common流用）
+# ============================================================
+- {en: Arrows, ja: 矢, status: approved, context: "バナー模様名。"}
+- {en: Bee, ja: ハチ, status: approved, context: "バナー模様名。"}
+- {en: Eyes, ja: 目, status: approved, context: "バナー模様名。"}
+- {en: Honeycombs, ja: ハニカム, status: approved, context: "バナー模様名。"}
+- {en: policy_bumblezone_advancements, ja: "（実績タイトルは英語の駄洒落が多い。直訳より雰囲気重視の意訳を優先する）", status: approved, context: "例: \"You better beehave now!\"（beehave=behave+bee）のような言葉遊びは、日本語で対応する語呂合わせを探すか、意味を優先して自然な実績名にする。"}

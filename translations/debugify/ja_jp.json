@@ -1,0 +1,294 @@
+{
+  "debugify.basic": {
+    "en": "Basic Fixes",
+    "ja": "基本的な修正"
+  },
+  "debugify.env.client": {
+    "en": "Client",
+    "ja": "クライアント"
+  },
+  "debugify.env.client.desc": {
+    "en": "Fixes that only apply on the client.",
+    "ja": "クライアントのみに適用される修正。"
+  },
+  "debugify.env.server": {
+    "en": "Main",
+    "ja": "メイン"
+  },
+  "debugify.env.server.desc": {
+    "en": "Fixes that apply to both the client and the server, and common code between them.",
+    "ja": "クライアントとサーバーの両方、およびその共通コードに適用される修正。"
+  },
+  "debugify.error.conflict": {
+    "en": "%s fix is incompatible with the mod '%s'",
+    "ja": "%s の修正はMOD「%s」と互換性がありません"
+  },
+  "debugify.error.mixin_error": {
+    "en": "Failed to load %s, check the log for more information.",
+    "ja": "%sの読み込みに失敗しました。詳細はログを確認してください。"
+  },
+  "debugify.error.mixin_error.text": {
+    "en": "Errored",
+    "ja": "エラー発生"
+  },
+  "debugify.error.os": {
+    "en": "%s only applies to %s",
+    "ja": "%sは%sにのみ適用されます"
+  },
+  "debugify.fix.disabled": {
+    "en": "Not fixed",
+    "ja": "未修正"
+  },
+  "debugify.fix.enabled": {
+    "en": "Fixed",
+    "ja": "修正済み"
+  },
+  "debugify.fix.unavailable": {
+    "en": "Unavailable",
+    "ja": "利用不可"
+  },
+  "debugify.fix_effect.mc-159163": {
+    "en": "This will prevent the client from syncing pose data with the server, and purely uses the client to decide the pose.",
+    "ja": "これによりクライアントはサーバーとポーズデータを同期しなくなり、クライアント単独でポーズを決定するようになります。"
+  },
+  "debugify.fix_effect.mc-2025": {
+    "en": "This fix means loading Debugify for the first time will not fix the issue until the chunks are saved and loaded with Debugify.",
+    "ja": "この修正の性質上、Debugifyを初めて導入しただけでは問題は解消されず、Debugify導入後にチャンクが保存・再読み込みされるまで修正されません。"
+  },
+  "debugify.fix_explanation.mc-100991": {
+    "en": "Notifies the damage tracker of a thrown fishing hook damaging the entity with 0 damage, like snowballs.",
+    "ja": "投げた釣り針が0ダメージでエンティティに命中したことを、雪玉などと同様にダメージトラッカーへ通知します。"
+  },
+  "debugify.fix_explanation.mc-108948": {
+    "en": "The issue is that the client does not run the same calculations as the server. When no one is controlling the boat, the client does not run physics on the boat, causing a client de-sync. This fix simply tells the client to run some physics calculations on the boat.",
+    "ja": "問題はクライアントがサーバーと同じ計算を実行していないことです。誰もボートを操作していない時、クライアントはボートの物理演算を実行せず、クライアントの同期がずれてしまいます。この修正はクライアントにボートの物理演算の一部を実行させるようにします。"
+  },
+  "debugify.fix_explanation.mc-111516": {
+    "en": "Modifies a math acos calculation to make sure the result is not more than 1.0",
+    "ja": "acosの数学計算を修正し、結果が1.0を超えないようにします"
+  },
+  "debugify.fix_explanation.mc-112730": {
+    "en": "Prevents beacons and other block entities from being added to the local block entity renderer list if they are already added to the global list.",
+    "ja": "ビーコン等のブロックエンティティが既にグローバルリストに追加されている場合、ローカルのブロックエンティティレンダラーリストに二重追加されないようにします。"
+  },
+  "debugify.fix_explanation.mc-119417": {
+    "en": "Stops player from sleeping when they change to spectator.",
+    "ja": "観戦者モードに切り替えた際、プレイヤーが眠り続けないようにします。"
+  },
+  "debugify.fix_explanation.mc-119754": {
+    "en": "Tells firework entities that players are not elytra flying if in spectator",
+    "ja": "観戦者モードの場合、花火エンティティにプレイヤーがエリトラ飛行していないことを伝えます"
+  },
+  "debugify.fix_explanation.mc-121706": {
+    "en": "Entities with a ranged bow attack goal are forced to look at their target.",
+    "ja": "遠隔弓攻撃ゴールを持つエンティティが、必ず対象を見るように強制します。"
+  },
+  "debugify.fix_explanation.mc-121903": {
+    "en": "Adds NBT tag 'LastExecuted' to command blocks to save and load their last executed property.",
+    "ja": "コマンドブロックにNBTタグ「LastExecuted」を追加し、最後に実行されたプロパティを保存・読み込みできるようにします。"
+  },
+  "debugify.fix_explanation.mc-122477": {
+    "en": "Prevents first two keyboard polls after an edit box is initialized, e.g. the chat box.",
+    "ja": "編集ボックス（チャット欄など）が初期化された直後の最初の2回のキーボード入力を無視します。"
+  },
+  "debugify.fix_explanation.mc-123739": {
+    "en": "Sorts recipe book entries by their identifier.",
+    "ja": "レシピブックのエントリをその識別子順に並べ替えます。"
+  },
+  "debugify.fix_explanation.mc-124117": {
+    "en": "Sends players packets to update all their effects, their experience and their abilities after cross dimensional teleport.",
+    "ja": "ディメンション間テレポート後、プレイヤーに効果・経験値・アビリティを更新するパケットを送信します。"
+  },
+  "debugify.fix_explanation.mc-132878": {
+    "en": "Spawns breaking particles when armour stands are hurt.",
+    "ja": "防具立てがダメージを受けた時に破壊パーティクルを発生させます。"
+  },
+  "debugify.fix_explanation.mc-135971": {
+    "en": "Overrides CTRL+Q behaviour in crafting slot to repeatedly CTRL+Q until there are no items left in the crafting slot.",
+    "ja": "クラフトスロットでのCTRL+Qの挙動を上書きし、クラフトスロットにアイテムがなくなるまで繰り返しCTRL+Qを実行するようにします。"
+  },
+  "debugify.fix_explanation.mc-143474": {
+    "en": "Copies over the selected item slot when generating the new local player after respawn.",
+    "ja": "リスポーン後に新しいローカルプレイヤーを生成する際、選択中のアイテムスロットを引き継ぎます。"
+  },
+  "debugify.fix_explanation.mc-155509": {
+    "en": "Checks if the pufferfish is alive before attempting to sting the player.",
+    "ja": "フグがプレイヤーを刺そうとする前に、そのフグが生きているか確認します。"
+  },
+  "debugify.fix_explanation.mc-159163": {
+    "en": "Removes pose data from entity data packet handling.",
+    "ja": "エンティティデータパケットの処理からポーズデータを削除します。"
+  },
+  "debugify.fix_explanation.mc-160095": {
+    "en": "If cacti encounter a piston head, the block that is being moved by the piston is considered instead of the piston.",
+    "ja": "サボテンがピストンヘッドに接触した場合、ピストン自体ではなく、ピストンによって動かされているブロックを考慮するようにします。"
+  },
+  "debugify.fix_explanation.mc-162253": {
+    "en": "Stops a client light update when entering a chunk.",
+    "ja": "チャンクに入る際のクライアント側の光更新を停止します。"
+  },
+  "debugify.fix_explanation.mc-165381": {
+    "en": "Cancels destroying block when the client drops an item",
+    "ja": "クライアントがアイテムをドロップした際のブロック破壊をキャンセルします"
+  },
+  "debugify.fix_explanation.mc-179072": {
+    "en": "Checks if the entity the creeper sees is an enemy before igniting.",
+    "ja": "クリーパーが着火する前に、見えているエンティティが敵かどうかを確認します。"
+  },
+  "debugify.fix_explanation.mc-183990": {
+    "en": "When a mob is ticked, it checks to see if its target is dead, and removes it if so. This fix also applies to a long list of entities that have group attacks, not just silverfish.",
+    "ja": "モブがtickされる際、対象が死亡しているかを確認し、死亡していれば対象を解除します。この修正はシルバーフィッシュに限らず、集団攻撃を持つ多数のエンティティにも適用されます。"
+  },
+  "debugify.fix_explanation.mc-193343": {
+    "en": "Removes soul speed if player is a spectator.",
+    "ja": "プレイヤーが観戦者の場合、ソウルスピードを削除します。"
+  },
+  "debugify.fix_explanation.mc-197260": {
+    "en": "Overrides the light level passed to the armour stand renderer with a maximum of: the block below the armor stand, bottom of the armor stand, top of the armor stand and the block above of the armor stand.",
+    "ja": "防具立てレンダラーに渡す光レベルを、防具立ての下のブロック・防具立ての底部・防具立ての上部・防具立ての上のブロックのうち最大値で上書きします。"
+  },
+  "debugify.fix_explanation.mc-199467": {
+    "en": "Modifies the input to sin and cos functions, which wraps the input from 0 to 2pi. This prevents any integer overflows occurring. Whilst this issue is reportedly an issue of the client, the root cause is in both environments, hence it's located in main.",
+    "ja": "sinおよびcos関数への入力を0から2πの範囲にラップするよう修正し、整数オーバーフローの発生を防ぎます。この問題はクライアント側の問題として報告されていますが、根本原因は両方の環境にあるため、メイン（共通コード）に配置されています。"
+  },
+  "debugify.fix_explanation.mc-200418": {
+    "en": "Dismounts baby villagers from chickens upon conversion.",
+    "ja": "変身時に子供の村人がニワトリから降りるようにします。"
+  },
+  "debugify.fix_explanation.mc-2025": {
+    "en": "Due to floating point inaccuracies, sometimes the hitbox of entities end up being slightly smaller than desired. Then, if this happens before the entities are pushed against eachother, they will intersect with the wall. Then, when the AABB is recalculated on chunk load, they will be determined as inside the wall, where they are then pushed. This fix simply writes an 'AABB' tag to entity NBT data with double-precision hitbox sizes which then get loaded back in.",
+    "ja": "浮動小数点の不正確さにより、エンティティの当たり判定が意図したよりわずかに小さくなることがあります。エンティティ同士が押し合う前にこれが起こると、壁にめり込んでしまいます。その後チャンク読み込み時にAABBが再計算されると、壁の中にいると判定されて押し出されます。この修正は、倍精度の当たり判定サイズを持つ「AABB」タグをエンティティのNBTデータに書き込み、それが再読み込みされるようにするだけのものです。"
+  },
+  "debugify.fix_explanation.mc-206922": {
+    "en": "Items with an age less than 9 ticks are not removed from lightning strikes.",
+    "ja": "経過tickが9未満のアイテムは、落雷によって削除されないようにします。"
+  },
+  "debugify.fix_explanation.mc-215530": {
+    "en": "Resets frozen time when the player changes to spectator.",
+    "ja": "プレイヤーが観戦者モードに切り替わった際、凍結時間をリセットします。"
+  },
+  "debugify.fix_explanation.mc-224729": {
+    "en": "Always saves ProtoChunks even if the chunk save predicate returns false.",
+    "ja": "チャンク保存の判定がfalseを返す場合でも、常にProtoChunkを保存します。"
+  },
+  "debugify.fix_explanation.mc-237493": {
+    "en": "Adds an option in the telemetry menu to completely disable telemetry. Telemetry is disabled by overriding all outgoing telemetry events to be an empty telemetry event, which is not sent.",
+    "ja": "テレメトリメニューにテレメトリを完全に無効化するオプションを追加します。全ての送信テレメトリイベントを空のテレメトリイベントに上書きすることで送信されないようにし、テレメトリを無効化します。"
+  },
+  "debugify.fix_explanation.mc-30391": {
+    "en": "Adds edge-case checks for chicken, blaze and the wither to fall damage spawn particles to not spawn them.",
+    "ja": "ニワトリ・ブレイズ・ウィザーについて、落下ダメージパーティクルが発生しないようにするエッジケースのチェックを追加します。"
+  },
+  "debugify.fix_explanation.mc-55347": {
+    "en": "Clears titles on disconnect.",
+    "ja": "切断時にタイトルをクリアします。"
+  },
+  "debugify.fix_explanation.mc-69216": {
+    "en": "Discards fishing hook entity on change to spectator.",
+    "ja": "観戦者モードに変更された際、釣り針エンティティを破棄します。"
+  },
+  "debugify.fix_explanation.mc-72151": {
+    "en": "Wolves have a custom function to modify the amount of damage they take, which transforms input damage 0 to 0.5, this fix checks if the damage is 0.5 and changes it back to 0.",
+    "ja": "オオカミは受けるダメージ量を変更する独自の関数を持っており、0のダメージ入力を0.5に変換してしまいます。この修正はダメージが0.5であるかを確認し、0に戻します。"
+  },
+  "debugify.fix_explanation.mc-7569": {
+    "en": "Appends a new line to the end of every system message.",
+    "ja": "全てのシステムメッセージの末尾に改行を追加します。"
+  },
+  "debugify.fix_explanation.mc-79545": {
+    "en": "Clamps the experience level to the integer limit only when rendering.",
+    "ja": "描画時のみ、経験値レベルを整数の上限にクランプします。"
+  },
+  "debugify.fix_explanation.mc-88371": {
+    "en": "Sets the dragon landing Y position to 65 if the center spawn has been destroyed.",
+    "ja": "中央のスポーンが破壊されている場合、ドラゴンの着地Y座標を65に設定します。"
+  },
+  "debugify.fix_explanation.mc-89146": {
+    "en": "Provides a strict save order of tile entities, to match the update order which then allows initial update of tile entities to be in the correct order.",
+    "ja": "タイルエンティティの保存順序を更新順序と一致させることで、初回更新時のタイルエンティティが正しい順序になるようにします。"
+  },
+  "debugify.fix_explanation.mc-93018": {
+    "en": "Only initiate breeding if the wolf is tamed.",
+    "ja": "オオカミが飼いならされている場合のみ繁殖を開始します。"
+  },
+  "debugify.fix_explanation.mc-93384": {
+    "en": "Adds the eye height to the particle spawn location.",
+    "ja": "パーティクルの発生位置に目線の高さを加えます。"
+  },
+  "debugify.fix_explanation.mc_176559": {
+    "en": "Does not consider item durability when comparing a change in item when checking if block breaking should reset.",
+    "ja": "ブロック破壊をリセットすべきか確認する際、アイテムの変化比較でアイテムの耐久度を考慮しないようにします。"
+  },
+  "debugify.gameplay": {
+    "en": "Gameplay Fixes",
+    "ja": "ゲームプレイ修正"
+  },
+  "debugify.gameplay.enable_in_multiplayer": {
+    "en": "Enable In Multiplayer",
+    "ja": "マルチプレイヤーで有効化"
+  },
+  "debugify.gameplay.warning": {
+    "en": "WARNING: This category contains fixes that may be an unfair advantage!",
+    "ja": "警告: このカテゴリには不公平な優位性となる可能性がある修正が含まれています！"
+  },
+  "debugify.mc_237493.header": {
+    "en": "Telemetry Disabled By Debugify",
+    "ja": "Debugifyによりテレメトリが無効化されました"
+  },
+  "debugify.mc_237493.line": {
+    "en": "You chose '%s' on the telemetry option, so Debugify is preventing any connection with telemetry services from Mojang. This is provided by Debugify for fix MC-237493.",
+    "ja": "テレメトリオプションで「%s」を選択したため、DebugifyはMojangのテレメトリサービスへの接続を全て防いでいます。これはDebugifyによるMC-237493の修正の一部です。"
+  },
+  "debugify.mc_237493.tooltip.all": {
+    "en": "'%s' includes all of minimal and option telemetry.",
+    "ja": "「%s」には最小限のテレメトリとオプションのテレメトリの両方が含まれます。"
+  },
+  "debugify.mc_237493.tooltip.minimal": {
+    "en": "'%s' includes only the information Mojang deems required.",
+    "ja": "「%s」にはMojangが必須とみなす情報のみが含まれます。"
+  },
+  "debugify.mc_237493.tooltip.off": {
+    "en": "'%s' completely disables any connection to Mojang telemetry services. (Debugify MC-237493)",
+    "ja": "「%s」はMojangのテレメトリサービスへの接続を完全に無効化します。（Debugify MC-237493）"
+  },
+  "debugify.misc": {
+    "en": "Misc",
+    "ja": "その他"
+  },
+  "debugify.misc.default_disabled": {
+    "en": "Default to Disabled",
+    "ja": "デフォルトで無効化"
+  },
+  "debugify.misc.default_disabled.description": {
+    "en": "Default new bug fixes to be disabled rather than enabled.",
+    "ja": "新しいバグ修正はデフォルトで有効ではなく無効にする。"
+  },
+  "debugify.name": {
+    "en": "Debugify",
+    "ja": "Debugify"
+  },
+  "debugify.no_yacl.description": {
+    "en": "To configure Debugify using a GUI, you must install %s, this is the library used to make this functionality available. Otherwise, you can configure using the JSON file stored at '%s'.",
+    "ja": "GUIでDebugifyを設定するには%sをインストールする必要があります。これはこの機能を利用可能にするために使用されるライブラリです。それ以外の場合は、'%s'に保存されているJSONファイルを使って設定できます。"
+  },
+  "debugify.no_yacl.title": {
+    "en": "YetAnotherConfigLib not installed!",
+    "ja": "YetAnotherConfigLibがインストールされていません！"
+  },
+  "debugify.os.linux": {
+    "en": "Linux",
+    "ja": "Linux"
+  },
+  "debugify.os.macos": {
+    "en": "macOS",
+    "ja": "macOS"
+  },
+  "debugify.os.solaris": {
+    "en": "Solaris",
+    "ja": "Solaris"
+  },
+  "debugify.os.windows": {
+    "en": "Windows",
+    "ja": "Windows"
+  }
+}

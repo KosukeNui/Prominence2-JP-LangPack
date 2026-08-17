@@ -1,0 +1,207 @@
+{
+  "item.itemfilters.always_false": {
+    "en": "Always False Filter",
+    "en_changed": false,
+    "ja": "常時偽フィルター"
+  },
+  "item.itemfilters.always_false.description": {
+    "en": "Matches no items",
+    "en_changed": false,
+    "ja": "どのアイテムにも一致しない"
+  },
+  "item.itemfilters.always_true": {
+    "en": "Always True Filter",
+    "en_changed": false,
+    "ja": "常時真フィルター"
+  },
+  "item.itemfilters.always_true.description": {
+    "en": "Matches all items",
+    "en_changed": false,
+    "ja": "すべてのアイテムに一致"
+  },
+  "item.itemfilters.and": {
+    "en": "AND Filter",
+    "en_changed": false,
+    "ja": "AND フィルター"
+  },
+  "item.itemfilters.and.description": {
+    "en": "All filters must match",
+    "en_changed": false,
+    "ja": "すべてのフィルターが一致する必要あり"
+  },
+  "item.itemfilters.block": {
+    "en": "Block Filter",
+    "en_changed": false,
+    "ja": "ブロックフィルター"
+  },
+  "item.itemfilters.block.description": {
+    "en": "Checks of item is a block",
+    "en_changed": false,
+    "ja": "アイテムがブロックかどうかを確認"
+  },
+  "item.itemfilters.custom": {
+    "en": "Custom Filter",
+    "en_changed": false,
+    "ja": "カスタムフィルター"
+  },
+  "item.itemfilters.custom.description": {
+    "en": "Requires a mod or a script, usually KubeJS, to make it work",
+    "en_changed": false,
+    "ja": "動作にはMODまたはスクリプト（通常はKubeJS）が必要"
+  },
+  "item.itemfilters.damage": {
+    "en": "Damage Filter",
+    "en_changed": false,
+    "ja": "耐久値フィルター"
+  },
+  "item.itemfilters.damage.description": {
+    "en": "Checks item damage",
+    "en_changed": false,
+    "ja": "アイテムの耐久値を確認"
+  },
+  "item.itemfilters.filter": {
+    "en": "Item Filter",
+    "en_changed": false,
+    "ja": "アイテムフィルター"
+  },
+  "item.itemfilters.id_regex": {
+    "en": "ID RegEx Filter",
+    "en_changed": false,
+    "ja": "ID正規表現フィルター"
+  },
+  "item.itemfilters.id_regex.description": {
+    "en": "Checks item ID with regular expressions",
+    "en_changed": false,
+    "ja": "正規表現でアイテムIDを確認"
+  },
+  "item.itemfilters.max_count": {
+    "en": "Max Count Filter",
+    "en_changed": false,
+    "ja": "最大スタック数フィルター"
+  },
+  "item.itemfilters.max_count.description": {
+    "en": "Checks item max count",
+    "en_changed": false,
+    "ja": "アイテムの最大スタック数を確認"
+  },
+  "item.itemfilters.mod": {
+    "en": "Mod Filter",
+    "en_changed": false,
+    "ja": "MODフィルター"
+  },
+  "item.itemfilters.mod.description": {
+    "en": "Use Mod ID",
+    "en_changed": false,
+    "ja": "MOD IDを使用"
+  },
+  "item.itemfilters.not": {
+    "en": "NOT Filter",
+    "en_changed": false,
+    "ja": "NOT フィルター"
+  },
+  "item.itemfilters.not.description": {
+    "en": "Invert filter",
+    "en_changed": false,
+    "ja": "フィルターを反転する"
+  },
+  "item.itemfilters.or": {
+    "en": "OR Filter",
+    "en_changed": false,
+    "ja": "OR フィルター"
+  },
+  "item.itemfilters.or.description": {
+    "en": "One of filters must match",
+    "en_changed": false,
+    "ja": "いずれかのフィルターが一致すればOK"
+  },
+  "item.itemfilters.strong_nbt": {
+    "en": "NBT Filter (Strong)",
+    "en_changed": false,
+    "ja": "NBTフィルター（完全一致）"
+  },
+  "item.itemfilters.strong_nbt.description": {
+    "en": "Matches if entire NBT is equal",
+    "en_changed": false,
+    "ja": "NBT全体が一致する場合に一致"
+  },
+  "item.itemfilters.tag": {
+    "en": "Tag Filter",
+    "en_changed": false,
+    "ja": "タグフィルター"
+  },
+  "item.itemfilters.tag.description": {
+    "en": "Tags names, such as 'minecraft:wool' or 'forge:cobblestone'",
+    "en_changed": false,
+    "ja": "「minecraft:wool」や「forge:cobblestone」などのタグ名"
+  },
+  "item.itemfilters.weak_nbt": {
+    "en": "NBT Filter (Weak)",
+    "en_changed": false,
+    "ja": "NBTフィルター（部分一致）"
+  },
+  "item.itemfilters.weak_nbt.description": {
+    "en": "Matches if only specified part of NBT is present",
+    "en_changed": false,
+    "ja": "指定したNBTの一部が存在する場合に一致"
+  },
+  "item.itemfilters.xor": {
+    "en": "XOR Filter",
+    "en_changed": false,
+    "ja": "XOR フィルター"
+  },
+  "item.itemfilters.xor.description": {
+    "en": "One of two filters must match, but not both",
+    "en_changed": false,
+    "ja": "2つのフィルターのうち1つだけが一致する必要あり（両方は不可）"
+  },
+  "itemGroup.itemfilters.itemfilters": {
+    "en": "Item Filters",
+    "en_changed": false,
+    "ja": "アイテムフィルター"
+  },
+  "itemGroup.itemfilters.main": {
+    "en": "Item Filters",
+    "en_changed": false,
+    "ja": "アイテムフィルター"
+  },
+  "itemfilters.help_text.damage": {
+    "en": "Item Damage\n▶ May also include relational operators, e.g. \"<10\" or \">=5\"\n and optionally by percentage, e.g. \">50%\"",
+    "en_changed": false,
+    "ja": "アイテム耐久値\n▶ 比較演算子も使用可: 例「<10」「>=5」\nパーセント表記も可: 例「>50%」"
+  },
+  "itemfilters.help_text.filter": {
+    "en": "Filter (Right-Click to clear)",
+    "en_changed": false,
+    "ja": "フィルター（右クリックでクリア）"
+  },
+  "itemfilters.help_text.max_count": {
+    "en": "Maximum Stack Size\n▶ May also include relational operators, e.g. \"<64\" or \">=16\"",
+    "en_changed": false,
+    "ja": "最大スタックサイズ\n▶ 比較演算子も使用可: 例「<64」「>=16」"
+  },
+  "itemfilters.help_text.nbt": {
+    "en": "NBT String\n▶ e.g. { text:\"hello\", value: 1, active: true }",
+    "en_changed": false,
+    "ja": "NBT文字列\n▶ 例: { text:\"hello\", value: 1, active: true }"
+  },
+  "itemfilters.help_text.regex": {
+    "en": "Regular Expression\n Matched against the item ID\n▶ e.g. \"^minecraft:\" matches all vanilla items",
+    "en_changed": false,
+    "ja": "正規表現\nアイテムIDと照合\n▶ 例: \"^minecraft:\" でバニラアイテム全てに一致"
+  },
+  "itemfilters.help_text.variants": {
+    "en": "Tab, Scroll Wheel, Cursor Up/Down: adjust highlight\nEnter: select highlighted",
+    "en_changed": false,
+    "ja": "Tab・スクロールホイール・上下キー：ハイライト移動\nEnter：選択"
+  },
+  "itemfilters.help_text.weak_nbt": {
+    "en": "Weak NBT String\n▶ e.g. { text:\"hello\", value: 1, active: true }\n▶ Only the NBT fields supplied will be checked (any other fields in the item are ignored)",
+    "en_changed": false,
+    "ja": "部分一致NBT文字列\n▶ 例: { text:\"hello\", value: 1, active: true }\n▶ 指定したNBTフィールドのみ確認（それ以外は無視）"
+  },
+  "itemfilters.variants": {
+    "en": "Variants [%d]",
+    "en_changed": false,
+    "ja": "バリエーション [%d]"
+  }
+}

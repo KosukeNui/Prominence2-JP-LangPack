@@ -1,0 +1,1785 @@
+{
+  "block.handcrafted.acacia_bench": {
+    "en": "Acacia Bench",
+    "en_changed": false,
+    "ja": "アカシアのベンチ"
+  },
+  "block.handcrafted.acacia_chair": {
+    "en": "Acacia Chair",
+    "en_changed": false,
+    "ja": "アカシアの椅子"
+  },
+  "block.handcrafted.acacia_corner_trim": {
+    "en": "Acacia Corner Trim",
+    "en_changed": false,
+    "ja": "アカシアの柱頭"
+  },
+  "block.handcrafted.acacia_couch": {
+    "en": "Acacia Couch",
+    "en_changed": false,
+    "ja": "アカシアのソファー"
+  },
+  "block.handcrafted.acacia_counter": {
+    "en": "Acacia Counter",
+    "ja": "アカシアのカウンター"
+  },
+  "block.handcrafted.acacia_cupboard": {
+    "en": "Acacia Cupboard",
+    "ja": "アカシアの食器棚"
+  },
+  "block.handcrafted.acacia_desk": {
+    "en": "Acacia Desk",
+    "en_changed": false,
+    "ja": "アカシアのデスク"
+  },
+  "block.handcrafted.acacia_dining_bench": {
+    "en": "Acacia Dining Bench",
+    "en_changed": false,
+    "ja": "アカシアのダイニングベンチ"
+  },
+  "block.handcrafted.acacia_drawer": {
+    "en": "Acacia Drawer",
+    "ja": "アカシアの引き出し"
+  },
+  "block.handcrafted.acacia_fancy_bed": {
+    "en": "Acacia Fancy Bed",
+    "en_changed": false,
+    "ja": "アカシアのファンシーベッド"
+  },
+  "block.handcrafted.acacia_nightstand": {
+    "en": "Acacia Nightstand",
+    "en_changed": false,
+    "ja": "アカシアのナイトテーブル"
+  },
+  "block.handcrafted.acacia_pillar_trim": {
+    "en": "Acacia Pillar Trim",
+    "en_changed": false,
+    "ja": "アカシアの付柱"
+  },
+  "block.handcrafted.acacia_shelf": {
+    "en": "Acacia Shelf",
+    "ja": "アカシアの棚"
+  },
+  "block.handcrafted.acacia_side_table": {
+    "en": "Acacia Side Table",
+    "en_changed": false,
+    "ja": "アカシアのサイドテーブル"
+  },
+  "block.handcrafted.acacia_table": {
+    "en": "Acacia Table",
+    "en_changed": false,
+    "ja": "アカシアのテーブル"
+  },
+  "block.handcrafted.andesite_corner_trim": {
+    "en": "Andesite Corner Trim",
+    "en_changed": false,
+    "ja": "安山岩の柱頭"
+  },
+  "block.handcrafted.andesite_pillar_trim": {
+    "en": "Andesite Pillar Trim",
+    "en_changed": false,
+    "ja": "安山岩の付柱"
+  },
+  "block.handcrafted.bamboo_bench": {
+    "en": "Bamboo Bench",
+    "ja": "竹のベンチ"
+  },
+  "block.handcrafted.bamboo_chair": {
+    "en": "Bamboo Chair",
+    "ja": "竹の椅子"
+  },
+  "block.handcrafted.bamboo_corner_trim": {
+    "en": "Bamboo Corner Trim",
+    "ja": "竹のコーナートリム"
+  },
+  "block.handcrafted.bamboo_couch": {
+    "en": "Bamboo Couch",
+    "ja": "竹のソファ"
+  },
+  "block.handcrafted.bamboo_counter": {
+    "en": "Bamboo Counter",
+    "ja": "竹のカウンター"
+  },
+  "block.handcrafted.bamboo_cupboard": {
+    "en": "Bamboo Cupboard",
+    "ja": "竹の食器棚"
+  },
+  "block.handcrafted.bamboo_desk": {
+    "en": "Bamboo Desk",
+    "ja": "竹のデスク"
+  },
+  "block.handcrafted.bamboo_dining_bench": {
+    "en": "Bamboo Dining Bench",
+    "ja": "竹のダイニングベンチ"
+  },
+  "block.handcrafted.bamboo_drawer": {
+    "en": "Bamboo Drawer",
+    "ja": "竹の引き出し"
+  },
+  "block.handcrafted.bamboo_fancy_bed": {
+    "en": "Bamboo Fancy Bed",
+    "ja": "竹の装飾ベッド"
+  },
+  "block.handcrafted.bamboo_nightstand": {
+    "en": "Bamboo Nightstand",
+    "ja": "竹のナイトスタンド"
+  },
+  "block.handcrafted.bamboo_pillar_trim": {
+    "en": "Bamboo Pillar Trim",
+    "ja": "竹のピラートリム"
+  },
+  "block.handcrafted.bamboo_shelf": {
+    "en": "Bamboo Shelf",
+    "ja": "竹の棚"
+  },
+  "block.handcrafted.bamboo_side_table": {
+    "en": "Bamboo Side Table",
+    "ja": "竹のサイドテーブル"
+  },
+  "block.handcrafted.bamboo_table": {
+    "en": "Bamboo Table",
+    "ja": "竹のテーブル"
+  },
+  "block.handcrafted.bear_trophy": {
+    "en": "Bear Trophy",
+    "en_changed": false,
+    "ja": "クマのトロフィー"
+  },
+  "block.handcrafted.bench": {
+    "en": "Bench",
+    "en_changed": false,
+    "ja": "ベンチ"
+  },
+  "block.handcrafted.berry_jam_jar": {
+    "en": "Berry Jam Jar",
+    "en_changed": false,
+    "ja": "ベリージャム瓶"
+  },
+  "block.handcrafted.birch_bench": {
+    "en": "Birch Bench",
+    "en_changed": false,
+    "ja": "シラカバのベンチ"
+  },
+  "block.handcrafted.birch_chair": {
+    "en": "Birch Chair",
+    "en_changed": false,
+    "ja": "シラカバの椅子"
+  },
+  "block.handcrafted.birch_corner_trim": {
+    "en": "Birch Corner Trim",
+    "en_changed": false,
+    "ja": "シラカバの柱頭"
+  },
+  "block.handcrafted.birch_couch": {
+    "en": "Birch Couch",
+    "en_changed": false,
+    "ja": "シラカバのソファー"
+  },
+  "block.handcrafted.birch_counter": {
+    "en": "Birch Counter",
+    "ja": "シラカバのカウンター"
+  },
+  "block.handcrafted.birch_cupboard": {
+    "en": "Birch Cupboard",
+    "ja": "シラカバの食器棚"
+  },
+  "block.handcrafted.birch_desk": {
+    "en": "Birch Desk",
+    "en_changed": false,
+    "ja": "シラカバのデスク"
+  },
+  "block.handcrafted.birch_dining_bench": {
+    "en": "Birch Dining Bench",
+    "en_changed": false,
+    "ja": "シラカバのダイニングベンチ"
+  },
+  "block.handcrafted.birch_drawer": {
+    "en": "Birch Drawer",
+    "ja": "シラカバの引き出し"
+  },
+  "block.handcrafted.birch_fancy_bed": {
+    "en": "Birch Fancy Bed",
+    "en_changed": false,
+    "ja": "シラカバのファンシーベッド"
+  },
+  "block.handcrafted.birch_nightstand": {
+    "en": "Birch Nightstand",
+    "en_changed": false,
+    "ja": "シラカバのナイトテーブル"
+  },
+  "block.handcrafted.birch_pillar_trim": {
+    "en": "Birch Pillar Trim",
+    "en_changed": false,
+    "ja": "シラカバの付柱"
+  },
+  "block.handcrafted.birch_shelf": {
+    "en": "Birch Shelf",
+    "ja": "シラカバの棚"
+  },
+  "block.handcrafted.birch_side_table": {
+    "en": "Birch Side Table",
+    "en_changed": false,
+    "ja": "シラカバのサイドテーブル"
+  },
+  "block.handcrafted.birch_table": {
+    "en": "Birch Table",
+    "en_changed": false,
+    "ja": "シラカバのテーブル"
+  },
+  "block.handcrafted.black_cushion": {
+    "en": "Black Cushion",
+    "en_changed": false,
+    "ja": "黒色のクッション"
+  },
+  "block.handcrafted.blackstone_corner_trim": {
+    "en": "Blackstone Corner Trim",
+    "en_changed": false,
+    "ja": "ブラックストーンの柱頭"
+  },
+  "block.handcrafted.blackstone_pillar_trim": {
+    "en": "Blackstone Pillar Trim",
+    "en_changed": false,
+    "ja": "ブラックストーンの付柱"
+  },
+  "block.handcrafted.blaze_trophy": {
+    "en": "Blaze Trophy",
+    "en_changed": false,
+    "ja": "ブレイズのトロフィー"
+  },
+  "block.handcrafted.blue_bowl": {
+    "en": "Blue Bowl",
+    "en_changed": false,
+    "ja": "青色のボウル"
+  },
+  "block.handcrafted.blue_crockery_combo": {
+    "en": "Blue Crockery Combo",
+    "en_changed": false,
+    "ja": "青色の食器"
+  },
+  "block.handcrafted.blue_cup": {
+    "en": "Blue Cup",
+    "en_changed": false,
+    "ja": "青色のカップ"
+  },
+  "block.handcrafted.blue_cushion": {
+    "en": "Blue Cushion",
+    "en_changed": false,
+    "ja": "青色のクッション"
+  },
+  "block.handcrafted.blue_glazed_medium_pot": {
+    "en": "Blue Glazed Medium Pot",
+    "en_changed": false,
+    "ja": "青色の彩釉中壺"
+  },
+  "block.handcrafted.blue_glazed_thick_pot": {
+    "en": "Blue Glazed Thick Pot",
+    "en_changed": false,
+    "ja": "青色の彩釉大壺"
+  },
+  "block.handcrafted.blue_glazed_thin_pot": {
+    "en": "Blue Glazed Thin Pot",
+    "en_changed": false,
+    "ja": "青色の彩釉細壺"
+  },
+  "block.handcrafted.blue_glazed_wide_pot": {
+    "en": "Blue Glazed Wide Pot",
+    "en_changed": false,
+    "ja": "青色の彩釉幅広壺"
+  },
+  "block.handcrafted.blue_plate": {
+    "en": "Blue Plate",
+    "en_changed": false,
+    "ja": "青色の皿"
+  },
+  "block.handcrafted.bricks_corner_trim": {
+    "en": "Bricks Corner Trim",
+    "en_changed": false,
+    "ja": "レンガの柱頭"
+  },
+  "block.handcrafted.bricks_pillar_trim": {
+    "en": "Bricks Pillar Trim",
+    "en_changed": false,
+    "ja": "レンガの付柱"
+  },
+  "block.handcrafted.brown_cushion": {
+    "en": "Brown Cushion",
+    "en_changed": false,
+    "ja": "茶色のクッション"
+  },
+  "block.handcrafted.calcite_corner_trim": {
+    "en": "Calcite Corner Trim",
+    "en_changed": false,
+    "ja": "方解石の柱頭"
+  },
+  "block.handcrafted.calcite_pillar_trim": {
+    "en": "Calcite Pillar Trim",
+    "en_changed": false,
+    "ja": "方解石の付柱"
+  },
+  "block.handcrafted.cherry_bench": {
+    "en": "Cherry Bench",
+    "ja": "サクラのベンチ"
+  },
+  "block.handcrafted.cherry_chair": {
+    "en": "Cherry Chair",
+    "ja": "サクラの椅子"
+  },
+  "block.handcrafted.cherry_corner_trim": {
+    "en": "Cherry Corner Trim",
+    "ja": "サクラのコーナートリム"
+  },
+  "block.handcrafted.cherry_couch": {
+    "en": "Cherry Couch",
+    "ja": "サクラのソファ"
+  },
+  "block.handcrafted.cherry_counter": {
+    "en": "Cherry Counter",
+    "ja": "サクラのカウンター"
+  },
+  "block.handcrafted.cherry_cupboard": {
+    "en": "Cherry Cupboard",
+    "ja": "サクラの食器棚"
+  },
+  "block.handcrafted.cherry_desk": {
+    "en": "Cherry Desk",
+    "ja": "サクラのデスク"
+  },
+  "block.handcrafted.cherry_dining_bench": {
+    "en": "Cherry Dining Bench",
+    "ja": "サクラのダイニングベンチ"
+  },
+  "block.handcrafted.cherry_drawer": {
+    "en": "Cherry Drawer",
+    "ja": "サクラの引き出し"
+  },
+  "block.handcrafted.cherry_fancy_bed": {
+    "en": "Cherry Fancy Bed",
+    "ja": "サクラの装飾ベッド"
+  },
+  "block.handcrafted.cherry_nightstand": {
+    "en": "Cherry Nightstand",
+    "ja": "サクラのナイトスタンド"
+  },
+  "block.handcrafted.cherry_pillar_trim": {
+    "en": "Cherry Pillar Trim",
+    "ja": "サクラのピラートリム"
+  },
+  "block.handcrafted.cherry_shelf": {
+    "en": "Cherry Shelf",
+    "ja": "サクラの棚"
+  },
+  "block.handcrafted.cherry_side_table": {
+    "en": "Cherry Side Table",
+    "ja": "サクラのサイドテーブル"
+  },
+  "block.handcrafted.cherry_table": {
+    "en": "Cherry Table",
+    "ja": "サクラのテーブル"
+  },
+  "block.handcrafted.creeper_trophy": {
+    "en": "Creeper Trophy",
+    "en_changed": false,
+    "ja": "クリーパーのトロフィー"
+  },
+  "block.handcrafted.crimson_bench": {
+    "en": "Crimson Bench",
+    "en_changed": false,
+    "ja": "真紅のベンチ"
+  },
+  "block.handcrafted.crimson_chair": {
+    "en": "Crimson Chair",
+    "en_changed": false,
+    "ja": "真紅の椅子"
+  },
+  "block.handcrafted.crimson_corner_trim": {
+    "en": "Crimson Corner Trim",
+    "en_changed": false,
+    "ja": "真紅の柱頭"
+  },
+  "block.handcrafted.crimson_couch": {
+    "en": "Crimson Couch",
+    "en_changed": false,
+    "ja": "真紅のソファー"
+  },
+  "block.handcrafted.crimson_counter": {
+    "en": "Crimson Counter",
+    "ja": "真紅の木のカウンター"
+  },
+  "block.handcrafted.crimson_cupboard": {
+    "en": "Crimson Cupboard",
+    "ja": "真紅の木の食器棚"
+  },
+  "block.handcrafted.crimson_desk": {
+    "en": "Crimson Desk",
+    "en_changed": false,
+    "ja": "真紅のデスク"
+  },
+  "block.handcrafted.crimson_dining_bench": {
+    "en": "Crimson Dining Bench",
+    "en_changed": false,
+    "ja": "真紅のダイニングベンチ"
+  },
+  "block.handcrafted.crimson_drawer": {
+    "en": "Crimson Drawer",
+    "ja": "真紅の木の引き出し"
+  },
+  "block.handcrafted.crimson_fancy_bed": {
+    "en": "Crimson Fancy Bed",
+    "en_changed": false,
+    "ja": "真紅のファンシーベッド"
+  },
+  "block.handcrafted.crimson_nightstand": {
+    "en": "Crimson Nightstand",
+    "en_changed": false,
+    "ja": "真紅のナイトテーブル"
+  },
+  "block.handcrafted.crimson_pillar_trim": {
+    "en": "Crimson Pillar Trim",
+    "en_changed": false,
+    "ja": "真紅の付柱"
+  },
+  "block.handcrafted.crimson_shelf": {
+    "en": "Crimson Shelf",
+    "ja": "真紅の木の棚"
+  },
+  "block.handcrafted.crimson_side_table": {
+    "en": "Crimson Side Table",
+    "en_changed": false,
+    "ja": "真紅のサイドテーブル"
+  },
+  "block.handcrafted.crimson_table": {
+    "en": "Crimson Table",
+    "en_changed": false,
+    "ja": "真紅のテーブル"
+  },
+  "block.handcrafted.cyan_cushion": {
+    "en": "Cyan Cushion",
+    "en_changed": false,
+    "ja": "Cyan クッション"
+  },
+  "block.handcrafted.dark_oak_bench": {
+    "en": "Dark Oak Bench",
+    "en_changed": false,
+    "ja": "ダークオークのベンチ"
+  },
+  "block.handcrafted.dark_oak_chair": {
+    "en": "Dark Oak Chair",
+    "en_changed": false,
+    "ja": "ダークオークの椅子"
+  },
+  "block.handcrafted.dark_oak_corner_trim": {
+    "en": "Dark Oak Corner Trim",
+    "en_changed": false,
+    "ja": "ダークオークの柱頭"
+  },
+  "block.handcrafted.dark_oak_couch": {
+    "en": "Dark Oak Couch",
+    "en_changed": false,
+    "ja": "ダークオークのソファー"
+  },
+  "block.handcrafted.dark_oak_counter": {
+    "en": "Dark Oak Counter",
+    "ja": "ダークオークのカウンター"
+  },
+  "block.handcrafted.dark_oak_cupboard": {
+    "en": "Dark Oak Cupboard",
+    "ja": "ダークオークの食器棚"
+  },
+  "block.handcrafted.dark_oak_desk": {
+    "en": "Dark Oak Desk",
+    "en_changed": false,
+    "ja": "ダークオークのデスク"
+  },
+  "block.handcrafted.dark_oak_dining_bench": {
+    "en": "Dark Oak Dining Bench",
+    "en_changed": false,
+    "ja": "ダークオークのダイニングベンチ"
+  },
+  "block.handcrafted.dark_oak_drawer": {
+    "en": "Dark Oak Drawer",
+    "ja": "ダークオークの引き出し"
+  },
+  "block.handcrafted.dark_oak_fancy_bed": {
+    "en": "Dark Oak Fancy Bed",
+    "en_changed": false,
+    "ja": "ダークオークのファンシーベッド"
+  },
+  "block.handcrafted.dark_oak_nightstand": {
+    "en": "Dark Oak Nightstand",
+    "en_changed": false,
+    "ja": "ダークオークのナイトテーブル"
+  },
+  "block.handcrafted.dark_oak_pillar_trim": {
+    "en": "Dark Oak Pillar Trim",
+    "en_changed": false,
+    "ja": "ダークオークの付柱"
+  },
+  "block.handcrafted.dark_oak_shelf": {
+    "en": "Dark Oak Shelf",
+    "ja": "ダークオークの棚"
+  },
+  "block.handcrafted.dark_oak_side_table": {
+    "en": "Dark Oak Side Table",
+    "en_changed": false,
+    "ja": "ダークオークのサイドテーブル"
+  },
+  "block.handcrafted.dark_oak_table": {
+    "en": "Dark Oak Table",
+    "en_changed": false,
+    "ja": "ダークオークのテーブル"
+  },
+  "block.handcrafted.deepslate_corner_trim": {
+    "en": "Deepslate Corner Trim",
+    "en_changed": false,
+    "ja": "深層岩の柱頭"
+  },
+  "block.handcrafted.deepslate_pillar_trim": {
+    "en": "Deepslate Pillar Trim",
+    "en_changed": false,
+    "ja": "深層岩の付柱"
+  },
+  "block.handcrafted.diorite_corner_trim": {
+    "en": "Diorite Corner Trim",
+    "en_changed": false,
+    "ja": "閃緑岩の柱頭"
+  },
+  "block.handcrafted.diorite_pillar_trim": {
+    "en": "Diorite Pillar Trim",
+    "en_changed": false,
+    "ja": "閃緑岩の付柱"
+  },
+  "block.handcrafted.dripstone_corner_trim": {
+    "en": "Dripstone Corner Trim",
+    "en_changed": false,
+    "ja": "鍾乳石の柱頭"
+  },
+  "block.handcrafted.dripstone_pillar_trim": {
+    "en": "Dripstone Pillar Trim",
+    "en_changed": false,
+    "ja": "鍾乳石の付柱"
+  },
+  "block.handcrafted.evoker_trophy": {
+    "en": "Evoker Trophy",
+    "en_changed": false,
+    "ja": "エヴォーカーのトロフィー"
+  },
+  "block.handcrafted.fox_trophy": {
+    "en": "Fox Trophy",
+    "en_changed": false,
+    "ja": "キツネのトロフィー"
+  },
+  "block.handcrafted.frozen_bench": {
+    "en": "Frozen Bench",
+    "en_changed": false,
+    "ja": "凍ったベンチ"
+  },
+  "block.handcrafted.goat_trophy": {
+    "en": "Goat Trophy",
+    "en_changed": false,
+    "ja": "ヤギのトロフィー"
+  },
+  "block.handcrafted.golden_medium_pot": {
+    "en": "Golden Medium Pot",
+    "en_changed": false,
+    "ja": "金の中型壺"
+  },
+  "block.handcrafted.golden_thick_pot": {
+    "en": "Golden Thick Pot",
+    "en_changed": false,
+    "ja": "金の大壺"
+  },
+  "block.handcrafted.golden_thin_pot": {
+    "en": "Golden Thin Pot",
+    "en_changed": false,
+    "ja": "金の細壺"
+  },
+  "block.handcrafted.golden_wide_pot": {
+    "en": "Golden Wide Pot",
+    "en_changed": false,
+    "ja": "金の広壺"
+  },
+  "block.handcrafted.granite_corner_trim": {
+    "en": "Granite Corner Trim",
+    "en_changed": false,
+    "ja": "花崗岩の柱頭"
+  },
+  "block.handcrafted.granite_pillar_trim": {
+    "en": "Granite Pillar Trim",
+    "en_changed": false,
+    "ja": "花崗岩の付柱"
+  },
+  "block.handcrafted.gray_cushion": {
+    "en": "Gray Cushion",
+    "en_changed": false,
+    "ja": "灰色のクッション"
+  },
+  "block.handcrafted.green_cushion": {
+    "en": "Green Cushion",
+    "en_changed": false,
+    "ja": "緑色のクッション"
+  },
+  "block.handcrafted.jungle_bench": {
+    "en": "Jungle Bench",
+    "en_changed": false,
+    "ja": "ジャングルのベンチ"
+  },
+  "block.handcrafted.jungle_chair": {
+    "en": "Jungle Chair",
+    "en_changed": false,
+    "ja": "ジャングルの椅子"
+  },
+  "block.handcrafted.jungle_corner_trim": {
+    "en": "Jungle Corner Trim",
+    "en_changed": false,
+    "ja": "ジャングルの柱頭"
+  },
+  "block.handcrafted.jungle_couch": {
+    "en": "Jungle Couch",
+    "en_changed": false,
+    "ja": "ジャングルのソファー"
+  },
+  "block.handcrafted.jungle_counter": {
+    "en": "Jungle Counter",
+    "ja": "ジャングルのカウンター"
+  },
+  "block.handcrafted.jungle_cupboard": {
+    "en": "Jungle Cupboard",
+    "ja": "ジャングルの食器棚"
+  },
+  "block.handcrafted.jungle_desk": {
+    "en": "Jungle Desk",
+    "en_changed": false,
+    "ja": "ジャングルのデスク"
+  },
+  "block.handcrafted.jungle_dining_bench": {
+    "en": "Jungle Dining Bench",
+    "en_changed": false,
+    "ja": "ジャングルのダイニングベンチ"
+  },
+  "block.handcrafted.jungle_drawer": {
+    "en": "Jungle Drawer",
+    "ja": "ジャングルの引き出し"
+  },
+  "block.handcrafted.jungle_fancy_bed": {
+    "en": "Jungle Fancy Bed",
+    "en_changed": false,
+    "ja": "ジャングルのファンシーベッド"
+  },
+  "block.handcrafted.jungle_nightstand": {
+    "en": "Jungle Nightstand",
+    "en_changed": false,
+    "ja": "ジャングルのナイトテーブル"
+  },
+  "block.handcrafted.jungle_pillar_trim": {
+    "en": "Jungle Pillar Trim",
+    "en_changed": false,
+    "ja": "ジャングルの付柱"
+  },
+  "block.handcrafted.jungle_shelf": {
+    "en": "Jungle Shelf",
+    "ja": "ジャングルの棚"
+  },
+  "block.handcrafted.jungle_side_table": {
+    "en": "Jungle Side Table",
+    "en_changed": false,
+    "ja": "ジャングルのサイドテーブル"
+  },
+  "block.handcrafted.jungle_table": {
+    "en": "Jungle Table",
+    "en_changed": false,
+    "ja": "ジャングルのテーブル"
+  },
+  "block.handcrafted.kitchen_hood": {
+    "en": "Kitchen Hood",
+    "en_changed": false,
+    "ja": "キッチンフード"
+  },
+  "block.handcrafted.kitchen_hood_pipe": {
+    "en": "Kitchen Hood Pipe",
+    "en_changed": false,
+    "ja": "キッチンフードパイプ"
+  },
+  "block.handcrafted.light_blue_cushion": {
+    "en": "Light Blue Cushion",
+    "en_changed": false,
+    "ja": "水色のクッション"
+  },
+  "block.handcrafted.light_gray_cushion": {
+    "en": "Light Gray Cushion",
+    "en_changed": false,
+    "ja": "薄灰色のクッション"
+  },
+  "block.handcrafted.lime_cushion": {
+    "en": "Lime Cushion",
+    "en_changed": false,
+    "ja": "黄緑色のクッション"
+  },
+  "block.handcrafted.magenta_cushion": {
+    "en": "Magenta Cushion",
+    "en_changed": false,
+    "ja": "Magenta クッション"
+  },
+  "block.handcrafted.mangrove_bench": {
+    "en": "Mangrove Bench",
+    "en_changed": false,
+    "ja": "マングローブのベンチ"
+  },
+  "block.handcrafted.mangrove_chair": {
+    "en": "Mangrove Chair",
+    "en_changed": false,
+    "ja": "マングローブの椅子"
+  },
+  "block.handcrafted.mangrove_corner_trim": {
+    "en": "Mangrove Corner Trim",
+    "en_changed": false,
+    "ja": "マングローブの柱頭"
+  },
+  "block.handcrafted.mangrove_couch": {
+    "en": "Mangrove Couch",
+    "en_changed": false,
+    "ja": "マングローブのソファー"
+  },
+  "block.handcrafted.mangrove_counter": {
+    "en": "Mangrove Counter",
+    "ja": "マングローブのカウンター"
+  },
+  "block.handcrafted.mangrove_cupboard": {
+    "en": "Mangrove Cupboard",
+    "ja": "マングローブの食器棚"
+  },
+  "block.handcrafted.mangrove_desk": {
+    "en": "Mangrove Desk",
+    "en_changed": false,
+    "ja": "マングローブのデスク"
+  },
+  "block.handcrafted.mangrove_dining_bench": {
+    "en": "Mangrove Dining Bench",
+    "en_changed": false,
+    "ja": "マングローブのダイニングベンチ"
+  },
+  "block.handcrafted.mangrove_drawer": {
+    "en": "Mangrove Drawer",
+    "ja": "マングローブの引き出し"
+  },
+  "block.handcrafted.mangrove_fancy_bed": {
+    "en": "Mangrove Fancy Bed",
+    "en_changed": false,
+    "ja": "マングローブのファンシーベッド"
+  },
+  "block.handcrafted.mangrove_nightstand": {
+    "en": "Mangrove Nightstand",
+    "en_changed": false,
+    "ja": "マングローブのナイトテーブル"
+  },
+  "block.handcrafted.mangrove_pillar_trim": {
+    "en": "Mangrove Pillar Trim",
+    "en_changed": false,
+    "ja": "マングローブの付柱"
+  },
+  "block.handcrafted.mangrove_shelf": {
+    "en": "Mangrove Shelf",
+    "ja": "マングローブの棚"
+  },
+  "block.handcrafted.mangrove_side_table": {
+    "en": "Mangrove Side Table",
+    "en_changed": false,
+    "ja": "マングローブのサイドテーブル"
+  },
+  "block.handcrafted.mangrove_table": {
+    "en": "Mangrove Table",
+    "en_changed": false,
+    "ja": "マングローブのテーブル"
+  },
+  "block.handcrafted.oak_bench": {
+    "en": "Oak Bench",
+    "en_changed": false,
+    "ja": "オークのベンチ"
+  },
+  "block.handcrafted.oak_chair": {
+    "en": "Oak Chair",
+    "en_changed": false,
+    "ja": "オークの椅子"
+  },
+  "block.handcrafted.oak_corner_trim": {
+    "en": "Oak Corner Trim",
+    "en_changed": false,
+    "ja": "オークの柱頭"
+  },
+  "block.handcrafted.oak_couch": {
+    "en": "Oak Couch",
+    "en_changed": false,
+    "ja": "オークのソファー"
+  },
+  "block.handcrafted.oak_counter": {
+    "en": "Oak Counter",
+    "ja": "オークのカウンター"
+  },
+  "block.handcrafted.oak_cupboard": {
+    "en": "Oak Cupboard",
+    "ja": "オークの食器棚"
+  },
+  "block.handcrafted.oak_desk": {
+    "en": "Oak Desk",
+    "en_changed": false,
+    "ja": "オークのデスク"
+  },
+  "block.handcrafted.oak_dining_bench": {
+    "en": "Oak Dining Bench",
+    "en_changed": false,
+    "ja": "オークのダイニングベンチ"
+  },
+  "block.handcrafted.oak_drawer": {
+    "en": "Oak Drawer",
+    "ja": "オークの引き出し"
+  },
+  "block.handcrafted.oak_fancy_bed": {
+    "en": "Oak Fancy Bed",
+    "en_changed": false,
+    "ja": "オークのファンシーベッド"
+  },
+  "block.handcrafted.oak_nightstand": {
+    "en": "Oak Nightstand",
+    "en_changed": false,
+    "ja": "オークのナイトテーブル"
+  },
+  "block.handcrafted.oak_pillar_trim": {
+    "en": "Oak Pillar Trim",
+    "en_changed": false,
+    "ja": "オークの付柱"
+  },
+  "block.handcrafted.oak_shelf": {
+    "en": "Oak Shelf",
+    "ja": "オークの棚"
+  },
+  "block.handcrafted.oak_side_table": {
+    "en": "Oak Side Table",
+    "en_changed": false,
+    "ja": "オークのサイドテーブル"
+  },
+  "block.handcrafted.oak_table": {
+    "en": "Oak Table",
+    "en_changed": false,
+    "ja": "オークのテーブル"
+  },
+  "block.handcrafted.orange_cushion": {
+    "en": "Orange Cushion",
+    "en_changed": false,
+    "ja": "橙色のクッション"
+  },
+  "block.handcrafted.oven": {
+    "en": "Oven",
+    "en_changed": false,
+    "ja": "オーブン"
+  },
+  "block.handcrafted.phantom_trophy": {
+    "en": "Phantom Trophy",
+    "en_changed": false,
+    "ja": "ファントムのトロフィー"
+  },
+  "block.handcrafted.pillager_trophy": {
+    "en": "Pillager Trophy",
+    "en_changed": false,
+    "ja": "ピリジャーのトロフィー"
+  },
+  "block.handcrafted.pink_cushion": {
+    "en": "Pink Cushion",
+    "en_changed": false,
+    "ja": "ピンクのクッション"
+  },
+  "block.handcrafted.pufferfish_trophy": {
+    "en": "Pufferfish Trophy",
+    "en_changed": false,
+    "ja": "フグのトロフィー"
+  },
+  "block.handcrafted.purple_cushion": {
+    "en": "Purple Cushion",
+    "en_changed": false,
+    "ja": "紫色のクッション"
+  },
+  "block.handcrafted.quartz_corner_trim": {
+    "en": "Quartz Corner Trim",
+    "en_changed": false,
+    "ja": "クォーツの柱頭"
+  },
+  "block.handcrafted.quartz_pillar_trim": {
+    "en": "Quartz Pillar Trim",
+    "en_changed": false,
+    "ja": "クォーツの付柱"
+  },
+  "block.handcrafted.red_cushion": {
+    "en": "Red Cushion",
+    "en_changed": false,
+    "ja": "赤色のクッション"
+  },
+  "block.handcrafted.red_sandstone_corner_trim": {
+    "en": "Red Sandstone Corner Trim",
+    "ja": "赤い砂岩のコーナートリム"
+  },
+  "block.handcrafted.red_sandstone_pillar_trim": {
+    "en": "Red Sandstone Pillar Trim",
+    "ja": "赤い砂岩のピラートリム"
+  },
+  "block.handcrafted.salmon_trophy": {
+    "en": "Salmon Trophy",
+    "en_changed": false,
+    "ja": "サーモンのトロフィー"
+  },
+  "block.handcrafted.sandstone_corner_trim": {
+    "en": "Sandstone Corner Trim",
+    "ja": "砂岩のコーナートリム"
+  },
+  "block.handcrafted.sandstone_pillar_trim": {
+    "en": "Sandstone Pillar Trim",
+    "ja": "砂岩のピラートリム"
+  },
+  "block.handcrafted.silverfish_trophy": {
+    "en": "Silverfish Trophy",
+    "en_changed": false,
+    "ja": "シルバーフィッシュのトロフィー"
+  },
+  "block.handcrafted.skeleton_horse_trophy": {
+    "en": "Skeleton Horse Trophy",
+    "en_changed": false,
+    "ja": "スケルトンホースのトロフィー"
+  },
+  "block.handcrafted.skeleton_trophy": {
+    "en": "Skeleton Trophy",
+    "en_changed": false,
+    "ja": "スケルトンのトロフィー"
+  },
+  "block.handcrafted.spider_trophy": {
+    "en": "Spider Trophy",
+    "en_changed": false,
+    "ja": "クモのトロフィー"
+  },
+  "block.handcrafted.spruce_bench": {
+    "en": "Spruce Bench",
+    "en_changed": false,
+    "ja": "トウヒのベンチ"
+  },
+  "block.handcrafted.spruce_chair": {
+    "en": "Spruce Chair",
+    "en_changed": false,
+    "ja": "トウヒの椅子"
+  },
+  "block.handcrafted.spruce_corner_trim": {
+    "en": "Spruce Corner Trim",
+    "en_changed": false,
+    "ja": "トウヒの柱頭"
+  },
+  "block.handcrafted.spruce_couch": {
+    "en": "Spruce Couch",
+    "en_changed": false,
+    "ja": "トウヒのソファー"
+  },
+  "block.handcrafted.spruce_counter": {
+    "en": "Spruce Counter",
+    "ja": "トウヒのカウンター"
+  },
+  "block.handcrafted.spruce_cupboard": {
+    "en": "Spruce Cupboard",
+    "ja": "トウヒの食器棚"
+  },
+  "block.handcrafted.spruce_desk": {
+    "en": "Spruce Desk",
+    "en_changed": false,
+    "ja": "トウヒのデスク"
+  },
+  "block.handcrafted.spruce_dining_bench": {
+    "en": "Spruce Dining Bench",
+    "en_changed": false,
+    "ja": "トウヒのダイニングベンチ"
+  },
+  "block.handcrafted.spruce_drawer": {
+    "en": "Spruce Drawer",
+    "ja": "トウヒの引き出し"
+  },
+  "block.handcrafted.spruce_fancy_bed": {
+    "en": "Spruce Fancy Bed",
+    "en_changed": false,
+    "ja": "トウヒのファンシーベッド"
+  },
+  "block.handcrafted.spruce_nightstand": {
+    "en": "Spruce Nightstand",
+    "en_changed": false,
+    "ja": "トウヒのナイトテーブル"
+  },
+  "block.handcrafted.spruce_pillar_trim": {
+    "en": "Spruce Pillar Trim",
+    "en_changed": false,
+    "ja": "トウヒの付柱"
+  },
+  "block.handcrafted.spruce_shelf": {
+    "en": "Spruce Shelf",
+    "ja": "トウヒの棚"
+  },
+  "block.handcrafted.spruce_side_table": {
+    "en": "Spruce Side Table",
+    "en_changed": false,
+    "ja": "トウヒのサイドテーブル"
+  },
+  "block.handcrafted.spruce_table": {
+    "en": "Spruce Table",
+    "en_changed": false,
+    "ja": "トウヒのテーブル"
+  },
+  "block.handcrafted.stackable_book": {
+    "en": "Stackable Book",
+    "en_changed": false,
+    "ja": "積める本"
+  },
+  "block.handcrafted.stone_corner_trim": {
+    "en": "Stone Corner Trim",
+    "en_changed": false,
+    "ja": "石の柱頭"
+  },
+  "block.handcrafted.stone_pillar_trim": {
+    "en": "Stone Pillar Trim",
+    "en_changed": false,
+    "ja": "石の付柱"
+  },
+  "block.handcrafted.terracotta_bowl": {
+    "en": "Terracotta Bowl",
+    "en_changed": false,
+    "ja": "テラコッタのボウル"
+  },
+  "block.handcrafted.terracotta_crockery_combo": {
+    "en": "Terracotta Crockery Combo",
+    "en_changed": false,
+    "ja": "テラコッタの食器"
+  },
+  "block.handcrafted.terracotta_cup": {
+    "en": "Terracotta Cup",
+    "en_changed": false,
+    "ja": "テラコッタのカップ"
+  },
+  "block.handcrafted.terracotta_medium_pot": {
+    "en": "Terracotta Medium Pot",
+    "en_changed": false,
+    "ja": "テラコッタの中型壺"
+  },
+  "block.handcrafted.terracotta_plate": {
+    "en": "Terracotta Plate",
+    "en_changed": false,
+    "ja": "テラコッタの皿"
+  },
+  "block.handcrafted.terracotta_thick_pot": {
+    "en": "Terracotta Thick Pot",
+    "en_changed": false,
+    "ja": "テラコッタの大壺"
+  },
+  "block.handcrafted.terracotta_thin_pot": {
+    "en": "Terracotta Thin Pot",
+    "en_changed": false,
+    "ja": "テラコッタの細壺"
+  },
+  "block.handcrafted.terracotta_wide_pot": {
+    "en": "Terracotta Wide Pot",
+    "en_changed": false,
+    "ja": "テラコッタの広壺"
+  },
+  "block.handcrafted.tropical_fish_trophy": {
+    "en": "Tropical Fish Trophy",
+    "en_changed": false,
+    "ja": "熱帯魚のトロフィー"
+  },
+  "block.handcrafted.vindicator_trophy": {
+    "en": "Vindicator Trophy",
+    "en_changed": false,
+    "ja": "ヴィンディケータートロフィー"
+  },
+  "block.handcrafted.warped_bench": {
+    "en": "Warped Bench",
+    "en_changed": false,
+    "ja": "歪んだベンチ"
+  },
+  "block.handcrafted.warped_chair": {
+    "en": "Warped Chair",
+    "en_changed": false,
+    "ja": "歪んだ椅子"
+  },
+  "block.handcrafted.warped_corner_trim": {
+    "en": "Warped Corner Trim",
+    "en_changed": false,
+    "ja": "歪んだ柱頭"
+  },
+  "block.handcrafted.warped_couch": {
+    "en": "Warped Couch",
+    "en_changed": false,
+    "ja": "歪んだソファー"
+  },
+  "block.handcrafted.warped_counter": {
+    "en": "Warped Counter",
+    "ja": "歪んだ木のカウンター"
+  },
+  "block.handcrafted.warped_cupboard": {
+    "en": "Warped Cupboard",
+    "ja": "歪んだ木の食器棚"
+  },
+  "block.handcrafted.warped_desk": {
+    "en": "Warped Desk",
+    "en_changed": false,
+    "ja": "歪んだデスク"
+  },
+  "block.handcrafted.warped_dining_bench": {
+    "en": "Warped Dining Bench",
+    "en_changed": false,
+    "ja": "歪んだダイニングベンチ"
+  },
+  "block.handcrafted.warped_drawer": {
+    "en": "Warped Drawer",
+    "ja": "歪んだ木の引き出し"
+  },
+  "block.handcrafted.warped_fancy_bed": {
+    "en": "Warped Fancy Bed",
+    "en_changed": false,
+    "ja": "歪んだファンシーベッド"
+  },
+  "block.handcrafted.warped_nightstand": {
+    "en": "Warped Nightstand",
+    "en_changed": false,
+    "ja": "歪んだナイトテーブル"
+  },
+  "block.handcrafted.warped_pillar_trim": {
+    "en": "Warped Pillar Trim",
+    "en_changed": false,
+    "ja": "歪んだ付柱"
+  },
+  "block.handcrafted.warped_shelf": {
+    "en": "Warped Shelf",
+    "ja": "歪んだ木の棚"
+  },
+  "block.handcrafted.warped_side_table": {
+    "en": "Warped Side Table",
+    "en_changed": false,
+    "ja": "歪んだサイドテーブル"
+  },
+  "block.handcrafted.warped_table": {
+    "en": "Warped Table",
+    "en_changed": false,
+    "ja": "歪んだテーブル"
+  },
+  "block.handcrafted.white_bowl": {
+    "en": "White Bowl",
+    "en_changed": false,
+    "ja": "白色のボウル"
+  },
+  "block.handcrafted.white_crockery_combo": {
+    "en": "White Crockery Combo",
+    "en_changed": false,
+    "ja": "白色の食器"
+  },
+  "block.handcrafted.white_cup": {
+    "en": "White Cup",
+    "en_changed": false,
+    "ja": "白色のカップ"
+  },
+  "block.handcrafted.white_cushion": {
+    "en": "White Cushion",
+    "en_changed": false,
+    "ja": "白色のクッション"
+  },
+  "block.handcrafted.white_glazed_medium_pot": {
+    "en": "White Glazed Medium Pot",
+    "en_changed": false,
+    "ja": "白色の彩釉中型壺"
+  },
+  "block.handcrafted.white_glazed_thick_pot": {
+    "en": "White Glazed Thick Pot",
+    "en_changed": false,
+    "ja": "白色の彩釉大壺"
+  },
+  "block.handcrafted.white_glazed_thin_pot": {
+    "en": "White Glazed Thin Pot",
+    "en_changed": false,
+    "ja": "白色の彩釉細壺"
+  },
+  "block.handcrafted.white_glazed_wide_pot": {
+    "en": "White Glazed Wide Pot",
+    "en_changed": false,
+    "ja": "白色の彩釉幅広壺"
+  },
+  "block.handcrafted.white_plate": {
+    "en": "White Plate",
+    "en_changed": false,
+    "ja": "白色の皿"
+  },
+  "block.handcrafted.witch_trophy": {
+    "en": "Witch Trophy",
+    "en_changed": false,
+    "ja": "ウィッチのトロフィー"
+  },
+  "block.handcrafted.wither_skeleton_trophy": {
+    "en": "Wither Skeleton Trophy",
+    "en_changed": false,
+    "ja": "ウィザースケルトンのトロフィー"
+  },
+  "block.handcrafted.wolf_trophy": {
+    "en": "Wolf Trophy",
+    "en_changed": false,
+    "ja": "オオカミのトロフィー"
+  },
+  "block.handcrafted.wood_bowl": {
+    "en": "Wood Bowl",
+    "en_changed": false,
+    "ja": "木のボウル"
+  },
+  "block.handcrafted.wood_crockery_combo": {
+    "en": "Wood Crockery Combo",
+    "en_changed": false,
+    "ja": "木の食器"
+  },
+  "block.handcrafted.wood_cup": {
+    "en": "Wood Cup",
+    "en_changed": false,
+    "ja": "木のカップ"
+  },
+  "block.handcrafted.wood_plate": {
+    "en": "Wood Plate",
+    "en_changed": false,
+    "ja": "木の皿"
+  },
+  "block.handcrafted.yellow_bowl": {
+    "en": "Yellow Bowl",
+    "en_changed": false,
+    "ja": "黄色のボウル"
+  },
+  "block.handcrafted.yellow_crockery_combo": {
+    "en": "Yellow Crockery Combo",
+    "en_changed": false,
+    "ja": "黄色の食器"
+  },
+  "block.handcrafted.yellow_cup": {
+    "en": "Yellow Cup",
+    "en_changed": false,
+    "ja": "黄色のカップ"
+  },
+  "block.handcrafted.yellow_cushion": {
+    "en": "Yellow Cushion",
+    "en_changed": false,
+    "ja": "黄色のクッション"
+  },
+  "block.handcrafted.yellow_plate": {
+    "en": "Yellow Plate",
+    "en_changed": false,
+    "ja": "黄色の皿"
+  },
+  "entity.handcrafted.fancy_painting": {
+    "en": "Fancy Painting",
+    "ja": "装飾絵画"
+  },
+  "entity.handcrafted.seat": {
+    "en": "Seat",
+    "ja": "座席"
+  },
+  "item.handcrafted.black_cushion": {
+    "en": "Black Cushion",
+    "ja": "黒のクッション"
+  },
+  "item.handcrafted.black_sheet": {
+    "en": "Black Sheet",
+    "en_changed": false,
+    "ja": "黒色のシーツ"
+  },
+  "item.handcrafted.blue_cushion": {
+    "en": "Blue Cushion",
+    "ja": "青のクッション"
+  },
+  "item.handcrafted.blue_sheet": {
+    "en": "Blue Sheet",
+    "en_changed": false,
+    "ja": "青色のシーツ"
+  },
+  "item.handcrafted.brown_cushion": {
+    "en": "Brown Cushion",
+    "ja": "茶のクッション"
+  },
+  "item.handcrafted.brown_sheet": {
+    "en": "Brown Sheet",
+    "en_changed": false,
+    "ja": "茶色のシーツ"
+  },
+  "item.handcrafted.cyan_cushion": {
+    "en": "Cyan Cushion",
+    "ja": "空色のクッション"
+  },
+  "item.handcrafted.cyan_sheet": {
+    "en": "Cyan Sheet",
+    "en_changed": false,
+    "ja": "青緑色のシーツ"
+  },
+  "item.handcrafted.fancy_painting": {
+    "en": "Fancy Painting",
+    "en_changed": false,
+    "ja": "ファンシー絵画"
+  },
+  "item.handcrafted.gray_cushion": {
+    "en": "Gray Cushion",
+    "ja": "灰のクッション"
+  },
+  "item.handcrafted.gray_sheet": {
+    "en": "Gray Sheet",
+    "en_changed": false,
+    "ja": "灰色のシーツ"
+  },
+  "item.handcrafted.green_cushion": {
+    "en": "Green Cushion",
+    "ja": "緑のクッション"
+  },
+  "item.handcrafted.green_sheet": {
+    "en": "Green Sheet",
+    "en_changed": false,
+    "ja": "緑色のシーツ"
+  },
+  "item.handcrafted.hammer": {
+    "en": "Hammer",
+    "en_changed": false,
+    "ja": "ハンマー"
+  },
+  "item.handcrafted.light_blue_cushion": {
+    "en": "Light Blue Cushion",
+    "ja": "水色のクッション"
+  },
+  "item.handcrafted.light_blue_sheet": {
+    "en": "Light Blue Sheet",
+    "en_changed": false,
+    "ja": "水色のシーツ"
+  },
+  "item.handcrafted.light_gray_cushion": {
+    "en": "Light Gray Cushion",
+    "ja": "薄灰のクッション"
+  },
+  "item.handcrafted.light_gray_sheet": {
+    "en": "Light Gray Sheet",
+    "en_changed": false,
+    "ja": "薄灰色のシーツ"
+  },
+  "item.handcrafted.lime_cushion": {
+    "en": "Lime Cushion",
+    "ja": "黄緑のクッション"
+  },
+  "item.handcrafted.lime_sheet": {
+    "en": "Lime Sheet",
+    "en_changed": false,
+    "ja": "黄緑色のシーツ"
+  },
+  "item.handcrafted.magenta_cushion": {
+    "en": "Magenta Cushion",
+    "ja": "赤紫のクッション"
+  },
+  "item.handcrafted.magenta_sheet": {
+    "en": "Magenta Sheet",
+    "en_changed": false,
+    "ja": "赤紫色のシーツ"
+  },
+  "item.handcrafted.orange_cushion": {
+    "en": "Orange Cushion",
+    "ja": "オレンジのクッション"
+  },
+  "item.handcrafted.orange_sheet": {
+    "en": "Orange Sheet",
+    "en_changed": false,
+    "ja": "橙色のシーツ"
+  },
+  "item.handcrafted.pink_cushion": {
+    "en": "Pink Cushion",
+    "ja": "ピンクのクッション"
+  },
+  "item.handcrafted.pink_sheet": {
+    "en": "Pink Sheet",
+    "en_changed": false,
+    "ja": "桃色のシーツ"
+  },
+  "item.handcrafted.purple_cushion": {
+    "en": "Purple Cushion",
+    "ja": "紫のクッション"
+  },
+  "item.handcrafted.purple_sheet": {
+    "en": "Purple Sheet",
+    "en_changed": false,
+    "ja": "紫色のシーツ"
+  },
+  "item.handcrafted.red_cushion": {
+    "en": "Red Cushion",
+    "ja": "赤のクッション"
+  },
+  "item.handcrafted.red_sheet": {
+    "en": "Red Sheet",
+    "en_changed": false,
+    "ja": "赤色のシーツ"
+  },
+  "item.handcrafted.white_cushion": {
+    "en": "White Cushion",
+    "ja": "白のクッション"
+  },
+  "item.handcrafted.white_sheet": {
+    "en": "White Sheet",
+    "en_changed": false,
+    "ja": "白色のシーツ"
+  },
+  "item.handcrafted.yellow_cushion": {
+    "en": "Yellow Cushion",
+    "ja": "黄のクッション"
+  },
+  "item.handcrafted.yellow_sheet": {
+    "en": "Yellow Sheet",
+    "en_changed": false,
+    "ja": "黄色のシーツ"
+  },
+  "itemGroup.handcrafted.main": {
+    "en": "Handcrafted",
+    "ja": "Handcrafted"
+  },
+  "painting.handcrafted.ad_astra.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.ad_astra.title": {
+    "en": "Ad Astra",
+    "ja": "アド・アストラ"
+  },
+  "painting.handcrafted.apple.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.apple.title": {
+    "en": "Apple",
+    "ja": "リンゴ"
+  },
+  "painting.handcrafted.beach_sunrise_left.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.beach_sunrise_left.title": {
+    "en": "Beach Sunrise Left",
+    "ja": "浜辺の日の出（左）"
+  },
+  "painting.handcrafted.beach_sunrise_mid.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.beach_sunrise_mid.title": {
+    "en": "Beach Sunrise",
+    "ja": "浜辺の日の出"
+  },
+  "painting.handcrafted.beach_sunrise_right.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.beach_sunrise_right.title": {
+    "en": "Beach Sunrise Right",
+    "ja": "浜辺の日の出（右）"
+  },
+  "painting.handcrafted.broken_birches.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.broken_birches.title": {
+    "en": "Broken Birches",
+    "ja": "折れたシラカバ"
+  },
+  "painting.handcrafted.broken_birches_left_sidepanel.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.broken_birches_left_sidepanel.title": {
+    "en": "Broken Birches Left Sidepanel",
+    "ja": "折れたシラカバ（左パネル）"
+  },
+  "painting.handcrafted.broken_birches_right_sidepanel.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.broken_birches_right_sidepanel.title": {
+    "en": "Broken Birches Right Sidepanel",
+    "ja": "折れたシラカバ（右パネル）"
+  },
+  "painting.handcrafted.cookies_on_a_plate.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.cookies_on_a_plate.title": {
+    "en": "Cookies on a Plate",
+    "ja": "皿の上のクッキー"
+  },
+  "painting.handcrafted.coral_depths.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.coral_depths.title": {
+    "en": "Coral Depths",
+    "ja": "サンゴの深淵"
+  },
+  "painting.handcrafted.desert_plateau.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.desert_plateau.title": {
+    "en": "Desert Plateau",
+    "ja": "砂漠の台地"
+  },
+  "painting.handcrafted.green_woods.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.green_woods.title": {
+    "en": "Green Woods",
+    "ja": "緑の森"
+  },
+  "painting.handcrafted.lava_puddles.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.lava_puddles.title": {
+    "en": "Lava Puddles",
+    "ja": "溶岩だまり"
+  },
+  "painting.handcrafted.marigold_meadows.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.marigold_meadows.title": {
+    "en": "Marigold Meadows",
+    "ja": "マリーゴールドの草原"
+  },
+  "painting.handcrafted.misty_mountain_left_sidepanel.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.misty_mountain_left_sidepanel.title": {
+    "en": "Misty Mountain Left Sidepanel",
+    "ja": "霧の山（左パネル）"
+  },
+  "painting.handcrafted.misty_mountain_right_sidepanel.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.misty_mountain_right_sidepanel.title": {
+    "en": "Misty Mountain Right Sidepanel",
+    "ja": "霧の山（右パネル）"
+  },
+  "painting.handcrafted.misty_mountains.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.misty_mountains.title": {
+    "en": "Misty Mountains",
+    "ja": "霧の山々"
+  },
+  "painting.handcrafted.my_man_diorite": {
+    "en": "My Man Diorite",
+    "ja": "マイ・マン・ダイオライト"
+  },
+  "painting.handcrafted.my_man_diorite.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.mysterious_mangroves.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.mysterious_mangroves.title": {
+    "en": "Mysterious Mangroves",
+    "ja": "神秘のマングローブ"
+  },
+  "painting.handcrafted.nian_cat.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.nian_cat.title": {
+    "en": "Nian Cat",
+    "ja": "ニャン・キャット"
+  },
+  "painting.handcrafted.pride_steve.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.pride_steve.title": {
+    "en": "Pride Steve",
+    "ja": "プライド・スティーブ"
+  },
+  "painting.handcrafted.rocky_beach.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.rocky_beach.title": {
+    "en": "Rocky Beach",
+    "ja": "岩の浜辺"
+  },
+  "painting.handcrafted.safari_sunset.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.safari_sunset.title": {
+    "en": "Safari Sunset",
+    "ja": "サファリの夕焼け"
+  },
+  "painting.handcrafted.small_safari_sunset.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.small_safari_sunset.title": {
+    "en": "Safari Sunset",
+    "ja": "サファリの夕焼け（小）"
+  },
+  "painting.handcrafted.terrarium.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.terrarium.title": {
+    "en": "Terrarium",
+    "ja": "テラリウム"
+  },
+  "painting.handcrafted.the_cat_and_the_cup.author": {
+    "en": "Kekie6",
+    "ja": "Kekie6"
+  },
+  "painting.handcrafted.the_cat_and_the_cup.title": {
+    "en": "The Cat and the Cup",
+    "ja": "猫とカップ"
+  },
+  "subtitles.handcrafted.block.hammer_stone": {
+    "en": "Stone is Hammered",
+    "ja": "石が打たれる"
+  },
+  "subtitles.handcrafted.block.hammer_wood": {
+    "en": "Wood is Hammered",
+    "ja": "木が打たれる"
+  },
+  "tag.item.handcrafted.bowls": {
+    "en": "Bowls",
+    "ja": "ボウル"
+  },
+  "tag.item.handcrafted.chairs": {
+    "en": "Chairs",
+    "ja": "椅子"
+  },
+  "tag.item.handcrafted.couches": {
+    "en": "Couches",
+    "ja": "ソファ"
+  },
+  "tag.item.handcrafted.counters": {
+    "en": "Counters",
+    "ja": "カウンター"
+  },
+  "tag.item.handcrafted.crockery": {
+    "en": "Crockery",
+    "ja": "食器"
+  },
+  "tag.item.handcrafted.crockery_combos": {
+    "en": "Crockery Combos",
+    "ja": "食器の組み合わせ"
+  },
+  "tag.item.handcrafted.cupboards": {
+    "en": "Cupboards",
+    "ja": "食器棚"
+  },
+  "tag.item.handcrafted.cups": {
+    "en": "Cups",
+    "ja": "カップ"
+  },
+  "tag.item.handcrafted.cushions": {
+    "en": "Cushions",
+    "ja": "クッション"
+  },
+  "tag.item.handcrafted.desks": {
+    "en": "Desks",
+    "ja": "デスク"
+  },
+  "tag.item.handcrafted.dining_benches": {
+    "en": "Dining Benches",
+    "ja": "ダイニングベンチ"
+  },
+  "tag.item.handcrafted.drawers": {
+    "en": "Drawers",
+    "ja": "引き出し"
+  },
+  "tag.item.handcrafted.fancy_beds": {
+    "en": "Fancy Beds",
+    "ja": "装飾ベッド"
+  },
+  "tag.item.handcrafted.nightstands": {
+    "en": "Nightstands",
+    "ja": "ナイトスタンド"
+  },
+  "tag.item.handcrafted.plates": {
+    "en": "Plates",
+    "ja": "皿"
+  },
+  "tag.item.handcrafted.pots": {
+    "en": "Pots",
+    "ja": "鍋"
+  },
+  "tag.item.handcrafted.sheets": {
+    "en": "Sheets",
+    "ja": "シーツ"
+  },
+  "tag.item.handcrafted.shelves": {
+    "en": "Shelves",
+    "ja": "棚"
+  },
+  "tag.item.handcrafted.side_tables": {
+    "en": "Side Tables",
+    "ja": "サイドテーブル"
+  },
+  "tag.item.handcrafted.tables": {
+    "en": "Tables",
+    "ja": "テーブル"
+  },
+  "tag.item.handcrafted.trims": {
+    "en": "Trims",
+    "ja": "トリム"
+  },
+  "tag.item.handcrafted.trophies": {
+    "en": "Trophies",
+    "ja": "トロフィー"
+  },
+  "tooltip.handcrafted.bed_pillow": {
+    "en": "Right-click with a cushion to change the bed's pillow color.",
+    "ja": "クッションを右クリックすると、ベッドの枕の色を変更できます。"
+  },
+  "tooltip.handcrafted.bed_sheet": {
+    "en": "Right-click with a sheet to change the bedsheets.",
+    "ja": "シーツを右クリックすると、ベッドシーツを変更できます。"
+  },
+  "tooltip.handcrafted.counter": {
+    "en": "Right-click with wood or stone to change the counter surface.",
+    "ja": "木材か石を右クリックすると、カウンターの表面を変更できます。"
+  },
+  "tooltip.handcrafted.crockery_combo": {
+    "en": "Right-click with any item to place it on the plate.",
+    "ja": "任意のアイテムを右クリックすると、皿の上に置けます。"
+  },
+  "tooltip.handcrafted.cushion": {
+    "en": "Right-click with a cushion to change the block's look.",
+    "ja": "クッションを右クリックすると、ブロックの見た目を変更できます。"
+  },
+  "tooltip.handcrafted.hammer": {
+    "en": "Changes the look of blocks.",
+    "ja": "ブロックの見た目を変更します。"
+  },
+  "tooltip.handcrafted.hammer_use_look": {
+    "en": "Right-click with a hammer to change the block's look.",
+    "ja": "ハンマーを右クリックすると、ブロックの見た目を変更できます。"
+  },
+  "tooltip.handcrafted.hammer_use_look_shift": {
+    "en": "Shift-right-click with a hammer to change the block's look.",
+    "ja": "ハンマーをシフト+右クリックすると、ブロックの見た目を変更できます。"
+  },
+  "tooltip.handcrafted.hammer_use_shape": {
+    "en": "Right-click with a hammer to change the block's shape.",
+    "ja": "ハンマーを右クリックすると、ブロックの形状を変更できます。"
+  },
+  "tooltip.handcrafted.place_on_furniture": {
+    "en": "Can be placed on furniture.",
+    "ja": "家具の上に設置できます。"
+  },
+  "tooltip.handcrafted.sheet": {
+    "en": "Right-click with a sheet to change the block's look.",
+    "ja": "シーツを右クリックすると、ブロックの見た目を変更できます。"
+  },
+  "tooltip.handcrafted.shift_description": {
+    "en": "Hold SHIFT for more information",
+    "ja": "SHIFTキーを押し続けると詳細情報が表示されます"
+  }
+}

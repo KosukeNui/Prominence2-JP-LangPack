@@ -1,0 +1,110 @@
+{
+  "_comment": {
+    "en": "Key Binding Error Messages",
+    "ja": "キーバインドエラーメッセージ"
+  },
+  "config.ktnilcks.action.bypassall.long": {
+    "en": "When enabled, bypass is always active except for when dropping items with the drop key",
+    "ja": "有効にすると、ドロップキーでアイテムを捨てる場合を除き、常にロック回避が有効になります"
+  },
+  "config.ktnilcks.action.bypassall.short": {
+    "en": "Auto-Bypass all items",
+    "ja": "全アイテムを自動回避"
+  },
+  "config.ktnilcks.action.bypassheld.long": {
+    "en": "When enabled, holding an item in an inventory will always bypass locks",
+    "ja": "有効にすると、インベントリでアイテムを持っている時、常にロックを回避します"
+  },
+  "config.ktnilcks.action.bypassheld.short": {
+    "en": "Auto-Bypass held items",
+    "ja": "持っているアイテムを自動回避"
+  },
+  "config.ktnilcks.action.bypassoffhand.long": {
+    "en": "When enabled, swapping items with the offhand will always bypass locks",
+    "ja": "有効にすると、サブハンドとのアイテム入れ替え時に常にロックを回避します"
+  },
+  "config.ktnilcks.action.bypassoffhand.short": {
+    "en": "Auto-Bypass offhand swapping",
+    "ja": "サブハンド入れ替えを自動回避"
+  },
+  "config.ktnilcks.base.config_title": {
+    "en": "ItemLocks Config",
+    "ja": "ItemLocks 設定"
+  },
+  "config.ktnilcks.base.modname": {
+    "en": "ItemLocks",
+    "ja": "ItemLocks"
+  },
+  "config.ktnilcks.hotbar.visible.long": {
+    "en": "When disabled, locks won't show up on the hotbar.",
+    "ja": "無効にすると、ホットバーにロックが表示されなくなります。"
+  },
+  "config.ktnilcks.hotbar.visible.short": {
+    "en": "Show hotbar locks",
+    "ja": "ホットバーのロックを表示"
+  },
+  "config.ktnilcks.notify.chat.long": {
+    "en": "When enabled, sends version feedback into chat when joining a world or server.",
+    "ja": "有効にすると、ワールドやサーバーに参加した際にバージョン情報をチャットに送信します。"
+  },
+  "config.ktnilcks.notify.chat.short": {
+    "en": "Enable chat notification",
+    "ja": "チャット通知を有効化"
+  },
+  "config.ktnilcks.notify.global.long": {
+    "en": "When enabled, allows the mod to give feedback depending on version changes.",
+    "ja": "有効にすると、MODがバージョン変更に応じた情報を通知できるようにします。"
+  },
+  "config.ktnilcks.notify.global.short": {
+    "en": "Enable notifications",
+    "ja": "通知を有効化"
+  },
+  "config.ktnilcks.notify.hud.long": {
+    "en": "When enabled, shows version feedback in the game UI.",
+    "ja": "有効にすると、ゲームUIにバージョン情報を表示します。"
+  },
+  "config.ktnilcks.notify.hud.short": {
+    "en": "Enable hud indicator",
+    "ja": "HUD表示を有効化"
+  },
+  "config.ktnilcks.section.actions": {
+    "en": "Actions",
+    "ja": "アクション"
+  },
+  "config.ktnilcks.section.hotbar": {
+    "en": "Hotbar",
+    "ja": "ホットバー"
+  },
+  "config.ktnilcks.section.versions": {
+    "en": "Version Notifications",
+    "ja": "バージョン通知"
+  },
+  "error.key.ktnilcks.lock.bypass": {
+    "en": "§6ItemLocks§8: §7Lock bypass key has been reset to default to prevent crash!",
+    "ja": "§6ItemLocks§8: §7クラッシュを防ぐため、ロック回避キーがデフォルトにリセットされました！"
+  },
+  "error.key.ktnilcks.lock.toggle": {
+    "en": "§6ItemLocks§8: §7Lock toggle key has been reset to default to prevent crash!",
+    "ja": "§6ItemLocks§8: §7クラッシュを防ぐため、ロック切り替えキーがデフォルトにリセットされました！"
+  },
+  "error.key.ktnilcks.options.show": {
+    "en": "§6ItemLocks§8: §7Show options key has been reset to default to prevent crash!",
+    "ja": "§6ItemLocks§8: §7クラッシュを防ぐため、オプション表示キーがデフォルトにリセットされました！"
+  },
+  "key.categories.ktnilcks": {
+    "en": "ItemLocks",
+    "ja": "ItemLocks"
+  },
+  "key.ktnilcks.lock.bypass.hold": {
+    "en": "Bypass Locks (Hold)",
+    "ja": "ロックを回避（長押し）"
+  },
+  "key.ktnilcks.lock.toggle.hold": {
+    "en": "Toggle Lock (Hold)",
+    "ja": "ロックを切り替え（長押し）"
+  },
+  "key.ktnilcks.options.show": {
+    "en": "Show options",
+    "ja": "オプションを表示"
+  }
+}

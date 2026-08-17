@@ -1,0 +1,346 @@
+{
+  "advancements.archers_expansion.bow_way.description": {
+    "en": "Find a Archery Weapon.",
+    "ja": "弓術の武器を見つける。"
+  },
+  "advancements.archers_expansion.bow_way.title": {
+    "en": "Archer´s Paths",
+    "ja": "アーチャーの道"
+  },
+  "advancements.archers_expansion.deadeye_spells.description": {
+    "en": "Obtain all Deadeye Spells",
+    "ja": "デッドアイの呪文を全て習得する"
+  },
+  "advancements.archers_expansion.deadeye_spells.title": {
+    "en": "Bounty Hunting",
+    "ja": "賞金稼ぎ"
+  },
+  "advancements.archers_expansion.tundra_hunter_spells.description": {
+    "en": "Obtain all Tundra Hunter Spells",
+    "ja": "ツンドラハンターの呪文を全て習得する"
+  },
+  "advancements.archers_expansion.tundra_hunter_spells.title": {
+    "en": "Cold blooded Hunter",
+    "ja": "冷血なハンター"
+  },
+  "advancements.archers_expansion.war_archer_spells.description": {
+    "en": "Obtain all War Archer Spells",
+    "ja": "ウォーアーチャーの呪文を全て習得する"
+  },
+  "advancements.archers_expansion.war_archer_spells.title": {
+    "en": "Load, Hold and Fire!",
+    "ja": "構え、狙え、放て！"
+  },
+  "effect.archers_expansion.choking_gas": {
+    "en": "Choking Gas Cloud",
+    "ja": "窒息ガス雲"
+  },
+  "effect.archers_expansion.choking_gas.description": {
+    "en": "Creates a exploding poison gas cloud, that poisons surrounding targets and silences it.",
+    "ja": "爆発する毒ガス雲を作り出し、周囲の対象を毒状態にしつつ沈黙させる。"
+  },
+  "effect.archers_expansion.disabling_shot": {
+    "en": "Disabling Shot",
+    "ja": "無力化ショット"
+  },
+  "effect.archers_expansion.disabling_shot.description": {
+    "en": "Slows the target and damages it overtime.",
+    "ja": "対象を鈍化させ、継続的にダメージを与える。"
+  },
+  "effect.archers_expansion.enchanted_crystal_arrow": {
+    "en": "Crystal Arrow",
+    "ja": "クリスタルアロー"
+  },
+  "effect.archers_expansion.enchanted_crystal_arrow.description": {
+    "en": "Stuns the target and gives the target frozen ticks.",
+    "ja": "対象をスタンさせ、凍結tickを付与する。"
+  },
+  "effect.archers_expansion.fast_shot": {
+    "en": "Fast Shot",
+    "ja": "ファストショット"
+  },
+  "effect.archers_expansion.fast_shot.description": {
+    "en": "Passive skill: Increases Range Haste per effect amplifier.",
+    "ja": "パッシブスキル: 効果増幅値に応じて遠隔ヘイストを上昇させる。"
+  },
+  "effect.archers_expansion.frozen_pact": {
+    "en": "Frozen Pact",
+    "ja": "凍結の契約"
+  },
+  "effect.archers_expansion.frozen_pact.description": {
+    "en": "Damages the targets according to their Frozen ticks and makes reduces their attack.",
+    "ja": "対象の凍結tickに応じてダメージを与え、攻撃力を減少させる。"
+  },
+  "effect.archers_expansion.infiltrators_arrow": {
+    "en": "Infiltrators Arrow",
+    "ja": "インフィルトレーターの矢"
+  },
+  "effect.archers_expansion.infiltrators_arrow.description": {
+    "en": "Invisible to enemies",
+    "ja": "敵から見えなくなる"
+  },
+  "effect.archers_expansion.leaping_shot": {
+    "en": "Leaping Shot",
+    "ja": "跳躍ショット"
+  },
+  "effect.archers_expansion.leaping_shot.description": {
+    "en": "Caster jumps backwards.",
+    "ja": "詠唱者が後方に跳躍する。"
+  },
+  "effect.archers_expansion.pin_down": {
+    "en": "Pin Down",
+    "ja": "ピンダウン"
+  },
+  "effect.archers_expansion.pin_down.description": {
+    "en": "The target cant move or jump during the effect.",
+    "ja": "効果中、対象は移動もジャンプもできない。"
+  },
+  "effect.archers_expansion.point_blank_shot": {
+    "en": "Point-Blank-Shot",
+    "ja": "ポイントブランクショット"
+  },
+  "effect.archers_expansion.point_blank_shot.description": {
+    "en": "Knocks the target back, , the closer it is to the caster, the further it gets knock backed.",
+    "ja": "対象をノックバックさせる。詠唱者に近いほど、より遠くまで吹き飛ぶ。"
+  },
+  "effect.archers_expansion.winters_grip": {
+    "en": "Winters Grip",
+    "ja": "冬の掌握"
+  },
+  "effect.archers_expansion.winters_grip.description": {
+    "en": "Freezes nearby targets solid on death.",
+    "ja": "死亡時に近くの対象を完全に凍結させる。"
+  },
+  "item.archers_expansion.deadeye_chest": {
+    "en": "Deadeye Tunic",
+    "ja": "デッドアイのチュニック"
+  },
+  "item.archers_expansion.deadeye_feet": {
+    "en": "Deadeye Boots",
+    "ja": "デッドアイのブーツ"
+  },
+  "item.archers_expansion.deadeye_head": {
+    "en": "Deadeye Hood",
+    "ja": "デッドアイのフード"
+  },
+  "item.archers_expansion.deadeye_legs": {
+    "en": "Deadeye Leggings",
+    "ja": "デッドアイのレギンス"
+  },
+  "item.archers_expansion.deadeye_spell_book": {
+    "en": "Bounty List",
+    "ja": "賞金リスト"
+  },
+  "item.archers_expansion.netherite_deadeye_chest": {
+    "en": "Netherite Deadeye Tunic",
+    "ja": "ネザライトデッドアイのチュニック"
+  },
+  "item.archers_expansion.netherite_deadeye_feet": {
+    "en": "Netherite Deadeye Boots",
+    "ja": "ネザライトデッドアイのブーツ"
+  },
+  "item.archers_expansion.netherite_deadeye_head": {
+    "en": "Netherite Deadeye Hood",
+    "ja": "ネザライトデッドアイのフード"
+  },
+  "item.archers_expansion.netherite_deadeye_legs": {
+    "en": "Netherite Deadeye Leggings",
+    "ja": "ネザライトデッドアイのレギンス"
+  },
+  "item.archers_expansion.netherite_tundra_hunter_chest": {
+    "en": "Netherite Tundra Tunic",
+    "ja": "ネザライトツンドラのチュニック"
+  },
+  "item.archers_expansion.netherite_tundra_hunter_feet": {
+    "en": "Netherite Tundra Boots",
+    "ja": "ネザライトツンドラのブーツ"
+  },
+  "item.archers_expansion.netherite_tundra_hunter_head": {
+    "en": "Netherite Tundra Hood",
+    "ja": "ネザライトツンドラのフード"
+  },
+  "item.archers_expansion.netherite_tundra_hunter_legs": {
+    "en": "Netherite Tundra Leggings",
+    "ja": "ネザライトツンドラのレギンス"
+  },
+  "item.archers_expansion.netherite_war_archer_chest": {
+    "en": "Netherite Bowman Chest",
+    "ja": "ネザライトボウマンのチェスト"
+  },
+  "item.archers_expansion.netherite_war_archer_feet": {
+    "en": "Netherite Bowman Boots",
+    "ja": "ネザライトボウマンのブーツ"
+  },
+  "item.archers_expansion.netherite_war_archer_head": {
+    "en": "Netherite Bowman Helmet",
+    "ja": "ネザライトボウマンのヘルメット"
+  },
+  "item.archers_expansion.netherite_war_archer_legs": {
+    "en": "Netherite Bowman Leggings",
+    "ja": "ネザライトボウマンのレギンス"
+  },
+  "item.archers_expansion.tundra_hunter_chest": {
+    "en": "Tundra Tunic",
+    "ja": "ツンドラのチュニック"
+  },
+  "item.archers_expansion.tundra_hunter_feet": {
+    "en": "Tundra Boots",
+    "ja": "ツンドラのブーツ"
+  },
+  "item.archers_expansion.tundra_hunter_head": {
+    "en": "Tundra Hood",
+    "ja": "ツンドラのフード"
+  },
+  "item.archers_expansion.tundra_hunter_legs": {
+    "en": "Tundra Leggings",
+    "ja": "ツンドラのレギンス"
+  },
+  "item.archers_expansion.tundra_hunter_spell_book": {
+    "en": "Tundric Hunting",
+    "ja": "ツンドラの狩猟術"
+  },
+  "item.archers_expansion.war_archer_chest": {
+    "en": "Bowman Chest",
+    "ja": "ボウマンのチェスト"
+  },
+  "item.archers_expansion.war_archer_feet": {
+    "en": "Bowman Boots",
+    "ja": "ボウマンのブーツ"
+  },
+  "item.archers_expansion.war_archer_head": {
+    "en": "Bowman Helmet",
+    "ja": "ボウマンのヘルメット"
+  },
+  "item.archers_expansion.war_archer_legs": {
+    "en": "Bowman Leggings",
+    "ja": "ボウマンのレギンス"
+  },
+  "item.archers_expansion.war_archer_spell_book": {
+    "en": "War Archery Instructions",
+    "ja": "戦弓術指南書"
+  },
+  "itemGroup.archers_expansion.general": {
+    "en": "Archers Expansion",
+    "ja": "Archers Expansion"
+  },
+  "spell.archers_expansion.arctic_volley.description": {
+    "en": "Shots 8 arctic arrows that deal {damage} damage and frosts targets.",
+    "ja": "8本の極寒の矢を放ち、{damage}のダメージを与えつつ対象を凍らせる。"
+  },
+  "spell.archers_expansion.arctic_volley.name": {
+    "en": "Arctic Volley",
+    "ja": "アークティックヴォレー"
+  },
+  "spell.archers_expansion.choking_gas.description": {
+    "en": "Creates a poisonous gas cloud on projectile contact and deals {damage} damage.",
+    "ja": "投射物が命中すると毒ガス雲を作り出し、{damage}のダメージを与える。"
+  },
+  "spell.archers_expansion.choking_gas.name": {
+    "en": "Choking Gas",
+    "ja": "チョーキングガス"
+  },
+  "spell.archers_expansion.disabling_shot.description": {
+    "en": "Jumps back after hitting a target, slows and damages the target for {damage} damage.",
+    "ja": "対象に命中後、後方に跳躍し、対象を鈍化させつつ{damage}のダメージを与える。"
+  },
+  "spell.archers_expansion.disabling_shot.name": {
+    "en": "Disabling Shot",
+    "ja": "無力化ショット"
+  },
+  "spell.archers_expansion.dual_shot.description": {
+    "en": "Fires two Arrows at once.",
+    "ja": "一度に2本の矢を放つ。"
+  },
+  "spell.archers_expansion.dual_shot.name": {
+    "en": "Dual Shot",
+    "ja": "デュアルショット"
+  },
+  "spell.archers_expansion.enchanted_crystal_arrow.description": {
+    "en": "Deals {damage} damage, stuns and freezes the target.",
+    "ja": "{damage}のダメージを与え、対象をスタンさせつつ凍結させる。"
+  },
+  "spell.archers_expansion.enchanted_crystal_arrow.name": {
+    "en": "Enchanted Crystal Arrow",
+    "ja": "エンチャントされたクリスタルアロー"
+  },
+  "spell.archers_expansion.fan_of_fire.description": {
+    "en": "Calls explosive arrows, in an area dealing {damage} and setting enemies on fire.",
+    "ja": "爆発する矢を呼び出し、範囲に{damage}のダメージを与えつつ敵を炎上させる。"
+  },
+  "spell.archers_expansion.fan_of_fire.name": {
+    "en": "§5Fan of Fire",
+    "ja": "§5ファン・オブ・ファイア"
+  },
+  "spell.archers_expansion.fast_shot.description": {
+    "en": "Increases your Ranged Haste per shot.",
+    "ja": "射撃するたびに遠隔ヘイストを上昇させる。"
+  },
+  "spell.archers_expansion.fast_shot.name": {
+    "en": "Fast Shot",
+    "ja": "ファストショット"
+  },
+  "spell.archers_expansion.frozen_pact.description": {
+    "en": "Damages the target according to their Frozen ticks and reduces its attack for {effect_duration} seconds.",
+    "ja": "対象の凍結tickに応じてダメージを与え、{effect_duration}秒間攻撃力を減少させる。"
+  },
+  "spell.archers_expansion.frozen_pact.name": {
+    "en": "Frozen Pact",
+    "ja": "凍結の契約"
+  },
+  "spell.archers_expansion.frozen_shot.description": {
+    "en": "Passive:Stacks the frosted effect on the target for {effect_duration} seconds.",
+    "ja": "パッシブ: 対象に{effect_duration}秒間、凍結効果をスタックさせる。"
+  },
+  "spell.archers_expansion.frozen_shot.name": {
+    "en": "Frozen Shot",
+    "ja": "フローズンショット"
+  },
+  "spell.archers_expansion.infiltrators_arrow.description": {
+    "en": "Shoots a invisible arrow dealing {damage}, granting invisibility to the caster.",
+    "ja": "見えない矢を放ち{damage}のダメージを与え、詠唱者に透明化を付与する。"
+  },
+  "spell.archers_expansion.infiltrators_arrow.name": {
+    "en": "§5Infiltrators Arrow",
+    "ja": "§5インフィルトレーターの矢"
+  },
+  "spell.archers_expansion.pin_down.description": {
+    "en": "Deals {damage} damage, the target cant move or jump for {effect_duration} seconds.",
+    "ja": "{damage}のダメージを与え、{effect_duration}秒間対象は移動もジャンプもできなくなる。"
+  },
+  "spell.archers_expansion.pin_down.name": {
+    "en": "Pin Down",
+    "ja": "ピンダウン"
+  },
+  "spell.archers_expansion.point_blank_shot.description": {
+    "en": "Deals {damage} damage, also gets knocked back more, the closer it is to the caster.",
+    "ja": "{damage}のダメージを与える。詠唱者に近いほどノックバックが増加する。"
+  },
+  "spell.archers_expansion.point_blank_shot.name": {
+    "en": "Point-Blank Shot",
+    "ja": "ポイントブランクショット"
+  },
+  "spell.archers_expansion.smoldering_arrow.description": {
+    "en": "Passive: Sets the target on fire and deals additional {damage} damage.",
+    "ja": "パッシブ: 対象を炎上させ、追加で{damage}のダメージを与える。"
+  },
+  "spell.archers_expansion.smoldering_arrow.name": {
+    "en": "Smoldering Arrow",
+    "ja": "くすぶる矢"
+  },
+  "spell.archers_expansion.trick_shot.description": {
+    "en": "Creates a bouncing arrow, that bounces of targets, deals {damage} damage.",
+    "ja": "対象に跳ね返る矢を作り出し、{damage}のダメージを与える。"
+  },
+  "spell.archers_expansion.trick_shot.name": {
+    "en": "Trick Shot",
+    "ja": "トリックショット"
+  },
+  "spell.archers_expansion.winters_grip.description": {
+    "en": "Spawns a winter totem, slowing enemies, freezing other enemies around on death.",
+    "ja": "冬のトーテムを召喚し、敵を鈍化させ、死亡時に周囲の他の敵を凍結させる。"
+  },
+  "spell.archers_expansion.winters_grip.name": {
+    "en": "§5Winters Grip",
+    "ja": "§5冬の掌握"
+  }
+}

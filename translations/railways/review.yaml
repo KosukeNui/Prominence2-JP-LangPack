@@ -1,0 +1,479 @@
+# Steam Rails (railways): 個別文言レビュー（tooltip・advancement・GUI等の完成翻訳文）
+# 件数: 95
+
+- key: "advancement.railways.root"
+  en: "Welcome to Steam 'n' Rails"
+  ja: "Steam 'n' Railsへようこそ"
+  status: approved
+  revised_ja:
+- key: "advancement.railways.root.desc"
+  en: "Here Be Trains"
+  ja: "ここに列車あり"
+  status: approved
+  revised_ja:
+- key: "advancement.railways.strange_tea"
+  en: "That's not Earl Grey"
+  ja: "それはアールグレイじゃない"
+  status: approved
+  revised_ja:
+- key: "advancement.railways.strange_tea.desc"
+  en: "Accidentally drink paint
+§7(Hidden Advancement)"
+  ja: "うっかり塗料を飲んでしまう"
+  status: approved
+  revised_ja:
+- key: "block.create.railway_casing.tooltip"
+  en: "TRAIN CASING"
+  ja: "列車用ケーシング"
+  status: approved
+  revised_ja:
+- key: "block.create.railway_casing.tooltip.summary"
+  en: "Press the _Open Bogey Menu_ key (default _ALT_) to select the _bogey style_ to place."
+  ja: "_ボギーメニューを開く_キー（デフォルト_ALT_）を押すと、設置する_台車スタイル_を選択できる。"
+  status: approved
+  revised_ja:
+- key: "block.create.track_station.tooltip"
+  en: "TRAIN STATION"
+  ja: "列車ステーション"
+  status: approved
+  revised_ja:
+- key: "block.create.track_station.tooltip.summary"
+  en: "A _deployer_ holding a _wrench_ can automatically assemble and disassemble trains by hitting a _station_. _Hint_: hoppers can be used to put a wrench in a deployer."
+  ja: "_レンチ_を持った_デプロイヤー_が_ステーション_を殴ることで、列車の組み立て・分解を自動化できる。_ヒント_: ホッパーを使ってデプロイヤーにレンチを入れられる。"
+  status: approved
+  revised_ja:
+- key: "block.railways.boiler.tooltip"
+  en: "BOILER"
+  ja: "ボイラー"
+  status: approved
+  revised_ja:
+- key: "block.railways.boiler.tooltip.summary"
+  en: "_Wrench_ the face of boiler to change it to a different _door style_, Sneak while placing to _raise_ the boiler up _half_ a block."
+  ja: "_レンチ_でボイラーの正面を殴ると別の_ドアスタイル_に変更できる。設置時にスニークすると、ボイラーを_半_ブロック分高く設置できる。"
+  status: approved
+  revised_ja:
+- key: "block.railways.buffer.tooltip"
+  en: "BUFFER"
+  ja: "バッファー"
+  status: approved
+  revised_ja:
+- key: "block.railways.buffer.tooltip.summary"
+  en: "Can be dyed by _clicking_ with dye."
+  ja: "染料を_クリック_して染色できる。"
+  status: approved
+  revised_ja:
+- key: "block.railways.generic_radial.tooltip"
+  en: "GENERIC RADIAL"
+  ja: "汎用ラジアル"
+  status: approved
+  revised_ja:
+- key: "block.railways.generic_radial.tooltip.summary"
+  en: "Press and hold the _Open Cycle Menu_ key (default _ALT_) to select variants of this block."
+  ja: "_サイクルメニューを開く_キー（デフォルト_ALT_）を押し続けると、このブロックのバリエーションを選択できる。"
+  status: approved
+  revised_ja:
+- key: "block.railways.handcar.tooltip"
+  en: "HANDCAR"
+  ja: "手押しトロッコ"
+  status: approved
+  revised_ja:
+- key: "block.railways.handcar.tooltip.summary"
+  en: "Use a wrench to pick up."
+  ja: "レンチを使うと回収できる。"
+  status: approved
+  revised_ja:
+- key: "block.railways.headstock.tooltip"
+  en: "HEADSTOCK"
+  ja: "端桁"
+  status: approved
+  revised_ja:
+- key: "block.railways.headstock.tooltip.summary"
+  en: "Press and hold the _Open Cycle Menu_ key (default _ALT_) to select variants of this block. Can be dyed by _clicking_ with dye."
+  ja: "_サイクルメニューを開く_キー（デフォルト_ALT_）を押し続けると、このブロックのバリエーションを選択できる。染料を_クリック_して染色できる。"
+  status: approved
+  revised_ja:
+- key: "block.railways.headstock_wood.tooltip"
+  en: "HEADSTOCK WOOD"
+  ja: "端桁（木製）"
+  status: approved
+  revised_ja:
+- key: "block.railways.headstock_wood.tooltip.summary"
+  en: "Press and hold the _Open Cycle Menu_ key (default _ALT_) to select variants of this block. Can be dyed by _clicking_ with dye. Wood backboard can be changed by _clicking_ with planks."
+  ja: "_サイクルメニューを開く_キー（デフォルト_ALT_）を押し続けると、このブロックのバリエーションを選択できる。染料を_クリック_して染色できる。板材を_クリック_すると木の背板を変更できる。"
+  status: approved
+  revised_ja:
+- key: "block.railways.smokestack.tooltip"
+  en: "SMOKESTACK"
+  ja: "煙突"
+  status: approved
+  revised_ja:
+- key: "block.railways.smokestack.tooltip.behaviour1"
+  en: "The _emitted smoke_ will change color"
+  ja: "_排出される煙_の色が変わる"
+  status: approved
+  revised_ja:
+- key: "block.railways.smokestack.tooltip.behaviour2"
+  en: "The _emitted smoke_ will change to _soul smoke_"
+  ja: "_排出される煙_が_ソウルの煙_に変わる"
+  status: approved
+  revised_ja:
+- key: "block.railways.smokestack.tooltip.condition1"
+  en: "When you use a dye item on a smokestack"
+  ja: "煙突に染料アイテムを使用した時"
+  status: approved
+  revised_ja:
+- key: "block.railways.smokestack.tooltip.condition2"
+  en: "When you use soul sand or soul soil on a smokestack"
+  ja: "煙突にソウルサンドまたはソウルソイルを使用した時"
+  status: approved
+  revised_ja:
+- key: "block.railways.smokestack.tooltip.summary"
+  en: "Press and hold the _Open Cycle Menu_ key (default _ALT_) to select variants of this block."
+  ja: "_サイクルメニューを開く_キー（デフォルト_ALT_）を押し続けると、このブロックのバリエーションを選択できる。"
+  status: approved
+  revised_ja:
+- key: "block.railways.smokestack_caboosestyle.tooltip"
+  en: "CABOOSESTYLE SMOKESTACK"
+  ja: "緩急車風の煙突"
+  status: approved
+  revised_ja:
+- key: "block.railways.smokestack_caboosestyle.tooltip.behaviour1"
+  en: "The _emitted smoke_ will change color"
+  ja: "_排出される煙_の色が変わる"
+  status: approved
+  revised_ja:
+- key: "block.railways.smokestack_caboosestyle.tooltip.behaviour2"
+  en: "The _emitted smoke_ will change to _soul smoke_"
+  ja: "_排出される煙_が_ソウルの煙_に変わる"
+  status: approved
+  revised_ja:
+- key: "block.railways.smokestack_caboosestyle.tooltip.condition1"
+  en: "When you use a dye item on a smokestack"
+  ja: "煙突に染料アイテムを使用した時"
+  status: approved
+  revised_ja:
+- key: "block.railways.smokestack_caboosestyle.tooltip.condition2"
+  en: "When you use soul sand or soul soil on a smokestack"
+  ja: "煙突にソウルサンドまたはソウルソイルを使用した時"
+  status: approved
+  revised_ja:
+- key: "block.railways.smokestack_caboosestyle.tooltip.summary"
+  en: "This smokestack is dyeable."
+  ja: "この煙突は染色可能。"
+  status: approved
+  revised_ja:
+- key: "block.railways.track_buffer.tooltip"
+  en: "TRACK BUFFER"
+  ja: "線路用バッファー"
+  status: approved
+  revised_ja:
+- key: "block.railways.track_buffer.tooltip.summary"
+  en: "_Variant_ can be changed by _wrenching the front face_, can be dyed by _clicking_ with dye and the wood board can be changed by _clicking_ with planks."
+  ja: "_正面を殴る_と_バリエーション_を変更でき、染料を_クリック_して染色でき、板材を_クリック_すると木の板を変更できる。"
+  status: approved
+  revised_ja:
+- key: "block.railways.track_phantom.tooltip"
+  en: "PHANTOM TRACK"
+  ja: "ファントムトラック"
+  status: approved
+  revised_ja:
+- key: "block.railways.track_phantom.tooltip.behaviour1"
+  en: "_Phantom Tracks_ in the world will be _visible_"
+  ja: "ワールド内の_ファントムトラック_が_可視_になる"
+  status: approved
+  revised_ja:
+- key: "block.railways.track_phantom.tooltip.behaviour2"
+  en: "_Phantom Tracks_ in the world will be _invisible_"
+  ja: "ワールド内の_ファントムトラック_が_不可視_になる"
+  status: approved
+  revised_ja:
+- key: "block.railways.track_phantom.tooltip.condition1"
+  en: "When you hold a Phantom Track in your hand"
+  ja: "ファントムトラックを手に持っている時"
+  status: approved
+  revised_ja:
+- key: "block.railways.track_phantom.tooltip.condition2"
+  en: "When you don't hold a Phantom Track in your hand"
+  ja: "ファントムトラックを手に持っていない時"
+  status: approved
+  revised_ja:
+- key: "block.railways.track_phantom.tooltip.summary"
+  en: "_Phantom Tracks_ are compatible with _all_ bogey types"
+  ja: "_ファントムトラック_は_全ての_台車タイプと互換性がある"
+  status: approved
+  revised_ja:
+- key: "create.contraptions.roller_mode.track_replace"
+  en: "Replace Tracks"
+  ja: "線路を置き換え"
+  status: approved
+  revised_ja:
+- key: "create.gui.bogey_menu.category.standard"
+  en: "Standard Styles"
+  ja: "標準スタイル"
+  status: approved
+  revised_ja:
+- key: "create.railways.semaphore.search_mode"
+  en: "Signal Search Direction"
+  ja: "信号探索方向"
+  status: approved
+  revised_ja:
+- key: "create.railways.semaphore.search_mode.search_down"
+  en: "Down"
+  ja: "下方向"
+  status: approved
+  revised_ja:
+- key: "create.railways.semaphore.search_mode.search_up"
+  en: "Up"
+  ja: "上方向"
+  status: approved
+  revised_ja:
+- key: "create.railways.switch.auto_mode.auto"
+  en: "Manual & Scheduled Trains"
+  ja: "手動＆スケジュール列車"
+  status: approved
+  revised_ja:
+- key: "create.railways.switch.auto_mode.manual_only"
+  en: "Manual Trains Only"
+  ja: "手動列車のみ"
+  status: approved
+  revised_ja:
+- key: "create.schedule.instruction.waypoint_destination.summary"
+  en: "Next waypoint:"
+  ja: "次のウェイポイント:"
+  status: approved
+  revised_ja:
+- key: "create.sliding_door.mode"
+  en: "Open Mode"
+  ja: "開閉モード"
+  status: approved
+  revised_ja:
+- key: "create.sliding_door.mode.manual"
+  en: "Manual"
+  ja: "手動"
+  status: approved
+  revised_ja:
+- key: "create.sliding_door.mode.normal"
+  en: "Normal (Default)"
+  ja: "通常（デフォルト）"
+  status: approved
+  revised_ja:
+- key: "create.sliding_door.mode.special"
+  en: "Special"
+  ja: "特殊"
+  status: approved
+  revised_ja:
+- key: "create.sliding_door.mode.special_inverted"
+  en: "Special Inverted"
+  ja: "特殊（反転）"
+  status: approved
+  revised_ja:
+- key: "create.track_target.not_straight"
+  en: "Targeted track must be straight"
+  ja: "対象の線路は直線である必要があります"
+  status: approved
+  revised_ja:
+- key: "create.train.status.railways.shadow_realm.banished"
+  en: "Banished to the Shadow Realm"
+  ja: "シャドウリアルムへ追放"
+  status: approved
+  revised_ja:
+- key: "itemGroup.railways"
+  en: "Steam 'n' Rails"
+  ja: "Steam 'n' Rails"
+  status: approved
+  revised_ja:
+- key: "itemGroup.railways_caps"
+  en: "Steam 'n' Rails: Conductor Caps"
+  ja: "Steam 'n' Rails: 車掌帽"
+  status: approved
+  revised_ja:
+- key: "itemGroup.railways_palettes"
+  en: "Steam 'n' Rails: Palettes"
+  ja: "Steam 'n' Rails: パレット"
+  status: approved
+  revised_ja:
+- key: "itemGroup.railways_tracks"
+  en: "Steam 'n' Rails: Tracks"
+  ja: "Steam 'n' Rails: 線路"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.archbar"
+  en: "Archbar"
+  ja: "アーチバー式"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.blomberg"
+  en: "Blomberg"
+  ja: "ブロンバーグ式"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.coilspring"
+  en: "Coilspring"
+  ja: "コイルばね式"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.freight"
+  en: "Freight"
+  ja: "貨物用"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.handcar"
+  en: "Handcar"
+  ja: "手押しトロッコ"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.heavyweight"
+  en: "Heavyweight"
+  ja: "ヘビーウェイト式"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.invisible"
+  en: "Invisible"
+  ja: "不可視"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.invisible_monobogey"
+  en: "Invisible Monobogey"
+  ja: "不可視モノボギー"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.large_create_style_0_10_0"
+  en: "Large Create Styled 0-10-0"
+  ja: "大型Createスタイル 0-10-0"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.large_create_style_0_12_0"
+  en: "Large Create Styled 0-12-0"
+  ja: "大型Createスタイル 0-12-0"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.large_create_style_0_4_0"
+  en: "Large Create Styled 0-4-0"
+  ja: "大型Createスタイル 0-4-0"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.large_create_style_0_6_0"
+  en: "Large Create Styled 0-6-0"
+  ja: "大型Createスタイル 0-6-0"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.large_create_style_0_8_0"
+  en: "Large Create Styled 0-8-0"
+  ja: "大型Createスタイル 0-8-0"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.leafspring"
+  en: "Leafspring"
+  ja: "リーフばね式"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.medium_10_0_10_tender"
+  en: "Medium 10-0-10 Tender"
+  ja: "中型 10-0-10 テンダー"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.medium_2_0_2_trailing"
+  en: "Medium 2-0-2 Trailing"
+  ja: "中型 2-0-2 従輪"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.medium_4_0_4_trailing"
+  en: "Medium 4-0-4 Trailing"
+  ja: "中型 4-0-4 従輪"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.medium_6_0_6_tender"
+  en: "Medium 6-0-6 Tender"
+  ja: "中型 6-0-6 テンダー"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.medium_6_0_6_trailing"
+  en: "Medium 6-0-6 Trailing"
+  ja: "中型 6-0-6 従輪"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.medium_8_0_8_tender"
+  en: "Medium 8-0-8 Tender"
+  ja: "中型 8-0-8 テンダー"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.medium_quadruple_wheel"
+  en: "Medium Quadruple Wheel"
+  ja: "中型四輪"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.medium_quintuple_wheel"
+  en: "Medium Quintuple Wheel"
+  ja: "中型五輪"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.medium_single_wheel"
+  en: "Medium Single Wheel"
+  ja: "中型単輪"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.medium_standard"
+  en: "Medium Standard"
+  ja: "中型標準"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.medium_triple_wheel"
+  en: "Medium Triple Wheel"
+  ja: "中型三輪"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.modern"
+  en: "Modern"
+  ja: "モダン"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.monobogey"
+  en: "Monobogey"
+  ja: "モノボギー"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.narrow_default"
+  en: "Narrow"
+  ja: "狭軌"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.narrow_double_scotch"
+  en: "Narrow Double Scotch Yoke"
+  ja: "狭軌 二重スコッチヨーク式"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.passenger"
+  en: "Passenger"
+  ja: "旅客用"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.radial"
+  en: "Radial"
+  ja: "ラジアル式"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.singleaxle"
+  en: "Singleaxle"
+  ja: "単軸式"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.wide_comically_large"
+  en: "Comically Large"
+  ja: "滑稽なほど大型"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.wide_default"
+  en: "Wide"
+  ja: "広軌"
+  status: approved
+  revised_ja:
+- key: "railways.bogeys.styles.y25"
+  en: "Y25"
+  ja: "Y25"
+  status: approved
+  revised_ja:
+- key: "sounds.railways.conductor_whistle"
+  en: "Conductor Whistles"
+  ja: "車掌の汽笛"
+  status: approved
+  revised_ja:

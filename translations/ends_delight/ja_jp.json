@@ -1,0 +1,438 @@
+{
+  "block.ends_delight.chorus_fruit_crate": {
+    "en": "Chorus Fruit Crate",
+    "ja": "コーラスフルーツの木箱"
+  },
+  "block.ends_delight.chorus_fruit_pie": {
+    "en": "Chorus Fruit Pie",
+    "en_changed": false,
+    "ja": "コーラスフルーツパイ"
+  },
+  "block.ends_delight.chorus_succulent": {
+    "en": "Chorus Succulent",
+    "en_changed": false,
+    "ja": "コーラスの多肉植物"
+  },
+  "block.ends_delight.dragon_leg_with_sauce_block": {
+    "en": "Dragon Leg with Sauce",
+    "ja": "ソース添えドラゴンレッグ"
+  },
+  "block.ends_delight.dragon_meat_stew_block": {
+    "en": "Dragon Meat Stew",
+    "en_changed": false,
+    "ja": "ドラゴンミートシチュー"
+  },
+  "block.ends_delight.end_stove": {
+    "en": "End Stove",
+    "en_changed": false,
+    "ja": "エンドのコンロ"
+  },
+  "block.ends_delight.grilled_shulker_block": {
+    "en": "Grilled Shulker",
+    "en_changed": false,
+    "ja": "シュルカーのグリル"
+  },
+  "block.ends_delight.steamed_dragon_egg_block": {
+    "en": "Steamed Dragon Egg",
+    "en_changed": false,
+    "ja": "ドラゴンエッグの茶碗蒸し"
+  },
+  "death.attack.ends_delight.enderman_gristle_teleport": {
+    "en": "%1$s hit the ground too hard",
+    "ja": "%1$sは地面に叩きつけられた"
+  },
+  "death.attack.ends_delight.enderman_gristle_teleport.player": {
+    "en": "%1$s hit the ground too hard whilst trying to escape %2$s",
+    "ja": "%1$sは%2$sから逃げようとして地面に叩きつけられた"
+  },
+  "ends_delight.advancement.consume_enderman_gristle": {
+    "en": "Leap Upward!",
+    "ja": "跳躍力アップ！"
+  },
+  "ends_delight.advancement.consume_enderman_gristle.desc": {
+    "en": "Consume Enderman Gristle",
+    "ja": "エンダーマンの軟骨を食べる"
+  },
+  "ends_delight.advancement.dragon_egg_shell_feast": {
+    "en": "Dragon Egg Shell Feast",
+    "en_changed": false,
+    "ja": "卵の殻のごちそう"
+  },
+  "ends_delight.advancement.dragon_egg_shell_feast.desc": {
+    "en": "Get all food served in Dragon Egg Shell",
+    "en_changed": false,
+    "ja": "ドラゴンの卵の殻に盛り付けた全ての料理を手に入れる"
+  },
+  "ends_delight.advancement.get_assorted_salad": {
+    "en": "From Three Dimensions",
+    "en_changed": false,
+    "ja": "異なる３つのディメンションの食材"
+  },
+  "ends_delight.advancement.get_assorted_salad.desc": {
+    "en": "Get Assorted Salad",
+    "en_changed": false,
+    "ja": "多次元サラダを手に入れる"
+  },
+  "ends_delight.advancement.get_bubble_tea": {
+    "en": "Ender Pearl Included",
+    "en_changed": false,
+    "ja": "エンダーパール入り"
+  },
+  "ends_delight.advancement.get_bubble_tea.desc": {
+    "en": "Get Bubble Tea",
+    "en_changed": false,
+    "ja": "バブルティーを手に入れる"
+  },
+  "ends_delight.advancement.get_chorus_flower_tea": {
+    "en": "Ready to Land",
+    "en_changed": false,
+    "ja": "着陸準備"
+  },
+  "ends_delight.advancement.get_chorus_flower_tea.desc": {
+    "en": "Get Chorus Flower Tea",
+    "en_changed": false,
+    "ja": "コーラスフラワーティーを手に入れる"
+  },
+  "ends_delight.advancement.get_dragon_leg_with_sauce": {
+    "en": "Dragon Leg Feast!",
+    "ja": "ドラゴンレッグの饗宴！"
+  },
+  "ends_delight.advancement.get_dragon_leg_with_sauce.desc": {
+    "en": "Get Dragon Leg with Sauce",
+    "ja": "ソース添えドラゴンレッグを手に入れる"
+  },
+  "ends_delight.advancement.get_dragon_tooth_knife": {
+    "en": "Wonder How Sharp My Knife Is?",
+    "en_changed": false,
+    "ja": "切れ味はいかほど？"
+  },
+  "ends_delight.advancement.get_dragon_tooth_knife.desc": {
+    "en": "So was mine!",
+    "en_changed": false,
+    "ja": "このナイフもまた鋭い"
+  },
+  "ends_delight.advancement.get_knife": {
+    "en": "A Bladesmith of The End",
+    "en_changed": false,
+    "ja": "エンドの刃物屋"
+  },
+  "ends_delight.advancement.get_knife.desc": {
+    "en": "Get any kind of knife added by End's Delight",
+    "en_changed": false,
+    "ja": "End's Delightで追加された全てのナイフを手に入れる"
+  },
+  "ends_delight.advancement.get_levitation_buff_by_consuming_dish": {
+    "en": "Feel Like Going to Heaven",
+    "ja": "天へと昇る心地"
+  },
+  "ends_delight.advancement.get_levitation_buff_by_consuming_dish.desc": {
+    "en": "Get levitation buff by consuming a dish of End's Delight",
+    "ja": "End's Delightの料理を食べて浮遊効果を得る"
+  },
+  "ends_delight.advancement.get_non_hatchable_dragon_egg": {
+    "en": "It's Time to Cook Dragon Egg!",
+    "en_changed": false,
+    "ja": "いざ！ドラゴンの卵料理！"
+  },
+  "ends_delight.advancement.get_non_hatchable_dragon_egg.desc": {
+    "en": "Get Non Hatchable Dragon Egg",
+    "en_changed": false,
+    "ja": "ドラゴンの無精卵を手に入れる"
+  },
+  "ends_delight.advancement.root": {
+    "en": "End's Delight",
+    "ja": "End's Delight"
+  },
+  "ends_delight.advancement.root.desc": {
+    "en": "A bite of the End",
+    "en_changed": false,
+    "ja": "ひとくちエンド"
+  },
+  "ends_delight.advancement.the_end_chef": {
+    "en": "Chef of The End",
+    "en_changed": false,
+    "ja": "ジ エンド シェフ"
+  },
+  "ends_delight.advancement.the_end_chef.desc": {
+    "en": "Get End Stove",
+    "en_changed": false,
+    "ja": "エンドのコンロを手に入れる"
+  },
+  "farmersdelight.tooltip.chorus_flower_tea": {
+    "en": "Clearing Levitation Buff",
+    "en_changed": false,
+    "ja": "浮遊効果を解除する"
+  },
+  "farmersdelight.tooltip.chorus_fruit_wine": {
+    "en": "Randomly Teleporting and Clearing 1 Debuff",
+    "en_changed": false,
+    "ja": "ランダムにテレポートしてデバフを１つ解除する"
+  },
+  "farmersdelight.tooltip.dragon_breath_and_chorus_soup": {
+    "en": "Randomly Teleporting and Clearing 1 Debuff",
+    "en_changed": false,
+    "ja": "ランダムにテレポートしてデバフを１つ解除する"
+  },
+  "item.ends_delight.assorted_salad": {
+    "en": "Assorted Salad",
+    "en_changed": false,
+    "ja": "多次元サラダ"
+  },
+  "item.ends_delight.bubble_tea": {
+    "en": "Bubble Tea",
+    "en_changed": false,
+    "ja": "バブルティー"
+  },
+  "item.ends_delight.chorus_cookie": {
+    "en": "Chorus Cookie",
+    "ja": "コーラスクッキー"
+  },
+  "item.ends_delight.chorus_flower_pie": {
+    "en": "Chorus Flower Pie",
+    "en_changed": false,
+    "ja": "コーラスフラワーパイ"
+  },
+  "item.ends_delight.chorus_flower_tea": {
+    "en": "Chorus Flower Tea",
+    "en_changed": false,
+    "ja": "コーラスフラワーティー"
+  },
+  "item.ends_delight.chorus_fruit_grain": {
+    "en": "Chorus Fruit Grain",
+    "en_changed": false,
+    "ja": "コーラスフルーツの粒"
+  },
+  "item.ends_delight.chorus_fruit_milk_tea": {
+    "en": "Chorus Fruit Milk Tea",
+    "en_changed": false,
+    "ja": "コーラスミルクティー"
+  },
+  "item.ends_delight.chorus_fruit_pie_slice": {
+    "en": "Slice of Chorus Fruit Pie",
+    "en_changed": false,
+    "ja": "切り分けたコーラスフルーツパイ"
+  },
+  "item.ends_delight.chorus_fruit_popsicle": {
+    "en": "Chorus Fruit Popsicle",
+    "en_changed": false,
+    "ja": "コーラスフルーツアイスバー"
+  },
+  "item.ends_delight.chorus_fruit_wine": {
+    "en": "Chorus Fruit Wine",
+    "en_changed": false,
+    "ja": "コーラスフルーツワイン"
+  },
+  "item.ends_delight.chorus_sauce": {
+    "en": "Chorus Sauce",
+    "ja": "コーラスソース"
+  },
+  "item.ends_delight.dragon_breath_and_chorus_soup": {
+    "en": "Dragon's Breath and Chorus Soup",
+    "en_changed": false,
+    "ja": "ドラゴンブレス風コーラススープ"
+  },
+  "item.ends_delight.dragon_breath_soda": {
+    "en": "Dragon's Breath Soda",
+    "en_changed": false,
+    "ja": "ドラゴンブレスソーダ"
+  },
+  "item.ends_delight.dragon_egg_shell_knife": {
+    "en": "Dragon Egg Shell Knife",
+    "en_changed": false,
+    "ja": "ドラゴンエッグの殻のナイフ"
+  },
+  "item.ends_delight.dragon_leg": {
+    "en": "Dragon Leg",
+    "en_changed": false,
+    "ja": "ドラゴンのもも肉"
+  },
+  "item.ends_delight.dragon_leg_with_sauce": {
+    "en": "Plate of Dragon Leg with Sauce",
+    "ja": "ソース添えドラゴンレッグの皿"
+  },
+  "item.ends_delight.dragon_meat_stew": {
+    "en": "Bowl of Dragon Meat Stew",
+    "en_changed": false,
+    "ja": "ボウルによそったドラゴンミートシチュー"
+  },
+  "item.ends_delight.dragon_tooth": {
+    "en": "Dragon Tooth",
+    "ja": "ドラゴンの牙"
+  },
+  "item.ends_delight.dragon_tooth_knife": {
+    "en": "Dragon Tooth Knife",
+    "ja": "ドラゴンの牙のナイフ"
+  },
+  "item.ends_delight.dried_chorus_flower": {
+    "en": "Dried Chorus Flower",
+    "en_changed": false,
+    "ja": "乾燥させたコーラスフラワー"
+  },
+  "item.ends_delight.dried_endermite_meat": {
+    "en": "Dried Endermite Meat",
+    "ja": "エンダーマイトの干し肉"
+  },
+  "item.ends_delight.end_barbecue_stick": {
+    "en": "End Barbecue Stick",
+    "en_changed": false,
+    "ja": "エンドの盛り合わせ串"
+  },
+  "item.ends_delight.end_mixed_salad": {
+    "en": "End Mixed Salad",
+    "en_changed": false,
+    "ja": "エンドミックスサラダ"
+  },
+  "item.ends_delight.end_stone_knife": {
+    "en": "End Stone Knife",
+    "en_changed": false,
+    "ja": "エンドストーンのナイフ"
+  },
+  "item.ends_delight.ender_bamboo_rice": {
+    "en": "Ender Bamboo Rice",
+    "ja": "エンダー筍ご飯"
+  },
+  "item.ends_delight.ender_congee": {
+    "en": "Ender Congee",
+    "ja": "エンダーおかゆ"
+  },
+  "item.ends_delight.ender_noodle": {
+    "en": "Ender Noodle",
+    "ja": "エンダー麺"
+  },
+  "item.ends_delight.ender_pearl_grain": {
+    "en": "Ender Pearl Grain",
+    "en_changed": false,
+    "ja": "エンダーパールの粒"
+  },
+  "item.ends_delight.ender_sausage": {
+    "en": "Ender Sausage",
+    "ja": "エンダーソーセージ"
+  },
+  "item.ends_delight.enderman_gristle": {
+    "en": "Enderman Gristle",
+    "ja": "エンダーマンの軟骨"
+  },
+  "item.ends_delight.enderman_gristle_stew": {
+    "en": "Enderman Gristle Stew",
+    "ja": "エンダーマンの軟骨シチュー"
+  },
+  "item.ends_delight.fried_dragon_egg": {
+    "en": "Fried Dragon Egg",
+    "en_changed": false,
+    "ja": "ドラゴンエッグの目玉焼き"
+  },
+  "item.ends_delight.grilled_shulker": {
+    "en": "Plate of Grilled Shulker",
+    "en_changed": false,
+    "ja": "ボウルによそったシュルカーのグリル"
+  },
+  "item.ends_delight.half_dragon_egg_shell": {
+    "en": "Dragon Egg Shell",
+    "en_changed": false,
+    "ja": "ドラゴンエッグの器"
+  },
+  "item.ends_delight.liquid_dragon_egg": {
+    "en": "Liquid Dragon Egg",
+    "en_changed": false,
+    "ja": "割ったドラゴンエッグ"
+  },
+  "item.ends_delight.non_hatchable_dragon_egg": {
+    "en": "Non Hatchable Dragon Egg",
+    "en_changed": false,
+    "ja": "ドラゴンの無精卵"
+  },
+  "item.ends_delight.purpur_knife": {
+    "en": "Purpur Knife",
+    "en_changed": false,
+    "ja": "プルプァのナイフ"
+  },
+  "item.ends_delight.raw_dragon_meat": {
+    "en": "Raw Dragon Meat",
+    "en_changed": false,
+    "ja": "ドラゴンミート"
+  },
+  "item.ends_delight.raw_dragon_meat_cuts": {
+    "en": "Raw Dragon Meat Cuts",
+    "en_changed": false,
+    "ja": "ドラゴンのこま切り肉"
+  },
+  "item.ends_delight.raw_ender_mite_meat": {
+    "en": "Raw Endermite Meat",
+    "en_changed": false,
+    "ja": "エンダーマイトの生肉"
+  },
+  "item.ends_delight.raw_ender_sausage": {
+    "en": "Raw Ender Sausage",
+    "ja": "生エンダーソーセージ"
+  },
+  "item.ends_delight.roasted_dragon_meat": {
+    "en": "Roasted Dragon Meat",
+    "en_changed": false,
+    "ja": "焼いたドラゴンミート"
+  },
+  "item.ends_delight.roasted_dragon_meat_cuts": {
+    "en": "Roasted Dragon Meat Cuts",
+    "en_changed": false,
+    "ja": "焼いたドラゴンこま切り肉"
+  },
+  "item.ends_delight.roasted_dragon_steak": {
+    "en": "Roasted Dragon Steak",
+    "ja": "ドラゴンステーキの丸焼き"
+  },
+  "item.ends_delight.roasted_shulker_meat": {
+    "en": "Roasted Shulker Meat",
+    "en_changed": false,
+    "ja": "焼いたシュルカーの肉"
+  },
+  "item.ends_delight.roasted_shulker_meat_slice": {
+    "en": "Roasted Shulker Meat Slice",
+    "en_changed": false,
+    "ja": "焼いたシュルカーの切り身"
+  },
+  "item.ends_delight.shulker_meat": {
+    "en": "Shulker Meat",
+    "en_changed": false,
+    "ja": "シュルカーの肉"
+  },
+  "item.ends_delight.shulker_meat_slice": {
+    "en": "Shulker Meat Slice",
+    "en_changed": false,
+    "ja": "シュルカーの切り身"
+  },
+  "item.ends_delight.shulker_omelette": {
+    "en": "Shulker Omelette",
+    "ja": "シュルカーオムレツ"
+  },
+  "item.ends_delight.shulker_omelette_mixture": {
+    "en": "Shulker Omelette Mixture",
+    "ja": "シュルカーオムレツのタネ"
+  },
+  "item.ends_delight.shulker_soup": {
+    "en": "Shulker Soup",
+    "ja": "シュルカースープ"
+  },
+  "item.ends_delight.smoked_dragon_leg": {
+    "en": "Smoked Dragon Leg",
+    "en_changed": false,
+    "ja": "焼いたドラゴンのもも肉"
+  },
+  "item.ends_delight.steamed_dragon_egg": {
+    "en": "Bowl of Steamed Dragon Egg",
+    "en_changed": false,
+    "ja": "ボウルによそったドラゴンエッグの茶碗蒸し"
+  },
+  "item.ends_delight.stir_fried_shulker_meat": {
+    "en": "Stir Fried Shulker Meat",
+    "en_changed": false,
+    "ja": "シュルカーの炒め物"
+  },
+  "item.ends_delight.stuffed_rice_cake": {
+    "en": "Stuffed Rice Cake",
+    "en_changed": false,
+    "ja": "コーラスフルーツ餅"
+  },
+  "itemGroup.ends_delight": {
+    "en": "End's Delight",
+    "ja": "End's Delight"
+  }
+}

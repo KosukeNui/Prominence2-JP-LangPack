@@ -1,0 +1,462 @@
+{
+  "bclib.datafixer.backupWarning.backup": {
+    "en": "Create Backup before applying Fixes",
+    "ja": "修正を適用する前にバックアップを作成"
+  },
+  "bclib.datafixer.backupWarning.fix": {
+    "en": "Apply Fixes",
+    "ja": "修正を適用"
+  },
+  "bclib.datafixer.backupWarning.message": {
+    "en": "The Guardian detected, that the internals some installed Mods did change since this world was last played.\n\nWe can automatically change the world for you. If you continue without applying the changes the world may not load correct. Before you continue, you should create a Backup.",
+    "ja": "ガーディアンは、このワールドが最後にプレイされて以降、一部のインストール済みMODの内部構造が変化したことを検出しました。\n\nワールドを自動的に変更することができます。変更を適用せずに続行すると、ワールドが正しく読み込まれない可能性があります。続行する前にバックアップを作成することをお勧めします。"
+  },
+  "bclib.datafixer.backupWarning.nofixes": {
+    "en": "Continue Without Fixes",
+    "ja": "修正せずに続行"
+  },
+  "bclib.datafixer.backupWarning.title": {
+    "en": "Guardian detected an incompatible World",
+    "ja": "ガーディアンが非互換のワールドを検出しました"
+  },
+  "bclib.updates.curseforge_link": {
+    "en": "[CurseForge]",
+    "ja": "【CurseForge】"
+  },
+  "bclib.updates.description": {
+    "en": "Some of the installed mods are outdated. We continually improve and extend our content as well as provide important bug-fixes.\nPlease consider updating your mods using the provided links below.",
+    "ja": "インストール済みの一部のMODが古いバージョンです。私たちはコンテンツを継続的に改善・拡張し、重要なバグ修正も提供しています。\n下記のリンクからMODを更新することをご検討ください。"
+  },
+  "bclib.updates.disable_check": {
+    "en": "Disable Check",
+    "ja": "チェックを無効化"
+  },
+  "bclib.updates.donate": {
+    "en": "Donate",
+    "ja": "寄付する"
+  },
+  "bclib.updates.donate_pre": {
+    "en": "Like our Content?\nPlease consider a small Donation :)",
+    "ja": "私たちのコンテンツを楽しんでいますか？\n少額の寄付をご検討ください :)"
+  },
+  "bclib.updates.download_link": {
+    "en": "Download",
+    "ja": "ダウンロード"
+  },
+  "bclib.updates.modrinth_link": {
+    "en": "[Modrinth]",
+    "ja": "【Modrinth】"
+  },
+  "bclib.updates.title": {
+    "en": "Mod Updates",
+    "ja": "MODアップデート"
+  },
+  "bclib.welcome.description": {
+    "en": "... and a huge hearty **thank you** for downloading and playing our mods. We hope you enjoy them as much as we do.\n\nBefore we start, there are a few things we need to set up, so please continue reading the following boring part.",
+    "ja": "…そして私たちのMODをダウンロードしてプレイしてくれたことに心から**感謝**します。私たちと同じくらい楽しんでいただければ幸いです。\n\n始める前に、いくつか設定が必要ですので、以下の退屈な部分もお読みください。"
+  },
+  "bclib.welcome.donation": {
+    "en": "If you enjoy our Mods as much as we hope you do, please consider a small Donation :)",
+    "ja": "私たちが期待しているのと同じくらい、あなたが私たちのMODを楽しんでいただけたなら、少額の寄付をご検討ください :)"
+  },
+  "bclib.welcome.title": {
+    "en": "Welcome to ",
+    "ja": "ようこそ "
+  },
+  "description.config.bclib.client.ui.forceBetterXPreset": {
+    "en": "The world type determines how a world is generated. In most cases, BetterX should be kept as the default (you can change the type at any time in the world creation screen). This type is optimized for maximum compatibility between DataPacks, our mod, and other Fabric mods. It also provides some unique features for BetterNether and BetterEnd. You should only disable this option if you have a reason to do so!",
+    "ja": "ワールドタイプは、ワールドの生成方法を決定します。ほとんどの場合、BetterXをデフォルトのままにしておくべきです（このタイプはワールド作成画面でいつでも変更できます）。このタイプは、データパック・本MOD・他のFabric MODとの互換性が最大になるよう最適化されています。BetterNetherとBetterEndの一部の独自機能も提供します。このオプションを無効にするのは、そうする理由がある場合のみにしてください！"
+  },
+  "description.config.bclib.client.ui.suppressExperimentalDialogOnLoad": {
+    "en": "The warning screen appears whenever your world does not use the vanilla version settings. This can happen when you start a world in a preview version, but also when you use mods to change the world creation. If this option is enabled, the warning will be skipped when you load an existing world. It will still be displayed (as a reminder) when a new world is created.",
+    "ja": "この警告画面は、ワールドがバニラのバージョン設定を使用していない場合に表示されます。これはプレビューバージョンでワールドを開始した場合だけでなく、MODでワールド生成を変更した場合にも発生します。このオプションを有効にすると、既存のワールドを読み込む際に警告がスキップされます。新規ワールド作成時には（リマインダーとして）引き続き表示されます。"
+  },
+  "description.config.bclib.client.version.check": {
+    "en": "BCLib includes a simple version checker that can notify you when new updates of our mods are available. To do this, we need to read a resource from one of our web servers. To process the request, together with your IP address (we need to know where to send the response) we also send your Minecraft version (so we can choose the right mod version). The transmitted data will never be used or processed by us for other purposes, but must be stored in our log files for 4 weeks for legal reasons.",
+    "ja": "BCLibには、私たちのMODの新しいアップデートが利用可能になった時に通知できる簡易バージョンチェッカーが含まれています。これを行うには、私たちのウェブサーバーの1つからリソースを読み込む必要があります。リクエストの処理には、あなたのIPアドレス（応答の送信先を知る必要があるため）とともに、Minecraftのバージョン（適切なMODバージョンを選択するため）も送信されます。送信されたデータは他の目的で使用・処理されることはありませんが、法的な理由により4週間ログファイルに保存する必要があります。"
+  },
+  "emi.category.bclib.alloying": {
+    "en": "Alloying",
+    "ja": "合金化"
+  },
+  "emi.category.bclib.anvil_0": {
+    "en": "Anvil (Level 0)",
+    "ja": "金床（レベル0）"
+  },
+  "emi.category.bclib.anvil_1": {
+    "en": "Anvil (Level I)",
+    "ja": "金床（レベルI）"
+  },
+  "emi.category.bclib.anvil_2": {
+    "en": "Anvil (Level II)",
+    "ja": "金床（レベルII）"
+  },
+  "emi.category.bclib.anvil_3": {
+    "en": "Anvil (Level III)",
+    "ja": "金床（レベルIII）"
+  },
+  "emi.category.bclib.anvil_4": {
+    "en": "Anvil (Level IV)",
+    "ja": "金床（レベルIV）"
+  },
+  "emi.category.bclib.anvil_5": {
+    "en": "Anvil (Level V)",
+    "ja": "金床（レベルV）"
+  },
+  "generator.bclib.amplified": {
+    "en": "Ampl. & BetterX",
+    "ja": "拡大版 ＆ BetterX"
+  },
+  "generator.bclib.large": {
+    "en": "Large & BetterX",
+    "ja": "巨大 ＆ BetterX"
+  },
+  "generator.bclib.normal": {
+    "en": "BetterX",
+    "ja": "BetterX"
+  },
+  "message.bclib.anvil_damage": {
+    "en": "§cDamage",
+    "ja": "§c損傷"
+  },
+  "message.bclib.bclibmissmatch": {
+    "en": "The Version of BCLib on the server and this client do not match. This will cause problems when playing.\n\nDo you want to automatically download the BCLib-Version from the server? \n\nBCLib will move the old version into a subdirectory of your Mods-Folder and before installing the new one.",
+    "ja": "サーバーとこのクライアントでBCLibのバージョンが一致していません。これによりプレイ中に問題が発生する可能性があります。\n\nサーバーからBCLibのバージョンを自動的にダウンロードしますか？\n\n新しいバージョンをインストールする前に、BCLibは古いバージョンをModsフォルダのサブディレクトリに移動します。"
+  },
+  "message.bclib.confirmrestart": {
+    "en": "The requested content was synchronized. You need to restart Minecraft now.",
+    "ja": "要求されたコンテンツが同期されました。Minecraftを再起動する必要があります。"
+  },
+  "message.bclib.datafixer.error": {
+    "en": "There were errors while repairing the world. This means that this level is probably in an inconsistent state and you should not play it. Please restore your backup and fix the errors below before trying again.",
+    "ja": "ワールドの修復中にエラーが発生しました。このレベルはおそらく不整合な状態にあるため、プレイしないでください。バックアップを復元し、再試行する前に下記のエラーを修正してください。"
+  },
+  "message.bclib.datafixer.progress": {
+    "en": "Applying all Patches to your World.",
+    "ja": "ワールドに全てのパッチを適用しています。"
+  },
+  "message.bclib.datafixer.progress.level": {
+    "en": "Applying Patches to level.dat",
+    "ja": "level.datにパッチを適用しています"
+  },
+  "message.bclib.datafixer.progress.players": {
+    "en": "Fixing Players",
+    "ja": "プレイヤーを修正しています"
+  },
+  "message.bclib.datafixer.progress.reading": {
+    "en": "Reading Data",
+    "ja": "データを読み込んでいます"
+  },
+  "message.bclib.datafixer.progress.regions": {
+    "en": "Repairing all Regions",
+    "ja": "全リージョンを修復しています"
+  },
+  "message.bclib.datafixer.progress.saving": {
+    "en": "Saving Patch State",
+    "ja": "パッチ状態を保存しています"
+  },
+  "message.bclib.datafixer.progress.waitbackup": {
+    "en": "Waiting for Backup to finish. This may take a while!",
+    "ja": "バックアップの完了を待っています。しばらく時間がかかる場合があります！"
+  },
+  "message.bclib.datafixer.progress.worlddata": {
+    "en": "Patching Custom World-Data",
+    "ja": "カスタムワールドデータにパッチを適用しています"
+  },
+  "message.bclib.filesync.progress": {
+    "en": "Syncing File-Content with Server",
+    "ja": "サーバーとファイル内容を同期しています"
+  },
+  "message.bclib.filesync.progress.stage.empty": {
+    "en": "",
+    "ja": ""
+  },
+  "message.bclib.modmissmatch": {
+    "en": "Some Mods on this client do not match the version of Mods on the Server.\n\nMismatching Mods can result in odd game behavior or crashes. Please make sue that you use the same mods as the server.",
+    "ja": "このクライアント上の一部のMODが、サーバー上のMODバージョンと一致していません。\n\nMODの不一致は、ゲームの奇妙な挙動やクラッシュを引き起こす可能性があります。サーバーと同じMODを使用していることを確認してください。"
+  },
+  "message.bclib.syncfiles": {
+    "en": "Some Content on the Server does not match the versions on the client.\nDo you want to replace the selected content with the data from the server?",
+    "ja": "サーバー上の一部のコンテンツがクライアントのバージョンと一致していません。\n選択したコンテンツをサーバーのデータで置き換えますか？"
+  },
+  "message.bclib.syncfiles.configs": {
+    "en": "Synchronize Configs",
+    "ja": "設定を同期"
+  },
+  "message.bclib.syncfiles.delete": {
+    "en": "Delete unneeded",
+    "ja": "不要なものを削除"
+  },
+  "message.bclib.syncfiles.folders": {
+    "en": "Synchronize Folders and Files",
+    "ja": "フォルダとファイルを同期"
+  },
+  "message.bclib.syncfiles.modlist": {
+    "en": "The following shows the state of your installed Mods.\n\nAll Mods that do not exist locally, or have a different version on the Server will be synchronized.",
+    "ja": "以下はインストール済みMODの状態を示しています。\n\nローカルに存在しないMOD、またはサーバーとバージョンが異なるMODは全て同期されます。"
+  },
+  "message.bclib.syncfiles.mods": {
+    "en": "Synchronize Mods",
+    "ja": "MODを同期"
+  },
+  "tag.c.barrel": {
+    "en": "Barrels",
+    "ja": "樽"
+  },
+  "tag.c.furnaces": {
+    "en": "Furnaces",
+    "ja": "かまど"
+  },
+  "tag.c.hammers": {
+    "en": "Hammers",
+    "ja": "ハンマー"
+  },
+  "tag.c.leaves": {
+    "en": "Leaves",
+    "ja": "葉"
+  },
+  "tag.c.saplings": {
+    "en": "Saplings",
+    "ja": "苗木"
+  },
+  "tag.c.soul_ground": {
+    "en": "Soul Ground",
+    "ja": "ソウルグラウンド"
+  },
+  "tag.c.wooden_barrels": {
+    "en": "Wooden Barrels",
+    "ja": "木の樽"
+  },
+  "tag.c.workbench": {
+    "en": "Crafting Tables",
+    "ja": "クラフトテーブル"
+  },
+  "title.bclib.bclibmissmatch": {
+    "en": "Version Mismatch",
+    "ja": "バージョンの不一致"
+  },
+  "title.bclib.confirmrestart": {
+    "en": "Restart Required",
+    "ja": "再起動が必要"
+  },
+  "title.bclib.datafixer.error": {
+    "en": "Errors while fixing World",
+    "ja": "ワールド修正中のエラー"
+  },
+  "title.bclib.datafixer.error.continue": {
+    "en": "Proceed and mark as fixed",
+    "ja": "続行して修正済みとしてマーク"
+  },
+  "title.bclib.datafixer.progress": {
+    "en": "Fixing World",
+    "ja": "ワールドを修正しています"
+  },
+  "title.bclib.filesync.progress": {
+    "en": "File Transfer",
+    "ja": "ファイル転送"
+  },
+  "title.bclib.modmenu.main": {
+    "en": "BCLib Settings",
+    "ja": "BCLib設定"
+  },
+  "title.bclib.modmissmatch": {
+    "en": "Mod Version Conflict",
+    "ja": "MODバージョンの競合"
+  },
+  "title.bclib.progress": {
+    "en": "Progress",
+    "ja": "進捗"
+  },
+  "title.bclib.syncfiles": {
+    "en": "Mismatching Data",
+    "ja": "データの不一致"
+  },
+  "title.bclib.syncfiles.modInfo": {
+    "en": "Mod Info",
+    "ja": "MOD情報"
+  },
+  "title.bclib.syncfiles.modlist": {
+    "en": "Mod Information",
+    "ja": "MOD情報"
+  },
+  "title.bclib.the_end": {
+    "en": "The End",
+    "ja": "ジ・エンド"
+  },
+  "title.bclib.the_nether": {
+    "en": "The Nether",
+    "ja": "ネザー"
+  },
+  "title.config.bclib.client.auto_sync.acceptConfigs": {
+    "en": "Accept incoming Config Files",
+    "ja": "受信した設定ファイルを承認"
+  },
+  "title.config.bclib.client.auto_sync.acceptFiles": {
+    "en": "Accept incoming Files",
+    "ja": "受信したファイルを承認"
+  },
+  "title.config.bclib.client.auto_sync.acceptMods": {
+    "en": "Accept incoming Mods",
+    "ja": "受信したMODを承認"
+  },
+  "title.config.bclib.client.auto_sync.debugHashes": {
+    "en": "Print Auto-Sync Debug-Hashes to Log",
+    "ja": "自動同期デバッグハッシュをログに出力"
+  },
+  "title.config.bclib.client.auto_sync.displayModInfo": {
+    "en": "Display warning when Serverside Mods differ from Client",
+    "ja": "サーバー側のMODがクライアントと異なる場合に警告を表示"
+  },
+  "title.config.bclib.client.auto_sync.enabled": {
+    "en": "Enable Auto-Sync",
+    "ja": "自動同期を有効化"
+  },
+  "title.config.bclib.client.infos.survives_on_hint": {
+    "en": "Show 'Survives On' hint as Tooltip",
+    "ja": "「設置可能な場所」のヒントをツールチップに表示"
+  },
+  "title.config.bclib.client.rendering.FogDensity": {
+    "en": "Fog Density",
+    "ja": "霧の濃さ"
+  },
+  "title.config.bclib.client.rendering.customFogRendering": {
+    "en": "Custom Fog Rendering",
+    "ja": "カスタム霧描画"
+  },
+  "title.config.bclib.client.rendering.netherThickFog": {
+    "en": "Nether Thick Fog",
+    "ja": "ネザーの濃い霧"
+  },
+  "title.config.bclib.client.ui.forceBetterXPreset": {
+    "en": "Use BetterX as Default World-Type",
+    "ja": "BetterXをデフォルトワールドタイプとして使用"
+  },
+  "title.config.bclib.client.ui.preferModrinthForUpdates": {
+    "en": "Prefere Modrinth for Updates",
+    "ja": "アップデートにModrinthを優先"
+  },
+  "title.config.bclib.client.ui.showUpdateInfo": {
+    "en": "Allow Update Reminder Screen",
+    "ja": "アップデートリマインダー画面を許可"
+  },
+  "title.config.bclib.client.ui.suppressExperimentalDialogOnLoad": {
+    "en": "Disable Experimental Warning Screen on Load",
+    "ja": "読み込み時の実験的機能警告画面を無効化"
+  },
+  "title.config.bclib.client.version.check": {
+    "en": "Enable Version Check",
+    "ja": "バージョンチェックを有効化"
+  },
+  "title.config.bclib.generator.options.useOldBiomeGenerator": {
+    "en": "Use legacy 1.17 Biome Generator",
+    "ja": "レガシー1.17バイオームジェネレーターを使用"
+  },
+  "title.config.bclib.main.infos.verbose": {
+    "en": "Verbose Logging",
+    "ja": "詳細ログ"
+  },
+  "title.config.bclib.main.patches.applyPatches": {
+    "en": "Automatically apply patches when loading level",
+    "ja": "レベル読み込み時にパッチを自動適用"
+  },
+  "title.config.bclib.main.patches.repairBiomesOnLoad": {
+    "en": "Fix Biomesource on level load",
+    "ja": "レベル読み込み時にバイオームソースを修正"
+  },
+  "title.link.bclib.discord": {
+    "en": "Discord",
+    "ja": "Discord"
+  },
+  "title.screen.bclib.worldgen.avg_biome_size": {
+    "en": "Average Biome Size (in Chunks)",
+    "ja": "平均バイオームサイズ（チャンク単位）"
+  },
+  "title.screen.bclib.worldgen.barrens_biome_size": {
+    "en": "Barrens",
+    "ja": "不毛地帯"
+  },
+  "title.screen.bclib.worldgen.center_biome_size": {
+    "en": "Central Biomes",
+    "ja": "中央バイオーム"
+  },
+  "title.screen.bclib.worldgen.central_radius": {
+    "en": "Central Void Radius (in Chunks)",
+    "ja": "中央の虚無半径（チャンク単位）"
+  },
+  "title.screen.bclib.worldgen.custom_end_biome_source": {
+    "en": "Use Custom End Biome Source",
+    "ja": "カスタムエンドバイオームソースを使用"
+  },
+  "title.screen.bclib.worldgen.custom_end_terrain": {
+    "en": "Custom End Terrain Generator",
+    "ja": "カスタムエンド地形ジェネレーター"
+  },
+  "title.screen.bclib.worldgen.custom_nether_biome_source": {
+    "en": "Use Custom Nether Biome Source",
+    "ja": "カスタムネザーバイオームソースを使用"
+  },
+  "title.screen.bclib.worldgen.end_void": {
+    "en": "Generate Small Islands",
+    "ja": "小さな島を生成"
+  },
+  "title.screen.bclib.worldgen.land_biome_size": {
+    "en": "Land Biomes",
+    "ja": "陸地バイオーム"
+  },
+  "title.screen.bclib.worldgen.legacy_square": {
+    "en": "Use Legacy Map (1.17)",
+    "ja": "レガシーマップを使用（1.17）"
+  },
+  "title.screen.bclib.worldgen.main": {
+    "en": "World Generator Settings",
+    "ja": "ワールドジェネレーター設定"
+  },
+  "title.screen.bclib.worldgen.nether_amplified": {
+    "en": "Double the Nether Height (Amplified)",
+    "ja": "ネザーの高さを2倍にする（拡大）"
+  },
+  "title.screen.bclib.worldgen.nether_biome_size": {
+    "en": "Biome Size",
+    "ja": "バイオームサイズ"
+  },
+  "title.screen.bclib.worldgen.nether_vertical": {
+    "en": "Generate vertical Biomes",
+    "ja": "垂直バイオームを生成"
+  },
+  "title.screen.bclib.worldgen.nether_vertical_biome_size": {
+    "en": "Biome Height",
+    "ja": "バイオームの高さ"
+  },
+  "title.screen.bclib.worldgen.other": {
+    "en": "Other Settings",
+    "ja": "その他の設定"
+  },
+  "title.screen.bclib.worldgen.void_biome_size": {
+    "en": "Small Island Biomes",
+    "ja": "小さな島バイオーム"
+  },
+  "tooltip.bclib.place_on": {
+    "en": "Survives on: %s",
+    "ja": "設置可能な場所: %s"
+  },
+  "tooltip.bclib.place_underwater": {
+    "en": "Survives under water",
+    "ja": "水中に設置可能"
+  },
+  "tooltip.bclib.place_underwater_depth": {
+    "en": "min. depth: %d",
+    "ja": "最小深度: %d"
+  },
+  "tooltip.bclib.place_underwater_on": {
+    "en": "Survives under water on: %s",
+    "ja": "水中の設置可能な場所: %s"
+  },
+  "tooltip.bclib.pottable_on": {
+    "en": "Pottable on: %s",
+    "ja": "鉢植え可能な場所: %s"
+  },
+  "warning.config.bclib.client.ui.forceBetterXPreset": {
+    "en": "MOST LIKELY YOU WILL WANT TO KEEP THIS OPTION ENABLED.\n",
+    "ja": "ほとんどの場合、このオプションは有効のままにしておくことをお勧めします。\n"
+  }
+}

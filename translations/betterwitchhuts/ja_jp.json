@@ -1,0 +1,18 @@
+{
+  "Use /locate structure betterwitchhuts:witch_hut instead!": {
+    "en": "Use /locate structure betterwitchhuts:witch_hut instead!",
+    "ja": "代わりに /locate structure betterwitchhuts:witch_hut を使用してください！"
+  },
+  "text.autoconfig.betterwitchhuts-fabric-1_20.option.general.disableVanillaWitchHuts": {
+    "en": "Disable Vanilla Witch Huts",
+    "ja": "バニラの魔女の小屋を無効化"
+  },
+  "text.autoconfig.betterwitchhuts-fabric-1_20.option.general.disableVanillaWitchHuts.@Tooltip": {
+    "en": "Whether or not vanilla witch huts should be disabled.",
+    "ja": "バニラの魔女の小屋を無効化するかどうか。"
+  },
+  "text.autoconfig.betterwitchhuts-fabric-1_20.title": {
+    "en": "YUNG's Better Witch Huts",
+    "ja": "YUNG's Better Witch Huts"
+  }
+}

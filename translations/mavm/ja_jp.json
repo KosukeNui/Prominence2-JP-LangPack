@@ -1,0 +1,46 @@
+{
+  "mavapi.mod.mavm": {
+    "en": "MAVM",
+    "ja": "MAVM"
+  },
+  "mavapi.variant.mavm.black": {
+    "en": "Black",
+    "ja": "黒"
+  },
+  "mavapi.variant.mavm.cyanide": {
+    "en": "Cyanide",
+    "ja": "シアナイド"
+  },
+  "mavapi.variant.mavm.glowxolotl": {
+    "en": "Glowxolotl",
+    "ja": "グロウキシロートル"
+  },
+  "mavapi.variant.mavm.golden": {
+    "en": "Golden",
+    "ja": "金色"
+  },
+  "mavapi.variant.mavm.green": {
+    "en": "Green",
+    "ja": "緑"
+  },
+  "mavapi.variant.mavm.lucia": {
+    "en": "Lucia",
+    "ja": "ルシア"
+  },
+  "mavapi.variant.mavm.red": {
+    "en": "Red",
+    "ja": "赤"
+  },
+  "mavapi.variant.mavm.skulk": {
+    "en": "Skulk",
+    "ja": "スカルク"
+  },
+  "mavapi.variant.mavm.white": {
+    "en": "White",
+    "ja": "白"
+  },
+  "mavapi.variant.mavm.wilder": {
+    "en": "Wilder",
+    "ja": "ワイルダー"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "trim_material.minecraft.amethyst": {
+    "en": "Amethyst",
+    "ja": "アメジスト素材"
+  },
+  "trim_material.minecraft.copper": {
+    "en": "Copper",
+    "ja": "銅素材"
+  },
+  "trim_material.minecraft.diamond": {
+    "en": "Diamond",
+    "ja": "ダイヤモンド素材"
+  },
+  "trim_material.minecraft.emerald": {
+    "en": "Emerald",
+    "ja": "エメラルド素材"
+  },
+  "trim_material.minecraft.gold": {
+    "en": "Gold",
+    "ja": "金素材"
+  },
+  "trim_material.minecraft.iron": {
+    "en": "Iron",
+    "ja": "鉄素材"
+  },
+  "trim_material.minecraft.lapis": {
+    "en": "Lapis",
+    "ja": "ラピスラズリ素材"
+  },
+  "trim_material.minecraft.netherite": {
+    "en": "Netherite",
+    "ja": "ネザライト素材"
+  },
+  "trim_material.minecraft.quartz": {
+    "en": "Quartz",
+    "ja": "ネザークォーツ素材"
+  },
+  "trim_material.minecraft.redstone": {
+    "en": "Redstone",
+    "ja": "レッドストーン素材"
+  }
+}

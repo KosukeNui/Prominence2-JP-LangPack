@@ -1,0 +1,326 @@
+{
+  "block.jewelry.deepslate_gem_vein": {
+    "en": "Deepslate Gem Vein",
+    "ja": "深層岩の宝石鉱脈"
+  },
+  "block.jewelry.gem_vein": {
+    "en": "Gem Vein",
+    "ja": "宝石鉱脈"
+  },
+  "block.jewelry.jewelers_kit": {
+    "en": "Jeweler's Kit",
+    "ja": "宝石職人の道具箱"
+  },
+  "block.jewelry.jewelers_kit.hint": {
+    "en": "Workbench for Jeweler Villagers.",
+    "ja": "宝石職人村人用の作業台。"
+  },
+  "entity.minecraft.villager.jeweler": {
+    "en": "Jeweler",
+    "ja": "宝石職人"
+  },
+  "item.jewelry.citrine": {
+    "en": "Citrine",
+    "ja": "シトリン"
+  },
+  "item.jewelry.citrine_necklace": {
+    "en": "Citrine Necklace",
+    "ja": "シトリンのネックレス"
+  },
+  "item.jewelry.citrine_ring": {
+    "en": "Citrine Ring",
+    "ja": "シトリンの指輪"
+  },
+  "item.jewelry.copper_ring": {
+    "en": "Copper Ring",
+    "ja": "銅の指輪"
+  },
+  "item.jewelry.diamond_necklace": {
+    "en": "Diamond Necklace",
+    "ja": "ダイヤモンドのネックレス"
+  },
+  "item.jewelry.emerald_necklace": {
+    "en": "Emerald Necklace",
+    "ja": "エメラルドのネックレス"
+  },
+  "item.jewelry.gold_ring": {
+    "en": "Gold Ring",
+    "ja": "金の指輪"
+  },
+  "item.jewelry.iron_ring": {
+    "en": "Iron Ring",
+    "ja": "鉄の指輪"
+  },
+  "item.jewelry.jade": {
+    "en": "Jade",
+    "ja": "ヒスイ"
+  },
+  "item.jewelry.jade_necklace": {
+    "en": "Jade Necklace",
+    "ja": "ヒスイのネックレス"
+  },
+  "item.jewelry.jade_ring": {
+    "en": "Jade Ring",
+    "ja": "ヒスイの指輪"
+  },
+  "item.jewelry.netherite_citrine_necklace": {
+    "en": "Netherite Citrine Necklace",
+    "ja": "ネザライトシトリンのネックレス"
+  },
+  "item.jewelry.netherite_citrine_ring": {
+    "en": "Netherite Citrine Ring",
+    "ja": "ネザライトシトリンの指輪"
+  },
+  "item.jewelry.netherite_jade_necklace": {
+    "en": "Netherite Jade Necklace",
+    "ja": "ネザライトヒスイのネックレス"
+  },
+  "item.jewelry.netherite_jade_ring": {
+    "en": "Netherite Jade Ring",
+    "ja": "ネザライトヒスイの指輪"
+  },
+  "item.jewelry.netherite_ruby_necklace": {
+    "en": "Netherite Ruby Necklace",
+    "ja": "ネザライトルビーのネックレス"
+  },
+  "item.jewelry.netherite_ruby_ring": {
+    "en": "Netherite Ruby Ring",
+    "ja": "ネザライトルビーの指輪"
+  },
+  "item.jewelry.netherite_sapphire_necklace": {
+    "en": "Netherite Sapphire Necklace",
+    "ja": "ネザライトサファイアのネックレス"
+  },
+  "item.jewelry.netherite_sapphire_ring": {
+    "en": "Netherite Sapphire Ring",
+    "ja": "ネザライトサファイアの指輪"
+  },
+  "item.jewelry.netherite_tanzanite_necklace": {
+    "en": "Netherite Tanzanite Necklace",
+    "ja": "ネザライトタンザナイトのネックレス"
+  },
+  "item.jewelry.netherite_tanzanite_ring": {
+    "en": "Netherite Tanzanite Ring",
+    "ja": "ネザライトタンザナイトの指輪"
+  },
+  "item.jewelry.netherite_topaz_necklace": {
+    "en": "Netherite Topaz Necklace",
+    "ja": "ネザライトトパーズのネックレス"
+  },
+  "item.jewelry.netherite_topaz_ring": {
+    "en": "Netherite Topaz Ring",
+    "ja": "ネザライトトパーズの指輪"
+  },
+  "item.jewelry.ruby": {
+    "en": "Ruby",
+    "ja": "ルビー"
+  },
+  "item.jewelry.ruby_necklace": {
+    "en": "Ruby Necklace",
+    "ja": "ルビーのネックレス"
+  },
+  "item.jewelry.ruby_ring": {
+    "en": "Ruby Ring",
+    "ja": "ルビーの指輪"
+  },
+  "item.jewelry.sapphire": {
+    "en": "Sapphire",
+    "ja": "サファイア"
+  },
+  "item.jewelry.sapphire_necklace": {
+    "en": "Sapphire Necklace",
+    "ja": "サファイアのネックレス"
+  },
+  "item.jewelry.sapphire_ring": {
+    "en": "Sapphire Ring",
+    "ja": "サファイアの指輪"
+  },
+  "item.jewelry.tanzanite": {
+    "en": "Tanzanite",
+    "ja": "タンザナイト"
+  },
+  "item.jewelry.tanzanite_necklace": {
+    "en": "Tanzanite Necklace",
+    "ja": "タンザナイトのネックレス"
+  },
+  "item.jewelry.tanzanite_ring": {
+    "en": "Tanzanite Ring",
+    "ja": "タンザナイトの指輪"
+  },
+  "item.jewelry.topaz": {
+    "en": "Topaz",
+    "ja": "トパーズ"
+  },
+  "item.jewelry.topaz_necklace": {
+    "en": "Topaz Necklace",
+    "ja": "トパーズのネックレス"
+  },
+  "item.jewelry.topaz_ring": {
+    "en": "Topaz Ring",
+    "ja": "トパーズの指輪"
+  },
+  "item.jewelry.unique_arcane_necklace": {
+    "en": "Amulet of Unfettered Magics",
+    "ja": "無拘束の魔法のアミュレット"
+  },
+  "item.jewelry.unique_arcane_necklace.lore": {
+    "en": "The inscriptions glow to brightly to read, maybe something about radiation?",
+    "ja": "刻印が眩しすぎて読めない。もしや放射線か何かだろうか？"
+  },
+  "item.jewelry.unique_arcane_ring": {
+    "en": "Ring of Omnipotence",
+    "ja": "全能の指輪"
+  },
+  "item.jewelry.unique_arcane_ring.lore": {
+    "en": "The energy of the universe flows through this ring.",
+    "ja": "この指輪には宇宙のエネルギーが流れている。"
+  },
+  "item.jewelry.unique_archer_necklace": {
+    "en": "Darnassian Strider Amulet",
+    "ja": "ダーナサスの追跡者のアミュレット"
+  },
+  "item.jewelry.unique_archer_necklace.lore": {
+    "en": "Highborne artifact, passed down through generations.",
+    "ja": "世代を超えて受け継がれてきたハイボーンの遺物。"
+  },
+  "item.jewelry.unique_archer_ring": {
+    "en": "Thalassian Ranger Band",
+    "ja": "サラシアンレンジャーの腕輪"
+  },
+  "item.jewelry.unique_archer_ring.lore": {
+    "en": "Elven craftsmanship at its finest.",
+    "ja": "エルフの匠の技が光る逸品。"
+  },
+  "item.jewelry.unique_attack_necklace": {
+    "en": "Amulet of Torture",
+    "ja": "拷問のアミュレット"
+  },
+  "item.jewelry.unique_attack_necklace.lore": {
+    "en": "The original owner must not have been very popular.",
+    "ja": "元の持ち主はあまり人気者ではなかったに違いない。"
+  },
+  "item.jewelry.unique_attack_ring": {
+    "en": "Ring of Fury",
+    "ja": "憤怒の指輪"
+  },
+  "item.jewelry.unique_attack_ring.lore": {
+    "en": "A shattered piece of onyx, repurposed in a crude way.",
+    "ja": "砕けたオニキスの欠片を、粗雑な方法で作り変えたもの。"
+  },
+  "item.jewelry.unique_dex_necklace": {
+    "en": "Medallion of Disdain",
+    "ja": "軽蔑のメダリオン"
+  },
+  "item.jewelry.unique_dex_necklace.lore": {
+    "en": "Be careful not to choke on your aspirations.",
+    "ja": "自分の野心に喉を詰まらせないよう気をつけろ。"
+  },
+  "item.jewelry.unique_dex_ring": {
+    "en": "Angelista's Revenge",
+    "ja": "アンジェリスタの復讐"
+  },
+  "item.jewelry.unique_dex_ring.lore": {
+    "en": "They won't see you coming, but they'll definitely see you leaving.",
+    "ja": "お前が来ることは見えないだろうが、去っていくことは間違いなく見えるだろう。"
+  },
+  "item.jewelry.unique_fire_necklace": {
+    "en": "Pendant of Sunfire",
+    "ja": "サンファイアの垂れ飾り"
+  },
+  "item.jewelry.unique_fire_necklace.lore": {
+    "en": "A gift from the owner of Magister's Terrace, to the greatest wizards.",
+    "ja": "マギスターズ・テラスの主から、最も偉大な魔導師たちへ贈られた品。"
+  },
+  "item.jewelry.unique_fire_ring": {
+    "en": "Sunflare Signet",
+    "ja": "サンフレアの指輪"
+  },
+  "item.jewelry.unique_fire_ring.lore": {
+    "en": "Delicate elven design, forged in the heart of the Sunwell.",
+    "ja": "サンウェルの中心で鍛えられた、繊細なエルフ風の意匠。"
+  },
+  "item.jewelry.unique_frost_necklace": {
+    "en": "Glacial Shard",
+    "ja": "氷河の欠片"
+  },
+  "item.jewelry.unique_frost_necklace.lore": {
+    "en": "Unusually sharp edges, yet it feels smooth to the touch.",
+    "ja": "異様に鋭い縁を持つが、触れると滑らかに感じる。"
+  },
+  "item.jewelry.unique_frost_ring": {
+    "en": "Permafrost Stone",
+    "ja": "永久凍土の石"
+  },
+  "item.jewelry.unique_frost_ring.lore": {
+    "en": "Times change, but this piece remains.",
+    "ja": "時代は変わっても、この品は変わらず残り続ける。"
+  },
+  "item.jewelry.unique_healing_necklace": {
+    "en": "Adria's Pendant",
+    "ja": "アドリアの垂れ飾り"
+  },
+  "item.jewelry.unique_healing_necklace.lore": {
+    "en": "Holds a piece of the Holy City of Celestis.",
+    "ja": "聖なる都市セレスティスの欠片を宿している。"
+  },
+  "item.jewelry.unique_healing_ring": {
+    "en": "Anett's Embrace",
+    "ja": "アネットの抱擁"
+  },
+  "item.jewelry.unique_healing_ring.lore": {
+    "en": "Approximately priceless.",
+    "ja": "ほぼ値段が付けられないほど貴重。"
+  },
+  "item.jewelry.unique_lightning_necklace": {
+    "en": "Amulet of Unrelenting Storms",
+    "ja": "絶え間なき嵐のアミュレット"
+  },
+  "item.jewelry.unique_lightning_necklace.lore": {
+    "en": "Extracts vacuum energy from an artificial region of subspace-time until it reaches maximum entropy.",
+    "ja": "人工的な亜空間領域から真空エネルギーを抽出し、最大エントロピーに達するまで続ける。"
+  },
+  "item.jewelry.unique_lightning_ring": {
+    "en": "Ring of Unstable Currents",
+    "ja": "不安定な奔流の指輪"
+  },
+  "item.jewelry.unique_lightning_ring.lore": {
+    "en": "Control the uncontrollable!",
+    "ja": "制御不能なものを制御せよ！"
+  },
+  "item.jewelry.unique_soul_necklace": {
+    "en": "Occult Necklace",
+    "ja": "オカルトのネックレス"
+  },
+  "item.jewelry.unique_soul_necklace.lore": {
+    "en": "The attached fangs hint at something truly sinister.",
+    "ja": "付いている牙が、何か本当に邪悪な何かをほのめかしている。"
+  },
+  "item.jewelry.unique_soul_ring": {
+    "en": "Signet of Captured Souls",
+    "ja": "捕らわれし魂の指輪"
+  },
+  "item.jewelry.unique_soul_ring.lore": {
+    "en": "Not to be shattered, the souls inside are kept there for a reason.",
+    "ja": "決して砕いてはならない。中の魂には理由があってそこに留められている。"
+  },
+  "item.jewelry.unique_tank_necklace": {
+    "en": "Sentinel's Amulet",
+    "ja": "センチネルのアミュレット"
+  },
+  "item.jewelry.unique_tank_necklace.lore": {
+    "en": "Bulwark for protectors' heart.",
+    "ja": "守護者の心を守る防壁。"
+  },
+  "item.jewelry.unique_tank_ring": {
+    "en": "Juggernaut Band",
+    "ja": "ジャガーノートの腕輪"
+  },
+  "item.jewelry.unique_tank_ring.lore": {
+    "en": "Lightweight, yet durable. Made out of a titanium.",
+    "ja": "軽量でありながら頑丈。チタンで作られている。"
+  },
+  "itemGroup.jewelry.generic": {
+    "en": "Jewelry",
+    "ja": "Jewelry"
+  }
+}

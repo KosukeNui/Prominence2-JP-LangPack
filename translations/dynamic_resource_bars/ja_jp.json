@@ -1,0 +1,446 @@
+{
+  "bar_behavior.custom": {
+    "en": "Custom",
+    "ja": "カスタム"
+  },
+  "bar_behavior.hidden": {
+    "en": "Hidden",
+    "ja": "非表示"
+  },
+  "bar_behavior.vanilla": {
+    "en": "Vanilla",
+    "ja": "バニラ"
+  },
+  "bar_placement.above_utilities": {
+    "en": "Top Center",
+    "ja": "上部中央"
+  },
+  "bar_placement.air": {
+    "en": "Air",
+    "ja": "空気"
+  },
+  "bar_placement.armor": {
+    "en": "Armor",
+    "ja": "防御力"
+  },
+  "bar_placement.health": {
+    "en": "Health",
+    "ja": "体力"
+  },
+  "bar_placement.hunger": {
+    "en": "Hunger",
+    "ja": "満腹度"
+  },
+  "dynamic_resource_bars.configuration.client.tooltip": {
+    "en": "Client-specific settings for resource bars.",
+    "ja": "リソースバーのクライアント固有設定。"
+  },
+  "dynamic_resource_bars.configuration.section.dynamic.resource.bars.client.toml": {
+    "en": "Client Configuration",
+    "ja": "クライアント設定"
+  },
+  "dynamic_resource_bars.configuration.section.dynamic.resource.bars.client.toml.title": {
+    "en": "Client Configuration",
+    "ja": "クライアント設定"
+  },
+  "dynamic_resource_bars.configuration.textScalingFactor": {
+    "en": "Text Scaling Factor",
+    "ja": "テキスト拡大率"
+  },
+  "dynamic_resource_bars.configuration.textScalingFactor.tooltip": {
+    "en": "The amount to scale the text size rendered on the resource bars.",
+    "ja": "リソースバーに描画されるテキストサイズの拡大率。"
+  },
+  "dynamic_resource_bars.configuration.title": {
+    "en": "Dynamic Resource Bars Configuration",
+    "ja": "Dynamic Resource Bars 設定"
+  },
+  "fill_direction.horizontal": {
+    "en": "Horizontal",
+    "ja": "水平"
+  },
+  "fill_direction.vertical": {
+    "en": "Vertical",
+    "ja": "垂直"
+  },
+  "gui.dynamic_resource_bars.anchor.above_utilities": {
+    "en": "Top Center",
+    "ja": "上部中央"
+  },
+  "gui.dynamic_resource_bars.anchor.air": {
+    "en": "Air",
+    "ja": "空気"
+  },
+  "gui.dynamic_resource_bars.anchor.armor": {
+    "en": "Armor",
+    "ja": "防御力"
+  },
+  "gui.dynamic_resource_bars.anchor.health": {
+    "en": "Health",
+    "ja": "体力"
+  },
+  "gui.dynamic_resource_bars.anchor.hunger": {
+    "en": "Hunger",
+    "ja": "満腹度"
+  },
+  "gui.dynamic_resource_bars.behavior.custom_simple": {
+    "en": "Custom",
+    "ja": "カスタム"
+  },
+  "gui.dynamic_resource_bars.behavior.off": {
+    "en": "Off/Vanilla",
+    "ja": "オフ／バニラ"
+  },
+  "gui.dynamic_resource_bars.behavior.vanilla_simple": {
+    "en": "Vanilla",
+    "ja": "バニラ"
+  },
+  "gui.dynamic_resource_bars.common.off": {
+    "en": "OFF",
+    "ja": "オフ"
+  },
+  "gui.dynamic_resource_bars.common.on": {
+    "en": "ON",
+    "ja": "オン"
+  },
+  "gui.dynamic_resource_bars.config.button.open_hud_editor": {
+    "en": "Open HUD Editor",
+    "ja": "HUDエディターを開く"
+  },
+  "gui.dynamic_resource_bars.config.label.text_color": {
+    "en": "Text Color:",
+    "ja": "テキストの色:"
+  },
+  "gui.dynamic_resource_bars.config.label.text_opacity": {
+    "en": "Max Text Opacity:",
+    "ja": "最大テキスト不透明度:"
+  },
+  "gui.dynamic_resource_bars.config.label.text_size": {
+    "en": "Text Scaling:",
+    "ja": "テキストの拡大率:"
+  },
+  "gui.dynamic_resource_bars.config.tooltip.hud_editor_disabled": {
+    "en": "HUD Settings can only be modified in-game (join a world!)",
+    "ja": "HUD設定はゲーム内でのみ変更できます（ワールドに参加してください！）"
+  },
+  "gui.dynamic_resource_bars.confirm.reset_all.title": {
+    "en": "Reset All Bar Settings?",
+    "ja": "全てのバー設定をリセットしますか？"
+  },
+  "gui.dynamic_resource_bars.confirm.reset_element.line1": {
+    "en": "This will reset all settings for this element.",
+    "ja": "この要素の全ての設定がリセットされます。"
+  },
+  "gui.dynamic_resource_bars.confirm.reset_element.line2": {
+    "en": "WARNING: Resets to MOD DEFAULTS,",
+    "ja": "警告: MODのデフォルト値にリセットされます。"
+  },
+  "gui.dynamic_resource_bars.confirm.reset_element.line3": {
+    "en": "NOT modpack presets - may break presets!",
+    "ja": "モッドパックのプリセットには戻りません - プリセットが崩れる可能性があります！"
+  },
+  "gui.dynamic_resource_bars.confirm.reset_element.title": {
+    "en": "Reset %s?",
+    "ja": "%sをリセットしますか？"
+  },
+  "gui.dynamic_resource_bars.context.anchor_point": {
+    "en": "Anchor Point",
+    "ja": "基準点"
+  },
+  "gui.dynamic_resource_bars.context.fade_when_full": {
+    "en": "Fade When Full: %s",
+    "ja": "満タン時にフェード: %s"
+  },
+  "gui.dynamic_resource_bars.context.fill_direction": {
+    "en": "Fill Direction: %s",
+    "ja": "充填方向: %s"
+  },
+  "gui.dynamic_resource_bars.context.hide_layer": {
+    "en": "Hide Layer",
+    "ja": "レイヤーを隠す"
+  },
+  "gui.dynamic_resource_bars.context.open_settings": {
+    "en": "Resize / Move Layers",
+    "ja": "レイヤーのサイズ変更・移動"
+  },
+  "gui.dynamic_resource_bars.context.reset_element": {
+    "en": "Reset to Default",
+    "ja": "デフォルトにリセット"
+  },
+  "gui.dynamic_resource_bars.context.reset_layer": {
+    "en": "Reset to Default",
+    "ja": "デフォルトにリセット"
+  },
+  "gui.dynamic_resource_bars.context.set_position": {
+    "en": "Set Position",
+    "ja": "位置を設定"
+  },
+  "gui.dynamic_resource_bars.context.set_size_position": {
+    "en": "Set Size/Position",
+    "ja": "サイズ／位置を設定"
+  },
+  "gui.dynamic_resource_bars.context.show_layer": {
+    "en": "Show Layer",
+    "ja": "レイヤーを表示"
+  },
+  "gui.dynamic_resource_bars.context.source_behavior": {
+    "en": "Source/Behavior",
+    "ja": "ソース／挙動"
+  },
+  "gui.dynamic_resource_bars.context.status.hidden": {
+    "en": "HIDDEN",
+    "ja": "非表示"
+  },
+  "gui.dynamic_resource_bars.context.status.shown": {
+    "en": "SHOWN",
+    "ja": "表示"
+  },
+  "gui.dynamic_resource_bars.context.text_align": {
+    "en": "Text Align: %s",
+    "ja": "テキスト配置: %s"
+  },
+  "gui.dynamic_resource_bars.context.text_behavior": {
+    "en": "Text: %s",
+    "ja": "テキスト: %s"
+  },
+  "gui.dynamic_resource_bars.element.air": {
+    "en": "Air Bar",
+    "ja": "空気バー"
+  },
+  "gui.dynamic_resource_bars.element.armor": {
+    "en": "Armor Bar",
+    "ja": "防御力バー"
+  },
+  "gui.dynamic_resource_bars.element.health": {
+    "en": "Health Bar",
+    "ja": "体力バー"
+  },
+  "gui.dynamic_resource_bars.element.mana": {
+    "en": "Mana Bar",
+    "ja": "マナバー"
+  },
+  "gui.dynamic_resource_bars.element.stamina": {
+    "en": "Stamina Bar",
+    "ja": "スタミナバー"
+  },
+  "gui.dynamic_resource_bars.hud_editor.button.reset_all_bars": {
+    "en": "Reset All Bars to Default",
+    "ja": "全バーをデフォルトにリセット"
+  },
+  "gui.dynamic_resource_bars.hud_editor.button.reset_element": {
+    "en": "Reset Element",
+    "ja": "要素をリセット"
+  },
+  "gui.dynamic_resource_bars.hud_editor.button.resize_bar": {
+    "en": "Change Sizes",
+    "ja": "サイズを変更"
+  },
+  "gui.dynamic_resource_bars.hud_editor.button.stop_resizing_bar": {
+    "en": "Stop Resizing",
+    "ja": "サイズ変更を終了"
+  },
+  "gui.dynamic_resource_bars.hud_editor.help.focus.line1": {
+    "en": "Click and Drag Sub-Elements to move or resize.",
+    "ja": "クリック＆ドラッグでサブ要素を移動・サイズ変更できます。"
+  },
+  "gui.dynamic_resource_bars.hud_editor.help.focus.line2": {
+    "en": "Right click sub-elements for additional settings.",
+    "ja": "サブ要素を右クリックすると追加設定が表示されます。"
+  },
+  "gui.dynamic_resource_bars.hud_editor.help.focus.line3": {
+    "en": "ESC to save settings and close editor.",
+    "ja": "ESCキーで設定を保存してエディターを閉じます。"
+  },
+  "gui.dynamic_resource_bars.hud_editor.help.main.line1": {
+    "en": "Click and drag bars to move. ESC to save & exit.",
+    "ja": "クリック＆ドラッグでバーを移動。ESCで保存＆終了。"
+  },
+  "gui.dynamic_resource_bars.hud_editor.help.main.line2": {
+    "en": "Right-click a bar to see additional settings.",
+    "ja": "バーを右クリックすると追加設定が表示されます。"
+  },
+  "gui.dynamic_resource_bars.hud_editor.help.main.line3": {
+    "en": "Press [Tab] to cycle between elements.",
+    "ja": "【Tab】キーで要素を切り替えます。"
+  },
+  "gui.dynamic_resource_bars.hud_editor.help.main.line4": {
+    "en": "Arrow Keys to move, Shift+Arrow Keys to resize.",
+    "ja": "矢印キーで移動、シフト+矢印キーでサイズ変更。"
+  },
+  "gui.dynamic_resource_bars.hud_editor.title_focused": {
+    "en": "%s Settings",
+    "ja": "%s 設定"
+  },
+  "gui.dynamic_resource_bars.hud_editor.title_main": {
+    "en": "HUD Element Editor",
+    "ja": "HUD要素エディター"
+  },
+  "gui.dynamic_resource_bars.hud_editor.tooltip.air_tied_to_stamina": {
+    "en": "Air behavior is linked to Stamina on Fabric 1.20.1",
+    "ja": "Fabric 1.20.1では空気の挙動はスタミナと連動します"
+  },
+  "gui.dynamic_resource_bars.hud_editor.tooltip.no_mana_provider": {
+    "en": "No compatible mana-providing mods are currently installed",
+    "ja": "現在、互換性のあるマナ提供MODがインストールされていません"
+  },
+  "gui.dynamic_resource_bars.mana_behavior.ars_nouveau": {
+    "en": "Ars Nouveau",
+    "ja": "Ars Nouveau"
+  },
+  "gui.dynamic_resource_bars.mana_behavior.irons_spellbooks": {
+    "en": "Iron's Spellbooks",
+    "ja": "Iron's Spellbooks"
+  },
+  "gui.dynamic_resource_bars.mana_behavior.mana_attributes": {
+    "en": "Mana Attributes",
+    "ja": "マナ属性"
+  },
+  "gui.dynamic_resource_bars.mana_behavior.off": {
+    "en": "Off",
+    "ja": "オフ"
+  },
+  "gui.dynamic_resource_bars.mana_behavior.rpg_mana": {
+    "en": "RPGMana",
+    "ja": "RPGMana"
+  },
+  "gui.dynamic_resource_bars.mana_format": {
+    "en": "Mana: %s",
+    "ja": "マナ: %s"
+  },
+  "gui.dynamic_resource_bars.manual.height": {
+    "en": "Height:",
+    "ja": "高さ:"
+  },
+  "gui.dynamic_resource_bars.manual.width": {
+    "en": "Width:",
+    "ja": "幅:"
+  },
+  "gui.dynamic_resource_bars.manual.x_offset": {
+    "en": "X Offset:",
+    "ja": "Xオフセット:"
+  },
+  "gui.dynamic_resource_bars.manual.y_offset": {
+    "en": "Y Offset:",
+    "ja": "Yオフセット:"
+  },
+  "gui.dynamic_resource_bars.manual_position.title": {
+    "en": "Manual Position Offsets",
+    "ja": "手動位置オフセット"
+  },
+  "gui.dynamic_resource_bars.manual_size_position.title": {
+    "en": "Manual Size/Position",
+    "ja": "手動サイズ／位置"
+  },
+  "gui.dynamic_resource_bars.merge_mount_health": {
+    "en": "Merge Mount Health",
+    "ja": "騎乗動物の体力を統合"
+  },
+  "gui.dynamic_resource_bars.resize.label.background_height": {
+    "en": "Background Height:",
+    "ja": "背景の高さ:"
+  },
+  "gui.dynamic_resource_bars.resize.label.background_width": {
+    "en": "Background Width:",
+    "ja": "背景の幅:"
+  },
+  "gui.dynamic_resource_bars.resize.label.background_x_offset": {
+    "en": "Background X Offset:",
+    "ja": "背景のXオフセット:"
+  },
+  "gui.dynamic_resource_bars.resize.label.background_y_offset": {
+    "en": "Background Y Offset:",
+    "ja": "背景のYオフセット:"
+  },
+  "gui.dynamic_resource_bars.resize.label.bar_height": {
+    "en": "Bar Height (Max 32):",
+    "ja": "バーの高さ（最大32）:"
+  },
+  "gui.dynamic_resource_bars.resize.label.bar_width": {
+    "en": "Bar Width (Max 256):",
+    "ja": "バーの幅（最大256）:"
+  },
+  "gui.dynamic_resource_bars.resize.label.overlay_height": {
+    "en": "Overlay Height:",
+    "ja": "オーバーレイの高さ:"
+  },
+  "gui.dynamic_resource_bars.resize.label.overlay_width": {
+    "en": "Overlay Width:",
+    "ja": "オーバーレイの幅:"
+  },
+  "gui.dynamic_resource_bars.resize.title_format": {
+    "en": "Resize: %s",
+    "ja": "サイズ変更: %s"
+  },
+  "gui.dynamic_resource_bars.stamina_bar_behavior.food": {
+    "en": "Hunger",
+    "ja": "満腹度"
+  },
+  "gui.dynamic_resource_bars.stamina_bar_behavior.off": {
+    "en": "Off",
+    "ja": "オフ"
+  },
+  "gui.dynamic_resource_bars.stamina_bar_behavior.stamina_attributes": {
+    "en": "Stamina Attributes",
+    "ja": "スタミナ属性"
+  },
+  "gui.dynamic_resource_bars.stamina_format": {
+    "en": "Stamina: %s",
+    "ja": "スタミナ: %s"
+  },
+  "gui.dynamic_resource_bars.stamina_source.food": {
+    "en": "Hunger",
+    "ja": "満腹度"
+  },
+  "gui.dynamic_resource_bars.stamina_source.stamina_attributes": {
+    "en": "Stamina Attributes",
+    "ja": "スタミナ属性"
+  },
+  "gui.dynamic_resource_bars.subelement.absorption_text": {
+    "en": "Absorption Text",
+    "ja": "衝撃吸収テキスト"
+  },
+  "gui.dynamic_resource_bars.subelement.background": {
+    "en": "Background",
+    "ja": "背景"
+  },
+  "gui.dynamic_resource_bars.subelement.bar_main": {
+    "en": "Main Bar",
+    "ja": "メインバー"
+  },
+  "gui.dynamic_resource_bars.subelement.foreground": {
+    "en": "Foreground Overlay",
+    "ja": "前面オーバーレイ"
+  },
+  "gui.dynamic_resource_bars.subelement.icon": {
+    "en": "Icon",
+    "ja": "アイコン"
+  },
+  "gui.dynamic_resource_bars.subelement.text": {
+    "en": "Text",
+    "ja": "テキスト"
+  },
+  "horizontal_alignment.center": {
+    "en": "Center",
+    "ja": "中央"
+  },
+  "horizontal_alignment.left": {
+    "en": "Left",
+    "ja": "左"
+  },
+  "horizontal_alignment.right": {
+    "en": "Right",
+    "ja": "右"
+  },
+  "text_behavior.always": {
+    "en": "Always",
+    "ja": "常に表示"
+  },
+  "text_behavior.never": {
+    "en": "Never",
+    "ja": "表示しない"
+  },
+  "text_behavior.when_not_full": {
+    "en": "When Not Full",
+    "ja": "満タンでない時のみ"
+  }
+}

@@ -1,0 +1,814 @@
+{
+  "bettertrims.config_not_synced.desc": {
+    "en": "You do not have permission to alter the server config.",
+    "ja": "サーバー設定を変更する権限がありません。"
+  },
+  "bettertrims.config_not_synced.title": {
+    "en": "§cConfig Not Synced",
+    "ja": "§c設定が未同期"
+  },
+  "bettertrims.config_synced.desc": {
+    "en": "Successfully synced config with server.",
+    "ja": "サーバーとの設定同期に成功しました。"
+  },
+  "bettertrims.config_synced.title": {
+    "en": "§aConfig Synced",
+    "ja": "§a設定を同期しました"
+  },
+  "bettertrims.effect.amethyst.tooltip": {
+    "en": "Stronger Potion Effects",
+    "ja": "ポーション効果を強化"
+  },
+  "bettertrims.effect.chorus_fruit.tooltip": {
+    "en": "Dodge End Attacks",
+    "ja": "エンドの攻撃を回避"
+  },
+  "bettertrims.effect.coal.tooltip": {
+    "en": "Faster Furnances",
+    "ja": "かまどが速くなる"
+  },
+  "bettertrims.effect.copper.tooltip": {
+    "en": "Swim Faster",
+    "ja": "泳ぐのが速くなる"
+  },
+  "bettertrims.effect.diamond.tooltip": {
+    "en": "Harder To Kill",
+    "ja": "倒されにくくなる"
+  },
+  "bettertrims.effect.dragon_breath.tooltip": {
+    "en": "Share Potion Effects",
+    "ja": "ポーション効果を共有"
+  },
+  "bettertrims.effect.echo_shard.tooltip": {
+    "en": "Harder To Detect",
+    "ja": "見つかりにくくなる"
+  },
+  "bettertrims.effect.emerald.tooltip": {
+    "en": "Villagers Like You",
+    "ja": "村人に好かれる"
+  },
+  "bettertrims.effect.enchanted_golden_apple.tooltip": {
+    "en": "Gain Absorption Over Time",
+    "ja": "時間経過で衝撃吸収を得る"
+  },
+  "bettertrims.effect.ender_pearl.tooltip": {
+    "en": "Dodge Attacks",
+    "ja": "攻撃を回避"
+  },
+  "bettertrims.effect.fire_charge.tooltip": {
+    "en": "Hot To The Touch",
+    "ja": "触れると熱い"
+  },
+  "bettertrims.effect.glowstone_dust.tooltip": {
+    "en": "Stronger Potion Effects",
+    "ja": "ポーション効果を強化"
+  },
+  "bettertrims.effect.gold.tooltip": {
+    "en": "Piglins Ignore You",
+    "ja": "ピグリンに無視される"
+  },
+  "bettertrims.effect.iron.tooltip": {
+    "en": "Mine Faster",
+    "ja": "採掘が速くなる"
+  },
+  "bettertrims.effect.lapis.tooltip": {
+    "en": "More Enchantable",
+    "ja": "エンチャントされやすくなる"
+  },
+  "bettertrims.effect.leather.tooltip": {
+    "en": "Bigger Strides",
+    "ja": "歩幅が大きくなる"
+  },
+  "bettertrims.effect.nether_brick.tooltip": {
+    "en": "One With The Fortress",
+    "ja": "ネザー要塞と一体化"
+  },
+  "bettertrims.effect.netherite.tooltip": {
+    "en": "Fire Resistant",
+    "ja": "耐火性能"
+  },
+  "bettertrims.effect.platinum.tooltip": {
+    "en": "Illagers Ignore You",
+    "ja": "イリジャーに無視される"
+  },
+  "bettertrims.effect.prismarine_shard.tooltip": {
+    "en": "Guardians Ignore You",
+    "ja": "ガーディアンに無視される"
+  },
+  "bettertrims.effect.quartz.tooltip": {
+    "en": "Gain More Experience",
+    "ja": "経験値をより多く得る"
+  },
+  "bettertrims.effect.rabbit_hide.tooltip": {
+    "en": "Animals Do Not Fear You",
+    "ja": "動物に恐れられない"
+  },
+  "bettertrims.effect.redstone.tooltip": {
+    "en": "Move Faster",
+    "ja": "移動が速くなる"
+  },
+  "bettertrims.effect.silver.tooltip": {
+    "en": "Stronger At Night",
+    "ja": "夜に強くなる"
+  },
+  "bettertrims.effect.slime_ball.tooltip": {
+    "en": "Kinetic Absorper",
+    "ja": "衝撃吸収体"
+  },
+  "bettertrims.new_config.desc": {
+    "en": "The server config was updated, clearing local changes.",
+    "ja": "サーバー設定が更新されたため、ローカルの変更をクリアしました。"
+  },
+  "bettertrims.new_config.title": {
+    "en": "§bNew Config",
+    "ja": "§b新しい設定"
+  },
+  "bettertrims.website": {
+    "en": "My Website",
+    "ja": "私のウェブサイト"
+  },
+  "bettertrims.yacl.category.added_vanilla": {
+    "en": "Vanilla+",
+    "ja": "バニラ+"
+  },
+  "bettertrims.yacl.category.game": {
+    "en": "Game",
+    "ja": "ゲーム"
+  },
+  "bettertrims.yacl.category.modded": {
+    "en": "Modded",
+    "ja": "MOD"
+  },
+  "bettertrims.yacl.category.toggles": {
+    "en": "Toggles",
+    "ja": "オン・オフ"
+  },
+  "bettertrims.yacl.category.vanilla": {
+    "en": "Vanilla",
+    "ja": "バニラ"
+  },
+  "bettertrims.yacl.description.added_vanilla": {
+    "en": "Settings that affect added vanilla trim effects. All effects are per piece of trim and stack additively.",
+    "ja": "追加されたバニラトリム効果に影響する設定。全ての効果はトリム1枚ごとに加算される。"
+  },
+  "bettertrims.yacl.description.amethyst.potion.duration.modify.chance": {
+    "en": "The percent chance every second that a positive potion effect will not tick down, or a negative potion effect will tick down twice.",
+    "ja": "毎秒、良いポーション効果の残り時間が減らなくなる、または悪いポーション効果の残り時間が2倍速く減る確率。"
+  },
+  "bettertrims.yacl.description.chorus.fruit.dodge.chance": {
+    "en": "The percent chance that an attack from an End mob will be dodged, and the player will be teleported a short distance away.",
+    "ja": "エンドのモブからの攻撃を回避し、プレイヤーが少し離れた場所にテレポートする確率。"
+  },
+  "bettertrims.yacl.description.coal.effects.disable.effect.to.reduce.lag": {
+    "en": "If true, the effect of coal will be disabled to reduce lag. You may wish to do this if you have a lot of furnaces loaded at once.",
+    "ja": "trueの場合、ラグを軽減するために石炭の効果を無効化する。かまどを大量に同時稼働させている場合に有効。"
+  },
+  "bettertrims.yacl.description.coal.effects.furnace.speed.increase": {
+    "en": "How many extra times furnaces will process their items per tick. A value of 1 will double the speed, 2 will triple the speed, etc.",
+    "ja": "かまどが1tickあたり追加でアイテムを処理する回数。1で速度が2倍、2で3倍になる。"
+  },
+  "bettertrims.yacl.description.coal.effects.player.detection.radius": {
+    "en": "The radius in blocks that the furnace will check for players wearing a coal trim. Higher values may cause more lag.",
+    "ja": "かまどが石炭トリムを装備したプレイヤーを検知するブロック半径。値を大きくするとラグが増える可能性がある。"
+  },
+  "bettertrims.yacl.description.copper.swim.speed.increase": {
+    "en": "The additional velocity applied to the player when swimming, may not stack with other swim speed increases.",
+    "ja": "泳ぐ際にプレイヤーに追加される速度。他の水泳速度上昇効果とは重複しない場合がある。"
+  },
+  "bettertrims.yacl.description.diamond.damage.reduction": {
+    "en": "The percent of damage that is reduced when the player is hit.",
+    "ja": "プレイヤーが被弾した際に軽減されるダメージの割合。"
+  },
+  "bettertrims.yacl.description.dragon.breath.radius": {
+    "en": "The radius in blocks that the dragon breath will share potion effects with other entities.",
+    "ja": "ドラゴンブレスが他のエンティティとポーション効果を共有するブロック半径。"
+  },
+  "bettertrims.yacl.description.echo.shard.vibration.distance.reduction": {
+    "en": "The number of blocks that the vibration effects created by the wearer of an echo shard trim will be reduced by.",
+    "ja": "残響の破片トリムの装備者が発する振動効果が減少するブロック数。"
+  },
+  "bettertrims.yacl.description.emerald.villager.discount": {
+    "en": "The percent discount that villagers will give you when trading.",
+    "ja": "取引時に村人が与えてくれる割引率。"
+  },
+  "bettertrims.yacl.description.enable.amethyst": {
+    "en": "Whether or not Amethyst effects are enabled.",
+    "ja": "アメジスト効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.chorus.fruit": {
+    "en": "Whether or not Chorus Fruit effects are enabled.",
+    "ja": "コーラスフルーツ効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.coal": {
+    "en": "Whether or not Coal effects are enabled.",
+    "ja": "石炭効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.copper": {
+    "en": "Whether or not Copper effects are enabled.",
+    "ja": "銅効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.diamond": {
+    "en": "Whether or not Diamond effects are enabled.",
+    "ja": "ダイヤモンド効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.dragons.breath": {
+    "en": "Whether or not Dragon's Breath effects are enabled.",
+    "ja": "ドラゴンブレス効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.echo.shard": {
+    "en": "Whether or not Echo Shard effects are enabled.",
+    "ja": "残響の破片効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.emerald": {
+    "en": "Whether or not Emerald effects are enabled.",
+    "ja": "エメラルド効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.enchanted.golden.apple": {
+    "en": "Whether or not Enchanted Golden Apple effects are enabled.",
+    "ja": "エンチャントされた金のリンゴ効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.ender.pearl": {
+    "en": "Whether or not Ender Pearl effects are enabled.",
+    "ja": "エンダーパール効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.fire.charge": {
+    "en": "Whether or not Fire Charge effects are enabled.",
+    "ja": "火炎弾効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.glowstone.dust": {
+    "en": "Whether or not Glowstone Dust effects are enabled.",
+    "ja": "グロウストーンダスト効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.gold": {
+    "en": "Whether or not Gold effects are enabled.",
+    "ja": "金効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.iron": {
+    "en": "Whether or not Iron effects are enabled.",
+    "ja": "鉄効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.lapis": {
+    "en": "Whether or not Lapis effects are enabled.",
+    "ja": "ラピスラズリ効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.leather": {
+    "en": "Whether or not Leather effects are enabled.",
+    "ja": "レザー効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.nether.brick": {
+    "en": "Whether or not Nether Brick effects are enabled.",
+    "ja": "ネザーレンガ効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.netherite": {
+    "en": "Whether or not Netherite effects are enabled.",
+    "ja": "ネザライト効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.platinum": {
+    "en": "Whether or not Platinum effects are enabled.",
+    "ja": "プラチナ効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.prismarine.shard": {
+    "en": "Whether or not Prismarine Shard effects are enabled.",
+    "ja": "プリズマリンの欠片効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.quartz": {
+    "en": "Whether or not Quartz effects are enabled.",
+    "ja": "クォーツ効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.rabbit.hide": {
+    "en": "Whether or not Rabbit Hide effects are enabled.",
+    "ja": "ウサギの皮効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.redstone": {
+    "en": "Whether or not Redstone effects are enabled.",
+    "ja": "レッドストーン効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.silver": {
+    "en": "Whether or not Silver effects are enabled.",
+    "ja": "シルバー効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enable.slime.ball": {
+    "en": "Whether or not Slime Ball effects are enabled.",
+    "ja": "スライムボール効果を有効にするかどうか。"
+  },
+  "bettertrims.yacl.description.enchanted.golden.apple.effects.absorption.amount": {
+    "en": "The amount of absorption that will be given to the player when the absorption delay is reached.",
+    "ja": "衝撃吸収付与間隔に達した時にプレイヤーへ与えられる衝撃吸収の量。"
+  },
+  "bettertrims.yacl.description.enchanted.golden.apple.effects.absorption.delay": {
+    "en": "The number of ticks between absorption effects being given to the player.",
+    "ja": "プレイヤーへ衝撃吸収効果が付与される間隔（tick数）。"
+  },
+  "bettertrims.yacl.description.enchanted.golden.apple.effects.absorption.delay.reduction": {
+    "en": "The number of ticks that will be subtracted from the absorption delay per piece of trim. With 4 pieces of trim at the default values, the absorption delay will be 200 ticks (20s).",
+    "ja": "トリム1枚ごとに衝撃吸収付与間隔から差し引かれるtick数。デフォルト値でトリム4枚装備時、付与間隔は200tick（20秒）になる。"
+  },
+  "bettertrims.yacl.description.enchanted.golden.apple.effects.max.absorption": {
+    "en": "The maximum amount of absorption that can be given to the player by the trim.",
+    "ja": "トリムによってプレイヤーに与えられる衝撃吸収の最大量。"
+  },
+  "bettertrims.yacl.description.ender.pearl.effects.dodge.chance": {
+    "en": "The percent chance that any damage will be dodged, which will cause the player to teleport a short distance away.",
+    "ja": "あらゆるダメージを回避し、プレイヤーが少し離れた場所にテレポートする確率。"
+  },
+  "bettertrims.yacl.description.ender.pearl.effects.water.damages.user": {
+    "en": "Whether or not the wearer will take damage when in water or rain.",
+    "ja": "装備者が水中や雨天時にダメージを受けるかどうか。"
+  },
+  "bettertrims.yacl.description.fire.charge.fire.duration": {
+    "en": "The number of seconds that fire will be applied to the target when struck, or to the attacker when the wearer is attacked.",
+    "ja": "命中した対象、または装備者が攻撃を受けた際に攻撃者に炎上効果を与える秒数。"
+  },
+  "bettertrims.yacl.description.game": {
+    "en": "Settings that affect the game as a whole and are unrelated to any specific effect.",
+    "ja": "特定の効果とは関係のない、ゲーム全体に影響する設定。"
+  },
+  "bettertrims.yacl.description.glowstone.potion.amplifier.increase.chance": {
+    "en": "The percent chance that a positive potion effect will be amplified when applied to the wearer.",
+    "ja": "装備者に良いポーション効果が適用される際、効果が増幅される確率。"
+  },
+  "bettertrims.yacl.description.gold.effects.pieces.for.piglins.ignore": {
+    "en": "The number of pieces of gold trim that must be worn for piglins to ignore the player.",
+    "ja": "ピグリンにプレイヤーを無視させるために必要な金トリムの装備枚数。"
+  },
+  "bettertrims.yacl.description.gold.effects.piglins.ignore": {
+    "en": "Whether or not piglins will ignore the player.",
+    "ja": "ピグリンがプレイヤーを無視するかどうか。"
+  },
+  "bettertrims.yacl.description.iron.mining.speed.increase": {
+    "en": "The flat increase in mining speed. When wearing 4 trims, a player with haste 2 and a netherite pickaxe with efficiency 5 will mine deepslate instantly.",
+    "ja": "採掘速度の固定上昇値。トリム4枚装備時、ヘイスト2＋効率5のネザライトツルハシを持つプレイヤーは深層岩を瞬時に採掘できる。"
+  },
+  "bettertrims.yacl.description.lapis.enchantability": {
+    "en": "Adds this value to the enchantability of the item which improves the chance of getting more, and better enchantments.",
+    "ja": "アイテムのエンチャント効果にこの値を加算し、より多く・より良いエンチャントが付く確率を上げる。"
+  },
+  "bettertrims.yacl.description.leather.step.height.increase": {
+    "en": "The number of additional blocks that the player can step up without jumping (vanilla is 0.6).",
+    "ja": "ジャンプせずに登れる追加ブロック数（バニラは0.6）。"
+  },
+  "bettertrims.yacl.description.modded": {
+    "en": "Settings that affect modded trim effects. All effects are per piece of trim and stack additively.",
+    "ja": "MOD追加トリム効果に影響する設定。全ての効果はトリム1枚ごとに加算される。"
+  },
+  "bettertrims.yacl.description.nether.brick.effects.blazes.ignore": {
+    "en": "Whether or not blazes will ignore the player.",
+    "ja": "ブレイズがプレイヤーを無視するかどうか。"
+  },
+  "bettertrims.yacl.description.nether.brick.effects.pieces.for.blazes.ignore": {
+    "en": "The number of pieces of nether brick trim that must be worn for blazes to ignore the player.",
+    "ja": "ブレイズにプレイヤーを無視させるために必要なネザーレンガトリムの装備枚数。"
+  },
+  "bettertrims.yacl.description.nether.brick.effects.pieces.for.piglins.enrage": {
+    "en": "The number of pieces of nether brick trim that must be worn for piglins to become enraged.",
+    "ja": "ピグリンを激怒させるために必要なネザーレンガトリムの装備枚数。"
+  },
+  "bettertrims.yacl.description.nether.brick.effects.pieces.for.wither.skeletons.ignore": {
+    "en": "The number of pieces of nether brick trim that must be worn for wither skeletons to ignore the player.",
+    "ja": "ウィザースケルトンにプレイヤーを無視させるために必要なネザーレンガトリムの装備枚数。"
+  },
+  "bettertrims.yacl.description.nether.brick.effects.piglins.enrage": {
+    "en": "Whether or not piglins will become enraged when the player wears nether brick trim, regardless of whether or not they are wearing gold.",
+    "ja": "金を装備していなくても、ネザーレンガトリムを装備するとピグリンが激怒するかどうか。"
+  },
+  "bettertrims.yacl.description.nether.brick.effects.wither.skeletons.ignore": {
+    "en": "Whether or not wither skeletons will ignore the player.",
+    "ja": "ウィザースケルトンがプレイヤーを無視するかどうか。"
+  },
+  "bettertrims.yacl.description.netherite.fire.resistance": {
+    "en": "The percent of fire damage that is reduced when the player is on fire or in lava. If the reduction is greater than 100%, the player will not take any damage.",
+    "ja": "プレイヤーが炎上中または溶岩内にいる時に軽減される炎ダメージの割合。100%を超える場合、一切ダメージを受けない。"
+  },
+  "bettertrims.yacl.description.platinum.effects.illagers.ignore": {
+    "en": "Whether or not illagers will ignore the player.",
+    "ja": "イリジャーがプレイヤーを無視するかどうか。"
+  },
+  "bettertrims.yacl.description.platinum.effects.pieces.for.illagers.ignore": {
+    "en": "The number of pieces of platinum trim that must be worn for illagers to ignore the player.",
+    "ja": "イリジャーにプレイヤーを無視させるために必要なプラチナトリムの装備枚数。"
+  },
+  "bettertrims.yacl.description.prismarine.shard.effects.guardians.ignore": {
+    "en": "Whether or not guardians will ignore the player.",
+    "ja": "ガーディアンがプレイヤーを無視するかどうか。"
+  },
+  "bettertrims.yacl.description.prismarine.shard.effects.mining.fatigue.immunity": {
+    "en": "Whether or not the player will be immune to the mining fatigue effect applied by Elder Guardians.",
+    "ja": "エルダーガーディアンによる採掘速度低下効果に対する免疫を得るかどうか。"
+  },
+  "bettertrims.yacl.description.prismarine.shard.effects.pieces.for.guardians.ignore": {
+    "en": "The number of pieces of prismarine shard trim that must be worn for guardians to ignore the player.",
+    "ja": "ガーディアンにプレイヤーを無視させるために必要なプリズマリンの欠片トリムの装備枚数。"
+  },
+  "bettertrims.yacl.description.prismarine.shard.effects.pieces.for.mining.fatigue.immunity": {
+    "en": "The number of pieces of prismarine shard trim that must be worn for the player to be immune to the mining fatigue effect applied by Elder Guardians.",
+    "ja": "エルダーガーディアンの採掘速度低下効果への免疫を得るために必要なプリズマリンの欠片トリムの装備枚数。"
+  },
+  "bettertrims.yacl.description.quartz.experience.bonus": {
+    "en": "The percent increase in experience gained when picking up experience orbs.",
+    "ja": "経験値オーブを取得した際に得られる経験値の増加割合。"
+  },
+  "bettertrims.yacl.description.redstone.movement.speed.increase": {
+    "en": "The percent increase in movement speed when walking, sprinting or flying.",
+    "ja": "歩行・スプリント・飛行時の移動速度の増加割合。"
+  },
+  "bettertrims.yacl.description.silver.effects.apply.in.fixed.time": {
+    "en": "Whether or not the silver effects will be applied in dimensions with a fixed time. If false, the effects will only be applied in dimensions with a day/night cycle.",
+    "ja": "時間が固定されたディメンションでもシルバーの効果を適用するかどうか。falseの場合、昼夜サイクルのあるディメンションでのみ効果が適用される。"
+  },
+  "bettertrims.yacl.description.silver.effects.attack.damage": {
+    "en": "The flat amount of damage that will be added to the wearer's attacks at night.",
+    "ja": "夜間、装備者の攻撃に追加される固定ダメージ量。"
+  },
+  "bettertrims.yacl.description.silver.effects.attack.speed": {
+    "en": "The flat amount of attack speed that will be added to the wearer's attacks at night.",
+    "ja": "夜間、装備者の攻撃に追加される固定攻撃速度量。"
+  },
+  "bettertrims.yacl.description.silver.effects.damage.reduction": {
+    "en": "The percent of damage that is reduced when the wearer is hit at night.",
+    "ja": "夜間、装備者が被弾した際に軽減されるダメージの割合。"
+  },
+  "bettertrims.yacl.description.silver.effects.improve.vision": {
+    "en": "The percent increase in vision that will be granted to the wearer at night.",
+    "ja": "夜間、装備者に与えられる視界の向上割合。"
+  },
+  "bettertrims.yacl.description.silver.effects.jump.height": {
+    "en": "The percent increase in jump height that will be given to the wearer at night.",
+    "ja": "夜間、装備者に与えられる跳躍力の増加割合。"
+  },
+  "bettertrims.yacl.description.silver.effects.movement.speed": {
+    "en": "The percent increase in movement speed that will be given to the wearer at night.",
+    "ja": "夜間、装備者に与えられる移動速度の増加割合。"
+  },
+  "bettertrims.yacl.description.slime.ball.effects.bounce": {
+    "en": "Whether or not the wearer will bounce when they land. Only applies when the player is wearing slime-trimmed boots and will negate all fall damage.",
+    "ja": "着地時にバウンドするかどうか。スライムトリム入りのブーツを装備している場合のみ適用され、落下ダメージを全て無効化する。"
+  },
+  "bettertrims.yacl.description.slime.ball.effects.fall.damage.reduction": {
+    "en": "The percent of fall damage that is reduced when the player lands.",
+    "ja": "着地時に軽減される落下ダメージの割合。"
+  },
+  "bettertrims.yacl.description.slime.ball.effects.knockback.increase": {
+    "en": "The percent increase in knockback the wearer will receive when attacked.",
+    "ja": "攻撃を受けた際に装備者が受けるノックバックの増加割合。"
+  },
+  "bettertrims.yacl.description.toggles": {
+    "en": "Settings that toggle the effects of trims.",
+    "ja": "トリムの効果をオン・オフする設定。"
+  },
+  "bettertrims.yacl.description.trim.durability": {
+    "en": "The number of times that the trim template can be used before it breaks.",
+    "ja": "トリムのテンプレートが壊れるまでに使用できる回数。"
+  },
+  "bettertrims.yacl.description.vanilla": {
+    "en": "Settings that affect vanilla trim effects. All effects are per piece of trim and stack additively.",
+    "ja": "バニラトリム効果に影響する設定。全ての効果はトリム1枚ごとに加算される。"
+  },
+  "bettertrims.yacl.group.added_vanilla": {
+    "en": "Added Vanilla",
+    "ja": "追加されたバニラ"
+  },
+  "bettertrims.yacl.group.game": {
+    "en": "Game Settings",
+    "ja": "ゲーム設定"
+  },
+  "bettertrims.yacl.group.modded": {
+    "en": "Modded Effects",
+    "ja": "MOD効果"
+  },
+  "bettertrims.yacl.group.toggles": {
+    "en": "Toggles",
+    "ja": "オン・オフ"
+  },
+  "bettertrims.yacl.group.vanilla": {
+    "en": "Vanilla Effects",
+    "ja": "バニラ効果"
+  },
+  "bettertrims.yacl.not_installed": {
+    "en": "Yet Another Config Lib not installed!",
+    "ja": "Yet Another Config Libがインストールされていません！"
+  },
+  "bettertrims.yacl.not_installed.desc": {
+    "en": "Yet Another Config Lib 3 is required to use the in-game config GUI. Would you like to download it now?",
+    "ja": "ゲーム内設定GUIを使用するにはYet Another Config Lib 3が必要です。今すぐダウンロードしますか？"
+  },
+  "bettertrims.yacl.option.amethyst.potion.duration.modify.chance": {
+    "en": "Amethyst - Potion Duration Modify Chance",
+    "ja": "アメジスト - ポーション効果時間変化確率"
+  },
+  "bettertrims.yacl.option.chorus.fruit.dodge.chance": {
+    "en": "Chorus Fruit - Dodge Chance",
+    "ja": "コーラスフルーツ - 回避確率"
+  },
+  "bettertrims.yacl.option.coal.effects.disable.effect.to.reduce.lag": {
+    "en": "Coal - Disable Effect to Reduce Lag",
+    "ja": "石炭 - ラグ軽減のため効果を無効化"
+  },
+  "bettertrims.yacl.option.coal.effects.furnace.speed.increase": {
+    "en": "Coal - Furnace Speed Increase",
+    "ja": "石炭 - かまど速度上昇"
+  },
+  "bettertrims.yacl.option.coal.effects.player.detection.radius": {
+    "en": "Coal - Player Detection Radius",
+    "ja": "石炭 - プレイヤー検知半径"
+  },
+  "bettertrims.yacl.option.copper.swim.speed.increase": {
+    "en": "Copper - Swim Speed Increase",
+    "ja": "銅 - 水泳速度上昇"
+  },
+  "bettertrims.yacl.option.diamond.damage.reduction": {
+    "en": "Diamond - Damage Reduction",
+    "ja": "ダイヤモンド - ダメージ軽減"
+  },
+  "bettertrims.yacl.option.dragon.breath.radius": {
+    "en": "Dragon Breath - Potion Share Radius",
+    "ja": "ドラゴンブレス - ポーション共有半径"
+  },
+  "bettertrims.yacl.option.echo.shard.vibration.distance.reduction": {
+    "en": "Echo Shard - Vibration Distance Reduction",
+    "ja": "残響の破片 - 振動検知距離減少"
+  },
+  "bettertrims.yacl.option.emerald.villager.discount": {
+    "en": "Emerald - Villager Discount",
+    "ja": "エメラルド - 村人割引"
+  },
+  "bettertrims.yacl.option.enable.amethyst": {
+    "en": "Enable Amethyst",
+    "ja": "アメジストを有効化"
+  },
+  "bettertrims.yacl.option.enable.chorus.fruit": {
+    "en": "Enable Chorus Fruit",
+    "ja": "コーラスフルーツを有効化"
+  },
+  "bettertrims.yacl.option.enable.coal": {
+    "en": "Enable Coal",
+    "ja": "石炭を有効化"
+  },
+  "bettertrims.yacl.option.enable.copper": {
+    "en": "Enable Copper",
+    "ja": "銅を有効化"
+  },
+  "bettertrims.yacl.option.enable.diamond": {
+    "en": "Enable Diamond",
+    "ja": "ダイヤモンドを有効化"
+  },
+  "bettertrims.yacl.option.enable.dragons.breath": {
+    "en": "Enable Dragon's Breath",
+    "ja": "ドラゴンブレスを有効化"
+  },
+  "bettertrims.yacl.option.enable.echo.shard": {
+    "en": "Enable Echo Shard",
+    "ja": "残響の破片を有効化"
+  },
+  "bettertrims.yacl.option.enable.emerald": {
+    "en": "Enable Emerald",
+    "ja": "エメラルドを有効化"
+  },
+  "bettertrims.yacl.option.enable.enchanted.golden.apple": {
+    "en": "Enable Enchanted Golden Apple",
+    "ja": "エンチャントされた金のリンゴを有効化"
+  },
+  "bettertrims.yacl.option.enable.ender.pearl": {
+    "en": "Enable Ender Pearl",
+    "ja": "エンダーパールを有効化"
+  },
+  "bettertrims.yacl.option.enable.fire.charge": {
+    "en": "Enable Fire Charge",
+    "ja": "火炎弾を有効化"
+  },
+  "bettertrims.yacl.option.enable.glowstone.dust": {
+    "en": "Enable Glowstone Dust",
+    "ja": "グロウストーンダストを有効化"
+  },
+  "bettertrims.yacl.option.enable.gold": {
+    "en": "Enable Gold",
+    "ja": "金を有効化"
+  },
+  "bettertrims.yacl.option.enable.iron": {
+    "en": "Enable Iron",
+    "ja": "鉄を有効化"
+  },
+  "bettertrims.yacl.option.enable.lapis": {
+    "en": "Enable Lapis",
+    "ja": "ラピスラズリを有効化"
+  },
+  "bettertrims.yacl.option.enable.leather": {
+    "en": "Enable Leather",
+    "ja": "レザーを有効化"
+  },
+  "bettertrims.yacl.option.enable.nether.brick": {
+    "en": "Enable Nether Brick",
+    "ja": "ネザーレンガを有効化"
+  },
+  "bettertrims.yacl.option.enable.netherite": {
+    "en": "Enable Netherite",
+    "ja": "ネザライトを有効化"
+  },
+  "bettertrims.yacl.option.enable.platinum": {
+    "en": "Enable Platinum",
+    "ja": "プラチナを有効化"
+  },
+  "bettertrims.yacl.option.enable.prismarine.shard": {
+    "en": "Enable Prismarine Shard",
+    "ja": "プリズマリンの欠片を有効化"
+  },
+  "bettertrims.yacl.option.enable.quartz": {
+    "en": "Enable Quartz",
+    "ja": "クォーツを有効化"
+  },
+  "bettertrims.yacl.option.enable.rabbit.hide": {
+    "en": "Enable Rabbit Hide",
+    "ja": "ウサギの皮を有効化"
+  },
+  "bettertrims.yacl.option.enable.redstone": {
+    "en": "Enable Redstone",
+    "ja": "レッドストーンを有効化"
+  },
+  "bettertrims.yacl.option.enable.silver": {
+    "en": "Enable Silver",
+    "ja": "シルバーを有効化"
+  },
+  "bettertrims.yacl.option.enable.slime.ball": {
+    "en": "Enable Slime Ball",
+    "ja": "スライムボールを有効化"
+  },
+  "bettertrims.yacl.option.enchanted.golden.apple.effects.absorption.amount": {
+    "en": "Enchanted Golden Apple - Absorption Amount",
+    "ja": "エンチャントされた金のリンゴ - 衝撃吸収量"
+  },
+  "bettertrims.yacl.option.enchanted.golden.apple.effects.absorption.delay": {
+    "en": "Enchanted Golden Apple - Absorption Delay",
+    "ja": "エンチャントされた金のリンゴ - 衝撃吸収付与間隔"
+  },
+  "bettertrims.yacl.option.enchanted.golden.apple.effects.absorption.delay.reduction": {
+    "en": "Enchanted Golden Apple - Absorption Delay Reduction",
+    "ja": "エンチャントされた金のリンゴ - 衝撃吸収付与間隔の短縮"
+  },
+  "bettertrims.yacl.option.enchanted.golden.apple.effects.max.absorption": {
+    "en": "Enchanted Golden Apple - Max Absorption",
+    "ja": "エンチャントされた金のリンゴ - 最大衝撃吸収量"
+  },
+  "bettertrims.yacl.option.ender.pearl.effects.dodge.chance": {
+    "en": "Ender Pearl - Dodge Chance",
+    "ja": "エンダーパール - 回避確率"
+  },
+  "bettertrims.yacl.option.ender.pearl.effects.water.damages.user": {
+    "en": "Ender Pearl - Water Damages User",
+    "ja": "エンダーパール - 水でダメージを受ける"
+  },
+  "bettertrims.yacl.option.fire.charge.fire.duration": {
+    "en": "Fire Charge - Fire Duration",
+    "ja": "火炎弾 - 炎上時間"
+  },
+  "bettertrims.yacl.option.glowstone.potion.amplifier.increase.chance": {
+    "en": "Glowstone - Potion Amplifier Increase Chance",
+    "ja": "グロウストーン - ポーション増幅確率"
+  },
+  "bettertrims.yacl.option.gold.effects.pieces.for.piglins.ignore": {
+    "en": "Gold - Pieces for Piglins to Ignore",
+    "ja": "金 - ピグリンが無視するために必要な枚数"
+  },
+  "bettertrims.yacl.option.gold.effects.piglins.ignore": {
+    "en": "Gold - Piglins Ignore",
+    "ja": "金 - ピグリンが無視する"
+  },
+  "bettertrims.yacl.option.iron.mining.speed.increase": {
+    "en": "Iron - Mining Speed Increase",
+    "ja": "鉄 - 採掘速度上昇"
+  },
+  "bettertrims.yacl.option.lapis.enchantability": {
+    "en": "Lapis - Enchantability",
+    "ja": "ラピスラズリ - エンチャント効果"
+  },
+  "bettertrims.yacl.option.leather.step.height.increase": {
+    "en": "Leather - Step Height Increase",
+    "ja": "レザー - 段差上昇量"
+  },
+  "bettertrims.yacl.option.nether.brick.effects.blazes.ignore": {
+    "en": "Nether Brick - Blazes Ignore",
+    "ja": "ネザーレンガ - ブレイズが無視する"
+  },
+  "bettertrims.yacl.option.nether.brick.effects.pieces.for.blazes.ignore": {
+    "en": "Nether Brick - Pieces for Blazes to Ignore",
+    "ja": "ネザーレンガ - ブレイズが無視するために必要な枚数"
+  },
+  "bettertrims.yacl.option.nether.brick.effects.pieces.for.piglins.enrage": {
+    "en": "Nether Brick - Pieces for Piglins to Enrage",
+    "ja": "ネザーレンガ - ピグリンが激怒するために必要な枚数"
+  },
+  "bettertrims.yacl.option.nether.brick.effects.pieces.for.wither.skeletons.ignore": {
+    "en": "Nether Brick - Pieces for Wither Skeletons to Ignore",
+    "ja": "ネザーレンガ - ウィザースケルトンが無視するために必要な枚数"
+  },
+  "bettertrims.yacl.option.nether.brick.effects.piglins.enrage": {
+    "en": "Nether Brick - Enrages Piglins",
+    "ja": "ネザーレンガ - ピグリンを激怒させる"
+  },
+  "bettertrims.yacl.option.nether.brick.effects.wither.skeletons.ignore": {
+    "en": "Nether Brick - Wither Skeletons Ignore",
+    "ja": "ネザーレンガ - ウィザースケルトンが無視する"
+  },
+  "bettertrims.yacl.option.netherite.fire.resistance": {
+    "en": "Netherite - Fire Resistance",
+    "ja": "ネザライト - 耐火性能"
+  },
+  "bettertrims.yacl.option.platinum.effects.illagers.ignore": {
+    "en": "Platinum - Illagers Ignore",
+    "ja": "プラチナ - イリジャーが無視する"
+  },
+  "bettertrims.yacl.option.platinum.effects.pieces.for.illagers.ignore": {
+    "en": "Platinum - Pieces for Illagers to Ignore",
+    "ja": "プラチナ - イリジャーが無視するために必要な枚数"
+  },
+  "bettertrims.yacl.option.prismarine.shard.effects.guardians.ignore": {
+    "en": "Prismarine Shard - Guardians Ignore",
+    "ja": "プリズマリンの欠片 - ガーディアンが無視する"
+  },
+  "bettertrims.yacl.option.prismarine.shard.effects.mining.fatigue.immunity": {
+    "en": "Prismarine Shard - Mining Fatigue Immunity",
+    "ja": "プリズマリンの欠片 - 採掘速度低下無効"
+  },
+  "bettertrims.yacl.option.prismarine.shard.effects.pieces.for.guardians.ignore": {
+    "en": "Prismarine Shard - Pieces for Guardians to Ignore",
+    "ja": "プリズマリンの欠片 - ガーディアンが無視するために必要な枚数"
+  },
+  "bettertrims.yacl.option.prismarine.shard.effects.pieces.for.mining.fatigue.immunity": {
+    "en": "Prismarine Shard - Pieces for Mining Fatigue Immunity",
+    "ja": "プリズマリンの欠片 - 採掘速度低下無効に必要な枚数"
+  },
+  "bettertrims.yacl.option.quartz.experience.bonus": {
+    "en": "Quartz - Experience Bonus",
+    "ja": "クォーツ - 経験値ボーナス"
+  },
+  "bettertrims.yacl.option.redstone.movement.speed.increase": {
+    "en": "Redstone - Movement Speed Increase",
+    "ja": "レッドストーン - 移動速度上昇"
+  },
+  "bettertrims.yacl.option.silver.effects.apply.in.fixed.time": {
+    "en": "Silver - Apply Effects in Fixed Time Dimensions",
+    "ja": "シルバー - 固定時間ディメンションでも適用"
+  },
+  "bettertrims.yacl.option.silver.effects.attack.damage": {
+    "en": "Silver - Night Bonus Attack Damage",
+    "ja": "シルバー - 夜間攻撃力ボーナス"
+  },
+  "bettertrims.yacl.option.silver.effects.attack.speed": {
+    "en": "Silver - Night Bonus Attack Speed",
+    "ja": "シルバー - 夜間攻撃速度ボーナス"
+  },
+  "bettertrims.yacl.option.silver.effects.damage.reduction": {
+    "en": "Silver - Night Bonus Damage Reduction",
+    "ja": "シルバー - 夜間ダメージ軽減ボーナス"
+  },
+  "bettertrims.yacl.option.silver.effects.improve.vision": {
+    "en": "Silver - Night Bonus Improve Vision",
+    "ja": "シルバー - 夜間視界向上ボーナス"
+  },
+  "bettertrims.yacl.option.silver.effects.jump.height": {
+    "en": "Silver - Night Bonus Jump Height",
+    "ja": "シルバー - 夜間跳躍力ボーナス"
+  },
+  "bettertrims.yacl.option.silver.effects.movement.speed": {
+    "en": "Silver - Night Bonus Movement Speed",
+    "ja": "シルバー - 夜間移動速度ボーナス"
+  },
+  "bettertrims.yacl.option.slime.ball.effects.bounce": {
+    "en": "Slime Ball - Bounce",
+    "ja": "スライムボール - バウンド"
+  },
+  "bettertrims.yacl.option.slime.ball.effects.fall.damage.reduction": {
+    "en": "Slime Ball - Fall Damage Reduction",
+    "ja": "スライムボール - 落下ダメージ軽減"
+  },
+  "bettertrims.yacl.option.slime.ball.effects.knockback.increase": {
+    "en": "Slime Ball - Knockback Increase",
+    "ja": "スライムボール - ノックバック増加"
+  },
+  "bettertrims.yacl.option.trim.durability": {
+    "en": "Trim Durability",
+    "ja": "トリムの耐久度"
+  },
+  "bettertrims.yacl.title.main": {
+    "en": "Better Trims Config",
+    "ja": "Better Trims 設定"
+  },
+  "bettertrims.yacl.tooltip.added_vanilla": {
+    "en": "Added Vanilla Effects",
+    "ja": "追加されたバニラ効果"
+  },
+  "bettertrims.yacl.tooltip.game": {
+    "en": "General Settings",
+    "ja": "全般設定"
+  },
+  "bettertrims.yacl.tooltip.modded": {
+    "en": "Modded Effects",
+    "ja": "MOD効果"
+  },
+  "bettertrims.yacl.tooltip.toggles": {
+    "en": "Toggle Effects",
+    "ja": "効果のオン・オフ"
+  },
+  "bettertrims.yacl.tooltip.vanilla": {
+    "en": "Vanilla Effects",
+    "ja": "バニラ効果"
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "structure.ctov.large.village_beach": {
+    "en": "Beach Village(Large)",
+    "ja": "ビーチの村（大）"
+  },
+  "structure.ctov.large.village_christmas": {
+    "en": "Christmas Village(Large)",
+    "ja": "クリスマスの村（大）"
+  },
+  "structure.ctov.large.village_dark_forest": {
+    "en": "Dark Forest Village(Large)",
+    "ja": "暗い森の村（大）"
+  },
+  "structure.ctov.large.village_desert": {
+    "en": "Desert Village(Large)",
+    "ja": "砂漠の村（大）"
+  },
+  "structure.ctov.large.village_desert_fortified": {
+    "en": "Desert Fortified Village(Large)",
+    "ja": "砂漠の要塞化された村（大）"
+  },
+  "structure.ctov.large.village_jungle": {
+    "en": "Jungle Village(Large)",
+    "ja": "ジャングルの村（大）"
+  },
+  "structure.ctov.large.village_jungle_tree": {
+    "en": "jungle Tree Village(Large)",
+    "ja": "ジャングルツリーの村（大）"
+  },
+  "structure.ctov.large.village_mesa": {
+    "en": "Badlands Village(Large)",
+    "ja": "バッドランドの村（大）"
+  },
+  "structure.ctov.large.village_mesa_fortified": {
+    "en": "Badlands Fortified Village(Large)",
+    "ja": "バッドランドの要塞化された村（大）"
+  },
+  "structure.ctov.large.village_mountain": {
+    "en": "Japanese Village(Large)",
+    "ja": "和風の村（大）"
+  },
+  "structure.ctov.large.village_mountain_alpine": {
+    "en": "Alpine Village(Large)",
+    "ja": "アルパインの村（大）"
+  },
+  "structure.ctov.large.village_mushroom": {
+    "en": "Mushroom Village(Large)",
+    "ja": "キノコの村（大）"
+  },
+  "structure.ctov.large.village_plains": {
+    "en": "Plains Village(Large)",
+    "ja": "平原の村（大）"
+  },
+  "structure.ctov.large.village_plains_fortified": {
+    "en": "Plains Fortified Village(Large)",
+    "ja": "平原の要塞化された村（大）"
+  },
+  "structure.ctov.large.village_savanna": {
+    "en": "Savanna Village(Large)",
+    "ja": "サバンナの村（大）"
+  },
+  "structure.ctov.large.village_savanna_na": {
+    "en": "Savanna Native American Village(Large)",
+    "ja": "サバンナのネイティブアメリカン村（大）"
+  },
+  "structure.ctov.large.village_snowy": {
+    "en": "Snowy Village(Large)",
+    "ja": "雪原の村（大）"
+  },
+  "structure.ctov.large.village_swamp": {
+    "en": "Swamp Village(Large)",
+    "ja": "沼地の村（大）"
+  },
+  "structure.ctov.large.village_swamp_fortified": {
+    "en": "Swamp Fortified Village(Large)",
+    "ja": "沼地の要塞化された村（大）"
+  },
+  "structure.ctov.large.village_taiga": {
+    "en": "Taiga Village(Large)",
+    "ja": "タイガの村（大）"
+  },
+  "structure.ctov.large.village_taiga_fortified": {
+    "en": "Taiga Fortified Village(Large)",
+    "ja": "タイガの要塞化された村（大）"
+  },
+  "structure.ctov.medium.village_beach": {
+    "en": "Beach Village(Medium)",
+    "ja": "ビーチの村（中）"
+  },
+  "structure.ctov.medium.village_christmas": {
+    "en": "Christmas Village(Medium)",
+    "ja": "クリスマスの村（中）"
+  },
+  "structure.ctov.medium.village_dark_forest": {
+    "en": "Dark Forest Village(Medium)",
+    "ja": "暗い森の村（中）"
+  },
+  "structure.ctov.medium.village_desert": {
+    "en": "Desert Village(Medium)",
+    "ja": "砂漠の村（中）"
+  },
+  "structure.ctov.medium.village_desert_fortified": {
+    "en": "Desert Fortified Village(Medium)",
+    "ja": "砂漠の要塞化された村（中）"
+  },
+  "structure.ctov.medium.village_jungle": {
+    "en": "Jungle Village(Medium)",
+    "ja": "ジャングルの村（中）"
+  },
+  "structure.ctov.medium.village_jungle_tree": {
+    "en": "jungle Tree Village(Medium)",
+    "ja": "ジャングルツリーの村（中）"
+  },
+  "structure.ctov.medium.village_mesa": {
+    "en": "Badlands Village(Medium)",
+    "ja": "バッドランドの村（中）"
+  },
+  "structure.ctov.medium.village_mesa_fortified": {
+    "en": "Badlands Fortified Village(Medium)",
+    "ja": "バッドランドの要塞化された村（中）"
+  },
+  "structure.ctov.medium.village_mountain": {
+    "en": "Japanese Village(Medium)",
+    "ja": "和風の村（中）"
+  },
+  "structure.ctov.medium.village_mountain_alpine": {
+    "en": "Alpine Village(Medium)",
+    "ja": "アルパインの村（中）"
+  },
+  "structure.ctov.medium.village_mushroom": {
+    "en": "Mushroom Village(Medium)",
+    "ja": "キノコの村（中）"
+  },
+  "structure.ctov.medium.village_plains": {
+    "en": "Plains Village(Medium)",
+    "ja": "平原の村（中）"
+  },
+  "structure.ctov.medium.village_plains_fortified": {
+    "en": "Plains Fortified Village(Medium)",
+    "ja": "平原の要塞化された村（中）"
+  },
+  "structure.ctov.medium.village_savanna": {
+    "en": "Savanna Village(Medium)",
+    "ja": "サバンナの村（中）"
+  },
+  "structure.ctov.medium.village_savanna_na": {
+    "en": "Savanna Native American Village(Medium)",
+    "ja": "サバンナのネイティブアメリカン村（中）"
+  },
+  "structure.ctov.medium.village_snowy": {
+    "en": "Snowy Village(Medium)",
+    "ja": "雪原の村（中）"
+  },
+  "structure.ctov.medium.village_swamp": {
+    "en": "Swamp Village(Medium)",
+    "ja": "沼地の村（中）"
+  },
+  "structure.ctov.medium.village_swamp_fortified": {
+    "en": "Swamp Fortified Village(Medium)",
+    "ja": "沼地の要塞化された村（中）"
+  },
+  "structure.ctov.medium.village_taiga": {
+    "en": "Taiga Village(Medium)",
+    "ja": "タイガの村（中）"
+  },
+  "structure.ctov.medium.village_taiga_fortified": {
+    "en": "Taiga Fortified Village(Medium)",
+    "ja": "タイガの要塞化された村（中）"
+  },
+  "structure.ctov.pillager_outpost_badlands": {
+    "en": "Badlands Pillager Outpost",
+    "ja": "バッドランドの前哨基地"
+  },
+  "structure.ctov.pillager_outpost_beach": {
+    "en": "Beach Pillager Outpost",
+    "ja": "ビーチの前哨基地"
+  },
+  "structure.ctov.pillager_outpost_dark_forest": {
+    "en": "Dark forest Pillager Outpost",
+    "ja": "暗い森の前哨基地"
+  },
+  "structure.ctov.pillager_outpost_desert": {
+    "en": "Desert Pillager Outpost",
+    "ja": "砂漠の前哨基地"
+  },
+  "structure.ctov.pillager_outpost_jungle": {
+    "en": "Jungle Pillager Outpost",
+    "ja": "ジャングルの前哨基地"
+  },
+  "structure.ctov.pillager_outpost_mountain": {
+    "en": "Mountain Pillager Outpost",
+    "ja": "山岳の前哨基地"
+  },
+  "structure.ctov.pillager_outpost_plains": {
+    "en": "Plains Pillager Outpost",
+    "ja": "平原の前哨基地"
+  },
+  "structure.ctov.pillager_outpost_savanna": {
+    "en": "Savanna Pillager Outpost",
+    "ja": "サバンナの前哨基地"
+  },
+  "structure.ctov.pillager_outpost_snowy": {
+    "en": "Snowy Pillager Outpost",
+    "ja": "雪原の前哨基地"
+  },
+  "structure.ctov.pillager_outpost_swamp": {
+    "en": "Swamp Pillager Outpost",
+    "ja": "沼地の前哨基地"
+  },
+  "structure.ctov.pillager_outpost_taiga": {
+    "en": "Taiga Pillager Outpost",
+    "ja": "タイガの前哨基地"
+  },
+  "structure.ctov.small.village_beach": {
+    "en": "Beach Village(Small)",
+    "ja": "ビーチの村（小）"
+  },
+  "structure.ctov.small.village_christmas": {
+    "en": "Christmas Village(Small)",
+    "ja": "クリスマスの村（小）"
+  },
+  "structure.ctov.small.village_dark_forest": {
+    "en": "Dark Forest Village(Small)",
+    "ja": "暗い森の村（小）"
+  },
+  "structure.ctov.small.village_desert": {
+    "en": "Desert Village(Small)",
+    "ja": "砂漠の村（小）"
+  },
+  "structure.ctov.small.village_desert_fortified": {
+    "en": "Desert Fortified Village(Small)",
+    "ja": "砂漠の要塞化された村（小）"
+  },
+  "structure.ctov.small.village_jungle": {
+    "en": "Jungle Village(Small)",
+    "ja": "ジャングルの村（小）"
+  },
+  "structure.ctov.small.village_jungle_tree": {
+    "en": "jungle Tree Village(Small)",
+    "ja": "ジャングルツリーの村（小）"
+  },
+  "structure.ctov.small.village_mesa": {
+    "en": "Badlands Village(Small)",
+    "ja": "バッドランドの村（小）"
+  },
+  "structure.ctov.small.village_mesa_fortified": {
+    "en": "Badlands Fortified Village(Small)",
+    "ja": "バッドランドの要塞化された村（小）"
+  },
+  "structure.ctov.small.village_mountain": {
+    "en": "Japanese Village(Small)",
+    "ja": "和風の村（小）"
+  },
+  "structure.ctov.small.village_mountain_alpine": {
+    "en": "Alpine Village(Small)",
+    "ja": "アルパインの村（小）"
+  },
+  "structure.ctov.small.village_mushroom": {
+    "en": "Mushroom Village(Small)",
+    "ja": "キノコの村（小）"
+  },
+  "structure.ctov.small.village_plains": {
+    "en": "Plains Village(Small)",
+    "ja": "平原の村（小）"
+  },
+  "structure.ctov.small.village_plains_fortified": {
+    "en": "Plains Fortified Village(Small)",
+    "ja": "平原の要塞化された村（小）"
+  },
+  "structure.ctov.small.village_savanna": {
+    "en": "Savanna Village(Small)",
+    "ja": "サバンナの村（小）"
+  },
+  "structure.ctov.small.village_savanna_na": {
+    "en": "Savanna Native American Village(Small)",
+    "ja": "サバンナのネイティブアメリカン村（小）"
+  },
+  "structure.ctov.small.village_snowy": {
+    "en": "Snowy Village(Small)",
+    "ja": "雪原の村（小）"
+  },
+  "structure.ctov.small.village_swamp": {
+    "en": "Swamp Village(Small)",
+    "ja": "沼地の村（小）"
+  },
+  "structure.ctov.small.village_swamp_fortified": {
+    "en": "Swamp Fortified Village(Small)",
+    "ja": "沼地の要塞化された村（小）"
+  },
+  "structure.ctov.small.village_taiga": {
+    "en": "Taiga Village(Small)",
+    "ja": "タイガの村（小）"
+  },
+  "structure.ctov.small.village_taiga_fortified": {
+    "en": "Taiga Fortified Village(Small)",
+    "ja": "タイガの要塞化された村（小）"
+  }
+}

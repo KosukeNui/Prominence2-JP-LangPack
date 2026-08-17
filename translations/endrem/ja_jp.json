@@ -1,0 +1,382 @@
+{
+  "%%%%%%Comment%%%%%%": {
+    "en": "Golden Shower fits better but whatever...",
+    "en_changed": false,
+    "ja": "Golden Shower fits better but whatever..."
+  },
+  "advancements.main.black_eye.description": {
+    "en": "Get Your First Black Eye",
+    "en_changed": false,
+    "ja": "初めてのブラックアイを手に入れよう"
+  },
+  "advancements.main.black_eye.title": {
+    "en": "Arghh, Where be Me Ship?",
+    "en_changed": false,
+    "ja": "船はどこだ？"
+  },
+  "advancements.main.cold_eye.description": {
+    "en": "Get Your First Cold Eye",
+    "en_changed": false,
+    "ja": "初めてのコールドアイを手に入れよう"
+  },
+  "advancements.main.cold_eye.title": {
+    "en": "A Nice-y Look",
+    "en_changed": false,
+    "ja": "ちょっと見てみて"
+  },
+  "advancements.main.corrupted_eye.description": {
+    "en": "Get Your First Corrupted Eye",
+    "en_changed": false,
+    "ja": "初めてのコラプテッドアイを手に入れよう"
+  },
+  "advancements.main.corrupted_eye.title": {
+    "en": "Cover Me In Emeralds",
+    "en_changed": false,
+    "ja": "エメラルドで埋め尽くせ"
+  },
+  "advancements.main.cryptic_eye.description": {
+    "en": "Get Your First Cryptic Eye",
+    "en_changed": false,
+    "ja": "初めてのクリプティックアイを手に入れよう"
+  },
+  "advancements.main.cryptic_eye.title": {
+    "en": "Patience Is The Road To Wisdom",
+    "en_changed": false,
+    "ja": "忍耐は知恵への道"
+  },
+  "advancements.main.cursed_eye.description": {
+    "en": "Get Your First Cursed Eye",
+    "en_changed": false,
+    "ja": "初めてのカーズドアイを手に入れよう"
+  },
+  "advancements.main.cursed_eye.title": {
+    "en": "A New Protector...",
+    "en_changed": false,
+    "ja": "新たな守護者..."
+  },
+  "advancements.main.evil_eye.description": {
+    "en": "Get Your First Evil Eye",
+    "en_changed": false,
+    "ja": "初めてのイービルアイを手に入れよう"
+  },
+  "advancements.main.evil_eye.title": {
+    "en": "A Real Blessing",
+    "en_changed": false,
+    "ja": "まさにご加護"
+  },
+  "advancements.main.exotic_eye.description": {
+    "en": "Get Your First Exotic Eye",
+    "en_changed": false,
+    "ja": "初めてのエキゾチックアイを手に入れよう"
+  },
+  "advancements.main.exotic_eye.title": {
+    "en": "Where's Atlantis?",
+    "en_changed": false,
+    "ja": "アトランティスはどこ？"
+  },
+  "advancements.main.guardian_eye.description": {
+    "en": "Get Your First Guardian Eye",
+    "en_changed": false,
+    "ja": "初めてのガーディアンアイを手に入れよう"
+  },
+  "advancements.main.guardian_eye.title": {
+    "en": "Who's Guarding The Temple Now?",
+    "en_changed": false,
+    "ja": "今は誰が神殿を守る？"
+  },
+  "advancements.main.lost_eye.description": {
+    "en": "Get Your First Lost Eye",
+    "en_changed": false,
+    "ja": "初めてのロストアイを手に入れよう"
+  },
+  "advancements.main.lost_eye.title": {
+    "en": "Need A Map?",
+    "en_changed": false,
+    "ja": "地図がいる？"
+  },
+  "advancements.main.magical_eye.description": {
+    "en": "Get Your First Magical Eye",
+    "en_changed": false,
+    "ja": "初めてのマジカルアイを手に入れよう"
+  },
+  "advancements.main.magical_eye.title": {
+    "en": "Fallen Sorcerer",
+    "en_changed": false,
+    "ja": "堕ちた魔術師"
+  },
+  "advancements.main.nether_eye.description": {
+    "en": "Get Your First Nether Eye",
+    "en_changed": false,
+    "ja": "初めてのネザーアイを手に入れよう"
+  },
+  "advancements.main.nether_eye.title": {
+    "en": "Stare Into Despair",
+    "en_changed": false,
+    "ja": "絶望を見つめて"
+  },
+  "advancements.main.old_eye.description": {
+    "en": "Get Your First Old Eye",
+    "en_changed": false,
+    "ja": "初めてのオールドアイを手に入れよう"
+  },
+  "advancements.main.old_eye.title": {
+    "en": "Fortune Seeker",
+    "en_changed": false,
+    "ja": "幸運の探求者"
+  },
+  "advancements.main.rogue_eye.description": {
+    "en": "Get Your First Rogue Eye",
+    "en_changed": false,
+    "ja": "初めてのローグアイを手に入れよう"
+  },
+  "advancements.main.rogue_eye.title": {
+    "en": "Welcome To The Jungle",
+    "en_changed": false,
+    "ja": "ジャングルへようこそ"
+  },
+  "advancements.main.root.description": {
+    "en": "Get Your First Eye",
+    "en_changed": false,
+    "ja": "最初のアイを手に入れよう"
+  },
+  "advancements.main.root.title": {
+    "en": "The Beginning of An Adventure",
+    "en_changed": false,
+    "ja": "冒険の始まり"
+  },
+  "advancements.main.undead_eye.description": {
+    "en": "Get Your First Undead Eye",
+    "en_changed": false,
+    "ja": "初めてのアンデッドアイを手に入れよう"
+  },
+  "advancements.main.undead_eye.title": {
+    "en": "The Mirror Of The Soul",
+    "en_changed": false,
+    "ja": "魂の鏡"
+  },
+  "advancements.main.witch_eye.description": {
+    "en": "Get Your First Witch Eye",
+    "en_changed": false,
+    "ja": "初めての魔女の目を手に入れよう"
+  },
+  "advancements.main.witch_eye.title": {
+    "en": "Trick-or-Treat?",
+    "en_changed": false,
+    "ja": "トリック・オア・トリート？"
+  },
+  "advancements.main.wither_eye.description": {
+    "en": "Get Your First Wither Eye",
+    "en_changed": false,
+    "ja": "初めてのウィザーアイを手に入れよう"
+  },
+  "advancements.main.wither_eye.title": {
+    "en": "Wither You Want It Or Not",
+    "en_changed": false,
+    "ja": "望むと望まざると"
+  },
+  "block.endrem.ancient_portal_frame": {
+    "en": "Ancient Portal Frame",
+    "en_changed": false,
+    "ja": "古代のポータル枠"
+  },
+  "block.endrem.custom_eye.frame_has_eye": {
+    "en": "This frame already has an eye",
+    "en_changed": false,
+    "ja": "この枠にはすでに目が入っています"
+  },
+  "block.endrem.custom_eye.place": {
+    "en": "This eye is already placed",
+    "en_changed": false,
+    "ja": "この目はすでに設置されています"
+  },
+  "block.endrem.ender_eye.warning": {
+    "en": "This eye doesn't want to be used",
+    "en_changed": false,
+    "ja": "この目は使われることを嫌がっている"
+  },
+  "block.portal_open_sound": {
+    "en": "Portal Opening",
+    "en_changed": false,
+    "ja": "ポータル開放"
+  },
+  "block.portal_open_sound.sub": {
+    "en": "Portal Opening",
+    "en_changed": false,
+    "ja": "ポータル開放"
+  },
+  "item.endrem.black_eye": {
+    "en": "Black Eye",
+    "en_changed": false,
+    "ja": "ブラックアイ"
+  },
+  "item.endrem.black_eye.description": {
+    "en": "§7§oPirates say it gave sight to the legendary Black pearl",
+    "en_changed": false,
+    "ja": "§7§o海賊たちは伝説の黒真珠に視力を与えたと言う"
+  },
+  "item.endrem.cold_eye": {
+    "en": "Cold Eye",
+    "en_changed": false,
+    "ja": "コールドアイ"
+  },
+  "item.endrem.cold_eye.description": {
+    "en": "§7§oOne of the last artifacts left behind by the Iceologers before they all suddenly vanished from the world",
+    "en_changed": false,
+    "ja": "§7§oアイスオロジャーたちが突然世界から消える前に残した最後の遺物のひとつ"
+  },
+  "item.endrem.corrupted_eye": {
+    "en": "Corrupted Eye",
+    "en_changed": false,
+    "ja": "コラプテッドアイ"
+  },
+  "item.endrem.corrupted_eye.description": {
+    "en": "§7§oThe eye of a greedy king that faded in solitude; legend says it will bring infinite fortune to its owner",
+    "en_changed": false,
+    "ja": "§7§o孤独の中で朽ちた欲深い王の目。持ち主に無限の富をもたらすという伝説がある"
+  },
+  "item.endrem.cryptic_eye": {
+    "en": "Cryptic Eye",
+    "en_changed": false,
+    "ja": "クリプティックアイ"
+  },
+  "item.endrem.cryptic_eye.description": {
+    "en": "§7§o§khttps://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "en_changed": false,
+    "ja": "§7§o§khttps://www.youtube.com/watch?v=dQw4w9WgXcQ"
+  },
+  "item.endrem.cursed_eye": {
+    "en": "Cursed Eye",
+    "en_changed": false,
+    "ja": "カーズドアイ"
+  },
+  "item.endrem.cursed_eye.description": {
+    "en": "§7§oA powerful yet destructive artifact; the Piglins swore to protect it at the cost of their lives",
+    "en_changed": false,
+    "ja": "§7§o強力でありながら破壊的な遺物。ピグリンたちは命がけでこれを守ると誓った"
+  },
+  "item.endrem.evil_eye": {
+    "en": "Evil Eye",
+    "en_changed": false,
+    "ja": "イービルアイ"
+  },
+  "item.endrem.evil_eye.description": {
+    "en": "§7§oA holy talisman said to protect its owner from bad luck",
+    "en_changed": false,
+    "ja": "§7§o持ち主を不運から守るという聖なるお守り"
+  },
+  "item.endrem.exotic_eye": {
+    "en": "Exotic Eye",
+    "en_changed": false,
+    "ja": "エキゾチックアイ"
+  },
+  "item.endrem.exotic_eye.description": {
+    "en": "§7§oThose who followed this eye were never seen again; rumors say they found the great city of Atlantis, or lost their way trying",
+    "en_changed": false,
+    "ja": "§7§oこの目を追った者は二度と姿を現さなかった。伝説のアトランティス都市を見つけたとも、迷子になったとも噂される"
+  },
+  "item.endrem.guardian_eye": {
+    "en": "Guardian Eye",
+    "en_changed": false,
+    "ja": "ガーディアンアイ"
+  },
+  "item.endrem.guardian_eye.description": {
+    "en": "§7§oIt has seen many warriors drown into the depths of the sea",
+    "en_changed": false,
+    "ja": "§7§o海の深みへと多くの戦士が沈んでいくのを見てきた"
+  },
+  "item.endrem.lost_eye": {
+    "en": "Lost Eye",
+    "en_changed": false,
+    "ja": "ロストアイ"
+  },
+  "item.endrem.lost_eye.description": {
+    "en": "§7§oIt is told that it was forged by the first blacksmiths of time",
+    "en_changed": false,
+    "ja": "§7§o時の始まりから最初の鍛冶師たちによって鍛えられたと伝えられている"
+  },
+  "item.endrem.magical_eye": {
+    "en": "Magical Eye",
+    "en_changed": false,
+    "ja": "マジカルアイ"
+  },
+  "item.endrem.magical_eye.description": {
+    "en": "§7§oWithout this eye, the Evoker has no power",
+    "en_changed": false,
+    "ja": "§7§oこの目がなければエヴォーカーに力はない"
+  },
+  "item.endrem.nether_eye": {
+    "en": "Nether Eye",
+    "en_changed": false,
+    "ja": "ネザーアイ"
+  },
+  "item.endrem.nether_eye.description": {
+    "en": "§7§oIt was lost by a demon in the battle between the Aether and the Nether",
+    "en_changed": false,
+    "ja": "§7§oアエサーとネザーの戦いで悪魔が失ったもの"
+  },
+  "item.endrem.old_eye": {
+    "en": "Old Eye",
+    "en_changed": false,
+    "ja": "オールドアイ"
+  },
+  "item.endrem.old_eye.description": {
+    "en": "§7§oLegends say this eye once belonged to one of the great Sandworms",
+    "en_changed": false,
+    "ja": "§7§o伝説によれば、この目はかつて偉大なるサンドワームたちの一体のものだったという"
+  },
+  "item.endrem.rogue_eye": {
+    "en": "Rogue Eye",
+    "en_changed": false,
+    "ja": "ローグアイ"
+  },
+  "item.endrem.rogue_eye.description": {
+    "en": "§7§oThis eye is believed to have given our ancestors the knowledge of Redstone",
+    "en_changed": false,
+    "ja": "§7§oこの目が祖先たちにレッドストーンの知識を与えたと言われている"
+  },
+  "item.endrem.undead_eye": {
+    "en": "Undead Eye",
+    "en_changed": false,
+    "ja": "アンデッドアイ"
+  },
+  "item.endrem.undead_eye.description": {
+    "en": "§7§oRemembrance of the past lives of those who live in death",
+    "en_changed": false,
+    "ja": "§7§o死の中に生きる者たちの過去の命の記憶"
+  },
+  "item.endrem.undead_soul": {
+    "en": "Undead Soul",
+    "en_changed": false,
+    "ja": "アンデッドの魂"
+  },
+  "item.endrem.witch_eye": {
+    "en": "Witch Eye",
+    "en_changed": false,
+    "ja": "ウィッチアイ"
+  },
+  "item.endrem.witch_eye.description": {
+    "en": "§7§oThis pupil is believed to have seen the ancient brewing recipes that were lost in time.",
+    "en_changed": false,
+    "ja": "§7§oこの瞳は失われた古代の醸造レシピを見たと言われている。"
+  },
+  "item.endrem.witch_pupil": {
+    "en": "Witch Pupil",
+    "en_changed": false,
+    "ja": "魔女の瞳孔"
+  },
+  "item.endrem.wither_eye": {
+    "en": "Wither Eye",
+    "en_changed": false,
+    "ja": "ウィザーアイ"
+  },
+  "item.endrem.wither_eye.description": {
+    "en": "§7§oHas witnessed destruction. Maybe it also witnessed your stuff disappear",
+    "en_changed": false,
+    "ja": "§7§o破壊を目撃してきた。あなたの持ち物が消えた瞬間も見ていたかもしれない"
+  },
+  "itemGroup.endrem.endrem_tab": {
+    "en": "End Remastered",
+    "en_changed": false,
+    "ja": "エンドリマスタード"
+  }
+}

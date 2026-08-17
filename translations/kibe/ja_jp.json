@@ -1,0 +1,922 @@
+{
+  "block.kibe.basalt_generator_mk1": {
+    "en": "Basalt Generator MK1",
+    "ja": "玄武岩ジェネレーター MK1"
+  },
+  "block.kibe.basalt_generator_mk2": {
+    "en": "Basalt Generator MK2",
+    "ja": "玄武岩ジェネレーター MK2"
+  },
+  "block.kibe.basalt_generator_mk3": {
+    "en": "Basalt Generator MK3",
+    "ja": "玄武岩ジェネレーター MK3"
+  },
+  "block.kibe.basalt_generator_mk4": {
+    "en": "Basalt Generator MK4",
+    "ja": "玄武岩ジェネレーター MK4"
+  },
+  "block.kibe.basalt_generator_mk5": {
+    "en": "Basalt Generator MK5",
+    "ja": "玄武岩ジェネレーター MK5"
+  },
+  "block.kibe.big_torch": {
+    "en": "Big Torch",
+    "ja": "ビッグトーチ"
+  },
+  "block.kibe.black_elevator": {
+    "en": "Black Elevator",
+    "ja": "黒のエレベーター"
+  },
+  "block.kibe.blue_elevator": {
+    "en": "Blue Elevator",
+    "ja": "青のエレベーター"
+  },
+  "block.kibe.breaker": {
+    "en": "Breaker",
+    "ja": "ブレイカー"
+  },
+  "block.kibe.brown_elevator": {
+    "en": "Brown Elevator",
+    "ja": "茶のエレベーター"
+  },
+  "block.kibe.chunk_loader": {
+    "en": "Chunk Loader",
+    "ja": "チャンクローダー"
+  },
+  "block.kibe.cobblestone_generator_mk1": {
+    "en": "Cobblestone Generator MK1",
+    "ja": "丸石ジェネレーター MK1"
+  },
+  "block.kibe.cobblestone_generator_mk2": {
+    "en": "Cobblestone Generator MK2",
+    "ja": "丸石ジェネレーター MK2"
+  },
+  "block.kibe.cobblestone_generator_mk3": {
+    "en": "Cobblestone Generator MK3",
+    "ja": "丸石ジェネレーター MK3"
+  },
+  "block.kibe.cobblestone_generator_mk4": {
+    "en": "Cobblestone Generator MK4",
+    "ja": "丸石ジェネレーター MK4"
+  },
+  "block.kibe.cobblestone_generator_mk5": {
+    "en": "Cobblestone Generator MK5",
+    "ja": "丸石ジェネレーター MK5"
+  },
+  "block.kibe.cooler": {
+    "en": "Cooler",
+    "ja": "クーラー"
+  },
+  "block.kibe.cursed_dirt": {
+    "en": "Cursed Dirt",
+    "ja": "呪われた土"
+  },
+  "block.kibe.cyan_elevator": {
+    "en": "Cyan Elevator",
+    "ja": "シアンのエレベーター"
+  },
+  "block.kibe.dehumidifier": {
+    "en": "Dehumidifier",
+    "ja": "除湿機"
+  },
+  "block.kibe.diamond_spikes": {
+    "en": "Diamond Spikes",
+    "ja": "ダイヤモンドスパイク"
+  },
+  "block.kibe.drawbridge": {
+    "en": "Drawbridge",
+    "ja": "跳ね橋"
+  },
+  "block.kibe.entangled_chest": {
+    "en": "Entangled Chest",
+    "ja": "量子もつれのチェスト"
+  },
+  "block.kibe.entangled_tank": {
+    "en": "Entangled Tank",
+    "ja": "量子もつれのタンク"
+  },
+  "block.kibe.express_conveyor_belt": {
+    "en": "Express Conveyor Belt",
+    "ja": "エクスプレスコンベアベルト"
+  },
+  "block.kibe.fast_conveyor_belt": {
+    "en": "Fast Conveyor Belt",
+    "ja": "高速コンベアベルト"
+  },
+  "block.kibe.fluid_hopper": {
+    "en": "Fluid Hopper",
+    "ja": "液体ホッパー"
+  },
+  "block.kibe.gold_spikes": {
+    "en": "Gold Spikes",
+    "ja": "金のスパイク"
+  },
+  "block.kibe.gray_elevator": {
+    "en": "Gray Elevator",
+    "ja": "灰のエレベーター"
+  },
+  "block.kibe.green_elevator": {
+    "en": "Green Elevator",
+    "ja": "緑のエレベーター"
+  },
+  "block.kibe.heater": {
+    "en": "Heater",
+    "ja": "ヒーター"
+  },
+  "block.kibe.igniter": {
+    "en": "Igniter",
+    "ja": "点火装置"
+  },
+  "block.kibe.iron_spikes": {
+    "en": "Iron Spikes",
+    "ja": "鉄のスパイク"
+  },
+  "block.kibe.light_blue_elevator": {
+    "en": "Light Blue Elevator",
+    "ja": "水色のエレベーター"
+  },
+  "block.kibe.light_gray_elevator": {
+    "en": "Light Gray Elevator",
+    "ja": "明るい灰のエレベーター"
+  },
+  "block.kibe.light_source": {
+    "en": "Light Source",
+    "ja": "光源"
+  },
+  "block.kibe.lime_elevator": {
+    "en": "Lime Elevator",
+    "ja": "黄緑のエレベーター"
+  },
+  "block.kibe.liquid_xp": {
+    "en": "Liquid Xp",
+    "ja": "液体経験値"
+  },
+  "block.kibe.magenta_elevator": {
+    "en": "Magenta Elevator",
+    "ja": "マゼンタのエレベーター"
+  },
+  "block.kibe.obsidian_sand": {
+    "en": "Obsidian Sand",
+    "ja": "黒曜石の砂"
+  },
+  "block.kibe.orange_elevator": {
+    "en": "Orange Elevator",
+    "ja": "オレンジのエレベーター"
+  },
+  "block.kibe.pink_elevator": {
+    "en": "Pink Elevator",
+    "ja": "ピンクのエレベーター"
+  },
+  "block.kibe.placer": {
+    "en": "Placer",
+    "ja": "プレイサー"
+  },
+  "block.kibe.purple_elevator": {
+    "en": "Purple Elevator",
+    "ja": "紫のエレベーター"
+  },
+  "block.kibe.red_elevator": {
+    "en": "Red Elevator",
+    "ja": "赤のエレベーター"
+  },
+  "block.kibe.redstone_timer": {
+    "en": "Redstone Timer",
+    "ja": "レッドストーンタイマー"
+  },
+  "block.kibe.regular_conveyor_belt": {
+    "en": "Regular Conveyor Belt",
+    "ja": "通常コンベアベルト"
+  },
+  "block.kibe.stone_spikes": {
+    "en": "Stone Spikes",
+    "ja": "石のスパイク"
+  },
+  "block.kibe.tank": {
+    "en": "Tank",
+    "ja": "タンク"
+  },
+  "block.kibe.trash_can": {
+    "en": "Trash Can",
+    "ja": "ゴミ箱"
+  },
+  "block.kibe.vacuum_hopper": {
+    "en": "Vacuum Hopper",
+    "ja": "バキュームホッパー"
+  },
+  "block.kibe.white_elevator": {
+    "en": "White Elevator",
+    "ja": "白のエレベーター"
+  },
+  "block.kibe.wither_builder": {
+    "en": "Wither Builder",
+    "ja": "ウィザービルダー"
+  },
+  "block.kibe.wither_proof_block": {
+    "en": "Witherproof Block",
+    "ja": "ウィザー耐性ブロック"
+  },
+  "block.kibe.wither_proof_glass": {
+    "en": "Witherproof Glass",
+    "ja": "ウィザー耐性ガラス"
+  },
+  "block.kibe.wither_proof_sand": {
+    "en": "Witherproof Sand",
+    "ja": "ウィザー耐性の砂"
+  },
+  "block.kibe.xp_drain": {
+    "en": "Xp Drain",
+    "ja": "経験値ドレイン"
+  },
+  "block.kibe.xp_shower": {
+    "en": "Xp Shower",
+    "ja": "経験値シャワー"
+  },
+  "block.kibe.yellow_elevator": {
+    "en": "Yellow Elevator",
+    "ja": "黄のエレベーター"
+  },
+  "chat.kibe.chunk_loader.none": {
+    "en": "§cThe chunk loader should not be offline!",
+    "ja": "§cチャンクローダーはオフラインであってはいけません！"
+  },
+  "chat.kibe.chunk_loader.owner_long_gone": {
+    "en": "§cThe chunk loader is offline because it's owner have been offline for a long time",
+    "ja": "§c所有者が長時間オフラインのため、チャンクローダーはオフラインです"
+  },
+  "chat.kibe.chunk_loader.owner_offline": {
+    "en": "§cThe chunk loader is offline because it's owner is offline",
+    "ja": "§c所有者がオフラインのため、チャンクローダーはオフラインです"
+  },
+  "chat.kibe.chunk_loader.too_many_loaders": {
+    "en": "§cThe chunk loader is offline because it's owner already reached the limit of active chunk loaders",
+    "ja": "§c所有者が既にアクティブなチャンクローダーの上限に達しているため、チャンクローダーはオフラインです"
+  },
+  "chat.kibe.cursed_dirt.nothing": {
+    "en": "§cNo mobs are able to spawn",
+    "ja": "§cモブはスポーンできません"
+  },
+  "chat.kibe.cursed_dirt.spawn": {
+    "en": "§5Given the right conditions, the following mobs can spawn: ",
+    "ja": "§5適切な条件が揃うと、以下のモブがスポーンできます: "
+  },
+  "chat.kibe.entangled_bag.success": {
+    "en": "§6Successfully linked bag!",
+    "ja": "§6バッグのリンクに成功しました！"
+  },
+  "chat.kibe.entangled_bucket.success": {
+    "en": "§6Successfully linked bucket!",
+    "ja": "§6バケツのリンクに成功しました！"
+  },
+  "chat.kibe.lasso.cannot_spawn": {
+    "en": "§cThe entity cannot be released in this location!",
+    "ja": "§cこの場所ではエンティティを解放できません！"
+  },
+  "chat.kibe.measuring_tape.clear": {
+    "en": "Cleared measurement",
+    "ja": "測定結果をクリアしました"
+  },
+  "chat.kibe.measuring_tape.measuring_between_dimensions": {
+    "en": "Can't measure between dimensions!",
+    "ja": "ディメンションをまたいで測定することはできません！"
+  },
+  "chat.kibe.measuring_tape.result": {
+    "en": "Measurement: %s",
+    "ja": "測定結果: %s"
+  },
+  "chat.kibe.measuring_tape.unit": {
+    "en": "blocks",
+    "ja": "ブロック"
+  },
+  "effect.kibe.cursed_effect": {
+    "en": "Cursed Effect",
+    "ja": "呪いの効果"
+  },
+  "item.kibe.angel_ring": {
+    "en": "Angel Ring",
+    "ja": "天使の指輪"
+  },
+  "item.kibe.black_glider": {
+    "en": "Black Glider",
+    "ja": "黒のグライダー"
+  },
+  "item.kibe.black_rune": {
+    "en": "Black Rune",
+    "ja": "黒のルーン"
+  },
+  "item.kibe.black_sleeping_bag": {
+    "en": "Black Sleeping Bag",
+    "ja": "黒の寝袋"
+  },
+  "item.kibe.blank_rune": {
+    "en": "Blank Rune",
+    "ja": "無地のルーン"
+  },
+  "item.kibe.blue_glider": {
+    "en": "Blue Glider",
+    "ja": "青のグライダー"
+  },
+  "item.kibe.blue_rune": {
+    "en": "Blue Rune",
+    "ja": "青のルーン"
+  },
+  "item.kibe.brown_glider": {
+    "en": "Brown Glider",
+    "ja": "茶のグライダー"
+  },
+  "item.kibe.brown_rune": {
+    "en": "Brown Rune",
+    "ja": "茶のルーン"
+  },
+  "item.kibe.brown_sleeping_bag": {
+    "en": "Brown Sleeping Bag",
+    "ja": "茶の寝袋"
+  },
+  "item.kibe.cursed_droplets": {
+    "en": "Cursed Droplets",
+    "ja": "呪われた雫"
+  },
+  "item.kibe.cursed_kibe": {
+    "en": "Cursed Kibe",
+    "ja": "呪われたキッベ"
+  },
+  "item.kibe.cursed_lasso": {
+    "en": "Cursed Lasso",
+    "ja": "呪われたラッソー"
+  },
+  "item.kibe.cursed_seeds": {
+    "en": "Cursed Seeds",
+    "ja": "呪われた種"
+  },
+  "item.kibe.cyan_glider": {
+    "en": "Cyan Glider",
+    "ja": "シアンのグライダー"
+  },
+  "item.kibe.cyan_rune": {
+    "en": "Cyan Rune",
+    "ja": "シアンのルーン"
+  },
+  "item.kibe.cyan_sleeping_bag": {
+    "en": "Cyan Sleeping Bag",
+    "ja": "シアンの寝袋"
+  },
+  "item.kibe.diamond_kibe": {
+    "en": "Diamond Kibe",
+    "ja": "ダイヤモンドキッベ"
+  },
+  "item.kibe.diamond_lasso": {
+    "en": "Diamond Lasso",
+    "ja": "ダイヤモンドラッソー"
+  },
+  "item.kibe.diamond_ring": {
+    "en": "Diamond Ring",
+    "ja": "ダイヤモンドの指輪"
+  },
+  "item.kibe.entangled_bag": {
+    "en": "Entangled Bag",
+    "ja": "量子もつれのバッグ"
+  },
+  "item.kibe.entangled_bucket": {
+    "en": "Entangled Bucket",
+    "ja": "量子もつれのバケツ"
+  },
+  "item.kibe.escape_rope": {
+    "en": "Escape Rope",
+    "ja": "脱出用ロープ"
+  },
+  "item.kibe.glider_left_wing": {
+    "en": "Glider Left Wing",
+    "ja": "グライダー左翼"
+  },
+  "item.kibe.glider_right_wing": {
+    "en": "Glider Right Wing",
+    "ja": "グライダー右翼"
+  },
+  "item.kibe.golden_kibe": {
+    "en": "Golden Kibe",
+    "ja": "金のキッベ"
+  },
+  "item.kibe.golden_lasso": {
+    "en": "Golden Lasso",
+    "ja": "金のラッソー"
+  },
+  "item.kibe.gray_glider": {
+    "en": "Gray Glider",
+    "ja": "灰のグライダー"
+  },
+  "item.kibe.gray_rune": {
+    "en": "Gray Rune",
+    "ja": "灰のルーン"
+  },
+  "item.kibe.gray_sleeping_bag": {
+    "en": "Gray Sleeping Bag",
+    "ja": "灰の寝袋"
+  },
+  "item.kibe.green_glider": {
+    "en": "Green Glider",
+    "ja": "緑のグライダー"
+  },
+  "item.kibe.green_rune": {
+    "en": "Green Rune",
+    "ja": "緑のルーン"
+  },
+  "item.kibe.green_sleeping_bag": {
+    "en": "Green Sleeping Bag",
+    "ja": "緑の寝袋"
+  },
+  "item.kibe.kibe": {
+    "en": "Kibe",
+    "ja": "キッベ"
+  },
+  "item.kibe.light_blue_glider": {
+    "en": "Light Blue Glider",
+    "ja": "水色のグライダー"
+  },
+  "item.kibe.light_blue_rune": {
+    "en": "Light Blue Rune",
+    "ja": "水色のルーン"
+  },
+  "item.kibe.light_blue_sleeping_bag": {
+    "en": "Light Blue Sleeping Bag",
+    "ja": "水色の寝袋"
+  },
+  "item.kibe.light_gray_glider": {
+    "en": "Light Gray Glider",
+    "ja": "明るい灰のグライダー"
+  },
+  "item.kibe.light_gray_rune": {
+    "en": "Light Gray Rune",
+    "ja": "明るい灰のルーン"
+  },
+  "item.kibe.light_gray_sleeping_bag": {
+    "en": "Light Gray Sleeping Bag",
+    "ja": "明るい灰の寝袋"
+  },
+  "item.kibe.light_ring": {
+    "en": "Light Ring",
+    "ja": "光の指輪"
+  },
+  "item.kibe.lime_glider": {
+    "en": "Lime Glider",
+    "ja": "黄緑のグライダー"
+  },
+  "item.kibe.lime_rune": {
+    "en": "Lime Rune",
+    "ja": "黄緑のルーン"
+  },
+  "item.kibe.lime_sleeping_bag": {
+    "en": "Lime Sleeping Bag",
+    "ja": "黄緑の寝袋"
+  },
+  "item.kibe.liquid_xp_bucket": {
+    "en": "Liquid Xp Bucket",
+    "ja": "液体経験値入りバケツ"
+  },
+  "item.kibe.magenta_glider": {
+    "en": "Magenta Glider",
+    "ja": "マゼンタのグライダー"
+  },
+  "item.kibe.magenta_rune": {
+    "en": "Magenta Rune",
+    "ja": "マゼンタのルーン"
+  },
+  "item.kibe.magenta_sleeping_bag": {
+    "en": "Magenta Sleeping Bag",
+    "ja": "マゼンタの寝袋"
+  },
+  "item.kibe.magma_ring": {
+    "en": "Magma Ring",
+    "ja": "マグマの指輪"
+  },
+  "item.kibe.magnet": {
+    "en": "Magnet",
+    "ja": "マグネット"
+  },
+  "item.kibe.measuring_tape": {
+    "en": "Measuring Tape",
+    "ja": "メジャー"
+  },
+  "item.kibe.orange_glider": {
+    "en": "Orange Glider",
+    "ja": "オレンジのグライダー"
+  },
+  "item.kibe.orange_rune": {
+    "en": "Orange Rune",
+    "ja": "オレンジのルーン"
+  },
+  "item.kibe.orange_sleeping_bag": {
+    "en": "Orange Sleeping Bag",
+    "ja": "オレンジの寝袋"
+  },
+  "item.kibe.pink_glider": {
+    "en": "Pink Glider",
+    "ja": "ピンクのグライダー"
+  },
+  "item.kibe.pink_rune": {
+    "en": "Pink Rune",
+    "ja": "ピンクのルーン"
+  },
+  "item.kibe.pink_sleeping_bag": {
+    "en": "Pink Sleeping Bag",
+    "ja": "ピンクの寝袋"
+  },
+  "item.kibe.pocket_crafting_table": {
+    "en": "Pocket Crafting Table",
+    "ja": "ポケットクラフトテーブル"
+  },
+  "item.kibe.pocket_trash_can": {
+    "en": "Pocket Trash Can",
+    "ja": "ポケットゴミ箱"
+  },
+  "item.kibe.purple_glider": {
+    "en": "Purple Glider",
+    "ja": "紫のグライダー"
+  },
+  "item.kibe.purple_rune": {
+    "en": "Purple Rune",
+    "ja": "紫のルーン"
+  },
+  "item.kibe.purple_sleeping_bag": {
+    "en": "Purple Sleeping Bag",
+    "ja": "紫の寝袋"
+  },
+  "item.kibe.red_glider": {
+    "en": "Red Glider",
+    "ja": "赤のグライダー"
+  },
+  "item.kibe.red_rune": {
+    "en": "Red Rune",
+    "ja": "赤のルーン"
+  },
+  "item.kibe.red_sleeping_bag": {
+    "en": "Red Sleeping Bag",
+    "ja": "赤の寝袋"
+  },
+  "item.kibe.sleeping_bag": {
+    "en": "Blue Sleeping Bag",
+    "ja": "青の寝袋"
+  },
+  "item.kibe.slime_boots": {
+    "en": "Slime Boots",
+    "ja": "スライムブーツ"
+  },
+  "item.kibe.slime_sling": {
+    "en": "Slime Sling",
+    "ja": "スライムスリング"
+  },
+  "item.kibe.torch_sling": {
+    "en": "Torch Sling",
+    "ja": "トーチスリング"
+  },
+  "item.kibe.void_bucket": {
+    "en": "Void Bucket",
+    "ja": "虚無のバケツ"
+  },
+  "item.kibe.water_ring": {
+    "en": "Water Ring",
+    "ja": "水の指輪"
+  },
+  "item.kibe.water_wooden_bucket": {
+    "en": "Water Wooden Bucket",
+    "ja": "水入り木製バケツ"
+  },
+  "item.kibe.white_glider": {
+    "en": "White Glider",
+    "ja": "白のグライダー"
+  },
+  "item.kibe.white_rune": {
+    "en": "White Rune",
+    "ja": "白のルーン"
+  },
+  "item.kibe.white_sleeping_bag": {
+    "en": "White Sleeping Bag",
+    "ja": "白の寝袋"
+  },
+  "item.kibe.wooden_bucket": {
+    "en": "Wooden Bucket",
+    "ja": "木製バケツ"
+  },
+  "item.kibe.yellow_glider": {
+    "en": "Yellow Glider",
+    "ja": "黄のグライダー"
+  },
+  "item.kibe.yellow_rune": {
+    "en": "Yellow Rune",
+    "ja": "黄のルーン"
+  },
+  "item.kibe.yellow_sleeping_bag": {
+    "en": "Yellow Sleeping Bag",
+    "ja": "黄の寝袋"
+  },
+  "itemGroup.kibe.creative_tab": {
+    "en": "Kibe",
+    "ja": "Kibe"
+  },
+  "screen.kibe.basalt_generator_mk1": {
+    "en": "Basalt Generator MK1",
+    "ja": "玄武岩ジェネレーター MK1"
+  },
+  "screen.kibe.basalt_generator_mk2": {
+    "en": "Basalt Generator MK2",
+    "ja": "玄武岩ジェネレーター MK2"
+  },
+  "screen.kibe.basalt_generator_mk3": {
+    "en": "Basalt Generator MK3",
+    "ja": "玄武岩ジェネレーター MK3"
+  },
+  "screen.kibe.basalt_generator_mk4": {
+    "en": "Basalt Generator MK4",
+    "ja": "玄武岩ジェネレーター MK4"
+  },
+  "screen.kibe.basalt_generator_mk5": {
+    "en": "Basalt Generator MK5",
+    "ja": "玄武岩ジェネレーター MK5"
+  },
+  "screen.kibe.big_torch": {
+    "en": "Big Torch",
+    "ja": "ビッグトーチ"
+  },
+  "screen.kibe.breaker": {
+    "en": "Breaker",
+    "ja": "ブレイカー"
+  },
+  "screen.kibe.chunk_loader": {
+    "en": "Chunk Loader",
+    "ja": "チャンクローダー"
+  },
+  "screen.kibe.cobblestone_generator_mk1": {
+    "en": "Cobblestone Generator MK1",
+    "ja": "丸石ジェネレーター MK1"
+  },
+  "screen.kibe.cobblestone_generator_mk2": {
+    "en": "Cobblestone Generator MK2",
+    "ja": "丸石ジェネレーター MK2"
+  },
+  "screen.kibe.cobblestone_generator_mk3": {
+    "en": "Cobblestone Generator MK3",
+    "ja": "丸石ジェネレーター MK3"
+  },
+  "screen.kibe.cobblestone_generator_mk4": {
+    "en": "Cobblestone Generator MK4",
+    "ja": "丸石ジェネレーター MK4"
+  },
+  "screen.kibe.cobblestone_generator_mk5": {
+    "en": "Cobblestone Generator MK5",
+    "ja": "丸石ジェネレーター MK5"
+  },
+  "screen.kibe.cooler": {
+    "en": "Cooler",
+    "ja": "クーラー"
+  },
+  "screen.kibe.cooler_item": {
+    "en": "Cooler",
+    "ja": "クーラー"
+  },
+  "screen.kibe.drawbridge": {
+    "en": "Drawbridge",
+    "ja": "跳ね橋"
+  },
+  "screen.kibe.entangled_bag": {
+    "en": "Entangled Bag",
+    "ja": "量子もつれのバッグ"
+  },
+  "screen.kibe.entangled_chest": {
+    "en": "Entangled Chest",
+    "ja": "量子もつれのチェスト"
+  },
+  "screen.kibe.placer": {
+    "en": "Placer",
+    "ja": "プレイサー"
+  },
+  "screen.kibe.pocket_crafting_table": {
+    "en": "Pocket Crafting Table",
+    "ja": "ポケットクラフトテーブル"
+  },
+  "screen.kibe.pocket_trash_can": {
+    "en": "Pocket Trash Can",
+    "ja": "ポケットゴミ箱"
+  },
+  "screen.kibe.trash_can": {
+    "en": "Trash Can",
+    "ja": "ゴミ箱"
+  },
+  "screen.kibe.vacuum_hopper": {
+    "en": "Vacuum Hopper",
+    "ja": "バキュームホッパー"
+  },
+  "screen.kibe.wither_builder": {
+    "en": "Wither Builder",
+    "ja": "ウィザービルダー"
+  },
+  "tooltip.kibe.check_for_owner": {
+    "en": "Check for owner",
+    "ja": "所有者を確認する"
+  },
+  "tooltip.kibe.check_for_owner_status": {
+    "en": "§9Check for owner: %s",
+    "ja": "§9所有者を確認する: %s"
+  },
+  "tooltip.kibe.chunk_at": {
+    "en": "§9Chunk at: ",
+    "ja": "§9チャンク位置: "
+  },
+  "tooltip.kibe.chunk_radius": {
+    "en": "§9Chunk Radius: ",
+    "ja": "§9チャンク半径: "
+  },
+  "tooltip.kibe.color": {
+    "en": "§9Color: ",
+    "ja": "§9色: "
+  },
+  "tooltip.kibe.disabled": {
+    "en": "§cDisabled",
+    "ja": "§c無効"
+  },
+  "tooltip.kibe.empty": {
+    "en": "Empty",
+    "ja": "空"
+  },
+  "tooltip.kibe.enabled": {
+    "en": "§aEnabled",
+    "ja": "§a有効"
+  },
+  "tooltip.kibe.forced": {
+    "en": "§9Forced: ",
+    "ja": "§9強制ロード: "
+  },
+  "tooltip.kibe.lore.basalt_generator_mk1": {
+    "en": "§5§oGenerates 0.2 Basalt per second",
+    "ja": "§5§o1秒あたり玄武岩を0.2生成する"
+  },
+  "tooltip.kibe.lore.basalt_generator_mk2": {
+    "en": "§5§oGenerates 0.4 Basalt per second",
+    "ja": "§5§o1秒あたり玄武岩を0.4生成する"
+  },
+  "tooltip.kibe.lore.basalt_generator_mk3": {
+    "en": "§5§oGenerates 3.2 Basalt per second",
+    "ja": "§5§o1秒あたり玄武岩を3.2生成する"
+  },
+  "tooltip.kibe.lore.basalt_generator_mk4": {
+    "en": "§5§oGenerates 12.8 Basalt per second",
+    "ja": "§5§o1秒あたり玄武岩を12.8生成する"
+  },
+  "tooltip.kibe.lore.basalt_generator_mk5": {
+    "en": "§5§oGenerates 51.2 Basalt per second",
+    "ja": "§5§o1秒あたり玄武岩を51.2生成する"
+  },
+  "tooltip.kibe.lore.big_torch": {
+    "en": "§5§oFill with torches to keep chunks mob-free",
+    "ja": "§5§oトーチを入れておくとチャンク内にモブが湧かなくなる"
+  },
+  "tooltip.kibe.lore.check_for_owner": {
+    "en": "§5§oChunk loader only works when owner is online.",
+    "ja": "§5§oチャンクローダーは所有者がオンラインの時のみ機能する"
+  },
+  "tooltip.kibe.lore.chunk_loader": {
+    "en": "§5§oLet you keep a 5x5 chunk area loaded.",
+    "ja": "§5§o5x5チャンクの範囲をロードし続けることができる"
+  },
+  "tooltip.kibe.lore.cobblestone_generator_mk1": {
+    "en": "§5§oGenerates 0.2 Cobblestone per second",
+    "ja": "§5§o1秒あたり丸石を0.2生成する"
+  },
+  "tooltip.kibe.lore.cobblestone_generator_mk2": {
+    "en": "§5§oGenerates 0.8 Cobblestone per second",
+    "ja": "§5§o1秒あたり丸石を0.8生成する"
+  },
+  "tooltip.kibe.lore.cobblestone_generator_mk3": {
+    "en": "§5§oGenerates 3.2 Cobblestone per second",
+    "ja": "§5§o1秒あたり丸石を3.2生成する"
+  },
+  "tooltip.kibe.lore.cobblestone_generator_mk4": {
+    "en": "§5§oGenerates 12.8 Cobblestone per second",
+    "ja": "§5§o1秒あたり丸石を12.8生成する"
+  },
+  "tooltip.kibe.lore.cobblestone_generator_mk5": {
+    "en": "§5§oGenerates 51.2 Cobblestone per second",
+    "ja": "§5§o1秒あたり丸石を51.2生成する"
+  },
+  "tooltip.kibe.lore.cooler": {
+    "en": "§5§oAuto consumes any food stored in it",
+    "ja": "§5§o中に保存された食料を自動で消費する"
+  },
+  "tooltip.kibe.lore.cursed_kibe": {
+    "en": "§5§oHas a 1/64 chance to kill you",
+    "ja": "§5§o1/64の確率であなたを殺す"
+  },
+  "tooltip.kibe.lore.cursed_lasso.1": {
+    "en": "§5§oA magical lasso that hold monsters",
+    "ja": "§5§oモンスターを捕らえる魔法のラッソー"
+  },
+  "tooltip.kibe.lore.cursed_lasso.2": {
+    "en": "§4§oBeware! They may come out cursed",
+    "ja": "§4§o注意！呪われて出てくることがある"
+  },
+  "tooltip.kibe.lore.dehumidifier": {
+    "en": "§5§oCancels nearby weather particles.",
+    "ja": "§5§o近くの天候パーティクルを打ち消す"
+  },
+  "tooltip.kibe.lore.diamond_kibe": {
+    "en": "§5§oVIP+ only",
+    "ja": "§5§oVIP+限定"
+  },
+  "tooltip.kibe.lore.diamond_lasso": {
+    "en": "§5§oA magical lasso that hold most creatures",
+    "ja": "§5§oほとんどの生物を捕らえる魔法のラッソー"
+  },
+  "tooltip.kibe.lore.diamond_spikes": {
+    "en": "§5§oEntities drops xp and player only items",
+    "ja": "§5§oエンティティは経験値とプレイヤー専用アイテムをドロップする"
+  },
+  "tooltip.kibe.lore.gold_spikes": {
+    "en": "§5§oEntities drops xp",
+    "ja": "§5§oエンティティは経験値をドロップする"
+  },
+  "tooltip.kibe.lore.golden_kibe": {
+    "en": "§5§oVIP only",
+    "ja": "§5§oVIP限定"
+  },
+  "tooltip.kibe.lore.golden_lasso": {
+    "en": "§5§oA magical lasso that hold animals",
+    "ja": "§5§o動物を捕らえる魔法のラッソー"
+  },
+  "tooltip.kibe.lore.heater": {
+    "en": "§5§oMelt ice and snow in its surroundings.",
+    "ja": "§5§o周囲の氷や雪を溶かす"
+  },
+  "tooltip.kibe.lore.iron_spikes": {
+    "en": "§5§oEntities drops regular items",
+    "ja": "§5§oエンティティは通常のアイテムをドロップする"
+  },
+  "tooltip.kibe.lore.kibe": {
+    "en": "§5§oA tasteful Levantine dish (Kibbeh)",
+    "ja": "§5§o美味しいレヴァント料理（キッベ）"
+  },
+  "tooltip.kibe.lore.light_source": {
+    "en": "§5§oPlaces infinite sources of light",
+    "ja": "§5§o無限の光源を設置する"
+  },
+  "tooltip.kibe.lore.measuring_tape.measuring_2": {
+    "en": "Right click another block to finish measuring",
+    "ja": "もう一つのブロックを右クリックして測定を完了する"
+  },
+  "tooltip.kibe.lore.measuring_tape.measuring_3": {
+    "en": "Sneak right click to clear the measurement",
+    "ja": "スニーク右クリックで測定結果をクリアする"
+  },
+  "tooltip.kibe.lore.measuring_tape.measuring_from": {
+    "en": "Measuring from [%s, %s, %s]",
+    "ja": "測定開始位置 [%s, %s, %s]"
+  },
+  "tooltip.kibe.lore.measuring_tape.measuring_to": {
+    "en": "Measuring from [%s, %s, %s] to [%s, %s, %s]",
+    "ja": "測定 [%s, %s, %s] から [%s, %s, %s]"
+  },
+  "tooltip.kibe.lore.measuring_tape.start": {
+    "en": "Right click a block to start measuring!",
+    "ja": "ブロックを右クリックして測定を開始！"
+  },
+  "tooltip.kibe.lore.not_owner": {
+    "en": "§c§oYou're not the owner of this chunk loader",
+    "ja": "§c§oあなたはこのチャンクローダーの所有者ではありません"
+  },
+  "tooltip.kibe.lore.rune": {
+    "en": "§5§oUsed to change the entangled code",
+    "ja": "§5§o量子もつれのコードを変更するために使用する"
+  },
+  "tooltip.kibe.lore.stone_spikes": {
+    "en": "§5§oEntities don't drop anything",
+    "ja": "§5§oエンティティは何もドロップしない"
+  },
+  "tooltip.kibe.overflow": {
+    "en": "§cOverflow",
+    "ja": "§cオーバーフロー"
+  },
+  "tooltip.kibe.overflowed": {
+    "en": "§4§oMultiple rings enabled",
+    "ja": "§4§o複数の指輪が有効になっています"
+  },
+  "tooltip.kibe.owner": {
+    "en": "§9Owner: ",
+    "ja": "§9所有者: "
+  },
+  "tooltip.kibe.shift2disable": {
+    "en": "§9§oShift click to disable",
+    "ja": "§9§oシフトクリックで無効化"
+  },
+  "tooltip.kibe.shift2enable": {
+    "en": "§9§oShift click to enable",
+    "ja": "§9§oシフトクリックで有効化"
+  },
+  "tooltip.kibe.stored": {
+    "en": "§9Stored: ",
+    "ja": "§9保存量: "
+  },
+  "tooltip.kibe.suppressed_spawns": {
+    "en": "§9Suppressed Spawns: ",
+    "ja": "§9抑制されたスポーン: "
+  },
+  "tooltip.kibe.torch_percentage": {
+    "en": "§9Torch Percentage: ",
+    "ja": "§9トーチの割合: "
+  }
+}

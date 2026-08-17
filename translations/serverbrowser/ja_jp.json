@@ -1,0 +1,34 @@
+{
+  "serverbrowser.button.favorite": {
+    "en": "Favorite",
+    "ja": "お気に入り"
+  },
+  "serverbrowser.button.filter": {
+    "en": "Filter Servers",
+    "ja": "サーバーをフィルター"
+  },
+  "serverbrowser.button.history": {
+    "en": "History (WIP)",
+    "ja": "履歴（開発中）"
+  },
+  "serverbrowser.button.next_page": {
+    "en": "Next: %s",
+    "ja": "次へ: %s"
+  },
+  "serverbrowser.button.prev_page": {
+    "en": "Prev",
+    "ja": "前へ"
+  },
+  "serverbrowser.button.register": {
+    "en": "Register Server",
+    "ja": "サーバーを登録"
+  },
+  "serverbrowser.error.unreachable_website": {
+    "en": "Website could not be reached at the moment",
+    "ja": "現在ウェブサイトに接続できません"
+  },
+  "serverbrowser.server.official": {
+    "en": "Official",
+    "ja": "公式"
+  }
+}

@@ -1,0 +1,1078 @@
+{
+  "block.twigs.acacia_table": {
+    "en": "Acacia Table",
+    "ja": "アカシアのテーブル"
+  },
+  "block.twigs.allium_paper_lantern": {
+    "en": "Paper Lantern",
+    "ja": "アリウムの提灯"
+  },
+  "block.twigs.azalea_flowers": {
+    "en": "Azalea Flowers",
+    "ja": "ツツジの花"
+  },
+  "block.twigs.bamboo_leaves": {
+    "en": "Bamboo Leaves",
+    "ja": "竹の葉"
+  },
+  "block.twigs.bamboo_mat": {
+    "en": "Bamboo Mat",
+    "ja": "竹マット"
+  },
+  "block.twigs.bamboo_table": {
+    "en": "Bamboo Table",
+    "ja": "竹のテーブル"
+  },
+  "block.twigs.bamboo_thatch": {
+    "en": "Bamboo Thatch",
+    "ja": "竹の茅葺き"
+  },
+  "block.twigs.bamboo_thatch_slab": {
+    "en": "Bamboo Thatch Slab",
+    "ja": "竹の茅葺きのハーフブロック"
+  },
+  "block.twigs.bamboo_thatch_stairs": {
+    "en": "Bamboo Thatch Stairs",
+    "ja": "竹の茅葺きの階段"
+  },
+  "block.twigs.birch_table": {
+    "en": "Birch Table",
+    "ja": "シラカバのテーブル"
+  },
+  "block.twigs.black_packed_silt": {
+    "en": "Black Packed Silt",
+    "ja": "黒の固めた沈泥"
+  },
+  "block.twigs.black_silt_pot": {
+    "en": "Black Silt Pot",
+    "ja": "黒の沈泥ポット"
+  },
+  "block.twigs.black_silt_shingle_slab": {
+    "en": "Black Silt Shingle Slab",
+    "ja": "黒の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.black_silt_shingle_stairs": {
+    "en": "Black Silt Shingle Stairs",
+    "ja": "黒の沈泥瓦の階段"
+  },
+  "block.twigs.black_silt_shingle_wall": {
+    "en": "Black Silt Shingle Wall",
+    "ja": "黒の沈泥瓦の塀"
+  },
+  "block.twigs.black_silt_shingles": {
+    "en": "Black Silt Shingles",
+    "ja": "黒の沈泥瓦"
+  },
+  "block.twigs.blackstone_column": {
+    "en": "Blackstone Column",
+    "ja": "ブラックストーンの柱"
+  },
+  "block.twigs.bloodstone": {
+    "en": "Bloodstone",
+    "ja": "ブラッドストーン"
+  },
+  "block.twigs.bloodstone_slab": {
+    "en": "Bloodstone Slab",
+    "ja": "ブラッドストーンのハーフブロック"
+  },
+  "block.twigs.bloodstone_stairs": {
+    "en": "Bloodstone Stairs",
+    "ja": "ブラッドストーンの階段"
+  },
+  "block.twigs.bloodstone_wall": {
+    "en": "Bloodstone Wall",
+    "ja": "ブラッドストーンの塀"
+  },
+  "block.twigs.blue_orchid_paper_lantern": {
+    "en": "Paper Lantern",
+    "ja": "アリウム(青蘭)の提灯"
+  },
+  "block.twigs.blue_packed_silt": {
+    "en": "Blue Packed Silt",
+    "ja": "青の固めた沈泥"
+  },
+  "block.twigs.blue_silt_pot": {
+    "en": "Blue Silt Pot",
+    "ja": "青の沈泥ポット"
+  },
+  "block.twigs.blue_silt_shingle_slab": {
+    "en": "Blue Silt Shingle Slab",
+    "ja": "青の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.blue_silt_shingle_stairs": {
+    "en": "Blue Silt Shingle Stairs",
+    "ja": "青の沈泥瓦の階段"
+  },
+  "block.twigs.blue_silt_shingle_wall": {
+    "en": "Blue Silt Shingle Wall",
+    "ja": "青の沈泥瓦の塀"
+  },
+  "block.twigs.blue_silt_shingles": {
+    "en": "Blue Silt Shingles",
+    "ja": "青の沈泥瓦"
+  },
+  "block.twigs.bronzed_seashell": {
+    "en": "Bronzed Seashell",
+    "ja": "青銅色の貝殻"
+  },
+  "block.twigs.brown_packed_silt": {
+    "en": "Brown Packed Silt",
+    "ja": "茶の固めた沈泥"
+  },
+  "block.twigs.brown_silt_pot": {
+    "en": "Brown Silt Pot",
+    "ja": "茶の沈泥ポット"
+  },
+  "block.twigs.brown_silt_shingle_slab": {
+    "en": "Brown Silt Shingle Slab",
+    "ja": "茶の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.brown_silt_shingle_stairs": {
+    "en": "Brown Silt Shingle Stairs",
+    "ja": "茶の沈泥瓦の階段"
+  },
+  "block.twigs.brown_silt_shingle_wall": {
+    "en": "Brown Silt Shingle Wall",
+    "ja": "茶の沈泥瓦の塀"
+  },
+  "block.twigs.brown_silt_shingles": {
+    "en": "Brown Silt Shingles",
+    "ja": "茶の沈泥瓦"
+  },
+  "block.twigs.calcite_slab": {
+    "en": "Calcite Slab",
+    "ja": "方解石のハーフブロック"
+  },
+  "block.twigs.calcite_stairs": {
+    "en": "Calcite Stairs",
+    "ja": "方解石の階段"
+  },
+  "block.twigs.calcite_wall": {
+    "en": "Calcite Wall",
+    "ja": "方解石の塀"
+  },
+  "block.twigs.cherry_table": {
+    "en": "Cherry Table",
+    "ja": "サクラのテーブル"
+  },
+  "block.twigs.chiseled_bricks": {
+    "en": "Chiseled Bricks",
+    "ja": "模様入りレンガ"
+  },
+  "block.twigs.chiseled_silt_bricks": {
+    "en": "Chiseled Silt Bricks",
+    "ja": "模様入り沈泥レンガ"
+  },
+  "block.twigs.chiseled_smooth_basalt_bricks": {
+    "en": "Chiseled Smooth Basalt Bricks",
+    "ja": "模様入り滑らかな玄武岩レンガ"
+  },
+  "block.twigs.cobblestone_brick_slab": {
+    "en": "Cobblestone Bricks Slab",
+    "ja": "丸石レンガのハーフブロック"
+  },
+  "block.twigs.cobblestone_brick_stairs": {
+    "en": "Cobblestone Brick Stairs",
+    "ja": "丸石レンガの階段"
+  },
+  "block.twigs.cobblestone_brick_wall": {
+    "en": "Cobblestone Bricks Wall",
+    "ja": "丸石レンガの塀"
+  },
+  "block.twigs.cobblestone_bricks": {
+    "en": "Cobblestone Bricks",
+    "ja": "丸石レンガ"
+  },
+  "block.twigs.compacted_dripstone": {
+    "en": "Compacted Dripstone",
+    "ja": "圧縮された鍾乳石"
+  },
+  "block.twigs.copper_pillar": {
+    "en": "Copper Pillar",
+    "ja": "銅の柱"
+  },
+  "block.twigs.cracked_bricks": {
+    "en": "Cracked Bricks",
+    "ja": "ひび割れたレンガ"
+  },
+  "block.twigs.cracked_cobblestone_bricks": {
+    "en": "Cracked Cobblestone Bricks",
+    "ja": "ひび割れた丸石レンガ"
+  },
+  "block.twigs.cracked_polished_bloodstone_bricks": {
+    "en": "Polished Cracked Bloodstone Bricks",
+    "ja": "ひび割れた磨かれたブラッドストーンレンガ"
+  },
+  "block.twigs.cracked_polished_calcite_bricks": {
+    "en": "Cracked Polished Calcite Bricks",
+    "ja": "ひび割れた磨かれた方解石レンガ"
+  },
+  "block.twigs.cracked_polished_rhyolite_bricks": {
+    "en": "Polished Cracked Rhyolite Bricks",
+    "ja": "ひび割れた磨かれた流紋岩レンガ"
+  },
+  "block.twigs.cracked_polished_schist_bricks": {
+    "en": "Cracked Polished Schist Bricks",
+    "ja": "ひび割れた磨かれた片岩レンガ"
+  },
+  "block.twigs.cracked_polished_tuff_bricks": {
+    "en": "Cracked Polished Tuff Bricks",
+    "ja": "ひび割れた磨かれた凝灰岩レンガ"
+  },
+  "block.twigs.cracked_silt_bricks": {
+    "en": "Cracked Silt Bricks",
+    "ja": "ひび割れた沈泥レンガ"
+  },
+  "block.twigs.crimson_roots_paper_lantern": {
+    "en": "Paper Lantern",
+    "ja": "真紅の根の提灯"
+  },
+  "block.twigs.crimson_shroomlamp": {
+    "en": "Crimson Shroomlamp",
+    "ja": "真紅のキノコランプ"
+  },
+  "block.twigs.crimson_table": {
+    "en": "Crimson Table",
+    "ja": "真紅の木のテーブル"
+  },
+  "block.twigs.cut_amethyst": {
+    "en": "Cut Amethyst",
+    "ja": "カットされたアメジスト"
+  },
+  "block.twigs.cyan_packed_silt": {
+    "en": "Cyan Packed Silt",
+    "ja": "空色の固めた沈泥"
+  },
+  "block.twigs.cyan_silt_pot": {
+    "en": "Cyan Silt Pot",
+    "ja": "空色の沈泥ポット"
+  },
+  "block.twigs.cyan_silt_shingle_slab": {
+    "en": "Cyan Silt Shingle Slab",
+    "ja": "空色の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.cyan_silt_shingle_stairs": {
+    "en": "Cyan Silt Shingle Stairs",
+    "ja": "空色の沈泥瓦の階段"
+  },
+  "block.twigs.cyan_silt_shingle_wall": {
+    "en": "Cyan Silt Shingle Wall",
+    "ja": "空色の沈泥瓦の塀"
+  },
+  "block.twigs.cyan_silt_shingles": {
+    "en": "Cyan Silt Shingles",
+    "ja": "空色の沈泥瓦"
+  },
+  "block.twigs.dandelion_paper_lantern": {
+    "en": "Paper Lantern",
+    "ja": "タンポポの提灯"
+  },
+  "block.twigs.dark_oak_table": {
+    "en": "Dark Oak Table",
+    "ja": "ダークオークのテーブル"
+  },
+  "block.twigs.deepslate_column": {
+    "en": "Deepslate Column",
+    "ja": "深層岩の柱"
+  },
+  "block.twigs.exposed_copper_pillar": {
+    "en": "Exposed Copper Pillar",
+    "ja": "露出した銅の柱"
+  },
+  "block.twigs.gravel_brick_slab": {
+    "en": "Gravel Brick Slab",
+    "ja": "砂利レンガのハーフブロック"
+  },
+  "block.twigs.gravel_brick_stairs": {
+    "en": "Gravel Brick Stairs",
+    "ja": "砂利レンガの階段"
+  },
+  "block.twigs.gravel_brick_wall": {
+    "en": "Gravel Brick Wall",
+    "ja": "砂利レンガの塀"
+  },
+  "block.twigs.gravel_bricks": {
+    "en": "Gravel Bricks",
+    "ja": "砂利レンガ"
+  },
+  "block.twigs.gray_packed_silt": {
+    "en": "Gray Packed Silt",
+    "ja": "灰の固めた沈泥"
+  },
+  "block.twigs.gray_silt_pot": {
+    "en": "Gray Silt Pot",
+    "ja": "灰の沈泥ポット"
+  },
+  "block.twigs.gray_silt_shingle_slab": {
+    "en": "Gray Silt Shingle Slab",
+    "ja": "灰の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.gray_silt_shingle_stairs": {
+    "en": "Gray Silt Shingle Stairs",
+    "ja": "灰の沈泥瓦の階段"
+  },
+  "block.twigs.gray_silt_shingle_wall": {
+    "en": "Gray Silt Shingle Wall",
+    "ja": "灰の沈泥瓦の塀"
+  },
+  "block.twigs.gray_silt_shingles": {
+    "en": "Gray Silt Shingles",
+    "ja": "灰の沈泥瓦"
+  },
+  "block.twigs.green_packed_silt": {
+    "en": "Green Packed Silt",
+    "ja": "緑の固めた沈泥"
+  },
+  "block.twigs.green_silt_pot": {
+    "en": "Green Silt Pot",
+    "ja": "緑の沈泥ポット"
+  },
+  "block.twigs.green_silt_shingle_slab": {
+    "en": "Green Silt Shingle Slab",
+    "ja": "緑の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.green_silt_shingle_stairs": {
+    "en": "Green Silt Shingle Stairs",
+    "ja": "緑の沈泥瓦の階段"
+  },
+  "block.twigs.green_silt_shingle_wall": {
+    "en": "Green Silt Shingle Wall",
+    "ja": "緑の沈泥瓦の塀"
+  },
+  "block.twigs.green_silt_shingles": {
+    "en": "Green Silt Shingles",
+    "ja": "緑の沈泥瓦"
+  },
+  "block.twigs.jungle_table": {
+    "en": "Jungle Table",
+    "ja": "ジャングルのテーブル"
+  },
+  "block.twigs.lamp": {
+    "en": "Lamp",
+    "ja": "ランプ"
+  },
+  "block.twigs.light_blue_packed_silt": {
+    "en": "Light Blue Packed Silt",
+    "ja": "水色の固めた沈泥"
+  },
+  "block.twigs.light_blue_silt_pot": {
+    "en": "Light Blue Silt Pot",
+    "ja": "水色の沈泥ポット"
+  },
+  "block.twigs.light_blue_silt_shingle_slab": {
+    "en": "Light Blue Silt Shingle Slab",
+    "ja": "水色の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.light_blue_silt_shingle_stairs": {
+    "en": "Light Blue Silt Shingle Stairs",
+    "ja": "水色の沈泥瓦の階段"
+  },
+  "block.twigs.light_blue_silt_shingle_wall": {
+    "en": "Light Blue Silt Shingle Wall",
+    "ja": "水色の沈泥瓦の塀"
+  },
+  "block.twigs.light_blue_silt_shingles": {
+    "en": "Light Blue Silt Shingles",
+    "ja": "水色の沈泥瓦"
+  },
+  "block.twigs.light_gray_packed_silt": {
+    "en": "Light Gray Packed Silt",
+    "ja": "薄灰の固めた沈泥"
+  },
+  "block.twigs.light_gray_silt_pot": {
+    "en": "Light Gray Silt Pot",
+    "ja": "薄灰の沈泥ポット"
+  },
+  "block.twigs.light_gray_silt_shingle_slab": {
+    "en": "Light Gray Silt Shingle Slab",
+    "ja": "薄灰の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.light_gray_silt_shingle_stairs": {
+    "en": "Light Gray Silt Shingle Stairs",
+    "ja": "薄灰の沈泥瓦の階段"
+  },
+  "block.twigs.light_gray_silt_shingle_wall": {
+    "en": "Light Gray Silt Shingle Wall",
+    "ja": "薄灰の沈泥瓦の塀"
+  },
+  "block.twigs.light_gray_silt_shingles": {
+    "en": "Light Gray Silt Shingles",
+    "ja": "薄灰の沈泥瓦"
+  },
+  "block.twigs.lime_packed_silt": {
+    "en": "Lime Packed Silt",
+    "ja": "黄緑の固めた沈泥"
+  },
+  "block.twigs.lime_silt_pot": {
+    "en": "Lime Silt Pot",
+    "ja": "黄緑の沈泥ポット"
+  },
+  "block.twigs.lime_silt_shingle_slab": {
+    "en": "Lime Silt Shingle Slab",
+    "ja": "黄緑の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.lime_silt_shingle_stairs": {
+    "en": "Lime Silt Shingle Stairs",
+    "ja": "黄緑の沈泥瓦の階段"
+  },
+  "block.twigs.lime_silt_shingle_wall": {
+    "en": "Lime Silt Shingle Wall",
+    "ja": "黄緑の沈泥瓦の塀"
+  },
+  "block.twigs.lime_silt_shingles": {
+    "en": "Lime Silt Shingles",
+    "ja": "黄緑の沈泥瓦"
+  },
+  "block.twigs.magenta_packed_silt": {
+    "en": "Magenta Packed Silt",
+    "ja": "赤紫の固めた沈泥"
+  },
+  "block.twigs.magenta_silt_pot": {
+    "en": "Magenta Silt Pot",
+    "ja": "赤紫の沈泥ポット"
+  },
+  "block.twigs.magenta_silt_shingle_slab": {
+    "en": "Magenta Silt Shingle Slab",
+    "ja": "赤紫の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.magenta_silt_shingle_stairs": {
+    "en": "Magenta Silt Shingle Stairs",
+    "ja": "赤紫の沈泥瓦の階段"
+  },
+  "block.twigs.magenta_silt_shingle_wall": {
+    "en": "Magenta Silt Shingle Wall",
+    "ja": "赤紫の沈泥瓦の塀"
+  },
+  "block.twigs.magenta_silt_shingles": {
+    "en": "Magenta Silt Shingles",
+    "ja": "赤紫の沈泥瓦"
+  },
+  "block.twigs.mangrove_table": {
+    "en": "Mangrove Table",
+    "ja": "マングローブのテーブル"
+  },
+  "block.twigs.mixed_bricks": {
+    "en": "Mixed Bricks",
+    "ja": "混合レンガ"
+  },
+  "block.twigs.mixed_silt_bricks": {
+    "en": "Mixed Silt Bricks",
+    "ja": "混合沈泥レンガ"
+  },
+  "block.twigs.mossy_brick_slab": {
+    "en": "Mossy Brick Slab",
+    "ja": "苔むしたレンガのハーフブロック"
+  },
+  "block.twigs.mossy_brick_stairs": {
+    "en": "Mossy Brick Stairs",
+    "ja": "苔むしたレンガの階段"
+  },
+  "block.twigs.mossy_brick_wall": {
+    "en": "Mossy Brick Wall",
+    "ja": "苔むしたレンガの塀"
+  },
+  "block.twigs.mossy_bricks": {
+    "en": "Mossy Bricks",
+    "ja": "苔むしたレンガ"
+  },
+  "block.twigs.mossy_cobblestone_brick_slab": {
+    "en": "Mossy Cobblestone Bricks Slab",
+    "ja": "苔むした丸石レンガのハーフブロック"
+  },
+  "block.twigs.mossy_cobblestone_brick_stairs": {
+    "en": "Mossy Cobblestone Brick Stairs",
+    "ja": "苔むした丸石レンガの階段"
+  },
+  "block.twigs.mossy_cobblestone_brick_wall": {
+    "en": "Mossy Cobblestone Bricks Wall",
+    "ja": "苔むした丸石レンガの塀"
+  },
+  "block.twigs.mossy_cobblestone_bricks": {
+    "en": "Mossy Cobblestone Bricks",
+    "ja": "苔むした丸石レンガ"
+  },
+  "block.twigs.oak_table": {
+    "en": "Oak Table",
+    "ja": "オークのテーブル"
+  },
+  "block.twigs.opaline_seashell": {
+    "en": "Opaline Seashell",
+    "ja": "オパール色の貝殻"
+  },
+  "block.twigs.orange_packed_silt": {
+    "en": "Orange Packed Silt",
+    "ja": "オレンジの固めた沈泥"
+  },
+  "block.twigs.orange_silt_pot": {
+    "en": "Orange Silt Pot",
+    "ja": "オレンジの沈泥ポット"
+  },
+  "block.twigs.orange_silt_shingle_slab": {
+    "en": "Orange Silt Shingle Slab",
+    "ja": "オレンジの沈泥瓦のハーフブロック"
+  },
+  "block.twigs.orange_silt_shingle_stairs": {
+    "en": "Orange Silt Shingle Stairs",
+    "ja": "オレンジの沈泥瓦の階段"
+  },
+  "block.twigs.orange_silt_shingle_wall": {
+    "en": "Orange Silt Shingle Wall",
+    "ja": "オレンジの沈泥瓦の塀"
+  },
+  "block.twigs.orange_silt_shingles": {
+    "en": "Orange Silt Shingles",
+    "ja": "オレンジの沈泥瓦"
+  },
+  "block.twigs.oxidized_copper_pillar": {
+    "en": "Oxidized Copper Pillar",
+    "ja": "酸化した銅の柱"
+  },
+  "block.twigs.packed_silt": {
+    "en": "Packed Silt",
+    "ja": "固めた沈泥"
+  },
+  "block.twigs.paper_lantern": {
+    "en": "Paper Lantern",
+    "ja": "提灯"
+  },
+  "block.twigs.pebble": {
+    "en": "Pebble",
+    "ja": "小石"
+  },
+  "block.twigs.petrified_lichen": {
+    "en": "Petrified Lichen",
+    "ja": "石化した地衣類"
+  },
+  "block.twigs.pink_packed_silt": {
+    "en": "Pink Packed Silt",
+    "ja": "ピンクの固めた沈泥"
+  },
+  "block.twigs.pink_silt_pot": {
+    "en": "Pink Silt Pot",
+    "ja": "ピンクの沈泥ポット"
+  },
+  "block.twigs.pink_silt_shingle_slab": {
+    "en": "Pink Silt Shingle Slab",
+    "ja": "ピンクの沈泥瓦のハーフブロック"
+  },
+  "block.twigs.pink_silt_shingle_stairs": {
+    "en": "Pink Silt Shingle Stairs",
+    "ja": "ピンクの沈泥瓦の階段"
+  },
+  "block.twigs.pink_silt_shingle_wall": {
+    "en": "Pink Silt Shingle Wall",
+    "ja": "ピンクの沈泥瓦の塀"
+  },
+  "block.twigs.pink_silt_shingles": {
+    "en": "Pink Silt Shingles",
+    "ja": "ピンクの沈泥瓦"
+  },
+  "block.twigs.polished_amethyst": {
+    "en": "Polished Amethyst",
+    "ja": "磨かれたアメジスト"
+  },
+  "block.twigs.polished_basalt_bricks": {
+    "en": "Polished Basalt Bricks",
+    "ja": "磨かれた玄武岩レンガ"
+  },
+  "block.twigs.polished_bloodstone": {
+    "en": "Polished Bloodstone",
+    "ja": "磨かれたブラッドストーン"
+  },
+  "block.twigs.polished_bloodstone_brick_slab": {
+    "en": "Polished Bloodstone Brick Slab",
+    "ja": "磨かれたブラッドストーンレンガのハーフブロック"
+  },
+  "block.twigs.polished_bloodstone_brick_stairs": {
+    "en": "Polished Bloodstone Brick Stairs",
+    "ja": "磨かれたブラッドストーンレンガの階段"
+  },
+  "block.twigs.polished_bloodstone_brick_wall": {
+    "en": "Polished Bloodstone Brick Wall",
+    "ja": "磨かれたブラッドストーンレンガの塀"
+  },
+  "block.twigs.polished_bloodstone_bricks": {
+    "en": "Polished Bloodstone Bricks",
+    "ja": "磨かれたブラッドストーンレンガ"
+  },
+  "block.twigs.polished_bloodstone_slab": {
+    "en": "Polished Bloodstone Slab",
+    "ja": "磨かれたブラッドストーンのハーフブロック"
+  },
+  "block.twigs.polished_bloodstone_stairs": {
+    "en": "Polished Bloodstone Stairs",
+    "ja": "磨かれたブラッドストーンの階段"
+  },
+  "block.twigs.polished_calcite": {
+    "en": "Polished Calcite",
+    "ja": "磨かれた方解石"
+  },
+  "block.twigs.polished_calcite_brick_slab": {
+    "en": "Polished Calcite Brick Slab",
+    "ja": "磨かれた方解石レンガのハーフブロック"
+  },
+  "block.twigs.polished_calcite_brick_stairs": {
+    "en": "Polished Calcite Brick Stairs",
+    "ja": "磨かれた方解石レンガの階段"
+  },
+  "block.twigs.polished_calcite_brick_wall": {
+    "en": "Polished Calcite Brick Wall",
+    "ja": "磨かれた方解石レンガの塀"
+  },
+  "block.twigs.polished_calcite_bricks": {
+    "en": "Polished Calcite Bricks",
+    "ja": "磨かれた方解石レンガ"
+  },
+  "block.twigs.polished_calcite_slab": {
+    "en": "Polished Calcite Slab",
+    "ja": "磨かれた方解石のハーフブロック"
+  },
+  "block.twigs.polished_calcite_stairs": {
+    "en": "Polished Calcite Stairs",
+    "ja": "磨かれた方解石の階段"
+  },
+  "block.twigs.polished_rhyolite": {
+    "en": "Polished Rhyolite",
+    "ja": "磨かれた流紋岩"
+  },
+  "block.twigs.polished_rhyolite_brick_slab": {
+    "en": "Polished Rhyolite Brick Slab",
+    "ja": "磨かれた流紋岩レンガのハーフブロック"
+  },
+  "block.twigs.polished_rhyolite_brick_stairs": {
+    "en": "Polished Rhyolite Brick Stairs",
+    "ja": "磨かれた流紋岩レンガの階段"
+  },
+  "block.twigs.polished_rhyolite_brick_wall": {
+    "en": "Polished Rhyolite Brick Wall",
+    "ja": "磨かれた流紋岩レンガの塀"
+  },
+  "block.twigs.polished_rhyolite_bricks": {
+    "en": "Polished Rhyolite Bricks",
+    "ja": "磨かれた流紋岩レンガ"
+  },
+  "block.twigs.polished_rhyolite_slab": {
+    "en": "Polished Rhyolite Slab",
+    "ja": "磨かれた流紋岩のハーフブロック"
+  },
+  "block.twigs.polished_rhyolite_stairs": {
+    "en": "Polished Rhyolite Stairs",
+    "ja": "磨かれた流紋岩の階段"
+  },
+  "block.twigs.polished_schist": {
+    "en": "Polished Schist",
+    "ja": "磨かれた片岩"
+  },
+  "block.twigs.polished_schist_brick_slab": {
+    "en": "Polished Schist Brick Slab",
+    "ja": "磨かれた片岩レンガのハーフブロック"
+  },
+  "block.twigs.polished_schist_brick_stairs": {
+    "en": "Polished Schist Brick Stairs",
+    "ja": "磨かれた片岩レンガの階段"
+  },
+  "block.twigs.polished_schist_brick_wall": {
+    "en": "Polished Schist Brick Wall",
+    "ja": "磨かれた片岩レンガの塀"
+  },
+  "block.twigs.polished_schist_bricks": {
+    "en": "Polished Schist Bricks",
+    "ja": "磨かれた片岩レンガ"
+  },
+  "block.twigs.polished_schist_slab": {
+    "en": "Polished Schist Slab",
+    "ja": "磨かれた片岩のハーフブロック"
+  },
+  "block.twigs.polished_schist_stairs": {
+    "en": "Polished Schist Stairs",
+    "ja": "磨かれた片岩の階段"
+  },
+  "block.twigs.polished_tuff": {
+    "en": "Polished Tuff",
+    "ja": "磨かれた凝灰岩"
+  },
+  "block.twigs.polished_tuff_brick_slab": {
+    "en": "Polished Tuff Brick Slab",
+    "ja": "磨かれた凝灰岩レンガのハーフブロック"
+  },
+  "block.twigs.polished_tuff_brick_stairs": {
+    "en": "Polished Tuff Brick Stairs",
+    "ja": "磨かれた凝灰岩レンガの階段"
+  },
+  "block.twigs.polished_tuff_brick_wall": {
+    "en": "Polished Tuff Brick Wall",
+    "ja": "磨かれた凝灰岩レンガの塀"
+  },
+  "block.twigs.polished_tuff_bricks": {
+    "en": "Polished Tuff Bricks",
+    "ja": "磨かれた凝灰岩レンガ"
+  },
+  "block.twigs.polished_tuff_slab": {
+    "en": "Polished Tuff Slab",
+    "ja": "磨かれた凝灰岩のハーフブロック"
+  },
+  "block.twigs.polished_tuff_stairs": {
+    "en": "Polished Tuff Stairs",
+    "ja": "磨かれた凝灰岩の階段"
+  },
+  "block.twigs.potted_azalea_flowers": {
+    "en": "Potted Azalea Flowers",
+    "ja": "鉢植えのツツジの花"
+  },
+  "block.twigs.purple_packed_silt": {
+    "en": "Purple Packed Silt",
+    "ja": "紫の固めた沈泥"
+  },
+  "block.twigs.purple_silt_pot": {
+    "en": "Purple Silt Pot",
+    "ja": "紫の沈泥ポット"
+  },
+  "block.twigs.purple_silt_shingle_slab": {
+    "en": "Purple Silt Shingle Slab",
+    "ja": "紫の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.purple_silt_shingle_stairs": {
+    "en": "Purple Silt Shingle Stairs",
+    "ja": "紫の沈泥瓦の階段"
+  },
+  "block.twigs.purple_silt_shingle_wall": {
+    "en": "Purple Silt Shingle Wall",
+    "ja": "紫の沈泥瓦の塀"
+  },
+  "block.twigs.purple_silt_shingles": {
+    "en": "Purple Silt Shingles",
+    "ja": "紫の沈泥瓦"
+  },
+  "block.twigs.quartz_column": {
+    "en": "Quartz Column",
+    "ja": "クォーツの柱"
+  },
+  "block.twigs.red_packed_silt": {
+    "en": "Red Packed Silt",
+    "ja": "赤の固めた沈泥"
+  },
+  "block.twigs.red_silt_pot": {
+    "en": "Red Silt Pot",
+    "ja": "赤の沈泥ポット"
+  },
+  "block.twigs.red_silt_shingle_slab": {
+    "en": "Red Silt Shingle Slab",
+    "ja": "赤の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.red_silt_shingle_stairs": {
+    "en": "Red Silt Shingle Stairs",
+    "ja": "赤の沈泥瓦の階段"
+  },
+  "block.twigs.red_silt_shingle_wall": {
+    "en": "Red Silt Shingle Wall",
+    "ja": "赤の沈泥瓦の塀"
+  },
+  "block.twigs.red_silt_shingles": {
+    "en": "Red Silt Shingles",
+    "ja": "赤の沈泥瓦"
+  },
+  "block.twigs.rhyolite": {
+    "en": "Rhyolite",
+    "ja": "流紋岩"
+  },
+  "block.twigs.rhyolite_slab": {
+    "en": "Rhyolite Slab",
+    "ja": "流紋岩のハーフブロック"
+  },
+  "block.twigs.rhyolite_stairs": {
+    "en": "Rhyolite Stairs",
+    "ja": "流紋岩の階段"
+  },
+  "block.twigs.rhyolite_wall": {
+    "en": "Rhyolite Wall",
+    "ja": "流紋岩の塀"
+  },
+  "block.twigs.rocky_dirt": {
+    "en": "Rocky Dirt",
+    "ja": "石まじりの土"
+  },
+  "block.twigs.roseate_seashell": {
+    "en": "Roseate Seashell",
+    "ja": "バラ色の貝殻"
+  },
+  "block.twigs.schist": {
+    "en": "Schist",
+    "ja": "片岩"
+  },
+  "block.twigs.schist_slab": {
+    "en": "Schist Slab",
+    "ja": "片岩のハーフブロック"
+  },
+  "block.twigs.schist_stairs": {
+    "en": "Schist Stairs",
+    "ja": "片岩の階段"
+  },
+  "block.twigs.schist_wall": {
+    "en": "Schist Wall",
+    "ja": "片岩の塀"
+  },
+  "block.twigs.silt": {
+    "en": "Silt",
+    "ja": "沈泥"
+  },
+  "block.twigs.silt_brick_slab": {
+    "en": "Silt Brick Slab",
+    "ja": "沈泥レンガのハーフブロック"
+  },
+  "block.twigs.silt_brick_stairs": {
+    "en": "Silt Brick Stairs",
+    "ja": "沈泥レンガの階段"
+  },
+  "block.twigs.silt_brick_wall": {
+    "en": "Silt Brick Wall",
+    "ja": "沈泥レンガの塀"
+  },
+  "block.twigs.silt_bricks": {
+    "en": "Silt Bricks",
+    "ja": "沈泥レンガ"
+  },
+  "block.twigs.silt_pot": {
+    "en": "Silt Pot",
+    "ja": "沈泥ポット"
+  },
+  "block.twigs.silt_shingle_slab": {
+    "en": "Silt Shingle Slab",
+    "ja": "沈泥瓦のハーフブロック"
+  },
+  "block.twigs.silt_shingle_stairs": {
+    "en": "Silt Shingle Stairs",
+    "ja": "沈泥瓦の階段"
+  },
+  "block.twigs.silt_shingle_wall": {
+    "en": "Silt Shingle Wall",
+    "ja": "沈泥瓦の塀"
+  },
+  "block.twigs.silt_shingles": {
+    "en": "Silt Shingles",
+    "ja": "沈泥瓦"
+  },
+  "block.twigs.smooth_basalt_brick_slab": {
+    "en": "Smooth Basalt Brick Slab",
+    "ja": "滑らかな玄武岩レンガのハーフブロック"
+  },
+  "block.twigs.smooth_basalt_brick_stairs": {
+    "en": "Smooth Basalt Brick Stairs",
+    "ja": "滑らかな玄武岩レンガの階段"
+  },
+  "block.twigs.smooth_basalt_brick_wall": {
+    "en": "Smooth Basalt Brick Wall",
+    "ja": "滑らかな玄武岩レンガの塀"
+  },
+  "block.twigs.smooth_basalt_bricks": {
+    "en": "Smooth Basalt Bricks",
+    "ja": "滑らかな玄武岩レンガ"
+  },
+  "block.twigs.smooth_stone_brick_slab": {
+    "en": "Smooth Stone Brick Slab",
+    "ja": "滑らかな石レンガのハーフブロック"
+  },
+  "block.twigs.smooth_stone_brick_stairs": {
+    "en": "Smooth Stone Brick Stairs",
+    "ja": "滑らかな石レンガの階段"
+  },
+  "block.twigs.smooth_stone_brick_wall": {
+    "en": "Smooth Stone Brick Wall",
+    "ja": "滑らかな石レンガの塀"
+  },
+  "block.twigs.smooth_stone_bricks": {
+    "en": "Smooth Stone Bricks",
+    "ja": "滑らかな石レンガ"
+  },
+  "block.twigs.soul_lamp": {
+    "en": "Soul Lamp",
+    "ja": "ソウルランプ"
+  },
+  "block.twigs.spruce_table": {
+    "en": "Spruce Table",
+    "ja": "トウヒのテーブル"
+  },
+  "block.twigs.stone_column": {
+    "en": "Stone Column",
+    "ja": "石の柱"
+  },
+  "block.twigs.tangerine_seashell": {
+    "en": "Tangerine Seashell",
+    "ja": "オレンジ色の貝殻"
+  },
+  "block.twigs.torchflower_paper_lantern": {
+    "en": "Paper Lantern",
+    "ja": "たいまつばなの提灯"
+  },
+  "block.twigs.tuff_slab": {
+    "en": "Tuff Slab",
+    "ja": "凝灰岩のハーフブロック"
+  },
+  "block.twigs.tuff_stairs": {
+    "en": "Tuff Stairs",
+    "ja": "凝灰岩の階段"
+  },
+  "block.twigs.tuff_wall": {
+    "en": "Tuff Wall",
+    "ja": "凝灰岩の塀"
+  },
+  "block.twigs.twig": {
+    "en": "Twig",
+    "ja": "小枝"
+  },
+  "block.twigs.twisting_polished_blackstone_brick_slab": {
+    "en": "Twisting Polished Blackstone Brick Slab",
+    "ja": "ねじれた磨かれたブラックストーンレンガのハーフブロック"
+  },
+  "block.twigs.twisting_polished_blackstone_brick_stairs": {
+    "en": "Twisting Polished Blackstone Brick Stairs",
+    "ja": "ねじれた磨かれたブラックストーンレンガの階段"
+  },
+  "block.twigs.twisting_polished_blackstone_brick_wall": {
+    "en": "Twisting Polished Blackstone Brick Wall",
+    "ja": "ねじれた磨かれたブラックストーンレンガの塀"
+  },
+  "block.twigs.twisting_polished_blackstone_bricks": {
+    "en": "Twisting Polished Blackstone Bricks",
+    "ja": "ねじれた磨かれたブラックストーンレンガ"
+  },
+  "block.twigs.warped_shroomlamp": {
+    "en": "Warped Shroomlamp",
+    "ja": "歪んだキノコランプ"
+  },
+  "block.twigs.warped_table": {
+    "en": "Warped Table",
+    "ja": "歪んだ木のテーブル"
+  },
+  "block.twigs.waxed_copper_pillar": {
+    "en": "Waxed Copper Pillar",
+    "ja": "ろう引きの銅の柱"
+  },
+  "block.twigs.waxed_exposed_copper_pillar": {
+    "en": "Waxed Exposed Copper Pillar",
+    "ja": "ろう引きの露出した銅の柱"
+  },
+  "block.twigs.waxed_oxidized_copper_pillar": {
+    "en": "Waxed Oxidized Copper Pillar",
+    "ja": "ろう引きの酸化した銅の柱"
+  },
+  "block.twigs.waxed_weathered_copper_pillar": {
+    "en": "Waxed Weathered Copper Pillar",
+    "ja": "ろう引きの風化した銅の柱"
+  },
+  "block.twigs.weathered_copper_pillar": {
+    "en": "Weathered Copper Pillar",
+    "ja": "風化した銅の柱"
+  },
+  "block.twigs.weeping_polished_blackstone_brick_slab": {
+    "en": "Weeping Polished Blackstone Brick Slab",
+    "ja": "しだれた磨かれたブラックストーンレンガのハーフブロック"
+  },
+  "block.twigs.weeping_polished_blackstone_brick_stairs": {
+    "en": "Weeping Polished Blackstone Brick Stairs",
+    "ja": "しだれた磨かれたブラックストーンレンガの階段"
+  },
+  "block.twigs.weeping_polished_blackstone_brick_wall": {
+    "en": "Weeping Polished Blackstone Brick Wall",
+    "ja": "しだれた磨かれたブラックストーンレンガの塀"
+  },
+  "block.twigs.weeping_polished_blackstone_bricks": {
+    "en": "Weeping Polished Blackstone Bricks",
+    "ja": "しだれた磨かれたブラックストーンレンガ"
+  },
+  "block.twigs.white_packed_silt": {
+    "en": "White Packed Silt",
+    "ja": "白の固めた沈泥"
+  },
+  "block.twigs.white_silt_pot": {
+    "en": "White Silt Pot",
+    "ja": "白の沈泥ポット"
+  },
+  "block.twigs.white_silt_shingle_slab": {
+    "en": "White Silt Shingle Slab",
+    "ja": "白の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.white_silt_shingle_stairs": {
+    "en": "White Silt Shingle Stairs",
+    "ja": "白の沈泥瓦の階段"
+  },
+  "block.twigs.white_silt_shingle_wall": {
+    "en": "White Silt Shingle Wall",
+    "ja": "白の沈泥瓦の塀"
+  },
+  "block.twigs.white_silt_shingles": {
+    "en": "White Silt Shingles",
+    "ja": "白の沈泥瓦"
+  },
+  "block.twigs.yellow_packed_silt": {
+    "en": "Yellow Packed Silt",
+    "ja": "黄の固めた沈泥"
+  },
+  "block.twigs.yellow_silt_pot": {
+    "en": "Yellow Silt Pot",
+    "ja": "黄の沈泥ポット"
+  },
+  "block.twigs.yellow_silt_shingle_slab": {
+    "en": "Yellow Silt Shingle Slab",
+    "ja": "黄の沈泥瓦のハーフブロック"
+  },
+  "block.twigs.yellow_silt_shingle_stairs": {
+    "en": "Yellow Silt Shingle Stairs",
+    "ja": "黄の沈泥瓦の階段"
+  },
+  "block.twigs.yellow_silt_shingle_wall": {
+    "en": "Yellow Silt Shingle Wall",
+    "ja": "黄の沈泥瓦の塀"
+  },
+  "block.twigs.yellow_silt_shingles": {
+    "en": "Yellow Silt Shingles",
+    "ja": "黄の沈泥瓦"
+  },
+  "container.twigs.silt_pot": {
+    "en": "Silt Pot",
+    "ja": "沈泥ポット"
+  },
+  "item.twigs.silt_ball": {
+    "en": "Silt Ball",
+    "ja": "沈泥の玉"
+  },
+  "item.twigs.silt_brick": {
+    "en": "Silt Brick",
+    "ja": "沈泥レンガ"
+  },
+  "item.twigs.twigs": {
+    "en": "Twigs",
+    "ja": "小枝"
+  },
+  "mod.twigs.contact.discord": {
+    "en": "Discord",
+    "ja": "Discord"
+  },
+  "mod.twigs.name": {
+    "en": "Twigs",
+    "ja": "Twigs"
+  },
+  "stat.minecraft.open_silt_pot": {
+    "en": "Silt Pots opened",
+    "ja": "沈泥ポットを開いた回数"
+  },
+  "subtitles.block.lamp.off": {
+    "en": "Lamp is turned off",
+    "ja": "ランプが消える"
+  },
+  "subtitles.block.lamp.on": {
+    "en": "Lamp is turned on",
+    "ja": "ランプが灯る"
+  },
+  "subtitles.entity.twigs.pebble.throw": {
+    "en": "Pebble flies",
+    "ja": "小石が飛ぶ"
+  },
+  "subtitles.item.bronzed_seashell.play": {
+    "en": "Bronzed Seashell plays",
+    "ja": "青銅色の貝殻が鳴る"
+  },
+  "twigs.item_group": {
+    "en": "Twigs",
+    "ja": "Twigs"
+  }
+}

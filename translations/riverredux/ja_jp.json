@@ -1,0 +1,18 @@
+{
+  "biome.riverredux.carved_river": {
+    "en": "Carved River",
+    "ja": "浸食された川"
+  },
+  "biome.riverredux.gravelly_river": {
+    "en": "Gravelly River",
+    "ja": "砂利の川"
+  },
+  "biome.riverredux.sandy_river": {
+    "en": "Sandy River",
+    "ja": "砂の川"
+  },
+  "biome.riverredux.tropical_river": {
+    "en": "Tropical River",
+    "ja": "熱帯の川"
+  }
+}

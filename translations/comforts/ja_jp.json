@@ -1,0 +1,354 @@
+{
+  "block.comforts.hammock.missing_rope": {
+    "en": "There must also be a rope and nail on the other end to hang the hammock",
+    "en_changed": false,
+    "ja": "ハンモックを吊り下げるにはもう一方の端にもロープと釘が必要です"
+  },
+  "block.comforts.hammock.no_rope": {
+    "en": "You must hang the hammock on a pair of rope and nail",
+    "en_changed": false,
+    "ja": "ハンモックはロープと釘のペアに吊り下げる必要があります"
+  },
+  "block.comforts.hammock.no_sleep": {
+    "en": "You can only sleep during the day",
+    "en_changed": false,
+    "ja": "夜もしくは雷雨のときのみ寝ることができます"
+  },
+  "block.comforts.hammock.no_sleep.2": {
+    "en": "You can only sleep during the day, at night, or during thunderstorms",
+    "en_changed": false,
+    "ja": "昼間、夜間、または雷雨の時のみ眠ることができます"
+  },
+  "block.comforts.hammock.no_space": {
+    "en": "There is not enough space to fit the hammock",
+    "en_changed": false,
+    "ja": "ハンモックを設置するための十分なスペースがありません"
+  },
+  "block.comforts.hammock.occupied": {
+    "en": "This hammock is occupied",
+    "en_changed": false,
+    "ja": "このハンモックは既に使われています"
+  },
+  "block.comforts.hammock.too_far_away": {
+    "en": "You may not rest now; the hammock is too far away",
+    "en_changed": false,
+    "ja": "ハンモックから離れ過ぎているため眠れません"
+  },
+  "block.comforts.hammock_black": {
+    "en": "Black Hammock Cloth",
+    "en_changed": false,
+    "ja": "黒色のハンモック"
+  },
+  "block.comforts.hammock_blue": {
+    "en": "Blue Hammock Cloth",
+    "en_changed": false,
+    "ja": "青色のハンモック"
+  },
+  "block.comforts.hammock_brown": {
+    "en": "Brown Hammock Cloth",
+    "en_changed": false,
+    "ja": "茶色のハンモック"
+  },
+  "block.comforts.hammock_cyan": {
+    "en": "Cyan Hammock Cloth",
+    "en_changed": false,
+    "ja": "水色のハンモック"
+  },
+  "block.comforts.hammock_gray": {
+    "en": "Gray Hammock Cloth",
+    "en_changed": false,
+    "ja": "灰色のハンモック"
+  },
+  "block.comforts.hammock_green": {
+    "en": "Green Hammock Cloth",
+    "en_changed": false,
+    "ja": "緑色のハンモック"
+  },
+  "block.comforts.hammock_light_blue": {
+    "en": "Light Blue Hammock Cloth",
+    "en_changed": false,
+    "ja": "空色のハンモック"
+  },
+  "block.comforts.hammock_light_gray": {
+    "en": "Light Gray Hammock Cloth",
+    "en_changed": false,
+    "ja": "薄灰色のハンモック"
+  },
+  "block.comforts.hammock_lime": {
+    "en": "Lime Hammock Cloth",
+    "en_changed": false,
+    "ja": "黄緑色のハンモック"
+  },
+  "block.comforts.hammock_magenta": {
+    "en": "Magenta Hammock Cloth",
+    "en_changed": false,
+    "ja": "赤紫色のハンモック"
+  },
+  "block.comforts.hammock_orange": {
+    "en": "Orange Hammock Cloth",
+    "en_changed": false,
+    "ja": "橙色のハンモック"
+  },
+  "block.comforts.hammock_pink": {
+    "en": "Pink Hammock Cloth",
+    "en_changed": false,
+    "ja": "桃色のハンモック"
+  },
+  "block.comforts.hammock_purple": {
+    "en": "Purple Hammock Cloth",
+    "en_changed": false,
+    "ja": "紫色のハンモック"
+  },
+  "block.comforts.hammock_red": {
+    "en": "Red Hammock Cloth",
+    "en_changed": false,
+    "ja": "赤色のハンモック"
+  },
+  "block.comforts.hammock_white": {
+    "en": "White Hammock Cloth",
+    "en_changed": false,
+    "ja": "白色のハンモック"
+  },
+  "block.comforts.hammock_yellow": {
+    "en": "Yellow Hammock Cloth",
+    "en_changed": false,
+    "ja": "黄色のハンモック"
+  },
+  "block.comforts.no_sleep": {
+    "en": "This is decorative, you cannot sleep here",
+    "ja": "これは装飾用のため、ここでは眠れません"
+  },
+  "block.comforts.rope_and_nail": {
+    "en": "Rope and Nail",
+    "en_changed": false,
+    "ja": "ロープと釘"
+  },
+  "block.comforts.sleeping_bag.broke": {
+    "en": "The sleeping bag broke",
+    "en_changed": false,
+    "ja": "寝袋が壊れました"
+  },
+  "block.comforts.sleeping_bag.occupied": {
+    "en": "This sleeping bag is occupied",
+    "en_changed": false,
+    "ja": "この寝袋は既に使われています"
+  },
+  "block.comforts.sleeping_bag.too_far_away": {
+    "en": "You may not rest now; the sleeping bag is too far away",
+    "en_changed": false,
+    "ja": "寝袋から離れ過ぎているため眠れません"
+  },
+  "block.comforts.sleeping_bag_black": {
+    "en": "Black Sleeping Bag",
+    "en_changed": false,
+    "ja": "黒色の寝袋"
+  },
+  "block.comforts.sleeping_bag_blue": {
+    "en": "Blue Sleeping Bag",
+    "en_changed": false,
+    "ja": "青色の寝袋"
+  },
+  "block.comforts.sleeping_bag_brown": {
+    "en": "Brown Sleeping Bag",
+    "en_changed": false,
+    "ja": "茶色の寝袋"
+  },
+  "block.comforts.sleeping_bag_cyan": {
+    "en": "Cyan Sleeping Bag",
+    "en_changed": false,
+    "ja": "水色の寝袋"
+  },
+  "block.comforts.sleeping_bag_gray": {
+    "en": "Gray Sleeping Bag",
+    "en_changed": false,
+    "ja": "灰色の寝袋"
+  },
+  "block.comforts.sleeping_bag_green": {
+    "en": "Green Sleeping Bag",
+    "en_changed": false,
+    "ja": "緑色の寝袋"
+  },
+  "block.comforts.sleeping_bag_light_blue": {
+    "en": "Light Blue Sleeping Bag",
+    "en_changed": false,
+    "ja": "空色の寝袋"
+  },
+  "block.comforts.sleeping_bag_light_gray": {
+    "en": "Light Gray Sleeping Bag",
+    "en_changed": false,
+    "ja": "薄灰色の寝袋"
+  },
+  "block.comforts.sleeping_bag_lime": {
+    "en": "Lime Sleeping Bag",
+    "en_changed": false,
+    "ja": "黄緑色の寝袋"
+  },
+  "block.comforts.sleeping_bag_magenta": {
+    "en": "Magenta Sleeping Bag",
+    "en_changed": false,
+    "ja": "赤紫色の寝袋"
+  },
+  "block.comforts.sleeping_bag_orange": {
+    "en": "Orange Sleeping Bag",
+    "en_changed": false,
+    "ja": "橙色の寝袋"
+  },
+  "block.comforts.sleeping_bag_pink": {
+    "en": "Pink Sleeping Bag",
+    "en_changed": false,
+    "ja": "桃色の寝袋"
+  },
+  "block.comforts.sleeping_bag_purple": {
+    "en": "Purple Sleeping Bag",
+    "en_changed": false,
+    "ja": "紫色の寝袋"
+  },
+  "block.comforts.sleeping_bag_red": {
+    "en": "Red Sleeping Bag",
+    "en_changed": false,
+    "ja": "赤色の寝袋"
+  },
+  "block.comforts.sleeping_bag_white": {
+    "en": "White Sleeping Bag",
+    "en_changed": false,
+    "ja": "白色の寝袋"
+  },
+  "block.comforts.sleeping_bag_yellow": {
+    "en": "Yellow Sleeping Bag",
+    "en_changed": false,
+    "ja": "黄色の寝袋"
+  },
+  "capability.comforts.not_sleepy": {
+    "en": "You may not rest now; you don't feel sleepy yet",
+    "en_changed": false,
+    "ja": "まだ眠気を感じていないので眠れません"
+  },
+  "comforts.skipping_day": {
+    "en": "Sleeping through this day",
+    "ja": "この昼をスキップして眠っています"
+  },
+  "gui.comforts.config.autoUse.description": {
+    "en": "If enabled, players automatically attempt to use sleeping bags when placed.",
+    "ja": "有効にすると、プレイヤーは設置された寝袋を自動的に使用しようとします。"
+  },
+  "gui.comforts.config.autoUse.name": {
+    "en": "Automatically use sleeping bags",
+    "ja": "寝袋を自動的に使用する"
+  },
+  "gui.comforts.config.daySleepingPercentage.description": {
+    "en": "What percentage of players must sleep to skip the day.\nA percentage value of 0 will allow the day to be skipped by just 1 player, and a percentage value of 100 will require all players to sleep before skipping the day.\nA value of less than 0 will default to the playerSleepingPercentage game rule.",
+    "ja": "昼をスキップするために必要な睡眠中プレイヤーの割合。\n0%にすると1人が眠るだけで昼をスキップでき、100%にすると全プレイヤーが眠る必要があります。\n0未満の値にすると、ゲームルールplayerSleepingPercentageの値が使用されます。"
+  },
+  "gui.comforts.config.daySleepingPercentage.name": {
+    "en": "Day sleep percentage",
+    "ja": "昼スキップに必要な睡眠割合"
+  },
+  "gui.comforts.config.dayWakeTimeOffset.description": {
+    "en": "The amount of time, in ticks, to add or remove from the new time after sleeping through a night.",
+    "ja": "夜通し眠った後、新しい時刻に加算・減算するティック数。"
+  },
+  "gui.comforts.config.dayWakeTimeOffset.name": {
+    "en": "Night to day wake time offset",
+    "ja": "夜→昼の起床時刻オフセット"
+  },
+  "gui.comforts.config.hammockUse.description": {
+    "en": "The time of day that hammocks can be used.",
+    "ja": "ハンモックを使用できる時間帯。"
+  },
+  "gui.comforts.config.hammockUse.name": {
+    "en": "Time of day to use hammocks",
+    "ja": "ハンモックを使用できる時間帯"
+  },
+  "gui.comforts.config.hammocksStopPhantoms.description": {
+    "en": "If enabled, attempting to sleep in hammocks stops phantoms from spawning.",
+    "ja": "有効にすると、ハンモックで眠ろうとするとファントムの出現が止まります。"
+  },
+  "gui.comforts.config.hammocksStopPhantoms.name": {
+    "en": "Hammocks stop phantoms",
+    "ja": "ハンモックでファントムの出現を止める"
+  },
+  "gui.comforts.config.nightWakeTimeOffset.description": {
+    "en": "The amount of time, in ticks, to add or remove from the new time after sleeping through a day.",
+    "ja": "昼通し眠った後、新しい時刻に加算・減算するティック数。"
+  },
+  "gui.comforts.config.nightWakeTimeOffset.name": {
+    "en": "Day to night wake time offset",
+    "ja": "昼→夜の起床時刻オフセット"
+  },
+  "gui.comforts.config.restMultiplier.description": {
+    "en": "If restrictSleeping is true, this value will determine the length of wait time (larger numbers sleep sooner).",
+    "ja": "restrictSleepingが有効な場合、この値が待機時間の長さを決定します（値が大きいほど早く再び眠れます）。"
+  },
+  "gui.comforts.config.restMultiplier.name": {
+    "en": "Sleepiness multiplier",
+    "ja": "眠気の倍率"
+  },
+  "gui.comforts.config.restrictSleeping.description": {
+    "en": "If enabled, players cannot sleep again for a period of time after sleeping.",
+    "ja": "有効にすると、一度眠った後しばらくの間再び眠ることができなくなります。"
+  },
+  "gui.comforts.config.restrictSleeping.name": {
+    "en": "Restrict consecutive sleeping",
+    "ja": "連続睡眠を制限する"
+  },
+  "gui.comforts.config.sleepingBagBreakChance.description": {
+    "en": "The percentage chance that a sleeping bag will break upon use.",
+    "ja": "寝袋を使用した際に壊れる確率。"
+  },
+  "gui.comforts.config.sleepingBagBreakChance.name": {
+    "en": "Sleeping bag break chance",
+    "ja": "寝袋が壊れる確率"
+  },
+  "gui.comforts.config.sleepingBagBreakChanceLuckMultiplier.description": {
+    "en": "The value that will be multiplied by a player's luck then added to sleepingBagBreakChance.",
+    "ja": "プレイヤーの運に乗算してsleepingBagBreakChanceに加算する値。"
+  },
+  "gui.comforts.config.sleepingBagBreakChanceLuckMultiplier.name": {
+    "en": "Sleeping bag luck multiplier",
+    "ja": "寝袋破損確率の運倍率"
+  },
+  "gui.comforts.config.sleepingBagEffects.description": {
+    "en": "The status effects to apply to players after using the sleeping bag.\nFormat: effect;duration(secs);power",
+    "ja": "寝袋使用後にプレイヤーへ付与するステータス効果。\n形式: 効果;持続時間(秒);強さ"
+  },
+  "gui.comforts.config.sleepingBagEffects.name": {
+    "en": "Sleeping bag effects",
+    "ja": "寝袋の効果"
+  },
+  "gui.comforts.config.sleepingBagUse.description": {
+    "en": "The time of day that sleeping bags can be used.",
+    "ja": "寝袋を使用できる時間帯。"
+  },
+  "gui.comforts.config.sleepingBagUse.name": {
+    "en": "Time of day to use sleeping bags",
+    "ja": "寝袋を使用できる時間帯"
+  },
+  "gui.comforts.config.sleepingBagsStopPhantoms.description": {
+    "en": "If enabled, attempting to sleep in sleeping bags stops phantoms from spawning.",
+    "ja": "有効にすると、寝袋で眠ろうとするとファントムの出現が止まります。"
+  },
+  "gui.comforts.config.sleepingBagsStopPhantoms.name": {
+    "en": "Sleeping bags stop phantoms",
+    "ja": "寝袋でファントムの出現を止める"
+  },
+  "item.comforts.hammock.placement.tooltip": {
+    "en": "Requires %s to place.",
+    "ja": "設置には%sが必要です。"
+  },
+  "item.comforts.rope_and_nail.placement.tooltip": {
+    "en": "Used for placing hammocks.",
+    "ja": "ハンモックの設置に使用します。"
+  },
+  "item.comforts.sleeping_bag.auto_use.tooltip": {
+    "en": "Automatically attempts to sleep.\nTo place, use while crouching.",
+    "ja": "自動的に睡眠を試みます。\n設置するにはしゃがみながら使用してください。"
+  },
+  "itemGroup.comforts": {
+    "en": "Comforts",
+    "ja": "Comforts"
+  },
+  "itemGroup.comforts.general": {
+    "en": "Comforts",
+    "ja": "Comforts"
+  }
+}

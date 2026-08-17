@@ -1,0 +1,10 @@
+{
+  "commands.config.getwithtype": {
+    "en": "Config for %s of type %s found at %s",
+    "ja": "%sの%s型の設定を%sで発見しました"
+  },
+  "commands.config.noconfig": {
+    "en": "Config for %s of type %s not found",
+    "ja": "%sの%s型の設定が見つかりませんでした"
+  }
+}

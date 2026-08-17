@@ -1,0 +1,470 @@
+{
+  "advancements.rpg_series.obtain_arcane_rune.description": {
+    "en": "Obtain an Arcane Rune",
+    "ja": "秘術のルーンを入手する"
+  },
+  "advancements.rpg_series.obtain_arcane_rune.title": {
+    "en": "Path of Arcane",
+    "ja": "秘術の道"
+  },
+  "advancements.rpg_series.obtain_fire_rune.description": {
+    "en": "Obtain a Fire Rune",
+    "ja": "炎のルーンを入手する"
+  },
+  "advancements.rpg_series.obtain_fire_rune.title": {
+    "en": "Path of Fire",
+    "ja": "炎の道"
+  },
+  "advancements.rpg_series.obtain_frost_rune.description": {
+    "en": "Obtain a Frost Rune",
+    "ja": "氷のルーンを入手する"
+  },
+  "advancements.rpg_series.obtain_frost_rune.title": {
+    "en": "Path of Frost",
+    "ja": "氷の道"
+  },
+  "advancements.rpg_series.obtain_wand.description": {
+    "en": "Obtain a Wand",
+    "ja": "ワンドを入手する"
+  },
+  "advancements.rpg_series.obtain_wand.title": {
+    "en": "The Wand Chooses The Wizard",
+    "ja": "ワンドが魔導師を選ぶ"
+  },
+  "advancements.rpg_series.obtain_wizard_robes.description": {
+    "en": "Acquire a full set of Wizard Robes",
+    "ja": "ウィザードローブ一式を入手する"
+  },
+  "advancements.rpg_series.obtain_wizard_robes.title": {
+    "en": "A Wizard Is Never Late",
+    "ja": "魔導師は決して遅れない"
+  },
+  "advancements.rpg_series.path_choose_arcane.description": {
+    "en": "Create a Tome of Arcane",
+    "ja": "秘術の書を作成する"
+  },
+  "advancements.rpg_series.path_choose_arcane.title": {
+    "en": "Path of Arcane",
+    "ja": "秘術の道"
+  },
+  "advancements.rpg_series.path_choose_fire.description": {
+    "en": "Create a Tome of Fire",
+    "ja": "炎の書を作成する"
+  },
+  "advancements.rpg_series.path_choose_fire.title": {
+    "en": "Path of Fire",
+    "ja": "炎の道"
+  },
+  "advancements.rpg_series.path_choose_frost.description": {
+    "en": "Create a Tome of Frost",
+    "ja": "氷の書を作成する"
+  },
+  "advancements.rpg_series.path_choose_frost.title": {
+    "en": "Path of Frost",
+    "ja": "氷の道"
+  },
+  "advancements.rpg_series.spell_master_arcane.description": {
+    "en": "Obtain all Arcane Wizard Spells",
+    "ja": "秘術の呪文を全て習得する"
+  },
+  "advancements.rpg_series.spell_master_arcane.title": {
+    "en": "Mind Mastery",
+    "ja": "精神の熟達"
+  },
+  "advancements.rpg_series.spell_master_fire.description": {
+    "en": "Obtain all Fire Wizard Spells",
+    "ja": "炎の呪文を全て習得する"
+  },
+  "advancements.rpg_series.spell_master_fire.title": {
+    "en": "Pyromaniac",
+    "ja": "ピロマニア"
+  },
+  "advancements.rpg_series.spell_master_frost.description": {
+    "en": "Obtain all Frost Wizard Spells",
+    "ja": "氷の呪文を全て習得する"
+  },
+  "advancements.rpg_series.spell_master_frost.title": {
+    "en": "Icy Veins",
+    "ja": "凍える血管"
+  },
+  "advancements.rpg_series.spell_novice_arcane.description": {
+    "en": "Obtain your first Arcane Wizard Spell",
+    "ja": "初めての秘術の呪文を習得する"
+  },
+  "advancements.rpg_series.spell_novice_arcane.title": {
+    "en": "Magic Attunement",
+    "ja": "魔法との調和"
+  },
+  "advancements.rpg_series.spell_novice_fire.description": {
+    "en": "Obtain your first Fire Wizard Spell",
+    "ja": "初めての炎の呪文を習得する"
+  },
+  "advancements.rpg_series.spell_novice_fire.title": {
+    "en": "Playing with fire",
+    "ja": "火遊び"
+  },
+  "advancements.rpg_series.spell_novice_frost.description": {
+    "en": "Obtain your first Frost Wizard Spell",
+    "ja": "初めての氷の呪文を習得する"
+  },
+  "advancements.rpg_series.spell_novice_frost.title": {
+    "en": "Keep it cool",
+    "ja": "クールに保とう"
+  },
+  "effect.wizards.arcane_charge": {
+    "en": "Arcane Charge",
+    "ja": "秘術のチャージ"
+  },
+  "effect.wizards.arcane_charge.description": {
+    "en": "Increases Arcane spell damage done",
+    "ja": "秘術呪文ダメージを増加させる"
+  },
+  "effect.wizards.frost_shield": {
+    "en": "Frost Shield",
+    "ja": "フロストシールド"
+  },
+  "effect.wizards.frost_shield.description": {
+    "en": "Blocks incoming attacks while active, but slows down movement",
+    "ja": "有効な間、攻撃をブロックするが移動速度が低下する"
+  },
+  "effect.wizards.frost_slowness": {
+    "en": "Slowness",
+    "ja": "鈍化"
+  },
+  "effect.wizards.frost_slowness.description": {
+    "en": "Reduces movement speed",
+    "ja": "移動速度を低下させる"
+  },
+  "effect.wizards.frozen": {
+    "en": "Frozen",
+    "ja": "凍結"
+  },
+  "effect.wizards.frozen.description": {
+    "en": "Prevents movement, removed upon taking damage, vulnerable to frost magic",
+    "ja": "移動を封じる。ダメージを受けると解除される。氷魔法に弱くなる"
+  },
+  "entity.minecraft.villager.wizard_merchant": {
+    "en": "Wizard Merchant",
+    "ja": "魔導師商人"
+  },
+  "entity.minecraft.villager.wizards:wizard_merchant": {
+    "en": "Wizard Merchant",
+    "ja": "魔導師商人"
+  },
+  "item.wizards.arcane_robe_chest": {
+    "en": "Arcane Robe Top",
+    "ja": "秘術のローブ（上衣）"
+  },
+  "item.wizards.arcane_robe_feet": {
+    "en": "Arcane Boots",
+    "ja": "秘術のブーツ"
+  },
+  "item.wizards.arcane_robe_head": {
+    "en": "Arcane Hat",
+    "ja": "秘術の帽子"
+  },
+  "item.wizards.arcane_robe_legs": {
+    "en": "Arcane Robe Bottom",
+    "ja": "秘術のローブ（下衣）"
+  },
+  "item.wizards.arcane_spell_book": {
+    "en": "Tome of Arcane",
+    "ja": "秘術の書"
+  },
+  "item.wizards.fire_robe_chest": {
+    "en": "Fire Robe Top",
+    "ja": "炎のローブ（上衣）"
+  },
+  "item.wizards.fire_robe_feet": {
+    "en": "Fire Boots",
+    "ja": "炎のブーツ"
+  },
+  "item.wizards.fire_robe_head": {
+    "en": "Fire Hat",
+    "ja": "炎の帽子"
+  },
+  "item.wizards.fire_robe_legs": {
+    "en": "Fire Robe Bottom",
+    "ja": "炎のローブ（下衣）"
+  },
+  "item.wizards.fire_spell_book": {
+    "en": "Tome of Fire",
+    "ja": "炎の書"
+  },
+  "item.wizards.frost_robe_chest": {
+    "en": "Frost Robe Top",
+    "ja": "氷のローブ（上衣）"
+  },
+  "item.wizards.frost_robe_feet": {
+    "en": "Frost Boots",
+    "ja": "氷のブーツ"
+  },
+  "item.wizards.frost_robe_head": {
+    "en": "Frost Hat",
+    "ja": "氷の帽子"
+  },
+  "item.wizards.frost_robe_legs": {
+    "en": "Frost Robe Bottom",
+    "ja": "氷のローブ（下衣）"
+  },
+  "item.wizards.frost_spell_book": {
+    "en": "Tome of Frost",
+    "ja": "氷の書"
+  },
+  "item.wizards.netherite_arcane_robe_chest": {
+    "en": "Netherite Arcane Robe Top",
+    "ja": "ネザライト秘術のローブ（上衣）"
+  },
+  "item.wizards.netherite_arcane_robe_feet": {
+    "en": "Netherite Arcane Boots",
+    "ja": "ネザライト秘術のブーツ"
+  },
+  "item.wizards.netherite_arcane_robe_head": {
+    "en": "Netherite Arcane Hat",
+    "ja": "ネザライト秘術の帽子"
+  },
+  "item.wizards.netherite_arcane_robe_legs": {
+    "en": "Netherite Arcane Robe Bottom",
+    "ja": "ネザライト秘術のローブ（下衣）"
+  },
+  "item.wizards.netherite_fire_robe_chest": {
+    "en": "Netherite Fire Robe Top",
+    "ja": "ネザライト炎のローブ（上衣）"
+  },
+  "item.wizards.netherite_fire_robe_feet": {
+    "en": "Netherite Fire Boots",
+    "ja": "ネザライト炎のブーツ"
+  },
+  "item.wizards.netherite_fire_robe_head": {
+    "en": "Netherite Fire Hat",
+    "ja": "ネザライト炎の帽子"
+  },
+  "item.wizards.netherite_fire_robe_legs": {
+    "en": "Netherite Fire Robe Bottom",
+    "ja": "ネザライト炎のローブ（下衣）"
+  },
+  "item.wizards.netherite_frost_robe_chest": {
+    "en": "Netherite Frost Robe Top",
+    "ja": "ネザライト氷のローブ（上衣）"
+  },
+  "item.wizards.netherite_frost_robe_feet": {
+    "en": "Netherite Frost Boots",
+    "ja": "ネザライト氷のブーツ"
+  },
+  "item.wizards.netherite_frost_robe_head": {
+    "en": "Netherite Frost Hat",
+    "ja": "ネザライト氷の帽子"
+  },
+  "item.wizards.netherite_frost_robe_legs": {
+    "en": "Netherite Frost Robe Bottom",
+    "ja": "ネザライト氷のローブ（下衣）"
+  },
+  "item.wizards.staff_arcane": {
+    "en": "Arcane Staff",
+    "ja": "秘術の杖"
+  },
+  "item.wizards.staff_crystal_arcane": {
+    "en": "Crystal Arcane Staff",
+    "ja": "クリスタル秘術の杖"
+  },
+  "item.wizards.staff_fire": {
+    "en": "Fire Staff",
+    "ja": "炎の杖"
+  },
+  "item.wizards.staff_frost": {
+    "en": "Frost Staff",
+    "ja": "氷の杖"
+  },
+  "item.wizards.staff_netherite_arcane": {
+    "en": "Netherite Arcane Staff",
+    "ja": "ネザライト秘術の杖"
+  },
+  "item.wizards.staff_netherite_fire": {
+    "en": "Netherite Fire Staff",
+    "ja": "ネザライト炎の杖"
+  },
+  "item.wizards.staff_netherite_frost": {
+    "en": "Netherite Frost Staff",
+    "ja": "ネザライト氷の杖"
+  },
+  "item.wizards.staff_ruby_fire": {
+    "en": "Ruby Fire Staff",
+    "ja": "ルビーの炎の杖"
+  },
+  "item.wizards.staff_smaragdant_frost": {
+    "en": "Smaragdant Frost Staff",
+    "ja": "スマラグダントの氷の杖"
+  },
+  "item.wizards.staff_wizard": {
+    "en": "Wizard Staff",
+    "ja": "魔導師の杖"
+  },
+  "item.wizards.wand_arcane": {
+    "en": "Arcane Wand",
+    "ja": "秘術のワンド"
+  },
+  "item.wizards.wand_fire": {
+    "en": "Fire Wand",
+    "ja": "炎のワンド"
+  },
+  "item.wizards.wand_frost": {
+    "en": "Frost Wand",
+    "ja": "氷のワンド"
+  },
+  "item.wizards.wand_netherite_arcane": {
+    "en": "Netherite Arcane Wand",
+    "ja": "ネザライト秘術のワンド"
+  },
+  "item.wizards.wand_netherite_fire": {
+    "en": "Netherite Fire Wand",
+    "ja": "ネザライト炎のワンド"
+  },
+  "item.wizards.wand_netherite_frost": {
+    "en": "Netherite Frost Wand",
+    "ja": "ネザライト氷のワンド"
+  },
+  "item.wizards.wand_novice": {
+    "en": "Novice Wand",
+    "ja": "見習いのワンド"
+  },
+  "item.wizards.wizard_robe_chest": {
+    "en": "Wizard Robe Top",
+    "ja": "魔導師のローブ（上衣）"
+  },
+  "item.wizards.wizard_robe_feet": {
+    "en": "Wizard Boots",
+    "ja": "魔導師のブーツ"
+  },
+  "item.wizards.wizard_robe_head": {
+    "en": "Wizard Hat",
+    "ja": "魔導師の帽子"
+  },
+  "item.wizards.wizard_robe_legs": {
+    "en": "Wizard Robe Bottom",
+    "ja": "魔導師のローブ（下衣）"
+  },
+  "itemGroup.wizards.general": {
+    "en": "Wizards",
+    "ja": "Wizards"
+  },
+  "spell.wizards.arcane_beam.description": {
+    "en": "Channels a beam of energy, dealing {damage} arcane damage every second. Consumes all Arcane Charges.",
+    "ja": "エネルギーの光線を継続し、毎秒{damage}の秘術ダメージを与える。秘術のチャージを全て消費する。"
+  },
+  "spell.wizards.arcane_beam.name": {
+    "en": "Arcane Beam",
+    "ja": "アルケインビーム"
+  },
+  "spell.wizards.arcane_blast.description": {
+    "en": "Blasts the target, causing {damage} arcane damage. Grants Arcane Charge, stacking up to {effect_amplifier} times.",
+    "ja": "対象を爆撃し、{damage}の秘術ダメージを与える。秘術のチャージを得る（最大{effect_amplifier}スタック）。"
+  },
+  "spell.wizards.arcane_blast.name": {
+    "en": "Arcane Blast",
+    "ja": "アルケインブラスト"
+  },
+  "spell.wizards.arcane_blink.description": {
+    "en": "Teleports you forwards for {teleport_distance} blocks.",
+    "ja": "前方に{teleport_distance}ブロックテレポートする。"
+  },
+  "spell.wizards.arcane_blink.name": {
+    "en": "Blink",
+    "ja": "ブリンク"
+  },
+  "spell.wizards.arcane_bolt.description": {
+    "en": "Shoots a bolt of energy, causing {damage} arcane spell damage.",
+    "ja": "エネルギーの矢を放ち、{damage}の秘術呪文ダメージを与える。"
+  },
+  "spell.wizards.arcane_bolt.name": {
+    "en": "Arcane Bolt",
+    "ja": "アルケインボルト"
+  },
+  "spell.wizards.arcane_missile.description": {
+    "en": "Shoots a pair of energy bolts piercing thru {pierce} targets, causing {damage} arcane spell damage.",
+    "ja": "{pierce}体の対象を貫通する2発のエネルギーの矢を放ち、{damage}の秘術呪文ダメージを与える。"
+  },
+  "spell.wizards.arcane_missile.name": {
+    "en": "Arcane Missiles",
+    "ja": "アルケインミサイル"
+  },
+  "spell.wizards.fire_breath.description": {
+    "en": "Incinerates targets in front, dealing up to {damage} fire spell damage every second.",
+    "ja": "前方の対象を焼き尽くし、毎秒最大{damage}の炎の呪文ダメージを与える。"
+  },
+  "spell.wizards.fire_breath.name": {
+    "en": "Fire Breath",
+    "ja": "ファイアブレス"
+  },
+  "spell.wizards.fire_meteor.description": {
+    "en": "Crashes a meteors on the target, each causing up to {damage} fire spell damage within {impact_range} blocks.",
+    "ja": "対象に隕石を落とし、それぞれ{impact_range}ブロック以内に最大{damage}の炎の呪文ダメージを与える。"
+  },
+  "spell.wizards.fire_meteor.name": {
+    "en": "Meteor",
+    "ja": "メテオ"
+  },
+  "spell.wizards.fire_scorch.description": {
+    "en": "Scorches the target, causing {damage} fire spell damage and setting it on fire.",
+    "ja": "対象を焦がし、{damage}の炎の呪文ダメージを与えつつ炎上させる。"
+  },
+  "spell.wizards.fire_scorch.name": {
+    "en": "Scorch",
+    "ja": "スコーチ"
+  },
+  "spell.wizards.fire_wall.description": {
+    "en": "Creates a wall of fire, lasting {cloud_duration} seconds, dealing up to {damage} fire spell damage continuously to enemies passing thru.",
+    "ja": "{cloud_duration}秒間持続する炎の壁を作り出し、通り抜ける敵に継続的に最大{damage}の炎の呪文ダメージを与える。"
+  },
+  "spell.wizards.fire_wall.name": {
+    "en": "Wall of Flames",
+    "ja": "ウォール・オブ・フレイムズ"
+  },
+  "spell.wizards.fireball.description": {
+    "en": "Launches an explosive ball of fire, causing up to {damage} fire spell damage in {impact_range} blocks radius.",
+    "ja": "爆発する火球を放ち、半径{impact_range}ブロックに最大{damage}の炎の呪文ダメージを与える。"
+  },
+  "spell.wizards.fireball.name": {
+    "en": "Fireball",
+    "ja": "ファイアーボール"
+  },
+  "spell.wizards.frost_blizzard.description": {
+    "en": "Channels a rain of frost shards down onto your target and nearby enemies, dealing up to {damage} frost spell damage slowing the target, in {impact_range} blocks radius.",
+    "ja": "対象と近くの敵に氷の破片の雨を継続させ、半径{impact_range}ブロックに最大{damage}の氷の呪文ダメージを与えつつ対象を鈍化させる。"
+  },
+  "spell.wizards.frost_blizzard.name": {
+    "en": "Blizzard",
+    "ja": "ブリザード"
+  },
+  "spell.wizards.frost_nova.description": {
+    "en": "Freezes targets around you for {effect_duration} seconds, causing {damage} frost spell damage and blocking their movement. Frozen targets are vulnerable to frost magic.",
+    "ja": "自分の周囲の対象を{effect_duration}秒間凍結させ、{damage}の氷の呪文ダメージを与えつつ移動を封じる。凍結した対象は氷魔法に弱くなる。"
+  },
+  "spell.wizards.frost_nova.name": {
+    "en": "Frost Nova",
+    "ja": "フロストノヴァ"
+  },
+  "spell.wizards.frost_shard.description": {
+    "en": "Launches a frost shard piercing thru {pierce} target, causing {damage} frost spell damage on impact.",
+    "ja": "{pierce}体の対象を貫通する氷の破片を放ち、命中時に{damage}の氷の呪文ダメージを与える。"
+  },
+  "spell.wizards.frost_shard.name": {
+    "en": "Frost Shard",
+    "ja": "フロストシャード"
+  },
+  "spell.wizards.frost_shield.description": {
+    "en": "Protects you from attacks, projectiles and fire for {effect_duration} seconds, but also slows down your movement.",
+    "ja": "{effect_duration}秒間、攻撃・飛び道具・炎からあなたを守るが、移動速度も低下する。"
+  },
+  "spell.wizards.frost_shield.name": {
+    "en": "Frost Shield",
+    "ja": "フロストシールド"
+  },
+  "spell.wizards.frostbolt.description": {
+    "en": "Launches a ball of frost ricocheting to {ricochet} additional nearby targets, causing {damage} frost spell damage and slowing the target on impact.",
+    "ja": "近くの追加{ricochet}体の対象に跳ね返る氷球を放ち、命中時に{damage}の氷の呪文ダメージを与えつつ対象を鈍化させる。"
+  },
+  "spell.wizards.frostbolt.name": {
+    "en": "Frostbolt",
+    "ja": "フロストボルト"
+  }
+}

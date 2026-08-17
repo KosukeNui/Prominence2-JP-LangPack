@@ -1,0 +1,2598 @@
+{
+  "activity.mcda.firetrail.disabled": {
+    "en": "Fire Trail is disabled.",
+    "ja": "ファイアトレイルが無効になりました。"
+  },
+  "activity.mcda.firetrail.enabled": {
+    "en": "Fire Trail is enabled.",
+    "ja": "ファイアトレイルが有効になりました。"
+  },
+  "block.mcda.fading_obsidian": {
+    "en": "Fading Obsidian",
+    "ja": "薄れゆく黒曜石"
+  },
+  "effect.mcda.freezing": {
+    "en": "Freezing",
+    "ja": "凍結"
+  },
+  "enchantment.mcda.bag_of_souls": {
+    "en": "Bag of Souls",
+    "ja": "魂の袋"
+  },
+  "enchantment.mcda.bag_of_souls.desc": {
+    "en": "Increases the amount of experience you gain relative to the level of the enchantment.",
+    "ja": "エンチャントのレベルに応じて獲得する経験値の量を増加させる。"
+  },
+  "enchantment.mcda.burning": {
+    "en": "Burning",
+    "ja": "燃焼"
+  },
+  "enchantment.mcda.burning.desc": {
+    "en": "A fiery version of thorns.",
+    "ja": "棘の炎バージョン。"
+  },
+  "enchantment.mcda.chilling": {
+    "en": "Chilling",
+    "ja": "冷気"
+  },
+  "enchantment.mcda.chilling.desc": {
+    "en": "Slows and applies mining fatigue to attacker.",
+    "ja": "攻撃者を鈍化させ、採掘速度低下を付与する。"
+  },
+  "enchantment.mcda.cowardice": {
+    "en": "Cowardice",
+    "ja": "臆病"
+  },
+  "enchantment.mcda.cowardice.desc": {
+    "en": "When at full health, you receive the Strength effect.",
+    "ja": "満タンの体力のとき、力の効果を受ける。"
+  },
+  "enchantment.mcda.death_barter": {
+    "en": "Death Barter",
+    "ja": "死の取引"
+  },
+  "enchantment.mcda.death_barter.desc": {
+    "en": "When you die, you can pay your way out of death with Emeralds.",
+    "ja": "死亡時、エメラルドを支払うことで死を免れられる。"
+  },
+  "enchantment.mcda.deflect": {
+    "en": "Deflect",
+    "ja": "偏向"
+  },
+  "enchantment.mcda.deflect.desc": {
+    "en": "When you are shot with an arrow, there is a chance that arrow will do half damage and could be flung away from you.",
+    "ja": "矢で撃たれたとき、その矢のダメージが半減し自分から弾かれることがある。"
+  },
+  "enchantment.mcda.fire_focus": {
+    "en": "Fire Focus",
+    "ja": "火炎特化"
+  },
+  "enchantment.mcda.fire_focus.desc": {
+    "en": "Increases the amount of damage done by fire attacks, especially Fire Aspect.",
+    "ja": "特に火属性攻撃による火炎ダメージ量を増加させる。"
+  },
+  "enchantment.mcda.fire_trail": {
+    "en": "Fire Trail",
+    "ja": "ファイアトレイル"
+  },
+  "enchantment.mcda.fire_trail.desc": {
+    "en": "A trail of fire follows the player.",
+    "ja": "プレイヤーの後を炎の軌跡が追う。"
+  },
+  "enchantment.mcda.food_reserves": {
+    "en": "Food Reserves",
+    "ja": "食料備蓄"
+  },
+  "enchantment.mcda.food_reserves.desc": {
+    "en": "When drinking an Instant Health potion, you receive some form of food.",
+    "ja": "瞬間回復のポーションを飲んだとき、何らかの食料を入手する。"
+  },
+  "enchantment.mcda.frenzied": {
+    "en": "Frenzied",
+    "ja": "狂乱"
+  },
+  "enchantment.mcda.frenzied.desc": {
+    "en": "When your health drops below 50%, you gain the Haste effect.",
+    "ja": "体力が50%を下回ると、加速の効果を得る。"
+  },
+  "enchantment.mcda.heal_allies": {
+    "en": "Heal Allies",
+    "ja": "仲間の治癒"
+  },
+  "enchantment.mcda.heal_allies.desc": {
+    "en": "Allies (villagers, pets, golems, and other players) are healed when taking damage.",
+    "ja": "仲間（村人、ペット、ゴーレム、他のプレイヤー）がダメージを受けたとき回復する。"
+  },
+  "enchantment.mcda.lucky_explorer": {
+    "en": "Lucky Explorer",
+    "ja": "幸運な探検者"
+  },
+  "enchantment.mcda.lucky_explorer.desc": {
+    "en": "Chance to spawn emeralds with every block explored.",
+    "ja": "ブロックを探索するたびにエメラルドが出現する可能性がある。"
+  },
+  "enchantment.mcda.poison_focus": {
+    "en": "Poison Focus",
+    "ja": "毒特化"
+  },
+  "enchantment.mcda.poison_focus.desc": {
+    "en": "Increases the amount of damage done by poison attacks.",
+    "ja": "毒攻撃によるダメージ量を増加させる。"
+  },
+  "enchantment.mcda.potion_barrier": {
+    "en": "Potion Barrier",
+    "ja": "ポーションバリア"
+  },
+  "enchantment.mcda.potion_barrier.desc": {
+    "en": "When drinking an Instant Health potion, you receive the Resistance effect.",
+    "ja": "瞬間回復のポーションを飲んだとき、耐性の効果を受ける。"
+  },
+  "enchantment.mcda.reckless": {
+    "en": "Reckless",
+    "ja": "無謀"
+  },
+  "enchantment.mcda.reckless.desc": {
+    "en": "Your health is reduced by 60% but you gain the Strength effect relative to the level of the enchantment.",
+    "ja": "体力が60%減少するが、エンチャントのレベルに応じた力の効果を得る。"
+  },
+  "enchantment.mcda.recycler": {
+    "en": "Recycler",
+    "ja": "リサイクラー"
+  },
+  "enchantment.mcda.recycler.desc": {
+    "en": "There is a chance when shot with an arrow that you will gain an arrow, having caught or picked up the arrow you were shot with.",
+    "ja": "矢で撃たれたとき、撃たれた矢を拾って手に入れられることがある。"
+  },
+  "enchantment.mcda.snowball": {
+    "en": "Snowball",
+    "ja": "雪玉"
+  },
+  "enchantment.mcda.snowball.desc": {
+    "en": "When being attacked by two or more attackers, a magical snowball will be thrown at one of the attackers, knocking them back.",
+    "ja": "2人以上の攻撃者から攻撃を受けると、そのうちの1人に魔法の雪玉が飛んでいきノックバックさせる。"
+  },
+  "enchantment.mcda.surprise_gift": {
+    "en": "Surprise Gift",
+    "ja": "サプライズギフト"
+  },
+  "enchantment.mcda.surprise_gift.desc": {
+    "en": "When drinking an Instant Health potion, you receive another potion from a pool of options.",
+    "ja": "瞬間回復のポーションを飲んだとき、いくつかの候補からランダムに別のポーションをもう1つ入手する。"
+  },
+  "enchantment.mcda.swiftfooted": {
+    "en": "Swiftfooted",
+    "ja": "俊足"
+  },
+  "enchantment.mcda.swiftfooted.desc": {
+    "en": "When jumping, you gain several seconds of speed boost.",
+    "ja": "ジャンプすると数秒間の加速効果を得る。"
+  },
+  "item.mcda.archers.effect.tooltip_1": {
+    "en": "Archer's Prowess",
+    "ja": "アーチャーの技量"
+  },
+  "item.mcda.archers.tooltip_1": {
+    "en": "Favored by humble warriors, it's cheap",
+    "ja": "つつましい戦士たちに好まれる、"
+  },
+  "item.mcda.archers.tooltip_2": {
+    "en": "to make and still stops a blade.",
+    "ja": "安価だが刃を止められる一品。"
+  },
+  "item.mcda.archers_boots": {
+    "en": "Archer's Belt",
+    "ja": "アーチャーのベルト"
+  },
+  "item.mcda.archers_chestplate": {
+    "en": "Archer's Vest",
+    "ja": "アーチャーのベスト"
+  },
+  "item.mcda.archers_helmet": {
+    "en": "Archer's Hood",
+    "ja": "アーチャーのフード"
+  },
+  "item.mcda.archers_leggings": {
+    "en": "Archer's Pants",
+    "ja": "アーチャーのパンツ"
+  },
+  "item.mcda.arctic_fox_armor.effect.tooltip_1": {
+    "en": "Bush Walking",
+    "ja": "茂み歩き"
+  },
+  "item.mcda.arctic_fox_armor.effect.tooltip_2": {
+    "en": "Fox's Pounce",
+    "ja": "キツネの跳躍"
+  },
+  "item.mcda.arctic_fox_armor.effect.tooltip_3": {
+    "en": "Arctic High Ground",
+    "ja": "極地の高台"
+  },
+  "item.mcda.arctic_fox_armor.effect.tooltip_4": {
+    "en": "Sweet Berry Speed",
+    "ja": "スイートベリーの速さ"
+  },
+  "item.mcda.arctic_fox_armor.tooltip_1": {
+    "en": "If you want to survive in the icy",
+    "ja": "凍てつくツンドラをおしゃれに生き抜きたいなら、"
+  },
+  "item.mcda.arctic_fox_armor.tooltip_2": {
+    "en": "tundra in style, the Arctic Fox Armor",
+    "ja": "この極地ギツネの鎧が今シーズンの"
+  },
+  "item.mcda.arctic_fox_armor.tooltip_3": {
+    "en": "is the best choice this season.",
+    "ja": "一番の選択だ。"
+  },
+  "item.mcda.arctic_fox_armor_boots": {
+    "en": "Arctic Fox Boots",
+    "ja": "極地ギツネのブーツ"
+  },
+  "item.mcda.arctic_fox_armor_chestplate": {
+    "en": "Arctic Fox Vest",
+    "ja": "極地ギツネのベスト"
+  },
+  "item.mcda.arctic_fox_armor_helmet": {
+    "en": "Arctic Fox Hood",
+    "ja": "極地ギツネのフード"
+  },
+  "item.mcda.arctic_fox_armor_leggings": {
+    "en": "Arctic Fox Leggings",
+    "ja": "極地ギツネのレギンス"
+  },
+  "item.mcda.battle_robe.tooltip_1": {
+    "en": "Worn by the distinguished Illager",
+    "ja": "アーチ・イラガーの宮廷に仕える"
+  },
+  "item.mcda.battle_robe.tooltip_2": {
+    "en": "Evokers of the Arch-Illager's court.",
+    "ja": "高名な エボーカーが身にまとう一着。"
+  },
+  "item.mcda.battle_robe_chestplate": {
+    "en": "Battle Robe",
+    "ja": "戦いのローブ"
+  },
+  "item.mcda.battle_robe_leggings": {
+    "en": "Battle Pants",
+    "ja": "戦いのパンツ"
+  },
+  "item.mcda.beehive_armor.effect.tooltip_1": {
+    "en": "Buzzy Hive",
+    "ja": "ざわめく蜂の巣"
+  },
+  "item.mcda.beehive_armor.tooltip_1": {
+    "en": "The Beehive Armor hums with the",
+    "ja": "ミツバチの巣の鎧は無数のハチの"
+  },
+  "item.mcda.beehive_armor.tooltip_2": {
+    "en": "focused power of countless bees.",
+    "ja": "集中した力で唸りを上げる。"
+  },
+  "item.mcda.beehive_armor_boots": {
+    "en": "Beehive Tasset",
+    "ja": "ミツバチの巣のタセット"
+  },
+  "item.mcda.beehive_armor_chestplate": {
+    "en": "Beehive Chestplate",
+    "ja": "ミツバチの巣のチェストプレート"
+  },
+  "item.mcda.beehive_armor_helmet": {
+    "en": "Beehive Helmet",
+    "ja": "ミツバチの巣のヘルメット"
+  },
+  "item.mcda.beehive_armor_leggings": {
+    "en": "Beehive Leggings",
+    "ja": "ミツバチの巣のレギンス"
+  },
+  "item.mcda.beenest_armor.effect.tooltip_1": {
+    "en": "Buzzy Hive",
+    "ja": "ざわめく蜂の巣"
+  },
+  "item.mcda.beenest_armor.tooltip_1": {
+    "en": "There always seems to be a slight",
+    "ja": "ビーネストの鎧の周りにはいつも"
+  },
+  "item.mcda.beenest_armor.tooltip_2": {
+    "en": "buzz around the Beenest Armor. Or",
+    "ja": "微かな羽音がする。それとも"
+  },
+  "item.mcda.beenest_armor.tooltip_3": {
+    "en": "maybe the buzz is coming from within?",
+    "ja": "羽音は内側から聞こえるのだろうか？"
+  },
+  "item.mcda.beenest_armor_boots": {
+    "en": "Beenest Tasset",
+    "ja": "ビーネストのタセット"
+  },
+  "item.mcda.beenest_armor_chestplate": {
+    "en": "Beenest Chestplate",
+    "ja": "ビーネストのチェストプレート"
+  },
+  "item.mcda.beenest_armor_helmet": {
+    "en": "Beenest Helmet",
+    "ja": "ビーネストのヘルメット"
+  },
+  "item.mcda.beenest_armor_leggings": {
+    "en": "Beenest Leggings",
+    "ja": "ビーネストのレギンス"
+  },
+  "item.mcda.black_wolf_armor.effect.tooltip_1": {
+    "en": "Leader of the Pack",
+    "ja": "群れのリーダー"
+  },
+  "item.mcda.black_wolf_armor.tooltip_1": {
+    "en": "The wolf who strikes from the",
+    "ja": "影から襲いかかるオオカミだけが"
+  },
+  "item.mcda.black_wolf_armor.tooltip_2": {
+    "en": "shadows lives to tell the tale.",
+    "ja": "その武勇伝を語り継がれる。"
+  },
+  "item.mcda.black_wolf_armor_boots": {
+    "en": "Black Wolf Boots",
+    "ja": "黒オオカミのブーツ"
+  },
+  "item.mcda.black_wolf_armor_chestplate": {
+    "en": "Black Wolf Vest",
+    "ja": "黒オオカミのベスト"
+  },
+  "item.mcda.black_wolf_armor_helmet": {
+    "en": "Black Wolf Hood",
+    "ja": "黒オオカミのフード"
+  },
+  "item.mcda.black_wolf_armor_leggings": {
+    "en": "Black Wolf Leggings",
+    "ja": "黒オオカミのレギンス"
+  },
+  "item.mcda.blue_mystery_armor_boots": {
+    "en": "Blue Mystery Cuisses",
+    "ja": "青い謎の鎧のキュイス"
+  },
+  "item.mcda.blue_mystery_armor_chestplate": {
+    "en": "Blue Mystery Chestplate",
+    "ja": "青い謎の鎧のチェストプレート"
+  },
+  "item.mcda.blue_mystery_armor_helmet": {
+    "en": "Blue Mystery Helmet",
+    "ja": "青い謎の鎧のヘルメット"
+  },
+  "item.mcda.blue_mystery_armor_leggings": {
+    "en": "Blue Mystery Leggings",
+    "ja": "青い謎の鎧のレギンス"
+  },
+  "item.mcda.bone_rib_cage": {
+    "en": "Bone Rib Cage",
+    "ja": "骨の胸郭"
+  },
+  "item.mcda.cauldron_armor.effect.tooltip_1": {
+    "en": "Cauldron's Overflow",
+    "ja": "大釜の溢れ出し"
+  },
+  "item.mcda.cauldron_armor.tooltip_1": {
+    "en": "The Cauldron Armor was created",
+    "ja": "大釜の鎧はカモフラージュを"
+  },
+  "item.mcda.cauldron_armor.tooltip_2": {
+    "en": "with camouflage in mind, but what",
+    "ja": "念頭に作られたが、"
+  },
+  "item.mcda.cauldron_armor.tooltip_3": {
+    "en": "it lacks in stealth, it makes up",
+    "ja": "隠密性に欠ける分は"
+  },
+  "item.mcda.cauldron_armor.tooltip_4": {
+    "en": "for in bubbly charm.",
+    "ja": "泡立つ愛嬌で補っている。"
+  },
+  "item.mcda.cauldron_armor_boots": {
+    "en": "Cauldron Cuisses",
+    "ja": "大釜のキュイス"
+  },
+  "item.mcda.cauldron_armor_chestplate": {
+    "en": "Cauldron Chestplate",
+    "ja": "大釜のチェストプレート"
+  },
+  "item.mcda.cauldron_armor_helmet": {
+    "en": "Cauldron Helmet",
+    "ja": "大釜のヘルメット"
+  },
+  "item.mcda.cauldron_armor_leggings": {
+    "en": "Cauldron Poleyns",
+    "ja": "大釜のポールン"
+  },
+  "item.mcda.cave_crawler.effect.tooltip_1": {
+    "en": "Haste",
+    "ja": "急ぎ足"
+  },
+  "item.mcda.cave_crawler.tooltip_1": {
+    "en": "The Cave Crawler armor has been passed",
+    "ja": "ケイブクローラーの鎧は勇敢な"
+  },
+  "item.mcda.cave_crawler.tooltip_2": {
+    "en": "down through generations of brave",
+    "ja": "洞窟探検家や鉱夫たちの間で"
+  },
+  "item.mcda.cave_crawler.tooltip_3": {
+    "en": "spelunkers and miners.",
+    "ja": "代々受け継がれてきた。"
+  },
+  "item.mcda.cave_crawler_boots": {
+    "en": "Cave Crawler Boots",
+    "ja": "ケイブクローラーのブーツ"
+  },
+  "item.mcda.cave_crawler_chestplate": {
+    "en": "Cave Crawler Vest",
+    "ja": "ケイブクローラーのベスト"
+  },
+  "item.mcda.cave_crawler_helmet": {
+    "en": "Cave Crawler Helmet",
+    "ja": "ケイブクローラーのヘルメット"
+  },
+  "item.mcda.cave_crawler_leggings": {
+    "en": "Cave Crawler Leggings",
+    "ja": "ケイブクローラーのレギンス"
+  },
+  "item.mcda.champions_armor.tooltip_1": {
+    "en": "Given to the champions of",
+    "ja": "オーバーワールドの英雄に"
+  },
+  "item.mcda.champions_armor.tooltip_2": {
+    "en": "the Overworld by the free villagers",
+    "ja": "自由な村人たちから贈られる、"
+  },
+  "item.mcda.champions_armor.tooltip_3": {
+    "en": "as a token of their thanks for many",
+    "ja": "長年の守護と支援への"
+  },
+  "item.mcda.champions_armor.tooltip_4": {
+    "en": "years of protection and assistance.",
+    "ja": "感謝の証。"
+  },
+  "item.mcda.champions_armor.tooltip_5": {
+    "en": "The mark of a true hero.",
+    "ja": "真の英雄の証だ。"
+  },
+  "item.mcda.champions_armor_boots": {
+    "en": "Champion's Poleyn",
+    "ja": "チャンピオンのポールン"
+  },
+  "item.mcda.champions_armor_chestplate": {
+    "en": "Champion's Chestplate",
+    "ja": "チャンピオンのチェストプレート"
+  },
+  "item.mcda.champions_armor_helmet": {
+    "en": "Champion's Helmet",
+    "ja": "チャンピオンのヘルメット"
+  },
+  "item.mcda.champions_armor_leggings": {
+    "en": "Champion's Leggings",
+    "ja": "チャンピオンのレギンス"
+  },
+  "item.mcda.climbing_gear.tooltip_1": {
+    "en": "This study Climbing Gear is perfect",
+    "ja": "この頑丈なクライミングギアは、"
+  },
+  "item.mcda.climbing_gear.tooltip_2": {
+    "en": "for braving the blistering cold of",
+    "ja": "凍てつく山肌の厳しい寒さに"
+  },
+  "item.mcda.climbing_gear.tooltip_3": {
+    "en": "the icy mountain face.",
+    "ja": "挑むのに最適だ。"
+  },
+  "item.mcda.climbing_gear_boots": {
+    "en": "Climbing Gear Boots",
+    "ja": "クライミングギアのブーツ"
+  },
+  "item.mcda.climbing_gear_chestplate": {
+    "en": "Climbing Gear Jacket",
+    "ja": "クライミングギアのジャケット"
+  },
+  "item.mcda.climbing_gear_helmet": {
+    "en": "Climbing Gear Hood",
+    "ja": "クライミングギアのフード"
+  },
+  "item.mcda.climbing_gear_leggings": {
+    "en": "Climbing Gear Leggings",
+    "ja": "クライミングギアのレギンス"
+  },
+  "item.mcda.curious_armor.effect.tooltip_1": {
+    "en": "Curious Teleportation",
+    "ja": "不思議なテレポート"
+  },
+  "item.mcda.curious_armor.tooltip_1": {
+    "en": "No one knows where this strange",
+    "ja": "この奇妙な鎧がどこから来たのか"
+  },
+  "item.mcda.curious_armor.tooltip_2": {
+    "en": "armor came from, but it seems",
+    "ja": "誰も知らないが、なぜかあなたには"
+  },
+  "item.mcda.curious_armor.tooltip_3": {
+    "en": "familiar to you.",
+    "ja": "見覚えがある気がする。"
+  },
+  "item.mcda.curious_armor_boots": {
+    "en": "Curious Cuisses",
+    "ja": "不思議な鎧のキュイス"
+  },
+  "item.mcda.curious_armor_chestplate": {
+    "en": "Curious Chestplate",
+    "ja": "不思議な鎧のチェストプレート"
+  },
+  "item.mcda.curious_armor_helmet": {
+    "en": "Curious Helmet",
+    "ja": "不思議な鎧のヘルメット"
+  },
+  "item.mcda.curious_armor_leggings": {
+    "en": "Curious Leggings",
+    "ja": "不思議な鎧のレギンス"
+  },
+  "item.mcda.dark_armor.tooltip_1": {
+    "en": "This armor, made in the blackest",
+    "ja": "業火の鍛冶場の最も暗い深部で"
+  },
+  "item.mcda.dark_armor.tooltip_2": {
+    "en": "depths of the Fiery Forge, is worn",
+    "ja": "作られたこの鎧は、イラガーの"
+  },
+  "item.mcda.dark_armor.tooltip_3": {
+    "en": "by the Illager royal guard.",
+    "ja": "近衛兵が身にまとう。"
+  },
+  "item.mcda.dark_armor_boots": {
+    "en": "Dark Boots",
+    "ja": "闇のブーツ"
+  },
+  "item.mcda.dark_armor_chestplate": {
+    "en": "Dark Chestplate",
+    "ja": "闇のチェストプレート"
+  },
+  "item.mcda.dark_armor_helmet": {
+    "en": "Dark Helmet",
+    "ja": "闇のヘルメット"
+  },
+  "item.mcda.dark_armor_leggings": {
+    "en": "Dark Leggings",
+    "ja": "闇のレギンス"
+  },
+  "item.mcda.effect.freezing_protection": {
+    "en": "Protection from Freezing Weather",
+    "ja": "凍える天候からの保護"
+  },
+  "item.mcda.effect.lightfooted": {
+    "en": "Lightfooted",
+    "ja": "軽やかな足取り"
+  },
+  "item.mcda.ember_robe.effect.tooltip_1": {
+    "en": "Ember Jump",
+    "ja": "残り火のジャンプ"
+  },
+  "item.mcda.ember_robe.tooltip_1": {
+    "en": "A robe created by Illager",
+    "ja": "一般の近衛兵と一線を画すために"
+  },
+  "item.mcda.ember_robe.tooltip_2": {
+    "en": "Evokers to distinguish themselves",
+    "ja": "イラガーのエボーカーが"
+  },
+  "item.mcda.ember_robe.tooltip_3": {
+    "en": "from the common guard.",
+    "ja": "作らせたローブ。"
+  },
+  "item.mcda.ember_robe_chestplate": {
+    "en": "Ember Robe",
+    "ja": "残り火のローブ"
+  },
+  "item.mcda.ember_robe_helmet": {
+    "en": "Ember Hat",
+    "ja": "残り火の帽子"
+  },
+  "item.mcda.ember_robe_leggings": {
+    "en": "Ember Pants",
+    "ja": "残り火のパンツ"
+  },
+  "item.mcda.emerald_gear.tooltip_1": {
+    "en": "As you wear the Emerald Armor during",
+    "ja": "冒険中にエメラルドの鎧を"
+  },
+  "item.mcda.emerald_gear.tooltip_2": {
+    "en": "your adventures, it calls other",
+    "ja": "身につけていると、まるで偶然を"
+  },
+  "item.mcda.emerald_gear.tooltip_3": {
+    "en": "emeralds to you as if by chance.",
+    "ja": "装うように他のエメラルドを引き寄せる。"
+  },
+  "item.mcda.emerald_gear_boots": {
+    "en": "Emerald Gear Boots",
+    "ja": "エメラルドギアのブーツ"
+  },
+  "item.mcda.emerald_gear_chestplate": {
+    "en": "Emerald Gear Chestplate",
+    "ja": "エメラルドギアのチェストプレート"
+  },
+  "item.mcda.emerald_gear_helmet": {
+    "en": "Emerald Gear Helmet",
+    "ja": "エメラルドギアのヘルメット"
+  },
+  "item.mcda.emerald_gear_leggings": {
+    "en": "Emerald Gear Leggings",
+    "ja": "エメラルドギアのレギンス"
+  },
+  "item.mcda.entertainer_garb.tooltip_1": {
+    "en": "Defensive? Sure. Fabulous? ABSOLUTELY.",
+    "ja": "防御力は？もちろん。派手さは？間違いなく。"
+  },
+  "item.mcda.entertainer_garb_boots": {
+    "en": "Entertainer's Pads",
+    "ja": "エンターテイナーのパッド"
+  },
+  "item.mcda.entertainer_garb_chestplate": {
+    "en": "Entertainer's Vest",
+    "ja": "エンターテイナーのベスト"
+  },
+  "item.mcda.entertainer_garb_helmet": {
+    "en": "Entertainer's Hat",
+    "ja": "エンターテイナーの帽子"
+  },
+  "item.mcda.entertainer_garb_leggings": {
+    "en": "Entertainer's Pants",
+    "ja": "エンターテイナーのパンツ"
+  },
+  "item.mcda.evocation_robe.tooltip_1": {
+    "en": "Potent magical runes are",
+    "ja": "強力な魔法のルーンが"
+  },
+  "item.mcda.evocation_robe.tooltip_2": {
+    "en": "woven into the fabric of",
+    "ja": "このローブの生地に"
+  },
+  "item.mcda.evocation_robe.tooltip_3": {
+    "en": "these robes, their origins",
+    "ja": "織り込まれているが、"
+  },
+  "item.mcda.evocation_robe.tooltip_4": {
+    "en": "and powers are shrouded",
+    "ja": "その由来と力は"
+  },
+  "item.mcda.evocation_robe.tooltip_5": {
+    "en": "in mystery.",
+    "ja": "謎に包まれている。"
+  },
+  "item.mcda.evocation_robe_chestplate": {
+    "en": "Evocation Robe",
+    "ja": "エボケーションローブ"
+  },
+  "item.mcda.evocation_robe_helmet": {
+    "en": "Evocation Hat",
+    "ja": "エボケーションの帽子"
+  },
+  "item.mcda.evocation_robe_leggings": {
+    "en": "Evocation Pants",
+    "ja": "エボケーションのパンツ"
+  },
+  "item.mcda.fabric_bolt_black": {
+    "en": "Black Bolt of Fabric",
+    "ja": "黒い反物"
+  },
+  "item.mcda.fabric_bolt_blue": {
+    "en": "Blue Bolt of Fabric",
+    "ja": "青い反物"
+  },
+  "item.mcda.fabric_bolt_brown": {
+    "en": "Brown Bolt of Fabric",
+    "ja": "茶色い反物"
+  },
+  "item.mcda.fabric_bolt_cyan": {
+    "en": "Cyan Bolt of Fabric",
+    "ja": "水色の反物"
+  },
+  "item.mcda.fabric_bolt_gray": {
+    "en": "Gray Bolt of Fabric",
+    "ja": "灰色の反物"
+  },
+  "item.mcda.fabric_bolt_green": {
+    "en": "Green Bolt of Fabric",
+    "ja": "緑色の反物"
+  },
+  "item.mcda.fabric_bolt_light_blue": {
+    "en": "Light Blue Bolt of Fabric",
+    "ja": "空色の反物"
+  },
+  "item.mcda.fabric_bolt_light_gray": {
+    "en": "Light Gray Bolt of Fabric",
+    "ja": "薄灰色の反物"
+  },
+  "item.mcda.fabric_bolt_lime": {
+    "en": "Lime Bolt of Fabric",
+    "ja": "黄緑色の反物"
+  },
+  "item.mcda.fabric_bolt_magenta": {
+    "en": "Magenta Bolt of Fabric",
+    "ja": "赤紫色の反物"
+  },
+  "item.mcda.fabric_bolt_orange": {
+    "en": "Orange Bolt of Fabric",
+    "ja": "オレンジ色の反物"
+  },
+  "item.mcda.fabric_bolt_pink": {
+    "en": "Pink Bolt of Fabric",
+    "ja": "ピンク色の反物"
+  },
+  "item.mcda.fabric_bolt_purple": {
+    "en": "Purple Bolt of Fabric",
+    "ja": "紫色の反物"
+  },
+  "item.mcda.fabric_bolt_red": {
+    "en": "Red Bolt of Fabric",
+    "ja": "赤い反物"
+  },
+  "item.mcda.fabric_bolt_white": {
+    "en": "White Bolt of Fabric",
+    "ja": "白い反物"
+  },
+  "item.mcda.fabric_bolt_yellow": {
+    "en": "Yellow Bolt of Fabric",
+    "ja": "黄色い反物"
+  },
+  "item.mcda.fox_armor.effect.tooltip_1": {
+    "en": "Bush Walking",
+    "ja": "茂み歩き"
+  },
+  "item.mcda.fox_armor.effect.tooltip_2": {
+    "en": "Fox's Pounce",
+    "ja": "キツネの跳躍"
+  },
+  "item.mcda.fox_armor.tooltip_1": {
+    "en": "Ancient Villager tribes created this",
+    "ja": "古の村人部族が偉大で"
+  },
+  "item.mcda.fox_armor.tooltip_2": {
+    "en": "armor to honor the fox, who is a great",
+    "ja": "機敏な戦士であるキツネを"
+  },
+  "item.mcda.fox_armor.tooltip_3": {
+    "en": "and agile warrior. This piece strikes",
+    "ja": "称えて作った鎧。"
+  },
+  "item.mcda.fox_armor.tooltip_4": {
+    "en": "terror into the hearts of many enemies",
+    "ja": "非常に貫きにくいと"
+  },
+  "item.mcda.fox_armor.tooltip_5": {
+    "en": "as it has a reputation for being quite",
+    "ja": "評判のこの一着は、"
+  },
+  "item.mcda.fox_armor.tooltip_6": {
+    "en": "difficult to pierce.",
+    "ja": "多くの敵の心に恐怖を植え付ける。"
+  },
+  "item.mcda.fox_armor_boots": {
+    "en": "Fox Boots",
+    "ja": "キツネのブーツ"
+  },
+  "item.mcda.fox_armor_chestplate": {
+    "en": "Fox Vest",
+    "ja": "キツネのベスト"
+  },
+  "item.mcda.fox_armor_helmet": {
+    "en": "Fox Hood",
+    "ja": "キツネのフード"
+  },
+  "item.mcda.fox_armor_leggings": {
+    "en": "Fox Leggings",
+    "ja": "キツネのレギンス"
+  },
+  "item.mcda.fox_pelt": {
+    "en": "Fox Pelt",
+    "ja": "キツネの毛皮"
+  },
+  "item.mcda.fox_pelt_arctic": {
+    "en": "Arctic Fox Pelt",
+    "ja": "極地ギツネの毛皮"
+  },
+  "item.mcda.frost_armor.effect.tooltip_1": {
+    "en": "Fluid Freezing",
+    "ja": "流動する凍結"
+  },
+  "item.mcda.frost_armor.tooltip_1": {
+    "en": "This legendary armor, forged from ice",
+    "ja": "決して溶けない氷から鍛えられた"
+  },
+  "item.mcda.frost_armor.tooltip_2": {
+    "en": "that never melts, makes the wearer",
+    "ja": "この伝説の鎧は、着用者に冬と"
+  },
+  "item.mcda.frost_armor.tooltip_3": {
+    "en": "feel as if they are one with winter.",
+    "ja": "一体になったかのような感覚を与える。"
+  },
+  "item.mcda.frost_armor_boots": {
+    "en": "Frost Boots",
+    "ja": "フロストブーツ"
+  },
+  "item.mcda.frost_armor_chestplate": {
+    "en": "Frost Chestplate",
+    "ja": "フロストチェストプレート"
+  },
+  "item.mcda.frost_armor_helmet": {
+    "en": "Frost Helmet",
+    "ja": "フロストヘルメット"
+  },
+  "item.mcda.frost_armor_leggings": {
+    "en": "Frost Leggings",
+    "ja": "フロストレギンス"
+  },
+  "item.mcda.frost_bite_armor.effect.tooltip_1": {
+    "en": "Slow Falling",
+    "ja": "ゆっくり落下"
+  },
+  "item.mcda.frost_bite_armor.effect.tooltip_2": {
+    "en": "Frost Bite",
+    "ja": "フロストバイト"
+  },
+  "item.mcda.frost_bite_armor.tooltip_1": {
+    "en": "Frost Bite remembers the icy winds",
+    "ja": "フロストバイトは、夜のファントムの"
+  },
+  "item.mcda.frost_bite_armor.tooltip_2": {
+    "en": "which once flowed beneath the wings",
+    "ja": "翼の下をかつて吹き抜けていた"
+  },
+  "item.mcda.frost_bite_armor.tooltip_3": {
+    "en": "of the night Phantoms.",
+    "ja": "凍てつく風を覚えている。"
+  },
+  "item.mcda.frost_bite_armor_boots": {
+    "en": "Frost Bite Pads",
+    "ja": "フロストバイトのパッド"
+  },
+  "item.mcda.frost_bite_armor_chestplate": {
+    "en": "Frost Bite Chestplate",
+    "ja": "フロストバイトのチェストプレート"
+  },
+  "item.mcda.frost_bite_armor_helmet": {
+    "en": "Frost Bite Helmet",
+    "ja": "フロストバイトのヘルメット"
+  },
+  "item.mcda.frost_bite_armor_leggings": {
+    "en": "Frost Bite Leggings",
+    "ja": "フロストバイトのレギンス"
+  },
+  "item.mcda.frost_crystal": {
+    "en": "Frost Crystal",
+    "ja": "フロストクリスタル"
+  },
+  "item.mcda.full_metal_armor.tooltip_1": {
+    "en": "Full Metal Armor is destined for the",
+    "ja": "フルメタルアーマーは、オーバーワールドの"
+  },
+  "item.mcda.full_metal_armor.tooltip_2": {
+    "en": "great defenders of the Overworld.",
+    "ja": "偉大な守護者たちのためにある。"
+  },
+  "item.mcda.full_metal_armor_boots": {
+    "en": "Full Metal Cuisses",
+    "ja": "フルメタルのキュイス"
+  },
+  "item.mcda.full_metal_armor_chestplate": {
+    "en": "Full Metal Chestplate",
+    "ja": "フルメタルのチェストプレート"
+  },
+  "item.mcda.full_metal_armor_helmet": {
+    "en": "Full Metal Helmet",
+    "ja": "フルメタルのヘルメット"
+  },
+  "item.mcda.full_metal_armor_leggings": {
+    "en": "Full Metal Leggings",
+    "ja": "フルメタルのレギンス"
+  },
+  "item.mcda.gemstone_blue": {
+    "en": "Lapis Lazuli Gem",
+    "ja": "ラピスラズリの宝石"
+  },
+  "item.mcda.gemstone_green": {
+    "en": "Emerald Gem",
+    "ja": "エメラルドの宝石"
+  },
+  "item.mcda.gemstone_purple": {
+    "en": "Amethyst Gem",
+    "ja": "アメジストの宝石"
+  },
+  "item.mcda.gemstone_red": {
+    "en": "Redstone Gem",
+    "ja": "レッドストーンの宝石"
+  },
+  "item.mcda.gemstone_white": {
+    "en": "Quartz Gem",
+    "ja": "クォーツの宝石"
+  },
+  "item.mcda.ghost_kindler.effect.tooltip_1": {
+    "en": "Ghost Kindling",
+    "ja": "幽霊の点火"
+  },
+  "item.mcda.ghost_kindler.effect.tooltip_2": {
+    "en": "Ghost Kindler Trail",
+    "ja": "ゴーストキンドラーの軌跡"
+  },
+  "item.mcda.ghost_kindler.tooltip_1": {
+    "en": "Strange flames follow the shifting",
+    "ja": "不思議な炎が、ゴーストキンドラーの"
+  },
+  "item.mcda.ghost_kindler.tooltip_2": {
+    "en": "form of those who wear the Ghost",
+    "ja": "鎧を纏う者の揺らめく姿に"
+  },
+  "item.mcda.ghost_kindler.tooltip_3": {
+    "en": "Kindler armor.",
+    "ja": "付き従う。"
+  },
+  "item.mcda.ghost_kindler_boots": {
+    "en": "Ghost Kindler Boots",
+    "ja": "ゴーストキンドラーのブーツ"
+  },
+  "item.mcda.ghost_kindler_chestplate": {
+    "en": "Ghost Kindler Gambison",
+    "ja": "ゴーストキンドラーのガンビゾン"
+  },
+  "item.mcda.ghost_kindler_helmet": {
+    "en": "Ghost Kindler Helmet",
+    "ja": "ゴーストキンドラーのヘルメット"
+  },
+  "item.mcda.ghost_kindler_leggings": {
+    "en": "Ghost Kindler Leggings",
+    "ja": "ゴーストキンドラーのレギンス"
+  },
+  "item.mcda.ghostly_armor.tooltip_1": {
+    "en": "Those who wear the Ghostly Armor may",
+    "ja": "ゴーストリーアーマーを纏う者は、"
+  },
+  "item.mcda.ghostly_armor.tooltip_2": {
+    "en": "feel their bodies briefly disconnect",
+    "ja": "一瞬体が物理世界から切り離される"
+  },
+  "item.mcda.ghostly_armor.tooltip_3": {
+    "en": "from the physical world, but are",
+    "ja": "感覚を覚えるが、すぐに"
+  },
+  "item.mcda.ghostly_armor.tooltip_4": {
+    "en": "quickly snapped back to reality.",
+    "ja": "現実へと引き戻される。"
+  },
+  "item.mcda.ghostly_armor_boots": {
+    "en": "Ghostly Boots",
+    "ja": "ゴーストリーブーツ"
+  },
+  "item.mcda.ghostly_armor_chestplate": {
+    "en": "Ghostly Gambison",
+    "ja": "ゴーストリーガンビゾン"
+  },
+  "item.mcda.ghostly_armor_helmet": {
+    "en": "Ghostly Helmet",
+    "ja": "ゴーストリーヘルメット"
+  },
+  "item.mcda.ghostly_armor_leggings": {
+    "en": "Ghostly Leggings",
+    "ja": "ゴーストリーレギンス"
+  },
+  "item.mcda.gilded_glory.effect.tooltip_1": {
+    "en": "Hero of the Village",
+    "ja": "村の英雄"
+  },
+  "item.mcda.gilded_glory.effect.tooltip_2": {
+    "en": "Gilded Totem",
+    "ja": "金箔のトーテム"
+  },
+  "item.mcda.gilded_glory.effect.tooltip_3": {
+    "en": "Gilded Damage",
+    "ja": "金箔のダメージ"
+  },
+  "item.mcda.gilded_glory.effect.tooltip_4": {
+    "en": "False Idol",
+    "ja": "偽りの偶像"
+  },
+  "item.mcda.gilded_glory.tooltip_1": {
+    "en": "Even death itself has to pause and",
+    "ja": "死そのものでさえ、伝説のギルデッド・"
+  },
+  "item.mcda.gilded_glory.tooltip_2": {
+    "en": "admire the charms of the legendary",
+    "ja": "グローリーの鎧の魅力には立ち止まって"
+  },
+  "item.mcda.gilded_glory.tooltip_3": {
+    "en": "Gilded Glory armor.",
+    "ja": "見とれてしまう。"
+  },
+  "item.mcda.gilded_glory_boots": {
+    "en": "Gilded Glory Boots",
+    "ja": "ギルデッド・グローリーのブーツ"
+  },
+  "item.mcda.gilded_glory_chestplate": {
+    "en": "Gilded Glory Chestplate",
+    "ja": "ギルデッド・グローリーのチェストプレート"
+  },
+  "item.mcda.gilded_glory_helmet": {
+    "en": "Gilded Glory Helmet",
+    "ja": "ギルデッド・グローリーのヘルメット"
+  },
+  "item.mcda.gilded_glory_leggings": {
+    "en": "Gilded Glory Leggings",
+    "ja": "ギルデッド・グローリーのレギンス"
+  },
+  "item.mcda.glow_squid_armor.effect.tooltip_1": {
+    "en": "Water Breathing",
+    "ja": "水中呼吸"
+  },
+  "item.mcda.glow_squid_armor.tooltip_1": {
+    "en": "Those who hunt elusive glow squids",
+    "ja": "つかみどころのないグロウスクイッドを"
+  },
+  "item.mcda.glow_squid_armor.tooltip_2": {
+    "en": "wear this armor to blend in with",
+    "ja": "狩る者たちは、美しい獲物に"
+  },
+  "item.mcda.glow_squid_armor.tooltip_3": {
+    "en": "their beautiful prey.",
+    "ja": "紛れるためにこの鎧を纏う。"
+  },
+  "item.mcda.glow_squid_armor_boots": {
+    "en": "Glow Squid Boots",
+    "ja": "グロウスクイッドのブーツ"
+  },
+  "item.mcda.glow_squid_armor_chestplate": {
+    "en": "Glow Squid Chestplate",
+    "ja": "グロウスクイッドのチェストプレート"
+  },
+  "item.mcda.glow_squid_armor_helmet": {
+    "en": "Glow Squid Helmet",
+    "ja": "グロウスクイッドのヘルメット"
+  },
+  "item.mcda.glow_squid_armor_leggings": {
+    "en": "Glow Squid Leggings",
+    "ja": "グロウスクイッドのレギンス"
+  },
+  "item.mcda.glut_charm": {
+    "en": "Glut Charm",
+    "ja": "グラットのお守り"
+  },
+  "item.mcda.goat_gear.tooltip_1": {
+    "en": "Made from the pelts of Mountain",
+    "ja": "マウンテンゴートの毛皮から作られた"
+  },
+  "item.mcda.goat_gear.tooltip_2": {
+    "en": "Goats, you'll feel like skipping",
+    "ja": "このゴートギアを纏えば、峰から峰へと"
+  },
+  "item.mcda.goat_gear.tooltip_3": {
+    "en": "from peak to peak in this Goat Gear.",
+    "ja": "跳び回りたくなるだろう。"
+  },
+  "item.mcda.goat_gear_boots": {
+    "en": "Goat Gear Boots",
+    "ja": "ゴートギアのブーツ"
+  },
+  "item.mcda.goat_gear_chestplate": {
+    "en": "Goat Gear Jacket",
+    "ja": "ゴートギアのジャケット"
+  },
+  "item.mcda.goat_gear_helmet": {
+    "en": "Goat Gear Hood",
+    "ja": "ゴートギアのフード"
+  },
+  "item.mcda.goat_gear_leggings": {
+    "en": "Goat Gear Leggings",
+    "ja": "ゴートギアのレギンス"
+  },
+  "item.mcda.goat_pelt": {
+    "en": "Goat Pelt",
+    "ja": "ヤギの毛皮"
+  },
+  "item.mcda.golden_piglin_armor.effect.tooltip_1": {
+    "en": "Piglin Fooling",
+    "ja": "ピグリンの目くらまし"
+  },
+  "item.mcda.golden_piglin_armor.tooltip_1": {
+    "en": "The Golden Piglin Armor combines",
+    "ja": "ゴールデンピグリンの鎧は、ピグリンが"
+  },
+  "item.mcda.golden_piglin_armor.tooltip_2": {
+    "en": "a piglin's two favorite things:",
+    "ja": "何より好む2つのもの――"
+  },
+  "item.mcda.golden_piglin_armor.tooltip_3": {
+    "en": "not dying and gold.",
+    "ja": "死なないことと金――を兼ね備えている。"
+  },
+  "item.mcda.golden_piglin_armor_boots": {
+    "en": "Golden Piglin Boots",
+    "ja": "ゴールデンピグリンのブーツ"
+  },
+  "item.mcda.golden_piglin_armor_chestplate": {
+    "en": "Golden Piglin Chestplate",
+    "ja": "ゴールデンピグリンのチェストプレート"
+  },
+  "item.mcda.golden_piglin_armor_helmet": {
+    "en": "Golden Piglin Helmet",
+    "ja": "ゴールデンピグリンのヘルメット"
+  },
+  "item.mcda.golden_piglin_armor_leggings": {
+    "en": "Golden Piglin Leggings",
+    "ja": "ゴールデンピグリンのレギンス"
+  },
+  "item.mcda.gourdian_armor.effect.tooltip_1": {
+    "en": "Gourdian's Hatred",
+    "ja": "ゴーディアンの憎悪"
+  },
+  "item.mcda.gourdian_armor.tooltip_1": {
+    "en": "Those who wear the mantle of",
+    "ja": "スプーキー・ゴーディアンの"
+  },
+  "item.mcda.gourdian_armor.tooltip_2": {
+    "en": "The Spooky Gourdian become the",
+    "ja": "衣を纏う者は、"
+  },
+  "item.mcda.gourdian_armor.tooltip_3": {
+    "en": "legendary terror of the Pumpkin",
+    "ja": "カボチャ畑の伝説的な"
+  },
+  "item.mcda.gourdian_armor.tooltip_4": {
+    "en": "Pastures.",
+    "ja": "恐怖そのものと化す。"
+  },
+  "item.mcda.gourdian_armor_boots": {
+    "en": "Gourdian Boots",
+    "ja": "ゴーディアンのブーツ"
+  },
+  "item.mcda.gourdian_armor_chestplate": {
+    "en": "Gourdian Chestplate",
+    "ja": "ゴーディアンのチェストプレート"
+  },
+  "item.mcda.gourdian_armor_helmet": {
+    "en": "Gourdian Helmet",
+    "ja": "ゴーディアンのヘルメット"
+  },
+  "item.mcda.gourdian_armor_leggings": {
+    "en": "Gourdian Leggings",
+    "ja": "ゴーディアンのレギンス"
+  },
+  "item.mcda.green_mystery_armor_boots": {
+    "en": "Green Mystery Cuisses",
+    "ja": "緑の謎の鎧のキュイス"
+  },
+  "item.mcda.green_mystery_armor_chestplate": {
+    "en": "Green Mystery Chestplate",
+    "ja": "緑の謎の鎧のチェストプレート"
+  },
+  "item.mcda.green_mystery_armor_helmet": {
+    "en": "Green Mystery Helmet",
+    "ja": "緑の謎の鎧のヘルメット"
+  },
+  "item.mcda.green_mystery_armor_leggings": {
+    "en": "Green Mystery Leggings",
+    "ja": "緑の謎の鎧のレギンス"
+  },
+  "item.mcda.grim_armor.tooltip_1": {
+    "en": "This armor invokes a sense of dread",
+    "ja": "この鎧は、纏う者にも、戦場で"
+  },
+  "item.mcda.grim_armor.tooltip_2": {
+    "en": "for the one who wears it and to",
+    "ja": "相対する者にも、"
+  },
+  "item.mcda.grim_armor.tooltip_3": {
+    "en": "those who face it in battle.",
+    "ja": "恐怖の感覚を呼び起こす。"
+  },
+  "item.mcda.grim_armor_boots": {
+    "en": "Grim Pads",
+    "ja": "グリムのパッド"
+  },
+  "item.mcda.grim_armor_chestplate": {
+    "en": "Grim Chestplate",
+    "ja": "グリムのチェストプレート"
+  },
+  "item.mcda.grim_armor_helmet": {
+    "en": "Grim Helmet",
+    "ja": "グリムのヘルメット"
+  },
+  "item.mcda.grim_armor_leggings": {
+    "en": "Grim Leggings",
+    "ja": "グリムのレギンス"
+  },
+  "item.mcda.guards_armor.tooltip_1": {
+    "en": "Cheap armor made in bulk,",
+    "ja": "大量生産された安価な鎧で、"
+  },
+  "item.mcda.guards_armor.tooltip_2": {
+    "en": "it is a common sight in the",
+    "ja": "オーバーワールドの村々で"
+  },
+  "item.mcda.guards_armor.tooltip_3": {
+    "en": "villages of the Overworld.",
+    "ja": "よく見かける光景だ。"
+  },
+  "item.mcda.guards_armor_boots": {
+    "en": "Guard's Cuisses",
+    "ja": "衛兵のキュイス"
+  },
+  "item.mcda.guards_armor_chestplate": {
+    "en": "Guard's Chestplate",
+    "ja": "衛兵のチェストプレート"
+  },
+  "item.mcda.guards_armor_helmet": {
+    "en": "Guard's Helmet",
+    "ja": "衛兵のヘルメット"
+  },
+  "item.mcda.guards_armor_leggings": {
+    "en": "Guard's Leggings",
+    "ja": "衛兵のレギンス"
+  },
+  "item.mcda.heros_armor.effect.tooltip_1": {
+    "en": "Hero of the Village",
+    "ja": "村の英雄"
+  },
+  "item.mcda.heros_armor.tooltip_1": {
+    "en": "Only given to the highest caliber of",
+    "ja": "最高の力量を持つ英雄にのみ"
+  },
+  "item.mcda.heros_armor.tooltip_2": {
+    "en": "heroes, this armor is a precious gift",
+    "ja": "与えられる、村人たちからの"
+  },
+  "item.mcda.heros_armor.tooltip_3": {
+    "en": "from the Villagers.",
+    "ja": "貴重な贈り物。"
+  },
+  "item.mcda.heros_armor_boots": {
+    "en": "Hero's Poleyn",
+    "ja": "英雄のポールン"
+  },
+  "item.mcda.heros_armor_chestplate": {
+    "en": "Hero's Chestplate",
+    "ja": "英雄のチェストプレート"
+  },
+  "item.mcda.heros_armor_helmet": {
+    "en": "Hero's Helmet",
+    "ja": "英雄のヘルメット"
+  },
+  "item.mcda.heros_armor_leggings": {
+    "en": "Hero's Leggings",
+    "ja": "英雄のレギンス"
+  },
+  "item.mcda.highland_armor.effect.tooltip_1": {
+    "en": "Haste",
+    "ja": "急ぎ足"
+  },
+  "item.mcda.highland_armor.tooltip_1": {
+    "en": "A wise armorer made this armor with care,",
+    "ja": "腕利きの防具職人が丹精込めて作った鎧で、"
+  },
+  "item.mcda.highland_armor.tooltip_2": {
+    "en": "it has elements of the mountain Villagers.",
+    "ja": "山岳の村人たちの要素が取り入れられている。"
+  },
+  "item.mcda.highland_armor_boots": {
+    "en": "Highland Tasset",
+    "ja": "ハイランドのタセット"
+  },
+  "item.mcda.highland_armor_chestplate": {
+    "en": "Highland Chestplate",
+    "ja": "ハイランドのチェストプレート"
+  },
+  "item.mcda.highland_armor_helmet": {
+    "en": "Highland Helmet",
+    "ja": "ハイランドのヘルメット"
+  },
+  "item.mcda.highland_armor_leggings": {
+    "en": "Highland Leggings",
+    "ja": "ハイランドのレギンス"
+  },
+  "item.mcda.hungry_horror.effect.tooltip_1": {
+    "en": "Hunger",
+    "ja": "空腹"
+  },
+  "item.mcda.hungry_horror.effect.tooltip_2": {
+    "en": "Hunger Pains",
+    "ja": "空腹の痛み"
+  },
+  "item.mcda.hungry_horror.tooltip_1": {
+    "en": "When you wear this armor,",
+    "ja": "この鎧を纏うと、"
+  },
+  "item.mcda.hungry_horror.tooltip_2": {
+    "en": "the sounds of screams fill",
+    "ja": "叫び声が辺りに満ちる。"
+  },
+  "item.mcda.hungry_horror.tooltip_3": {
+    "en": "the air. But are the screams",
+    "ja": "だがその叫びは、あなたのものか、"
+  },
+  "item.mcda.hungry_horror.tooltip_4": {
+    "en": "yours, or your enemies?",
+    "ja": "それとも敵のものか？"
+  },
+  "item.mcda.hungry_horror_boots": {
+    "en": "Hungry Horror Pads",
+    "ja": "ハングリーホラーのパッド"
+  },
+  "item.mcda.hungry_horror_chestplate": {
+    "en": "Hungry Horror Chestplate",
+    "ja": "ハングリーホラーのチェストプレート"
+  },
+  "item.mcda.hungry_horror_helmet": {
+    "en": "Hungry Horror Helmet",
+    "ja": "ハングリーホラーのヘルメット"
+  },
+  "item.mcda.hungry_horror_leggings": {
+    "en": "Hungry Horror Leggings",
+    "ja": "ハングリーホラーのレギンス"
+  },
+  "item.mcda.hunters.tooltip_1": {
+    "en": "It may not be fit for a knight,",
+    "ja": "騎士に相応しくはないかもしれないが、"
+  },
+  "item.mcda.hunters.tooltip_2": {
+    "en": "but it will stop a blade.",
+    "ja": "刃くらいは止められる。"
+  },
+  "item.mcda.hunters_chestplate": {
+    "en": "Hunter's Vest",
+    "ja": "ハンターのベスト"
+  },
+  "item.mcda.iron_plate": {
+    "en": "Iron Plate",
+    "ja": "鉄板"
+  },
+  "item.mcda.iron_scale": {
+    "en": "Iron Scale",
+    "ja": "鉄の鱗"
+  },
+  "item.mcda.living_vines_armor.effect.tooltip_1": {
+    "en": "Fire Resistance",
+    "ja": "火炎耐性"
+  },
+  "item.mcda.living_vines_armor.tooltip_1": {
+    "en": "This armor is made from the living",
+    "ja": "戦場にしか生えない植物の"
+  },
+  "item.mcda.living_vines_armor.tooltip_2": {
+    "en": "vines of a plant which grows only",
+    "ja": "生きたツルから作られた"
+  },
+  "item.mcda.living_vines_armor.tooltip_3": {
+    "en": "on battlefields.",
+    "ja": "鎧。"
+  },
+  "item.mcda.living_vines_armor_boots": {
+    "en": "Living Vines Boots",
+    "ja": "生きたツルのブーツ"
+  },
+  "item.mcda.living_vines_armor_chestplate": {
+    "en": "Living Vines Robe",
+    "ja": "生きたツルのローブ"
+  },
+  "item.mcda.living_vines_armor_helmet": {
+    "en": "Living Vines Hood",
+    "ja": "生きたツルのフード"
+  },
+  "item.mcda.living_vines_armor_leggings": {
+    "en": "Living Vines Pants",
+    "ja": "生きたツルのパンツ"
+  },
+  "item.mcda.mercenary_armor.tooltip_1": {
+    "en": "Favored by those looking",
+    "ja": "節約したい者たちに好まれる。"
+  },
+  "item.mcda.mercenary_armor.tooltip_2": {
+    "en": "to save some coin. It lacks",
+    "ja": "華やかさには欠けるが、"
+  },
+  "item.mcda.mercenary_armor.tooltip_3": {
+    "en": "flair, but gets the job done.",
+    "ja": "役目は果たしてくれる。"
+  },
+  "item.mcda.mercenary_armor_boots": {
+    "en": "Mercenary Poleyn",
+    "ja": "傭兵のポールン"
+  },
+  "item.mcda.mercenary_armor_chestplate": {
+    "en": "Mercenary Chestplate",
+    "ja": "傭兵のチェストプレート"
+  },
+  "item.mcda.mercenary_armor_helmet": {
+    "en": "Mercenary Helmet",
+    "ja": "傭兵のヘルメット"
+  },
+  "item.mcda.mercenary_armor_leggings": {
+    "en": "Mercenary Leggings",
+    "ja": "傭兵のレギンス"
+  },
+  "item.mcda.mystery_armor.effect.tooltip_1": {
+    "en": "Mystery Effect",
+    "ja": "謎の効果"
+  },
+  "item.mcda.mystery_armor.tooltip_1": {
+    "en": "Some blacksmiths see the design",
+    "ja": "一部の鍛冶職人は、この特性が"
+  },
+  "item.mcda.mystery_armor.tooltip_2": {
+    "en": "influence of Iron Golems in this",
+    "ja": "変化する鎧にアイアンゴーレムの"
+  },
+  "item.mcda.mystery_armor.tooltip_3": {
+    "en": "property-shifting armor.",
+    "ja": "意匠の影響を見出している。"
+  },
+  "item.mcda.nimble_turtle_armor.effect.tooltip_1": {
+    "en": "Nimble Turtle Resilience",
+    "ja": "俊敏なウミガメの回復力"
+  },
+  "item.mcda.nimble_turtle_armor.tooltip_1": {
+    "en": "This armor is made from the dense",
+    "ja": "深海の水圧の中で暮らしていた"
+  },
+  "item.mcda.nimble_turtle_armor.tooltip_2": {
+    "en": "(but surprisingly light) shells of",
+    "ja": "ウミガメの、密度が高いが"
+  },
+  "item.mcda.nimble_turtle_armor.tooltip_3": {
+    "en": "turtles who lived at crushing depths.",
+    "ja": "意外に軽い甲羅から作られた鎧。"
+  },
+  "item.mcda.nimble_turtle_armor_boots": {
+    "en": "Nimble Turtle Boots",
+    "ja": "俊敏なウミガメのブーツ"
+  },
+  "item.mcda.nimble_turtle_armor_chestplate": {
+    "en": "Nimble Turtle Chestplate",
+    "ja": "俊敏なウミガメのチェストプレート"
+  },
+  "item.mcda.nimble_turtle_armor_helmet": {
+    "en": "Nimble Turtle Helmet",
+    "ja": "俊敏なウミガメのヘルメット"
+  },
+  "item.mcda.nimble_turtle_armor_leggings": {
+    "en": "Nimble Turtle Leggings",
+    "ja": "俊敏なウミガメのレギンス"
+  },
+  "item.mcda.ocelot_armor.tooltip_1": {
+    "en": "You feel a rush of pure",
+    "ja": "このオセロットの毛皮を纏うと、"
+  },
+  "item.mcda.ocelot_armor.tooltip_2": {
+    "en": "adrenaline surge through your",
+    "ja": "純粋なアドレナリンが"
+  },
+  "item.mcda.ocelot_armor.tooltip_3": {
+    "en": "body when you wear this",
+    "ja": "体中を駆け巡るのを"
+  },
+  "item.mcda.ocelot_armor.tooltip_4": {
+    "en": "Ocelot's pelt.",
+    "ja": "感じるだろう。"
+  },
+  "item.mcda.ocelot_armor_boots": {
+    "en": "Ocelot Boots",
+    "ja": "オセロットのブーツ"
+  },
+  "item.mcda.ocelot_armor_chestplate": {
+    "en": "Ocelot Chestplate",
+    "ja": "オセロットのチェストプレート"
+  },
+  "item.mcda.ocelot_armor_helmet": {
+    "en": "Ocelot Helmet",
+    "ja": "オセロットのヘルメット"
+  },
+  "item.mcda.ocelot_armor_leggings": {
+    "en": "Ocelot Leggings",
+    "ja": "オセロットのレギンス"
+  },
+  "item.mcda.ocelot_pelt": {
+    "en": "Ocelot Pelt",
+    "ja": "オセロットの毛皮"
+  },
+  "item.mcda.ocelot_pelt_black": {
+    "en": "Black Ocelot Pelt",
+    "ja": "黒いオセロットの毛皮"
+  },
+  "item.mcda.opulent_armor.effect.tooltip_1": {
+    "en": "Luck",
+    "ja": "幸運"
+  },
+  "item.mcda.opulent_armor.tooltip_1": {
+    "en": "Opulent Armor, originally designed more",
+    "ja": "元々は戦闘よりも見栄えのために"
+  },
+  "item.mcda.opulent_armor.tooltip_2": {
+    "en": "for show than combat, thrives in the",
+    "ja": "設計されたオーピュレントアーマーは、"
+  },
+  "item.mcda.opulent_armor.tooltip_3": {
+    "en": "presence of emeralds.",
+    "ja": "エメラルドがあるとその力を発揮する。"
+  },
+  "item.mcda.opulent_armor_boots": {
+    "en": "Opulent Armor Boots",
+    "ja": "オーピュレントアーマーのブーツ"
+  },
+  "item.mcda.opulent_armor_chestplate": {
+    "en": "Opulent Armor Chestplate",
+    "ja": "オーピュレントアーマーのチェストプレート"
+  },
+  "item.mcda.opulent_armor_helmet": {
+    "en": "Opulent Armor Helmet",
+    "ja": "オーピュレントアーマーのヘルメット"
+  },
+  "item.mcda.opulent_armor_leggings": {
+    "en": "Opulent Armor Leggings",
+    "ja": "オーピュレントアーマーのレギンス"
+  },
+  "item.mcda.phantom_armor.effect.tooltip_1": {
+    "en": "Slow Falling",
+    "ja": "ゆっくり落下"
+  },
+  "item.mcda.phantom_armor.tooltip_1": {
+    "en": "This armor, crafted from the bones",
+    "ja": "ファントムの骨から作られたこの鎧は、"
+  },
+  "item.mcda.phantom_armor.tooltip_2": {
+    "en": "of Phantoms, is a terrifying sight",
+    "ja": "戦場において恐怖の光景と"
+  },
+  "item.mcda.phantom_armor.tooltip_3": {
+    "en": "on the battlefield.",
+    "ja": "なるだろう。"
+  },
+  "item.mcda.phantom_armor_boots": {
+    "en": "Phantom Pads",
+    "ja": "ファントムのパッド"
+  },
+  "item.mcda.phantom_armor_chestplate": {
+    "en": "Phantom Chestplate",
+    "ja": "ファントムのチェストプレート"
+  },
+  "item.mcda.phantom_armor_helmet": {
+    "en": "Phantom Helmet",
+    "ja": "ファントムのヘルメット"
+  },
+  "item.mcda.phantom_armor_leggings": {
+    "en": "Phantom Leggings",
+    "ja": "ファントムのレギンス"
+  },
+  "item.mcda.phantom_bones": {
+    "en": "Phantom Bones",
+    "ja": "ファントムの骨"
+  },
+  "item.mcda.phantom_skin": {
+    "en": "Phantom Skin",
+    "ja": "ファントムの皮"
+  },
+  "item.mcda.piglin_armor.tooltip_1": {
+    "en": "Wearing the Piglin Armor is almost",
+    "ja": "ピグリンの鎧を纏うと、まるで"
+  },
+  "item.mcda.piglin_armor.tooltip_2": {
+    "en": "enough to make one feel at home in",
+    "ja": "ネザーで我が家にいるような気分になる。"
+  },
+  "item.mcda.piglin_armor.tooltip_3": {
+    "en": "the Nether. Almost.",
+    "ja": "ほとんど、だが。"
+  },
+  "item.mcda.piglin_armor_boots": {
+    "en": "Piglin Boots",
+    "ja": "ピグリンのブーツ"
+  },
+  "item.mcda.piglin_armor_chestplate": {
+    "en": "Piglin Chestplate",
+    "ja": "ピグリンのチェストプレート"
+  },
+  "item.mcda.piglin_armor_helmet": {
+    "en": "Piglin Helmet",
+    "ja": "ピグリンのヘルメット"
+  },
+  "item.mcda.piglin_armor_leggings": {
+    "en": "Piglin Leggings",
+    "ja": "ピグリンのレギンス"
+  },
+  "item.mcda.plate_armor.tooltip_1": {
+    "en": "Plate Armor turns the average soldier",
+    "ja": "プレートアーマーは平凡な兵士を"
+  },
+  "item.mcda.plate_armor.tooltip_2": {
+    "en": "into a fortress but comes with reduced",
+    "ja": "要塞へと変えるが、その分"
+  },
+  "item.mcda.plate_armor.tooltip_3": {
+    "en": "mobility.",
+    "ja": "機動力は落ちる。"
+  },
+  "item.mcda.plate_armor_boots": {
+    "en": "Plate Cuisses",
+    "ja": "プレートのキュイス"
+  },
+  "item.mcda.plate_armor_chestplate": {
+    "en": "Plate Chestplate",
+    "ja": "プレートのチェストプレート"
+  },
+  "item.mcda.plate_armor_helmet": {
+    "en": "Plate Helmet",
+    "ja": "プレートのヘルメット"
+  },
+  "item.mcda.plate_armor_leggings": {
+    "en": "Plate Leggings",
+    "ja": "プレートのレギンス"
+  },
+  "item.mcda.purple_mystery_armor_boots": {
+    "en": "Purple Mystery Cuisses",
+    "ja": "紫の謎の鎧のキュイス"
+  },
+  "item.mcda.purple_mystery_armor_chestplate": {
+    "en": "Purple Mystery Chestplate",
+    "ja": "紫の謎の鎧のチェストプレート"
+  },
+  "item.mcda.purple_mystery_armor_helmet": {
+    "en": "Purple Mystery Helmet",
+    "ja": "紫の謎の鎧のヘルメット"
+  },
+  "item.mcda.purple_mystery_armor_leggings": {
+    "en": "Purple Mystery Leggings",
+    "ja": "紫の謎の鎧のレギンス"
+  },
+  "item.mcda.red_mystery_armor_boots": {
+    "en": "Red Mystery Cuisses",
+    "ja": "赤い謎の鎧のキュイス"
+  },
+  "item.mcda.red_mystery_armor_chestplate": {
+    "en": "Red Mystery Chestplate",
+    "ja": "赤い謎の鎧のチェストプレート"
+  },
+  "item.mcda.red_mystery_armor_helmet": {
+    "en": "Red Mystery Helmet",
+    "ja": "赤い謎の鎧のヘルメット"
+  },
+  "item.mcda.red_mystery_armor_leggings": {
+    "en": "Red Mystery Leggings",
+    "ja": "赤い謎の鎧のレギンス"
+  },
+  "item.mcda.reinforced_mail.tooltip_1": {
+    "en": "Mostly worn by casual adventurers,",
+    "ja": "主にカジュアルな冒険者が身につける、"
+  },
+  "item.mcda.reinforced_mail.tooltip_2": {
+    "en": "Reinforced Mail is a common sight",
+    "ja": "この地でよく見かける"
+  },
+  "item.mcda.reinforced_mail.tooltip_3": {
+    "en": "throughout the land.",
+    "ja": "強化チェインメイル。"
+  },
+  "item.mcda.reinforced_mail_boots": {
+    "en": "Reinforced Mail Poleyn",
+    "ja": "強化チェインメイルのポールン"
+  },
+  "item.mcda.reinforced_mail_chestplate": {
+    "en": "Reinforced Mail Chestplate",
+    "ja": "強化チェインメイルのチェストプレート"
+  },
+  "item.mcda.reinforced_mail_helmet": {
+    "en": "Reinforced Mail Helmet",
+    "ja": "強化チェインメイルのヘルメット"
+  },
+  "item.mcda.reinforced_mail_leggings": {
+    "en": "Reinforced Mail Leggings",
+    "ja": "強化チェインメイルのレギンス"
+  },
+  "item.mcda.renegade_armor.effect.tooltip_1": {
+    "en": "Renegade's Rush",
+    "ja": "レネゲードの突撃"
+  },
+  "item.mcda.renegade_armor.tooltip_1": {
+    "en": "This armor made a fine payment",
+    "ja": "村々をイラガーから守るために"
+  },
+  "item.mcda.renegade_armor.tooltip_2": {
+    "en": "for mercenaries hired to protect",
+    "ja": "雇われた傭兵への報酬として"
+  },
+  "item.mcda.renegade_armor.tooltip_3": {
+    "en": "the villages against Illagers.",
+    "ja": "上等な鎧だった。"
+  },
+  "item.mcda.renegade_armor_boots": {
+    "en": "Renegade Poleyn",
+    "ja": "レネゲードのポールン"
+  },
+  "item.mcda.renegade_armor_chestplate": {
+    "en": "Renegade Chestplate",
+    "ja": "レネゲードのチェストプレート"
+  },
+  "item.mcda.renegade_armor_helmet": {
+    "en": "Renegade Helmet",
+    "ja": "レネゲードのヘルメット"
+  },
+  "item.mcda.renegade_armor_leggings": {
+    "en": "Renegade Leggings",
+    "ja": "レネゲードのレギンス"
+  },
+  "item.mcda.royal_guard_armor.tooltip_1": {
+    "en": "This armor, made in the blackest",
+    "ja": "業火の鍛冶場の最も暗い深部で"
+  },
+  "item.mcda.royal_guard_armor.tooltip_2": {
+    "en": "depths of the Fiery Forge, is worn",
+    "ja": "作られたこの鎧は、イラガーの"
+  },
+  "item.mcda.royal_guard_armor.tooltip_3": {
+    "en": "by the Illager royal guard.",
+    "ja": "近衛兵が身にまとう。"
+  },
+  "item.mcda.royal_guard_armor_boots": {
+    "en": "Royal Guard Boots",
+    "ja": "近衛兵のブーツ"
+  },
+  "item.mcda.royal_guard_armor_chestplate": {
+    "en": "Royal Guard Chestplate",
+    "ja": "近衛兵のチェストプレート"
+  },
+  "item.mcda.royal_guard_armor_helmet": {
+    "en": "Royal Guard Helmet",
+    "ja": "近衛兵のヘルメット"
+  },
+  "item.mcda.royal_guard_armor_leggings": {
+    "en": "Royal Guard Leggings",
+    "ja": "近衛兵のレギンス"
+  },
+  "item.mcda.rugged_climbing_gear.effect.tooltip_1": {
+    "en": "Rugged Climbing",
+    "ja": "頑丈なクライミング"
+  },
+  "item.mcda.rugged_climbing_gear.tooltip_1": {
+    "en": "Take on the worst that nature can",
+    "ja": "この頑丈な鎧があれば、自然が"
+  },
+  "item.mcda.rugged_climbing_gear.tooltip_2": {
+    "en": "throw at you in this rugged armor.",
+    "ja": "何をぶつけてこようと立ち向かえる。"
+  },
+  "item.mcda.rugged_climbing_gear_boots": {
+    "en": "Rugged Climbing Gear Boots",
+    "ja": "頑丈なクライミングギアのブーツ"
+  },
+  "item.mcda.rugged_climbing_gear_chestplate": {
+    "en": "Rugged Climbing Gear Jacket",
+    "ja": "頑丈なクライミングギアのジャケット"
+  },
+  "item.mcda.rugged_climbing_gear_helmet": {
+    "en": "Rugged Climbing Gear Hood",
+    "ja": "頑丈なクライミングギアのフード"
+  },
+  "item.mcda.rugged_climbing_gear_leggings": {
+    "en": "Rugged Climbing Gear Leggings",
+    "ja": "頑丈なクライミングギアのレギンス"
+  },
+  "item.mcda.scale_mail.tooltip_1": {
+    "en": "This armor, crafted near the shores",
+    "ja": "大海のほとりで作られたこの鎧は、"
+  },
+  "item.mcda.scale_mail.tooltip_2": {
+    "en": "of a great sea, was inspired by the",
+    "ja": "魚の鱗にインスパイアされた"
+  },
+  "item.mcda.scale_mail.tooltip_3": {
+    "en": "scales of fish.",
+    "ja": "デザイン。"
+  },
+  "item.mcda.scale_mail_boots": {
+    "en": "Scale Mail Tasset",
+    "ja": "スケイルメイルのタセット"
+  },
+  "item.mcda.scale_mail_chestplate": {
+    "en": "Scale Mail Chestplate",
+    "ja": "スケイルメイルのチェストプレート"
+  },
+  "item.mcda.scale_mail_leggings": {
+    "en": "Scale Mail Leggings",
+    "ja": "スケイルメイルのレギンス"
+  },
+  "item.mcda.shadow_walker_armor.effect.tooltip_1": {
+    "en": "No Fall Damage",
+    "ja": "落下ダメージなし"
+  },
+  "item.mcda.shadow_walker_armor.effect.tooltip_2": {
+    "en": "Sprinting",
+    "ja": "全力疾走"
+  },
+  "item.mcda.shadow_walker_armor.tooltip_1": {
+    "en": "The legendary black Ocelot was",
+    "ja": "伝説の黒いオセロットは、"
+  },
+  "item.mcda.shadow_walker_armor.tooltip_2": {
+    "en": "as graceful as it was deadly.",
+    "ja": "その優雅さも殺傷力も並外れていた。"
+  },
+  "item.mcda.shadow_walker_armor.tooltip_3": {
+    "en": "When you wear its pelt, you feel",
+    "ja": "その毛皮を纏えば、敵たちが"
+  },
+  "item.mcda.shadow_walker_armor.tooltip_4": {
+    "en": "like your enemies are left chasing",
+    "ja": "あなたの影を追いかけるだけに"
+  },
+  "item.mcda.shadow_walker_armor.tooltip_5": {
+    "en": "your shadow.",
+    "ja": "なる気がするだろう。"
+  },
+  "item.mcda.shadow_walker_armor_boots": {
+    "en": "Shadow Walker Boots",
+    "ja": "シャドウウォーカーのブーツ"
+  },
+  "item.mcda.shadow_walker_armor_chestplate": {
+    "en": "Shadow Walker Chestplate",
+    "ja": "シャドウウォーカーのチェストプレート"
+  },
+  "item.mcda.shadow_walker_armor_helmet": {
+    "en": "Shadow Walker Helmet",
+    "ja": "シャドウウォーカーのヘルメット"
+  },
+  "item.mcda.shadow_walker_armor_leggings": {
+    "en": "Shadow Walker Leggings",
+    "ja": "シャドウウォーカーのレギンス"
+  },
+  "item.mcda.shulker_armor.tooltip_1": {
+    "en": "Shulker Armor rivals even the",
+    "ja": "シュルカーアーマーは、最も頑丈な"
+  },
+  "item.mcda.shulker_armor.tooltip_2": {
+    "en": "toughest steel plate.",
+    "ja": "鋼鉄板にも匹敵する。"
+  },
+  "item.mcda.shulker_armor_boots": {
+    "en": "Shulker Cuisses",
+    "ja": "シュルカーのキュイス"
+  },
+  "item.mcda.shulker_armor_chestplate": {
+    "en": "Shulker Chestplate",
+    "ja": "シュルカーのチェストプレート"
+  },
+  "item.mcda.shulker_armor_helmet": {
+    "en": "Shulker Helmet",
+    "ja": "シュルカーのヘルメット"
+  },
+  "item.mcda.shulker_armor_leggings": {
+    "en": "Shulker Poleyns",
+    "ja": "シュルカーのポールン"
+  },
+  "item.mcda.snow_armor.tooltip_1": {
+    "en": "A suit of armor that was tempered in",
+    "ja": "雪解け水で鍛えられた鎧で、"
+  },
+  "item.mcda.snow_armor.tooltip_2": {
+    "en": "snowmelt, protecting the wearer from",
+    "ja": "着用者をツンドラの厳しい寒さから"
+  },
+  "item.mcda.snow_armor.tooltip_3": {
+    "en": "the harsh cold of the tundra.",
+    "ja": "守る。"
+  },
+  "item.mcda.snow_armor_boots": {
+    "en": "Snow Boots",
+    "ja": "雪のブーツ"
+  },
+  "item.mcda.snow_armor_chestplate": {
+    "en": "Snow Chestplate",
+    "ja": "雪のチェストプレート"
+  },
+  "item.mcda.snow_armor_helmet": {
+    "en": "Snow Helmet",
+    "ja": "雪のヘルメット"
+  },
+  "item.mcda.snow_armor_leggings": {
+    "en": "Snow Leggings",
+    "ja": "雪のレギンス"
+  },
+  "item.mcda.soul_robe.tooltip_1": {
+    "en": "In a particular light, the souls",
+    "ja": "特定の光の下では、ソウルローブの"
+  },
+  "item.mcda.soul_robe.tooltip_2": {
+    "en": "woven into the cloth of the Soul",
+    "ja": "布地に織り込まれた魂が"
+  },
+  "item.mcda.soul_robe.tooltip_3": {
+    "en": "Robe shimmer with power.",
+    "ja": "力とともにきらめく。"
+  },
+  "item.mcda.soul_robe_boots": {
+    "en": "Soul Belt",
+    "ja": "ソウルのベルト"
+  },
+  "item.mcda.soul_robe_chestplate": {
+    "en": "Soul Robe",
+    "ja": "ソウルローブ"
+  },
+  "item.mcda.soul_robe_helmet": {
+    "en": "Soul Hood",
+    "ja": "ソウルのフード"
+  },
+  "item.mcda.soul_robe_leggings": {
+    "en": "Soul Leggings",
+    "ja": "ソウルのレギンス"
+  },
+  "item.mcda.souldancer_robe.effect.tooltip_1": {
+    "en": "Souldancer's Grace",
+    "ja": "ソウルダンサーの優雅さ"
+  },
+  "item.mcda.souldancer_robe.effect.tooltip_2": {
+    "en": "Souldancer Experience",
+    "ja": "ソウルダンサーの経験値"
+  },
+  "item.mcda.souldancer_robe.tooltip_1": {
+    "en": "The Souldancer Robe comes alive",
+    "ja": "ソウルダンサーローブは光の中で"
+  },
+  "item.mcda.souldancer_robe.tooltip_2": {
+    "en": "in the light, as if the souls",
+    "ja": "生き生きと輝き、まるで中に宿る魂が"
+  },
+  "item.mcda.souldancer_robe.tooltip_3": {
+    "en": "within are dancing for all eternity.",
+    "ja": "永遠に踊っているかのようだ。"
+  },
+  "item.mcda.souldancer_robe_boots": {
+    "en": "Souldancer Belt",
+    "ja": "ソウルダンサーのベルト"
+  },
+  "item.mcda.souldancer_robe_chestplate": {
+    "en": "Souldancer Robe",
+    "ja": "ソウルダンサーローブ"
+  },
+  "item.mcda.souldancer_robe_helmet": {
+    "en": "Souldancer Hood",
+    "ja": "ソウルダンサーのフード"
+  },
+  "item.mcda.souldancer_robe_leggings": {
+    "en": "Souldancer Leggings",
+    "ja": "ソウルダンサーのレギンス"
+  },
+  "item.mcda.spelunker_armor.tooltip_1": {
+    "en": "The Spelunker Armor is worn by those",
+    "ja": "スペランカーアーマーは、"
+  },
+  "item.mcda.spelunker_armor.tooltip_2": {
+    "en": "who brave the darkest depths of the",
+    "ja": "オーバーワールドの最も暗い深淵に"
+  },
+  "item.mcda.spelunker_armor.tooltip_3": {
+    "en": "Overworld.",
+    "ja": "挑む者が身につける。"
+  },
+  "item.mcda.spelunker_armor_boots": {
+    "en": "Spelunker Braces",
+    "ja": "スペランカーのブレイス"
+  },
+  "item.mcda.spelunker_armor_chestplate": {
+    "en": "Spelunker Vest",
+    "ja": "スペランカーのベスト"
+  },
+  "item.mcda.spelunker_armor_helmet": {
+    "en": "Spelunker Helmet",
+    "ja": "スペランカーのヘルメット"
+  },
+  "item.mcda.spelunker_armor_leggings": {
+    "en": "Spelunker Leggings",
+    "ja": "スペランカーのレギンス"
+  },
+  "item.mcda.spider_armor.effect.tooltip_1": {
+    "en": "Wall Climbing",
+    "ja": "壁登り"
+  },
+  "item.mcda.spider_armor.effect.tooltip_2": {
+    "en": "Cobweb Walking",
+    "ja": "クモの巣歩き"
+  },
+  "item.mcda.spider_armor.tooltip_1": {
+    "en": "Spider Armor, created by master",
+    "ja": "熟練の盗賊たちによって作られた"
+  },
+  "item.mcda.spider_armor.tooltip_2": {
+    "en": "thieves, is inspired by the agile",
+    "ja": "スパイダーアーマーは、クモの"
+  },
+  "item.mcda.spider_armor.tooltip_3": {
+    "en": "talents of the Spider.",
+    "ja": "俊敏な才能にインスパイアされている。"
+  },
+  "item.mcda.spider_armor_boots": {
+    "en": "Spider Belt",
+    "ja": "スパイダーのベルト"
+  },
+  "item.mcda.spider_armor_chestplate": {
+    "en": "Spider Vest",
+    "ja": "スパイダーのベスト"
+  },
+  "item.mcda.spider_armor_helmet": {
+    "en": "Spider Mask",
+    "ja": "スパイダーのマスク"
+  },
+  "item.mcda.spider_armor_leggings": {
+    "en": "Spider Leggings",
+    "ja": "スパイダーのレギンス"
+  },
+  "item.mcda.splendid_robe.effect.tooltip_1": {
+    "en": "Splendid Attack",
+    "ja": "華麗なる一撃"
+  },
+  "item.mcda.splendid_robe.tooltip_1": {
+    "en": "This distinguished robe",
+    "ja": "この気品あるローブは、"
+  },
+  "item.mcda.splendid_robe.tooltip_2": {
+    "en": "is worn by the hardened Illager",
+    "ja": "アーチ・イラガーを守る歴戦の"
+  },
+  "item.mcda.splendid_robe.tooltip_3": {
+    "en": "warriors who protect the Arch-Illager.",
+    "ja": "イラガー戦士たちが身にまとう。"
+  },
+  "item.mcda.splendid_robe_chestplate": {
+    "en": "Splendid Robe",
+    "ja": "華麗なるローブ"
+  },
+  "item.mcda.splendid_robe_leggings": {
+    "en": "Splendid Pants",
+    "ja": "華麗なるパンツ"
+  },
+  "item.mcda.sprout_armor.effect.tooltip_1": {
+    "en": "Fire Resistance",
+    "ja": "火炎耐性"
+  },
+  "item.mcda.sprout_armor.tooltip_1": {
+    "en": "The dark vines of the Sprout Armor",
+    "ja": "スプラウトアーマーの暗いツルは、"
+  },
+  "item.mcda.sprout_armor.tooltip_2": {
+    "en": "continue to grow, even in complete",
+    "ja": "完全な暗闇の中でも"
+  },
+  "item.mcda.sprout_armor.tooltip_3": {
+    "en": "darkness.",
+    "ja": "成長を続ける。"
+  },
+  "item.mcda.sprout_armor_boots": {
+    "en": "Sprout Boots",
+    "ja": "スプラウトのブーツ"
+  },
+  "item.mcda.sprout_armor_chestplate": {
+    "en": "Sprout Robe",
+    "ja": "スプラウトのローブ"
+  },
+  "item.mcda.sprout_armor_helmet": {
+    "en": "Sprout Hood",
+    "ja": "スプラウトのフード"
+  },
+  "item.mcda.sprout_armor_leggings": {
+    "en": "Sprout Pants",
+    "ja": "スプラウトのパンツ"
+  },
+  "item.mcda.squid_armor.tooltip_1": {
+    "en": "It was easy to make this jet-black",
+    "ja": "この漆黒の鎧をかっこよく"
+  },
+  "item.mcda.squid_armor.tooltip_2": {
+    "en": "armor look cool. The hard part was",
+    "ja": "見せるのは簡単だった。難しかったのは"
+  },
+  "item.mcda.squid_armor.tooltip_3": {
+    "en": "securing the ink sacs.",
+    "ja": "墨袋を確保することだ。"
+  },
+  "item.mcda.squid_armor_boots": {
+    "en": "Squid Boots",
+    "ja": "スクイッドのブーツ"
+  },
+  "item.mcda.squid_armor_chestplate": {
+    "en": "Squid Chestplate",
+    "ja": "スクイッドのチェストプレート"
+  },
+  "item.mcda.squid_armor_helmet": {
+    "en": "Squid Helmet",
+    "ja": "スクイッドのヘルメット"
+  },
+  "item.mcda.squid_armor_leggings": {
+    "en": "Squid Leggings",
+    "ja": "スクイッドのレギンス"
+  },
+  "item.mcda.stalwart_armor.effect.tooltip_1": {
+    "en": "Stalwart Bulwark",
+    "ja": "頑強な防壁"
+  },
+  "item.mcda.stalwart_armor.tooltip_1": {
+    "en": "This reliable armor is sturdy enough",
+    "ja": "この頼もしい鎧は非常に頑丈で、"
+  },
+  "item.mcda.stalwart_armor.tooltip_2": {
+    "en": "to be passed down for generations.",
+    "ja": "何世代にもわたって受け継がれる。"
+  },
+  "item.mcda.stalwart_armor_boots": {
+    "en": "Stalwart Poleyn",
+    "ja": "スタルワートのポールン"
+  },
+  "item.mcda.stalwart_armor_chestplate": {
+    "en": "Stalwart Chestplate",
+    "ja": "スタルワートのチェストプレート"
+  },
+  "item.mcda.stalwart_armor_helmet": {
+    "en": "Stalwart Helmet",
+    "ja": "スタルワートのヘルメット"
+  },
+  "item.mcda.stalwart_armor_leggings": {
+    "en": "Stalwart Leggings",
+    "ja": "スタルワートのレギンス"
+  },
+  "item.mcda.sturdy_shulker_armor.effect.tooltip_1": {
+    "en": "Levitation Immunity",
+    "ja": "浮遊耐性"
+  },
+  "item.mcda.sturdy_shulker_armor.effect.tooltip_2": {
+    "en": "Shulker Bullets",
+    "ja": "シュルカー弾"
+  },
+  "item.mcda.sturdy_shulker_armor.tooltip_1": {
+    "en": "They say the best defense is",
+    "ja": "最高の防御は攻撃だというが、"
+  },
+  "item.mcda.sturdy_shulker_armor.tooltip_2": {
+    "en": "a good offense, but good luck",
+    "ja": "この防壁を突破するのは"
+  },
+  "item.mcda.sturdy_shulker_armor.tooltip_3": {
+    "en": "breaking through this bulwark.",
+    "ja": "至難の業だろう。"
+  },
+  "item.mcda.sturdy_shulker_armor_boots": {
+    "en": "Sturdy Shulker Cuisses",
+    "ja": "頑丈なシュルカーのキュイス"
+  },
+  "item.mcda.sturdy_shulker_armor_chestplate": {
+    "en": "Sturdy Shulker Chestplate",
+    "ja": "頑丈なシュルカーのチェストプレート"
+  },
+  "item.mcda.sturdy_shulker_armor_helmet": {
+    "en": "Sturdy Shulker Helmet",
+    "ja": "頑丈なシュルカーのヘルメット"
+  },
+  "item.mcda.sturdy_shulker_armor_leggings": {
+    "en": "Sturdy Shulker Poleyns",
+    "ja": "頑丈なシュルカーのポールン"
+  },
+  "item.mcda.sweet_tooth.tooltip_1": {
+    "en": "This armor may look like a piece",
+    "ja": "敵の目にはケーキの一切れに"
+  },
+  "item.mcda.sweet_tooth.tooltip_2": {
+    "en": "of cake to your enemies, but it",
+    "ja": "見えるかもしれないが、この鎧は"
+  },
+  "item.mcda.sweet_tooth.tooltip_3": {
+    "en": "is surprisingly durable in battle.",
+    "ja": "意外にも戦闘で頑丈だ。"
+  },
+  "item.mcda.sweet_tooth.tooltip_4": {
+    "en": "Must be the fondant.",
+    "ja": "フォンダンのおかげに違いない。"
+  },
+  "item.mcda.sweet_tooth_boots": {
+    "en": "Sweet Tooth Boots",
+    "ja": "スイートトゥースのブーツ"
+  },
+  "item.mcda.sweet_tooth_chestplate": {
+    "en": "Sweet Tooth Chestplate",
+    "ja": "スイートトゥースのチェストプレート"
+  },
+  "item.mcda.sweet_tooth_helmet": {
+    "en": "Sweet Tooth Helmet",
+    "ja": "スイートトゥースのヘルメット"
+  },
+  "item.mcda.sweet_tooth_leggings": {
+    "en": "Sweet Tooth Leggings",
+    "ja": "スイートトゥースのレギンス"
+  },
+  "item.mcda.teleportation_robe.effect.tooltip_1": {
+    "en": "Teleportation",
+    "ja": "テレポーテーション"
+  },
+  "item.mcda.teleportation_robe.tooltip_1": {
+    "en": "The Teleportation Robes were made by",
+    "ja": "テレポーテーションローブは、"
+  },
+  "item.mcda.teleportation_robe.tooltip_2": {
+    "en": "those who devoted their lives to studying",
+    "ja": "エンドの謎の研究に生涯を"
+  },
+  "item.mcda.teleportation_robe.tooltip_3": {
+    "en": "the enigmas of the End.",
+    "ja": "捧げた者たちによって作られた。"
+  },
+  "item.mcda.teleportation_robe_boots": {
+    "en": "Teleportation Shoes",
+    "ja": "テレポーテーションの靴"
+  },
+  "item.mcda.teleportation_robe_chestplate": {
+    "en": "Teleportation Robe",
+    "ja": "テレポーテーションローブ"
+  },
+  "item.mcda.teleportation_robe_helmet": {
+    "en": "Teleportation Hood",
+    "ja": "テレポーテーションのフード"
+  },
+  "item.mcda.teleportation_robe_leggings": {
+    "en": "Teleportation Sash",
+    "ja": "テレポーテーションのサッシュ"
+  },
+  "item.mcda.thief_armor.effect.tooltip_1": {
+    "en": "Invisibility",
+    "ja": "透明化"
+  },
+  "item.mcda.thief_armor.tooltip_1": {
+    "en": "This armor is light, nimble, and",
+    "ja": "この鎧は軽く、身軽で、"
+  },
+  "item.mcda.thief_armor.tooltip_2": {
+    "en": "smells faintly of sulfur.",
+    "ja": "微かに硫黄の香りがする。"
+  },
+  "item.mcda.thief_armor_boots": {
+    "en": "Thief Belt",
+    "ja": "シーフのベルト"
+  },
+  "item.mcda.thief_armor_chestplate": {
+    "en": "Thief Vest",
+    "ja": "シーフのベスト"
+  },
+  "item.mcda.thief_armor_helmet": {
+    "en": "Thief Mask",
+    "ja": "シーフのマスク"
+  },
+  "item.mcda.thief_armor_leggings": {
+    "en": "Thief Leggings",
+    "ja": "シーフのレギンス"
+  },
+  "item.mcda.titans_shroud.effect.tooltip_1": {
+    "en": "Titan's Shroud",
+    "ja": "タイタンズシュラウド"
+  },
+  "item.mcda.titans_shroud.tooltip_1": {
+    "en": "This armor has passed through",
+    "ja": "この鎧は何世代にもわたって"
+  },
+  "item.mcda.titans_shroud.tooltip_2": {
+    "en": "the hands of evil for generations.",
+    "ja": "悪の手を渡り歩いてきた。"
+  },
+  "item.mcda.titans_shroud_boots": {
+    "en": "Titan's Shroud Boots",
+    "ja": "タイタンズシュラウドのブーツ"
+  },
+  "item.mcda.titans_shroud_chestplate": {
+    "en": "Titan's Shroud Chestplate",
+    "ja": "タイタンズシュラウドのチェストプレート"
+  },
+  "item.mcda.titans_shroud_helmet": {
+    "en": "Titan's Shroud Helmet",
+    "ja": "タイタンズシュラウドのヘルメット"
+  },
+  "item.mcda.titans_shroud_leggings": {
+    "en": "Titan's Shroud Leggings",
+    "ja": "タイタンズシュラウドのレギンス"
+  },
+  "item.mcda.troubadour_armor.effect.tooltip_1": {
+    "en": "Troubadour's Charisma",
+    "ja": "吟遊詩人のカリスマ"
+  },
+  "item.mcda.troubadour_armor.tooltip_1": {
+    "en": "Why leave your adoring fans wanting",
+    "ja": "この感動的な衣装で観客を"
+  },
+  "item.mcda.troubadour_armor.tooltip_2": {
+    "en": "more when you can wow them with this",
+    "ja": "沸かせられるのに、なぜ憧れの"
+  },
+  "item.mcda.troubadour_armor.tooltip_3": {
+    "en": "inspirational outfit?",
+    "ja": "ファンをじらす必要がある？"
+  },
+  "item.mcda.troubadour_armor_boots": {
+    "en": "Troubadour Pads",
+    "ja": "吟遊詩人のパッド"
+  },
+  "item.mcda.troubadour_armor_chestplate": {
+    "en": "Troubadour Vest",
+    "ja": "吟遊詩人のベスト"
+  },
+  "item.mcda.troubadour_armor_helmet": {
+    "en": "Troubadour Hat",
+    "ja": "吟遊詩人の帽子"
+  },
+  "item.mcda.troubadour_armor_leggings": {
+    "en": "Troubadour Pants",
+    "ja": "吟遊詩人のパンツ"
+  },
+  "item.mcda.turtle_armor.tooltip_1": {
+    "en": "The Turtle Armor is inspired by",
+    "ja": "タートルアーマーは、つつましい"
+  },
+  "item.mcda.turtle_armor.tooltip_2": {
+    "en": "the hardy and protective shell of",
+    "ja": "ウミガメの頑丈な甲羅に"
+  },
+  "item.mcda.turtle_armor.tooltip_3": {
+    "en": "the humble turtle.",
+    "ja": "インスパイアされている。"
+  },
+  "item.mcda.turtle_armor_boots": {
+    "en": "Turtle Boots",
+    "ja": "ウミガメのブーツ"
+  },
+  "item.mcda.turtle_armor_chestplate": {
+    "en": "Turtle Chestplate",
+    "ja": "ウミガメのチェストプレート"
+  },
+  "item.mcda.turtle_armor_helmet": {
+    "en": "Turtle Helmet",
+    "ja": "ウミガメのヘルメット"
+  },
+  "item.mcda.turtle_armor_leggings": {
+    "en": "Turtle Leggings",
+    "ja": "ウミガメのレギンス"
+  },
+  "item.mcda.unstable_robe.effect.tooltip_1": {
+    "en": "Unstable Teleportation",
+    "ja": "不安定なテレポート"
+  },
+  "item.mcda.unstable_robe.tooltip_1": {
+    "en": "This Enderobe sparks with static as you",
+    "ja": "このエンダーローブは、戦場を"
+  },
+  "item.mcda.unstable_robe.tooltip_2": {
+    "en": "sashay across the battlefield.",
+    "ja": "颯爽と歩くたびに静電気を放つ。"
+  },
+  "item.mcda.unstable_robe_boots": {
+    "en": "Unstable Shoes",
+    "ja": "アンステーブルの靴"
+  },
+  "item.mcda.unstable_robe_chestplate": {
+    "en": "Unstable Robe",
+    "ja": "アンステーブルローブ"
+  },
+  "item.mcda.unstable_robe_helmet": {
+    "en": "Unstable Hood",
+    "ja": "アンステーブルのフード"
+  },
+  "item.mcda.unstable_robe_leggings": {
+    "en": "Unstable Sash",
+    "ja": "アンステーブルのサッシュ"
+  },
+  "item.mcda.upgrade_core": {
+    "en": "Upgrade Core - Base",
+    "ja": "アップグレードコア - ベース"
+  },
+  "item.mcda.upgrade_core_archer": {
+    "en": "Upgrade Core - Archer",
+    "ja": "アップグレードコア - アーチャー"
+  },
+  "item.mcda.upgrade_core_depth": {
+    "en": "Upgrade Core - Depth",
+    "ja": "アップグレードコア - 深淵"
+  },
+  "item.mcda.upgrade_core_ember": {
+    "en": "Upgrade Core - Ember",
+    "ja": "アップグレードコア - 残り火"
+  },
+  "item.mcda.upgrade_core_fox": {
+    "en": "Upgrade Core - Fox",
+    "ja": "アップグレードコア - キツネ"
+  },
+  "item.mcda.upgrade_core_frost": {
+    "en": "Upgrade Core - Frost",
+    "ja": "アップグレードコア - フロスト"
+  },
+  "item.mcda.upgrade_core_glut": {
+    "en": "Upgrade Core - Glut",
+    "ja": "アップグレードコア - グラット"
+  },
+  "item.mcda.upgrade_core_golden": {
+    "en": "Upgrade Core - Golden",
+    "ja": "アップグレードコア - ゴールデン"
+  },
+  "item.mcda.upgrade_core_highland": {
+    "en": "Upgrade Core - Highland",
+    "ja": "アップグレードコア - ハイランド"
+  },
+  "item.mcda.upgrade_core_hive": {
+    "en": "Upgrade Core - Hive",
+    "ja": "アップグレードコア - ハイブ"
+  },
+  "item.mcda.upgrade_core_magicked": {
+    "en": "Upgrade Core - Magicked",
+    "ja": "アップグレードコア - 魔法"
+  },
+  "item.mcda.upgrade_core_metal": {
+    "en": "Upgrade Core - Metal",
+    "ja": "アップグレードコア - メタル"
+  },
+  "item.mcda.upgrade_core_oceanic": {
+    "en": "Upgrade Core - Oceanic",
+    "ja": "アップグレードコア - オーシャニック"
+  },
+  "item.mcda.upgrade_core_shadows": {
+    "en": "Upgrade Core - Shadows",
+    "ja": "アップグレードコア - シャドウズ"
+  },
+  "item.mcda.upgrade_core_soul": {
+    "en": "Upgrade Core - Soul",
+    "ja": "アップグレードコア - ソウル"
+  },
+  "item.mcda.upgrade_core_spider": {
+    "en": "Upgrade Core - Spider",
+    "ja": "アップグレードコア - スパイダー"
+  },
+  "item.mcda.upgrade_core_verdant": {
+    "en": "Upgrade Core - Verdant",
+    "ja": "アップグレードコア - ヴァーダント"
+  },
+  "item.mcda.upgrade_core_void": {
+    "en": "Upgrade Core - Void",
+    "ja": "アップグレードコア - ヴォイド"
+  },
+  "item.mcda.upgrade_core_wither": {
+    "en": "Upgrade Core - Wither",
+    "ja": "アップグレードコア - ウィザー"
+  },
+  "item.mcda.upgrade_core_wolf": {
+    "en": "Upgrade Core - Wolf",
+    "ja": "アップグレードコア - オオカミ"
+  },
+  "item.mcda.vanguard_armor_chestplate": {
+    "en": "Vanguard Chestplate",
+    "ja": "ヴァンガードのチェストプレート"
+  },
+  "item.mcda.vanguard_armor_helmet": {
+    "en": "Vanguard Helmet",
+    "ja": "ヴァンガードのヘルメット"
+  },
+  "item.mcda.vanguard_armor_leggings": {
+    "en": "Vanguard Belt",
+    "ja": "ヴァンガードのベルト"
+  },
+  "item.mcda.verdant_robe.effect.tooltip_1": {
+    "en": "Sylvan Presence",
+    "ja": "森の気配"
+  },
+  "item.mcda.verdant_robe.tooltip_1": {
+    "en": "Those who don this robe soon find",
+    "ja": "このローブを身につけた者は、"
+  },
+  "item.mcda.verdant_robe.tooltip_2": {
+    "en": "that they can commune with more souls",
+    "ja": "これまで以上に多くの魂と"
+  },
+  "item.mcda.verdant_robe.tooltip_3": {
+    "en": "than ever before.",
+    "ja": "通じ合えるようになる。"
+  },
+  "item.mcda.verdant_robe_chestplate": {
+    "en": "Verdant Robe",
+    "ja": "ヴァーダントローブ"
+  },
+  "item.mcda.verdant_robe_helmet": {
+    "en": "Verdant Hat",
+    "ja": "ヴァーダントの帽子"
+  },
+  "item.mcda.verdant_robe_leggings": {
+    "en": "Verdant Pants",
+    "ja": "ヴァーダントのパンツ"
+  },
+  "item.mcda.white_mystery_armor_boots": {
+    "en": "White Mystery Cuisses",
+    "ja": "白い謎の鎧のキュイス"
+  },
+  "item.mcda.white_mystery_armor_chestplate": {
+    "en": "White Mystery Chestplate",
+    "ja": "白い謎の鎧のチェストプレート"
+  },
+  "item.mcda.white_mystery_armor_helmet": {
+    "en": "White Mystery Helmet",
+    "ja": "白い謎の鎧のヘルメット"
+  },
+  "item.mcda.white_mystery_armor_leggings": {
+    "en": "White Mystery Leggings",
+    "ja": "白い謎の鎧のレギンス"
+  },
+  "item.mcda.wither_armor.effect.tooltip_1": {
+    "en": "Withered",
+    "ja": "衰弱"
+  },
+  "item.mcda.wither_armor.tooltip_1": {
+    "en": "Crafted with the parts of slain",
+    "ja": "倒した敵の部位から作られた鎧で、"
+  },
+  "item.mcda.wither_armor.tooltip_2": {
+    "en": "enemies, was made to terrify",
+    "ja": "纏う者の敵を"
+  },
+  "item.mcda.wither_armor.tooltip_3": {
+    "en": "the wearer's enemies.",
+    "ja": "怯えさせるために作られた。"
+  },
+  "item.mcda.wither_armor_boots": {
+    "en": "Wither Pads",
+    "ja": "ウィザーのパッド"
+  },
+  "item.mcda.wither_armor_chestplate": {
+    "en": "Wither Chestplate",
+    "ja": "ウィザーのチェストプレート"
+  },
+  "item.mcda.wither_armor_helmet": {
+    "en": "Wither Helmet",
+    "ja": "ウィザーのヘルメット"
+  },
+  "item.mcda.wither_armor_leggings": {
+    "en": "Wither Leggings",
+    "ja": "ウィザーのレギンス"
+  },
+  "item.mcda.wolf_armor.tooltip_1": {
+    "en": "Many warriors wear the heads of",
+    "ja": "多くの戦士がオオカミの頭を"
+  },
+  "item.mcda.wolf_armor.tooltip_2": {
+    "en": "wolves into battle to strike fear",
+    "ja": "戦場に被っていき、敵の心に"
+  },
+  "item.mcda.wolf_armor.tooltip_3": {
+    "en": "into the hearts of their enemies.",
+    "ja": "恐怖を植え付ける。"
+  },
+  "item.mcda.wolf_armor_boots": {
+    "en": "Wolf Boots",
+    "ja": "オオカミのブーツ"
+  },
+  "item.mcda.wolf_armor_chestplate": {
+    "en": "Wolf Vest",
+    "ja": "オオカミのベスト"
+  },
+  "item.mcda.wolf_armor_helmet": {
+    "en": "Wolf Hood",
+    "ja": "オオカミのフード"
+  },
+  "item.mcda.wolf_armor_leggings": {
+    "en": "Wolf Leggings",
+    "ja": "オオカミのレギンス"
+  },
+  "item.mcda.wolf_pelt": {
+    "en": "Wolf Pelt",
+    "ja": "オオカミの毛皮"
+  },
+  "item.mcda.wolf_pelt_black": {
+    "en": "Black Wolf Pelt",
+    "ja": "黒いオオカミの毛皮"
+  },
+  "itemGroup.mcda.armor": {
+    "en": "MC Dungeons Armors",
+    "ja": "MC Dungeons 防具"
+  },
+  "key.category.mcda": {
+    "en": "MC Dungeons Armor",
+    "ja": "MC Dungeons Armor"
+  },
+  "key.mcda.firetrail.toggle": {
+    "en": "Fire Trail Toggle",
+    "ja": "ファイアトレイルの切り替え"
+  },
+  "subtitles.mcda.player_dodged": {
+    "en": "Player dodged",
+    "ja": "プレイヤーが回避"
+  }
+}

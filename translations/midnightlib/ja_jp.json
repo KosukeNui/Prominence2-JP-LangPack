@@ -1,0 +1,63 @@
+{
+  "midnightconfig.action.color_chooser": {
+    "en": "Open color chooser",
+    "ja": "色選択を開く"
+  },
+  "midnightconfig.action.file_chooser": {
+    "en": "Open file chooser",
+    "ja": "ファイル選択を開く"
+  },
+  "midnightconfig.action.list_index": {
+    "en": "Editing list at index %s",
+    "ja": "インデックス%sのリストを編集中"
+  },
+  "midnightconfig.colorChooser.title": {
+    "en": "Choose a color",
+    "ja": "色を選択"
+  },
+  "midnightlib.curseforge": {
+    "en": "CurseForge",
+    "en_changed": false,
+    "ja": "CurseForge"
+  },
+  "midnightlib.midnightconfig.config_screen_list": {
+    "en": "Enable Config Screen List",
+    "en_changed": false,
+    "ja": "設定画面リストを有効化"
+  },
+  "midnightlib.midnightconfig.enum.ConfigButton.FALSE": {
+    "en": "§cNo",
+    "en_changed": false,
+    "ja": "§c無効"
+  },
+  "midnightlib.midnightconfig.enum.ConfigButton.MODMENU": {
+    "en": "§bModMenu",
+    "en_changed": false,
+    "ja": "§bModMenu"
+  },
+  "midnightlib.midnightconfig.enum.ConfigButton.TRUE": {
+    "en": "§aYes",
+    "en_changed": false,
+    "ja": "§a有効"
+  },
+  "midnightlib.midnightconfig.title": {
+    "en": "MidnightLib Config",
+    "en_changed": false,
+    "ja": "MidnightLib 設定"
+  },
+  "midnightlib.modrinth": {
+    "en": "Modrinth",
+    "en_changed": false,
+    "ja": "Modrinth"
+  },
+  "midnightlib.overview.title": {
+    "en": "MidnightConfig Overview",
+    "en_changed": false,
+    "ja": "MidnightConfig 概要"
+  },
+  "midnightlib.wiki": {
+    "en": "Wiki",
+    "en_changed": false,
+    "ja": "Wiki"
+  }
+}

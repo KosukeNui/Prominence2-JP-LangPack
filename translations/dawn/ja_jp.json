@@ -1,0 +1,138 @@
+{
+  "chat.fileExplorer.click": {
+    "en": "Click to Open in File Explorer",
+    "ja": "クリックしてファイルエクスプローラーで開く"
+  },
+  "commands.export.dynamic.fail.multiplayer": {
+    "en": "You cannot export dynamic content in multiplayer!",
+    "ja": "マルチプレイヤーでは動的コンテンツをエクスポートできません！"
+  },
+  "commands.export.fail.already_exists": {
+    "en": "A folder for this export already exists! View it here: %s, and delete it if you want to export again.",
+    "ja": "このエクスポート用のフォルダは既に存在します！ここで確認できます: %s。再度エクスポートするには削除してください。"
+  },
+  "commands.export.fail.unknown": {
+    "en": "Something weird happened during the export, for more information check your log files.",
+    "ja": "エクスポート中に何か問題が発生しました。詳細はログファイルを確認してください。"
+  },
+  "commands.export.start": {
+    "en": "Starting export, expect server lag & high RAM usage...",
+    "ja": "エクスポートを開始します。サーバーのラグとRAM使用量の増加が予想されます..."
+  },
+  "commands.export.success": {
+    "en": "Export successful! View the files here: %s",
+    "ja": "エクスポートに成功しました！ファイルはこちらで確認できます: %s"
+  },
+  "commands.foodbar.add.food.success.multiple": {
+    "en": "Gave %s food points to %s entities",
+    "ja": "%sの満腹度ポイントを%s体のエンティティに与えました"
+  },
+  "commands.foodbar.add.food.success.single": {
+    "en": "Gave %s food points to %s",
+    "ja": "%sの満腹度ポイントを%sに与えました"
+  },
+  "commands.foodbar.add.saturation.success.multiple": {
+    "en": "Gave %s saturation points to %s entities",
+    "ja": "%sの隠し満腹度ポイントを%s体のエンティティに与えました"
+  },
+  "commands.foodbar.add.saturation.success.single": {
+    "en": "Gave %s saturation points to %s",
+    "ja": "%sの隠し満腹度ポイントを%sに与えました"
+  },
+  "commands.foodbar.query.food": {
+    "en": "%s has %s food points",
+    "ja": "%sは満腹度%sポイントです"
+  },
+  "commands.foodbar.query.saturation": {
+    "en": "%s has %s saturation points",
+    "ja": "%sは隠し満腹度%sポイントです"
+  },
+  "commands.foodbar.set.food.success.multiple": {
+    "en": "Set %s food points on %s entities",
+    "ja": "%sの満腹度ポイントを%s体のエンティティに設定しました"
+  },
+  "commands.foodbar.set.food.success.single": {
+    "en": "Set %s food points on %s",
+    "ja": "%sの満腹度ポイントを%sに設定しました"
+  },
+  "commands.foodbar.set.saturation.success.multiple": {
+    "en": "Set %s saturation points on %s entities",
+    "ja": "%sの隠し満腹度ポイントを%s体のエンティティに設定しました"
+  },
+  "commands.foodbar.set.saturation.success.single": {
+    "en": "Set %s saturation points on %s",
+    "ja": "%sの隠し満腹度ポイントを%sに設定しました"
+  },
+  "commands.health.add.success.multiple": {
+    "en": "Gave %s health points to %s entities",
+    "ja": "%sの体力ポイントを%s体のエンティティに与えました"
+  },
+  "commands.health.add.success.single": {
+    "en": "Gave %s health points to %s",
+    "ja": "%sの体力ポイントを%sに与えました"
+  },
+  "commands.health.query.failed": {
+    "en": "Target is not a living entity",
+    "ja": "対象は生物ではありません"
+  },
+  "commands.health.query.success": {
+    "en": "%s has %s health points",
+    "ja": "%sは体力%sポイントです"
+  },
+  "commands.health.set.success.multiple": {
+    "en": "Set %s health points on %s entities",
+    "ja": "%sの体力ポイントを%s体のエンティティに設定しました"
+  },
+  "commands.health.set.success.single": {
+    "en": "Set %s health points on %s",
+    "ja": "%sの体力ポイントを%sに設定しました"
+  },
+  "commands.motion.add.success.multiple": {
+    "en": "Added %s, %s, %s to the motion of %s entities",
+    "ja": "%s, %s, %sを%s体のエンティティの動きに追加しました"
+  },
+  "commands.motion.add.success.single": {
+    "en": "Added %s, %s, %s to the motion of %s",
+    "ja": "%s, %s, %sを%sの動きに追加しました"
+  },
+  "commands.motion.set.success.multiple": {
+    "en": "Set %s, %s, %s to the motion of %s entities",
+    "ja": "%s体のエンティティの動きを%s, %s, %sに設定しました"
+  },
+  "commands.motion.set.success.single": {
+    "en": "Set %s, %s, %s to the motion of %s",
+    "ja": "%sの動きを%s, %s, %sに設定しました"
+  },
+  "commands.shape.fail.invalid_id": {
+    "en": "There is no configured shape with ID \"%s\"",
+    "ja": "ID「%s」で設定された図形はありません"
+  },
+  "commands.shape.fail.too_complex": {
+    "en": "The configured shape is too complex for the memory allocated to the game, try reducing the shape complexity (like the amount of processors) or increasing the memory allocated to the game.",
+    "ja": "設定された図形はゲームに割り当てられたメモリに対して複雑すぎます。図形の複雑さ（プロセッサ数等）を減らすか、ゲームに割り当てるメモリを増やしてみてください。"
+  },
+  "commands.shape.fail.too_much": {
+    "en": "The configured shape returned too much positions to iterate over (max %s, specified %s)",
+    "ja": "設定された図形が反復処理するには位置数が多すぎます（最大%s、指定%s）"
+  },
+  "commands.shape.fill.success": {
+    "en": "Successfully filled configured shape \"%s\" with %sx %s",
+    "ja": "設定された図形「%s」を%sx %sで正常に充填しました"
+  },
+  "entity.dawn.custom_tnt": {
+    "en": "Custom TNT",
+    "ja": "カスタムTNT"
+  },
+  "entity.dawn.flying_block": {
+    "en": "Flying Block",
+    "ja": "飛行ブロック"
+  },
+  "itemGroup.dawn.creative_tools": {
+    "en": "Creative Tools",
+    "ja": "クリエイティブツール"
+  },
+  "modmenu.descriptionTranslation.dawn": {
+    "en": "API that facilitates the creation of features.\nAlso includes useful commands, entities and tools for creators.",
+    "ja": "機能の作成を容易にするAPI。\n制作者向けの便利なコマンド・エンティティ・ツールも含まれる。"
+  }
+}

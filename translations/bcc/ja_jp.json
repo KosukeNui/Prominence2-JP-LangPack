@@ -1,0 +1,10 @@
+{
+  "bcc.gui.tooltip.compatible_server": {
+    "en": "§3Server: %s\n§2Client (You): %s",
+    "ja": "§3サーバー: %s\n§2クライアント（あなた）: %s"
+  },
+  "bcc.gui.tooltip.incompatible_server": {
+    "en": "§6You are not running the same version\n§6of the modpack as the server :(\n \n§4Server: %s\n§4Client (You): %s",
+    "ja": "§6サーバーと同じバージョンの\n§6MODパックを実行していません :(\n \n§4サーバー: %s\n§4クライアント（あなた）: %s"
+  }
+}

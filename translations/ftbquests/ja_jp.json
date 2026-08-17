@@ -1,0 +1,2917 @@
+{
+  "block.ftbquests.aux_task_screen": {
+    "en": "Task Screen",
+    "en_changed": false,
+    "ja": "タスクスクリーン"
+  },
+  "block.ftbquests.barrier": {
+    "en": "Quest Barrier",
+    "en_changed": false,
+    "ja": "クエストバリア"
+  },
+  "block.ftbquests.barrier.object": {
+    "en": "Object ID",
+    "en_changed": false,
+    "ja": "オブジェクトID"
+  },
+  "block.ftbquests.chest": {
+    "en": "Quest Chest",
+    "en_changed": false,
+    "ja": "クエストチェスト"
+  },
+  "block.ftbquests.chest.input": {
+    "en": "Input Slot",
+    "en_changed": false,
+    "ja": "入力スロット"
+  },
+  "block.ftbquests.chest.input_desc": {
+    "en": "Place items here to complete quests",
+    "en_changed": false,
+    "ja": "クエストを完了するにはここにアイテムを配置します"
+  },
+  "block.ftbquests.chest.output": {
+    "en": "Output Slot",
+    "en_changed": false,
+    "ja": "出力スロット"
+  },
+  "block.ftbquests.chest.output_desc": {
+    "en": "Rewards will appear here",
+    "en_changed": false,
+    "ja": "報酬はここに表示されます"
+  },
+  "block.ftbquests.chest.transfer_all": {
+    "en": "Auto-Transfer All Items",
+    "en_changed": false,
+    "ja": "すべてのアイテムを自動転送"
+  },
+  "block.ftbquests.detector": {
+    "en": "Quest Detector",
+    "en_changed": false,
+    "ja": "クエスト検出器"
+  },
+  "block.ftbquests.detector.notifications": {
+    "en": "Notifications",
+    "en_changed": false,
+    "ja": "通知"
+  },
+  "block.ftbquests.detector.player": {
+    "en": "Player Detector",
+    "en_changed": false,
+    "ja": "プレイヤー検出器"
+  },
+  "block.ftbquests.detector.player.height": {
+    "en": "Height",
+    "en_changed": false,
+    "ja": "高さ"
+  },
+  "block.ftbquests.detector.player.offset_y": {
+    "en": "Offset Y",
+    "en_changed": false,
+    "ja": "オフセット Y"
+  },
+  "block.ftbquests.detector.player.radius": {
+    "en": "Radius",
+    "en_changed": false,
+    "ja": "半径"
+  },
+  "block.ftbquests.detector.redstone": {
+    "en": "Redstone Detector",
+    "en_changed": false,
+    "ja": "レッドストーン検出器"
+  },
+  "block.ftbquests.detector.redstone.required_redstone": {
+    "en": "Required Redstone Level",
+    "en_changed": false,
+    "ja": "必要なレッドストーンレベル"
+  },
+  "block.ftbquests.detector.task": {
+    "en": "Task",
+    "en_changed": false,
+    "ja": "タスク"
+  },
+  "block.ftbquests.loot_crate_opener": {
+    "en": "Loot Crate Opener",
+    "en_changed": false,
+    "ja": "戦利品箱開封機"
+  },
+  "block.ftbquests.loot_crate_opener.rightclick": {
+    "en": "Stored items: %d",
+    "en_changed": false,
+    "ja": "保管アイテム: %d"
+  },
+  "block.ftbquests.loot_crate_storage": {
+    "en": "Loot Crate Storage",
+    "en_changed": false,
+    "ja": "戦利品箱ストレージ"
+  },
+  "block.ftbquests.progress_detector": {
+    "en": "Quest Progress Detector",
+    "en_changed": false,
+    "ja": "クエスト進捗検出器"
+  },
+  "block.ftbquests.progress_detector.level": {
+    "en": "Output Level",
+    "en_changed": false,
+    "ja": "出力レベル"
+  },
+  "block.ftbquests.progress_detector.object": {
+    "en": "Object ID",
+    "en_changed": false,
+    "ja": "オブジェクトID"
+  },
+  "block.ftbquests.progress_screen": {
+    "en": "Progress Screen",
+    "en_changed": false,
+    "ja": "進捗画面"
+  },
+  "block.ftbquests.screen.fullscreen": {
+    "en": "Fullscreen",
+    "en_changed": false,
+    "ja": "フルスクリーン"
+  },
+  "block.ftbquests.screen.hide_icons": {
+    "en": "Hide Icons",
+    "en_changed": false,
+    "ja": "アイコンを非表示"
+  },
+  "block.ftbquests.screen.indestructible": {
+    "en": "Indestructible",
+    "en_changed": false,
+    "ja": "破壊不可能"
+  },
+  "block.ftbquests.screen.input_mode_icon": {
+    "en": "Input Mode Icon",
+    "en_changed": false,
+    "ja": "入力モードアイコン"
+  },
+  "block.ftbquests.screen.input_only": {
+    "en": "Input Only",
+    "en_changed": false,
+    "ja": "入力のみ"
+  },
+  "block.ftbquests.screen.missing_data": {
+    "en": "Broken Block / Missing Data!",
+    "en_changed": false,
+    "ja": "ブロックが壊れています / データが見つかりません！"
+  },
+  "block.ftbquests.screen.no_permission": {
+    "en": "You don't have permission to configure this!",
+    "en_changed": false,
+    "ja": "これを構成する権限がありません！"
+  },
+  "block.ftbquests.screen.size": {
+    "en": "Size",
+    "en_changed": false,
+    "ja": "サイズ"
+  },
+  "block.ftbquests.screen.skin": {
+    "en": "Skin",
+    "en_changed": false,
+    "ja": "スキン"
+  },
+  "block.ftbquests.screen.task_index": {
+    "en": "Task Index",
+    "en_changed": false,
+    "ja": "タスク索引"
+  },
+  "block.ftbquests.screen.text_shadow": {
+    "en": "Draw Text Shadows",
+    "en_changed": false,
+    "ja": "テキストの影を描く"
+  },
+  "block.ftbquests.screen_1": {
+    "en": "Task Screen (1x1)",
+    "en_changed": false,
+    "ja": "タスクスクリーン (1x1)"
+  },
+  "block.ftbquests.screen_3": {
+    "en": "Task Screen (3x3)",
+    "en_changed": false,
+    "ja": "タスクスクリーン (3x3)"
+  },
+  "block.ftbquests.screen_5": {
+    "en": "Task Screen (5x5)",
+    "en_changed": false,
+    "ja": "タスクスクリーン (5x5)"
+  },
+  "block.ftbquests.screen_7": {
+    "en": "Task Screen (7x7)",
+    "en_changed": false,
+    "ja": "タスクスクリーン (7x7)"
+  },
+  "block.ftbquests.stage_barrier": {
+    "en": "Stage Barrier",
+    "en_changed": false,
+    "ja": "ステージバリア"
+  },
+  "commands.ftbquests.change_consumable.text": {
+    "en": "Changed %d item task consumable setting to %s",
+    "en_changed": false,
+    "ja": "%d アイテムのタスク消耗品設定を %s に変更しました"
+  },
+  "commands.ftbquests.change_progress.invalid_type": {
+    "en": "Invalid progress type: %s",
+    "en_changed": false,
+    "ja": "無効な進捗タイプです: %s"
+  },
+  "commands.ftbquests.change_progress.text": {
+    "en": "Progress has been changed!",
+    "en_changed": false,
+    "ja": "進捗状況が変更されました！"
+  },
+  "commands.ftbquests.change_team_rewards.invalid_id": {
+    "en": "Invalid Chapter ID!",
+    "en_changed": false,
+    "ja": "チャプターIDが無効です。"
+  },
+  "commands.ftbquests.change_team_rewards.text": {
+    "en": "Changed %d reward team setting to %s",
+    "en_changed": false,
+    "ja": "%d 報酬チーム設定を %s に変更しました"
+  },
+  "commands.ftbquests.command.delete_empty_reward_tables.text": {
+    "en": "Deleted %s empty reward tables",
+    "en_changed": false,
+    "ja": "%s個の空の報酬テーブルを削除しました"
+  },
+  "commands.ftbquests.command.error.invalid_id": {
+    "en": "Invalid Object ID: %s!",
+    "en_changed": false,
+    "ja": "無効なオブジェクト ID: %s！"
+  },
+  "commands.ftbquests.command.error.invalid_type": {
+    "en": "Invalid changeProgress type: %s!",
+    "en_changed": false,
+    "ja": "無効な変更進行タイプ: %s！"
+  },
+  "commands.ftbquests.command.error.no_file": {
+    "en": "No quest file was found, what's going on?!",
+    "en_changed": false,
+    "ja": "クエストファイルが見つかりません。何が起こっているのでしょうか！？"
+  },
+  "commands.ftbquests.command.error.no_inventory": {
+    "en": "Target block does not contain an inventory!",
+    "en_changed": false,
+    "ja": "ターゲットブロックにインベントリが含まれていません！"
+  },
+  "commands.ftbquests.command.error.no_object": {
+    "en": "No quest object found for ID %s!",
+    "en_changed": false,
+    "ja": "ID %s のクエストオブジェクトが見つかりません。"
+  },
+  "commands.ftbquests.command.error.not_editing": {
+    "en": "You must be in editing mode (/ftbquests editing_mode) to do this!",
+    "en_changed": false,
+    "ja": "これを行うには、編集モード(/ftbquests editing_mode)になっている必要があります！"
+  },
+  "commands.ftbquests.command.feedback.clear_display_cache": {
+    "en": "Item display cache has been cleared for all players",
+    "en_changed": false,
+    "ja": "全プレイヤーのアイテム表示キャッシュをクリアしました"
+  },
+  "commands.ftbquests.command.feedback.reloaded": {
+    "en": "Quest data reloaded from file!",
+    "en_changed": false,
+    "ja": "クエストと進行データがファイルから再ロードされました！"
+  },
+  "commands.ftbquests.command.feedback.reloaded.disclaimer": {
+    "en": "Note: Quest reloading is a quest developer convenience tool and not recommended for use on live servers.",
+    "en_changed": false,
+    "ja": "注意: クエストの再ロードはクエスト開発者の便利なツールであり、ライブサーバーでの使用は推奨されません。"
+  },
+  "commands.ftbquests.command.feedback.rewards_blocked": {
+    "en": "Quest reward blocking for for team '%s' set to: %s",
+    "en_changed": false,
+    "ja": "チーム「%s」のクエスト報酬ブロックが %s に設定されました"
+  },
+  "commands.ftbquests.command.feedback.table_exported": {
+    "en": "Successfully exported Reward Table '%s' with %s items to the target block!",
+    "en_changed": false,
+    "ja": "%s 個のアイテムを含む報酬テーブル「%s」をターゲットブロックに正常にエクスポートしました。"
+  },
+  "commands.ftbquests.command.feedback.table_imported": {
+    "en": "Successfully imported Reward Table '%s' with %s items!",
+    "en_changed": false,
+    "ja": "報酬テーブル「%s」と%s個のアイテムを正常にインポートしました。"
+  },
+  "commands.ftbquests.command.feedback.table_too_many_items": {
+    "en": "WARNING: Table %s contains more items than the target block could handle, stopping here!",
+    "en_changed": false,
+    "ja": "警告: テーブル %s にはターゲットブロックが処理できる数を超える項目が含まれているため、ここで停止します。"
+  },
+  "commands.ftbquests.editing_mode.disabled": {
+    "en": "Editing Mode for %s Disabled",
+    "en_changed": true,
+    "ja": "「%s」の編集モードが無効です"
+  },
+  "commands.ftbquests.editing_mode.enabled": {
+    "en": "Editing Mode for %s Enabled",
+    "en_changed": true,
+    "ja": "「%s」の編集モードが有効になりました"
+  },
+  "commands.ftbquests.export_rewards_to_chest.text": {
+    "en": "Exported %s / %s items from '%s'",
+    "en_changed": false,
+    "ja": "「%s」から %s / %s 個のアイテムをエクスポートしました"
+  },
+  "commands.ftbquests.export_rewards_to_chest.usage": {
+    "en": "/ftbquests export_rewards_to_chest <reward_table>",
+    "en_changed": false,
+    "ja": "/ftbquests export_rewards_to_chest <reward_table>"
+  },
+  "commands.ftbquests.import_rewards_from_chest.invalid_id": {
+    "en": "Invalid Reward Table ID!",
+    "en_changed": false,
+    "ja": "報酬テーブル ID が無効です。"
+  },
+  "commands.ftbquests.import_rewards_from_chest.text": {
+    "en": "Imported %d items into %s",
+    "en_changed": false,
+    "ja": "%d 個のアイテムを %s にインポートしました"
+  },
+  "commands.ftbquests.import_rewards_from_chest.usage": {
+    "en": "/ftbquests import_rewards_from_chest <reward_table> [weight] [replace]",
+    "en_changed": false,
+    "ja": "/ftbquests import_rewards_from_chest <reward_table> [weight] [replace]"
+  },
+  "commands.ftbquests.locked.disabled": {
+    "en": "Unlocked quests for %s",
+    "en_changed": false,
+    "ja": "%s のクエストが解除されました"
+  },
+  "commands.ftbquests.locked.enabled": {
+    "en": "Locked quests for %s",
+    "en_changed": false,
+    "ja": "%s のロックされたクエスト"
+  },
+  "commands.ftbquests.weigh_from_emc.invalid_id": {
+    "en": "Invalid Reward Table ID!",
+    "en_changed": false,
+    "ja": "報酬テーブル ID が無効です。"
+  },
+  "commands.ftbquests.weigh_from_emc.text": {
+    "en": "Changed item reward weight based on EMC in %s",
+    "en_changed": false,
+    "ja": "%s の EMC に基づいてアイテム報酬の確率の重みを変更しました"
+  },
+  "config.jade.plugin_ftbquests.barrier": {
+    "en": "Barriers",
+    "en_changed": false,
+    "ja": "バリア"
+  },
+  "ftbquests": {
+    "en": "FTB Quests",
+    "en_changed": false,
+    "ja": "FTB Quests"
+  },
+  "ftbquests.chapter": {
+    "en": "Chapter",
+    "en_changed": false,
+    "ja": "チャプター"
+  },
+  "ftbquests.chapter.appearance.default_min_width": {
+    "en": "Default Min Opened Quest Window Width",
+    "en_changed": false,
+    "ja": "デフォルトの開いたクエストウィンドウ最小幅"
+  },
+  "ftbquests.chapter.appearance.default_quest_shape": {
+    "en": "Default Quest Shape",
+    "en_changed": false,
+    "ja": "デフォルトのクエスト形状"
+  },
+  "ftbquests.chapter.appearance.default_quest_size": {
+    "en": "Default Quest Size",
+    "en_changed": false,
+    "ja": "デフォルトのクエストサイズ"
+  },
+  "ftbquests.chapter.completed": {
+    "en": "Chapter completed!",
+    "en_changed": false,
+    "ja": "チャプターコンプリート！"
+  },
+  "ftbquests.chapter.group": {
+    "en": "Group",
+    "en_changed": false,
+    "ja": "グループ"
+  },
+  "ftbquests.chapter.image": {
+    "en": "Image",
+    "en_changed": false,
+    "ja": "画像"
+  },
+  "ftbquests.chapter.image.align": {
+    "en": "Alignment",
+    "en_changed": false,
+    "ja": "配置"
+  },
+  "ftbquests.chapter.image.alpha": {
+    "en": "Image Alpha",
+    "en_changed": false,
+    "ja": "画像の不透明度"
+  },
+  "ftbquests.chapter.image.click": {
+    "en": "Click",
+    "en_changed": false,
+    "ja": "クリック"
+  },
+  "ftbquests.chapter.image.click.tooltip": {
+    "en": "Provide custom functionality when the image is clicked:\n• Open a page or file with http://, https:// or file:/// URL\n• Run a command with 'command:<cmd>'\n• Jump to a quest with '#<quest_id>' (use Copy ID to get quest id's)\n• Fire a CustomClickEvent (for KubeJS or other mods) with 'custom:<resource_location>'",
+    "en_changed": false,
+    "ja": "画像クリック時のカスタム動作を指定する:\n• http://、https://、file:/// のURLでページやファイルを開く\n• 'command:<cmd>' でコマンドを実行\n• '#<quest_id>' でクエストへジャンプ（IDのコピーで取得可能）\n• 'custom:<resource_location>' でCustomClickEventを発火（KubeJS等向け）"
+  },
+  "ftbquests.chapter.image.color": {
+    "en": "Image Tint",
+    "en_changed": false,
+    "ja": "画像の色調"
+  },
+  "ftbquests.chapter.image.corner": {
+    "en": "Rotate and offset from corner",
+    "en_changed": false,
+    "ja": "回転してコーナーからオフセット"
+  },
+  "ftbquests.chapter.image.dev": {
+    "en": "Only visible in Editing Mode",
+    "en_changed": false,
+    "ja": "編集モードでのみ表示されます"
+  },
+  "ftbquests.chapter.image.fit": {
+    "en": "Fit to panel width?",
+    "en_changed": false,
+    "ja": "パネル幅に合わせる？"
+  },
+  "ftbquests.chapter.image.height": {
+    "en": "Height",
+    "en_changed": false,
+    "ja": "高さ"
+  },
+  "ftbquests.chapter.image.hover": {
+    "en": "Hover Text",
+    "en_changed": false,
+    "ja": "ホバーテキスト"
+  },
+  "ftbquests.chapter.image.hover.tooltip": {
+    "en": "You can use literal text or translation keys here",
+    "en_changed": false,
+    "ja": "ここにはリテラルテキストか翻訳キーを使用できます"
+  },
+  "ftbquests.chapter.image.image": {
+    "en": "Image",
+    "en_changed": false,
+    "ja": "画像"
+  },
+  "ftbquests.chapter.image.order": {
+    "en": "Image Ordering",
+    "en_changed": false,
+    "ja": "画像の描画順"
+  },
+  "ftbquests.chapter.image.order.tooltip": {
+    "en": "Order in which images in the same chapter are drawn.\nHigher order images are drawn above lower orders.",
+    "en_changed": false,
+    "ja": "同じ章内の画像が描画される順序。\n数値が大きいほど上に描画される。"
+  },
+  "ftbquests.chapter.image.rotation": {
+    "en": "Rotation",
+    "en_changed": false,
+    "ja": "回転"
+  },
+  "ftbquests.chapter.image.width": {
+    "en": "Width",
+    "en_changed": false,
+    "ja": "幅"
+  },
+  "ftbquests.chapter.image.x": {
+    "en": "X",
+    "en_changed": false,
+    "ja": "X"
+  },
+  "ftbquests.chapter.image.y": {
+    "en": "Y",
+    "en_changed": false,
+    "ja": "Y"
+  },
+  "ftbquests.chapter.misc.autofocus_id": {
+    "en": "Autofocus Quest ID",
+    "en_changed": false,
+    "ja": "自動フォーカスするクエストID"
+  },
+  "ftbquests.chapter.misc.autofocus_id.tooltip": {
+    "en": "If not empty, must be a Quest or Quest Link ID (use Copy Quest ID to obtain).\nWhen chapter is opened, the panel will automatically center the view on this quest",
+    "en_changed": false,
+    "ja": "空でない場合、クエストIDまたはクエストリンクIDである必要がある（クエストIDのコピーで取得可能）。\n章が開かれると、このクエストを自動的に画面中央に表示する"
+  },
+  "ftbquests.chapter.misc.consume_items": {
+    "en": "Default Item Task 'Consume Items'",
+    "en_changed": false,
+    "ja": "デフォルトのアイテムタスク「アイテムを消費」"
+  },
+  "ftbquests.chapter.misc.default_repeatable": {
+    "en": "Default 'Repeatable Quest'",
+    "en_changed": false,
+    "ja": "デフォルトの「繰り返し可能なクエスト」"
+  },
+  "ftbquests.chapter.misc.progression_mode": {
+    "en": "Default 'Progression Mode'",
+    "en_changed": false,
+    "ja": "デフォルトの「進行モード」"
+  },
+  "ftbquests.chapter.misc.require_sequential_tasks": {
+    "en": "Sequential Task Completion",
+    "en_changed": false,
+    "ja": "タスクの順番通り完了"
+  },
+  "ftbquests.chapter.misc.require_sequential_tasks.tooltip": {
+    "en": "When true, tasks must be completed in the strict order in which they were added to the quest",
+    "en_changed": false,
+    "ja": "trueの場合、タスクはクエストに追加された順番通りに完了する必要がある"
+  },
+  "ftbquests.chapter.subtitle": {
+    "en": "Subtitle",
+    "en_changed": false,
+    "ja": "サブタイトル"
+  },
+  "ftbquests.chapter.visibility.always_invisible": {
+    "en": "Always Invisible",
+    "en_changed": false,
+    "ja": "常に非表示"
+  },
+  "ftbquests.chapter.visibility.default_hide_dependency_lines": {
+    "en": "Default 'Hide Dependency Lines'",
+    "en_changed": false,
+    "ja": "デフォルトの「依存関係の線を隠す」"
+  },
+  "ftbquests.chapter.visibility.hide_quest_details_until_startable": {
+    "en": "Hide Quest Details Until Startable",
+    "en_changed": false,
+    "ja": "開始可能になるまでクエスト詳細を隠す"
+  },
+  "ftbquests.chapter.visibility.hide_quest_until_deps_complete": {
+    "en": "Hide Quests Until Dependencies Complete",
+    "en_changed": false,
+    "ja": "依存クエスト完了までクエストを隠す"
+  },
+  "ftbquests.chapter.visibility.hide_quest_until_deps_visible": {
+    "en": "Hide Quests Until Dependencies Visible",
+    "en_changed": false,
+    "ja": "依存クエストが表示されるまでクエストを隠す"
+  },
+  "ftbquests.chapter_group": {
+    "en": "Chapter Group",
+    "en_changed": false,
+    "ja": "チャプターグループ"
+  },
+  "ftbquests.chapter_groups": {
+    "en": "Chapter Groups",
+    "en_changed": false,
+    "ja": "チャプターグループ"
+  },
+  "ftbquests.chapters": {
+    "en": "Chapters",
+    "en_changed": false,
+    "ja": "チャプター"
+  },
+  "ftbquests.completion_command": {
+    "en": "Completion Command",
+    "en_changed": false,
+    "ja": "完了コマンド"
+  },
+  "ftbquests.custom_icon.entity": {
+    "en": "Entity: %s",
+    "en_changed": false,
+    "ja": "エンティティ: %s"
+  },
+  "ftbquests.custom_icon.texture": {
+    "en": "Texture: %s",
+    "en_changed": false,
+    "ja": "テクスチャ: %s"
+  },
+  "ftbquests.dependencies": {
+    "en": "Dependencies",
+    "en_changed": false,
+    "ja": "依存関係"
+  },
+  "ftbquests.dependency": {
+    "en": "Dependency",
+    "en_changed": false,
+    "ja": "依存"
+  },
+  "ftbquests.disable_completion_toast": {
+    "en": "Disable Completion Toast",
+    "en_changed": false,
+    "ja": "完了トースト通知を無効にする"
+  },
+  "ftbquests.file": {
+    "en": "Modpack",
+    "en_changed": false,
+    "ja": "モッドパック"
+  },
+  "ftbquests.file.allow_take_quest_blocks": {
+    "en": "Allow to Take Quest Blocks",
+    "en_changed": false,
+    "ja": "クエストブロックの受け取りを許可する"
+  },
+  "ftbquests.file.allow_take_quest_blocks.tooltip": {
+    "en": "Allow to obtain Quest Blocks from the Quests GUI.",
+    "en_changed": false,
+    "ja": "クエストGUIからクエストブロックを取得できるようにします。"
+  },
+  "ftbquests.file.completed": {
+    "en": "All chapters completed!",
+    "en_changed": false,
+    "ja": "全チャプタークリア！"
+  },
+  "ftbquests.file.defaults": {
+    "en": "Defaults",
+    "en_changed": false,
+    "ja": "デフォルト"
+  },
+  "ftbquests.file.defaults.autoclaim_rewards": {
+    "en": "Reward 'Auto-claim'",
+    "en_changed": false,
+    "ja": "報酬「自動受け取り」"
+  },
+  "ftbquests.file.defaults.consume_items": {
+    "en": "Task 'Consume Items'",
+    "en_changed": false,
+    "ja": "タスク「アイテム消費」"
+  },
+  "ftbquests.file.defaults.quest_disable_jei": {
+    "en": "Quest 'Disable JEI Recipe'",
+    "en_changed": false,
+    "ja": "クエスト「JEIレシピを無効にする」"
+  },
+  "ftbquests.file.defaults.quest_shape": {
+    "en": "Quest Shape",
+    "en_changed": false,
+    "ja": "クエスト形状"
+  },
+  "ftbquests.file.defaults.reward_team": {
+    "en": "Reward 'Team Reward'",
+    "en_changed": false,
+    "ja": "報酬「チーム報酬」"
+  },
+  "ftbquests.file.detection_delay": {
+    "en": "Item Auto-Detection Minimum Interval",
+    "en_changed": false,
+    "ja": "アイテム自動検出の最小間隔"
+  },
+  "ftbquests.file.detection_delay.tooltip": {
+    "en": "Minimum interval (in ticks) between checks of a player's inventory when it changes\nHigher values are kinder on server TPS, especially if players inventories change frequently, but mean longer delays for quest auto-completion messages.",
+    "en_changed": false,
+    "ja": "プレイヤーのインベントリ変化を確認する最小間隔（ティック単位）\n値を大きくするとサーバーTPSへの負荷が減るが、特にプレイヤーのインベントリが頻繁に変化する場合、クエスト自動完了メッセージの遅延が長くなる。"
+  },
+  "ftbquests.file.disable_gui": {
+    "en": "Disable GUI",
+    "en_changed": false,
+    "ja": "GUIを無効にする"
+  },
+  "ftbquests.file.drop_book_on_death": {
+    "en": "Drop FTB Quests Book on Death",
+    "en_changed": false,
+    "ja": "死亡時にFTB Questsの本をドロップする"
+  },
+  "ftbquests.file.drop_loot_crates": {
+    "en": "Entities Drop Loot Crates",
+    "en_changed": false,
+    "ja": "エンティティが戦利品箱をドロップする"
+  },
+  "ftbquests.file.emergency_items": {
+    "en": "Emergency Items",
+    "en_changed": false,
+    "ja": "緊急アイテム"
+  },
+  "ftbquests.file.emergency_items_cooldown": {
+    "en": "Emergency Items Cooldown",
+    "en_changed": false,
+    "ja": "緊急アイテムのクールダウン"
+  },
+  "ftbquests.file.emergency_items_cooldown.tooltip": {
+    "en": "Cooldown timer for emergency items to respawn.",
+    "en_changed": false,
+    "ja": "緊急アイテムが再出現するまでのクールダウンタイマー。"
+  },
+  "ftbquests.file.full_screen_quest_view": {
+    "en": "Full Screen Quest View",
+    "en_changed": false,
+    "ja": "全画面クエストビュー"
+  },
+  "ftbquests.file.grid_scale": {
+    "en": "Grid Scale",
+    "en_changed": false,
+    "ja": "グリッドスケール"
+  },
+  "ftbquests.file.hide_excluded_quests": {
+    "en": "Hide Quests in excluded questlines",
+    "en_changed": false,
+    "ja": "除外されたクエストラインのクエストを隠す"
+  },
+  "ftbquests.file.hide_excluded_quests.tooltip": {
+    "en": "If false, excluded quests will remain visible but grayed out",
+    "en_changed": false,
+    "ja": "falseの場合、除外されたクエストはグレーアウトした状態で表示され続ける"
+  },
+  "ftbquests.file.lock_message": {
+    "en": "Lock Message",
+    "en_changed": false,
+    "ja": "メッセージをロック"
+  },
+  "ftbquests.file.loot_crate_no_drop": {
+    "en": "Entity Loot Crate Drop Empty Weight",
+    "en_changed": false,
+    "ja": "エンティティの戦利品箱ドロップが空の確率"
+  },
+  "ftbquests.file.pause_game": {
+    "en": "Quest Screen Pauses SSP Game",
+    "en_changed": false,
+    "ja": "クエスト画面でシングルプレイのゲームを一時停止する"
+  },
+  "ftbquests.file.pause_game.tooltip": {
+    "en": "Does not apply to multiplayer games",
+    "en_changed": false,
+    "ja": "マルチプレイヤーには適用されない"
+  },
+  "ftbquests.file.progression_mode": {
+    "en": "Progression Mode",
+    "en_changed": false,
+    "ja": "進行モード"
+  },
+  "ftbquests.file.progression_mode.default": {
+    "en": "Default",
+    "en_changed": false,
+    "ja": "デフォルト"
+  },
+  "ftbquests.file.progression_mode.flexible": {
+    "en": "Flexible",
+    "en_changed": false,
+    "ja": "フレキシブル"
+  },
+  "ftbquests.file.progression_mode.linear": {
+    "en": "Linear",
+    "en_changed": false,
+    "ja": "リニア"
+  },
+  "ftbquests.file.progression_mode.tooltip": {
+    "en": "Linear: quest must be complete before dependant quests are started\nFlexible: tasks in dependant quests can be progressed at any time,\n  but dependant quests can't be completed until dependency is completed",
+    "en_changed": false,
+    "ja": "リニア: 依存クエストを開始する前にクエストを完了する必要があります\nフレキシブル: 依存クエストのタスクはいつでも進行できますが、\n依存クエストは依存関係が完了するまで完了できません"
+  },
+  "ftbquests.gui.add_dependencies": {
+    "en": "Add selected as dependencies",
+    "en_changed": false,
+    "ja": "選択した項目を依存関係として追加"
+  },
+  "ftbquests.gui.add_dependencies_self": {
+    "en": "Add as dependency to selected",
+    "en_changed": false,
+    "ja": "選択した項目に依存関係として追加"
+  },
+  "ftbquests.gui.add_reward_all": {
+    "en": "Add reward to all...",
+    "en_changed": false,
+    "ja": "全員に報酬を追加..."
+  },
+  "ftbquests.gui.autopin.off": {
+    "en": "Auto-pin: Disabled",
+    "en_changed": false,
+    "ja": "自動固定: 無効"
+  },
+  "ftbquests.gui.autopin.on": {
+    "en": "Auto-pin: Enabled",
+    "en_changed": false,
+    "ja": "自動固定: 有効"
+  },
+  "ftbquests.gui.bulk_change_size": {
+    "en": "Change Size for all...",
+    "en_changed": false,
+    "ja": "すべてのサイズを変更..."
+  },
+  "ftbquests.gui.change_group": {
+    "en": "Change Group",
+    "en_changed": false,
+    "ja": "グループの変更"
+  },
+  "ftbquests.gui.change_progress": {
+    "en": "Change Progress",
+    "en_changed": false,
+    "ja": "進捗の変更"
+  },
+  "ftbquests.gui.change_progress.complete": {
+    "en": "Complete",
+    "en_changed": false,
+    "ja": "完了"
+  },
+  "ftbquests.gui.change_progress.complete_deps": {
+    "en": "Complete (+Dependencies)",
+    "en_changed": false,
+    "ja": "完了 (+依存関係)"
+  },
+  "ftbquests.gui.change_progress.reset": {
+    "en": "Reset",
+    "en_changed": false,
+    "ja": "リセットReset"
+  },
+  "ftbquests.gui.change_progress.reset_deps": {
+    "en": "Reset (+Dependencies)",
+    "en_changed": false,
+    "ja": "リセット (+依存関係)"
+  },
+  "ftbquests.gui.clear_autofocused": {
+    "en": "Clear Autofocused Quest",
+    "en_changed": false,
+    "ja": "自動フォーカスクエストを解除"
+  },
+  "ftbquests.gui.clear_formatting": {
+    "en": "Clear Formatting",
+    "en_changed": false,
+    "ja": "書式をクリア"
+  },
+  "ftbquests.gui.clear_reward_all": {
+    "en": "Clear rewards from all",
+    "en_changed": false,
+    "ja": "全員からのクリア報酬"
+  },
+  "ftbquests.gui.collect_rewards": {
+    "en": "Click to collect all rewards!",
+    "en_changed": false,
+    "ja": "クリックしてすべての報酬を受け取ろう！"
+  },
+  "ftbquests.gui.complete_instantly": {
+    "en": "Complete Instantly",
+    "en_changed": false,
+    "ja": "すぐに完了"
+  },
+  "ftbquests.gui.complete_instantly_q": {
+    "en": "Complete this task instantly?",
+    "en_changed": false,
+    "ja": "このタスクをすぐに完了しますか？"
+  },
+  "ftbquests.gui.confirm_esc": {
+    "en": "Discard Unsaved Changes?",
+    "en_changed": false,
+    "ja": "未保存の変更を破棄しますか？"
+  },
+  "ftbquests.gui.convert_json": {
+    "en": "Convert line to Json",
+    "en_changed": false,
+    "ja": "行をJsonに変換"
+  },
+  "ftbquests.gui.convert_json.2": {
+    "en": "Hold Shift: convert all lines",
+    "en_changed": false,
+    "ja": "Shiftを押しながら: すべての行を変換"
+  },
+  "ftbquests.gui.copy_id": {
+    "en": "Copy ID",
+    "en_changed": false,
+    "ja": "コピーID"
+  },
+  "ftbquests.gui.copy_id.paste_hint": {
+    "en": "You can use this ID to paste quests or quest links",
+    "en_changed": false,
+    "ja": "このIDを使用してクエストやクエストリンクを貼り付けることができます"
+  },
+  "ftbquests.gui.copy_id.quick_properties": {
+    "en": "Quick Edit Properties...",
+    "en_changed": false,
+    "ja": "クイック編集プロパティ..."
+  },
+  "ftbquests.gui.edit": {
+    "en": "Edit",
+    "en_changed": false,
+    "ja": "編集"
+  },
+  "ftbquests.gui.edit_description": {
+    "en": "Quest Description Editor",
+    "en_changed": false,
+    "ja": "クエスト説明エディター"
+  },
+  "ftbquests.gui.edit_description.help": {
+    "en": "Enter: insert line | Shift+Enter: confirm changes",
+    "en_changed": true,
+    "ja": "Shift+Enter: 保存して終了"
+  },
+  "ftbquests.gui.edit_file": {
+    "en": "Edit File",
+    "en_changed": false,
+    "ja": "ファイルを編集"
+  },
+  "ftbquests.gui.edit_linked_quest": {
+    "en": "Edit Linked Quest",
+    "en_changed": false,
+    "ja": "リンクされたクエストを編集"
+  },
+  "ftbquests.gui.edit_quest_props": {
+    "en": "Quest Properties",
+    "en_changed": false,
+    "ja": "クエストのプロパティ"
+  },
+  "ftbquests.gui.edit_text": {
+    "en": "Edit Text",
+    "en_changed": false,
+    "ja": "テキスト編集"
+  },
+  "ftbquests.gui.error": {
+    "en": "Error!",
+    "en_changed": false,
+    "ja": "エラー！"
+  },
+  "ftbquests.gui.error.already_component": {
+    "en": "Line is already text component JSON!",
+    "en_changed": false,
+    "ja": "この行はすでにテキストコンポーネントJSONです！"
+  },
+  "ftbquests.gui.error.selection_multiple_lines": {
+    "en": "Selection extends over multiple lines!",
+    "en_changed": false,
+    "ja": "選択範囲が複数行にまたがっています！"
+  },
+  "ftbquests.gui.export_spreadsheet": {
+    "en": "Export Spreadsheet",
+    "en_changed": false,
+    "ja": "スプレッドシートをエクスポート"
+  },
+  "ftbquests.gui.fix_aspect_ratio_h": {
+    "en": "Adjust Height to Aspect Ratio",
+    "en_changed": false,
+    "ja": "アスペクト比に合わせて高さを調整"
+  },
+  "ftbquests.gui.fix_aspect_ratio_w": {
+    "en": "Adjust Width to Aspect Ratio",
+    "en_changed": false,
+    "ja": "アスペクト比に合わせて幅を調整"
+  },
+  "ftbquests.gui.goto_linked_quest": {
+    "en": "Go to Linked Quest (in chapter: %s)",
+    "en_changed": false,
+    "ja": "リンクされたクエストへ移動 (チャプター: %s)"
+  },
+  "ftbquests.gui.image": {
+    "en": "Add Image",
+    "en_changed": false,
+    "ja": "画像を追加"
+  },
+  "ftbquests.gui.insert_link": {
+    "en": "Insert Link",
+    "en_changed": false,
+    "ja": "リンクを挿入"
+  },
+  "ftbquests.gui.key_reference.editor": {
+    "en": "Editor Mode\nCtrl + Left Mouse;Toggle Selection\nLeft Alt + Left Mouse;Quest Properties\nRight Alt + Left Mouse;Copy Quest\nMiddle Mouse;Move Selected Quest(s)\nRight Mouse;Context Menu\nMiddle Mouse: Drag;Select Quests in Drag Box\nCtrl + Middle Mouse: Drag;Toggle Selection in Box\nCtrl + A;Select All\nCtrl + D;Select None\nCtrl + Up/Down/Left/Right;Move Selected Quests\nCtrl + R;Toggle Crosshairs\nCtrl + C;Copy Selected/Hovered Object\nCtrl + V;Paste Selection\nCtrl + Shift + V;Paste Quest (no dependencies)\nCtrl + Alt + V;Paste as Quest Link\n\nQuest View Panel\nT;Edit Quest Title\nS;Edit Quest Subtitle\nD;Edit Quest Description",
+    "en_changed": false,
+    "ja": "エディターモード\nCtrl + 左クリック;選択の切替\n左Alt + 左クリック;クエストのプロパティ\n右Alt + 左クリック;クエストをコピー\n中クリック;選択中のクエストを移動\n右クリック;コンテキストメニュー\n中クリックドラッグ;ドラッグボックスでクエストを選択\nCtrl + 中クリックドラッグ;ボックス内の選択を切替\nCtrl + A;すべて選択\nCtrl + D;選択解除\nCtrl + 上/下/左/右;選択中のクエストを移動\nCtrl + R;十字線の切替\nCtrl + C;選択/ホバー中のオブジェクトをコピー\nCtrl + V;選択範囲を貼り付け\nCtrl + Shift + V;クエストを貼り付け（依存関係なし）\nCtrl + Alt + V;クエストリンクとして貼り付け\n\nクエスト表示パネル\nT;クエストタイトルを編集\nS;クエストサブタイトルを編集\nD;クエスト説明を編集"
+  },
+  "ftbquests.gui.key_reference.player": {
+    "en": "General Controls\n-;Zoom out\n+;Zoom in\n0;Reset Zoom\nTab;Next Chapter\nShift + Tab;Previous Chapter\n1 - 9;Go to Chapter\nSpace;Recenter View\nCtrl + F;Search\nF1;While hovering quest, show extended info\nLeft Mouse;View Quest Details\nMouse Wheel;Scroll Up/Down\nShift + Mouse Wheel;Scroll Left/Right\nCtrl + Mouse Wheel;Zoom In/Out",
+    "en_changed": false,
+    "ja": "全般操作\n-;ズームアウト\n+;ズームイン\n0;ズームをリセット\nTab;次の章\nShift + Tab;前の章\n1 - 9;指定の章へ移動\nSpace;表示を中央に戻す\nCtrl + F;検索\nF1;クエストにホバー中に詳細情報を表示\n左クリック;クエスト詳細を表示\nマウスホイール;上下にスクロール\nShift + マウスホイール;左右にスクロール\nCtrl + マウスホイール;ズームイン/アウト"
+  },
+  "ftbquests.gui.line": {
+    "en": "Add Text Line",
+    "en_changed": false,
+    "ja": "テキスト行を追加"
+  },
+  "ftbquests.gui.linked_quest_id": {
+    "en": "Linked Quest ID: %s",
+    "en_changed": false,
+    "ja": "リンクされたクエスト ID: %s"
+  },
+  "ftbquests.gui.looping_dependencies": {
+    "en": "Looping dependencies!",
+    "en_changed": false,
+    "ja": "依存関係がループしています！"
+  },
+  "ftbquests.gui.move_left": {
+    "en": "Move Left",
+    "en_changed": false,
+    "ja": "左へ移動"
+  },
+  "ftbquests.gui.move_right": {
+    "en": "Move Right",
+    "en_changed": false,
+    "ja": "右へ移動"
+  },
+  "ftbquests.gui.move_to_chapter": {
+    "en": "Move to another chapter",
+    "en_changed": false,
+    "ja": "別のチャプターへ移動"
+  },
+  "ftbquests.gui.move_tooltip": {
+    "en": "Shortcut: Middle mouse button click",
+    "en_changed": false,
+    "ja": "ショートカット: マウスの中クリック"
+  },
+  "ftbquests.gui.no_dependants": {
+    "en": "No Dependants",
+    "en_changed": false,
+    "ja": "依存なし"
+  },
+  "ftbquests.gui.no_dependencies": {
+    "en": "No Dependencies",
+    "en_changed": false,
+    "ja": "依存関係なし"
+  },
+  "ftbquests.gui.no_rewards": {
+    "en": "No rewards",
+    "en_changed": false,
+    "ja": "報酬無し"
+  },
+  "ftbquests.gui.no_tasks": {
+    "en": "No tasks",
+    "en_changed": false,
+    "ja": "タスクなし"
+  },
+  "ftbquests.gui.open_in_guide": {
+    "en": "Click here to read more...",
+    "en_changed": false,
+    "ja": "続きを読むにはここをクリック..."
+  },
+  "ftbquests.gui.page_break": {
+    "en": "Add Page Break",
+    "en_changed": false,
+    "ja": "改ページを追加"
+  },
+  "ftbquests.gui.paste": {
+    "en": "Paste Quest",
+    "en_changed": false,
+    "ja": "クエストの貼り付け"
+  },
+  "ftbquests.gui.paste_image": {
+    "en": "Paste Image",
+    "en_changed": false,
+    "ja": "画像を貼り付け"
+  },
+  "ftbquests.gui.paste_link": {
+    "en": "Paste Quest Link",
+    "en_changed": false,
+    "ja": "クエストリンクを貼り付け"
+  },
+  "ftbquests.gui.paste_no_deps": {
+    "en": "Paste Quest (no dependencies)",
+    "en_changed": false,
+    "ja": "クエストの貼り付け（依存関係なし）"
+  },
+  "ftbquests.gui.paste_task": {
+    "en": "Paste Task",
+    "en_changed": false,
+    "ja": "タスクを貼り付け"
+  },
+  "ftbquests.gui.pin": {
+    "en": "Pin",
+    "en_changed": false,
+    "ja": "固定"
+  },
+  "ftbquests.gui.preferences": {
+    "en": "Player Preferences",
+    "en_changed": false,
+    "ja": "プレイヤー設定"
+  },
+  "ftbquests.gui.reload_theme": {
+    "en": "Reload Theme",
+    "en_changed": false,
+    "ja": "テーマをリロード"
+  },
+  "ftbquests.gui.remove_dependencies": {
+    "en": "Remove selected from dependencies",
+    "en_changed": false,
+    "ja": "依存関係から選択した項目を削除"
+  },
+  "ftbquests.gui.remove_dependencies_self": {
+    "en": "Remove as dependency from selected",
+    "en_changed": false,
+    "ja": "選択した依存関係から削除"
+  },
+  "ftbquests.gui.required_by": {
+    "en": "Required by",
+    "en_changed": false,
+    "ja": "必須"
+  },
+  "ftbquests.gui.requires": {
+    "en": "Requires",
+    "en_changed": false,
+    "ja": "必要"
+  },
+  "ftbquests.gui.reset_progress": {
+    "en": "Reset Progress",
+    "en_changed": false,
+    "ja": "進捗をリセット"
+  },
+  "ftbquests.gui.reset_progress_q": {
+    "en": "Reset progress for your team?",
+    "en_changed": false,
+    "ja": "チームの進捗をリセットしますか？？"
+  },
+  "ftbquests.gui.restore": {
+    "en": "Restore",
+    "en_changed": false,
+    "ja": "復元"
+  },
+  "ftbquests.gui.save_as_file": {
+    "en": "Download Quest Files",
+    "en_changed": false,
+    "ja": "クエストファイルをダウンロード"
+  },
+  "ftbquests.gui.save_on_server": {
+    "en": "Save on Server now",
+    "en_changed": false,
+    "ja": "今すぐサーバーに保存"
+  },
+  "ftbquests.gui.saved_as_file": {
+    "en": "Quests saved on client in %s",
+    "en_changed": false,
+    "ja": "クエストは%sのクライアントに保存されました"
+  },
+  "ftbquests.gui.saved_on_server": {
+    "en": "Quests saved on server",
+    "en_changed": false,
+    "ja": "クエストをサーバーに保存しました"
+  },
+  "ftbquests.gui.select_quest_object": {
+    "en": "Select Quest Object",
+    "en_changed": false,
+    "ja": "クエストオブジェクトを選択"
+  },
+  "ftbquests.gui.select_reward_table": {
+    "en": "Select Reward Table",
+    "en_changed": false,
+    "ja": "報酬テーブルの選択"
+  },
+  "ftbquests.gui.select_reward_type": {
+    "en": "Select Reward Type",
+    "en_changed": false,
+    "ja": "報酬の種類を選択"
+  },
+  "ftbquests.gui.select_task_type": {
+    "en": "Select Task Type",
+    "en_changed": false,
+    "ja": "タスクの種類を選択"
+  },
+  "ftbquests.gui.set_autofocused": {
+    "en": "Set as Autofocused Quest",
+    "en_changed": false,
+    "ja": "自動フォーカスクエストに設定"
+  },
+  "ftbquests.gui.times_completed": {
+    "en": "Times completed",
+    "en_changed": false,
+    "ja": "完了回数"
+  },
+  "ftbquests.gui.undo": {
+    "en": "Undo",
+    "en_changed": false,
+    "ja": "元に戻す"
+  },
+  "ftbquests.gui.unpin": {
+    "en": "Unpin",
+    "en_changed": false,
+    "ja": "固定を外す"
+  },
+  "ftbquests.gui.use_as_quest_icon": {
+    "en": "Use Task Icon as Quest Icon",
+    "en_changed": false,
+    "ja": "タスクアイコンをクエストアイコンとして使用"
+  },
+  "ftbquests.gui.use_default_lang": {
+    "en": "[Use Default Language]",
+    "en_changed": false,
+    "ja": "［デフォルト言語を使用］"
+  },
+  "ftbquests.gui.view_dependants": {
+    "en": "View Dependants",
+    "en_changed": false,
+    "ja": "依存を見る"
+  },
+  "ftbquests.gui.view_dependencies": {
+    "en": "View Dependencies",
+    "en_changed": false,
+    "ja": "依存関係の表示"
+  },
+  "ftbquests.gui.view_quest_links": {
+    "en": "View Quest Link(s)",
+    "en_changed": false,
+    "ja": "クエストリンクを表示"
+  },
+  "ftbquests.gui.wiki": {
+    "en": "Open Wiki",
+    "en_changed": false,
+    "ja": "Wikiを開く"
+  },
+  "ftbquests.icon": {
+    "en": "Icon",
+    "en_changed": false,
+    "ja": "アイコン"
+  },
+  "ftbquests.icon.tooltip": {
+    "en": "Custom icon",
+    "en_changed": false,
+    "ja": "カスタムアイコン\n左クリック: アイテムを選択\n右クリック: テクスチャを選択"
+  },
+  "ftbquests.leaderboard_progress": {
+    "en": "FTB Quests Progress",
+    "en_changed": false,
+    "ja": "FTB Quests進捗"
+  },
+  "ftbquests.loot.entitydrops": {
+    "en": "Entity Drops",
+    "en_changed": false,
+    "ja": "エンティティドロップ"
+  },
+  "ftbquests.loot.entitytype.boss": {
+    "en": "Boss",
+    "en_changed": false,
+    "ja": "ボス"
+  },
+  "ftbquests.loot.entitytype.monster": {
+    "en": "Monster",
+    "en_changed": false,
+    "ja": "モンスター"
+  },
+  "ftbquests.loot.entitytype.passive": {
+    "en": "Passive",
+    "en_changed": false,
+    "ja": "パッシブ"
+  },
+  "ftbquests.message.configurator_bound": {
+    "en": "Configurator Bound: %s",
+    "en_changed": false,
+    "ja": "コンフィギュレーターを紐付けました: %s"
+  },
+  "ftbquests.message.missing_task_screen": {
+    "en": "Task Screen is missing!",
+    "en_changed": false,
+    "ja": "タスクスクリーンが見つかりません！"
+  },
+  "ftbquests.message.missing_xlate_1": {
+    "en": "No translation for %s in current locale '%s'",
+    "en_changed": false,
+    "ja": "現在のロケール'%2$s'に%1$sの翻訳がありません"
+  },
+  "ftbquests.message.missing_xlate_2": {
+    "en": "Falling back to '%s'",
+    "en_changed": false,
+    "ja": "'%s'にフォールバックします"
+  },
+  "ftbquests.message.task_screen_inaccessible": {
+    "en": "Task Screen is not accessible from here!",
+    "en_changed": false,
+    "ja": "ここからタスクスクリーンにアクセスできません！"
+  },
+  "ftbquests.null": {
+    "en": "None",
+    "en_changed": false,
+    "ja": "無し"
+  },
+  "ftbquests.objects": {
+    "en": "%d object(s)",
+    "en_changed": false,
+    "ja": "%d 個のオブジェクト"
+  },
+  "ftbquests.progress": {
+    "en": "Progress",
+    "en_changed": false,
+    "ja": "進捗"
+  },
+  "ftbquests.quest": {
+    "en": "Quest",
+    "en_changed": false,
+    "ja": "クエスト"
+  },
+  "ftbquests.quest.appearance": {
+    "en": "Appearance",
+    "en_changed": false,
+    "ja": "外観"
+  },
+  "ftbquests.quest.appearance.icon_scale": {
+    "en": "Icon Scaling",
+    "en_changed": false,
+    "ja": "アイコンの拡大率"
+  },
+  "ftbquests.quest.appearance.icon_scale.tooltip": {
+    "en": "Independent of the overall button size",
+    "en_changed": false,
+    "ja": "ボタン全体のサイズとは独立して設定される"
+  },
+  "ftbquests.quest.appearance.min_width": {
+    "en": "Min Opened Quest Window Width",
+    "en_changed": false,
+    "ja": "開いたクエストウィンドウの最小幅"
+  },
+  "ftbquests.quest.appearance.shape": {
+    "en": "Shape",
+    "en_changed": false,
+    "ja": "形状"
+  },
+  "ftbquests.quest.appearance.size": {
+    "en": "Size",
+    "en_changed": false,
+    "ja": "サイズ"
+  },
+  "ftbquests.quest.appearance.size.tooltip": {
+    "en": "0 means to use chapter default",
+    "en_changed": false,
+    "ja": "0の場合は章のデフォルト値を使用する"
+  },
+  "ftbquests.quest.appearance.x": {
+    "en": "X",
+    "en_changed": false,
+    "ja": "X"
+  },
+  "ftbquests.quest.appearance.y": {
+    "en": "Y",
+    "en_changed": false,
+    "ja": "Y"
+  },
+  "ftbquests.quest.cannot_copy_many": {
+    "en": "Copying multiple objects is not supported!",
+    "en_changed": false,
+    "ja": "複数オブジェクトのコピーには対応していません！"
+  },
+  "ftbquests.quest.completed": {
+    "en": "Quest completed!",
+    "en_changed": false,
+    "ja": "クエスト完了！"
+  },
+  "ftbquests.quest.copied": {
+    "en": "Copied object:",
+    "en_changed": false,
+    "ja": "コピーしたオブジェクト:"
+  },
+  "ftbquests.quest.dependencies": {
+    "en": "Dependencies",
+    "en_changed": false,
+    "ja": "依存関係"
+  },
+  "ftbquests.quest.dependencies.dependency_requirement": {
+    "en": "Dependency Requirement",
+    "en_changed": false,
+    "ja": "依存関係の要件"
+  },
+  "ftbquests.quest.dependencies.hide_dependency_lines": {
+    "en": "Hide Dependency Lines",
+    "en_changed": false,
+    "ja": "依存関係の線を隠す"
+  },
+  "ftbquests.quest.dependencies.hide_dependent_lines": {
+    "en": "Hide Dependent Lines",
+    "en_changed": false,
+    "ja": "被依存関係の線を隠す"
+  },
+  "ftbquests.quest.dependencies.hide_dependent_lines.tooltip": {
+    "en": "Controls display of dependency lines to quests which are unlocked by this one",
+    "en_changed": false,
+    "ja": "このクエストによって解放される先のクエストへの依存線の表示を制御する"
+  },
+  "ftbquests.quest.dependencies.max_completable_dependents": {
+    "en": "Max Completable Dependents",
+    "en_changed": false,
+    "ja": "完了可能な被依存クエストの最大数"
+  },
+  "ftbquests.quest.dependencies.max_completable_dependents.tooltip": {
+    "en": "If > 0, at most this number of dependents can be completed, and uncompleted dependents become unavailable\nUseful to have exclusive branches in a questline",
+    "en_changed": false,
+    "ja": "0より大きい場合、被依存クエストはこの数までしか完了できず、未完了の被依存クエストは利用不可になる\nクエストラインに排他的な分岐を持たせる際に便利"
+  },
+  "ftbquests.quest.dependencies.min_required_dependencies": {
+    "en": "Min Required Dependencies",
+    "en_changed": false,
+    "ja": "必要な最小依存クエスト数"
+  },
+  "ftbquests.quest.dependency_requirement.all_completed": {
+    "en": "All Completed",
+    "en_changed": false,
+    "ja": "全て完了"
+  },
+  "ftbquests.quest.dependency_requirement.all_started": {
+    "en": "All Started",
+    "en_changed": false,
+    "ja": "全て開始"
+  },
+  "ftbquests.quest.dependency_requirement.one_completed": {
+    "en": "One Completed",
+    "en_changed": false,
+    "ja": "1つ完了"
+  },
+  "ftbquests.quest.dependency_requirement.one_started": {
+    "en": "One Started",
+    "en_changed": false,
+    "ja": "1つ開始"
+  },
+  "ftbquests.quest.dependency_requirement.tooltip": {
+    "en": "Ignored if Min Required Dependencies > 0",
+    "en_changed": false,
+    "ja": "最小必要依存関係が 0 より大きい場合は無視されます"
+  },
+  "ftbquests.quest.description": {
+    "en": "Description",
+    "en_changed": false,
+    "ja": "説明"
+  },
+  "ftbquests.quest.hidden_quests_footer": {
+    "en": "%d hidden",
+    "en_changed": false,
+    "ja": "%d 非表示"
+  },
+  "ftbquests.quest.hide_dependency_lines.tooltip": {
+    "en": "Controls display of dependency lines from quests which unlock this one",
+    "en_changed": false,
+    "ja": "このクエストを解放する元のクエストからの依存線の表示を制御する"
+  },
+  "ftbquests.quest.locked": {
+    "en": "Locked: uncompleted dependencies",
+    "en_changed": false,
+    "ja": "ロック: 未完了の依存関係"
+  },
+  "ftbquests.quest.locked.cooldown": {
+    "en": "Repeatable in %s",
+    "en_changed": false,
+    "ja": "%s後に再挑戦可能"
+  },
+  "ftbquests.quest.locked.excluded": {
+    "en": "Locked: excluded by another questline",
+    "en_changed": false,
+    "ja": "ロック中: 別のクエストラインにより除外されています"
+  },
+  "ftbquests.quest.min_required_dependencies.tooltip": {
+    "en": "If you set this to anything more than 0, it becomes an OR quest, where only certain amount of dependencies is required for it to unlock",
+    "en_changed": false,
+    "ja": "これを0より大きい値に設定すると、ORクエストとなり、一定量の依存関係のみでロック解除できるようになります。"
+  },
+  "ftbquests.quest.min_required_header": {
+    "en": "%d required",
+    "en_changed": false,
+    "ja": "%d 必要"
+  },
+  "ftbquests.quest.misc": {
+    "en": "Misc",
+    "en_changed": false,
+    "ja": "その他"
+  },
+  "ftbquests.quest.misc.can_repeat": {
+    "en": "Repeatable Quest",
+    "en_changed": false,
+    "ja": "繰り返し可能なクエスト"
+  },
+  "ftbquests.quest.misc.completion_count": {
+    "en": "Completed %s time",
+    "en_changed": false,
+    "ja": "%s回完了しました"
+  },
+  "ftbquests.quest.misc.completion_count.plural": {
+    "en": "Completed %s times",
+    "en_changed": false,
+    "ja": "%s回完了しました"
+  },
+  "ftbquests.quest.misc.disable_jei": {
+    "en": "Disable JEI Recipe",
+    "en_changed": false,
+    "ja": "JEIレシピを無効化"
+  },
+  "ftbquests.quest.misc.exclusive": {
+    "en": "Exclusive Quest Branch",
+    "en_changed": false,
+    "ja": "排他的なクエスト分岐"
+  },
+  "ftbquests.quest.misc.exclusive.desc": {
+    "en": "Completing this makes other branches unavailable",
+    "en_changed": false,
+    "ja": "これを完了すると他の分岐は利用できなくなる"
+  },
+  "ftbquests.quest.misc.guide_page": {
+    "en": "Guide Page",
+    "en_changed": false,
+    "ja": "ガイドページ"
+  },
+  "ftbquests.quest.misc.ignore_reward_blocking": {
+    "en": "Ignore reward blocking",
+    "en_changed": false,
+    "ja": "報酬ブロックを無視する"
+  },
+  "ftbquests.quest.misc.ignore_reward_blocking.tooltip": {
+    "en": "Offer the quest reward(s) even if rewards are blocked for the team by the '/ftbquests block_rewards' command",
+    "en_changed": false,
+    "ja": "'/ftbquests block_rewards'コマンドでチームの報酬がブロックされていても報酬を提供する"
+  },
+  "ftbquests.quest.misc.optional": {
+    "en": "Optional Quest",
+    "en_changed": false,
+    "ja": "任意クエスト"
+  },
+  "ftbquests.quest.misc.optional_task": {
+    "en": "Optional Task",
+    "en_changed": false,
+    "ja": "任意タスク"
+  },
+  "ftbquests.quest.misc.progression_mode": {
+    "en": "Progression Mode",
+    "en_changed": false,
+    "ja": "進行モード"
+  },
+  "ftbquests.quest.misc.repeat_cooldown": {
+    "en": "Quest Repeat Cooldown",
+    "en_changed": false,
+    "ja": "クエストの再挑戦クールダウン"
+  },
+  "ftbquests.quest.misc.repeat_cooldown.tooltip": {
+    "en": "Only applies if 'Repeatable Quest' is true.\nThe delay in seconds between claiming all the rewards for the quest and being able to redo the quest's tasks.",
+    "en_changed": false,
+    "ja": "「繰り返し可能なクエスト」がtrueの場合のみ適用される。\nクエストの全報酬を受け取ってから、再度タスクをやり直せるようになるまでの秒数。"
+  },
+  "ftbquests.quest.misc.require_sequential_tasks": {
+    "en": "Sequential Task Completion",
+    "en_changed": false,
+    "ja": "タスクの順番通り完了"
+  },
+  "ftbquests.quest.misc.require_sequential_tasks.tooltip": {
+    "en": "When true, tasks must be completed in the strict order in which they were added to the quest\nDefault means to use chapter setting",
+    "en_changed": false,
+    "ja": "trueの場合、タスクはクエストに追加された順番通りに完了する必要がある\nデフォルトは章の設定を使用する"
+  },
+  "ftbquests.quest.shape.circle": {
+    "en": "Circle",
+    "en_changed": false,
+    "ja": "丸"
+  },
+  "ftbquests.quest.shape.default": {
+    "en": "Default",
+    "en_changed": false,
+    "ja": "デフォルト"
+  },
+  "ftbquests.quest.shape.diamond": {
+    "en": "Diamond",
+    "en_changed": false,
+    "ja": "ダイヤモンド"
+  },
+  "ftbquests.quest.shape.gear": {
+    "en": "Gear",
+    "en_changed": false,
+    "ja": "歯車"
+  },
+  "ftbquests.quest.shape.heart": {
+    "en": "Heart",
+    "en_changed": false,
+    "ja": "ハート"
+  },
+  "ftbquests.quest.shape.hexagon": {
+    "en": "Hexagon",
+    "en_changed": false,
+    "ja": "六角形"
+  },
+  "ftbquests.quest.shape.none": {
+    "en": "<None>",
+    "en_changed": false,
+    "ja": "＜なし＞"
+  },
+  "ftbquests.quest.shape.octagon": {
+    "en": "Octagon",
+    "en_changed": false,
+    "ja": "八角形"
+  },
+  "ftbquests.quest.shape.pentagon": {
+    "en": "Pentagon",
+    "en_changed": false,
+    "ja": "五角形"
+  },
+  "ftbquests.quest.shape.rsquare": {
+    "en": "Rounded Square",
+    "en_changed": false,
+    "ja": "角丸四角形"
+  },
+  "ftbquests.quest.shape.square": {
+    "en": "Square",
+    "en_changed": false,
+    "ja": "四角"
+  },
+  "ftbquests.quest.subtitle": {
+    "en": "Subtitle",
+    "en_changed": false,
+    "ja": "サブタイトル"
+  },
+  "ftbquests.quest.tasks_ignore_dependencies": {
+    "en": "Tasks Ignore Dependencies",
+    "en_changed": false,
+    "ja": "タスクは依存関係を無視します"
+  },
+  "ftbquests.quest.tasks_ignore_dependencies.tooltip": {
+    "en": "Allow to start tasks without completing dependencies",
+    "en_changed": false,
+    "ja": "依存関係を完了せずにタスクを開始できるようにする"
+  },
+  "ftbquests.quest.visibility": {
+    "en": "Visibility",
+    "en_changed": false,
+    "ja": "表示設定"
+  },
+  "ftbquests.quest.visibility.hide_details_until_startable": {
+    "en": "Hide Details Until Startable",
+    "en_changed": false,
+    "ja": "開始可能になるまで詳細を隠す"
+  },
+  "ftbquests.quest.visibility.hide_details_until_startable.tooltip": {
+    "en": "If true, then quest details (text and tasks) can't be viewed until the quest can be started",
+    "en_changed": false,
+    "ja": "trueの場合、クエストを開始できるようになるまでクエスト詳細（テキストとタスク）を閲覧できない"
+  },
+  "ftbquests.quest.visibility.hide_lock_icon": {
+    "en": "Hide Lock Icon",
+    "en_changed": false,
+    "ja": "ロックアイコンを隠す"
+  },
+  "ftbquests.quest.visibility.hide_lock_icon.tooltip": {
+    "en": "Hide the lock icon that is normally show when quest is locked due to a dependency",
+    "en_changed": false,
+    "ja": "依存関係によりクエストがロックされている際に通常表示される鍵アイコンを隠す"
+  },
+  "ftbquests.quest.visibility.hide_text_until_complete": {
+    "en": "Hide Text Until Quest is Completed",
+    "en_changed": false,
+    "ja": "クエスト完了までテキストを隠す"
+  },
+  "ftbquests.quest.visibility.hide_text_until_complete.tooltip": {
+    "en": "Quest details can be opened, but no description text is displayed until the quest is completed",
+    "en_changed": false,
+    "ja": "クエスト詳細は開けるが、クエストが完了するまで説明テキストは表示されない"
+  },
+  "ftbquests.quest.visibility.hide_until_deps_complete": {
+    "en": "Hide Quest Until Dependencies Complete",
+    "en_changed": false,
+    "ja": "依存クエスト完了までクエストを隠す"
+  },
+  "ftbquests.quest.visibility.hide_until_deps_visible": {
+    "en": "Hide Quest Until Dependencies Visible",
+    "en_changed": false,
+    "ja": "依存クエストが表示されるまでクエストを隠す"
+  },
+  "ftbquests.quest.visibility.invisible": {
+    "en": "Invisible Until Completed",
+    "en_changed": false,
+    "ja": "完了するまで非表示"
+  },
+  "ftbquests.quest.visibility.invisible.tooltip": {
+    "en": "Quest is invisible to players until completed.\nUseful for \"easter egg\" optional quests.",
+    "en_changed": false,
+    "ja": "クエストは完了するまでプレイヤーに見えない。\n「隠し要素」的な任意クエストに便利。"
+  },
+  "ftbquests.quest.visibility.invisible_until_tasks": {
+    "en": "Invisible until X tasks are completed",
+    "en_changed": false,
+    "ja": "X個のタスク完了まで非表示"
+  },
+  "ftbquests.quest.visibility.invisible_until_tasks.tooltip": {
+    "en": "Only applies if Invisible is true.\nIf > 0, quest becomes visible if X or more tasks are completed.",
+    "en_changed": false,
+    "ja": "「非表示」がtrueの場合のみ適用される。\n0より大きい場合、X個以上のタスクが完了すると表示されるようになる。"
+  },
+  "ftbquests.quest_link": {
+    "en": "Quest Link",
+    "en_changed": false,
+    "ja": "クエストリンク"
+  },
+  "ftbquests.quest_link.shape": {
+    "en": "Shape",
+    "en_changed": false,
+    "ja": "形"
+  },
+  "ftbquests.quest_link.size": {
+    "en": "Size",
+    "en_changed": false,
+    "ja": "サイズ"
+  },
+  "ftbquests.quest_link.x": {
+    "en": "X",
+    "en_changed": false,
+    "ja": "X"
+  },
+  "ftbquests.quest_link.y": {
+    "en": "Y",
+    "en_changed": false,
+    "ja": "Y"
+  },
+  "ftbquests.quests": {
+    "en": "Quests",
+    "en_changed": false,
+    "ja": "クエスト"
+  },
+  "ftbquests.rarity.common": {
+    "en": "Common",
+    "en_changed": false,
+    "ja": "コモン"
+  },
+  "ftbquests.rarity.epic": {
+    "en": "Epic",
+    "en_changed": false,
+    "ja": "エピック"
+  },
+  "ftbquests.rarity.legendary": {
+    "en": "Legendary",
+    "en_changed": false,
+    "ja": "レジェンダリー"
+  },
+  "ftbquests.rarity.rare": {
+    "en": "Rare",
+    "en_changed": false,
+    "ja": "レア"
+  },
+  "ftbquests.rarity.uncommon": {
+    "en": "Uncommon",
+    "en_changed": false,
+    "ja": "アンコモン"
+  },
+  "ftbquests.raymatcher.block_entity_class": {
+    "en": "Block Entity Class",
+    "en_changed": false,
+    "ja": "ブロックエンティティクラス"
+  },
+  "ftbquests.raymatcher.block_entity_id": {
+    "en": "Block Entity ID",
+    "en_changed": false,
+    "ja": "ブロックエンティティ ID"
+  },
+  "ftbquests.raymatcher.block_id": {
+    "en": "Block ID",
+    "en_changed": false,
+    "ja": "ブロック ID"
+  },
+  "ftbquests.raymatcher.entity_class": {
+    "en": "Entity Class",
+    "en_changed": false,
+    "ja": "エンティティクラス"
+  },
+  "ftbquests.raymatcher.entity_id": {
+    "en": "Entity ID",
+    "en_changed": false,
+    "ja": "エンティティ ID"
+  },
+  "ftbquests.reward": {
+    "en": "Reward",
+    "en_changed": false,
+    "ja": "報酬"
+  },
+  "ftbquests.reward.autoclaim": {
+    "en": "Auto-claim",
+    "en_changed": false,
+    "ja": "自動受け取り"
+  },
+  "ftbquests.reward.autoclaim.default": {
+    "en": "Default",
+    "en_changed": false,
+    "ja": "不デフォルト"
+  },
+  "ftbquests.reward.autoclaim.disabled": {
+    "en": "Disabled",
+    "en_changed": false,
+    "ja": "無効"
+  },
+  "ftbquests.reward.autoclaim.enabled": {
+    "en": "Enabled",
+    "en_changed": false,
+    "ja": "有効"
+  },
+  "ftbquests.reward.autoclaim.invisible": {
+    "en": "Enabled, Invisible",
+    "en_changed": false,
+    "ja": "有効、非表示"
+  },
+  "ftbquests.reward.autoclaim.no_toast": {
+    "en": "Enabled, No Toast",
+    "en_changed": false,
+    "ja": "有効、トースト通知なし"
+  },
+  "ftbquests.reward.blocked": {
+    "en": "%d reward(s) blocked for team '%s'",
+    "en_changed": false,
+    "ja": "チーム 「%s」 の %d 個の報酬がブロックされました"
+  },
+  "ftbquests.reward.claim_all": {
+    "en": "Claim All Rewards",
+    "en_changed": false,
+    "ja": "すべての報酬を受け取る"
+  },
+  "ftbquests.reward.collected": {
+    "en": "Reward Collected!",
+    "en_changed": false,
+    "ja": "報酬を受け取りました！"
+  },
+  "ftbquests.reward.emergency": {
+    "en": "Emergency Item",
+    "en_changed": false,
+    "ja": "緊急アイテム"
+  },
+  "ftbquests.reward.exclude_from_claim_all": {
+    "en": "Exclude from Claim All",
+    "en_changed": false,
+    "ja": "受け取りからすべて除外"
+  },
+  "ftbquests.reward.exclude_from_claim_all.tooltip": {
+    "en": "Ignore this reward when the \"Claim All\" button is clicked\nThis setting cannot be changed for Loot, Random\n and Choice reward types",
+    "en_changed": false,
+    "ja": "「すべて受け取る」ボタンがクリックされたときにこの報酬を無視する\nこの設定は、戦利品、ランダム\n、および選択報酬タイプでは変更できません"
+  },
+  "ftbquests.reward.ftbquests.advancement": {
+    "en": "Advancement",
+    "en_changed": false,
+    "ja": "進捗"
+  },
+  "ftbquests.reward.ftbquests.advancement.criterion": {
+    "en": "Criterion",
+    "en_changed": false,
+    "ja": "基準"
+  },
+  "ftbquests.reward.ftbquests.advancement.criterion.tooltip": {
+    "en": "Optional, set if you want only one criterion to be granted",
+    "en_changed": false,
+    "ja": "オプション。1つの基準のみを許可する場合に設定します。"
+  },
+  "ftbquests.reward.ftbquests.all_table": {
+    "en": "All Table Reward",
+    "en_changed": false,
+    "ja": "全報酬テーブル報酬"
+  },
+  "ftbquests.reward.ftbquests.choice": {
+    "en": "Choice Reward",
+    "en_changed": false,
+    "ja": "選択報酬"
+  },
+  "ftbquests.reward.ftbquests.command": {
+    "en": "Command",
+    "en_changed": false,
+    "ja": "コマンド"
+  },
+  "ftbquests.reward.ftbquests.command.elevate": {
+    "en": "Run with Elevated Permission",
+    "en_changed": false,
+    "ja": "権限を昇格して実行"
+  },
+  "ftbquests.reward.ftbquests.command.elevate.tooltip": {
+    "en": "Run the command as if the player had permission level 2",
+    "en_changed": false,
+    "ja": "プレイヤーが権限レベル2を持っているかのようにコマンドを実行する"
+  },
+  "ftbquests.reward.ftbquests.command.silent": {
+    "en": "Silent",
+    "en_changed": false,
+    "ja": "サイレント"
+  },
+  "ftbquests.reward.ftbquests.command.tooltip": {
+    "en": "Vanilla substitutions, e.g. @p, are supported\nSpecial substitutions:\n{x} / {y} / {z} - player's current X/Y/Z pos\n{quest} - ID of this quest\n{chapter} - ID of this chapter\n{team} - short name of player's team",
+    "en_changed": false,
+    "ja": "@p等のバニラの置換変数に対応\n特殊な置換変数:\n{x} / {y} / {z} - プレイヤーの現在のX/Y/Z座標\n{quest} - このクエストのID\n{chapter} - この章のID\n{team} - プレイヤーのチームの短縮名"
+  },
+  "ftbquests.reward.ftbquests.custom": {
+    "en": "Custom",
+    "en_changed": false,
+    "ja": "カスタム"
+  },
+  "ftbquests.reward.ftbquests.gamestage": {
+    "en": "Stage",
+    "en_changed": false,
+    "ja": "ステージ"
+  },
+  "ftbquests.reward.ftbquests.gamestage.remove": {
+    "en": "Remove",
+    "en_changed": false,
+    "ja": "削除"
+  },
+  "ftbquests.reward.ftbquests.gamestage.silent": {
+    "en": "Silent",
+    "en_changed": false,
+    "ja": "サイレント"
+  },
+  "ftbquests.reward.ftbquests.item": {
+    "en": "Item",
+    "en_changed": false,
+    "ja": "アイテム"
+  },
+  "ftbquests.reward.ftbquests.item.count": {
+    "en": "Count",
+    "en_changed": false,
+    "ja": "カウント"
+  },
+  "ftbquests.reward.ftbquests.item.only_one": {
+    "en": "Only One",
+    "en_changed": false,
+    "ja": "唯一"
+  },
+  "ftbquests.reward.ftbquests.item.only_one.tooltip": {
+    "en": "If inventory has that item, doesn't give it. Ignores NBT.",
+    "en_changed": false,
+    "ja": "インベントリにそのアイテムがある場合は、それを渡しません。NBT を無視します。"
+  },
+  "ftbquests.reward.ftbquests.loot": {
+    "en": "Loot Reward",
+    "en_changed": false,
+    "ja": "戦利品報酬"
+  },
+  "ftbquests.reward.ftbquests.npc_faction": {
+    "en": "CustomNPCs Faction",
+    "en_changed": false,
+    "ja": "カスタムNPCファンクション"
+  },
+  "ftbquests.reward.ftbquests.npc_faction.add": {
+    "en": "Add",
+    "en_changed": false,
+    "ja": "追加"
+  },
+  "ftbquests.reward.ftbquests.npc_faction.id": {
+    "en": "Faction ID",
+    "en_changed": false,
+    "ja": "ファンクションID"
+  },
+  "ftbquests.reward.ftbquests.npc_faction.points": {
+    "en": "Points",
+    "en_changed": false,
+    "ja": "ポイント"
+  },
+  "ftbquests.reward.ftbquests.npc_mail": {
+    "en": "CustomNPCs Mail",
+    "en_changed": false,
+    "ja": "カスタムNPCメール"
+  },
+  "ftbquests.reward.ftbquests.npc_mail.been_read": {
+    "en": "Been Read",
+    "en_changed": false,
+    "ja": "既読"
+  },
+  "ftbquests.reward.ftbquests.npc_mail.items": {
+    "en": "Items",
+    "en_changed": false,
+    "ja": "アイテム"
+  },
+  "ftbquests.reward.ftbquests.npc_mail.message": {
+    "en": "Message",
+    "en_changed": false,
+    "ja": "メッセージ"
+  },
+  "ftbquests.reward.ftbquests.npc_mail.quest_id": {
+    "en": "CustomNPCs Quest ID",
+    "en_changed": false,
+    "ja": "カスタムNPCクエストID"
+  },
+  "ftbquests.reward.ftbquests.npc_mail.quest_title": {
+    "en": "CustomNPCs Quest Title",
+    "en_changed": false,
+    "ja": "カスタムNPCクエストタイトル"
+  },
+  "ftbquests.reward.ftbquests.npc_mail.sender": {
+    "en": "Sender",
+    "en_changed": false,
+    "ja": "送信者"
+  },
+  "ftbquests.reward.ftbquests.npc_mail.subject": {
+    "en": "Subject",
+    "en_changed": false,
+    "ja": "件名"
+  },
+  "ftbquests.reward.ftbquests.npc_mail.time": {
+    "en": "Time",
+    "en_changed": false,
+    "ja": "時間"
+  },
+  "ftbquests.reward.ftbquests.npc_mail.time_past": {
+    "en": "Time Past",
+    "en_changed": false,
+    "ja": "過去"
+  },
+  "ftbquests.reward.ftbquests.npc_quest": {
+    "en": "CustomNPCs Quest",
+    "en_changed": false,
+    "ja": "カスタムNPCクエスト"
+  },
+  "ftbquests.reward.ftbquests.npc_quest.id": {
+    "en": "Quest ID",
+    "en_changed": false,
+    "ja": "クエストID"
+  },
+  "ftbquests.reward.ftbquests.random": {
+    "en": "Random Reward",
+    "en_changed": false,
+    "ja": "ランダム報酬"
+  },
+  "ftbquests.reward.ftbquests.toast": {
+    "en": "Toast",
+    "en_changed": false,
+    "ja": "トースト通知"
+  },
+  "ftbquests.reward.ftbquests.toast.description": {
+    "en": "Description",
+    "en_changed": false,
+    "ja": "説明"
+  },
+  "ftbquests.reward.ftbquests.xp": {
+    "en": "XP",
+    "en_changed": false,
+    "ja": "経験値"
+  },
+  "ftbquests.reward.ftbquests.xp_levels": {
+    "en": "XP Levels",
+    "en_changed": false,
+    "ja": "経験値レベル"
+  },
+  "ftbquests.reward.random_bonus": {
+    "en": "Random Bonus",
+    "en_changed": false,
+    "ja": "ランダムボーナス"
+  },
+  "ftbquests.reward.team_reward": {
+    "en": "Team Reward",
+    "en_changed": false,
+    "ja": "チーム報酬"
+  },
+  "ftbquests.reward.team_reward.tooltip": {
+    "en": "When true, this is one reward for the whole team; only the submitting player receives it\nWhen false, all online players receive the reward",
+    "en_changed": false,
+    "ja": "trueの場合、これはチーム全体で1つの報酬となり、提出したプレイヤーのみが受け取る\nfalseの場合、オンライン中の全プレイヤーが報酬を受け取る"
+  },
+  "ftbquests.reward.this_blocked": {
+    "en": "Reward blocked for team '%s'",
+    "en_changed": false,
+    "ja": "チーム「%s」の報酬がブロックされました"
+  },
+  "ftbquests.reward_table": {
+    "en": "Reward Table",
+    "en_changed": false,
+    "ja": "報酬テーブル"
+  },
+  "ftbquests.reward_table.and_more": {
+    "en": "...and %d more",
+    "en_changed": false,
+    "ja": "...その他 %d "
+  },
+  "ftbquests.reward_table.disable_loot_crate": {
+    "en": "Disable Loot Crate",
+    "en_changed": false,
+    "ja": "ルートクレートを無効化"
+  },
+  "ftbquests.reward_table.edit": {
+    "en": "Edit Reward Table",
+    "en_changed": false,
+    "ja": "報酬テーブルを編集"
+  },
+  "ftbquests.reward_table.empty_weight": {
+    "en": "Empty Weight",
+    "en_changed": false,
+    "ja": "空の確率"
+  },
+  "ftbquests.reward_table.enable_loot_crate": {
+    "en": "Loot Crate",
+    "en_changed": true,
+    "ja": "戦利品箱を有効にする"
+  },
+  "ftbquests.reward_table.hide_tooltip": {
+    "en": "Hide Tooltip",
+    "en_changed": false,
+    "ja": "ツールチップを非表示"
+  },
+  "ftbquests.reward_table.loot_crate.boss_weight": {
+    "en": "Weight (Boss)",
+    "en_changed": false,
+    "ja": "確率の重み(ボス)"
+  },
+  "ftbquests.reward_table.loot_crate.color": {
+    "en": "Color",
+    "en_changed": false,
+    "ja": "色"
+  },
+  "ftbquests.reward_table.loot_crate.glow": {
+    "en": "Glow",
+    "en_changed": false,
+    "ja": "輝き"
+  },
+  "ftbquests.reward_table.loot_crate.id": {
+    "en": "ID",
+    "en_changed": false,
+    "ja": "ID"
+  },
+  "ftbquests.reward_table.loot_crate.item_name": {
+    "en": "Item Name",
+    "en_changed": false,
+    "ja": "アイテム名"
+  },
+  "ftbquests.reward_table.loot_crate.item_name.tooltip": {
+    "en": "This may be a translation key",
+    "en_changed": false,
+    "ja": "これは翻訳キーでも構いません"
+  },
+  "ftbquests.reward_table.loot_crate.monster_weight": {
+    "en": "Weight (Monster)",
+    "en_changed": false,
+    "ja": "確率の重み(モンスター)"
+  },
+  "ftbquests.reward_table.loot_crate.passive_weight": {
+    "en": "Weight (Passive)",
+    "en_changed": false,
+    "ja": "確率の重み(パッシブ)"
+  },
+  "ftbquests.reward_table.loot_size": {
+    "en": "Loot Size",
+    "en_changed": false,
+    "ja": "戦利品のサイズ"
+  },
+  "ftbquests.reward_table.nothing": {
+    "en": "Nothing",
+    "en_changed": false,
+    "ja": "何もない"
+  },
+  "ftbquests.reward_table.set_weight": {
+    "en": "Set Weight",
+    "en_changed": false,
+    "ja": "確率の重みを設定"
+  },
+  "ftbquests.reward_table.use_title": {
+    "en": "Use Title",
+    "en_changed": false,
+    "ja": "タイトルを使用"
+  },
+  "ftbquests.reward_table.used_in": {
+    "en": "Used in %d Quest Rewards",
+    "en_changed": false,
+    "ja": "%d クエスト報酬で使用"
+  },
+  "ftbquests.reward_table.weight": {
+    "en": "Weight",
+    "en_changed": false,
+    "ja": "確率の重み"
+  },
+  "ftbquests.reward_tables": {
+    "en": "Reward Tables",
+    "en_changed": true,
+    "ja": "報酬テーブルを編集"
+  },
+  "ftbquests.rewards": {
+    "en": "Rewards",
+    "en_changed": false,
+    "ja": "報酬"
+  },
+  "ftbquests.tags": {
+    "en": "Tags",
+    "en_changed": false,
+    "ja": "タグ"
+  },
+  "ftbquests.tags.tooltip": {
+    "en": "Used for themes and KubeJS events",
+    "en_changed": false,
+    "ja": "テーマとKubeJSイベントに使用"
+  },
+  "ftbquests.task": {
+    "en": "Task",
+    "en_changed": false,
+    "ja": "タスク"
+  },
+  "ftbquests.task.auto_detected": {
+    "en": "Items will be auto-detected",
+    "en_changed": false,
+    "ja": "アイテムは自動検出されます"
+  },
+  "ftbquests.task.click_to_submit": {
+    "en": "Click to submit",
+    "en_changed": false,
+    "ja": "クリックして送信"
+  },
+  "ftbquests.task.click_to_submit_all": {
+    "en": "Click to submit all items",
+    "en_changed": false,
+    "ja": "すべてのアイテムを送信するにはクリックしてください"
+  },
+  "ftbquests.task.completed": {
+    "en": "Task completed!",
+    "en_changed": false,
+    "ja": "タスク完了！"
+  },
+  "ftbquests.task.ftbquests.advancement": {
+    "en": "Advancement",
+    "en_changed": false,
+    "ja": "進捗"
+  },
+  "ftbquests.task.ftbquests.advancement.criterion": {
+    "en": "Criterion",
+    "en_changed": false,
+    "ja": "基準"
+  },
+  "ftbquests.task.ftbquests.biome": {
+    "en": "Visit Biome",
+    "en_changed": false,
+    "ja": "バイオームを訪れる"
+  },
+  "ftbquests.task.ftbquests.biome.biome": {
+    "en": "Biome",
+    "en_changed": false,
+    "ja": "バイオーム"
+  },
+  "ftbquests.task.ftbquests.botania_mana": {
+    "en": "Botania Mana",
+    "en_changed": false,
+    "ja": "Botaniaのマナ"
+  },
+  "ftbquests.task.ftbquests.botania_mana.show_numbers": {
+    "en": "Show Numbers",
+    "en_changed": false,
+    "ja": "数字を表示"
+  },
+  "ftbquests.task.ftbquests.botania_mana.text": {
+    "en": "%d Mana",
+    "en_changed": false,
+    "ja": "%d マナ"
+  },
+  "ftbquests.task.ftbquests.botania_mana.value": {
+    "en": "Mana",
+    "en_changed": false,
+    "ja": "マナ"
+  },
+  "ftbquests.task.ftbquests.buildcraft_mj": {
+    "en": "BuildCraft Energy",
+    "en_changed": false,
+    "ja": "BuildCraftのエネルギー"
+  },
+  "ftbquests.task.ftbquests.buildcraft_mj.text": {
+    "en": "%d MJ",
+    "en_changed": false,
+    "ja": "%d MJ"
+  },
+  "ftbquests.task.ftbquests.buildcraft_mj.value": {
+    "en": "mJ",
+    "en_changed": false,
+    "ja": "mJ"
+  },
+  "ftbquests.task.ftbquests.checkmark": {
+    "en": "Checkmark",
+    "en_changed": false,
+    "ja": "チェックマーク"
+  },
+  "ftbquests.task.ftbquests.custom": {
+    "en": "Custom",
+    "en_changed": false,
+    "ja": "カスタム"
+  },
+  "ftbquests.task.ftbquests.dimension": {
+    "en": "Visit Dimension",
+    "en_changed": false,
+    "ja": "ディメンションを訪れる"
+  },
+  "ftbquests.task.ftbquests.dimension.dim": {
+    "en": "Dimension",
+    "en_changed": false,
+    "ja": "ディメンション"
+  },
+  "ftbquests.task.ftbquests.emc": {
+    "en": "EMC",
+    "en_changed": false,
+    "ja": "EMC"
+  },
+  "ftbquests.task.ftbquests.fluid": {
+    "en": "Fluid",
+    "en_changed": false,
+    "ja": "液体"
+  },
+  "ftbquests.task.ftbquests.fluid.amount": {
+    "en": "Amount",
+    "en_changed": false,
+    "ja": "量"
+  },
+  "ftbquests.task.ftbquests.fluid.fluid": {
+    "en": "Fluid",
+    "en_changed": false,
+    "ja": "液体"
+  },
+  "ftbquests.task.ftbquests.fluid.fluid_nbt": {
+    "en": "Fluid NBT",
+    "en_changed": false,
+    "ja": "液体NBT"
+  },
+  "ftbquests.task.ftbquests.forge_energy": {
+    "en": "Forge Energy",
+    "en_changed": false,
+    "ja": "Forgeのエネルギー"
+  },
+  "ftbquests.task.ftbquests.forge_energy.text": {
+    "en": "%d FE",
+    "en_changed": false,
+    "ja": "%d FE"
+  },
+  "ftbquests.task.ftbquests.forge_energy.value": {
+    "en": "FE / RF",
+    "en_changed": false,
+    "ja": "FE / RF"
+  },
+  "ftbquests.task.ftbquests.gamestage": {
+    "en": "Stage",
+    "en_changed": false,
+    "ja": "ステージ"
+  },
+  "ftbquests.task.ftbquests.ic2_energy": {
+    "en": "IC2 Energy",
+    "en_changed": false,
+    "ja": "IC2のエネルギー"
+  },
+  "ftbquests.task.ftbquests.ic2_energy.text": {
+    "en": "%d EU",
+    "en_changed": false,
+    "ja": "%d EU"
+  },
+  "ftbquests.task.ftbquests.ic2_energy.value": {
+    "en": "EU",
+    "en_changed": false,
+    "ja": "EU"
+  },
+  "ftbquests.task.ftbquests.interaction": {
+    "en": "Interaction",
+    "en_changed": false,
+    "ja": "相互作用"
+  },
+  "ftbquests.task.ftbquests.interaction.match": {
+    "en": "Match",
+    "en_changed": false,
+    "ja": "一致"
+  },
+  "ftbquests.task.ftbquests.interaction.properties": {
+    "en": "Properties",
+    "en_changed": false,
+    "ja": "プロパティ"
+  },
+  "ftbquests.task.ftbquests.interaction.type": {
+    "en": "Type",
+    "en_changed": false,
+    "ja": "種類"
+  },
+  "ftbquests.task.ftbquests.item": {
+    "en": "Item",
+    "en_changed": false,
+    "ja": "アイテム"
+  },
+  "ftbquests.task.ftbquests.item.click_recipe": {
+    "en": "Click to view recipe(s)",
+    "en_changed": false,
+    "ja": "クリックしてレシピを表示します"
+  },
+  "ftbquests.task.ftbquests.item.consume_false": {
+    "en": "Doesn't consume item",
+    "en_changed": false,
+    "ja": "アイテムを消費しない"
+  },
+  "ftbquests.task.ftbquests.item.consume_items": {
+    "en": "Consume Items",
+    "en_changed": false,
+    "ja": "アイテムを消費する"
+  },
+  "ftbquests.task.ftbquests.item.consume_true": {
+    "en": "Consumes item",
+    "en_changed": false,
+    "ja": "アイテムを消費する"
+  },
+  "ftbquests.task.ftbquests.item.convert_tag": {
+    "en": "Convert to Tag item",
+    "en_changed": true,
+    "ja": "「%s」タグフィルターに変換"
+  },
+  "ftbquests.task.ftbquests.item.count": {
+    "en": "Count",
+    "en_changed": false,
+    "ja": "カウント"
+  },
+  "ftbquests.task.ftbquests.item.hide_valid_items": {
+    "en": "Hide Valid Items",
+    "en_changed": false,
+    "ja": "有効なアイテムを非表示"
+  },
+  "ftbquests.task.ftbquests.item.ignore_damage": {
+    "en": "Ignore Damage",
+    "en_changed": false,
+    "ja": "ダメージを無視"
+  },
+  "ftbquests.task.ftbquests.item.match_nbt": {
+    "en": "Match NBT",
+    "en_changed": false,
+    "ja": "NBT照合"
+  },
+  "ftbquests.task.ftbquests.item.match_nbt.tooltip": {
+    "en": "Default: item must be in 'itemfilters:check_nbt' item tag\nFalse: never check NBT\nTrue: always check NBT",
+    "en_changed": false,
+    "ja": "デフォルト: アイテムが「itemfilters:match_nbt」タグに含まれている必要があります\nFalse: NBTを確認しない\nTrue: 常にNBTを確認する"
+  },
+  "ftbquests.task.ftbquests.item.nbt_mode": {
+    "en": "NBT Mode",
+    "en_changed": false,
+    "ja": "NBTモード"
+  },
+  "ftbquests.task.ftbquests.item.only_from_crafting": {
+    "en": "Only Detect From Crafting",
+    "en_changed": false,
+    "ja": "クラフトからのみ検出"
+  },
+  "ftbquests.task.ftbquests.item.select_tag": {
+    "en": "Select an Item Tag",
+    "en_changed": false,
+    "ja": "アイテムタグを選択"
+  },
+  "ftbquests.task.ftbquests.item.task_screen_only": {
+    "en": "Only From Task Screen",
+    "en_changed": false,
+    "ja": "タスクスクリーンからのみ"
+  },
+  "ftbquests.task.ftbquests.item.task_screen_only.tooltip": {
+    "en": "When true, items may only be submitted by piping into a Task Screen\nOnly applies when Consume Items is true for this task.",
+    "en_changed": false,
+    "ja": "trueの場合、アイテムはタスクスクリーンに搬入することによってのみ送信できます\nこのタスクのアイテムの消費が true の場合にのみ適用されます。"
+  },
+  "ftbquests.task.ftbquests.item.valid_for": {
+    "en": "Valid items for %s",
+    "en_changed": false,
+    "ja": "%s の有効なアイテム"
+  },
+  "ftbquests.task.ftbquests.item.valid_items": {
+    "en": "Valid items:",
+    "en_changed": false,
+    "ja": "有効なアイテム:"
+  },
+  "ftbquests.task.ftbquests.item.view_items": {
+    "en": "Click to view valid items",
+    "en_changed": false,
+    "ja": "クリックすると有効なアイテムが表示されます"
+  },
+  "ftbquests.task.ftbquests.item.weak_nbt_match": {
+    "en": "Weak NBT Match",
+    "en_changed": false,
+    "ja": "ゆるいNBT照合"
+  },
+  "ftbquests.task.ftbquests.item.weak_nbt_match.tooltip": {
+    "en": "False: exact NBT match required\nTrue: NBT fields in the checked item but not in the filter item won't cause a match failure",
+    "en_changed": false,
+    "ja": "False: 完全なNBT一致が必要\nTrue: フィルターアイテムに含まれるトップレベルのNBTフィールドのみ照合"
+  },
+  "ftbquests.task.ftbquests.kill": {
+    "en": "Kill Entity",
+    "en_changed": false,
+    "ja": "エンティティ殺害"
+  },
+  "ftbquests.task.ftbquests.kill.entity": {
+    "en": "Entity Name",
+    "en_changed": false,
+    "ja": "エンティティタイプ"
+  },
+  "ftbquests.task.ftbquests.kill.title": {
+    "en": "Kill: %sx %s",
+    "en_changed": false,
+    "ja": "殺害: %sx %s"
+  },
+  "ftbquests.task.ftbquests.kill.value": {
+    "en": "Count",
+    "en_changed": false,
+    "ja": "カウント"
+  },
+  "ftbquests.task.ftbquests.location": {
+    "en": "Location",
+    "en_changed": false,
+    "ja": "位置"
+  },
+  "ftbquests.task.ftbquests.location.d": {
+    "en": "Z Size (D)",
+    "en_changed": false,
+    "ja": "Z サイズ (D)"
+  },
+  "ftbquests.task.ftbquests.location.dim": {
+    "en": "Dimension",
+    "en_changed": false,
+    "ja": "ディメンション"
+  },
+  "ftbquests.task.ftbquests.location.h": {
+    "en": "Y Size (H)",
+    "en_changed": false,
+    "ja": "Y サイズ (H)"
+  },
+  "ftbquests.task.ftbquests.location.ignore_dim": {
+    "en": "Ignore Dimension",
+    "en_changed": false,
+    "ja": "ディメンションを無視"
+  },
+  "ftbquests.task.ftbquests.location.w": {
+    "en": "X Size (W)",
+    "en_changed": false,
+    "ja": "X サイズ (W)"
+  },
+  "ftbquests.task.ftbquests.location.x": {
+    "en": "X Position",
+    "en_changed": false,
+    "ja": "X 位置"
+  },
+  "ftbquests.task.ftbquests.location.x.tooltip": {
+    "en": "Minimum X for player (player-X must be >= X and < X+W)",
+    "en_changed": false,
+    "ja": "プレイヤーの最小 X (プレイヤー X は >= X かつ < X+W である必要があります)"
+  },
+  "ftbquests.task.ftbquests.location.y": {
+    "en": "Y Position",
+    "en_changed": false,
+    "ja": "Y 位置"
+  },
+  "ftbquests.task.ftbquests.location.y.tooltip": {
+    "en": "Minimum Y for player (player-Y must be >= Y and < Y+H)",
+    "en_changed": false,
+    "ja": "プレイヤーの最小 Y (プレイヤー Y は >= Y かつ < Y+H である必要があります)"
+  },
+  "ftbquests.task.ftbquests.location.z": {
+    "en": "Z Position",
+    "en_changed": false,
+    "ja": "Z 位置"
+  },
+  "ftbquests.task.ftbquests.location.z.tooltip": {
+    "en": "Minimum Z for player (player-Z must be >= Z and < Z+D)",
+    "en_changed": false,
+    "ja": "プレイヤーの最小 Z (プレイヤー Z は >= Z かつ < Z+D である必要があります)"
+  },
+  "ftbquests.task.ftbquests.npc_dialog": {
+    "en": "CustomNPCs Dialog",
+    "en_changed": false,
+    "ja": "カスタムNPCダイアログ"
+  },
+  "ftbquests.task.ftbquests.npc_dialog.id": {
+    "en": "Dialog ID",
+    "en_changed": false,
+    "ja": "ダイアログID"
+  },
+  "ftbquests.task.ftbquests.npc_faction": {
+    "en": "CustomNPCs Faction",
+    "en_changed": false,
+    "ja": "カスタムNPCファンクション"
+  },
+  "ftbquests.task.ftbquests.npc_faction.id": {
+    "en": "Faction ID",
+    "en_changed": false,
+    "ja": "ファンクションID"
+  },
+  "ftbquests.task.ftbquests.npc_faction.mode": {
+    "en": "Point mode",
+    "en_changed": false,
+    "ja": "ポイントモード"
+  },
+  "ftbquests.task.ftbquests.npc_faction.required_points": {
+    "en": "Required Points",
+    "en_changed": false,
+    "ja": "必要ポイント"
+  },
+  "ftbquests.task.ftbquests.npc_quest": {
+    "en": "CustomNPCs Quest",
+    "en_changed": false,
+    "ja": "カスタムNPCクエスト"
+  },
+  "ftbquests.task.ftbquests.npc_quest.check_active": {
+    "en": "Check if quest is active",
+    "en_changed": false,
+    "ja": "クエストがアクティブかどうかを確認する"
+  },
+  "ftbquests.task.ftbquests.npc_quest.id": {
+    "en": "Quest ID",
+    "en_changed": false,
+    "ja": "クエストID"
+  },
+  "ftbquests.task.ftbquests.observation": {
+    "en": "Observation",
+    "en_changed": false,
+    "ja": "観察"
+  },
+  "ftbquests.task.ftbquests.observation.observe_type": {
+    "en": "Type",
+    "en_changed": false,
+    "ja": "種類"
+  },
+  "ftbquests.task.ftbquests.observation.timer": {
+    "en": "Timer",
+    "en_changed": false,
+    "ja": "タイマー"
+  },
+  "ftbquests.task.ftbquests.observation.to_observe": {
+    "en": "Observe",
+    "en_changed": false,
+    "ja": "観察"
+  },
+  "ftbquests.task.ftbquests.stat": {
+    "en": "Stat",
+    "en_changed": false,
+    "ja": "統計"
+  },
+  "ftbquests.task.ftbquests.stat.stat": {
+    "en": "Stat Name",
+    "en_changed": false,
+    "ja": "統計名"
+  },
+  "ftbquests.task.ftbquests.stat.value": {
+    "en": "Value",
+    "en_changed": false,
+    "ja": "値"
+  },
+  "ftbquests.task.ftbquests.structure": {
+    "en": "Find Structure",
+    "en_changed": false,
+    "ja": "構造物を見つける"
+  },
+  "ftbquests.task.ftbquests.structure.structure": {
+    "en": "Structure",
+    "en_changed": false,
+    "ja": "構造物"
+  },
+  "ftbquests.task.ftbquests.tech_reborn_energy": {
+    "en": "Tech Reborn Energy",
+    "en_changed": false,
+    "ja": "Tech Rebornのエネルギー"
+  },
+  "ftbquests.task.ftbquests.tech_reborn_energy.text": {
+    "en": "%d E",
+    "en_changed": false,
+    "ja": "%d E"
+  },
+  "ftbquests.task.ftbquests.tech_reborn_energy.value": {
+    "en": "E",
+    "en_changed": false,
+    "ja": "E"
+  },
+  "ftbquests.task.ftbquests.xp": {
+    "en": "XP Levels",
+    "en_changed": false,
+    "ja": "経験値レベル"
+  },
+  "ftbquests.task.ftbquests.xp.points": {
+    "en": "Points",
+    "en_changed": false,
+    "ja": "ポイント"
+  },
+  "ftbquests.task.ftbquests.xp.points.tooltip": {
+    "en": "Use XP points to complete instead of levels. Use a calculator to find out what the value should be",
+    "en_changed": false,
+    "ja": "レベルの代わりにXPポイントを使用して完了します。計算機を使用して、値がいくらになるかを調べます。"
+  },
+  "ftbquests.task.ftbquests.xp.value": {
+    "en": "XP",
+    "en_changed": false,
+    "ja": "経験値"
+  },
+  "ftbquests.task.gave_item": {
+    "en": "Gave Task Item: %s",
+    "en_changed": false,
+    "ja": "タスクアイテムを付与しました: %s"
+  },
+  "ftbquests.task.grab_item": {
+    "en": "Grab Copy of Item",
+    "en_changed": false,
+    "ja": "アイテムのコピーを取得"
+  },
+  "ftbquests.task.max_input": {
+    "en": "Max Input Rate",
+    "en_changed": false,
+    "ja": "最大入力レート"
+  },
+  "ftbquests.task.task_screen_only": {
+    "en": "Items can ONLY be submitted via a Task Screen!",
+    "en_changed": false,
+    "ja": "アイテムはタスク画面からのみ送信できます。"
+  },
+  "ftbquests.task_title": {
+    "en": "Task Title",
+    "en_changed": false,
+    "ja": "タスクタイトル"
+  },
+  "ftbquests.tasks": {
+    "en": "Tasks",
+    "en_changed": false,
+    "ja": "タスク"
+  },
+  "ftbquests.team": {
+    "en": "Team",
+    "en_changed": false,
+    "ja": "チーム"
+  },
+  "ftbquests.title": {
+    "en": "Title",
+    "en_changed": false,
+    "ja": "タイトル"
+  },
+  "ftbquests.title.tooltip": {
+    "en": "Custom title",
+    "en_changed": false,
+    "ja": "カスタムタイトル"
+  },
+  "ftbquests.translation_key.chapter_subtitle": {
+    "en": "chapter subtitle",
+    "en_changed": false,
+    "ja": "章のサブタイトル"
+  },
+  "ftbquests.translation_key.quest_desc": {
+    "en": "quest description",
+    "en_changed": false,
+    "ja": "クエストの説明"
+  },
+  "ftbquests.translation_key.quest_subtitle": {
+    "en": "quest subtitle",
+    "en_changed": false,
+    "ja": "クエストのサブタイトル"
+  },
+  "ftbquests.translation_key.title": {
+    "en": "title",
+    "en_changed": false,
+    "ja": "タイトル"
+  },
+  "ftbquests.ui.backspace_history": {
+    "en": "Backspace Key for View History",
+    "en_changed": false,
+    "ja": "表示履歴用のBackspaceキー"
+  },
+  "ftbquests.ui.backspace_history.tooltip": {
+    "en": "When true, pressing Backspace while a quest is being viewed opens the previously-viewed quest.\nWhen false, Backspace behaves like Escape, simply closing the quest.",
+    "en_changed": false,
+    "ja": "trueの場合、クエスト表示中にBackspaceキーを押すと直前に表示していたクエストを開く。\nfalseの場合、BackspaceはEscapeと同様にクエストを閉じるだけの動作になる。"
+  },
+  "ftbquests.ui.old_scroll_wheel": {
+    "en": "Old-style Scroll Wheel Behavior",
+    "en_changed": false,
+    "ja": "旧式のスクロールホイール挙動"
+  },
+  "ftbquests.ui.old_scroll_wheel.tooltip": {
+    "en": "When false, scroll wheel scrolls up & down: hold Shift to pan, Ctrl to zoom\nWhen true, scroll wheel only zooms (1.19 and earlier behavior)",
+    "en_changed": false,
+    "ja": "falseの場合、スクロールホイールは上下スクロールになる: Shiftで左右移動、Ctrlでズーム\ntrueの場合、スクロールホイールはズームのみ（1.19以前の挙動）"
+  },
+  "ftbquests.ui.pinned_quests_inset_x": {
+    "en": "Pinned Quests Panel X Inset",
+    "en_changed": false,
+    "ja": "ピン留めクエストパネルのX位置調整"
+  },
+  "ftbquests.ui.pinned_quests_inset_x.tooltip": {
+    "en": "Inset is toward center of screen.\nIgnored if X pos is center.",
+    "en_changed": false,
+    "ja": "画面中央方向への内側寄せ量。\nX位置が中央の場合は無視される。"
+  },
+  "ftbquests.ui.pinned_quests_inset_y": {
+    "en": "Pinned Quests Panel Y Inset",
+    "en_changed": false,
+    "ja": "ピン留めクエストパネルのY位置調整"
+  },
+  "ftbquests.ui.pinned_quests_inset_y.tooltip": {
+    "en": "Inset is toward center of screen.\nIgnored if Y pos is center.",
+    "en_changed": false,
+    "ja": "画面中央方向への内側寄せ量。\nY位置が中央の場合は無視される。"
+  },
+  "ftbquests.ui.pinned_quests_pos": {
+    "en": "Pinned Quests Panel Position",
+    "en_changed": false,
+    "ja": "ピン留めクエストパネルの位置"
+  },
+  "ftbquests.ui.show_lock_icon": {
+    "en": "Show Icon for Locked Quests",
+    "en_changed": false,
+    "ja": "ロック中のクエストにアイコンを表示"
+  },
+  "ftbquests.ui.show_lock_icon.tooltip": {
+    "en": "Show a padlock icon on any quests which can't yet be started due to dependency or exclusion restrictions.",
+    "en_changed": false,
+    "ja": "依存関係や排他制限によりまだ開始できないクエストに南京錠アイコンを表示する。"
+  },
+  "ftbquests.unnamed": {
+    "en": "Unnamed",
+    "en_changed": false,
+    "ja": "名前なし"
+  },
+  "ftbquests.xlate": {
+    "en": "Translations",
+    "en_changed": false,
+    "ja": "翻訳"
+  },
+  "ftbquests.xlate.editing_locale": {
+    "en": "Locale Override",
+    "en_changed": false,
+    "ja": "ロケールの上書き"
+  },
+  "ftbquests.xlate.editing_locale.tooltip": {
+    "en": "The language used for editing FTB Quests text: title text for chapters, quests, tasks and reward tables, subtitles for chapters and quests, and quest description text.\nIf empty, use the current Minecraft language setting.",
+    "en_changed": false,
+    "ja": "FTB Questsのテキスト編集に使用する言語: 章・クエスト・タスク・報酬テーブルのタイトルテキスト、章とクエストのサブタイトル、クエストの説明テキスト。\n空の場合は現在のMinecraftの言語設定を使用する。"
+  },
+  "ftbquests.xlate.hilite_missing": {
+    "en": "Highlight missing translations",
+    "en_changed": false,
+    "ja": "未翻訳を強調表示"
+  },
+  "ftbquests.xlate.hilite_missing.tooltip": {
+    "en": "If true, quest text with no translation in the current locale is highlighted when in edit mode and an Editing Locale other than 'en_us'",
+    "en_changed": false,
+    "ja": "trueの場合、編集モードかつ編集ロケールが'en_us'以外の際に、現在のロケールで翻訳のないクエストテキストを強調表示する"
+  },
+  "item.ftbquests.barrier.config": {
+    "en": "Rename in anvil to set the Quest ID",
+    "en_changed": false,
+    "ja": "金床でリネームしてクエストIDを設定してください"
+  },
+  "item.ftbquests.barrier.disabled": {
+    "en": "Only works in Editing Mode!",
+    "en_changed": false,
+    "ja": "編集モードでのみ動作します！"
+  },
+  "item.ftbquests.barrier.nogui": {
+    "en": "GUI is still work in progress",
+    "en_changed": false,
+    "ja": "GUIは現在開発中です"
+  },
+  "item.ftbquests.book": {
+    "en": "Quest Book",
+    "en_changed": false,
+    "ja": "クエストの本"
+  },
+  "item.ftbquests.book.disabled": {
+    "en": "Quest Book GUI is disabled!",
+    "en_changed": false,
+    "ja": "クエストの本のGUIが無効になっています！"
+  },
+  "item.ftbquests.book.tooltip": {
+    "en": "Right-click to open quest window",
+    "en_changed": false,
+    "ja": "右クリックしてクエスト画面を開きます"
+  },
+  "item.ftbquests.custom_icon": {
+    "en": "Custom Icon",
+    "en_changed": false,
+    "ja": "カスタムアイコン"
+  },
+  "item.ftbquests.custom_icon.tooltip": {
+    "en": "Right-click on 'Icon' in editor to open custom image selector",
+    "en_changed": false,
+    "ja": "エディターで「アイコン」を右クリックしてカスタム画像セレクターを開きます"
+  },
+  "item.ftbquests.lootcrate": {
+    "en": "Loot Crate",
+    "en_changed": false,
+    "ja": "戦利品箱"
+  },
+  "item.ftbquests.lootcrate.missing": {
+    "en": "ERROR: unknown loot crate '%s'!",
+    "en_changed": false,
+    "ja": "エラー: 不明なルートクレート '%s' です！"
+  },
+  "item.ftbquests.lootcrate.tooltip_1": {
+    "en": "Right-click to open",
+    "en_changed": false,
+    "ja": "右クリックして開く"
+  },
+  "item.ftbquests.lootcrate.tooltip_2": {
+    "en": "Sneak-right-click to open all in hand",
+    "en_changed": false,
+    "ja": "スニークしながら右クリックして手持ちのすべてを開く"
+  },
+  "item.ftbquests.missing_item": {
+    "en": "Missing Item",
+    "en_changed": false,
+    "ja": "不足アイテム"
+  },
+  "item.ftbquests.stage_barrier.config": {
+    "en": "Rename in anvil to set the Stage",
+    "en_changed": false,
+    "ja": "金床でリネームしてステージを設定してください"
+  },
+  "item.ftbquests.task_screen_configurator": {
+    "en": "Task Screen Configurator",
+    "en_changed": false,
+    "ja": "タスクスクリーンコンフィギュレーター"
+  },
+  "item.ftbquests.task_screen_configurator.tooltip": {
+    "en": "Sneak + Right-Click a Task Screen block to bind",
+    "en_changed": false,
+    "ja": "Sneak + 右クリックでタスクスクリーンブロックに紐付ける"
+  },
+  "itemGroup.ftbquests.ftbquests": {
+    "en": "FTB Quests",
+    "en_changed": false,
+    "ja": "FTB Quests"
+  },
+  "jei.ftbquests.lootcrates": {
+    "en": "Loot Crates",
+    "en_changed": false,
+    "ja": "戦利品箱"
+  },
+  "jei.ftbquests.lootcrates.chance": {
+    "en": "Chance: %s",
+    "en_changed": false,
+    "ja": "確率: %s"
+  },
+  "jei.ftbquests.lootcrates.dropped_by": {
+    "en": "Dropped by:",
+    "en_changed": false,
+    "ja": "ドロップ:"
+  },
+  "jei.ftbquests.lootcrates.no_chance": {
+    "en": "No item chance: %s",
+    "en_changed": false,
+    "ja": "アイテムチャンスなし: %s"
+  },
+  "key.categories.ftbquests": {
+    "en": "FTB Quests",
+    "en_changed": false,
+    "ja": "FTB Quests"
+  },
+  "key.ftbquests.quests": {
+    "en": "Open Quests",
+    "en_changed": false,
+    "ja": "クエストを開く"
+  },
+  "sidebar_button.ftbquests.quests": {
+    "en": "Quests",
+    "en_changed": false,
+    "ja": "クエスト"
+  },
+  "sidebar_button.ftbquests.quests.no_team": {
+    "en": "Join a team to complete quests!",
+    "en_changed": false,
+    "ja": "チームに参加してクエストを完了しよう！"
+  }
+}

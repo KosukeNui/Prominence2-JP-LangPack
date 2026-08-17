@@ -1,0 +1,82 @@
+{
+  "bobby.upgrade.begin": {
+    "en": "[Bobby] Upgrading world data to current Minecraft version. This may take a few minutes.",
+    "ja": "【Bobby】ワールドデータを現在のMinecraftバージョンにアップグレードしています。数分かかることがあります。"
+  },
+  "bobby.upgrade.done": {
+    "en": "[Bobby] World data upgrade complete. Your old chunks should now be visible again.",
+    "ja": "【Bobby】ワールドデータのアップグレードが完了しました。古いチャンクが再び表示されるはずです。"
+  },
+  "bobby.upgrade.fallback_world": {
+    "en": "[Bobby] Your fallback world contains data from an old version of Minecraft. Upgrade it from the \"Singleplayer\" menu using the \"Edit\" -> \"Optimize World\" option.",
+    "ja": "【Bobby】フォールバックワールドには古いバージョンのMinecraftのデータが含まれています。「シングルプレイヤー」メニューの「編集」→「ワールドを最適化」からアップグレードしてください。"
+  },
+  "bobby.upgrade.not_enabled": {
+    "en": "Bobby is not enabled for this world.",
+    "ja": "このワールドではBobbyが有効になっていません。"
+  },
+  "bobby.upgrade.progress": {
+    "en": "[Bobby] Upgraded %d of (estimated) %d chunks.",
+    "ja": "【Bobby】（推定）%d個中%d個のチャンクをアップグレードしました。"
+  },
+  "bobby.upgrade.required": {
+    "en": "[Bobby] This world contains data from an old version of Minecraft. Run `/bobby upgrade` to upgrade it.",
+    "ja": "【Bobby】このワールドには古いバージョンのMinecraftのデータが含まれています。`/bobby upgrade`を実行してアップグレードしてください。"
+  },
+  "option.bobby.delete_unused_regions_after_days": {
+    "en": "Cleanup Unused Regions (Days)",
+    "ja": "未使用リージョンのクリーンアップ（日数）"
+  },
+  "option.bobby.enabled": {
+    "en": "Enabled",
+    "ja": "有効"
+  },
+  "option.bobby.max_render_distance": {
+    "en": "Max Render Distance",
+    "ja": "最大描画距離"
+  },
+  "option.bobby.no_block_entities": {
+    "en": "Disable Block Entites",
+    "ja": "ブロックエンティティを無効化"
+  },
+  "option.bobby.taint_fake_chunks": {
+    "en": "Taint Fake Chunks",
+    "ja": "偽チャンクを着色"
+  },
+  "option.bobby.unload_delay": {
+    "en": "Chunk Unload Delay (Seconds)",
+    "ja": "チャンクアンロード遅延（秒）"
+  },
+  "option.bobby.view_distance_overwrite": {
+    "en": "Singleplayer Server View Distance",
+    "ja": "シングルプレイヤーサーバーの視界距離"
+  },
+  "title.bobby.config": {
+    "en": "Bobby Config",
+    "ja": "Bobby 設定"
+  },
+  "tooltip.option.bobby.delete_unused_regions_after_days": {
+    "en": "Delete regions from the cache when they have not been loaded for X days.\n\nThe cache for a given world is cleaned up whenever you disconnect from the server.\nEntire worlds are cleaned up when the game starts and you have not visited them for X days.\n\nSet to -1 to disabled.\nSet to 0 to clean up everything after every disconnect.",
+    "ja": "X日間読み込まれていないリージョンをキャッシュから削除します。\n\n特定のワールドのキャッシュは、サーバーから切断するたびにクリーンアップされます。\nゲーム起動時、X日間訪れていないワールド全体がクリーンアップされます。\n\n-1に設定すると無効になります。\n0に設定すると切断のたびに全てをクリーンアップします。"
+  },
+  "tooltip.option.bobby.max_render_distance": {
+    "en": "Changes the maximum value configurable for Render Distance.\n\nRequires Sodium.",
+    "ja": "描画距離で設定可能な最大値を変更します。\n\nSodiumが必要です。"
+  },
+  "tooltip.option.bobby.no_block_entities": {
+    "en": "Do not load block entities (e.g. chests) in fake chunks.\nThese need updating every tick which can add up.\n\nEnabled by default because the render distance for block entities is usually smaller than the server-view distance anyway.",
+    "ja": "偽チャンク内でブロックエンティティ（チェスト等）を読み込みません。\nこれらは毎tick更新が必要で、負荷が積み重なることがあります。\n\nブロックエンティティの描画距離は通常サーバー側の視界距離より小さいため、デフォルトで有効になっています。"
+  },
+  "tooltip.option.bobby.taint_fake_chunks": {
+    "en": "Reduces the light levels in fake chunks so you can tell the difference from real ones.",
+    "ja": "偽チャンクの光レベルを下げ、本物のチャンクと見分けられるようにします。"
+  },
+  "tooltip.option.bobby.unload_delay": {
+    "en": "Delays the unloading of chunks which are outside your view distance.\nSaves you from having to reload all chunks when\nleaving an area for a short moment (e.g. cut scenes).\nDoes not work across dimensions.",
+    "ja": "視界距離外にあるチャンクのアンロードを遅延させます。\nエリアを一時的に離れる際（カットシーン等）に全チャンクを再読み込みする必要がなくなります。\nディメンションをまたぐ場合は機能しません。"
+  },
+  "tooltip.option.bobby.view_distance_overwrite": {
+    "en": "Overwrites the view-distance of the integrated server.\nThis allows Bobby to be useful in Singleplayer.\n\nDisabled when at 0.\nBobby is active in singleplayer only if this is enabled.\nRequires re-log to en-/disable.",
+    "ja": "統合サーバーの視界距離を上書きします。\nこれによりBobbyをシングルプレイヤーでも使用できるようになります。\n\n0で無効。\nこれが有効な場合のみ、シングルプレイヤーでBobbyが動作します。\n有効/無効の切り替えには再ログインが必要です。"
+  }
+}

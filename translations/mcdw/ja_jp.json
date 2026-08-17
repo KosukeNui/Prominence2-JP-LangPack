@@ -1,0 +1,3752 @@
+{
+  "attribute.name.generic.mcdw.attack_range": {
+    "en": "Attack Reach",
+    "en_changed": false,
+    "ja": "攻撃リーチ"
+  },
+  "attribute.name.generic.mcdw.reach": {
+    "en": "Reach",
+    "en_changed": false,
+    "ja": "リーチ"
+  },
+  "death.attack.electricShock": {
+    "en": "%s was electrocuted to death.",
+    "en_changed": false,
+    "ja": "%sは感電死した。"
+  },
+  "effect.mcdw.accelerate": {
+    "en": "Accelerate",
+    "en_changed": false,
+    "ja": "加速"
+  },
+  "effect.mcdw.dynamo": {
+    "en": "Dynamo",
+    "en_changed": false,
+    "ja": "ダイナモ"
+  },
+  "effect.mcdw.pain_cycle": {
+    "en": "Pain Cycle",
+    "en_changed": false,
+    "ja": "痛みサイクル"
+  },
+  "effect.mcdw.shadow_form": {
+    "en": "Shadow Form",
+    "en_changed": false,
+    "ja": "シャドウフォーム"
+  },
+  "enchantment.mcdw.accelerate": {
+    "en": "Accelerate",
+    "en_changed": false,
+    "ja": "加速"
+  },
+  "enchantment.mcdw.accelerate.desc": {
+    "en": "Increases attack speed for each consecutive shot. Resets three seconds after the attack.",
+    "en_changed": false,
+    "ja": "連続で命中させるたびに攻撃速度が上昇する。攻撃から3秒経つとリセットされる。"
+  },
+  "enchantment.mcdw.ambush": {
+    "en": "Ambush",
+    "en_changed": false,
+    "ja": "待ち伏せ"
+  },
+  "enchantment.mcdw.ambush.desc": {
+    "en": "Deal extra damage while sneaking and invisible.",
+    "en_changed": false,
+    "ja": "スニーク中かつ姿が見えない状態で追加ダメージを与える。"
+  },
+  "enchantment.mcdw.anima_conduit": {
+    "en": "Anima Conduit",
+    "en_changed": false,
+    "ja": "流れ込む魂"
+  },
+  "enchantment.mcdw.anima_conduit.desc": {
+    "en": "Each XP orb grants a small amount of health.",
+    "en_changed": false,
+    "ja": "経験値オーブを獲得するたびにわずかな体力を得る。"
+  },
+  "enchantment.mcdw.bonus_shot": {
+    "en": "Bonus Shot",
+    "en_changed": false,
+    "ja": "ボーナスショット"
+  },
+  "enchantment.mcdw.bonus_shot.desc": {
+    "en": "Fires an extra projectile towards a secondary target.",
+    "en_changed": false,
+    "ja": "副標的に向けて追加の弾を発射する。"
+  },
+  "enchantment.mcdw.burst_bowstring": {
+    "en": "Burst Bowstring",
+    "en_changed": false,
+    "ja": "バーストボウストリング"
+  },
+  "enchantment.mcdw.burst_bowstring.desc": {
+    "en": "Shoots nearby mobs when you jump, costing one arrow per jump per level. Projectiles deal 40% of an arrow's damage.",
+    "en_changed": false,
+    "ja": "ジャンプすると近くのモブを攻撃する。レベルごとにジャンプ1回につき矢を1本消費する。飛翔体のダメージは矢の40%。"
+  },
+  "enchantment.mcdw.busy_bee": {
+    "en": "Busy Bee",
+    "en_changed": false,
+    "ja": "働きバチ"
+  },
+  "enchantment.mcdw.busy_bee.desc": {
+    "en": "While holding a bee stinger in your offhand, attack an enemy to summon bees to fight alongside you.",
+    "en_changed": false,
+    "ja": "オフハンドに蜂の針を持った状態で敵を攻撃すると、共に戦うミツバチを呼び出す。"
+  },
+  "enchantment.mcdw.chain_reaction": {
+    "en": "Chain Reaction",
+    "en_changed": false,
+    "ja": "連鎖反応"
+  },
+  "enchantment.mcdw.chain_reaction.desc": {
+    "en": "A chance to fire extra projectiles from target hit with an arrow.",
+    "en_changed": false,
+    "ja": "矢が命中した対象から追加の飛翔体を発射する確率。"
+  },
+  "enchantment.mcdw.chains": {
+    "en": "Chains",
+    "en_changed": false,
+    "ja": "チェーン"
+  },
+  "enchantment.mcdw.chains.desc": {
+    "en": "A chance to pull mobs together and slow them down.",
+    "en_changed": false,
+    "ja": "モブを引き寄せてまとめ、動きを遅くする確率。"
+  },
+  "enchantment.mcdw.charge": {
+    "en": "Charge",
+    "en_changed": false,
+    "ja": "チャージ"
+  },
+  "enchantment.mcdw.charge.desc": {
+    "en": "Chance to receive the speed effect while attacking an enemy.",
+    "en_changed": false,
+    "ja": "敵を攻撃中に速度効果を得る確率。"
+  },
+  "enchantment.mcdw.cobweb_shot": {
+    "en": "Cobweb Shot",
+    "en_changed": false,
+    "ja": "コブウェブショット"
+  },
+  "enchantment.mcdw.cobweb_shot.desc": {
+    "en": "Cover an enemy or block in cobweb when your arrow hits its target.",
+    "en_changed": false,
+    "ja": "矢が命中した敵やブロックをクモの巣で覆う。"
+  },
+  "enchantment.mcdw.committed": {
+    "en": "Committed",
+    "en_changed": false,
+    "ja": "追討ち"
+  },
+  "enchantment.mcdw.committed.desc": {
+    "en": "A chance to deal damage relative to target's health.",
+    "en_changed": false,
+    "ja": "対象の体力に応じたダメージを与える確率。"
+  },
+  "enchantment.mcdw.critical_hit": {
+    "en": "Critical Hit",
+    "en_changed": false,
+    "ja": "クリティカルヒット"
+  },
+  "enchantment.mcdw.critical_hit.desc": {
+    "en": "A chance to deal critical hit without jumping.",
+    "en_changed": false,
+    "ja": "ジャンプせずにクリティカルヒットを与える確率。"
+  },
+  "enchantment.mcdw.dipping_poison": {
+    "en": "Dipping Poison",
+    "en_changed": false,
+    "ja": "毒の力"
+  },
+  "enchantment.mcdw.dipping_poison.desc": {
+    "en": "Gives 8 poisoned arrows upon drinking a health potion.",
+    "en_changed": false,
+    "ja": "回復ポーションを飲むと、毒の矢を8本得る。"
+  },
+  "enchantment.mcdw.dynamo": {
+    "en": "Dynamo",
+    "en_changed": false,
+    "ja": "ダイナモ"
+  },
+  "enchantment.mcdw.dynamo.desc": {
+    "en": "Increases the damage of your next attack after jumping. This effect can stack up to 20 times.",
+    "en_changed": false,
+    "ja": "ジャンプ後の次の攻撃のダメージが上昇する。この効果は最大20回まで重複する。"
+  },
+  "enchantment.mcdw.echo": {
+    "en": "Echo",
+    "en_changed": false,
+    "ja": "エコー"
+  },
+  "enchantment.mcdw.echo.desc": {
+    "en": "A chance to deal AoE sound damage in an area of 3 blocks.",
+    "en_changed": false,
+    "ja": "半径3ブロックの範囲に音のダメージを与える確率。"
+  },
+  "enchantment.mcdw.enigma_resonator": {
+    "en": "Enigma Resonator",
+    "en_changed": false,
+    "ja": "謎の共鳴"
+  },
+  "enchantment.mcdw.enigma_resonator.desc": {
+    "en": "Deals damage relative to the amount of XP the user has.",
+    "en_changed": false,
+    "ja": "使用者の所持経験値量に応じたダメージを与える確率。"
+  },
+  "enchantment.mcdw.exploding": {
+    "en": "Exploding",
+    "en_changed": false,
+    "ja": "爆発"
+  },
+  "enchantment.mcdw.exploding.desc": {
+    "en": "A chance that target explodes upon death causing damage to surrounding enemies.",
+    "en_changed": false,
+    "ja": "対象が死亡時に爆発し、周囲の敵にダメージを与える確率。"
+  },
+  "enchantment.mcdw.freezing": {
+    "en": "Freezing",
+    "en_changed": false,
+    "ja": "凍結"
+  },
+  "enchantment.mcdw.freezing.desc": {
+    "en": "A chance to slow target and gives them mining fatigue.",
+    "en_changed": false,
+    "ja": "対象の動きを遅くし、採掘速度低下を与える確率。"
+  },
+  "enchantment.mcdw.fuse_shot": {
+    "en": "Fuse Shot",
+    "en_changed": false,
+    "ja": "ヒューズショット"
+  },
+  "enchantment.mcdw.fuse_shot.desc": {
+    "en": "A chance that arrow explodes on impact.",
+    "en_changed": false,
+    "ja": "矢が命中時に爆発する確率。"
+  },
+  "enchantment.mcdw.gravity": {
+    "en": "Gravity",
+    "en_changed": false,
+    "ja": "重力"
+  },
+  "enchantment.mcdw.gravity.desc": {
+    "en": "A chance to pull in and toss targets. Distance thrown is relative to level.",
+    "en_changed": false,
+    "ja": "対象を引き寄せて放り投げる確率。飛ばされる距離はレベルに応じる。"
+  },
+  "enchantment.mcdw.growing": {
+    "en": "Growing",
+    "en_changed": false,
+    "ja": "成長"
+  },
+  "enchantment.mcdw.growing.desc": {
+    "en": "Deal extra damage the farther you are from the target.",
+    "en_changed": false,
+    "ja": "対象から離れているほど追加ダメージを与える。"
+  },
+  "enchantment.mcdw.guarding_strike": {
+    "en": "Guarding Strike",
+    "en_changed": false,
+    "ja": "ガードストライク"
+  },
+  "enchantment.mcdw.guarding_strike.desc": {
+    "en": "Gain resistance status effect for killing mobs.",
+    "en_changed": false,
+    "ja": "モブを倒すと耐性のステータス効果を得る。"
+  },
+  "enchantment.mcdw.illagers_bane": {
+    "en": "Illager's Bane",
+    "en_changed": false,
+    "ja": "邪悪な村人の破滅"
+  },
+  "enchantment.mcdw.illagers_bane.desc": {
+    "en": "Deal extra damage to Illagers.",
+    "en_changed": false,
+    "ja": "イリジャーに追加ダメージを与える。"
+  },
+  "enchantment.mcdw.jungle_poison": {
+    "en": "Jungle Poison",
+    "en_changed": false,
+    "ja": "毒"
+  },
+  "enchantment.mcdw.jungle_poison.desc": {
+    "en": "A chance to apply poison to target.",
+    "en_changed": false,
+    "ja": "対象を毒状態にする確率。"
+  },
+  "enchantment.mcdw.leeching": {
+    "en": "Leeching",
+    "en_changed": false,
+    "ja": "吸血"
+  },
+  "enchantment.mcdw.leeching.desc": {
+    "en": "Heal relative to the max health of the target upon its death.",
+    "en_changed": false,
+    "ja": "対象が死亡時、その最大体力に応じて体力を回復する。"
+  },
+  "enchantment.mcdw.levitation_shot": {
+    "en": "Levitation Shot",
+    "en_changed": false,
+    "ja": "浮遊射撃"
+  },
+  "enchantment.mcdw.levitation_shot.desc": {
+    "en": "Fire a shot that gives the levitation status effect much like a shulker bullet.",
+    "en_changed": false,
+    "ja": "シュルカーの弾のように、浮遊のステータス効果を与える矢を放つ。"
+  },
+  "enchantment.mcdw.multi_shot": {
+    "en": "Multishot",
+    "en_changed": false,
+    "ja": "マルチショット"
+  },
+  "enchantment.mcdw.multi_shot.desc": {
+    "en": "Fires additional arrows in similar directions when being attacked by multiple enemies.",
+    "en_changed": false,
+    "ja": "複数の敵に攻撃されている時、近い方向へ追加の矢を発射する。"
+  },
+  "enchantment.mcdw.overcharge": {
+    "en": "Overcharge",
+    "en_changed": false,
+    "ja": "オーバーチャージ"
+  },
+  "enchantment.mcdw.overcharge.desc": {
+    "en": "Continue to hold the ranged attack button to double, triple, or quadruple charge a bow, increasing its damage each time.",
+    "en_changed": false,
+    "ja": "遠距離攻撃ボタンを押し続けることで弓を二段・三段・四段チャージし、そのたびにダメージが上昇する。"
+  },
+  "enchantment.mcdw.pain_cycle": {
+    "en": "Pain Cycle",
+    "en_changed": false,
+    "ja": "痛みサイクル"
+  },
+  "enchantment.mcdw.pain_cycle.desc": {
+    "en": "Attacking drains your life to grant one stack of Pain Cycle. At 5 stacks, your pain is channeled into your next attack.",
+    "en_changed": false,
+    "ja": "攻撃すると自身の体力を消費してペインサイクルを1スタック得る。5スタックで、その痛みが次の攻撃に注がれる。"
+  },
+  "enchantment.mcdw.phantoms_mark": {
+    "en": "Phantom's Mark",
+    "en_changed": false,
+    "ja": "ファントムズマーク"
+  },
+  "enchantment.mcdw.phantoms_mark.desc": {
+    "en": "Sets glowing on the target relative to the level of the enchantment.",
+    "en_changed": false,
+    "ja": "エンチャントのレベルに応じて対象を発光させる。"
+  },
+  "enchantment.mcdw.poison_cloud": {
+    "en": "Poison Cloud",
+    "en_changed": false,
+    "ja": "毒の雲"
+  },
+  "enchantment.mcdw.poison_cloud.desc": {
+    "en": "A chance to spawn a poison cloud around a target.",
+    "en_changed": false,
+    "ja": "対象の周囲に毒の雲を発生させる確率。"
+  },
+  "enchantment.mcdw.prospector": {
+    "en": "Prospector",
+    "en_changed": false,
+    "ja": "採掘者"
+  },
+  "enchantment.mcdw.prospector.desc": {
+    "en": "A chance to find an emerald upon killing a target.",
+    "en_changed": false,
+    "ja": "対象を倒すとエメラルドを見つける確率。"
+  },
+  "enchantment.mcdw.radiance": {
+    "en": "Radiance",
+    "en_changed": false,
+    "ja": "輝き"
+  },
+  "enchantment.mcdw.radiance.desc": {
+    "en": "A chance to spawn a healing cloud around a target.",
+    "en_changed": false,
+    "ja": "対象の周囲に回復の雲を発生させる確率。"
+  },
+  "enchantment.mcdw.radiance_shot": {
+    "en": "Radiance Shot",
+    "en_changed": false,
+    "ja": "光の射手"
+  },
+  "enchantment.mcdw.radiance_shot.desc": {
+    "en": "A chance to spawn a healing cloud around target hit by an arrow.",
+    "en_changed": false,
+    "ja": "矢が命中した対象の周囲に回復の雲を発生させる確率。"
+  },
+  "enchantment.mcdw.rampaging": {
+    "en": "Rampaging",
+    "en_changed": false,
+    "ja": "凶暴化"
+  },
+  "enchantment.mcdw.rampaging.desc": {
+    "en": "A chance to gain stacking haste on a kill.",
+    "en_changed": false,
+    "ja": "撃破時に加速状態が重複する確率。"
+  },
+  "enchantment.mcdw.refreshment": {
+    "en": "Refreshment",
+    "en_changed": false,
+    "ja": "リフレッシュ"
+  },
+  "enchantment.mcdw.refreshment.desc": {
+    "en": "Refills empty bottles as health potions upon kill with a weapon.",
+    "en_changed": false,
+    "ja": "近接武器での撃破時、空きビンを回復ポーションとして満たす。"
+  },
+  "enchantment.mcdw.refreshment_shot": {
+    "en": "Refreshment Shot",
+    "en_changed": false,
+    "ja": "リフレッシュ"
+  },
+  "enchantment.mcdw.refreshment_shot.desc": {
+    "en": "Refills empty bottles as health potions upon kill with ranged weapon.",
+    "en_changed": false,
+    "ja": "遠距離武器での撃破時、空きビンを回復ポーションとして満たす。"
+  },
+  "enchantment.mcdw.replenish": {
+    "en": "Replenish",
+    "en_changed": false,
+    "ja": "補充"
+  },
+  "enchantment.mcdw.replenish.desc": {
+    "en": "A chance to recover an arrow upon firing.",
+    "en_changed": false,
+    "ja": "発射時に矢を回収する確率。"
+  },
+  "enchantment.mcdw.ricochet": {
+    "en": "Ricochet",
+    "en_changed": false,
+    "ja": "跳弾"
+  },
+  "enchantment.mcdw.ricochet.desc": {
+    "en": "The arrow bounces from target to target.",
+    "en_changed": false,
+    "ja": "矢が対象から対象へと跳ね返る。"
+  },
+  "enchantment.mcdw.rushdown": {
+    "en": "Rushdown",
+    "en_changed": false,
+    "ja": "ラッシュダウン"
+  },
+  "enchantment.mcdw.rushdown.desc": {
+    "en": "A chance to gain stacking speed on a kill.",
+    "en_changed": false,
+    "ja": "撃破時に速度状態が重複する確率。"
+  },
+  "enchantment.mcdw.shadow_barb": {
+    "en": "Shadow Barb",
+    "en_changed": false,
+    "ja": "影のとげ刺し"
+  },
+  "enchantment.mcdw.shadow_barb.desc": {
+    "en": "Firing from a crossbow will not break Shadow Form.",
+    "en_changed": false,
+    "ja": "クロスボウでの発射でシャドウフォームが解除されなくなる。"
+  },
+  "enchantment.mcdw.shadow_shot": {
+    "en": "Shadow Shot",
+    "en_changed": false,
+    "ja": "影の射撃"
+  },
+  "enchantment.mcdw.shadow_shot.desc": {
+    "en": "A chance to grant player Shadow Form on a kill.",
+    "en_changed": false,
+    "ja": "撃破時にプレイヤーへシャドウフォームを付与する確率。"
+  },
+  "enchantment.mcdw.shared_pain": {
+    "en": "Shared Pain",
+    "en_changed": false,
+    "ja": "分かち合う苦しみ"
+  },
+  "enchantment.mcdw.shared_pain.desc": {
+    "en": "If a player overkills a mob, the leftover damage will be dealt to a nearby mob, if present.",
+    "en_changed": false,
+    "ja": "プレイヤーがモブをオーバーキルした場合、余剰ダメージが近くにいる別のモブに与えられる。"
+  },
+  "enchantment.mcdw.shockwave": {
+    "en": "Shockwave",
+    "en_changed": false,
+    "ja": "衝撃波"
+  },
+  "enchantment.mcdw.shockwave.desc": {
+    "en": "A chance to deal explosive damage in an area of 3 blocks.",
+    "en_changed": false,
+    "ja": "半径3ブロックの範囲に爆発ダメージを与える確率。"
+  },
+  "enchantment.mcdw.smiting": {
+    "en": "Smiting",
+    "en_changed": false,
+    "ja": "強打"
+  },
+  "enchantment.mcdw.smiting.desc": {
+    "en": "Deals AoE damage to Undead in an area of 3 blocks.",
+    "en_changed": false,
+    "ja": "半径3ブロックの範囲のアンデッドにダメージを与える。"
+  },
+  "enchantment.mcdw.soul_devourer": {
+    "en": "Soul Devourer",
+    "en_changed": false,
+    "ja": "魂喰らい"
+  },
+  "enchantment.mcdw.soul_devourer.desc": {
+    "en": "Multiplies XP gained from a kill.",
+    "en_changed": false,
+    "ja": "撃破で得られる経験値を倍増させる。"
+  },
+  "enchantment.mcdw.soul_siphon": {
+    "en": "Soul Siphon",
+    "en_changed": false,
+    "ja": "吸魂"
+  },
+  "enchantment.mcdw.soul_siphon.desc": {
+    "en": "A chance to gain extra XP from a kill.",
+    "en_changed": false,
+    "ja": "撃破時に追加の経験値を得る確率。"
+  },
+  "enchantment.mcdw.stunning": {
+    "en": "Stunning",
+    "en_changed": false,
+    "ja": "スタン"
+  },
+  "enchantment.mcdw.stunning.desc": {
+    "en": "Chance to nearly stop a target and cause nausea.",
+    "en_changed": false,
+    "ja": "対象をほぼ停止させ、吐き気状態にする確率。"
+  },
+  "enchantment.mcdw.swirling": {
+    "en": "Swirling",
+    "en_changed": false,
+    "ja": "旋風"
+  },
+  "enchantment.mcdw.swirling.desc": {
+    "en": "Chance to hit all entities in a 1.5 block radius around the user.",
+    "en_changed": false,
+    "ja": "使用者を中心とした半径1.5ブロック内の全ての対象に命中する確率。"
+  },
+  "enchantment.mcdw.tempo_theft": {
+    "en": "Tempo Theft",
+    "en_changed": false,
+    "ja": "テンポセフト"
+  },
+  "enchantment.mcdw.tempo_theft.desc": {
+    "en": "Steal speed from your target, slowing them and speeding yourself up.",
+    "en_changed": false,
+    "ja": "対象から速度を奪い、相手を遅くし自分を速くする。"
+  },
+  "enchantment.mcdw.thundering": {
+    "en": "Thundering",
+    "en_changed": false,
+    "ja": "雷"
+  },
+  "enchantment.mcdw.thundering.desc": {
+    "en": "Chance to summon a lightning bolt and damage entities in a range relative to the level.",
+    "en_changed": false,
+    "ja": "落雷を召喚し、レベルに応じた範囲の対象にダメージを与える確率。"
+  },
+  "enchantment.mcdw.void_shot": {
+    "en": "Void Shot",
+    "en_changed": false,
+    "ja": "虚無の攻撃"
+  },
+  "enchantment.mcdw.void_shot.desc": {
+    "en": "Chance to deal multiplicative damage based on level of enchantment.",
+    "en_changed": false,
+    "ja": "エンチャントのレベルに応じて乗算ダメージを与える。"
+  },
+  "enchantment.mcdw.void_strike": {
+    "en": "Void Strike",
+    "en_changed": false,
+    "ja": "虚無の攻撃"
+  },
+  "enchantment.mcdw.void_strike.desc": {
+    "en": "Chance to deal multiplicative damage based on level of enchantment.",
+    "en_changed": false,
+    "ja": "エンチャントのレベルに応じて乗算ダメージを与える。"
+  },
+  "enchantment.mcdw.weakening": {
+    "en": "Weakening",
+    "en_changed": false,
+    "ja": "弱体化"
+  },
+  "enchantment.mcdw.weakening.desc": {
+    "en": "Chance to spawn a weakness cloud around the target.",
+    "en_changed": false,
+    "ja": "対象の周囲に弱体化の雲を発生させる確率。"
+  },
+  "enchantment.mcdw.wild_rage": {
+    "en": "Wild Rage",
+    "en_changed": false,
+    "ja": "激怒"
+  },
+  "enchantment.mcdw.wild_rage.desc": {
+    "en": "Hitting an enemy has a chance to send it into a rage, making it hostile towards everyone.",
+    "en_changed": false,
+    "ja": "敵を攻撃すると、その敵を怒り状態にして全ての者に敵対させる確率。"
+  },
+  "item.mcdw.axe_anchor": {
+    "en": "Anchor",
+    "en_changed": false,
+    "ja": "イカリ"
+  },
+  "item.mcdw.axe_axe": {
+    "en": "Axe",
+    "en_changed": false,
+    "ja": "斧"
+  },
+  "item.mcdw.axe_encrusted_anchor": {
+    "en": "Encrusted Anchor",
+    "en_changed": false,
+    "ja": "エンクラステッド アンカー"
+  },
+  "item.mcdw.axe_firebrand": {
+    "en": "Firebrand",
+    "en_changed": false,
+    "ja": "ファイアブランド"
+  },
+  "item.mcdw.axe_highland": {
+    "en": "Highland Axe",
+    "en_changed": false,
+    "ja": "ハイランド アックス"
+  },
+  "item.mcdw.bow_ancient_bow": {
+    "en": "Ancient Bow",
+    "en_changed": false,
+    "ja": "エンシェント ボウ"
+  },
+  "item.mcdw.bow_bonebow": {
+    "en": "Bonebow",
+    "en_changed": false,
+    "ja": "ボーンボウ"
+  },
+  "item.mcdw.bow_bubble_bow": {
+    "en": "Bubble Bow",
+    "en_changed": false,
+    "ja": "バブルの弓"
+  },
+  "item.mcdw.bow_bubble_burster": {
+    "en": "Bubble Burster",
+    "en_changed": false,
+    "ja": "バブル バースター"
+  },
+  "item.mcdw.bow_burst_gale_bow": {
+    "en": "Burst Gale Bow",
+    "en_changed": false,
+    "ja": "バースト ゲイル ボウ"
+  },
+  "item.mcdw.bow_call_of_the_void": {
+    "en": "Call of the Void",
+    "en_changed": false,
+    "ja": "コール オブ ザ ボイド"
+  },
+  "item.mcdw.bow_echo_of_the_valley": {
+    "en": "Echo of the Valley",
+    "en_changed": false,
+    "ja": "エコー オブ ザ ヴァレー"
+  },
+  "item.mcdw.bow_elite_power_bow": {
+    "en": "Elite Power Bow",
+    "en_changed": false,
+    "ja": "エリート パワー ボウ"
+  },
+  "item.mcdw.bow_gloopy": {
+    "en": "Gloopy Bow",
+    "en_changed": false,
+    "ja": "ネバネバの弓"
+  },
+  "item.mcdw.bow_green_menace": {
+    "en": "The Green Menace",
+    "en_changed": false,
+    "ja": "グリーン メナス"
+  },
+  "item.mcdw.bow_guardian_bow": {
+    "en": "Guardian Bow",
+    "en_changed": false,
+    "ja": "ガーディアン ボウ"
+  },
+  "item.mcdw.bow_haunted_bow": {
+    "en": "Haunted Bow",
+    "en_changed": false,
+    "ja": "ハンテッド ボウ"
+  },
+  "item.mcdw.bow_hunters_promise": {
+    "en": "Hunter's Promise",
+    "en_changed": false,
+    "ja": "ハンターズ プロミス"
+  },
+  "item.mcdw.bow_hunting_bow": {
+    "en": "Hunting Bow",
+    "en_changed": false,
+    "ja": "狩人の弓"
+  },
+  "item.mcdw.bow_longbow": {
+    "en": "Longbow",
+    "en_changed": false,
+    "ja": "長弓"
+  },
+  "item.mcdw.bow_lost_souls": {
+    "en": "Bow of Lost Souls",
+    "en_changed": false,
+    "ja": "ボウ オブ ロスト ソウルズ"
+  },
+  "item.mcdw.bow_love_spell_bow": {
+    "en": "Love Spell Bow",
+    "en_changed": false,
+    "ja": "愛のスペル ボウ"
+  },
+  "item.mcdw.bow_masters_bow": {
+    "en": "Master's Bow",
+    "en_changed": false,
+    "ja": "マスターズ ボウ"
+  },
+  "item.mcdw.bow_mechanical_shortbow": {
+    "en": "Mechanical Shortbow",
+    "en_changed": false,
+    "ja": "メカニカル ショートボウ"
+  },
+  "item.mcdw.bow_nocturnal_bow": {
+    "en": "Nocturnal Bow",
+    "en_changed": false,
+    "ja": "ノクターナル ボウ"
+  },
+  "item.mcdw.bow_phantom_bow": {
+    "en": "Phantom Bow",
+    "en_changed": false,
+    "ja": "ファントム ボウ"
+  },
+  "item.mcdw.bow_pink_scoundrel": {
+    "en": "The Pink Scoundrel",
+    "en_changed": false,
+    "ja": "ピンク スコーンドレル"
+  },
+  "item.mcdw.bow_power_bow": {
+    "en": "Power Bow",
+    "en_changed": false,
+    "ja": "力の弓"
+  },
+  "item.mcdw.bow_purple_storm": {
+    "en": "The Purple Storm",
+    "en_changed": false,
+    "ja": "パープル ストーム"
+  },
+  "item.mcdw.bow_red_snake": {
+    "en": "Red Snake",
+    "en_changed": false,
+    "ja": "レッド スネーク"
+  },
+  "item.mcdw.bow_sabrewing": {
+    "en": "Sabrewing",
+    "en_changed": false,
+    "ja": "セイバーウィング"
+  },
+  "item.mcdw.bow_shivering_bow": {
+    "en": "Shivering Bow",
+    "en_changed": false,
+    "ja": "シバーリング ボウ"
+  },
+  "item.mcdw.bow_shortbow": {
+    "en": "Shortbow",
+    "en_changed": false,
+    "ja": "短弓"
+  },
+  "item.mcdw.bow_snow_bow": {
+    "en": "Snow Bow",
+    "en_changed": false,
+    "ja": "雪の弓"
+  },
+  "item.mcdw.bow_soul_bow": {
+    "en": "Soul Bow",
+    "en_changed": false,
+    "ja": "魂のボウ"
+  },
+  "item.mcdw.bow_sugar_rush": {
+    "en": "Sugar Rush",
+    "en_changed": false,
+    "ja": "シュガーラッシュ"
+  },
+  "item.mcdw.bow_trickbow": {
+    "en": "Trickbow",
+    "en_changed": false,
+    "ja": "トリックボウ"
+  },
+  "item.mcdw.bow_twin_bow": {
+    "en": "Twin Bow",
+    "en_changed": false,
+    "ja": "ツイン ボウ"
+  },
+  "item.mcdw.bow_twisting_vine_bow": {
+    "en": "Twisting Vine Bow",
+    "en_changed": false,
+    "ja": "ツタの弓"
+  },
+  "item.mcdw.bow_void_bow": {
+    "en": "Void Bow",
+    "en_changed": false,
+    "ja": "虚無の弓"
+  },
+  "item.mcdw.bow_web_bow": {
+    "en": "Webbed Bow",
+    "en_changed": false,
+    "ja": "ウェブボウ"
+  },
+  "item.mcdw.bow_weeping_vine_bow": {
+    "en": "Weeping Vine Bow",
+    "en_changed": false,
+    "ja": "ウィーピング ヴァイン ボウ"
+  },
+  "item.mcdw.bow_wind_bow": {
+    "en": "Wind Bow",
+    "en_changed": false,
+    "ja": "ウィンド ボウ"
+  },
+  "item.mcdw.bow_winters_touch": {
+    "en": "Winter's Touch",
+    "en_changed": false,
+    "ja": "ウィンターズ タッチ"
+  },
+  "item.mcdw.crossbow_auto_crossbow": {
+    "en": "Auto Crossbow",
+    "en_changed": false,
+    "ja": "オート クロスボウ"
+  },
+  "item.mcdw.crossbow_azure_seeker": {
+    "en": "Azure Seeker",
+    "en_changed": false,
+    "ja": "アズール シーカー"
+  },
+  "item.mcdw.crossbow_baby_crossbow": {
+    "en": "Baby Crossbow",
+    "en_changed": false,
+    "ja": "ベビー クロスボウ"
+  },
+  "item.mcdw.crossbow_burst_crossbow": {
+    "en": "Burst Crossbow",
+    "en_changed": false,
+    "ja": "バースト クロスボウ"
+  },
+  "item.mcdw.crossbow_butterfly_crossbow": {
+    "en": "Butterfly Crossbow",
+    "en_changed": false,
+    "ja": "バタフライ クロスボウ"
+  },
+  "item.mcdw.crossbow_cog_crossbow": {
+    "en": "Cog Crossbow",
+    "en_changed": false,
+    "ja": "コグ クロスボウ"
+  },
+  "item.mcdw.crossbow_corrupted_crossbow": {
+    "en": "Corrupted Crossbow",
+    "en_changed": false,
+    "ja": "コラプテッド クロスボウ"
+  },
+  "item.mcdw.crossbow_doom_crossbow": {
+    "en": "Doom Crossbow",
+    "en_changed": false,
+    "ja": "ドゥーム クロスボウ"
+  },
+  "item.mcdw.crossbow_dual_crossbow": {
+    "en": "Dual Crossbow",
+    "en_changed": false,
+    "ja": "デュアル クロスボウ"
+  },
+  "item.mcdw.crossbow_exploding_crossbow": {
+    "en": "Exploding Crossbow",
+    "en_changed": false,
+    "ja": "爆発のクロスボウ"
+  },
+  "item.mcdw.crossbow_feral_soul_crossbow": {
+    "en": "Feral Soul Crossbow",
+    "en_changed": false,
+    "ja": "フェラル ソウル クロスボウ"
+  },
+  "item.mcdw.crossbow_firebolt_thrower": {
+    "en": "Firebolt Thrower",
+    "en_changed": false,
+    "ja": "ファイアボルト スロワー"
+  },
+  "item.mcdw.crossbow_harp_crossbow": {
+    "en": "Harp Crossbow",
+    "en_changed": false,
+    "ja": "ハープ クロスボウ"
+  },
+  "item.mcdw.crossbow_harpoon_crossbow": {
+    "en": "Harpoon Crossbow",
+    "en_changed": false,
+    "ja": "ハープーン クロスボウ"
+  },
+  "item.mcdw.crossbow_heavy_crossbow": {
+    "en": "Heavy Crossbow",
+    "en_changed": false,
+    "ja": "ヘビー クロスボウ"
+  },
+  "item.mcdw.crossbow_imploding_crossbow": {
+    "en": "Imploding Crossbow",
+    "en_changed": false,
+    "ja": "インプロディング クロスボウ"
+  },
+  "item.mcdw.crossbow_lightning_harp_crossbow": {
+    "en": "Lightning Harp Crossbow",
+    "en_changed": false,
+    "ja": "輝く ハープ クロスボウ"
+  },
+  "item.mcdw.crossbow_nautical_crossbow": {
+    "en": "Nautical Crossbow",
+    "en_changed": false,
+    "ja": "ノーティカル クロスボウ"
+  },
+  "item.mcdw.crossbow_pride_of_the_piglins": {
+    "en": "Pride of the Piglins",
+    "en_changed": false,
+    "ja": "プライド オブ ザ ピグリンス"
+  },
+  "item.mcdw.crossbow_rapid_crossbow": {
+    "en": "Rapid Crossbow",
+    "en_changed": false,
+    "ja": "速射のクロスボウ"
+  },
+  "item.mcdw.crossbow_scatter_crossbow": {
+    "en": "Scatter Crossbow",
+    "en_changed": false,
+    "ja": "乱射のクロスボウ"
+  },
+  "item.mcdw.crossbow_shadow_crossbow": {
+    "en": "Shadow Crossbow",
+    "en_changed": false,
+    "ja": "影のクロスボウ"
+  },
+  "item.mcdw.crossbow_shrieking_crossbow": {
+    "en": "Shrieking Crossbow",
+    "en_changed": false,
+    "ja": "絶叫のクロスボウ"
+  },
+  "item.mcdw.crossbow_slayer_crossbow": {
+    "en": "Slayer Crossbow",
+    "en_changed": false,
+    "ja": "スレイヤー クロスボウ"
+  },
+  "item.mcdw.crossbow_soul_crossbow": {
+    "en": "Soul Crossbow",
+    "en_changed": false,
+    "ja": "魂のクロスボウ"
+  },
+  "item.mcdw.crossbow_soul_hunter_crossbow": {
+    "en": "Soul Hunter Crossbow",
+    "en_changed": false,
+    "ja": "魂のハンター クロスボウ"
+  },
+  "item.mcdw.crossbow_spellbound_crossbow": {
+    "en": "Spellbound Crossbow",
+    "en_changed": false,
+    "ja": "スペルバウンド クロスボウ"
+  },
+  "item.mcdw.crossbow_the_slicer": {
+    "en": "The Slicer",
+    "en_changed": false,
+    "ja": "ザ スライサー"
+  },
+  "item.mcdw.crossbow_veiled_crossbow": {
+    "en": "Veiled Crossbow",
+    "en_changed": false,
+    "ja": "ベイルド クロスボウ"
+  },
+  "item.mcdw.crossbow_voidcaller_crossbow": {
+    "en": "Voidcaller",
+    "en_changed": false,
+    "ja": "ボイドコーラー"
+  },
+  "item.mcdw.dagger_backstabber": {
+    "en": "Backstabber",
+    "en_changed": false,
+    "ja": "裏切りの刃"
+  },
+  "item.mcdw.dagger_chill_gale_knife": {
+    "en": "Chill Gale Knife",
+    "en_changed": false,
+    "ja": "チル ゲイル ナイフ"
+  },
+  "item.mcdw.dagger_dagger": {
+    "en": "Dagger",
+    "en_changed": false,
+    "ja": "ダガー"
+  },
+  "item.mcdw.dagger_fangs_of_frost": {
+    "en": "Fangs of Frost",
+    "en_changed": false,
+    "ja": "ファングス オブ フロスト"
+  },
+  "item.mcdw.dagger_moon": {
+    "en": "Moon Dagger",
+    "en_changed": false,
+    "ja": "ムーン ダガー"
+  },
+  "item.mcdw.dagger_resolute_tempest_knife": {
+    "en": "Resolute Tempest Knife",
+    "en_changed": false,
+    "ja": "リゾルト テンペスト ナイフ"
+  },
+  "item.mcdw.dagger_shear_dagger": {
+    "en": "Shear Dagger",
+    "en_changed": false,
+    "ja": "シアー ダガー"
+  },
+  "item.mcdw.dagger_swift_striker": {
+    "en": "Swift Striker",
+    "en_changed": false,
+    "ja": "スイフト ストライカー"
+  },
+  "item.mcdw.dagger_tempest_knife": {
+    "en": "Tempest Knife",
+    "en_changed": false,
+    "ja": "テンペスト ナイフ"
+  },
+  "item.mcdw.dagger_the_beginning": {
+    "en": "The Beginning",
+    "en_changed": false,
+    "ja": "ザ ビギニング"
+  },
+  "item.mcdw.dagger_the_end": {
+    "en": "The End",
+    "en_changed": false,
+    "ja": "ジ エンド"
+  },
+  "item.mcdw.dagger_void_touched_blade": {
+    "en": "Void Touched Blade",
+    "en_changed": false,
+    "ja": "虚無の力を帯びし刃"
+  },
+  "item.mcdw.double_axe_cursed": {
+    "en": "Cursed Axe",
+    "en_changed": false,
+    "ja": "呪いの斧"
+  },
+  "item.mcdw.double_axe_double": {
+    "en": "Double Axe",
+    "en_changed": false,
+    "ja": "両刃斧"
+  },
+  "item.mcdw.double_axe_whirlwind": {
+    "en": "Whirlwind",
+    "en_changed": false,
+    "ja": "ワールウィンド"
+  },
+  "item.mcdw.gauntlet_fighters_bindings": {
+    "en": "Fighter's Bindings",
+    "en_changed": false,
+    "ja": "闘士の締め具"
+  },
+  "item.mcdw.gauntlet_gauntlet": {
+    "en": "Gauntlet",
+    "en_changed": false,
+    "ja": "ガントレット"
+  },
+  "item.mcdw.gauntlet_maulers": {
+    "en": "Mauler",
+    "en_changed": false,
+    "ja": "モーラーズ"
+  },
+  "item.mcdw.gauntlet_soul_fists": {
+    "en": "Soul Fist",
+    "en_changed": false,
+    "ja": "ソウル フィスト"
+  },
+  "item.mcdw.glaive_cackling_broom": {
+    "en": "Cackling Broom",
+    "en_changed": false,
+    "ja": "笑いほうき"
+  },
+  "item.mcdw.glaive_glaive": {
+    "en": "Glaive",
+    "en_changed": false,
+    "ja": "グレイブ"
+  },
+  "item.mcdw.glaive_grave_bane": {
+    "en": "Grave Bane",
+    "en_changed": false,
+    "ja": "大いなる破滅"
+  },
+  "item.mcdw.glaive_venom_glaive": {
+    "en": "Venom Glaive",
+    "en_changed": false,
+    "ja": "ベノムグレイブ"
+  },
+  "item.mcdw.hammer_bone_cudgel": {
+    "en": "Bone Cudgel",
+    "en_changed": false,
+    "ja": "ボーン カッジェル"
+  },
+  "item.mcdw.hammer_boneclub": {
+    "en": "Boneclub",
+    "en_changed": false,
+    "ja": "ボーンクラブ"
+  },
+  "item.mcdw.hammer_bonehead": {
+    "en": "Bonehead Hammer",
+    "en_changed": false,
+    "ja": "ボーンヘッドハンマー"
+  },
+  "item.mcdw.hammer_flail": {
+    "en": "Flail",
+    "en_changed": false,
+    "ja": "フレイル"
+  },
+  "item.mcdw.hammer_gravity": {
+    "en": "Hammer of Gravity",
+    "en_changed": false,
+    "ja": "ハンマー オブ グラビティ"
+  },
+  "item.mcdw.hammer_great_hammer": {
+    "en": "Great Hammer",
+    "en_changed": false,
+    "ja": "グレート ハンマー"
+  },
+  "item.mcdw.hammer_mace": {
+    "en": "Mace",
+    "en_changed": false,
+    "ja": "メイス"
+  },
+  "item.mcdw.hammer_stormlander": {
+    "en": "Stormlander",
+    "en_changed": false,
+    "ja": "ストームランダー"
+  },
+  "item.mcdw.hammer_suns_grace": {
+    "en": "Sun's Grace",
+    "en_changed": false,
+    "ja": "サンズ グレイス"
+  },
+  "item.mcdw.item_bee_stinger": {
+    "en": "Bee Stinger",
+    "en_changed": false,
+    "ja": "ビー スティンガー"
+  },
+  "item.mcdw.item_bee_stinger.tooltip": {
+    "en": "The business end of the bee.",
+    "en_changed": false,
+    "ja": "ハチの武器の先端部分。"
+  },
+  "item.mcdw.item_bee_stinger.tooltip2": {
+    "en": "I feel like I could use this for something.",
+    "en_changed": false,
+    "ja": "何かに使えそうな気がする。"
+  },
+  "item.mcdw.moreinfo.tooltip": {
+    "en": "Hold [SHIFT] for more info",
+    "en_changed": false,
+    "ja": "[SHIFT]を押しっぱなしで詳細情報を表示"
+  },
+  "item.mcdw.pick_diamond_pickaxe_var": {
+    "en": "Diamond Pickaxe",
+    "en_changed": false,
+    "ja": "ダイヤモンドのツルハシ"
+  },
+  "item.mcdw.pick_hailing_pinnacle": {
+    "en": "Hailing Pinnacle",
+    "en_changed": false,
+    "ja": "ヘイリング ピナクル"
+  },
+  "item.mcdw.pick_howling_pick": {
+    "en": "Howling Pick",
+    "en_changed": false,
+    "ja": "ハウリング ピック"
+  },
+  "item.mcdw.pick_mountaineer_pick": {
+    "en": "Mountaineer Pick",
+    "en_changed": false,
+    "ja": "マウンテニアズ ピック"
+  },
+  "item.mcdw.scythe_frost_scythe": {
+    "en": "Frost Scythe",
+    "en_changed": false,
+    "ja": "フロストサイス"
+  },
+  "item.mcdw.scythe_jailors_scythe": {
+    "en": "Jailor's Scythe",
+    "en_changed": false,
+    "ja": "看守のサイス"
+  },
+  "item.mcdw.scythe_skull_scythe": {
+    "en": "Skull Scythe",
+    "en_changed": false,
+    "ja": "スカルの大鎌"
+  },
+  "item.mcdw.scythe_soul_scythe": {
+    "en": "Soul Scythe",
+    "en_changed": false,
+    "ja": "魂のサイス"
+  },
+  "item.mcdw.shield_royal_guard": {
+    "en": "Royal Guard Shield",
+    "en_changed": false,
+    "ja": "ロイヤルガード シールド"
+  },
+  "item.mcdw.shield_tower_guard": {
+    "en": "Tower Guard Shield",
+    "en_changed": false,
+    "ja": "タワーガード シールド"
+  },
+  "item.mcdw.shield_vanguard": {
+    "en": "Vanguard Shield",
+    "en_changed": false,
+    "ja": "ヴァンガード シールド"
+  },
+  "item.mcdw.sickle_last_laugh_gold": {
+    "en": "The Last Laugh",
+    "en_changed": false,
+    "ja": "ラスト ラーフ"
+  },
+  "item.mcdw.sickle_last_laugh_silver": {
+    "en": "The Last Laugh",
+    "en_changed": false,
+    "ja": "ラスト ラーフ"
+  },
+  "item.mcdw.sickle_nightmares_bite": {
+    "en": "Nightmare's Bite",
+    "en_changed": false,
+    "ja": "ナイトメアズ バイト"
+  },
+  "item.mcdw.sickle_sickle": {
+    "en": "Sickle",
+    "en_changed": false,
+    "ja": "鎌"
+  },
+  "item.mcdw.soul_dagger_eternal_knife": {
+    "en": "Eternal Knife",
+    "en_changed": false,
+    "ja": "不滅のナイフ"
+  },
+  "item.mcdw.soul_dagger_soul_knife": {
+    "en": "Soul Knife",
+    "en_changed": false,
+    "ja": "魂のナイフ"
+  },
+  "item.mcdw.soul_dagger_truthseeker": {
+    "en": "Truthseeker",
+    "en_changed": false,
+    "ja": "トゥルースシーカー"
+  },
+  "item.mcdw.spear_fortune": {
+    "en": "Fortune Spear",
+    "en_changed": false,
+    "ja": "フォーチュン スピアー"
+  },
+  "item.mcdw.spear_spear": {
+    "en": "Spear",
+    "en_changed": false,
+    "ja": "槍"
+  },
+  "item.mcdw.spear_whispering_spear": {
+    "en": "Whispering Spear",
+    "en_changed": false,
+    "ja": "ウィスパリング スピアー"
+  },
+  "item.mcdw.staff_battlestaff": {
+    "en": "Battlestaff",
+    "en_changed": false,
+    "ja": "バトルスタッフ"
+  },
+  "item.mcdw.staff_battlestaff_of_terror": {
+    "en": "Battlestaff of Terror",
+    "en_changed": false,
+    "ja": "バトルスタッフ オブ テラー"
+  },
+  "item.mcdw.staff_growing_staff": {
+    "en": "Growing Staff",
+    "en_changed": false,
+    "ja": "グロウイング スタッフ"
+  },
+  "item.mcdw.sword_beestinger": {
+    "en": "Bee Stinger",
+    "en_changed": false,
+    "ja": "ビー スティンガー"
+  },
+  "item.mcdw.sword_broadsword": {
+    "en": "Broadsword",
+    "en_changed": false,
+    "ja": "ブロード ソード"
+  },
+  "item.mcdw.sword_broken_sawblade": {
+    "en": "Broken Sawblade",
+    "en_changed": false,
+    "ja": "壊れたソーブレード"
+  },
+  "item.mcdw.sword_claymore": {
+    "en": "Claymore",
+    "en_changed": false,
+    "ja": "クレイモア"
+  },
+  "item.mcdw.sword_coral_blade": {
+    "en": "Coral Blade",
+    "en_changed": false,
+    "ja": "サンゴのブレード"
+  },
+  "item.mcdw.sword_cutlass": {
+    "en": "Cutlass",
+    "en_changed": false,
+    "ja": "カトラス"
+  },
+  "item.mcdw.sword_dancers_sword": {
+    "en": "Dancer's Sword",
+    "en_changed": false,
+    "ja": "ダンサーズ ソード"
+  },
+  "item.mcdw.sword_dark_katana": {
+    "en": "Dark Katana",
+    "en_changed": false,
+    "ja": "ダーク カタナ"
+  },
+  "item.mcdw.sword_diamond_sword_var": {
+    "en": "Diamond Sword",
+    "en_changed": false,
+    "ja": "ダイヤモンドの剣"
+  },
+  "item.mcdw.sword_freezing_foil": {
+    "en": "Freezing Foil",
+    "en_changed": false,
+    "ja": "フリージング フォイル"
+  },
+  "item.mcdw.sword_frost_slayer": {
+    "en": "Frost Slayer",
+    "en_changed": false,
+    "ja": "フロスト スレイヤー"
+  },
+  "item.mcdw.sword_great_axeblade": {
+    "en": "Great Axeblade",
+    "en_changed": false,
+    "ja": "グレート アックスブレード"
+  },
+  "item.mcdw.sword_hawkbrand": {
+    "en": "Hawkbrand",
+    "en_changed": false,
+    "ja": "ホークブランド"
+  },
+  "item.mcdw.sword_heartstealer": {
+    "en": "Heartstealer",
+    "en_changed": false,
+    "ja": "ハートスティーラー"
+  },
+  "item.mcdw.sword_iron_sword_var": {
+    "en": "Sword",
+    "en_changed": false,
+    "ja": "剣"
+  },
+  "item.mcdw.sword_katana": {
+    "en": "Katana",
+    "en_changed": false,
+    "ja": "刀"
+  },
+  "item.mcdw.sword_masters_katana": {
+    "en": "Master's Katana",
+    "en_changed": false,
+    "ja": "マスターズ カタナ"
+  },
+  "item.mcdw.sword_mechanized_sawblade": {
+    "en": "Mechanized Sawblade",
+    "en_changed": false,
+    "ja": "メカナイズド ソーブレード"
+  },
+  "item.mcdw.sword_nameless_blade": {
+    "en": "Nameless Blade",
+    "en_changed": false,
+    "ja": "ネームレス ブレード"
+  },
+  "item.mcdw.sword_obsidian_claymore": {
+    "en": "Obsidian Claymore",
+    "en_changed": false,
+    "ja": "黒曜石クレイモア"
+  },
+  "item.mcdw.sword_rapier": {
+    "en": "Rapier",
+    "en_changed": false,
+    "ja": "レイピア"
+  },
+  "item.mcdw.sword_sinister": {
+    "en": "Sinister Sword",
+    "en_changed": false,
+    "ja": "シニスター ソード"
+  },
+  "item.mcdw.sword_sparkler": {
+    "en": "Sparkler",
+    "en_changed": false,
+    "ja": "手持ち花火"
+  },
+  "item.mcdw.sword_sponge_striker": {
+    "en": "Sponge Striker",
+    "en_changed": false,
+    "ja": "スポンジ ストライカー"
+  },
+  "item.mcdw.sword_the_starless_night": {
+    "en": "The Starless Night",
+    "en_changed": false,
+    "ja": "ザ スターレス ナイト"
+  },
+  "item.mcdw.whip_vine_whip": {
+    "en": "Vine Whip",
+    "en_changed": false,
+    "ja": "ヴァイン ホイップ"
+  },
+  "item.mcdw.whip_whip": {
+    "en": "Whip",
+    "en_changed": false,
+    "ja": "鞭"
+  },
+  "itemGroup.mcdw.enchantments": {
+    "en": "MC Dungeons Weapons (Enchantments)",
+    "en_changed": false,
+    "ja": "MC Dungeons Weapons（エンチャント）"
+  },
+  "itemGroup.mcdw.weapons/melee": {
+    "en": "MC Dungeons Weapons (Melee)",
+    "en_changed": false,
+    "ja": "MC Dungeons Weapons（近接武器）"
+  },
+  "itemGroup.mcdw.weapons/ranged": {
+    "en": "MC Dungeons Weapons (Ranged)",
+    "en_changed": false,
+    "ja": "MC Dungeons Weapons（遠隔武器）"
+  },
+  "itemGroup.mcdw.weapons/shields": {
+    "en": "MC Dungeons Weapons (Shields)",
+    "en_changed": false,
+    "ja": "MC Dungeons Weapons（盾）"
+  },
+  "subtitles.mcdw.echo_sound": {
+    "en": "Echo Enchantment Slashing",
+    "en_changed": false,
+    "ja": "エコーのエンチャントが斬りつける"
+  },
+  "tooltip_ench_item.mcdw.hunters_promise_1": {
+    "en": "Hunter's Companion",
+    "en_changed": false,
+    "ja": "ハンターズ コンパニオン"
+  },
+  "tooltip_info_item.mcdw.anchor_1": {
+    "en": "Those strong enough to wield",
+    "en_changed": false,
+    "ja": "戦場でイカリを振るえるほど"
+  },
+  "tooltip_info_item.mcdw.anchor_2": {
+    "en": "the Anchor in battle follow",
+    "en_changed": false,
+    "ja": "強き者たちは、伝説の"
+  },
+  "tooltip_info_item.mcdw.anchor_3": {
+    "en": "the tradition of legendary",
+    "en_changed": false,
+    "ja": "船乗り戦士たちの伝統を"
+  },
+  "tooltip_info_item.mcdw.anchor_4": {
+    "en": "seafaring warriors.",
+    "en_changed": false,
+    "ja": "受け継いでいる。"
+  },
+  "tooltip_info_item.mcdw.ancient_bow_1": {
+    "en": "The Ancient Bow is still as sprightly",
+    "en_changed": false,
+    "ja": "エンシェント ボウは、初めて"
+  },
+  "tooltip_info_item.mcdw.ancient_bow_2": {
+    "en": "as the day it was first strung.",
+    "en_changed": false,
+    "ja": "弦を張られた日と変わらず今も元気だ。"
+  },
+  "tooltip_info_item.mcdw.auto_crossbow_1": {
+    "en": "The Arch-Illager said the design",
+    "en_changed": false,
+    "ja": "アーチイリジャーは、この強力な"
+  },
+  "tooltip_info_item.mcdw.auto_crossbow_2": {
+    "en": "for this powerful crossbow came",
+    "en_changed": false,
+    "ja": "クロスボウの設計図が幻視の"
+  },
+  "tooltip_info_item.mcdw.auto_crossbow_3": {
+    "en": "to him in a vision.",
+    "en_changed": false,
+    "ja": "中で降りてきたと語った。"
+  },
+  "tooltip_info_item.mcdw.axe_1": {
+    "en": "The axe is an effective",
+    "en_changed": false,
+    "ja": "斧は効果的な"
+  },
+  "tooltip_info_item.mcdw.axe_2": {
+    "en": "weapon, favored by the",
+    "en_changed": false,
+    "ja": "武器で、容赦なき"
+  },
+  "tooltip_info_item.mcdw.axe_3": {
+    "en": "relentless Vindicators",
+    "en_changed": false,
+    "ja": "ヴィンディケーターたちに"
+  },
+  "tooltip_info_item.mcdw.axe_4": {
+    "en": "of the Arch-Illager's",
+    "en_changed": false,
+    "ja": "アーチイリジャーの軍勢で"
+  },
+  "tooltip_info_item.mcdw.axe_5": {
+    "en": "army.",
+    "en_changed": false,
+    "ja": "好んで使われる。"
+  },
+  "tooltip_info_item.mcdw.azure_seeker_1": {
+    "en": "If the color blue had a sound,",
+    "en_changed": false,
+    "ja": "もし青色に音があるとしたら、"
+  },
+  "tooltip_info_item.mcdw.azure_seeker_2": {
+    "en": "it would be shots fired by",
+    "en_changed": false,
+    "ja": "それはアズール シーカーが放つ"
+  },
+  "tooltip_info_item.mcdw.azure_seeker_3": {
+    "en": "the Azure Seeker.",
+    "en_changed": false,
+    "ja": "射撃音そのものだろう。"
+  },
+  "tooltip_info_item.mcdw.baby_crossbow_1": {
+    "en": "While some discuss the cute",
+    "en_changed": false,
+    "ja": "可愛らしいベビー クロスボウについて"
+  },
+  "tooltip_info_item.mcdw.baby_crossbow_2": {
+    "en": "Baby Crossbow,these deadly weapons",
+    "en_changed": false,
+    "ja": "語る者もいるが、この致命的な武器は"
+  },
+  "tooltip_info_item.mcdw.baby_crossbow_3": {
+    "en": "grow into heavy hitters.",
+    "en_changed": false,
+    "ja": "強力な一撃を放つまでに成長する。"
+  },
+  "tooltip_info_item.mcdw.backstabber_1": {
+    "en": "The preferred blade of thieves",
+    "en_changed": false,
+    "ja": "盗賊や暗殺者に好まれる刃、"
+  },
+  "tooltip_info_item.mcdw.backstabber_2": {
+    "en": "and assassins, the Backstabber",
+    "en_changed": false,
+    "ja": "裏切りの刃は、あらゆる"
+  },
+  "tooltip_info_item.mcdw.backstabber_3": {
+    "en": "is a must for any rogue's pack.",
+    "en_changed": false,
+    "ja": "ならず者の装備に欠かせない。"
+  },
+  "tooltip_info_item.mcdw.battlestaff_1": {
+    "en": "The battlestaff is a perfectly",
+    "en_changed": false,
+    "ja": "バトルスタッフは完璧に"
+  },
+  "tooltip_info_item.mcdw.battlestaff_2": {
+    "en": "balanced staff that is ready",
+    "en_changed": false,
+    "ja": "均衡の取れた杖で、"
+  },
+  "tooltip_info_item.mcdw.battlestaff_3": {
+    "en": "for any battle.",
+    "en_changed": false,
+    "ja": "あらゆる戦いに備えている。"
+  },
+  "tooltip_info_item.mcdw.battlestaff_of_terror_1": {
+    "en": "This staff overwhelms its",
+    "en_changed": false,
+    "ja": "この杖は戦いにおいて"
+  },
+  "tooltip_info_item.mcdw.battlestaff_of_terror_2": {
+    "en": "target in battle to",
+    "en_changed": false,
+    "ja": "対象を圧倒し、"
+  },
+  "tooltip_info_item.mcdw.battlestaff_of_terror_3": {
+    "en": "explosive effect.",
+    "en_changed": false,
+    "ja": "爆発的な効果をもたらす。"
+  },
+  "tooltip_info_item.mcdw.beestinger_1": {
+    "en": "The Bee Stinger, a swift blade",
+    "en_changed": false,
+    "ja": "ハチの針に着想を得たこの"
+  },
+  "tooltip_info_item.mcdw.beestinger_2": {
+    "en": "inspired by a bee's barb, can",
+    "en_changed": false,
+    "ja": "素早い刃、ビー スティンガーは"
+  },
+  "tooltip_info_item.mcdw.beestinger_3": {
+    "en": "draw friendly bees into the",
+    "en_changed": false,
+    "ja": "友好的なハチたちを戦いに"
+  },
+  "tooltip_info_item.mcdw.beestinger_4": {
+    "en": "fray to fight alongside you.",
+    "en_changed": false,
+    "ja": "呼び寄せて共に戦わせられる。"
+  },
+  "tooltip_info_item.mcdw.bone_cudgel_1": {
+    "en": "The Bone Cudgel is old enough to be",
+    "en_changed": false,
+    "ja": "ボーン カッジェルは古の秘宝と"
+  },
+  "tooltip_info_item.mcdw.bone_cudgel_2": {
+    "en": "considered an ancient treasure, but",
+    "en_changed": false,
+    "ja": "呼べるほど古いが、"
+  },
+  "tooltip_info_item.mcdw.bone_cudgel_3": {
+    "en": "still menacing even by modern standards.",
+    "en_changed": false,
+    "ja": "現代の基準でも今なお脅威的だ。"
+  },
+  "tooltip_info_item.mcdw.bonebow_1": {
+    "en": "The Bonebow is the pride of Pumpkin",
+    "en_changed": false,
+    "ja": "ボーンボウはパンプキン"
+  },
+  "tooltip_info_item.mcdw.bonebow_2": {
+    "en": "Pastures, crafted within the walls",
+    "en_changed": false,
+    "ja": "パスチャーの誇りであり、"
+  },
+  "tooltip_info_item.mcdw.bonebow_3": {
+    "en": "of their humble village.",
+    "en_changed": false,
+    "ja": "その質素な村の壁の中で作られた。"
+  },
+  "tooltip_info_item.mcdw.boneclub_1": {
+    "en": "Those who wield a Boneclub prefer a less",
+    "en_changed": false,
+    "ja": "ボーンクラブを扱う者は、"
+  },
+  "tooltip_info_item.mcdw.boneclub_2": {
+    "en": "subtle approach to problem-solving.",
+    "en_changed": false,
+    "ja": "問題解決に繊細さを求めない。"
+  },
+  "tooltip_info_item.mcdw.bonehead_1": {
+    "en": "Fashioned in the likeness of a",
+    "en_changed": false,
+    "ja": "見慣れた敵の姿を"
+  },
+  "tooltip_info_item.mcdw.bonehead_2": {
+    "en": "familiar fow, this hammer pulls",
+    "en_changed": false,
+    "ja": "模して作られたこの"
+  },
+  "tooltip_info_item.mcdw.bonehead_3": {
+    "en": "your opponents towards their",
+    "en_changed": false,
+    "ja": "ハンマーは、敵を"
+  },
+  "tooltip_info_item.mcdw.bonehead_4": {
+    "en": "doom.",
+    "en_changed": false,
+    "ja": "破滅へと引き寄せる。"
+  },
+  "tooltip_info_item.mcdw.broadsword_1": {
+    "en": "Only those with the strength",
+    "en_changed": false,
+    "ja": "チャンピオンの力と"
+  },
+  "tooltip_info_item.mcdw.broadsword_2": {
+    "en": "of a champion and the heart",
+    "en_changed": false,
+    "ja": "英雄の心を併せ持つ者だけが"
+  },
+  "tooltip_info_item.mcdw.broadsword_3": {
+    "en": "of a hero can carry this",
+    "en_changed": false,
+    "ja": "この巨大な刃を"
+  },
+  "tooltip_info_item.mcdw.broadsword_4": {
+    "en": "massive blade.",
+    "en_changed": false,
+    "ja": "扱うことができる。"
+  },
+  "tooltip_info_item.mcdw.broken_sawblade_1": {
+    "en": "The Broken Sawblade has been",
+    "en_changed": false,
+    "ja": "壊れたソーブレードは"
+  },
+  "tooltip_info_item.mcdw.broken_sawblade_2": {
+    "en": "ravaged by time, but it still",
+    "en_changed": false,
+    "ja": "時の流れに荒らされてきたが、"
+  },
+  "tooltip_info_item.mcdw.broken_sawblade_3": {
+    "en": "does considerable damage.",
+    "en_changed": false,
+    "ja": "それでも大きなダメージを与える。"
+  },
+  "tooltip_info_item.mcdw.bubble_bow_1": {
+    "en": "Let your troubles float away",
+    "en_changed": false,
+    "ja": "バブルの弓で、悩みごとを"
+  },
+  "tooltip_info_item.mcdw.bubble_bow_2": {
+    "en": "with the Bubble Bow, which",
+    "en_changed": false,
+    "ja": "泡と共に流してしまおう。"
+  },
+  "tooltip_info_item.mcdw.bubble_bow_3": {
+    "en": "seals your target in a bubble",
+    "en_changed": false,
+    "ja": "チャージショットで"
+  },
+  "tooltip_info_item.mcdw.bubble_bow_4": {
+    "en": "on a charged shot.",
+    "en_changed": false,
+    "ja": "標的を泡に閉じ込める。"
+  },
+  "tooltip_info_item.mcdw.bubble_burster_1": {
+    "en": "The Bubble Burster creates a",
+    "en_changed": false,
+    "ja": "バブル バースターは、"
+  },
+  "tooltip_info_item.mcdw.bubble_burster_2": {
+    "en": "chain effect of bubble trouble",
+    "en_changed": false,
+    "ja": "敵に泡の連鎖反応を"
+  },
+  "tooltip_info_item.mcdw.bubble_burster_3": {
+    "en": "for your enemies.",
+    "en_changed": false,
+    "ja": "巻き起こす。"
+  },
+  "tooltip_info_item.mcdw.burst_crossbow_1": {
+    "en": "A tactical crossbow favored by warriors",
+    "en_changed": false,
+    "ja": "戦士やハンターに等しく"
+  },
+  "tooltip_info_item.mcdw.burst_crossbow_2": {
+    "en": "and hunters alike, the Burst Crossbow",
+    "en_changed": false,
+    "ja": "好まれる戦術的クロスボウ、"
+  },
+  "tooltip_info_item.mcdw.burst_crossbow_3": {
+    "en": "is a powerful tool for any hero.",
+    "en_changed": false,
+    "ja": "バースト クロスボウはあらゆる英雄の強力な道具である。"
+  },
+  "tooltip_info_item.mcdw.burst_gale_bow_1": {
+    "en": "A bow infused with the force",
+    "en_changed": false,
+    "ja": "一瞬で吹き荒れる、"
+  },
+  "tooltip_info_item.mcdw.burst_gale_bow_2": {
+    "en": "of a rolling wind which can",
+    "en_changed": false,
+    "ja": "渦巻く風の力が"
+  },
+  "tooltip_info_item.mcdw.burst_gale_bow_3": {
+    "en": "flare up in an instant.",
+    "en_changed": false,
+    "ja": "込められた弓。"
+  },
+  "tooltip_info_item.mcdw.butterfly_crossbow_1": {
+    "en": "This crossbow moves faster than",
+    "en_changed": false,
+    "ja": "このクロスボウは飛翔する翼よりも"
+  },
+  "tooltip_info_item.mcdw.butterfly_crossbow_2": {
+    "en": "wings in flight and strikes down",
+    "en_changed": false,
+    "ja": "速く動き、敵がボルトに気付く前に"
+  },
+  "tooltip_info_item.mcdw.butterfly_crossbow_3": {
+    "en": "enemies before they see the bolt.",
+    "en_changed": false,
+    "ja": "打ち倒す。"
+  },
+  "tooltip_info_item.mcdw.cackling_broom_1": {
+    "en": "Sweep your enemies off their feet",
+    "en_changed": false,
+    "ja": "カッキング ブルームで"
+  },
+  "tooltip_info_item.mcdw.cackling_broom_2": {
+    "en": "with the Cackling Broom.",
+    "en_changed": false,
+    "ja": "敵の足元をすくおう。"
+  },
+  "tooltip_info_item.mcdw.call_of_the_void_1": {
+    "en": "You can feel the Void whispering",
+    "en_changed": false,
+    "ja": "この弓の奥深くから、"
+  },
+  "tooltip_info_item.mcdw.call_of_the_void_2": {
+    "en": "from deep within this bow, but",
+    "en_changed": false,
+    "ja": "ヴォイドがささやきかけて"
+  },
+  "tooltip_info_item.mcdw.call_of_the_void_3": {
+    "en": "behind that sound is another voice",
+    "en_changed": false,
+    "ja": "くるのを感じる。しかしその音の"
+  },
+  "tooltip_info_item.mcdw.call_of_the_void_4": {
+    "en": "in the darkness.",
+    "en_changed": false,
+    "ja": "背後には、闇の中の別の声がある。"
+  },
+  "tooltip_info_item.mcdw.chill_gale_knife_1": {
+    "en": "Created from the never-melting ice",
+    "en_changed": false,
+    "ja": "山頂で決して溶けることのない"
+  },
+  "tooltip_info_item.mcdw.chill_gale_knife_2": {
+    "en": "atop the mountain peaks, this",
+    "en_changed": false,
+    "ja": "氷から作られたこのナイフは、"
+  },
+  "tooltip_info_item.mcdw.chill_gale_knife_3": {
+    "en": "knife is forever icy to the touch.",
+    "en_changed": false,
+    "ja": "触れると常に凍てついている。"
+  },
+  "tooltip_info_item.mcdw.claymore_1": {
+    "en": "A massive sword that seems",
+    "en_changed": false,
+    "ja": "見た目には信じられないほど"
+  },
+  "tooltip_info_item.mcdw.claymore_2": {
+    "en": "impossibly heavy yet rests",
+    "en_changed": false,
+    "ja": "重そうだが、正義の戦士の"
+  },
+  "tooltip_info_item.mcdw.claymore_3": {
+    "en": "easily in a just warrior's",
+    "en_changed": false,
+    "ja": "手には軽々と収まる"
+  },
+  "tooltip_info_item.mcdw.claymore_4": {
+    "en": "hands.",
+    "en_changed": false,
+    "ja": "巨大な剣。"
+  },
+  "tooltip_info_item.mcdw.cog_crossbow_1": {
+    "en": "The gears of this ancient Cog",
+    "en_changed": false,
+    "ja": "この古のコグ クロスボウの"
+  },
+  "tooltip_info_item.mcdw.cog_crossbow_2": {
+    "en": "Crossbow still turn up smoothly,",
+    "en_changed": false,
+    "ja": "歯車は今も滑らかに回り、"
+  },
+  "tooltip_info_item.mcdw.cog_crossbow_3": {
+    "en": "making it a reliable weapon choice",
+    "en_changed": false,
+    "ja": "今日に至るまで信頼できる"
+  },
+  "tooltip_info_item.mcdw.cog_crossbow_4": {
+    "en": "to this day.",
+    "en_changed": false,
+    "ja": "武器の選択肢となっている。"
+  },
+  "tooltip_info_item.mcdw.coral_blade_1": {
+    "en": "The Coral Blade cuts through",
+    "en_changed": false,
+    "ja": "サンゴのブレードは、"
+  },
+  "tooltip_info_item.mcdw.coral_blade_2": {
+    "en": "enemies with stinging",
+    "en_changed": false,
+    "ja": "刺すような正確さで"
+  },
+  "tooltip_info_item.mcdw.coral_blade_3": {
+    "en": "accuracy.",
+    "en_changed": false,
+    "ja": "敵を切り裂く。"
+  },
+  "tooltip_info_item.mcdw.corrupted_crossbow_1": {
+    "en": "This crossbow has a subtle yet",
+    "en_changed": false,
+    "ja": "このクロスボウは、盗賊や"
+  },
+  "tooltip_info_item.mcdw.corrupted_crossbow_2": {
+    "en": "corrupting power that is suitable",
+    "en_changed": false,
+    "ja": "俊敏な戦士に等しく適した"
+  },
+  "tooltip_info_item.mcdw.corrupted_crossbow_3": {
+    "en": "for thieves and nimble warriors alike.",
+    "en_changed": false,
+    "ja": "微妙ながらも腐敗した力を持つ。"
+  },
+  "tooltip_info_item.mcdw.cursed_1": {
+    "en": "This cursed, poisonous axe",
+    "en_changed": false,
+    "ja": "この呪われた毒の斧は、"
+  },
+  "tooltip_info_item.mcdw.cursed_2": {
+    "en": "leaves their victims sick",
+    "en_changed": false,
+    "ja": "ほんの一かすり傷でも"
+  },
+  "tooltip_info_item.mcdw.cursed_3": {
+    "en": "for years with just a single",
+    "en_changed": false,
+    "ja": "犠牲者を何年も"
+  },
+  "tooltip_info_item.mcdw.cursed_4": {
+    "en": "scratch.",
+    "en_changed": false,
+    "ja": "病に苦しめる。"
+  },
+  "tooltip_info_item.mcdw.cutlass_1": {
+    "en": "This curved blade, wielded by the",
+    "en_changed": false,
+    "ja": "スクイッドコーストの戦士たちが"
+  },
+  "tooltip_info_item.mcdw.cutlass_2": {
+    "en": "warriors of the Squid Coast,",
+    "en_changed": false,
+    "ja": "振るうこの湾曲した刃は、"
+  },
+  "tooltip_info_item.mcdw.cutlass_3": {
+    "en": "requires a steady hand in battle.",
+    "en_changed": false,
+    "ja": "戦いにおいて確かな腕を要する。"
+  },
+  "tooltip_info_item.mcdw.dagger_1": {
+    "en": "Daggers are the weapon of",
+    "en_changed": false,
+    "ja": "ダガーは臆病者の武器だと"
+  },
+  "tooltip_info_item.mcdw.dagger_2": {
+    "en": "cravens - or so folk say.",
+    "en_changed": false,
+    "ja": "――そう人は言う。"
+  },
+  "tooltip_info_item.mcdw.dancers_sword_1": {
+    "en": "Warriors who view battle as a dance",
+    "en_changed": false,
+    "ja": "戦いを死との踊りと見なす戦士は、"
+  },
+  "tooltip_info_item.mcdw.dancers_sword_2": {
+    "en": "with death prefer double-bladed swords.",
+    "en_changed": false,
+    "ja": "双剣を好んで用いる。"
+  },
+  "tooltip_info_item.mcdw.dark_katana_1": {
+    "en": "A blade that will not rest until",
+    "en_changed": false,
+    "ja": "戦いに勝利するまで"
+  },
+  "tooltip_info_item.mcdw.dark_katana_2": {
+    "en": "the battle has been won.",
+    "en_changed": false,
+    "ja": "決して休まぬ刃。"
+  },
+  "tooltip_info_item.mcdw.diamond_pickaxe_var_1": {
+    "en": "Diamond is one of the most durable",
+    "en_changed": false,
+    "ja": "ダイヤモンドは最も"
+  },
+  "tooltip_info_item.mcdw.diamond_pickaxe_var_2": {
+    "en": "materials making it an excellent",
+    "en_changed": false,
+    "ja": "丈夫な素材の一つで、"
+  },
+  "tooltip_info_item.mcdw.diamond_pickaxe_var_3": {
+    "en": "choice for a pickaxe.",
+    "en_changed": false,
+    "ja": "つるはしに最適だ。"
+  },
+  "tooltip_info_item.mcdw.diamond_sword_var_1": {
+    "en": "The Diamond Sword is the true",
+    "en_changed": false,
+    "ja": "ダイヤモンドの剣こそ、"
+  },
+  "tooltip_info_item.mcdw.diamond_sword_var_2": {
+    "en": "mark of a hero and an",
+    "en_changed": false,
+    "ja": "真の英雄と"
+  },
+  "tooltip_info_item.mcdw.diamond_sword_var_3": {
+    "en": "accomplished adventurer.",
+    "en_changed": false,
+    "ja": "熟練の冒険者の証だ。"
+  },
+  "tooltip_info_item.mcdw.doom_crossbow_1": {
+    "en": "Many thought that the Doom Crossbow",
+    "en_changed": false,
+    "ja": "多くの者がドゥーム クロスボウを"
+  },
+  "tooltip_info_item.mcdw.doom_crossbow_2": {
+    "en": "was just a myth, but this time",
+    "en_changed": false,
+    "ja": "ただの神話だと思っていたが、"
+  },
+  "tooltip_info_item.mcdw.doom_crossbow_3": {
+    "en": "the rumors turned out to be true.",
+    "en_changed": false,
+    "ja": "今回はその噂が真実だと判明した。"
+  },
+  "tooltip_info_item.mcdw.double_1": {
+    "en": "A devastating weapon fit for",
+    "en_changed": false,
+    "ja": "野蛮な戦士にふさわしい"
+  },
+  "tooltip_info_item.mcdw.double_2": {
+    "en": "barbaric fighters.",
+    "en_changed": false,
+    "ja": "壊滅的な武器。"
+  },
+  "tooltip_info_item.mcdw.dual_crossbow_1": {
+    "en": "Dual crossbows are the perfect choice",
+    "en_changed": false,
+    "ja": "デュアル クロスボウは、"
+  },
+  "tooltip_info_item.mcdw.dual_crossbow_2": {
+    "en": "for a warrior with quick reflexes in",
+    "en_changed": false,
+    "ja": "目まぐるしい戦いにおいて"
+  },
+  "tooltip_info_item.mcdw.dual_crossbow_3": {
+    "en": "a fast-paced battle.",
+    "en_changed": false,
+    "ja": "俊敏な反射神経を持つ戦士に最適な選択肢だ。"
+  },
+  "tooltip_info_item.mcdw.echo_of_the_valley_1": {
+    "en": "This bow calls upon the twisting",
+    "en_changed": false,
+    "ja": "この弓は、初めて弦を"
+  },
+  "tooltip_info_item.mcdw.echo_of_the_valley_2": {
+    "en": "winds of the hidden valley where",
+    "en_changed": false,
+    "ja": "張られた隠れた渓谷の"
+  },
+  "tooltip_info_item.mcdw.echo_of_the_valley_3": {
+    "en": "it was first strung.",
+    "en_changed": false,
+    "ja": "うねる風を呼び覚ます。"
+  },
+  "tooltip_info_item.mcdw.elite_power_bow_1": {
+    "en": "The secret of the Elite Power",
+    "en_changed": false,
+    "ja": "エリート パワー ボウの"
+  },
+  "tooltip_info_item.mcdw.elite_power_bow_2": {
+    "en": "Bow's construction have been",
+    "en_changed": false,
+    "ja": "構造の秘密は、跡形もなく"
+  },
+  "tooltip_info_item.mcdw.elite_power_bow_3": {
+    "en": "lost without a trace.",
+    "en_changed": false,
+    "ja": "失われてしまった。"
+  },
+  "tooltip_info_item.mcdw.encrusted_anchor_1": {
+    "en": "This Encrusted Anchor was",
+    "en_changed": false,
+    "ja": "この装飾された錨は"
+  },
+  "tooltip_info_item.mcdw.encrusted_anchor_2": {
+    "en": "lost at sea long ago and has",
+    "en_changed": false,
+    "ja": "遥か昔に海で失われ、"
+  },
+  "tooltip_info_item.mcdw.encrusted_anchor_3": {
+    "en": "become harsh and corrosive",
+    "en_changed": false,
+    "ja": "長年放置されるうちに"
+  },
+  "tooltip_info_item.mcdw.encrusted_anchor_4": {
+    "en": "during its ages of neglect.",
+    "en_changed": false,
+    "ja": "荒々しく腐食した。"
+  },
+  "tooltip_info_item.mcdw.eternal_knife_1": {
+    "en": "A disturbing aura surrounds this",
+    "en_changed": false,
+    "ja": "このナイフには不穏な"
+  },
+  "tooltip_info_item.mcdw.eternal_knife_2": {
+    "en": "knife, as if it has existed for",
+    "en_changed": false,
+    "ja": "オーラが漂い、まるで永遠に"
+  },
+  "tooltip_info_item.mcdw.eternal_knife_3": {
+    "en": "all time and will outlive us all.",
+    "en_changed": false,
+    "ja": "存在し続けてきたかのようだ。"
+  },
+  "tooltip_info_item.mcdw.exploding_crossbow_1": {
+    "en": "The power of TNT fused with the",
+    "en_changed": false,
+    "ja": "TNTの力と最新の"
+  },
+  "tooltip_info_item.mcdw.exploding_crossbow_2": {
+    "en": "latest in archery design resulted",
+    "en_changed": false,
+    "ja": "弓術設計が融合し、"
+  },
+  "tooltip_info_item.mcdw.exploding_crossbow_3": {
+    "en": "in this devastating crossbow.",
+    "en_changed": false,
+    "ja": "この壊滅的なクロスボウが生まれた。"
+  },
+  "tooltip_info_item.mcdw.fangs_of_frost_1": {
+    "en": "These lauded twin daggers",
+    "en_changed": false,
+    "ja": "北の山々で称えられるこの"
+  },
+  "tooltip_info_item.mcdw.fangs_of_frost_2": {
+    "en": "of the northern mountains",
+    "en_changed": false,
+    "ja": "双子のダガーは、敵を"
+  },
+  "tooltip_info_item.mcdw.fangs_of_frost_3": {
+    "en": "are known to freeze their",
+    "en_changed": false,
+    "ja": "凍りつかせることで"
+  },
+  "tooltip_info_item.mcdw.fangs_of_frost_4": {
+    "en": "foes to solid ice.",
+    "en_changed": false,
+    "ja": "知られている。"
+  },
+  "tooltip_info_item.mcdw.feral_soul_crossbow_1": {
+    "en": "If you listen closely you can hear the",
+    "en_changed": false,
+    "ja": "耳を澄ませば、クロスボウの中の"
+  },
+  "tooltip_info_item.mcdw.feral_soul_crossbow_2": {
+    "en": "souls inside the crossbow,",
+    "en_changed": false,
+    "ja": "魂たちの声が聞こえる――"
+  },
+  "tooltip_info_item.mcdw.feral_soul_crossbow_3": {
+    "en": "usually ridiculing you.",
+    "en_changed": false,
+    "ja": "たいてい、あなたを嘲笑っている。"
+  },
+  "tooltip_info_item.mcdw.fighters_bindings_1": {
+    "en": "Made in the wilds beyond the",
+    "en_changed": false,
+    "ja": "山の彼方の荒野で"
+  },
+  "tooltip_info_item.mcdw.fighters_bindings_2": {
+    "en": "mountains, these gauntlets have",
+    "en_changed": false,
+    "ja": "作られたこのガントレットは、"
+  },
+  "tooltip_info_item.mcdw.fighters_bindings_3": {
+    "en": "been worn by warriors for centuries.",
+    "en_changed": false,
+    "ja": "幾世紀も戦士に愛用された。"
+  },
+  "tooltip_info_item.mcdw.firebolt_thrower_1": {
+    "en": "The Firebolt Thrower launches chaos",
+    "en_changed": false,
+    "ja": "ファイアボルト スロワーは、"
+  },
+  "tooltip_info_item.mcdw.firebolt_thrower_2": {
+    "en": "in a chain reaction of exploding arrows.",
+    "en_changed": false,
+    "ja": "連鎖爆発する矢の混沌を解き放つ。"
+  },
+  "tooltip_info_item.mcdw.firebrand_1": {
+    "en": "Crafted in the blackest",
+    "en_changed": false,
+    "ja": "灼熱の鍛冶場の"
+  },
+  "tooltip_info_item.mcdw.firebrand_2": {
+    "en": "depths of the Fiery Forge",
+    "en_changed": false,
+    "ja": "最も暗い深部で作られ、"
+  },
+  "tooltip_info_item.mcdw.firebrand_3": {
+    "en": "and enchanted with fiery",
+    "en_changed": false,
+    "ja": "炎の力で"
+  },
+  "tooltip_info_item.mcdw.firebrand_4": {
+    "en": "powers.",
+    "en_changed": false,
+    "ja": "エンチャントされている。"
+  },
+  "tooltip_info_item.mcdw.flail_1": {
+    "en": "This ancient weapon inflicts",
+    "en_changed": false,
+    "ja": "この古の武器は、致命的な"
+  },
+  "tooltip_info_item.mcdw.flail_2": {
+    "en": "grave blunt damage to those who",
+    "en_changed": false,
+    "ja": "金属球を避けられない者に"
+  },
+  "tooltip_info_item.mcdw.flail_3": {
+    "en": "cannot evade the deadly metal ball.",
+    "en_changed": false,
+    "ja": "重大な鈍器ダメージを与える。"
+  },
+  "tooltip_info_item.mcdw.fortune_1": {
+    "en": "A spear that is watched over by",
+    "en_changed": false,
+    "ja": "幸運の魂に見守られたこの槍は、"
+  },
+  "tooltip_info_item.mcdw.fortune_2": {
+    "en": "lucky souls, bringing luck to any",
+    "en_changed": false,
+    "ja": "扱う者に幸運を"
+  },
+  "tooltip_info_item.mcdw.fortune_3": {
+    "en": "who wield it.",
+    "en_changed": false,
+    "ja": "もたらす。"
+  },
+  "tooltip_info_item.mcdw.freezing_foil_1": {
+    "en": "This needle-like blade is",
+    "en_changed": false,
+    "ja": "この針のように細い刃は"
+  },
+  "tooltip_info_item.mcdw.freezing_foil_2": {
+    "en": "cold to the touch and",
+    "en_changed": false,
+    "ja": "触れると冷たく、"
+  },
+  "tooltip_info_item.mcdw.freezing_foil_3": {
+    "en": "makes quick work of any cut.",
+    "en_changed": false,
+    "ja": "どんな一太刀もあっという間に済ませる。"
+  },
+  "tooltip_info_item.mcdw.frost_scythe_1": {
+    "en": "The Frost Scythe is a (near)",
+    "en_changed": false,
+    "ja": "フロスト サイスは、触れると凍てつき、"
+  },
+  "tooltip_info_item.mcdw.frost_scythe_2": {
+    "en": "indestructible blade that is",
+    "en_changed": false,
+    "ja": "決して溶けることのないように見える、"
+  },
+  "tooltip_info_item.mcdw.frost_scythe_3": {
+    "en": "freezing to the touch and never",
+    "en_changed": false,
+    "ja": "（ほぼ）不壊の刃である"
+  },
+  "tooltip_info_item.mcdw.frost_scythe_4": {
+    "en": "seems to melt",
+    "en_changed": false,
+    "ja": "。"
+  },
+  "tooltip_info_item.mcdw.frost_slayer_1": {
+    "en": "The legendary Frost Slayer",
+    "en_changed": false,
+    "ja": "伝説のフロスト スレイヤーが"
+  },
+  "tooltip_info_item.mcdw.frost_slayer_2": {
+    "en": "returns to the battlefield only",
+    "en_changed": false,
+    "ja": "戦場に戻るのは、冬の最も"
+  },
+  "tooltip_info_item.mcdw.frost_slayer_3": {
+    "en": "in the darkest and coldest",
+    "en_changed": false,
+    "ja": "暗く冷たい日々の"
+  },
+  "tooltip_info_item.mcdw.frost_slayer_4": {
+    "en": "days of winter.",
+    "en_changed": false,
+    "ja": "時のみである。"
+  },
+  "tooltip_info_item.mcdw.gap": {
+    "en": " ",
+    "en_changed": false,
+    "ja": " "
+  },
+  "tooltip_info_item.mcdw.gauntlet_1": {
+    "en": "Gauntlets call back to an",
+    "en_changed": false,
+    "ja": "ガントレットは、古の"
+  },
+  "tooltip_info_item.mcdw.gauntlet_2": {
+    "en": "ancient style of hand to hand combat.",
+    "en_changed": false,
+    "ja": "格闘術を今に伝えている。"
+  },
+  "tooltip_info_item.mcdw.glaive_1": {
+    "en": "The glaive, wielded by the servants",
+    "en_changed": false,
+    "ja": "ネームレス ワンの従者たちが"
+  },
+  "tooltip_info_item.mcdw.glaive_2": {
+    "en": "of the Nameless One, is a weapon with",
+    "en_changed": false,
+    "ja": "振るうグレイブは、様式美と"
+  },
+  "tooltip_info_item.mcdw.glaive_3": {
+    "en": "style and power.",
+    "en_changed": false,
+    "ja": "力を兼ね備えた武器である。"
+  },
+  "tooltip_info_item.mcdw.gloopy_bow_1": {
+    "en": "Entrap your enemies in a strange,",
+    "en_changed": false,
+    "ja": "奇妙でねばねばした"
+  },
+  "tooltip_info_item.mcdw.gloopy_bow_2": {
+    "en": "syrupy bubble and show them who's",
+    "en_changed": false,
+    "ja": "泡で敵を閉じ込め、"
+  },
+  "tooltip_info_item.mcdw.gloopy_bow_3": {
+    "en": "boss!",
+    "en_changed": false,
+    "ja": "誰がボスか思い知らせろ！"
+  },
+  "tooltip_info_item.mcdw.grave_bane_1": {
+    "en": "A relic from ages of darkness;",
+    "en_changed": false,
+    "ja": "暗黒の時代からの遺物、"
+  },
+  "tooltip_info_item.mcdw.grave_bane_2": {
+    "en": "this glaive radiates potent magical",
+    "en_changed": false,
+    "ja": "このグレイブはアンデッドを"
+  },
+  "tooltip_info_item.mcdw.grave_bane_3": {
+    "en": "energy to ward off the undead.",
+    "en_changed": false,
+    "ja": "退ける強力な魔力を放つ。"
+  },
+  "tooltip_info_item.mcdw.gravity_1": {
+    "en": "A hammer, embedded with a crystal that",
+    "en_changed": false,
+    "ja": "重力の力を宿した水晶が"
+  },
+  "tooltip_info_item.mcdw.gravity_2": {
+    "en": "harnesses the power of gravity, that",
+    "en_changed": false,
+    "ja": "埋め込まれたこのハンマーは、"
+  },
+  "tooltip_info_item.mcdw.gravity_3": {
+    "en": "is incredibly powerful",
+    "en_changed": false,
+    "ja": "信じられないほど強力である。"
+  },
+  "tooltip_info_item.mcdw.great_axeblade_1": {
+    "en": "A lucky blacksmith turned a",
+    "en_changed": false,
+    "ja": "幸運な鍛冶職人が、工房での"
+  },
+  "tooltip_info_item.mcdw.great_axeblade_2": {
+    "en": "workshop blunder into a",
+    "en_changed": false,
+    "ja": "失敗作を戦場の奇跡へと変え、"
+  },
+  "tooltip_info_item.mcdw.great_axeblade_3": {
+    "en": "battlefield wonder, fusing",
+    "en_changed": false,
+    "ja": "二つの武器を融合させて"
+  },
+  "tooltip_info_item.mcdw.great_axeblade_4": {
+    "en": "two weapons into something",
+    "en_changed": false,
+    "ja": "新たな一振りを"
+  },
+  "tooltip_info_item.mcdw.great_axeblade_5": {
+    "en": "new.",
+    "en_changed": false,
+    "ja": "生み出した。"
+  },
+  "tooltip_info_item.mcdw.great_hammer_1": {
+    "en": "Blacksmiths and soldiers alike use",
+    "en_changed": false,
+    "ja": "鍛冶職人も兵士も等しく、"
+  },
+  "tooltip_info_item.mcdw.great_hammer_2": {
+    "en": "the Great Hammer for its strength",
+    "en_changed": false,
+    "ja": "鍛造と戦いの両方で"
+  },
+  "tooltip_info_item.mcdw.great_hammer_3": {
+    "en": "in forging and in battle.",
+    "en_changed": false,
+    "ja": "グレート ハンマーの力を頼りにする。"
+  },
+  "tooltip_info_item.mcdw.green_menace_1": {
+    "en": "The arrows fired from the Green",
+    "en_changed": false,
+    "ja": "グリーン メナスから放たれる矢は、"
+  },
+  "tooltip_info_item.mcdw.green_menace_2": {
+    "en": "Menace always hit their intended",
+    "en_changed": false,
+    "ja": "どれほど濃い霧の中でも"
+  },
+  "tooltip_info_item.mcdw.green_menace_3": {
+    "en": "target, even in the thickest fog.",
+    "en_changed": false,
+    "ja": "必ず狙った標的に命中する。"
+  },
+  "tooltip_info_item.mcdw.growing_staff_1": {
+    "en": "A staff that grows and shifts",
+    "en_changed": false,
+    "ja": "攻撃するたびに成長し形を変える杖、"
+  },
+  "tooltip_info_item.mcdw.growing_staff_2": {
+    "en": "as it attacks, the Growing Staff",
+    "en_changed": false,
+    "ja": "グロウイング スタッフは"
+  },
+  "tooltip_info_item.mcdw.growing_staff_3": {
+    "en": "is unpredictable and powerful.",
+    "en_changed": false,
+    "ja": "予測不能で強力である。"
+  },
+  "tooltip_info_item.mcdw.guardian_bow_1": {
+    "en": "Forged from fossilized coral,",
+    "en_changed": false,
+    "ja": "化石化したサンゴから鍛えられた"
+  },
+  "tooltip_info_item.mcdw.guardian_bow_2": {
+    "en": "the Guardian Bow is a remnant from",
+    "en_changed": false,
+    "ja": "ガーディアン ボウは、失われた時代の"
+  },
+  "tooltip_info_item.mcdw.guardian_bow_3": {
+    "en": "sunken civilizations of lost ages.",
+    "en_changed": false,
+    "ja": "沈んだ文明の遺物である。"
+  },
+  "tooltip_info_item.mcdw.harp_crossbow_1": {
+    "en": "Half musical instrument and fully",
+    "en_changed": false,
+    "ja": "半分は楽器、半分は完全な"
+  },
+  "tooltip_info_item.mcdw.harp_crossbow_2": {
+    "en": "deadly weapon, the Harp Crossbow",
+    "en_changed": false,
+    "ja": "凶器であるハープ クロスボウは、"
+  },
+  "tooltip_info_item.mcdw.harp_crossbow_3": {
+    "en": "is the life of the party.",
+    "en_changed": false,
+    "ja": "宴の主役である。"
+  },
+  "tooltip_info_item.mcdw.harpoon_crossbow_1": {
+    "en": "The Harpoon Crossbow shoots harpoons",
+    "en_changed": false,
+    "ja": "ハープーン クロスボウは、"
+  },
+  "tooltip_info_item.mcdw.harpoon_crossbow_2": {
+    "en": "that cut through wind and water with",
+    "en_changed": false,
+    "ja": "風と水を切り裂く"
+  },
+  "tooltip_info_item.mcdw.harpoon_crossbow_3": {
+    "en": "devastating power.",
+    "en_changed": false,
+    "ja": "壊滅的な威力の銛を放つ。"
+  },
+  "tooltip_info_item.mcdw.haunted_bow_1": {
+    "en": "What indescribably horror! The",
+    "en_changed": false,
+    "ja": "なんと言い表しがたい恐怖か！"
+  },
+  "tooltip_info_item.mcdw.haunted_bow_2": {
+    "en": "creeping tentacles of this bow",
+    "en_changed": false,
+    "ja": "この弓の忍び寄る触手は"
+  },
+  "tooltip_info_item.mcdw.haunted_bow_3": {
+    "en": "reach for the unknowable Void.",
+    "en_changed": false,
+    "ja": "計り知れないヴォイドへと伸びる。"
+  },
+  "tooltip_info_item.mcdw.hawkbrand_1": {
+    "en": "The Hawkbrand is the",
+    "en_changed": false,
+    "ja": "ホークブランドは、"
+  },
+  "tooltip_info_item.mcdw.hawkbrand_2": {
+    "en": "legendary sword of proven",
+    "en_changed": false,
+    "ja": "実績ある戦士たちに伝わる"
+  },
+  "tooltip_info_item.mcdw.hawkbrand_3": {
+    "en": "warriors.",
+    "en_changed": false,
+    "ja": "伝説の剣である。"
+  },
+  "tooltip_info_item.mcdw.heartstealer_1": {
+    "en": "Gifted to one of the Arch-Illager's",
+    "en_changed": false,
+    "ja": "スクイッドコーストを征服した際、"
+  },
+  "tooltip_info_item.mcdw.heartstealer_2": {
+    "en": "most distinguished generals upon",
+    "en_changed": false,
+    "ja": "アーチイリジャー配下の最も"
+  },
+  "tooltip_info_item.mcdw.heartstealer_3": {
+    "en": "their conquest of the Squid Coast -",
+    "en_changed": false,
+    "ja": "名高い将軍の一人に贈られた"
+  },
+  "tooltip_info_item.mcdw.heartstealer_4": {
+    "en": "this runeblade is infused with",
+    "en_changed": false,
+    "ja": "この魔剣には、暗黒の"
+  },
+  "tooltip_info_item.mcdw.heartstealer_5": {
+    "en": "dark witchcraft.",
+    "en_changed": false,
+    "ja": "妖術が込められている。"
+  },
+  "tooltip_info_item.mcdw.heavy_crossbow_1": {
+    "en": "The weighted crossbow is a damage-dealing",
+    "en_changed": false,
+    "ja": "この重量級クロスボウは"
+  },
+  "tooltip_info_item.mcdw.heavy_crossbow_2": {
+    "en": "menace and a real threat from a",
+    "en_changed": false,
+    "ja": "ダメージをまき散らす脅威であり、"
+  },
+  "tooltip_info_item.mcdw.heavy_crossbow_3": {
+    "en": "ranged distance.",
+    "en_changed": false,
+    "ja": "遠距離からの本物の脅威である。"
+  },
+  "tooltip_info_item.mcdw.highland_1": {
+    "en": "Expertly crafted and a",
+    "en_changed": false,
+    "ja": "巧みに作られ磨き上げられた"
+  },
+  "tooltip_info_item.mcdw.highland_2": {
+    "en": "polished weapon of war,the",
+    "en_changed": false,
+    "ja": "戦の武器であるハイランド"
+  },
+  "tooltip_info_item.mcdw.highland_3": {
+    "en": "Highland Axe also makes a",
+    "en_changed": false,
+    "ja": "アックスは、大胆な"
+  },
+  "tooltip_info_item.mcdw.highland_4": {
+    "en": "daring backscratcher.",
+    "en_changed": false,
+    "ja": "孫の手にもなる。"
+  },
+  "tooltip_info_item.mcdw.hunters_promise_1": {
+    "en": "This enchanted bow deepens the",
+    "en_changed": false,
+    "ja": "この魔法の弓は、"
+  },
+  "tooltip_info_item.mcdw.hunters_promise_2": {
+    "en": "bond between the hunter and",
+    "en_changed": false,
+    "ja": "ハンターと信頼する"
+  },
+  "tooltip_info_item.mcdw.hunters_promise_3": {
+    "en": "their trusted animal companion.",
+    "en_changed": false,
+    "ja": "動物の相棒との絆を深める。"
+  },
+  "tooltip_info_item.mcdw.hunting_bow_1": {
+    "en": "This enchanted bow deepens the",
+    "en_changed": false,
+    "ja": "この魔法の弓は、"
+  },
+  "tooltip_info_item.mcdw.hunting_bow_2": {
+    "en": "bond between the hunter and",
+    "en_changed": false,
+    "ja": "ハンターと信頼する"
+  },
+  "tooltip_info_item.mcdw.hunting_bow_3": {
+    "en": "their trusted animal companion.",
+    "en_changed": false,
+    "ja": "動物の相棒との絆を深める。"
+  },
+  "tooltip_info_item.mcdw.imploding_crossbow_1": {
+    "en": "The Imploding Crossbow has been",
+    "en_changed": false,
+    "ja": "インプロディング クロスボウは"
+  },
+  "tooltip_info_item.mcdw.imploding_crossbow_2": {
+    "en": "magically fine-tuned to maximize",
+    "en_changed": false,
+    "ja": "爆発の威力を最大化するよう"
+  },
+  "tooltip_info_item.mcdw.imploding_crossbow_3": {
+    "en": "the impact of the explosion.",
+    "en_changed": false,
+    "ja": "魔法で精密に調整されている。"
+  },
+  "tooltip_info_item.mcdw.iron_sword_var_1": {
+    "en": "A sturdy and reliable blade.",
+    "en_changed": false,
+    "ja": "頑丈で信頼できる刃。"
+  },
+  "tooltip_info_item.mcdw.jailors_scythe_1": {
+    "en": "This scythe belonged to the terror",
+    "en_changed": false,
+    "ja": "この鎌は、ハイブロック キープの"
+  },
+  "tooltip_info_item.mcdw.jailors_scythe_2": {
+    "en": "of Highblock Keep, the Jailor.",
+    "en_changed": false,
+    "ja": "恐怖、看守のものだった。"
+  },
+  "tooltip_info_item.mcdw.katana_1": {
+    "en": "A blade fit for expert warriors",
+    "en_changed": false,
+    "ja": "熟練の戦士や闘士に"
+  },
+  "tooltip_info_item.mcdw.katana_2": {
+    "en": "and fighters, its blade is",
+    "en_changed": false,
+    "ja": "ふさわしい刃で、"
+  },
+  "tooltip_info_item.mcdw.katana_3": {
+    "en": "crafted to inflict precision damage.",
+    "en_changed": false,
+    "ja": "精密な一撃を与えるよう鍛えられている。"
+  },
+  "tooltip_info_item.mcdw.last_laugh_gold_1": {
+    "en": "Strange, distorted laughter",
+    "en_changed": false,
+    "ja": "奇妙で歪んだ笑い声が、"
+  },
+  "tooltip_info_item.mcdw.last_laugh_gold_2": {
+    "en": "seems to whisper from these",
+    "en_changed": false,
+    "ja": "この不気味な見た目の鎌から"
+  },
+  "tooltip_info_item.mcdw.last_laugh_gold_3": {
+    "en": "menacing looking sickles.",
+    "en_changed": false,
+    "ja": "ささやきかけてくるようだ。"
+  },
+  "tooltip_info_item.mcdw.last_laugh_silver_1": {
+    "en": "Strange, distorted laughter",
+    "en_changed": false,
+    "ja": "奇妙で歪んだ笑い声が、"
+  },
+  "tooltip_info_item.mcdw.last_laugh_silver_2": {
+    "en": "seems to whisper from these",
+    "en_changed": false,
+    "ja": "この不気味な見た目の鎌から"
+  },
+  "tooltip_info_item.mcdw.last_laugh_silver_3": {
+    "en": "menacing looking sickles.",
+    "en_changed": false,
+    "ja": "ささやきかけてくるようだ。"
+  },
+  "tooltip_info_item.mcdw.lightning_harp_crossbow_1": {
+    "en": "Adding electrical energy to this",
+    "en_changed": false,
+    "ja": "このクロスボウに電気エネルギーを"
+  },
+  "tooltip_info_item.mcdw.lightning_harp_crossbow_2": {
+    "en": "crossbow changed the firing",
+    "en_changed": false,
+    "ja": "加えたことで、発射音が"
+  },
+  "tooltip_info_item.mcdw.lightning_harp_crossbow_3": {
+    "en": "sound dramatically.",
+    "en_changed": false,
+    "ja": "劇的に変化した。"
+  },
+  "tooltip_info_item.mcdw.longbow_1": {
+    "en": "The Longbow, crafted for hunting",
+    "en_changed": false,
+    "ja": "長弓は戦いよりも狩りのために"
+  },
+  "tooltip_info_item.mcdw.longbow_2": {
+    "en": "rather than battle, is still",
+    "en_changed": false,
+    "ja": "作られたが、戦闘においても"
+  },
+  "tooltip_info_item.mcdw.longbow_3": {
+    "en": "useful in a fight.",
+    "en_changed": false,
+    "ja": "今なお役に立つ。"
+  },
+  "tooltip_info_item.mcdw.lost_souls_1": {
+    "en": "This bow, made of cursed bones,",
+    "en_changed": false,
+    "ja": "呪われた骨で作られたこの弓は、"
+  },
+  "tooltip_info_item.mcdw.lost_souls_2": {
+    "en": "stripes the living of their",
+    "en_changed": false,
+    "ja": "生きる者からその魂そのものを"
+  },
+  "tooltip_info_item.mcdw.lost_souls_3": {
+    "en": "very souls.",
+    "en_changed": false,
+    "ja": "剥ぎ取る。"
+  },
+  "tooltip_info_item.mcdw.love_spell_bow_1": {
+    "en": "Love can be magical, but when it",
+    "en_changed": false,
+    "ja": "愛は魔法のような力を"
+  },
+  "tooltip_info_item.mcdw.love_spell_bow_2": {
+    "en": "becomes too powerful, it can turn",
+    "en_changed": false,
+    "ja": "持ちうるが、それがあまりに"
+  },
+  "tooltip_info_item.mcdw.love_spell_bow_3": {
+    "en": "into a frenzy.",
+    "en_changed": false,
+    "ja": "強くなると狂乱に変わることがある。"
+  },
+  "tooltip_info_item.mcdw.mace_1": {
+    "en": "The Mace is a brutal tool of war",
+    "en_changed": false,
+    "ja": "メイスは戦の残酷な道具であり、"
+  },
+  "tooltip_info_item.mcdw.mace_2": {
+    "en": "and what it lacks in finesse; it",
+    "en_changed": false,
+    "ja": "洗練さに欠ける分を"
+  },
+  "tooltip_info_item.mcdw.mace_3": {
+    "en": "makes up for in power.",
+    "en_changed": false,
+    "ja": "力で補っている。"
+  },
+  "tooltip_info_item.mcdw.masters_bow_1": {
+    "en": "The bow preferred by the masters",
+    "en_changed": false,
+    "ja": "オーバーワールド中の"
+  },
+  "tooltip_info_item.mcdw.masters_bow_2": {
+    "en": "of archery across the Overworld,",
+    "en_changed": false,
+    "ja": "弓術の達人たちに好まれるこの弓は、"
+  },
+  "tooltip_info_item.mcdw.masters_bow_3": {
+    "en": "no matter how simple it appears.",
+    "en_changed": false,
+    "ja": "見た目がどれほど質素であろうと関係ない。"
+  },
+  "tooltip_info_item.mcdw.masters_katana_1": {
+    "en": "The Master's Katana has existed",
+    "en_changed": false,
+    "ja": "マスターズ カタナは幾多の時代を"
+  },
+  "tooltip_info_item.mcdw.masters_katana_2": {
+    "en": "throughout the ages, appearing",
+    "en_changed": false,
+    "ja": "生き抜き、然るべき時に"
+  },
+  "tooltip_info_item.mcdw.masters_katana_3": {
+    "en": "to heroes at the right moment.",
+    "en_changed": false,
+    "ja": "英雄たちの前へと現れてきた。"
+  },
+  "tooltip_info_item.mcdw.maulers_1": {
+    "en": "These claw-like weapons,",
+    "en_changed": false,
+    "ja": "古のイリジャー兵士たちが"
+  },
+  "tooltip_info_item.mcdw.maulers_2": {
+    "en": "wielded by ancient Illager soldiers,",
+    "en_changed": false,
+    "ja": "振るったこの爪状の武器は、"
+  },
+  "tooltip_info_item.mcdw.maulers_3": {
+    "en": "are savage in battle.",
+    "en_changed": false,
+    "ja": "戦場において凶暴である。"
+  },
+  "tooltip_info_item.mcdw.mechanical_shortbow_1": {
+    "en": "A brand new development in",
+    "en_changed": false,
+    "ja": "速射技術における"
+  },
+  "tooltip_info_item.mcdw.mechanical_shortbow_2": {
+    "en": "quick firing technology, this",
+    "en_changed": false,
+    "ja": "全く新しい発展を遂げた"
+  },
+  "tooltip_info_item.mcdw.mechanical_shortbow_3": {
+    "en": "bow packs a swift punch.",
+    "en_changed": false,
+    "ja": "この弓は、鋭い一撃を放つ。"
+  },
+  "tooltip_info_item.mcdw.mechanized_sawblade_1": {
+    "en": "The Mechanized Sawblade still",
+    "en_changed": false,
+    "ja": "メカナイズド ソーブレードは、"
+  },
+  "tooltip_info_item.mcdw.mechanized_sawblade_2": {
+    "en": "glows from the fires of the",
+    "en_changed": false,
+    "ja": "鍛えられたネザーの業火の"
+  },
+  "tooltip_info_item.mcdw.mechanized_sawblade_3": {
+    "en": "Nether, where it was forged.",
+    "en_changed": false,
+    "ja": "輝きを今も宿している。"
+  },
+  "tooltip_info_item.mcdw.moon_1": {
+    "en": "These curved blades shine",
+    "en_changed": false,
+    "ja": "この湾曲した刃は、"
+  },
+  "tooltip_info_item.mcdw.moon_2": {
+    "en": "like the crescent moon on",
+    "en_changed": false,
+    "ja": "暗い夜に三日月のように"
+  },
+  "tooltip_info_item.mcdw.moon_3": {
+    "en": "a dark night.",
+    "en_changed": false,
+    "ja": "輝く。"
+  },
+  "tooltip_info_item.mcdw.nameless_blade_1": {
+    "en": "This deadly blade's story was",
+    "en_changed": false,
+    "ja": "この死をもたらす刃の物語は、"
+  },
+  "tooltip_info_item.mcdw.nameless_blade_2": {
+    "en": "lost to the endless sands of time.",
+    "en_changed": false,
+    "ja": "終わりなき時の砂に埋もれ失われた。"
+  },
+  "tooltip_info_item.mcdw.nautical_crossbow_1": {
+    "en": "Why harpoon one enemy when you",
+    "en_changed": false,
+    "ja": "一体の敵だけを銛で仕留める"
+  },
+  "tooltip_info_item.mcdw.nautical_crossbow_2": {
+    "en": "can harpoon many!",
+    "en_changed": false,
+    "ja": "必要などない、多くの敵を仕留めればいい！"
+  },
+  "tooltip_info_item.mcdw.nightmares_bite_1": {
+    "en": "The twin blades of Nightmare's",
+    "en_changed": false,
+    "ja": "ナイトメアズ バイトの双子の刃は"
+  },
+  "tooltip_info_item.mcdw.nightmares_bite_2": {
+    "en": "Bite drip with deadly venom,",
+    "en_changed": false,
+    "ja": "致命的な毒を滴らせ、"
+  },
+  "tooltip_info_item.mcdw.nightmares_bite_3": {
+    "en": "still potent after all these years.",
+    "en_changed": false,
+    "ja": "長い年月を経てもなお強力である。"
+  },
+  "tooltip_info_item.mcdw.nocturnal_bow_1": {
+    "en": "The souls bound to the bow guide",
+    "en_changed": false,
+    "ja": "この弓に縛られた魂たちが"
+  },
+  "tooltip_info_item.mcdw.nocturnal_bow_2": {
+    "en": "the arrows to their targets and",
+    "en_changed": false,
+    "ja": "矢を的へと導き、"
+  },
+  "tooltip_info_item.mcdw.nocturnal_bow_3": {
+    "en": "cause it to glow slightly.",
+    "en_changed": false,
+    "ja": "わずかに輝かせている。"
+  },
+  "tooltip_info_item.mcdw.obsidian_claymore_1": {
+    "en": "This massive blade cleaves even the",
+    "en_changed": false,
+    "ja": "この巨大な刃は、最も分厚い"
+  },
+  "tooltip_info_item.mcdw.obsidian_claymore_2": {
+    "en": "thickest shulker shells with style",
+    "en_changed": false,
+    "ja": "シュルカーの殻すらも"
+  },
+  "tooltip_info_item.mcdw.obsidian_claymore_3": {
+    "en": "and ease.",
+    "en_changed": false,
+    "ja": "涼しい顔で切り裂く。"
+  },
+  "tooltip_info_item.mcdw.phantom_bow_1": {
+    "en": "The arrows that take flight from",
+    "en_changed": false,
+    "ja": "ファントム ボウから放たれた矢は、"
+  },
+  "tooltip_info_item.mcdw.phantom_bow_2": {
+    "en": "the Phantom Bow swoop down on",
+    "en_changed": false,
+    "ja": "この弓の悪夢のような"
+  },
+  "tooltip_info_item.mcdw.phantom_bow_3": {
+    "en": "your enemies like the bow's",
+    "en_changed": false,
+    "ja": "その名の通り、"
+  },
+  "tooltip_info_item.mcdw.phantom_bow_4": {
+    "en": "nightmarish namesake.",
+    "en_changed": false,
+    "ja": "敵に急降下する。"
+  },
+  "tooltip_info_item.mcdw.pink_scoundrel_1": {
+    "en": "It would be a deadly mistake to",
+    "en_changed": false,
+    "ja": "ピンク スコーンドレルの力を"
+  },
+  "tooltip_info_item.mcdw.pink_scoundrel_2": {
+    "en": "underestimate the power of the",
+    "en_changed": false,
+    "ja": "見くびるのは、"
+  },
+  "tooltip_info_item.mcdw.pink_scoundrel_3": {
+    "en": "Pink Scoundrel.",
+    "en_changed": false,
+    "ja": "致命的な誤りとなるだろう。"
+  },
+  "tooltip_info_item.mcdw.power_bow_1": {
+    "en": "The question of what makes the",
+    "en_changed": false,
+    "ja": "パワー ボウを"
+  },
+  "tooltip_info_item.mcdw.power_bow_2": {
+    "en": "Power Bow so powerful has puzzled",
+    "en_changed": false,
+    "ja": "あれほど強力にしている理由は、"
+  },
+  "tooltip_info_item.mcdw.power_bow_3": {
+    "en": "the minds of learned folk for ages.",
+    "en_changed": false,
+    "ja": "長らく学者たちを悩ませてきた。"
+  },
+  "tooltip_info_item.mcdw.pride_of_the_piglins_1": {
+    "en": "Found in the farthest reaches",
+    "en_changed": false,
+    "ja": "ネザーの最果てで"
+  },
+  "tooltip_info_item.mcdw.pride_of_the_piglins_2": {
+    "en": "of the Nether, the Pride of the",
+    "en_changed": false,
+    "ja": "見つかったプライド オブ ザ"
+  },
+  "tooltip_info_item.mcdw.pride_of_the_piglins_3": {
+    "en": "Piglins is both vintage and vicious.",
+    "en_changed": false,
+    "ja": "ピグリンスは、古風でありながら悪辣である。"
+  },
+  "tooltip_info_item.mcdw.purple_storm_1": {
+    "en": "Named the Purple Storm after",
+    "en_changed": false,
+    "ja": "その美しい色合いから"
+  },
+  "tooltip_info_item.mcdw.purple_storm_2": {
+    "en": "its lovely hue, this legendary",
+    "en_changed": false,
+    "ja": "パープル ストームと名付けられた"
+  },
+  "tooltip_info_item.mcdw.purple_storm_3": {
+    "en": "bow packs a powerful punch.",
+    "en_changed": false,
+    "ja": "この伝説の弓は、強力な一撃を放つ。"
+  },
+  "tooltip_info_item.mcdw.rapid_crossbow_1": {
+    "en": "New reloading technology helps this",
+    "en_changed": false,
+    "ja": "新たな再装填技術により、"
+  },
+  "tooltip_info_item.mcdw.rapid_crossbow_2": {
+    "en": "crossbow fire more rapidly than those",
+    "en_changed": false,
+    "ja": "このクロスボウは以前のものよりも"
+  },
+  "tooltip_info_item.mcdw.rapid_crossbow_3": {
+    "en": "that came before it.",
+    "en_changed": false,
+    "ja": "はるかに素早く発射できる。"
+  },
+  "tooltip_info_item.mcdw.rapier_1": {
+    "en": "The rapier, a nimble and narrow",
+    "en_changed": false,
+    "ja": "細く敏捷なこの刃、レイピアは"
+  },
+  "tooltip_info_item.mcdw.rapier_2": {
+    "en": "blade, strikes with quick ferocity.",
+    "en_changed": false,
+    "ja": "素早く猛烈な一撃を放つ。"
+  },
+  "tooltip_info_item.mcdw.red_snake_1": {
+    "en": "The Red Snake radiates and",
+    "en_changed": false,
+    "ja": "レッド スネークは爆発的な熱を"
+  },
+  "tooltip_info_item.mcdw.red_snake_2": {
+    "en": "explosive heat, making it a deadly",
+    "en_changed": false,
+    "ja": "放ち、乾いた砂漠の地では"
+  },
+  "tooltip_info_item.mcdw.red_snake_3": {
+    "en": "fire risk in the dry, desert lands.",
+    "en_changed": false,
+    "ja": "危険な火種となる。"
+  },
+  "tooltip_info_item.mcdw.resolute_tempest_knife_1": {
+    "en": "Passed down by nomads who roam",
+    "en_changed": false,
+    "ja": "山々を渡り歩く遊牧民から"
+  },
+  "tooltip_info_item.mcdw.resolute_tempest_knife_2": {
+    "en": "the mountain peaks, this knife",
+    "en_changed": false,
+    "ja": "受け継がれてきたこのナイフは、"
+  },
+  "tooltip_info_item.mcdw.resolute_tempest_knife_3": {
+    "en": "has been used in countless battles.",
+    "en_changed": false,
+    "ja": "数え切れぬ戦いで使われてきた。"
+  },
+  "tooltip_info_item.mcdw.sabrewing_1": {
+    "en": "This bow, built for a long-lost",
+    "en_changed": false,
+    "ja": "長らく行方知れずだった"
+  },
+  "tooltip_info_item.mcdw.sabrewing_2": {
+    "en": "champion, feels right in the hands",
+    "en_changed": false,
+    "ja": "チャンピオンのために作られたこの弓は、"
+  },
+  "tooltip_info_item.mcdw.sabrewing_3": {
+    "en": "of those who seek justice.",
+    "en_changed": false,
+    "ja": "正義を求める者の手にしっくりくる。"
+  },
+  "tooltip_info_item.mcdw.scatter_crossbow_1": {
+    "en": "This crossbow, modified to hold and fire",
+    "en_changed": false,
+    "ja": "複数のボルトを保持・発射できるよう"
+  },
+  "tooltip_info_item.mcdw.scatter_crossbow_2": {
+    "en": "multiple bolts, is also a half-decent",
+    "en_changed": false,
+    "ja": "改造されたこのクロスボウは、"
+  },
+  "tooltip_info_item.mcdw.scatter_crossbow_3": {
+    "en": "musical instrument.",
+    "en_changed": false,
+    "ja": "そこそこの楽器としても使える。"
+  },
+  "tooltip_info_item.mcdw.shadow_crossbow_1": {
+    "en": "Those who wish to use the Shadow",
+    "en_changed": false,
+    "ja": "シャドウ クロスボウを"
+  },
+  "tooltip_info_item.mcdw.shadow_crossbow_2": {
+    "en": "Crossbow must train in total",
+    "en_changed": false,
+    "ja": "使いこなしたい者は、"
+  },
+  "tooltip_info_item.mcdw.shadow_crossbow_3": {
+    "en": "darkness before wielding it.",
+    "en_changed": false,
+    "ja": "完全な暗闇の中で訓練せねばならない。"
+  },
+  "tooltip_info_item.mcdw.shear_dagger_1": {
+    "en": "Even the simplest of farmers",
+    "en_changed": false,
+    "ja": "最も単純な農夫でさえ"
+  },
+  "tooltip_info_item.mcdw.shear_dagger_2": {
+    "en": "can wield these Shear Daggers",
+    "en_changed": false,
+    "ja": "この鋏のようなダガーを"
+  },
+  "tooltip_info_item.mcdw.shear_dagger_3": {
+    "en": "with savage results.",
+    "en_changed": false,
+    "ja": "凶暴な結果とともに扱える。"
+  },
+  "tooltip_info_item.mcdw.shivering_bow_1": {
+    "en": "The Shivering Bow pierces even",
+    "en_changed": false,
+    "ja": "シバーリング ボウは、最も古い"
+  },
+  "tooltip_info_item.mcdw.shivering_bow_2": {
+    "en": "the most ancient ice and strikes a",
+    "en_changed": false,
+    "ja": "氷すらも貫き、"
+  },
+  "tooltip_info_item.mcdw.shivering_bow_3": {
+    "en": "chill into the heart of any enemy.",
+    "en_changed": false,
+    "ja": "あらゆる敵の心に冷気を突き刺す。"
+  },
+  "tooltip_info_item.mcdw.shortbow_1": {
+    "en": "The preferred weapon of thieves",
+    "en_changed": false,
+    "ja": "盗賊やならず者に好まれる武器、"
+  },
+  "tooltip_info_item.mcdw.shortbow_2": {
+    "en": "and rogues, the Shortbow is nimble",
+    "en_changed": false,
+    "ja": "短弓は近距離において俊敏で"
+  },
+  "tooltip_info_item.mcdw.shortbow_3": {
+    "en": "and lethal at short range.",
+    "en_changed": false,
+    "ja": "致命的である。"
+  },
+  "tooltip_info_item.mcdw.shrieking_crossbow_1": {
+    "en": "As you wield this unsettling",
+    "en_changed": false,
+    "ja": "この不気味な武器を"
+  },
+  "tooltip_info_item.mcdw.shrieking_crossbow_2": {
+    "en": "weapon, you might find yourself",
+    "en_changed": false,
+    "ja": "手にすれば、闇に飲まれ、"
+  },
+  "tooltip_info_item.mcdw.shrieking_crossbow_3": {
+    "en": "succumbing to the darkness and",
+    "en_changed": false,
+    "ja": "夜と一つになっていく"
+  },
+  "tooltip_info_item.mcdw.shrieking_crossbow_4": {
+    "en": "becoming one with the night.",
+    "en_changed": false,
+    "ja": "自分に気づくだろう。"
+  },
+  "tooltip_info_item.mcdw.sickle_1": {
+    "en": "A ceremonial weapon that hails",
+    "en_changed": false,
+    "ja": "砂漠の寺院と同じ地域に"
+  },
+  "tooltip_info_item.mcdw.sickle_2": {
+    "en": "from the same region as the",
+    "en_changed": false,
+    "ja": "由来する、"
+  },
+  "tooltip_info_item.mcdw.sickle_3": {
+    "en": "Desert Temple.",
+    "en_changed": false,
+    "ja": "儀式用の武器。"
+  },
+  "tooltip_info_item.mcdw.sinister_1": {
+    "en": "The Sinister Sword, drawn",
+    "en_changed": false,
+    "ja": "最も不気味な夜に立ち向かう者に"
+  },
+  "tooltip_info_item.mcdw.sinister_2": {
+    "en": "to those who face the",
+    "en_changed": false,
+    "ja": "引き寄せられるシニスター"
+  },
+  "tooltip_info_item.mcdw.sinister_3": {
+    "en": "spookiest of nights, cuts",
+    "en_changed": false,
+    "ja": "ソードは、遠吠えとともに"
+  },
+  "tooltip_info_item.mcdw.sinister_4": {
+    "en": "through the night with a howl.",
+    "en_changed": false,
+    "ja": "夜を切り裂く。"
+  },
+  "tooltip_info_item.mcdw.skull_scythe_1": {
+    "en": "Don't ask what unnatural creature's",
+    "en_changed": false,
+    "ja": "この武器を作るのに使われた"
+  },
+  "tooltip_info_item.mcdw.skull_scythe_2": {
+    "en": "bones were used to build this weapon.",
+    "en_changed": false,
+    "ja": "生物の骨について尋ねてはいけない。"
+  },
+  "tooltip_info_item.mcdw.skull_scythe_3": {
+    "en": "You don't want to know.",
+    "en_changed": false,
+    "ja": "知らない方がいい。"
+  },
+  "tooltip_info_item.mcdw.slayer_crossbow_1": {
+    "en": "The Slayer Crossbow is the treasured",
+    "en_changed": false,
+    "ja": "スレイヤー クロスボウは、"
+  },
+  "tooltip_info_item.mcdw.slayer_crossbow_2": {
+    "en": "heirloom of many legendary hunters.",
+    "en_changed": false,
+    "ja": "数多の伝説的ハンターたちの秘宝である。"
+  },
+  "tooltip_info_item.mcdw.snow_bow_1": {
+    "en": "Those who face the Snow Bow in",
+    "en_changed": false,
+    "ja": "戦いで雪の弓に立ち向かう者は、"
+  },
+  "tooltip_info_item.mcdw.snow_bow_2": {
+    "en": "battle must also prepare to face",
+    "en_changed": false,
+    "ja": "凍てつく冬風の"
+  },
+  "tooltip_info_item.mcdw.snow_bow_3": {
+    "en": "the chill of freezing wintry winds.",
+    "en_changed": false,
+    "ja": "冷気にも備えねばならない。"
+  },
+  "tooltip_info_item.mcdw.soul_bow_1": {
+    "en": "The Soul Bow simmers with all",
+    "en_changed": false,
+    "ja": "魂のボウは、攻撃するヴェックスの"
+  },
+  "tooltip_info_item.mcdw.soul_bow_2": {
+    "en": "of the beauty and fury",
+    "en_changed": false,
+    "ja": "美しさと激しさの"
+  },
+  "tooltip_info_item.mcdw.soul_bow_3": {
+    "en": "of an attacking Vex.",
+    "en_changed": false,
+    "ja": "全てを漲らせている。"
+  },
+  "tooltip_info_item.mcdw.soul_crossbow_1": {
+    "en": "The Soul Crossbow was crafted by the",
+    "en_changed": false,
+    "ja": "魂のクロスボウは、ウッドランド"
+  },
+  "tooltip_info_item.mcdw.soul_crossbow_2": {
+    "en": "mysterious Evokers and Enchanters of",
+    "en_changed": false,
+    "ja": "マンションの神秘的なイヴォーカーと"
+  },
+  "tooltip_info_item.mcdw.soul_crossbow_3": {
+    "en": "the Woodland Mansions.",
+    "en_changed": false,
+    "ja": "エンチャンターによって作られた。"
+  },
+  "tooltip_info_item.mcdw.soul_fists_1": {
+    "en": "Soul Fists are gauntlets clad",
+    "en_changed": false,
+    "ja": "ソウル フィストは、それぞれが"
+  },
+  "tooltip_info_item.mcdw.soul_fists_2": {
+    "en": "with great gemstones, each",
+    "en_changed": false,
+    "ja": "強力な魂を宿す大きな宝石で"
+  },
+  "tooltip_info_item.mcdw.soul_fists_3": {
+    "en": "containing a powerful soul.",
+    "en_changed": false,
+    "ja": "飾られたガントレットである。"
+  },
+  "tooltip_info_item.mcdw.soul_hunter_crossbow_1": {
+    "en": "This crossbow was made in a soul-rich",
+    "en_changed": false,
+    "ja": "このクロスボウは魂に満ちた"
+  },
+  "tooltip_info_item.mcdw.soul_hunter_crossbow_2": {
+    "en": "forge, and it thrives when there are",
+    "en_changed": false,
+    "ja": "鍛冶場で作られ、近くに多くの魂が"
+  },
+  "tooltip_info_item.mcdw.soul_hunter_crossbow_3": {
+    "en": "a large number of souls nearby.",
+    "en_changed": false,
+    "ja": "ある時にその真価を発揮する。"
+  },
+  "tooltip_info_item.mcdw.soul_knife_1": {
+    "en": "A ceremonial knife that uses",
+    "en_changed": false,
+    "ja": "魂の怒りを刃の中に留めるため"
+  },
+  "tooltip_info_item.mcdw.soul_knife_2": {
+    "en": "magical energy to hold the wrath",
+    "en_changed": false,
+    "ja": "魔力を用いる、"
+  },
+  "tooltip_info_item.mcdw.soul_knife_3": {
+    "en": "of souls inside its blade.",
+    "en_changed": false,
+    "ja": "儀式用のナイフ。"
+  },
+  "tooltip_info_item.mcdw.soul_scythe_1": {
+    "en": "A cruel reaper of souls, the Soul",
+    "en_changed": false,
+    "ja": "魂の残酷な刈り取り手である"
+  },
+  "tooltip_info_item.mcdw.soul_scythe_2": {
+    "en": "Scythe is unsentimental in its",
+    "en_changed": false,
+    "ja": "魂のサイスは、その仕事に"
+  },
+  "tooltip_info_item.mcdw.soul_scythe_3": {
+    "en": "work.",
+    "en_changed": false,
+    "ja": "一切の感傷を持たない。"
+  },
+  "tooltip_info_item.mcdw.sparkler_1": {
+    "en": "The Sparkler lights up the party",
+    "en_changed": false,
+    "ja": "この手持ち花火は"
+  },
+  "tooltip_info_item.mcdw.sparkler_2": {
+    "en": "as it cuts through the darkness.",
+    "en_changed": false,
+    "ja": "闇を切り裂き、宴を彩る。"
+  },
+  "tooltip_info_item.mcdw.spear_1": {
+    "en": "The spear, with its long reach",
+    "en_changed": false,
+    "ja": "長いリーチと強力な"
+  },
+  "tooltip_info_item.mcdw.spear_2": {
+    "en": "and powerful range, is a solid",
+    "en_changed": false,
+    "ja": "間合いを持つ槍は、"
+  },
+  "tooltip_info_item.mcdw.spear_3": {
+    "en": "choice of weapon.",
+    "en_changed": false,
+    "ja": "堅実な武器の選択肢だ。"
+  },
+  "tooltip_info_item.mcdw.spellbound_crossbow_1": {
+    "en": "Enchanted enemies are especially vulnerable",
+    "en_changed": false,
+    "ja": "エンチャントされた敵は、"
+  },
+  "tooltip_info_item.mcdw.spellbound_crossbow_2": {
+    "en": "to the magic of this crossbow.",
+    "en_changed": false,
+    "ja": "このクロスボウの魔力に特に弱い。"
+  },
+  "tooltip_info_item.mcdw.sponge_striker_1": {
+    "en": "This blade may look colorless",
+    "en_changed": false,
+    "ja": "この刃は色褪せて死んでいる"
+  },
+  "tooltip_info_item.mcdw.sponge_striker_2": {
+    "en": "and dead, but it soaks up",
+    "en_changed": false,
+    "ja": "ように見えるが、戦闘中に"
+  },
+  "tooltip_info_item.mcdw.sponge_striker_3": {
+    "en": "energy in combat and expels",
+    "en_changed": false,
+    "ja": "エネルギーを吸収し、"
+  },
+  "tooltip_info_item.mcdw.sponge_striker_4": {
+    "en": "it in a powerful burst.",
+    "en_changed": false,
+    "ja": "強力な一撃として放つ。"
+  },
+  "tooltip_info_item.mcdw.stormlander_1": {
+    "en": "The Stormlander, enchanted with the power",
+    "en_changed": false,
+    "ja": "荒れ狂う嵐の力で"
+  },
+  "tooltip_info_item.mcdw.stormlander_2": {
+    "en": "of the raging storm, is a treasure of",
+    "en_changed": false,
+    "ja": "エンチャントされたストームランダーは、"
+  },
+  "tooltip_info_item.mcdw.stormlander_3": {
+    "en": "the Illagers.",
+    "en_changed": false,
+    "ja": "イリジャーたちの秘宝である。"
+  },
+  "tooltip_info_item.mcdw.sugar_rush_1": {
+    "en": "This candy-colored bow has",
+    "en_changed": false,
+    "ja": "この飴色の弓は、"
+  },
+  "tooltip_info_item.mcdw.sugar_rush_2": {
+    "en": "a surprisingly bitter bite.",
+    "en_changed": false,
+    "ja": "意外にもほろ苦い一撃を放つ。"
+  },
+  "tooltip_info_item.mcdw.suns_grace_1": {
+    "en": "This mace, engraved with secret healing",
+    "en_changed": false,
+    "ja": "秘密の癒しのルーンが刻まれた"
+  },
+  "tooltip_info_item.mcdw.suns_grace_2": {
+    "en": "runes, grants powerful restorative powers.",
+    "en_changed": false,
+    "ja": "このメイスは、強力な回復の力を授ける。"
+  },
+  "tooltip_info_item.mcdw.swift_striker_1": {
+    "en": "A blade for those who know that",
+    "en_changed": false,
+    "ja": "確実な勝利への道は、"
+  },
+  "tooltip_info_item.mcdw.swift_striker_2": {
+    "en": "the surest way to victory is to",
+    "en_changed": false,
+    "ja": "気付かれずに攻撃することだと"
+  },
+  "tooltip_info_item.mcdw.swift_striker_3": {
+    "en": "strike without being seen.",
+    "en_changed": false,
+    "ja": "知る者のための刃。"
+  },
+  "tooltip_info_item.mcdw.tempest_knife_1": {
+    "en": "This knife slices through",
+    "en_changed": false,
+    "ja": "このナイフは、山の頂きの間を"
+  },
+  "tooltip_info_item.mcdw.tempest_knife_2": {
+    "en": "enemies like winds that cut",
+    "en_changed": false,
+    "ja": "吹き抜ける風のように"
+  },
+  "tooltip_info_item.mcdw.tempest_knife_3": {
+    "en": "between the mountaintops.",
+    "en_changed": false,
+    "ja": "敵を切り裂く。"
+  },
+  "tooltip_info_item.mcdw.the_beginning_1": {
+    "en": "Forged by the survivors of a doomed",
+    "en_changed": false,
+    "ja": "エンドへの破滅の遠征の"
+  },
+  "tooltip_info_item.mcdw.the_beginning_2": {
+    "en": "expedition to the End, this blade and",
+    "en_changed": false,
+    "ja": "生存者によって鍛えられたこの刃と"
+  },
+  "tooltip_info_item.mcdw.the_beginning_3": {
+    "en": "its twin, the End, carry dark secrets.",
+    "en_changed": false,
+    "ja": "その双子、ジ エンドは暗い秘密を宿す。"
+  },
+  "tooltip_info_item.mcdw.the_end_1": {
+    "en": "Forged by the survivors of a doomed",
+    "en_changed": false,
+    "ja": "エンドへの破滅の遠征の"
+  },
+  "tooltip_info_item.mcdw.the_end_2": {
+    "en": "expedition to the End, this blade and",
+    "en_changed": false,
+    "ja": "生存者によって鍛えられたこの刃と"
+  },
+  "tooltip_info_item.mcdw.the_end_3": {
+    "en": "its twin, the Beginning, carry dark secrets.",
+    "en_changed": false,
+    "ja": "その双子、ザ ビギニングは暗い秘密を宿す。"
+  },
+  "tooltip_info_item.mcdw.the_slicer_1": {
+    "en": "The peak of mischievous Illager",
+    "en_changed": false,
+    "ja": "悪戯好きなイリジャー技術の"
+  },
+  "tooltip_info_item.mcdw.the_slicer_2": {
+    "en": "engineering, the famous Slicer",
+    "en_changed": false,
+    "ja": "頂点である名高いスライサーは、"
+  },
+  "tooltip_info_item.mcdw.the_slicer_3": {
+    "en": "was designed to fire bolts that",
+    "en_changed": false,
+    "ja": "最も分厚い鎧すらも"
+  },
+  "tooltip_info_item.mcdw.the_slicer_4": {
+    "en": "pierce through even the thickest",
+    "en_changed": false,
+    "ja": "貫くボルトを放つよう"
+  },
+  "tooltip_info_item.mcdw.the_slicer_5": {
+    "en": "of armor.",
+    "en_changed": false,
+    "ja": "設計された。"
+  },
+  "tooltip_info_item.mcdw.the_starless_night_1": {
+    "en": "The Starless Night is haunted by",
+    "en_changed": false,
+    "ja": "ザ スターレス ナイトには、"
+  },
+  "tooltip_info_item.mcdw.the_starless_night_2": {
+    "en": "echoes of pain that linger within",
+    "en_changed": false,
+    "ja": "漆黒の刃の中に留まり続ける"
+  },
+  "tooltip_info_item.mcdw.the_starless_night_3": {
+    "en": "the pitch-black blade.",
+    "en_changed": false,
+    "ja": "苦痛の残響がとり憑いている。"
+  },
+  "tooltip_info_item.mcdw.trickbow_1": {
+    "en": "A sleek bow that seems to",
+    "en_changed": false,
+    "ja": "決して標的を外さないように"
+  },
+  "tooltip_info_item.mcdw.trickbow_2": {
+    "en": "never miss its target.",
+    "en_changed": false,
+    "ja": "見える、洗練された弓。"
+  },
+  "tooltip_info_item.mcdw.truthseeker_1": {
+    "en": "The warden of Highblock Keep",
+    "en_changed": false,
+    "ja": "ハイブロック キープの看守は、"
+  },
+  "tooltip_info_item.mcdw.truthseeker_2": {
+    "en": "kept this unpleasant blade by",
+    "en_changed": false,
+    "ja": "尋問の際にこの不快な"
+  },
+  "tooltip_info_item.mcdw.truthseeker_3": {
+    "en": "their side during interrogations.",
+    "en_changed": false,
+    "ja": "刃を傍らに置いていた。"
+  },
+  "tooltip_info_item.mcdw.twin_bow_1": {
+    "en": "The Twin Bow is the champion",
+    "en_changed": false,
+    "ja": "ツイン ボウは、数に劣り"
+  },
+  "tooltip_info_item.mcdw.twin_bow_2": {
+    "en": "of the hero who finds themselves",
+    "en_changed": false,
+    "ja": "一人きりとなった英雄を"
+  },
+  "tooltip_info_item.mcdw.twin_bow_3": {
+    "en": "outnumbered and alone.",
+    "en_changed": false,
+    "ja": "支えるチャンピオンである。"
+  },
+  "tooltip_info_item.mcdw.twisting_vine_bow_1": {
+    "en": "This bow writhes within your",
+    "en_changed": false,
+    "ja": "この弓はあなたの手の中で、"
+  },
+  "tooltip_info_item.mcdw.twisting_vine_bow_2": {
+    "en": "grasp as if trying to wrap its",
+    "en_changed": false,
+    "ja": "まるで巻きひげをあらゆるものに"
+  },
+  "tooltip_info_item.mcdw.twisting_vine_bow_3": {
+    "en": "tendrils around everything",
+    "en_changed": false,
+    "ja": "絡めようとするかのように"
+  },
+  "tooltip_info_item.mcdw.twisting_vine_bow_4": {
+    "en": "in its path.",
+    "en_changed": false,
+    "ja": "身をよじる。"
+  },
+  "tooltip_info_item.mcdw.veiled_crossbow_1": {
+    "en": "The Veiled Crossbow cloaks the wielder",
+    "en_changed": false,
+    "ja": "ベイルド クロスボウは扱う者を"
+  },
+  "tooltip_info_item.mcdw.veiled_crossbow_2": {
+    "en": "in shadow, perfect for those who prefer",
+    "en_changed": false,
+    "ja": "影に包み込み、気付かれずに"
+  },
+  "tooltip_info_item.mcdw.veiled_crossbow_3": {
+    "en": "to go unnoticed (and undefeated).",
+    "en_changed": false,
+    "ja": "（そして敗れずに）いたい者に最適だ。"
+  },
+  "tooltip_info_item.mcdw.venom_glaive_1": {
+    "en": "A toxic cloud seems to follow the",
+    "en_changed": false,
+    "ja": "ベノム グレイブが向かう先には"
+  },
+  "tooltip_info_item.mcdw.venom_glaive_2": {
+    "en": "Venom Glaive wherever it goes...",
+    "en_changed": false,
+    "ja": "常に有毒な雲がついてくるようだ……"
+  },
+  "tooltip_info_item.mcdw.vine_whip_1": {
+    "en": "A sturdy whip made from thick,",
+    "en_changed": false,
+    "ja": "触れたものを毒する、"
+  },
+  "tooltip_info_item.mcdw.vine_whip_2": {
+    "en": "thorn-laden vines capable of",
+    "en_changed": false,
+    "ja": "棘だらけの太いツタで"
+  },
+  "tooltip_info_item.mcdw.vine_whip_3": {
+    "en": "poisoning anything it touches.",
+    "en_changed": false,
+    "ja": "作られた頑丈な鞭。"
+  },
+  "tooltip_info_item.mcdw.vine_whip_4": {
+    "en": "Be careful not to scratch",
+    "en_changed": false,
+    "ja": "自分を傷つけないよう"
+  },
+  "tooltip_info_item.mcdw.vine_whip_5": {
+    "en": "yourself.",
+    "en_changed": false,
+    "ja": "注意すること。"
+  },
+  "tooltip_info_item.mcdw.void_bow_1": {
+    "en": "When you pluck the string of the",
+    "en_changed": false,
+    "ja": "虚無の弓の弦を弾くと、"
+  },
+  "tooltip_info_item.mcdw.void_bow_2": {
+    "en": "Void Bow, an unsettling silence",
+    "en_changed": false,
+    "ja": "不穏な静寂が戦場全体に"
+  },
+  "tooltip_info_item.mcdw.void_bow_3": {
+    "en": "reverberates across the battlefield.",
+    "en_changed": false,
+    "ja": "響き渡る。"
+  },
+  "tooltip_info_item.mcdw.void_touched_blade_1": {
+    "en": "This Blade is infused with a",
+    "en_changed": false,
+    "ja": "この刃には、エンドに囚われた"
+  },
+  "tooltip_info_item.mcdw.void_touched_blade_2": {
+    "en": "disturbing purpose after countless",
+    "en_changed": false,
+    "ja": "果てしない時を経て、不穏な"
+  },
+  "tooltip_info_item.mcdw.void_touched_blade_3": {
+    "en": "ages trapped in the End.",
+    "en_changed": false,
+    "ja": "目的が宿っている。"
+  },
+  "tooltip_info_item.mcdw.voidcaller_crossbow_1": {
+    "en": "This weapon calls out to souls that",
+    "en_changed": false,
+    "ja": "この武器は、この世界と次の世界の"
+  },
+  "tooltip_info_item.mcdw.voidcaller_crossbow_2": {
+    "en": "are trapped between this world and",
+    "en_changed": false,
+    "ja": "間に囚われた魂たちを"
+  },
+  "tooltip_info_item.mcdw.voidcaller_crossbow_3": {
+    "en": "the next.",
+    "en_changed": false,
+    "ja": "呼び寄せる。"
+  },
+  "tooltip_info_item.mcdw.web_bow_1": {
+    "en": "Crafted from the webs of",
+    "en_changed": false,
+    "ja": "強大な蜘蛛の巣から"
+  },
+  "tooltip_info_item.mcdw.web_bow_2": {
+    "en": "mighty spiders, the Web Bow",
+    "en_changed": false,
+    "ja": "作られたウェブボウは、"
+  },
+  "tooltip_info_item.mcdw.web_bow_3": {
+    "en": "will get you out of any",
+    "en_changed": false,
+    "ja": "どんな厄介な状況からも"
+  },
+  "tooltip_info_item.mcdw.web_bow_4": {
+    "en": "sticky situation.",
+    "en_changed": false,
+    "ja": "抜け出させてくれる。"
+  },
+  "tooltip_info_item.mcdw.weeping_vine_bow_1": {
+    "en": "The Weeping Vine Bow's toxic",
+    "en_changed": false,
+    "ja": "ウィーピング ヴァイン ボウの"
+  },
+  "tooltip_info_item.mcdw.weeping_vine_bow_2": {
+    "en": "vines create a poisonous haze",
+    "en_changed": false,
+    "ja": "有毒なツタは、戦場に"
+  },
+  "tooltip_info_item.mcdw.weeping_vine_bow_3": {
+    "en": "on the battlefield.",
+    "en_changed": false,
+    "ja": "毒霧を作り出す。"
+  },
+  "tooltip_info_item.mcdw.whip_1": {
+    "en": "A whip made of sturdy rope,",
+    "en_changed": false,
+    "ja": "頑丈なロープで作られた鞭で、"
+  },
+  "tooltip_info_item.mcdw.whip_2": {
+    "en": "very dangerous in the right",
+    "en_changed": false,
+    "ja": "正しい手にかかれば"
+  },
+  "tooltip_info_item.mcdw.whip_3": {
+    "en": "hands.",
+    "en_changed": false,
+    "ja": "非常に危険となる。"
+  },
+  "tooltip_info_item.mcdw.whirlwind_1": {
+    "en": "Whirlwind, forged during an epic",
+    "en_changed": false,
+    "ja": "壮絶な嵐の中で鍛えられた"
+  },
+  "tooltip_info_item.mcdw.whirlwind_2": {
+    "en": "windstorm, is a double-bladed",
+    "en_changed": false,
+    "ja": "ホイールウィンドは、"
+  },
+  "tooltip_info_item.mcdw.whirlwind_3": {
+    "en": "axe that levitates slightly.",
+    "en_changed": false,
+    "ja": "わずかに浮遊する両刃の斧である。"
+  },
+  "tooltip_info_item.mcdw.whispering_spear_1": {
+    "en": "Legend says that this cursed spear",
+    "en_changed": false,
+    "ja": "伝説によれば、この呪われた槍は"
+  },
+  "tooltip_info_item.mcdw.whispering_spear_2": {
+    "en": "is plagued by a soul that controls",
+    "en_changed": false,
+    "ja": "扱う者の心を操る魂に"
+  },
+  "tooltip_info_item.mcdw.whispering_spear_3": {
+    "en": "the mind of any who wield it.",
+    "en_changed": false,
+    "ja": "取り憑かれているという。"
+  },
+  "tooltip_info_item.mcdw.wind_bow_1": {
+    "en": "A mesmerizing bow that captures",
+    "en_changed": false,
+    "ja": "強力なゲイル矢を放つため、"
+  },
+  "tooltip_info_item.mcdw.wind_bow_2": {
+    "en": "the power of the wind to fire",
+    "en_changed": false,
+    "ja": "風の力を捉えた"
+  },
+  "tooltip_info_item.mcdw.wind_bow_3": {
+    "en": "mighty Gale Arrows.",
+    "en_changed": false,
+    "ja": "魅惑的な弓。"
+  },
+  "tooltip_info_item.mcdw.winters_touch_1": {
+    "en": "Arrows fired from this legendary",
+    "en_changed": false,
+    "ja": "この伝説の弓から放たれる矢は、"
+  },
+  "tooltip_info_item.mcdw.winters_touch_2": {
+    "en": "bow are said to be carried by the",
+    "en_changed": false,
+    "ja": "冬の風そのものに"
+  },
+  "tooltip_info_item.mcdw.winters_touch_3": {
+    "en": "winter winds themselves.",
+    "en_changed": false,
+    "ja": "運ばれると言われている。"
+  },
+  "tooltip_note_item.mcdw.dualwield": {
+    "en": "Dual Wield",
+    "en_changed": false,
+    "ja": "二刀流"
+  },
+  "tooltip_note_item.mcdw.longbow": {
+    "en": "Longbow",
+    "en_changed": false,
+    "ja": "長弓"
+  },
+  "tooltip_note_item.mcdw.shortbow": {
+    "en": "Shortbow",
+    "en_changed": false,
+    "ja": "短弓"
+  }
+}

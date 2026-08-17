@@ -1,0 +1,207 @@
+{
+  "config.fallingleaves.is_conifer": {
+    "en": "Are these conifer leaves?",
+    "en_changed": false,
+    "ja": "これは針葉樹の葉ですか？"
+  },
+  "config.fallingleaves.spawn_breaking_leaves": {
+    "en": "Drop some leaves when this block is hit or decays?",
+    "en_changed": false,
+    "ja": "このブロックが破壊・消滅したときに葉を落とす"
+  },
+  "config.fallingleaves.spawn_rate_factor": {
+    "en": "Spawn Rate Multiplier",
+    "en_changed": false,
+    "ja": "生成頻度倍率"
+  },
+  "config.fallingleaves.spawn_rate_factor.@Tooltip": {
+    "en": "0% turns spawning off, 100% means base spawn rate",
+    "en_changed": false,
+    "ja": "0%で生成をオフにし、100%が基本の生成頻度です"
+  },
+  "text.autoconfig.fallingleaves.category.fallingleaves.experimental": {
+    "en": "Experimental",
+    "en_changed": false,
+    "ja": "実験的機能"
+  },
+  "text.autoconfig.fallingleaves.category.fallingleaves.general": {
+    "en": "General",
+    "en_changed": false,
+    "ja": "全般"
+  },
+  "text.autoconfig.fallingleaves.category.fallingleaves.leafsettings": {
+    "en": "Leaf Block Settings",
+    "en_changed": false,
+    "ja": "葉の設定"
+  },
+  "text.autoconfig.fallingleaves.option.cherrySpawnRate": {
+    "en": "Cherry Petals Spawn Rate",
+    "en_changed": false,
+    "ja": "桜の花びらの発生率"
+  },
+  "text.autoconfig.fallingleaves.option.cherrySpawnRate.@Tooltip": {
+    "en": "Changes the vanilla cherry petals spawn rate in factors of 10%, i.e.\n5 = 50% (half rate)\n10 = 100% (original rate)\n20 = 200% (double rate)",
+    "en_changed": false,
+    "ja": "バニラの桜の花びらの発生率を10%単位で変更します。例:\n5 = 50%（半分の頻度）\n10 = 100%（通常の頻度）\n20 = 200%（2倍の頻度）"
+  },
+  "text.autoconfig.fallingleaves.option.coniferLeafSpawnRate": {
+    "en": "Conifer Leaf Spawn Rate",
+    "en_changed": false,
+    "ja": "針葉樹の葉の生成頻度"
+  },
+  "text.autoconfig.fallingleaves.option.coniferLeafSpawnRate.@Tooltip": {
+    "en": "How many conifer leaves spawn over time",
+    "en_changed": false,
+    "ja": "時間経過でどれだけ針葉樹の葉が生成されるか"
+  },
+  "text.autoconfig.fallingleaves.option.decaySpawnRateFactor": {
+    "en": "Decaying Leaf Spawn Rate Multiplier",
+    "en_changed": false,
+    "ja": "崩壊中の葉の生成頻度倍率"
+  },
+  "text.autoconfig.fallingleaves.option.decaySpawnRateFactor.@Tooltip": {
+    "en": "Adjusts the spawn rate of leaves which are about to decay.",
+    "en_changed": false,
+    "ja": "崩壊しかけている葉の生成頻度を調整します。"
+  },
+  "text.autoconfig.fallingleaves.option.dropFromPlayerPlacedBlocks": {
+    "en": "Drop leaves from player-placed blocks?",
+    "en_changed": false,
+    "ja": "プレイヤーが設置したブロックから葉を落とすか？"
+  },
+  "text.autoconfig.fallingleaves.option.enabled": {
+    "en": "Enabled",
+    "en_changed": false,
+    "ja": "有効"
+  },
+  "text.autoconfig.fallingleaves.option.fallSpawnRateFactor": {
+    "en": "Fall Spawn Rate Multiplier",
+    "en_changed": false,
+    "ja": "秋の生成頻度倍率"
+  },
+  "text.autoconfig.fallingleaves.option.fallSpawnRateFactor.@Tooltip": {
+    "en": "For Fabric Seasons",
+    "en_changed": false,
+    "ja": "Fabric Seasons向け"
+  },
+  "text.autoconfig.fallingleaves.option.leafLifespan": {
+    "en": "Leaf Life Span (in Ticks)",
+    "en_changed": false,
+    "ja": "葉の寿命（tick単位）"
+  },
+  "text.autoconfig.fallingleaves.option.leafLifespan.@Tooltip": {
+    "en": "20 ticks are roughly 1 second",
+    "en_changed": false,
+    "ja": "20tickはおよそ1秒です"
+  },
+  "text.autoconfig.fallingleaves.option.leafSize": {
+    "en": "Leaf Size",
+    "en_changed": false,
+    "ja": "葉のサイズ"
+  },
+  "text.autoconfig.fallingleaves.option.leafSpawnRate": {
+    "en": "Leaf Spawn Rate",
+    "en_changed": false,
+    "ja": "葉の生成頻度"
+  },
+  "text.autoconfig.fallingleaves.option.leafSpawnRate.@Tooltip": {
+    "en": "How many leaves spawn over time",
+    "en_changed": false,
+    "ja": "時間経過でどれだけ葉が生成されるか"
+  },
+  "text.autoconfig.fallingleaves.option.leafSpawners": {
+    "en": "Additional block states that drop leaves",
+    "en_changed": false,
+    "ja": "葉を落とす追加ブロック"
+  },
+  "text.autoconfig.fallingleaves.option.leafSpawners.@Tooltip[0]": {
+    "en": "E.g. minecraft:pink_wool or minecraft:bamboo[leaves=large].",
+    "en_changed": false,
+    "ja": "例: minecraft:pink_wool"
+  },
+  "text.autoconfig.fallingleaves.option.leafSpawners.@Tooltip[1]": {
+    "en": "After enabling this setting, a restart is required!",
+    "en_changed": false,
+    "ja": "この設定を有効にした後は再起動が必要です！"
+  },
+  "text.autoconfig.fallingleaves.option.leavesOnBlockHit": {
+    "en": "Drop some leaves when hitting a block?",
+    "en_changed": false,
+    "ja": "ブロックを殴ったときに葉を落とす"
+  },
+  "text.autoconfig.fallingleaves.option.maxDecayLeaves": {
+    "en": "Decayed Leaf Max. Spawn Count",
+    "en_changed": false,
+    "ja": "崩壊した葉の最大生成数"
+  },
+  "text.autoconfig.fallingleaves.option.maxDecayLeaves.@Tooltip[0]": {
+    "en": "When a leaf block decays/turns to air it'll spawn some leaves.",
+    "en_changed": false,
+    "ja": "葉ブロックが崩壊して空気に変わる時、いくつかの葉が生成されます。"
+  },
+  "text.autoconfig.fallingleaves.option.maxDecayLeaves.@Tooltip[1]": {
+    "en": "Only works in singleplayer.",
+    "en_changed": false,
+    "ja": "シングルプレイでのみ機能します。"
+  },
+  "text.autoconfig.fallingleaves.option.minimumFreeSpaceBelow": {
+    "en": "Needed vertical space (in half-blocks)",
+    "en_changed": false,
+    "ja": "必要な垂直方向の空間（ハーフブロック単位）"
+  },
+  "text.autoconfig.fallingleaves.option.minimumFreeSpaceBelow.@Tooltip": {
+    "en": "Leaves only fall from a block if there's enough free space below it",
+    "en_changed": false,
+    "ja": "下に十分な空間がある場合のみブロックから葉が落ちます"
+  },
+  "text.autoconfig.fallingleaves.option.snowflakeSpawnRate": {
+    "en": "Snowflake Spawn Rate",
+    "en_changed": false,
+    "ja": "雪の結晶の発生率"
+  },
+  "text.autoconfig.fallingleaves.option.snowflakeSpawnRate.@Tooltip": {
+    "en": "How many snowflakes fall from snowy trees over time",
+    "en_changed": false,
+    "ja": "雪の積もった木から時間経過で降る雪の結晶の量"
+  },
+  "text.autoconfig.fallingleaves.option.startingSpawnRadius": {
+    "en": "Minimal Spawn Radius",
+    "en_changed": false,
+    "ja": "葉の初期生成半径"
+  },
+  "text.autoconfig.fallingleaves.option.startingSpawnRadius.@Tooltip": {
+    "en": "Leaves will not spawn inside this radius around the player.",
+    "en_changed": false,
+    "ja": "プレイヤー周囲のこの半径内には葉が生成されません。"
+  },
+  "text.autoconfig.fallingleaves.option.windEnabled": {
+    "en": "Enable Wind?",
+    "en_changed": false,
+    "ja": "風を有効にするか？"
+  },
+  "text.autoconfig.fallingleaves.option.windEnabled.@Tooltip": {
+    "en": "There's always some amount of wind, this option allows for stronger wind",
+    "en_changed": false,
+    "ja": "常にある程度の風は存在しますが、このオプションでより強い風を有効にできます"
+  },
+  "text.autoconfig.fallingleaves.option.windlessDimensions": {
+    "en": "Windless Dimensions",
+    "en_changed": false,
+    "ja": "無風のディメンション"
+  },
+  "text.autoconfig.fallingleaves.option.winterSpawnRateFactor": {
+    "en": "Winter Spawn Rate Multiplier",
+    "en_changed": false,
+    "ja": "冬の生成頻度倍率"
+  },
+  "text.autoconfig.fallingleaves.option.winterSpawnRateFactor.@Tooltip": {
+    "en": "For Fabric Seasons",
+    "en_changed": false,
+    "ja": "Fabric Seasons向け"
+  },
+  "text.autoconfig.fallingleaves.title": {
+    "en": "Falling Leaves",
+    "en_changed": false,
+    "ja": "Falling Leaves"
+  }
+}

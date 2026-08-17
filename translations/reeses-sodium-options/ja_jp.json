@@ -1,0 +1,15 @@
+{
+  "modmenu.descriptionTranslation.reeses-sodium-options": {
+    "en": "Replaces Sodium's Options Screen with intention of improving UX",
+    "ja": "SodiumのオプションメニューをUX向上を目的として置き換えます"
+  },
+  "modmenu.summaryTranslation.reeses-sodium-options": {
+    "en": "Replaces Sodium's Options Screen",
+    "ja": "Sodiumのオプションメニューを置き換えます"
+  },
+  "rso.search_bar_empty": {
+    "en": "Search options...",
+    "en_changed": false,
+    "ja": "オプションを検索..."
+  }
+}

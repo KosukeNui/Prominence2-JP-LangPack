@@ -1,0 +1,26 @@
+{
+  "block.windchimes.bamboo_chime": {
+    "en": "Bamboo Wind Chime",
+    "ja": "竹の風鈴"
+  },
+  "block.windchimes.copper_chime": {
+    "en": "Copper Wind Chime",
+    "ja": "銅の風鈴"
+  },
+  "block.windchimes.iron_chime": {
+    "en": "Iron Wind Chime",
+    "ja": "鉄の風鈴"
+  },
+  "modmenu.descriptionTranslation.windchimes": {
+    "en": "This mod adds three wind chimes that sway in the wind and occasionally ring. Designed to compliment the vanilla game, this mod has no settings that can be set.",
+    "ja": "風に揺れ時折音を鳴らす3種類の風鈴を追加するMODです。バニラの雰囲気に合わせて作られており、設定項目はありません。"
+  },
+  "modmenu.summaryTranslation.windchimes": {
+    "en": "Gentle chimes swaying in the wind...",
+    "ja": "風に揺れる、やさしい鈴の音…"
+  },
+  "subtitles.block.windchimes.chime": {
+    "en": "Wind Chime chimes",
+    "ja": "風鈴が鳴る音"
+  }
+}

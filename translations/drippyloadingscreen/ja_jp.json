@@ -1,0 +1,207 @@
+{
+  "drippyloadingscreen.background.color": {
+    "en": "Color [HEX]",
+    "en_changed": false,
+    "ja": "色 [HEX]"
+  },
+  "drippyloadingscreen.background.color.config": {
+    "en": "Configure Color Background",
+    "en_changed": false,
+    "ja": "背景色を設定"
+  },
+  "drippyloadingscreen.background.color.config.color": {
+    "en": "HEX Color:",
+    "en_changed": false,
+    "ja": "HEXカラー:"
+  },
+  "drippyloadingscreen.background.color.config.invalid_color": {
+    "en": "§xYou need to input a valid HEX color first!",
+    "en_changed": false,
+    "ja": "§x先に有効なHEXカラーを入力してください！"
+  },
+  "drippyloadingscreen.background.color.desc": {
+    "en": "A simple HEX color background.",
+    "en_changed": false,
+    "ja": "シンプルなHEXカラー背景。"
+  },
+  "drippyloadingscreen.config": {
+    "en": "Drippy Loading Screen Settings",
+    "en_changed": false,
+    "ja": "Drippy ローディング画面設定"
+  },
+  "drippyloadingscreen.config.allow_universal_layouts": {
+    "en": "Allow Universal Layouts",
+    "en_changed": false,
+    "ja": "ユニバーサルレイアウトを許可"
+  },
+  "drippyloadingscreen.config.allow_universal_layouts.desc": {
+    "en": "If universal layouts should get%%n%%applied to the loading screen.",
+    "en_changed": false,
+    "ja": "ユニバーサルレイアウトを%%n%%ローディング画面に適用するか設定します。"
+  },
+  "drippyloadingscreen.config.button": {
+    "en": "Configure Drippy",
+    "en_changed": false,
+    "ja": "Drippyを設定"
+  },
+  "drippyloadingscreen.config.button.desc": {
+    "en": "Lets you configure Drippy Loading Screen.",
+    "en_changed": false,
+    "ja": "Drippyローディング画面の設定を行います。"
+  },
+  "drippyloadingscreen.config.categories.general": {
+    "en": "GENERAL",
+    "en_changed": false,
+    "ja": "全般"
+  },
+  "drippyloadingscreen.config.early_fade_out_elements": {
+    "en": "Early Fade-Out Elements",
+    "en_changed": false,
+    "ja": "要素を早めにフェードアウト"
+  },
+  "drippyloadingscreen.config.early_fade_out_elements.desc": {
+    "en": "If elements should start fading out earlier%%n%%than the loading screen background.",
+    "en_changed": false,
+    "ja": "要素をローディング画面の背景より%%n%%早くフェードアウトさせるか設定します。"
+  },
+  "drippyloadingscreen.customization.msg.customizations_force_enabled": {
+    "en": "You can't disable customizations\nfor this menu.",
+    "en_changed": false,
+    "ja": "このメニューのカスタマイズは\n無効にできません。"
+  },
+  "drippyloadingscreen.deepcustomization.overlay.background.set_color": {
+    "en": "Background Color [HEX]",
+    "en_changed": false,
+    "ja": "背景色 [HEX]"
+  },
+  "drippyloadingscreen.deepcustomization.overlay.background.set_color.desc": {
+    "en": "Set the color of the loading screen\nbackground.\nIt has to be a valid HEX color.\n\n§cClear the value to reset the\n§ccolor back to the default one.",
+    "en_changed": false,
+    "ja": "ローディング画面の背景色を設定します。\n有効なHEXカラーコードを入力してください。\n\n§c値をクリアするとデフォルトの\n§c色に戻ります。"
+  },
+  "drippyloadingscreen.deepcustomization.overlay.logo.display_name": {
+    "en": "Mojang Logo",
+    "en_changed": false,
+    "ja": "Mojangロゴ"
+  },
+  "drippyloadingscreen.deepcustomization.overlay.logo.original_size_pos_calc.desc": {
+    "en": "If the logo's original size and position\ncalculation should be used.\n\n§cTurning this OFF will enable you to\n§cmanually move and resize the element.",
+    "en_changed": false,
+    "ja": "ロゴの元のサイズ・位置計算を使用するか設定します。\n\n§cオフにするとロゴを手動で\n§c移動・サイズ変更できるようになります。"
+  },
+  "drippyloadingscreen.deepcustomization.overlay.logo.original_size_pos_calc.off": {
+    "en": "Vanilla Size & Position Calculation: §cOff",
+    "en_changed": false,
+    "ja": "バニラのサイズ・位置計算: §cオフ"
+  },
+  "drippyloadingscreen.deepcustomization.overlay.logo.original_size_pos_calc.on": {
+    "en": "Vanilla Size & Position Calculation: §aOn",
+    "en_changed": false,
+    "ja": "バニラのサイズ・位置計算: §aオン"
+  },
+  "drippyloadingscreen.deepcustomization.overlay.progress_bar.display_name": {
+    "en": "Vanilla Progress Bar",
+    "en_changed": false,
+    "ja": "バニラプログレスバー"
+  },
+  "drippyloadingscreen.deepcustomization.overlay.progress_bar.original_size_pos_calc.desc": {
+    "en": "If the bar's original size and position\ncalculation should be used.\n\n§cTurning this OFF will enable you to\n§cmanually move and resize the element.",
+    "en_changed": false,
+    "ja": "バーの元のサイズ・位置計算を使用するか設定します。\n\n§cオフにするとバーを手動で\n§c移動・サイズ変更できるようになります。"
+  },
+  "drippyloadingscreen.deepcustomization.overlay.progress_bar.original_size_pos_calc.off": {
+    "en": "Vanilla Size & Position Calculation: §cOff",
+    "en_changed": false,
+    "ja": "バニラのサイズ・位置計算: §cオフ"
+  },
+  "drippyloadingscreen.deepcustomization.overlay.progress_bar.original_size_pos_calc.on": {
+    "en": "Vanilla Size & Position Calculation: §aOn",
+    "en_changed": false,
+    "ja": "バニラのサイズ・位置計算: §aオン"
+  },
+  "drippyloadingscreen.deepcustomization.overlay.progress_bar.set_color": {
+    "en": "Color [HEX]",
+    "en_changed": false,
+    "ja": "色 [HEX]"
+  },
+  "drippyloadingscreen.deepcustomization.overlay.progress_bar.set_color.desc": {
+    "en": "Set the color of the loading bar.\nIt has to be a valid HEX color.\n\n§cClear the value to reset the%n%§ccolor back to the default one.",
+    "en_changed": false,
+    "ja": "ローディングバーの色を設定します。\n有効なHEXカラーコードを入力してください。\n\n§c値をクリアするとデフォルトの%n%§c色に戻ります。"
+  },
+  "drippyloadingscreen.edit_loading_screen.desc": {
+    "en": "Customize Loading Screen\n\nThis button is bound to FancyMenu's menu bar.\nYou can hide it by hiding the menu bar.",
+    "en_changed": false,
+    "ja": "ローディング画面をカスタマイズ\n\nこのボタンはFancyMenuのメニューバーに追加されています。\nメニューバーを非表示にすると隠せます。"
+  },
+  "drippyloadingscreen.elements.vanilla_bar": {
+    "en": "Vanilla-Like Game Loading Bar [Drippy]",
+    "en_changed": false,
+    "ja": "バニラ風ゲームローディングバー [Drippy]"
+  },
+  "drippyloadingscreen.elements.vanilla_bar.color": {
+    "en": "Color [HEX]",
+    "en_changed": false,
+    "ja": "色 [HEX]"
+  },
+  "drippyloadingscreen.elements.vanilla_bar.desc": {
+    "en": "This is a Vanilla-like game loading progress bar.\nIt will only display an actual progress\nwhen used in a Drippy layout.",
+    "en_changed": false,
+    "ja": "バニラ風のゲームロード進捗バーです。\nDrippyレイアウトで使用した場合のみ\n実際の進捗が表示されます。"
+  },
+  "drippyloadingscreen.placeholders.general.loading_progress_percent": {
+    "en": "Loading Progress [Percent]",
+    "en_changed": false,
+    "ja": "ロード進捗 [パーセント]"
+  },
+  "drippyloadingscreen.placeholders.general.loading_progress_percent.desc": {
+    "en": "Gets the current game loading\nprogress in percent.",
+    "en_changed": false,
+    "ja": "現在のゲームのロード進捗を\nパーセントで取得します。"
+  },
+  "drippyloadingscreen.settings.allow_universal": {
+    "en": "Allow Universal Layouts: %s",
+    "en_changed": false,
+    "ja": "ユニバーサルレイアウトを許可: %s"
+  },
+  "drippyloadingscreen.settings.allow_universal.desc": {
+    "en": "If universal layouts should get\napplied to the loading screen.",
+    "en_changed": false,
+    "ja": "ユニバーサルレイアウトを\nローディング画面に適用するか設定します。"
+  },
+  "drippyloadingscreen.settings.customize_loading_screen": {
+    "en": "Customize Loading Screen",
+    "en_changed": false,
+    "ja": "ローディング画面をカスタマイズ"
+  },
+  "drippyloadingscreen.settings.early_fade_out_elements": {
+    "en": "Early Fade-Out Elements: %s",
+    "en_changed": false,
+    "ja": "要素を早めにフェードアウト: %s"
+  },
+  "drippyloadingscreen.settings.early_fade_out_elements.desc": {
+    "en": "If loading screen elements should\nstart fading out before the background.",
+    "en_changed": false,
+    "ja": "ローディング画面の要素を\n背景より先にフェードアウトさせるか設定します。"
+  },
+  "drippyloadingscreen.settings.fade_out_loading_screen": {
+    "en": "Fade-Out Loading Screen: %s",
+    "en_changed": false,
+    "ja": "ローディング画面をフェードアウト: %s"
+  },
+  "drippyloadingscreen.settings.fade_out_loading_screen.desc": {
+    "en": "If the loading screen should fade out.",
+    "en_changed": false,
+    "ja": "ローディング画面をフェードアウトさせるか設定します。"
+  },
+  "drippyloadingscreen.settings.wait_for_textures_in_loading": {
+    "en": "Wait For Textures in Loading: %s",
+    "en_changed": false,
+    "ja": "ロード中のテクスチャ読込完了を待機: %s"
+  },
+  "drippyloadingscreen.settings.wait_for_textures_in_loading.desc": {
+    "en": "If the mod should wait for textures\n in the loading screen to prevent them from\nflickering while reloading resources.\n\nDisable this if you experience freezes.",
+    "en_changed": false,
+    "ja": "リソース再読み込み時のちらつきを防ぐため、\nローディング画面でテクスチャの\n読み込みを待機するか設定します。\n\nフリーズが発生する場合は無効にしてください。"
+  }
+}

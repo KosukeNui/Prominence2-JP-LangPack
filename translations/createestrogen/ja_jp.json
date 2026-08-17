@@ -1,0 +1,66 @@
+{
+  "block.createestrogen.centrifuge": {
+    "en": "Centrifuge",
+    "ja": "遠心分離機"
+  },
+  "block.createestrogen.moth_seat": {
+    "en": "Rosy Maple Seat",
+    "ja": "ロージーメープルの椅子"
+  },
+  "create.tooltip.speedRequirement.max": {
+    "en": "Max",
+    "ja": "最大"
+  },
+  "createestrogen.ponder.basic.header": {
+    "en": "How to use the Centrifuge",
+    "ja": "遠心分離機の使い方"
+  },
+  "createestrogen.ponder.basic.text_1": {
+    "en": "The Centrifuge doesn't have any inventory, you will need to place fluid containers around it to make it work!",
+    "ja": "遠心分離機自体にはインベントリがありません。周囲に液体容器を設置する必要があります！"
+  },
+  "createestrogen.ponder.basic.text_2": {
+    "en": "You can input fluids from the bottom",
+    "ja": "下から液体を入力できます"
+  },
+  "createestrogen.ponder.basic.text_3": {
+    "en": "And output fluids from the top",
+    "ja": "そして上から液体を出力します"
+  },
+  "createestrogen.ponder.intro.header": {
+    "en": "The Centrifuge Requirements",
+    "ja": "遠心分離機の稼働条件"
+  },
+  "createestrogen.ponder.intro.text_1": {
+    "en": "The Centrifuge needs the maximum speed (256 RPM) to work!",
+    "ja": "遠心分離機を稼働させるには最大速度（256 RPM）が必要です！"
+  },
+  "createestrogen.recipe.centrifuging": {
+    "en": "Centrifuging",
+    "ja": "遠心分離"
+  },
+  "emi.category.createestrogen.centrifuging": {
+    "en": "Centrifuging",
+    "ja": "遠心分離"
+  },
+  "item.createestrogen.incomplete_estrogen_patches": {
+    "en": "Incomplete Estrogen Patch",
+    "ja": "未完成のエストロゲンパッチ"
+  },
+  "item.createestrogen.incomplete_uwu": {
+    "en": "Incomplete UwU",
+    "ja": "未完成のUwU"
+  },
+  "item.createestrogen.package": {
+    "en": "Estrogen Pill Package",
+    "ja": "エストロゲン錠剤パッケージ"
+  },
+  "item.createestrogen.used_filter": {
+    "en": "Used Filter",
+    "ja": "使用済みフィルター"
+  },
+  "itemGroup.createestrogen.createestrogen": {
+    "en": "Create: Estrogen",
+    "ja": "Create: Estrogen"
+  }
+}

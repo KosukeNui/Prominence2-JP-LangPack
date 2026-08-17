@@ -1,0 +1,546 @@
+{
+  "effect.invoke.arcaneoverdrive": {
+    "en": "Arcane Overdrive",
+    "ja": "アルケインオーバードライブ"
+  },
+  "effect.invoke.flamerush": {
+    "en": "Trailblazing",
+    "ja": "トレイルブレイズ"
+  },
+  "effect.invoke.freezeaura": {
+    "en": "Freezing Aura",
+    "ja": "フリージングオーラ"
+  },
+  "effect.invoke.invoking": {
+    "en": "Invoking Spell",
+    "ja": "詠唱中の呪文"
+  },
+  "entity.invoke.gazehitter": {
+    "en": "Ender's Gaze",
+    "ja": "エンダーズゲイズ"
+  },
+  "entity.invoke.glacierhuge": {
+    "en": "Size Four Glacier",
+    "ja": "サイズ4のグレイシア"
+  },
+  "entity.invoke.glacierlarge": {
+    "en": "Size Three Glacier",
+    "ja": "サイズ3のグレイシア"
+  },
+  "entity.invoke.glaciermedium": {
+    "en": "Size Two Glacier",
+    "ja": "サイズ2のグレイシア"
+  },
+  "entity.invoke.glaciersmall": {
+    "en": "Size One Glacier",
+    "ja": "サイズ1のグレイシア"
+  },
+  "item.invoke.arcaneinvoker_spell_book": {
+    "en": "Arcane Invocations",
+    "ja": "秘術の詠唱書"
+  },
+  "item.invoke.fireinvoker_spell_book": {
+    "en": "Fire Invocations",
+    "ja": "炎の詠唱書"
+  },
+  "item.invoke.frostinvoker_spell_book": {
+    "en": "Frost Invocations",
+    "ja": "氷の詠唱書"
+  },
+  "item.invoke.invoker_spell_book": {
+    "en": "Runic Invocations",
+    "ja": "ルーンの詠唱書"
+  },
+  "item.invoke.null_rune": {
+    "en": "Null Rune",
+    "ja": "無効のルーン"
+  },
+  "item.invoke.wildinvoker_spell_book": {
+    "en": "Unbound Invocations",
+    "ja": "無拘束の詠唱書"
+  },
+  "itemGroup.invoke.general": {
+    "en": "Invocation Items",
+    "ja": "詠唱アイテム"
+  },
+  "spell.invoke.agonizingblast.description": {
+    "en": "Blast enemies three times in a straight line. Each blast deals {damage} arcane spell damage and triggers eight more blasts shooting in a circle around the first enemy it hits, which each in turn trigger eight more blasts should they find a target, and so on. Cannot infinitely repeat.",
+    "ja": "直線上の敵を3回爆撃する。各爆発は{damage}の秘術呪文ダメージを与え、最初に命中した敵の周囲に円状に広がる8発の追加爆撃を誘発し、それぞれが対象を見つけるとさらに8発を誘発する。無限には連鎖しない。"
+  },
+  "spell.invoke.agonizingblast.name": {
+    "en": "Agonizing Blast",
+    "ja": "アゴナイジングブラスト"
+  },
+  "spell.invoke.amethystburst.description": {
+    "en": "Launch eight amethysts in a wide spread which home into their target, should you have one selected. Each amethyst deals {damage} arcane spell damage.",
+    "ja": "8個のアメジストを幅広く放ち、対象を選択していればそれを追尾させる。各アメジストは{damage}の秘術呪文ダメージを与える。"
+  },
+  "spell.invoke.amethystburst.name": {
+    "en": "Amethyst Burst",
+    "ja": "アメジストバースト"
+  },
+  "spell.invoke.arcane_launch.description": {
+    "en": "Launch an enemy into the sky, dealing {damage} arcane damage.",
+    "ja": "敵を空高く打ち上げ、{damage}の秘術ダメージを与える。"
+  },
+  "spell.invoke.arcane_launch.name": {
+    "en": "Arcane Launch",
+    "ja": "アルケインローンチ"
+  },
+  "spell.invoke.arcane_nova.description": {
+    "en": "Perform an arcane nova, dealing {damage} arcane damage to enemies nearby..",
+    "ja": "秘術の衝撃波を発生させ、近くの敵に{damage}の秘術ダメージを与える。"
+  },
+  "spell.invoke.arcane_nova.name": {
+    "en": "Arcane Nova",
+    "ja": "アルケインノヴァ"
+  },
+  "spell.invoke.arcaneoverdrive.description": {
+    "en": "Perform a nova, dealing {damage} arcane damage to enemies around you, and giving yourself a stacking attack speed buff. Can be triggered on hit.",
+    "ja": "衝撃波を発生させ、自分の周囲の敵に{damage}の秘術ダメージを与え、自身にスタック式の攻撃速度バフを付与する。命中時に発動させることもできる。"
+  },
+  "spell.invoke.arcaneoverdrive.name": {
+    "en": "Arcane Shillelagh",
+    "ja": "アルケインシレイラー"
+  },
+  "spell.invoke.armageddon.description": {
+    "en": "Channel to summon small meteors over the target, dealing {damage} fire damage per meteor per second.",
+    "ja": "詠唱を継続し、対象の上空に小さな隕石を召喚する。隕石1つあたり毎秒{damage}の炎ダメージを与える。"
+  },
+  "spell.invoke.armageddon.name": {
+    "en": "Armageddon",
+    "ja": "アルマゲドン"
+  },
+  "spell.invoke.blink.description": {
+    "en": "Throw an ender pearl.",
+    "ja": "エンダーパールを投げる。"
+  },
+  "spell.invoke.blink.name": {
+    "en": "Blink",
+    "ja": "ブリンク"
+  },
+  "spell.invoke.buckshot.description": {
+    "en": "Shoot 12 tiny meteor fragments in a cone, each dealing {damage} fire spell damage.",
+    "ja": "円錐状に12個の小さな隕石片を発射し、それぞれ{damage}の炎の呪文ダメージを与える。"
+  },
+  "spell.invoke.buckshot.name": {
+    "en": "Meteor Shrapnel Shot",
+    "ja": "メテオシュラプネルショット"
+  },
+  "spell.invoke.chill.description": {
+    "en": "Blast an enemy with frozen energies, slowing them and dealing {damage} frost damage.",
+    "ja": "凍てつくエネルギーで敵を撃ち、鈍化させつつ{damage}の氷ダメージを与える。"
+  },
+  "spell.invoke.chill.name": {
+    "en": "Deep Chill",
+    "ja": "ディープチル"
+  },
+  "spell.invoke.combust.description": {
+    "en": "Enemies in front of you explode, taking {damage} fire damage.",
+    "ja": "自分の前方の敵が爆発し、{damage}の炎ダメージを受ける。"
+  },
+  "spell.invoke.combust.name": {
+    "en": "Combust",
+    "ja": "コンバスト"
+  },
+  "spell.invoke.combustion.description": {
+    "en": "Shoot a high speed volatile meteorite fragment in a direction, dealing {damage} fire spell damage in an 12 block radius around the first target hit.",
+    "ja": "指定方向へ高速の不安定な隕石片を発射し、最初に命中した対象の周囲半径12ブロックに{damage}の炎の呪文ダメージを与える。"
+  },
+  "spell.invoke.combustion.name": {
+    "en": "Volatile Meteor Shot",
+    "ja": "ヴォラタイルメテオショット"
+  },
+  "spell.invoke.deathchill.description": {
+    "en": "Channel to freeze everyone around you in a large area for 10 seconds, refreshing as they stay in the area.",
+    "ja": "詠唱を継続し、周囲の広範囲にいる全員を10秒間凍結させる。範囲内に留まる限り持続時間がリフレッシュされる。"
+  },
+  "spell.invoke.deathchill.name": {
+    "en": "Deathchill",
+    "ja": "デスチル"
+  },
+  "spell.invoke.deep_chill.description": {
+    "en": "All enemies in a cone in front of you slow to a crawl and take {damage} frost damage.",
+    "ja": "自分の前方の円錐範囲内の全ての敵が這うように減速し、{damage}の氷ダメージを受ける。"
+  },
+  "spell.invoke.deep_chill.name": {
+    "en": "Snowfall",
+    "ja": "スノーフォール"
+  },
+  "spell.invoke.eldritch_blast.description": {
+    "en": "Launch piercing eldritch projectiles at all enemies in a large cone in front of you, each dealing {damage} arcane damage.",
+    "ja": "自分の前方の広い円錐範囲内の全ての敵に貫通する禍々しき投射物を放ち、それぞれ{damage}の秘術ダメージを与える。"
+  },
+  "spell.invoke.eldritch_blast.name": {
+    "en": "Eldritch Blast",
+    "ja": "エルドリッチブラスト"
+  },
+  "spell.invoke.enders_gaze.description": {
+    "en": "Summon five rotating ender eyes around a target, each dealing {damage} arcane spell damage every 2/5ths of a second for 4 seconds. The eyes detach upon the death of their host, reattaching to the nearest enemy and refreshing the duration.",
+    "ja": "対象の周囲に5つの回転するエンダーアイを召喚し、それぞれが4秒間0.4秒ごとに{damage}の秘術呪文ダメージを与える。宿主が死亡すると目は離れ、最も近い敵に再付着して持続時間がリフレッシュされる。"
+  },
+  "spell.invoke.enders_gaze.name": {
+    "en": "Ender's Gaze",
+    "ja": "エンダーズゲイズ"
+  },
+  "spell.invoke.essence_drain.description": {
+    "en": "Unleash a deadly contagion projectile, which ricochets off of enemies. When it ricochets, it deals {damage} frost spell damage, spawns 4 non-ricocheting projectiles, and applies to you Regeneration X for 1 tick.",
+    "ja": "敵に跳ね返る致死性の疫病投射物を放つ。跳ね返るたびに{damage}の氷の呪文ダメージを与え、跳ね返らない投射物を4発生成し、自身に1tickの再生Xを付与する。"
+  },
+  "spell.invoke.essence_drain.name": {
+    "en": "Essence Drail",
+    "ja": "エッセンスドレイン"
+  },
+  "spell.invoke.flame_geyser.description": {
+    "en": "Rupture the area underneath you, launching nearby enemies into the sky while dealing {damage} fire damage..",
+    "ja": "自分の足元を破裂させ、近くの敵を空高く打ち上げつつ{damage}の炎ダメージを与える。"
+  },
+  "spell.invoke.flame_geyser.name": {
+    "en": "Flame Geyser",
+    "ja": "フレイムガイザー"
+  },
+  "spell.invoke.flameray.description": {
+    "en": "Channel to fire a very brief ray of flame, dealing {damage} fire spell damage per second, for half a second.",
+    "ja": "詠唱を継続し、非常に短い炎の光線を放ち、0.5秒間毎秒{damage}の炎の呪文ダメージを与える。"
+  },
+  "spell.invoke.flameray.name": {
+    "en": "Disintegrating Ray",
+    "ja": "ディスインテグレイティングレイ"
+  },
+  "spell.invoke.freezeaura.description": {
+    "en": "Toggle on and off an aura that sets enemies around you freezing for 10 seconds, refreshing as they stay in the area. Consumes a frost rune per enemy frozen this way.",
+    "ja": "自分の周囲の敵を10秒間凍結させるオーラのオン・オフを切り替える。範囲内に留まる限り持続時間がリフレッシュされる。この方法で凍結させるたびに敵1体につき氷のルーンを1つ消費する。"
+  },
+  "spell.invoke.freezeaura.name": {
+    "en": "Freezing Aura",
+    "ja": "フリージングオーラ"
+  },
+  "spell.invoke.frozen_resonance.description": {
+    "en": "Channel to deal {damage} frost damage in an area around you 5 times a second. One mini-glacier within a bigger area will also deal this same frost damage in an area around it. If there are no mini-glaciers in an area around you, four of them will be summoned nearby.",
+    "ja": "詠唱を継続し、自分の周囲に毎秒5回{damage}の氷ダメージを与える。より広い範囲内にあるミニグレイシアも同様に自身の周囲へこの氷ダメージを与える。周囲にミニグレイシアがない場合、近くに4つ召喚される。"
+  },
+  "spell.invoke.frozen_resonance.name": {
+    "en": "Frozen Resonance",
+    "ja": "フローズンレゾナンス"
+  },
+  "spell.invoke.glacialhammer.description": {
+    "en": "Slam down your weapon, dealing {damage} frost damage to enemies in front of you and encasing the first one hit in a mini-glacier, which deals glacial cascade damage. You can shatter mini-glaciers with the slam, dealing the same damage again in an area.",
+    "ja": "武器を叩きつけ、前方の敵に{damage}の氷ダメージを与え、最初に命中した敵をミニグレイシアで包み込む。これはグレイシャルカスケードのダメージを与える。叩きつけでミニグレイシアを砕くと、範囲内に同じダメージをもう一度与える。"
+  },
+  "spell.invoke.glacialhammer.name": {
+    "en": "Glacial Hammer",
+    "ja": "グレイシャルハンマー"
+  },
+  "spell.invoke.glacier.description": {
+    "en": "Summon a sequence of four mini-glaciers, each gaining one size after the last. Deals 50% base damage in an area per size. Base damage is {damage} frost damage.",
+    "ja": "4つのミニグレイシアを連続で召喚し、それぞれ前より1段階大きくなる。段階ごとに基礎ダメージの50%%を範囲に与える。基礎ダメージは{damage}の氷ダメージ。"
+  },
+  "spell.invoke.glacier.name": {
+    "en": "Glacial Cascade",
+    "ja": "グレイシャルカスケード"
+  },
+  "spell.invoke.gon.description": {
+    "en": "Blast one enemy with arcane energy, dealing {damage} arcane damage. Grants one level of Arcane Power on hit, up to 3.",
+    "ja": "1体の敵を秘術エネルギーで撃ち、{damage}の秘術ダメージを与える。命中時にアルケインパワーを1段階獲得（最大3段階）。"
+  },
+  "spell.invoke.gon.name": {
+    "en": "Arcane Invocation: Gon",
+    "ja": "秘術の詠唱: ゴン"
+  },
+  "spell.invoke.greater_combust.description": {
+    "en": "Channel to deal {damage} fire DPS to a single enemy.",
+    "ja": "詠唱を継続し、単体の敵に毎秒{damage}の炎DPSを与える。"
+  },
+  "spell.invoke.greater_combust.name": {
+    "en": "Inflame",
+    "ja": "インフレイム"
+  },
+  "spell.invoke.greater_fireball.description": {
+    "en": "Shoot an overloaded fireball in a direction, dealing more ({damage}) fire spell damage in an 8 block radius.",
+    "ja": "指定方向へ過負荷のファイアーボールを発射し、半径8ブロックにより大きな{damage}の炎の呪文ダメージを与える。"
+  },
+  "spell.invoke.greater_fireball.name": {
+    "en": "Greater Fireball",
+    "ja": "グレーターファイアーボール"
+  },
+  "spell.invoke.heo.description": {
+    "en": "Conjure a block of ice on an enemy, dealing {damage} frost damage. Grants one level of Frost Power on hit, up to 3.",
+    "ja": "敵の上に氷塊を出現させ、{damage}の氷ダメージを与える。命中時にフロストパワーを1段階獲得（最大3段階）。"
+  },
+  "spell.invoke.heo.name": {
+    "en": "Frost Invocation: Heo",
+    "ja": "氷の詠唱: ヘオ"
+  },
+  "spell.invoke.hijack.description": {
+    "en": "Throw an ender pearl with your target's name on it.",
+    "ja": "対象の名前が刻まれたエンダーパールを投げる。"
+  },
+  "spell.invoke.hijack.name": {
+    "en": "Hijack",
+    "ja": "ハイジャック"
+  },
+  "spell.invoke.homing.description": {
+    "en": "Shoot a stream of four fireballs that ricochet off of enemies and bounce off of surfaces, dealing {damage} fire spell damage per fireball.",
+    "ja": "敵に跳ね返り面にも跳ね返る4発のファイアーボールを連射し、1発ごとに{damage}の炎の呪文ダメージを与える。"
+  },
+  "spell.invoke.homing.name": {
+    "en": "Flame Stream",
+    "ja": "フレイムストリーム"
+  },
+  "spell.invoke.ice_nova.description": {
+    "en": "Perform a chilling nova around you, chilling enemies and dealing {damage} frost damage.",
+    "ja": "自分の周囲に冷気の衝撃波を発生させ、敵を冷やしつつ{damage}の氷ダメージを与える。"
+  },
+  "spell.invoke.ice_nova.name": {
+    "en": "Ice Nova",
+    "ja": "アイスノヴァ"
+  },
+  "spell.invoke.icebarrage.description": {
+    "en": "Channel to release a barrage of frostbolts, dealing {damage} frost dps.",
+    "ja": "詠唱を継続し、フロストボルトの弾幕を放ち、毎秒{damage}の氷DPSを与える。"
+  },
+  "spell.invoke.icebarrage.name": {
+    "en": "Ice Barrage",
+    "ja": "アイスバラージ"
+  },
+  "spell.invoke.icestorm.description": {
+    "en": "Channel to release a great barrage of frostbolts, dealing 3x {damage} frost dps.",
+    "ja": "詠唱を継続し、フロストボルトの大弾幕を放ち、毎秒{damage}の3倍の氷DPSを与える。"
+  },
+  "spell.invoke.icestorm.name": {
+    "en": "Icestorm",
+    "ja": "アイスストーム"
+  },
+  "spell.invoke.inferno.description": {
+    "en": "Three explosive meteors drop on the target enemy or area, dealing {damage} fire damage in a large area.",
+    "ja": "対象の敵または範囲に3発の爆発する隕石を落とし、広範囲に{damage}の炎ダメージを与える。"
+  },
+  "spell.invoke.inferno.name": {
+    "en": "Ragnarok",
+    "ja": "ラグナロク"
+  },
+  "spell.invoke.magic_missile.description": {
+    "en": "{damage} Arcane DPS. Channel to queue projectiles against your current target. Upon releasing and while the spell is on cooldown, all built up projectiles will sequentially shoot out, targeting whatever you were targeting at the time they were queued.",
+    "ja": "{damage} 秘術DPS。詠唱を継続し、現在の対象に対する投射物をキューに溜める。解放時、またはクールダウン中、溜まった投射物が順番に発射され、キューに入れられた時点で狙っていた対象を狙う。"
+  },
+  "spell.invoke.magic_missile.name": {
+    "en": "Magic Missile",
+    "ja": "マジックミサイル"
+  },
+  "spell.invoke.mass_hypothermia.description": {
+    "en": "Freezing winds chill the nearby area, dealing {damage} dps to nearby enemies while slowing them..",
+    "ja": "凍てつく風が周囲を冷やし、近くの敵に毎秒{damage}のダメージを与えつつ鈍化させる。"
+  },
+  "spell.invoke.mass_hypothermia.name": {
+    "en": "Mass Hypothermia",
+    "ja": "マスハイポサーミア"
+  },
+  "spell.invoke.meteorrush.description": {
+    "en": "Transform into a being of pure flame, launching yourself forwards and exploding for {damage} fire spell damage in a radius of 8 blocks when you stop channeling.",
+    "ja": "純粋な炎の存在に変身し、前方へ突進する。詠唱終了時、半径8ブロックに{damage}の炎の呪文ダメージで爆発する。"
+  },
+  "spell.invoke.meteorrush.name": {
+    "en": "Trailblaze",
+    "ja": "トレイルブレイズ"
+  },
+  "spell.invoke.nullinvoke.description": {
+    "en": "You have no Invocation Power. Cast with a Null Rune to dispel Invocation Magic from this item.",
+    "ja": "詠唱パワーを持っていません。無効のルーンで詠唱すると、このアイテムから詠唱魔法を解除できます。"
+  },
+  "spell.invoke.nullinvoke.name": {
+    "en": "Invocation: Null",
+    "ja": "詠唱: 無効"
+  },
+  "spell.invoke.onearcane.description": {
+    "en": "Invoke arcane power, adding one Invocation Power.",
+    "ja": "秘術の力を詠唱し、詠唱パワーを1加える。"
+  },
+  "spell.invoke.onearcane.name": {
+    "en": "Invoke Arcane I",
+    "ja": "秘術詠唱I"
+  },
+  "spell.invoke.onefire.description": {
+    "en": "Invoke the power of fire, adding one Invocation Power.",
+    "ja": "炎の力を詠唱し、詠唱パワーを1加える。"
+  },
+  "spell.invoke.onefire.name": {
+    "en": "Invoke Flames I",
+    "ja": "炎詠唱I"
+  },
+  "spell.invoke.onefrost.description": {
+    "en": "Invoke the power of frost, adding one Invocation Power.",
+    "ja": "氷の力を詠唱し、詠唱パワーを1加える。"
+  },
+  "spell.invoke.onefrost.name": {
+    "en": "Invoke Frost I",
+    "ja": "氷詠唱I"
+  },
+  "spell.invoke.overload.description": {
+    "en": "Unstable arcane energies blast all enemies nearby, sending them flying away, dealing {damage} arcane damage.",
+    "ja": "不安定な秘術エネルギーが近くの全ての敵を爆撃し、吹き飛ばしながら{damage}の秘術ダメージを与える。"
+  },
+  "spell.invoke.overload.name": {
+    "en": "Overload",
+    "ja": "オーバーロード"
+  },
+  "spell.invoke.power_word_kill.description": {
+    "en": "Compel a single enemy to die. If they have less than or equal to {damage} health, scaling with Arcane power, they die instantly. Has no effect otherwise.",
+    "ja": "単体の敵に死を強制する。アルケインパワーに応じて算出される{damage}以下の体力であれば即死する。それ以外の場合は効果がない。"
+  },
+  "spell.invoke.power_word_kill.name": {
+    "en": "Power Word: Kill",
+    "ja": "パワーワード: キル"
+  },
+  "spell.invoke.rah.description": {
+    "en": "Shoot a fireball, dealing {damage} fire damage. Grants one level of Fire Power on hit, up to 3.",
+    "ja": "ファイアーボールを発射し、{damage}の炎ダメージを与える。命中時にファイアパワーを1段階獲得（最大3段階）。"
+  },
+  "spell.invoke.rah.name": {
+    "en": "Fire Invocation: Rah",
+    "ja": "炎の詠唱: ラー"
+  },
+  "spell.invoke.runic_invocation.description": {
+    "en": "When you cast a spell, you gain a rune of the corresponding element. Cast this spell to spend these runes, invoking a more powerful spell.",
+    "ja": "呪文を詠唱すると、対応する属性のルーンを獲得する。この呪文を詠唱するとこれらのルーンを消費し、より強力な呪文を発動する。"
+  },
+  "spell.invoke.runic_invocation.name": {
+    "en": "Runic Invocation",
+    "ja": "ルーンの詠唱"
+  },
+  "spell.invoke.scorching_agony.description": {
+    "en": "Channel to scorch an enemy over a duration, dealing {damage} fire spell damage per second.",
+    "ja": "詠唱を継続し、一定時間敵を炙り続け、毎秒{damage}の炎の呪文ダメージを与える。"
+  },
+  "spell.invoke.scorching_agony.name": {
+    "en": "Scorching Agony",
+    "ja": "スコーチングアゴニー"
+  },
+  "spell.invoke.scorching_ray.description": {
+    "en": "Launch a piercing ray of flame in the target direction, dealing {damage} fire damage.",
+    "ja": "指定方向へ貫通する炎の光線を放ち、{damage}の炎ダメージを与える。"
+  },
+  "spell.invoke.scorching_ray.name": {
+    "en": "Scorching Ray",
+    "ja": "スコーチングレイ"
+  },
+  "spell.invoke.scorchingwind.description": {
+    "en": "Scorch the area around you with a burning wind, launching enemies, setting them on fire, and dealing {damage} fire spell damage.",
+    "ja": "自分の周囲を燃える風で炙り、敵を打ち上げて炎上させつつ{damage}の炎の呪文ダメージを与える。"
+  },
+  "spell.invoke.scorchingwind.name": {
+    "en": "Scorching Nova",
+    "ja": "スコーチングノヴァ"
+  },
+  "spell.invoke.sharedsuffering.description": {
+    "en": "Channel to deal {damage} frost DPS to a single enemy, freezing both of you. You gain increasing frost power as you channel.",
+    "ja": "詠唱を継続し、単体の敵に毎秒{damage}の氷DPSを与え、両者を凍結させる。詠唱を続けるほどフロストパワーが増加する。"
+  },
+  "spell.invoke.sharedsuffering.name": {
+    "en": "Shared Suffering",
+    "ja": "シェアードサファリング"
+  },
+  "spell.invoke.shatter.description": {
+    "en": "Embolden the frost on an enemy, dealing {damage} frost damage and adding an additional slowness stack on them.",
+    "ja": "敵にかかっている氷を強化し、{damage}の氷ダメージを与えつつ鈍化のスタックを追加する。"
+  },
+  "spell.invoke.shatter.name": {
+    "en": "Frostbite",
+    "ja": "フロストバイト"
+  },
+  "spell.invoke.snare.description": {
+    "en": "Deal {damage} to an enemy and lower their movement speed to 0.",
+    "ja": "敵に{damage}のダメージを与え、移動速度を0にする。"
+  },
+  "spell.invoke.snare.name": {
+    "en": "Snare",
+    "ja": "スネア"
+  },
+  "spell.invoke.sonicboom.description": {
+    "en": "Launch a Sonic Boom in the targeted direction, dealing {damage} arcane spell damage to the first enemy hit.",
+    "ja": "指定方向へソニックブームを放ち、最初に命中した敵に{damage}の秘術呪文ダメージを与える。"
+  },
+  "spell.invoke.sonicboom.name": {
+    "en": "Sonic Boom",
+    "ja": "ソニックブーム"
+  },
+  "spell.invoke.supernova.description": {
+    "en": "Explode violently in a large area around you, dealing {damage} fire spell damage in a 12 block radius.",
+    "ja": "自分の周囲の広範囲で激しく爆発し、半径12ブロックに{damage}の炎の呪文ダメージを与える。"
+  },
+  "spell.invoke.supernova.name": {
+    "en": "Supernova",
+    "ja": "スーパーノヴァ"
+  },
+  "spell.invoke.threearcane.description": {
+    "en": "Invoke eldritch power, adding three Invocation Power",
+    "ja": "禍々しき力を詠唱し、詠唱パワーを3加える"
+  },
+  "spell.invoke.threearcane.name": {
+    "en": "Invoke Arcane III",
+    "ja": "秘術詠唱III"
+  },
+  "spell.invoke.threefire.description": {
+    "en": "Invoke the power of the inferno, adding three Invocation Power",
+    "ja": "業火の力を詠唱し、詠唱パワーを3加える"
+  },
+  "spell.invoke.threefire.name": {
+    "en": "Invoke Flames III",
+    "ja": "炎詠唱III"
+  },
+  "spell.invoke.threefrost.description": {
+    "en": "Invoke the power of frostbite, adding three Invocation Power",
+    "ja": "凍傷の力を詠唱し、詠唱パワーを3加える"
+  },
+  "spell.invoke.threefrost.name": {
+    "en": "Invoke Frost III",
+    "ja": "氷詠唱III"
+  },
+  "spell.invoke.time_dilate.description": {
+    "en": "Deal {damage} damage to nearby enemies, slowing them while speeding yourself up.",
+    "ja": "近くの敵に{damage}のダメージを与え、鈍化させつつ自分を加速させる。"
+  },
+  "spell.invoke.time_dilate.name": {
+    "en": "Time Dilate",
+    "ja": "タイムダイレイト"
+  },
+  "spell.invoke.twoarcane.description": {
+    "en": "Invoke the power of the occult, adding two Invocation Power",
+    "ja": "オカルトの力を詠唱し、詠唱パワーを2加える"
+  },
+  "spell.invoke.twoarcane.name": {
+    "en": "Invoke Arcane II",
+    "ja": "秘術詠唱II"
+  },
+  "spell.invoke.twofire.description": {
+    "en": "Invoke the power of flame, adding two Invocation Power",
+    "ja": "炎の力を詠唱し、詠唱パワーを2加える"
+  },
+  "spell.invoke.twofire.name": {
+    "en": "Invoke Flames II",
+    "ja": "炎詠唱II"
+  },
+  "spell.invoke.twofrost.description": {
+    "en": "Invoke the power of rime, adding two Invocation Power",
+    "ja": "霜の力を詠唱し、詠唱パワーを2加える"
+  },
+  "spell.invoke.twofrost.name": {
+    "en": "Invoke Frost II",
+    "ja": "氷詠唱II"
+  },
+  "spell.invoke.upheaval.description": {
+    "en": "Channel to select as many enemies as you want. Enemies selected get one mini-glacier spawned underneath them, dealing Glacial Cascade damage.",
+    "ja": "詠唱を継続し、好きなだけ敵を選択できる。選択された敵の足元にミニグレイシアが1つ召喚され、グレイシャルカスケードのダメージを与える。"
+  },
+  "spell.invoke.upheaval.name": {
+    "en": "Glacial Upheaval",
+    "ja": "グレイシャルアップヒーバル"
+  },
+  "spell.invoke.wild.description": {
+    "en": "Reach in and pull out a random invocation.",
+    "ja": "手を伸ばし、ランダムな詠唱を引き当てる。"
+  },
+  "spell.invoke.wild.name": {
+    "en": "Invoke Wild Magic",
+    "ja": "ワイルドマジックの詠唱"
+  }
+}

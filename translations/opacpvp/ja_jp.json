@@ -1,0 +1,10 @@
+{
+  "opacpvp.toggle.disabled": {
+    "en": "Your personal Party PvP preference is now disabled.",
+    "ja": "パーティPvPの個人設定を無効化しました。"
+  },
+  "opacpvp.toggle.enabled": {
+    "en": "Your personal Party PvP preference is now enabled.",
+    "ja": "パーティPvPの個人設定を有効化しました。"
+  }
+}

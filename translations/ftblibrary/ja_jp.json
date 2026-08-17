@@ -1,0 +1,461 @@
+{
+  "config.group.value": {
+    "en": "Value",
+    "en_changed": false,
+    "ja": "値"
+  },
+  "delete_item": {
+    "en": "Do you want to delete %s?",
+    "ja": "%sを削除しますか？"
+  },
+  "dimension.ae2.spatial_storage": {
+    "en": "AE2 Spatial Storage",
+    "ja": "AE2 空間ストレージ"
+  },
+  "dimension.hyperbox.hyperbox": {
+    "en": "Hyperbox",
+    "ja": "ハイパーボックス"
+  },
+  "dimension.minecraft.overworld": {
+    "en": "Overworld",
+    "ja": "オーバーワールド"
+  },
+  "dimension.minecraft.the_end": {
+    "en": "The End",
+    "ja": "ジ・エンド"
+  },
+  "dimension.minecraft.the_nether": {
+    "en": "The Nether",
+    "ja": "ネザー"
+  },
+  "ftblibrary.client_settings": {
+    "en": "Client Config",
+    "ja": "クライアント設定"
+  },
+  "ftblibrary.client_settings.tooltips.fluid_modname": {
+    "en": "Show Mod Name in Fluid Select GUI",
+    "ja": "液体選択GUIにMOD名を表示"
+  },
+  "ftblibrary.client_settings.tooltips.image_modname": {
+    "en": "Show Mod Name in Image Select GUI",
+    "ja": "画像選択GUIにMOD名を表示"
+  },
+  "ftblibrary.client_settings.tooltips.item_modname": {
+    "en": "Show Mod Name in Item Select GUI",
+    "ja": "アイテム選択GUIにMOD名を表示"
+  },
+  "ftblibrary.empty": {
+    "en": "Empty",
+    "en_changed": false,
+    "ja": "空"
+  },
+  "ftblibrary.gui.edit_tag_name": {
+    "en": "Edit Tag Name",
+    "ja": "タグ名を編集"
+  },
+  "ftblibrary.gui.edit_tag_value": {
+    "en": "Edit Tag Value",
+    "ja": "タグ値を編集"
+  },
+  "ftblibrary.gui.error": {
+    "en": "Error!",
+    "ja": "エラー！"
+  },
+  "ftblibrary.gui.key_reference": {
+    "en": "Key Reference",
+    "ja": "キー一覧"
+  },
+  "ftblibrary.gui.listSize": {
+    "en": "%d items",
+    "en_changed": false,
+    "ja": "%d アイテム"
+  },
+  "ftblibrary.gui.listSize1": {
+    "en": "1 item",
+    "en_changed": false,
+    "ja": "1 アイテム"
+  },
+  "ftblibrary.gui.nbt_copied": {
+    "en": "NBT copied to clipboard",
+    "ja": "NBTをクリップボードにコピーしました"
+  },
+  "ftblibrary.gui.no_selection": {
+    "en": "Nothing Selected",
+    "ja": "選択されていません"
+  },
+  "ftblibrary.mb": {
+    "en": "%d mB of %s",
+    "en_changed": false,
+    "ja": "%s の %d mB"
+  },
+  "ftblibrary.palette.blues": {
+    "en": "Blues",
+    "ja": "青系"
+  },
+  "ftblibrary.palette.chat": {
+    "en": "Chat Colors",
+    "ja": "チャットカラー"
+  },
+  "ftblibrary.palette.dye": {
+    "en": "Dye Colors",
+    "ja": "染料カラー"
+  },
+  "ftblibrary.palette.greens": {
+    "en": "Greens",
+    "ja": "緑系"
+  },
+  "ftblibrary.palette.nord": {
+    "en": "Nord Theme",
+    "ja": "Nordテーマ"
+  },
+  "ftblibrary.palette.recent": {
+    "en": "Recent Colors",
+    "ja": "最近使用した色"
+  },
+  "ftblibrary.palette.reds": {
+    "en": "Reds",
+    "ja": "赤系"
+  },
+  "ftblibrary.panel.position.bottom": {
+    "en": "Bottom",
+    "ja": "下"
+  },
+  "ftblibrary.panel.position.bottom_left": {
+    "en": "Bottom Left",
+    "ja": "左下"
+  },
+  "ftblibrary.panel.position.bottom_right": {
+    "en": "Bottom Right",
+    "ja": "右下"
+  },
+  "ftblibrary.panel.position.left": {
+    "en": "Left",
+    "ja": "左"
+  },
+  "ftblibrary.panel.position.right": {
+    "en": "Right",
+    "ja": "右"
+  },
+  "ftblibrary.panel.position.top": {
+    "en": "Top",
+    "ja": "上"
+  },
+  "ftblibrary.panel.position.top_left": {
+    "en": "Top Left",
+    "ja": "左上"
+  },
+  "ftblibrary.panel.position.top_right": {
+    "en": "Top Right",
+    "ja": "右上"
+  },
+  "ftblibrary.select_fluid.gui": {
+    "en": "Select Fluid",
+    "en_changed": false,
+    "ja": "液体を選択"
+  },
+  "ftblibrary.select_fluid.list_mode.all": {
+    "en": "All Fluids",
+    "ja": "全ての液体"
+  },
+  "ftblibrary.select_image.all_images": {
+    "en": "All Images",
+    "ja": "全ての画像"
+  },
+  "ftblibrary.select_image.rescan": {
+    "en": "Rescan Images",
+    "ja": "画像を再スキャン"
+  },
+  "ftblibrary.select_image.scanning": {
+    "en": "Scanning for images: this could take a few seconds...",
+    "en_changed": false,
+    "ja": "画像をスキャンしています。これには数秒かかる場合があります..."
+  },
+  "ftblibrary.select_item.caps": {
+    "en": "Edit Capabilities",
+    "en_changed": false,
+    "ja": "編集機能"
+  },
+  "ftblibrary.select_item.count": {
+    "en": "Set Size",
+    "en_changed": false,
+    "ja": "サイズを設定"
+  },
+  "ftblibrary.select_item.display_name": {
+    "en": "Set Display Name",
+    "en_changed": false,
+    "ja": "表示名を設定"
+  },
+  "ftblibrary.select_item.list_mode": {
+    "en": "List Mode",
+    "en_changed": false,
+    "ja": "リストモード"
+  },
+  "ftblibrary.select_item.list_mode.all": {
+    "en": "All Items",
+    "en_changed": false,
+    "ja": "全てのアイテム"
+  },
+  "ftblibrary.select_item.list_mode.inv": {
+    "en": "Inventory",
+    "en_changed": false,
+    "ja": "インベントリ"
+  },
+  "ftblibrary.select_item.list_mode.jei": {
+    "en": "JEI",
+    "en_changed": false,
+    "ja": "JEI"
+  },
+  "ftblibrary.select_item.list_mode.rei": {
+    "en": "REI",
+    "en_changed": false,
+    "ja": "REI"
+  },
+  "ftblibrary.select_item.nbt": {
+    "en": "Edit NBT\n§7Left-click: quick string editor\n§7Right-click: interactive NBT editor",
+    "ja": "NBTを編集\n§7左クリック: 簡易文字列エディタ\n§7右クリック: 対話式NBTエディタ"
+  },
+  "ftblibrary.unsaved_changes": {
+    "en": "Discard unsaved changes?",
+    "ja": "未保存の変更を破棄しますか？"
+  },
+  "gui.accept": {
+    "en": "Accept",
+    "en_changed": false,
+    "ja": "承諾"
+  },
+  "gui.active": {
+    "en": "Active",
+    "en_changed": false,
+    "ja": "有効"
+  },
+  "gui.add": {
+    "en": "Add",
+    "en_changed": false,
+    "ja": "追加"
+  },
+  "gui.added": {
+    "en": "Added",
+    "en_changed": false,
+    "ja": "追加済み"
+  },
+  "gui.blacklist": {
+    "en": "Blacklist",
+    "en_changed": false,
+    "ja": "ブラックリスト"
+  },
+  "gui.close": {
+    "en": "Close",
+    "en_changed": false,
+    "ja": "閉じる"
+  },
+  "gui.collapse_all": {
+    "en": "Collapse All",
+    "en_changed": false,
+    "ja": "すべて閉じる"
+  },
+  "gui.color": {
+    "en": "Color",
+    "en_changed": false,
+    "ja": "色"
+  },
+  "gui.copy": {
+    "en": "Copy",
+    "en_changed": false,
+    "ja": "コピー"
+  },
+  "gui.cut": {
+    "en": "Cut",
+    "en_changed": false,
+    "ja": "切り取り"
+  },
+  "gui.download": {
+    "en": "Download",
+    "en_changed": false,
+    "ja": "ダウンロード"
+  },
+  "gui.downloaded": {
+    "en": "Downloaded",
+    "en_changed": false,
+    "ja": "ダウンロード済み"
+  },
+  "gui.downloading": {
+    "en": "Downloading...",
+    "en_changed": false,
+    "ja": "ダウンロード中..."
+  },
+  "gui.expand_all": {
+    "en": "Expand All",
+    "en_changed": false,
+    "ja": "すべて展開"
+  },
+  "gui.inactive": {
+    "en": "Inactive",
+    "en_changed": false,
+    "ja": "無効"
+  },
+  "gui.infinite": {
+    "en": "Infinite",
+    "en_changed": false,
+    "ja": "無限"
+  },
+  "gui.info": {
+    "en": "Info",
+    "en_changed": false,
+    "ja": "詳細"
+  },
+  "gui.loaded": {
+    "en": "Loaded",
+    "en_changed": false,
+    "ja": "読み込み"
+  },
+  "gui.move": {
+    "en": "Move",
+    "en_changed": false,
+    "ja": "動かす"
+  },
+  "gui.offline": {
+    "en": "Offline",
+    "en_changed": false,
+    "ja": "オフライン"
+  },
+  "gui.online": {
+    "en": "Online",
+    "en_changed": false,
+    "ja": "オンライン"
+  },
+  "gui.open": {
+    "en": "Open",
+    "en_changed": false,
+    "ja": "開く"
+  },
+  "gui.other": {
+    "en": "Other",
+    "en_changed": false,
+    "ja": "その他"
+  },
+  "gui.paste": {
+    "en": "Paste",
+    "en_changed": false,
+    "ja": "貼り付け"
+  },
+  "gui.remove": {
+    "en": "Remove",
+    "en_changed": false,
+    "ja": "削除"
+  },
+  "gui.removed": {
+    "en": "Removed",
+    "en_changed": false,
+    "ja": "削除済み"
+  },
+  "gui.rename": {
+    "en": "Rename",
+    "en_changed": false,
+    "ja": "名前を変更"
+  },
+  "gui.saved": {
+    "en": "Saved",
+    "en_changed": false,
+    "ja": "保存"
+  },
+  "gui.search_box": {
+    "en": "Search...",
+    "en_changed": false,
+    "ja": "検索..."
+  },
+  "gui.server_forced": {
+    "en": "Server Forced: %s",
+    "en_changed": false,
+    "ja": "サーバー強制: %s"
+  },
+  "gui.settings": {
+    "en": "Settings",
+    "en_changed": false,
+    "ja": "設定"
+  },
+  "gui.update": {
+    "en": "Update",
+    "en_changed": false,
+    "ja": "アップデート"
+  },
+  "gui.updated": {
+    "en": "Updated",
+    "en_changed": false,
+    "ja": "アップデート済み"
+  },
+  "gui.whitelist": {
+    "en": "Whitelist",
+    "en_changed": false,
+    "ja": "ホワイトリスト"
+  },
+  "item.ftblibrary.fluid_container": {
+    "en": "Fluid Container",
+    "en_changed": false,
+    "ja": "液体コンテナ"
+  },
+  "item.ftblibrary.fluid_container.use": {
+    "en": "Right-click on a tank to empty the container",
+    "en_changed": false,
+    "ja": "タンクを右クリックするとコンテナが空になります"
+  },
+  "lat_support": {
+    "en": "Like this mod? Click to support my projects!",
+    "en_changed": false,
+    "ja": "この MOD がお好きですか? クリックして私のプロジェクトをサポートしてください!"
+  },
+  "sidebar_button.ftblibrary.toggle.day": {
+    "en": "Set time to Day",
+    "en_changed": false,
+    "ja": "時間を昼に設定"
+  },
+  "sidebar_button.ftblibrary.toggle.day.tooltip": {
+    "en": "Sets daytime",
+    "en_changed": false,
+    "ja": "時刻を昼に設定します"
+  },
+  "sidebar_button.ftblibrary.toggle.gamemode": {
+    "en": "Toggle Gamemode",
+    "en_changed": false,
+    "ja": "ゲームモード切替"
+  },
+  "sidebar_button.ftblibrary.toggle.gamemode.tooltip": {
+    "en": "Toggles between survival and creative mode",
+    "en_changed": false,
+    "ja": "サバイバルモードとクリエイティブモードを切り替えます"
+  },
+  "sidebar_button.ftblibrary.toggle.night": {
+    "en": "Set time to Night",
+    "en_changed": false,
+    "ja": "時間を夜に設定"
+  },
+  "sidebar_button.ftblibrary.toggle.night.tooltip": {
+    "en": "Sets nighttime",
+    "en_changed": false,
+    "ja": "時刻を夜に設定します"
+  },
+  "sidebar_button.ftblibrary.toggle.rain": {
+    "en": "Toggle Rain",
+    "en_changed": false,
+    "ja": "雨天切替"
+  },
+  "sidebar_button.ftblibrary.toggle.rain.tooltip": {
+    "en": "Toggles weather between clear and raining",
+    "en_changed": false,
+    "ja": "天気を晴れと雨の間で切り替えます"
+  },
+  "sidebar_group.ftblibrary.cheat": {
+    "en": "FTB Library — Cheats",
+    "en_changed": false,
+    "ja": "FTB Library — チート"
+  },
+  "sidebar_group.ftblibrary.info": {
+    "en": "FTB Library — Info",
+    "en_changed": false,
+    "ja": "FTB Library — 情報"
+  },
+  "sidebar_group.ftblibrary.util": {
+    "en": "FTB Library — Utilities",
+    "en_changed": false,
+    "ja": "FTB Library — ユーティリティ"
+  }
+}

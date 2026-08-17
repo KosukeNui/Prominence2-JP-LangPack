@@ -1,0 +1,357 @@
+{
+  "iris.keybind.reload": {
+    "en": "Reload Shaders",
+    "en_changed": false,
+    "ja": "シェーダーを再読み込み"
+  },
+  "iris.keybind.shaderPackSelection": {
+    "en": "Shaderpack Selection Screen",
+    "en_changed": false,
+    "ja": "シェーダーパック選択画面"
+  },
+  "iris.keybind.toggleShaders": {
+    "en": "Toggle Shaders",
+    "en_changed": false,
+    "ja": "シェーダーを切り替え"
+  },
+  "iris.keybind.wireframe": {
+    "en": "Wireframe (SP only)",
+    "ja": "ワイヤーフレーム（シングルプレイヤー専用）"
+  },
+  "iris.keybinds": {
+    "en": "Iris",
+    "ja": "Iris"
+  },
+  "iris.load.failure.generic": {
+    "en": "Iris encountered an issue trying to load the shader; please report this to Iris developers. ",
+    "ja": "Irisがシェーダーの読み込み中に問題が発生しました。Iris開発者に報告してください。"
+  },
+  "iris.load.failure.shader": {
+    "en": "The shaderpack failed to load! Please report the error to the shader developer. ",
+    "ja": "シェーダーパックの読み込みに失敗しました！シェーダー開発者にエラーを報告してください。"
+  },
+  "iris.nec.failure.description": {
+    "en": "Not Enough Crashes can severely break the game while handling crashes, and does not provide accurate results.\nA good alternative is MixinTrace, which can identify the cause of a crash more reliably and does not put the game in an invalid state.",
+    "en_changed": false,
+    "ja": "Not Enough Crashesはクラッシュ処理中にゲームを著しく破損させることがあり、正確な結果を提供しません。\n代替として、より確実にクラッシュの原因を特定でき、ゲームを不正な状態にしないMixinTraceの使用をお勧めします。"
+  },
+  "iris.nec.failure.title": {
+    "en": "[%s] Not Enough Crashes detected!",
+    "en_changed": false,
+    "ja": "[%s] Not Enough Crashes を検出しました！"
+  },
+  "iris.shaders.debug.disabled": {
+    "en": "Debugging has been disabled.",
+    "en_changed": false,
+    "ja": "デバッグが無効になりました。"
+  },
+  "iris.shaders.debug.enabled": {
+    "en": "Debugging has been enabled, debug logging will be more verbose!",
+    "en_changed": false,
+    "ja": "デバッグが有効になりました。デバッグログに詳細情報が表示されます。"
+  },
+  "iris.shaders.debug.failure": {
+    "en": "Cannot enable debugging, your computer does not support debug features.",
+    "en_changed": false,
+    "ja": "お使いのコンピューターはデバッグ機能に対応していないため、デバッグを有効にできません。"
+  },
+  "iris.shaders.debug.restart": {
+    "en": "You do not have a debug context, please restart to enable OpenGL client debugging.",
+    "en_changed": false,
+    "ja": "デバッグコンテキストがありません。 デバッグを有効にするには、ゲームを再起動してください。"
+  },
+  "iris.shaders.disabled": {
+    "en": "Shaders disabled!",
+    "en_changed": false,
+    "ja": "シェーダーを無効化しました！"
+  },
+  "iris.shaders.reloaded": {
+    "en": "Shaders Reloaded!",
+    "en_changed": false,
+    "ja": "シェーダーを再読み込みしました！"
+  },
+  "iris.shaders.reloaded.failure": {
+    "en": "Failed to reload shaders! Reason: %s",
+    "en_changed": false,
+    "ja": "シェーダーの再読み込みに失敗しました！ 理由: %s"
+  },
+  "iris.shaders.ssbofailure": {
+    "en": "The shader requested a specific feature (SSBO) that is not supported by your GPU, it may not work correctly.",
+    "en_changed": false,
+    "ja": "このシェーダーは、お使いのGPUがサポートしていない特定の機能(SSBO)を要求しています。正常に動作しない可能性があります。"
+  },
+  "iris.shaders.toggled": {
+    "en": "Toggled shaders to %s!",
+    "en_changed": false,
+    "ja": "シェーダーを %s に切り替えました！"
+  },
+  "iris.shaders.toggled.failure": {
+    "en": "Failed to toggle shaders! Reason: %s",
+    "en_changed": false,
+    "ja": "シェーダーの切り替えに失敗しました！ 理由: %s"
+  },
+  "iris.sodium.failure.download": {
+    "en": "Download Sodium",
+    "en_changed": false,
+    "ja": "Sodiumをダウンロード"
+  },
+  "iris.sodium.failure.reason.incompatible": {
+    "en": "Iris requires Sodium for good performance, but an incompatible version was found. Please download the correct version of Sodium, place it in your mods folder, remove the incorrect version, and re-launch the game.",
+    "en_changed": false,
+    "ja": "互換性のないバージョンのSodiumが検出されました。 対応しているバージョンのSodiumをダウンロードし、modsフォルダーに導入してから、ゲームを再起動してください。"
+  },
+  "iris.sodium.failure.reason.notFound": {
+    "en": "Iris requires Sodium for good performance, but Sodium is not installed. Please download Sodium, place it in your mods folder, and re-launch the game.",
+    "en_changed": false,
+    "ja": "パフォーマンス向上のため、Irisを使用するにはSodiumが必要です。 Sodiumをダウンロードし、modsフォルダーに導入してから、ゲームを再起動してください。"
+  },
+  "iris.sodium.failure.title": {
+    "en": "Iris failed to load!",
+    "en_changed": false,
+    "ja": "Irisの読み込みに失敗しました！"
+  },
+  "iris.unsupported.iris": {
+    "en": "Iris",
+    "ja": "Iris"
+  },
+  "iris.unsupported.irisorpc": {
+    "en": "Iris or your PC",
+    "en_changed": false,
+    "ja": "Irisまたはお使いのコンピューター"
+  },
+  "iris.unsupported.pack": {
+    "en": "Shaderpack incompatible!",
+    "en_changed": false,
+    "ja": "シェーダーパックが非対応です！"
+  },
+  "iris.unsupported.pack.description": {
+    "en": "The shaderpack you are trying to load contains features unsupported by %s. Please try another pack. List %s",
+    "en_changed": false,
+    "ja": "読み込もうとしているシェーダーパックには、%sで非対応の機能が含まれています。 他のシェーダーパックをご使用ください。 非対応の機能: %s"
+  },
+  "iris.unsupported.pack.macos": {
+    "en": "\nmacOS is known to have issues with many shader packs.",
+    "en_changed": false,
+    "ja": "\nmacOSでは多くのシェーダーパックで問題が発生することが知られています。"
+  },
+  "iris.unsupported.pc": {
+    "en": "your PC",
+    "en_changed": false,
+    "ja": "お使いのコンピューター"
+  },
+  "label.iris.false": {
+    "en": "Off",
+    "en_changed": false,
+    "ja": "OFF"
+  },
+  "label.iris.true": {
+    "en": "On",
+    "en_changed": false,
+    "ja": "ON"
+  },
+  "options.iris.apply": {
+    "en": "Apply",
+    "en_changed": false,
+    "ja": "適応"
+  },
+  "options.iris.back": {
+    "en": "Back",
+    "en_changed": false,
+    "ja": "戻る"
+  },
+  "options.iris.colorSpace": {
+    "en": "Color Space",
+    "en_changed": false,
+    "ja": "カラースペース"
+  },
+  "options.iris.colorSpace.sodium_tooltip": {
+    "en": "The color space to transform the screen to. Works on top of shader packs. Use SRGB if unsure.",
+    "en_changed": false,
+    "ja": "画面を変換する先のカラースペースです。シェーダーパックの上に適用されます。よくわからない場合はSRGBを使用してください。"
+  },
+  "options.iris.exportSettings.tooltip": {
+    "en": "Export applied settings to file",
+    "en_changed": false,
+    "ja": "設定をファイルへエクスポート"
+  },
+  "options.iris.gui.hide": {
+    "en": "Hide GUI",
+    "en_changed": false,
+    "ja": "GUIを非表示"
+  },
+  "options.iris.gui.show": {
+    "en": "Show GUI",
+    "en_changed": false,
+    "ja": "GUIを表示"
+  },
+  "options.iris.importSettings.tooltip": {
+    "en": "Import settings from file",
+    "en_changed": false,
+    "ja": "ファイルから設定をインポート"
+  },
+  "options.iris.mustDisableFullscreen": {
+    "en": "Please disable fullscreen first!",
+    "en_changed": false,
+    "ja": "フルスクリーンを解除してください！"
+  },
+  "options.iris.openShaderPackFolder": {
+    "en": "Open Shader Pack Folder...",
+    "en_changed": false,
+    "ja": "パックフォルダーを開く..."
+  },
+  "options.iris.profile": {
+    "en": "Profile",
+    "en_changed": false,
+    "ja": "プロファイル"
+  },
+  "options.iris.profile.custom": {
+    "en": "Custom",
+    "en_changed": false,
+    "ja": "カスタム"
+  },
+  "options.iris.refresh": {
+    "en": "Refresh",
+    "en_changed": false,
+    "ja": "更新"
+  },
+  "options.iris.refreshShaderPacks": {
+    "en": "Refresh Shader Packs",
+    "en_changed": false,
+    "ja": "シェーダーの更新"
+  },
+  "options.iris.reset": {
+    "en": "Reset",
+    "en_changed": false,
+    "ja": "リセット"
+  },
+  "options.iris.reset.tooltip": {
+    "en": "Reset ALL options and apply?",
+    "en_changed": false,
+    "ja": "全ての設定をリセットしますか？"
+  },
+  "options.iris.reset.tooltip.holdShift": {
+    "en": "Hold SHIFT and click to reset",
+    "en_changed": false,
+    "ja": "Shiftキーを押しながらクリックでリセット"
+  },
+  "options.iris.setToDefault": {
+    "en": "Set option to default value?",
+    "en_changed": false,
+    "ja": "この設定をリセットしますか？"
+  },
+  "options.iris.shaderPackList": {
+    "en": "Shader Pack List...",
+    "en_changed": false,
+    "ja": "シェーダー一覧..."
+  },
+  "options.iris.shaderPackOptions.failedImport": {
+    "en": "Failed to import Shader Settings file \"%s\"",
+    "en_changed": false,
+    "ja": "シェーダー設定ファイル「%s」のインポートに失敗しました！"
+  },
+  "options.iris.shaderPackOptions.importedSettings": {
+    "en": "Imported Shader Settings from \"%s\"",
+    "en_changed": false,
+    "ja": "シェーダー設定を「%s」からインポートしました。"
+  },
+  "options.iris.shaderPackOptions.tooManyFiles": {
+    "en": "Cannot import multiple Shader Settings files!",
+    "en_changed": false,
+    "ja": "シェーダー設定ファイルは複数個インポートできません！"
+  },
+  "options.iris.shaderPackSelection": {
+    "en": "Shader Packs...",
+    "en_changed": false,
+    "ja": "シェーダーパック..."
+  },
+  "options.iris.shaderPackSelection.addedPack": {
+    "en": "Added Shader Pack \"%s\"",
+    "en_changed": false,
+    "ja": "シェーダー「%s」を追加しました"
+  },
+  "options.iris.shaderPackSelection.addedPacks": {
+    "en": "Added %s Shader Packs",
+    "en_changed": false,
+    "ja": "%s個のシェーダーを追加しました。"
+  },
+  "options.iris.shaderPackSelection.copyError": {
+    "en": "Could not add Shader Pack \"%s\"",
+    "en_changed": false,
+    "ja": "シェーダー「%s」を追加できませんでした"
+  },
+  "options.iris.shaderPackSelection.copyErrorAlreadyExists": {
+    "en": "\"%s\" is already in your Shader Packs folder!",
+    "en_changed": false,
+    "ja": "「%s」は既にパックフォルダーに存在します！"
+  },
+  "options.iris.shaderPackSelection.failedAdd": {
+    "en": "Files were not valid Shader Packs",
+    "en_changed": false,
+    "ja": "無効なファイルです"
+  },
+  "options.iris.shaderPackSelection.failedAddSingle": {
+    "en": "\"%s\" is not a valid Shader Pack",
+    "en_changed": false,
+    "ja": "「%s」は無効なシェーダーです。"
+  },
+  "options.iris.shaderPackSelection.title": {
+    "en": "Shader Packs",
+    "en_changed": false,
+    "ja": "シェーダーパック"
+  },
+  "options.iris.shaderPackSettings": {
+    "en": "Shader Pack Settings...",
+    "en_changed": false,
+    "ja": "シェーダーの設定..."
+  },
+  "options.iris.shaders.disabled": {
+    "en": "Shaders: Disabled",
+    "en_changed": false,
+    "ja": "シェーダー: OFF"
+  },
+  "options.iris.shaders.enabled": {
+    "en": "Shaders: Enabled",
+    "en_changed": false,
+    "ja": "シェーダー: ON"
+  },
+  "options.iris.shaders.nonePresent": {
+    "en": "Shaders: No Packs Present",
+    "en_changed": false,
+    "ja": "シェーダー: 未選択"
+  },
+  "options.iris.shadowDistance": {
+    "en": "Max Shadow Distance",
+    "en_changed": false,
+    "ja": "影の最大描画距離"
+  },
+  "options.iris.shadowDistance.disabled": {
+    "en": "Your current shader pack has already set a render distance for shadows; you cannot change it.",
+    "en_changed": false,
+    "ja": "お使いのシェーダーパックでは既に最大描画距離が設定されているため、ここでは変更できません。"
+  },
+  "options.iris.shadowDistance.enabled": {
+    "en": "Allows you to change the maximum distance for shadows. Terrain and entities beyond this distance will not cast shadows. Lowering the shadow distance can significantly increase performance.",
+    "en_changed": false,
+    "ja": "影が描画される最大の距離を設定できます。 指定された値より遠くの地形やエンティティには影が描画されません。 最大描画距離を下げることで、パフォーマンスが向上することがあります。"
+  },
+  "options.iris.shadowDistance.sodium_tooltip": {
+    "en": "The shadow render distance controls how far away terrain can potentially be rendered in the shadow pass. Lower distances mean that less terrain will be rendered, improving frame rates. This option cannot be changed on packs which explicitly specify a shadow render distance. The actual shadow render distance is capped by the View Distance setting.",
+    "en_changed": false,
+    "ja": "影の描画距離は、シャドウパスで地形をどこまで遠くまで描画するかを制御します。距離を短くすると描画される地形が減り、フレームレートが向上します。このオプションは、シェーダーパック側で影の描画距離が明示的に指定されている場合は変更できません。実際の影の描画距離は「視界距離」の設定によって上限が決まります。"
+  },
+  "pack.iris.configure.title": {
+    "en": "Configure",
+    "en_changed": false,
+    "ja": "シェーダー設定"
+  },
+  "pack.iris.list.label": {
+    "en": "+ Drag and Drop Shader Packs to add",
+    "en_changed": false,
+    "ja": "+ ドラッグアンドドロップでシェーダーを追加"
+  },
+  "pack.iris.select.title": {
+    "en": "Select",
+    "en_changed": false,
+    "ja": "シェーダー選択"
+  }
+}

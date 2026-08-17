@@ -1,0 +1,54 @@
+{
+  "emi.category.emi_enchanting.enchantments": {
+    "en": "Enchantment Info",
+    "ja": "エンチャント情報"
+  },
+  "emi_enchanting.curse": {
+    "en": "Curse: %s",
+    "ja": "呪い: %s"
+  },
+  "emi_enchanting.description": {
+    "en": "Enchantment Description",
+    "ja": "エンチャントの説明"
+  },
+  "emi_enchanting.exclusions": {
+    "en": "Exclusions",
+    "ja": "併用不可"
+  },
+  "emi_enchanting.maxLvl": {
+    "en": "Max Level: %s",
+    "ja": "最大レベル: %s"
+  },
+  "emi_enchanting.no_bad": {
+    "en": "§0No",
+    "ja": "§0いいえ"
+  },
+  "emi_enchanting.no_good": {
+    "en": "§4No",
+    "ja": "§4いいえ"
+  },
+  "emi_enchanting.random": {
+    "en": "Randomly Selectable: %s",
+    "ja": "ランダム付与対象: %s"
+  },
+  "emi_enchanting.tradeable": {
+    "en": "Villagers Trade: %s",
+    "ja": "村人取引対象: %s"
+  },
+  "emi_enchanting.treasure": {
+    "en": "Treasure: %s",
+    "ja": "トレジャー: %s"
+  },
+  "emi_enchanting.valid_items": {
+    "en": "Valid Items",
+    "ja": "対象アイテム"
+  },
+  "emi_enchanting.yes_bad": {
+    "en": "§4Yes",
+    "ja": "§4はい"
+  },
+  "emi_enchanting.yes_good": {
+    "en": "§0Yes",
+    "ja": "§0はい"
+  }
+}

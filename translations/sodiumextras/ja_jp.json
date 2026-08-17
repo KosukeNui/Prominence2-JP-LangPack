@@ -1,0 +1,518 @@
+{
+  "sodium.extras.options.clouds.height.desc": {
+    "en": "Raises cloud height.\nConfigure the height of the clouds",
+    "ja": "雲の高さを上げます。\n雲の高さを設定します"
+  },
+  "sodium.extras.options.clouds.height.title": {
+    "en": "Cloud Height",
+    "ja": "雲の高さ"
+  },
+  "sodium.extras.options.common.advanced": {
+    "en": "Advanced",
+    "ja": "詳細"
+  },
+  "sodium.extras.options.common.attach": {
+    "en": "Attach",
+    "ja": "アタッチ"
+  },
+  "sodium.extras.options.common.experimental": {
+    "en": "[EXPERIMENTAL]",
+    "ja": "【実験的機能】"
+  },
+  "sodium.extras.options.common.fast": {
+    "en": "Fast",
+    "ja": "速い"
+  },
+  "sodium.extras.options.common.fastest": {
+    "en": "Fastest",
+    "ja": "最速"
+  },
+  "sodium.extras.options.common.millis": {
+    "en": "ms",
+    "ja": "ms"
+  },
+  "sodium.extras.options.common.normal": {
+    "en": "Normal",
+    "ja": "通常"
+  },
+  "sodium.extras.options.common.off": {
+    "en": "Off",
+    "ja": "オフ"
+  },
+  "sodium.extras.options.common.on": {
+    "en": "On",
+    "ja": "オン"
+  },
+  "sodium.extras.options.common.realtime": {
+    "en": "Real Time",
+    "ja": "リアルタイム"
+  },
+  "sodium.extras.options.common.replace": {
+    "en": "Replace",
+    "ja": "置換"
+  },
+  "sodium.extras.options.common.simple": {
+    "en": "Simple",
+    "ja": "シンプル"
+  },
+  "sodium.extras.options.common.slow": {
+    "en": "Slow",
+    "ja": "遅い"
+  },
+  "sodium.extras.options.common.superfast": {
+    "en": "Super Fast",
+    "ja": "超高速"
+  },
+  "sodium.extras.options.culling.entity.desc": {
+    "en": "If enabled, Entities will be hidden based on configured distance limit",
+    "ja": "有効にすると、設定した距離制限に基づいてエンティティが非表示になります"
+  },
+  "sodium.extras.options.culling.entity.distance.horizontal.desc": {
+    "en": "Hides and does not tick entities beyond this many blocks. Huge performance increase, especially around modded farms.",
+    "ja": "この距離（ブロック数）を超えたエンティティを非表示にし、tick処理も停止します。特にMOD製の農場周辺で大幅なパフォーマンス向上が見込めます。"
+  },
+  "sodium.extras.options.culling.entity.distance.horizontal.title": {
+    "en": "Entities Max Distance (Horizontal)",
+    "ja": "エンティティの最大距離（水平）"
+  },
+  "sodium.extras.options.culling.entity.distance.vertical.desc": {
+    "en": "Hides and does not tick entities underneath this many blocks, improving performance above caves. This should ideally be set lower than the horizontal distance.",
+    "ja": "この距離（ブロック数）より下にあるエンティティを非表示にし、洞窟の上でのパフォーマンスを改善します。理想的には水平距離より低い値に設定してください。"
+  },
+  "sodium.extras.options.culling.entity.distance.vertical.title": {
+    "en": "Entities Max Distance (Vertical)",
+    "ja": "エンティティの最大距離（垂直）"
+  },
+  "sodium.extras.options.culling.entity.title": {
+    "en": "Use Max Entity Distance",
+    "ja": "エンティティの最大距離を使用"
+  },
+  "sodium.extras.options.culling.page": {
+    "en": "Entity Culling",
+    "ja": "エンティティカリング"
+  },
+  "sodium.extras.options.culling.tile.distance.horizontal.desc": {
+    "en": "Hides block entities beyond this many blocks. Huge performance increase, especially around lots of modded machines.",
+    "ja": "この距離（ブロック数）を超えたブロックエンティティを非表示にします。特にMOD製の機械が多い場所で大幅なパフォーマンス向上が見込めます。"
+  },
+  "sodium.extras.options.culling.tile.distance.horizontal.title": {
+    "en": "Block Entities Max Distance (Horizontal)",
+    "ja": "ブロックエンティティの最大距離（水平）"
+  },
+  "sodium.extras.options.culling.tile.distance.vertical.desc": {
+    "en": "Hides block entities underneath this many blocks, improving performance above caves (if you have your machines in caves, for some reason). This should ideally be set lower than the horizontal distance.",
+    "ja": "この距離（ブロック数）より下にあるブロックエンティティを非表示にし、（何らかの理由で機械を洞窟に設置している場合）洞窟の上でのパフォーマンスを改善します。理想的には水平距離より低い値に設定してください。"
+  },
+  "sodium.extras.options.culling.tile.distance.vertical.title": {
+    "en": "Block Entities Max Distance (Vertical)",
+    "ja": "ブロックエンティティの最大距離（垂直）"
+  },
+  "sodium.extras.options.culling.tiles.desc": {
+    "en": "If enabled, Block Entities will be hidden based on configured distance limit",
+    "ja": "有効にすると、設定した距離制限に基づいてブロックエンティティが非表示になります"
+  },
+  "sodium.extras.options.culling.tiles.title": {
+    "en": "Use max Block Entity Distance",
+    "ja": "ブロックエンティティの最大距離を使用"
+  },
+  "sodium.extras.options.darkness.blocklightonly.desc": {
+    "en": "If enabled, Disables sky, fog and moon brightness, making blocks as a only source of light",
+    "ja": "有効にすると、空・霧・月の明るさを無効化し、ブロックのみを光源にします"
+  },
+  "sodium.extras.options.darkness.blocklightonly.title": {
+    "en": "Block light only",
+    "ja": "ブロック光のみ"
+  },
+  "sodium.extras.options.darkness.end.brightness.desc": {
+    "en": "Configure fog brightness in the End when darkness is enabled.",
+    "ja": "闇の演出が有効な時の、エンドでの霧の明るさを設定します。"
+  },
+  "sodium.extras.options.darkness.end.brightness.title": {
+    "en": "End Fog Brightness",
+    "ja": "エンドの霧の明るさ"
+  },
+  "sodium.extras.options.darkness.end.desc": {
+    "en": "If enabled, true darkness will be applied in the End.",
+    "ja": "有効にすると、エンドで真の暗闇が適用されます。"
+  },
+  "sodium.extras.options.darkness.end.title": {
+    "en": "Enable on End",
+    "ja": "エンドで有効化"
+  },
+  "sodium.extras.options.darkness.mode.dark": {
+    "en": "Dark",
+    "ja": "暗い"
+  },
+  "sodium.extras.options.darkness.mode.desc": {
+    "en": "Makes the rest of the world more realistically dark. Does not effect daytime or torch light.\nControls how dark is considered true darkness.",
+    "ja": "ワールドの他の部分をより現実的な暗さにします。昼間やたいまつの光には影響しません。\nどの暗さを「真の暗闇」とみなすかを制御します。"
+  },
+  "sodium.extras.options.darkness.mode.dim": {
+    "en": "Dim",
+    "ja": "薄暗い"
+  },
+  "sodium.extras.options.darkness.mode.pitchblack": {
+    "en": "Pitch Black",
+    "ja": "漆黒"
+  },
+  "sodium.extras.options.darkness.mode.reallydark": {
+    "en": "Really Dark",
+    "ja": "非常に暗い"
+  },
+  "sodium.extras.options.darkness.mode.title": {
+    "en": "Darkness Mode",
+    "ja": "暗闇モード"
+  },
+  "sodium.extras.options.darkness.moonphase.desc": {
+    "en": "If enabled, Darkness will be affected by Moon Phases",
+    "ja": "有効にすると、暗闇が月齢の影響を受けます"
+  },
+  "sodium.extras.options.darkness.moonphase.fresh.desc": {
+    "en": "Configure brightness on a new moon, or minimal bright level on black moon phase",
+    "ja": "新月時の明るさ、または黒い月齢での最小の明るさレベルを設定します"
+  },
+  "sodium.extras.options.darkness.moonphase.fresh.title": {
+    "en": "New Moon Bright (min)",
+    "ja": "新月の明るさ（最小）"
+  },
+  "sodium.extras.options.darkness.moonphase.full.desc": {
+    "en": "Configure brightness on a full moon, or maximum bright level on black moon phase",
+    "ja": "満月時の明るさ、または黒い月齢での最大の明るさレベルを設定します"
+  },
+  "sodium.extras.options.darkness.moonphase.full.title": {
+    "en": "Full Moon Bright (max)",
+    "ja": "満月の明るさ（最大）"
+  },
+  "sodium.extras.options.darkness.moonphase.title": {
+    "en": "Use Moon Phases",
+    "ja": "月齢を使用"
+  },
+  "sodium.extras.options.darkness.nether.brightness.desc": {
+    "en": "Configure fog brightness in the Nether when darkness is enabled.",
+    "ja": "闇の演出が有効な時の、ネザーでの霧の明るさを設定します。"
+  },
+  "sodium.extras.options.darkness.nether.brightness.title": {
+    "en": "Nether Fog Brightness",
+    "ja": "ネザーの霧の明るさ"
+  },
+  "sodium.extras.options.darkness.nether.desc": {
+    "en": "If enabled, true darkness will be applied in the Nether.",
+    "ja": "有効にすると、ネザーで真の暗闇が適用されます。"
+  },
+  "sodium.extras.options.darkness.nether.title": {
+    "en": "Enable on Nether",
+    "ja": "ネザーで有効化"
+  },
+  "sodium.extras.options.darkness.noskylight.desc": {
+    "en": "If enabled, true darkness will be applied on dimensions without skylight",
+    "ja": "有効にすると、天空光のないディメンションで真の暗闇が適用されます"
+  },
+  "sodium.extras.options.darkness.noskylight.title": {
+    "en": "Enable on SkyLess dimensions",
+    "ja": "天空光のないディメンションで有効化"
+  },
+  "sodium.extras.options.darkness.others.desc": {
+    "en": "If enabled, true darkness will be applied in other dimensions\n\n[WARNING] This option will be removed in a near future in favor of a blacklist",
+    "ja": "有効にすると、他のディメンションで真の暗闇が適用されます\n\n【警告】このオプションは近い将来、ブラックリスト方式に置き換えられ削除される予定です"
+  },
+  "sodium.extras.options.darkness.others.title": {
+    "en": "Enable in Other dimensions",
+    "ja": "他のディメンションで有効化"
+  },
+  "sodium.extras.options.darkness.overworld.desc": {
+    "en": "If enabled, true darkness will be applied in the Overworld.",
+    "ja": "有効にすると、オーバーワールドで真の暗闇が適用されます。"
+  },
+  "sodium.extras.options.darkness.overworld.title": {
+    "en": "Enable on Overworld",
+    "ja": "オーバーワールドで有効化"
+  },
+  "sodium.extras.options.darkness.page": {
+    "en": "True Darkness",
+    "ja": "真の暗闇"
+  },
+  "sodium.extras.options.displayfps.avg": {
+    "en": "AVG",
+    "ja": "平均"
+  },
+  "sodium.extras.options.displayfps.desc": {
+    "en": "Displays the current FPS. Advanced mode also displays minimum FPS, as well as 15 second average FPS, useful for judging performance.",
+    "ja": "現在のFPSを表示します。詳細モードでは最小FPSと15秒間の平均FPSも表示され、パフォーマンス判断に役立ちます。"
+  },
+  "sodium.extras.options.displayfps.fps": {
+    "en": "FPS",
+    "ja": "FPS"
+  },
+  "sodium.extras.options.displayfps.gpu": {
+    "en": "GPU",
+    "ja": "GPU"
+  },
+  "sodium.extras.options.displayfps.gravity.center": {
+    "en": "Center",
+    "ja": "中央"
+  },
+  "sodium.extras.options.displayfps.gravity.desc": {
+    "en": "Corner position of the FPS display",
+    "ja": "FPS表示の隅の位置"
+  },
+  "sodium.extras.options.displayfps.gravity.left": {
+    "en": "Left",
+    "ja": "左"
+  },
+  "sodium.extras.options.displayfps.gravity.right": {
+    "en": "Right",
+    "ja": "右"
+  },
+  "sodium.extras.options.displayfps.gravity.title": {
+    "en": "Text Gravity",
+    "ja": "テキストの配置"
+  },
+  "sodium.extras.options.displayfps.margin.desc": {
+    "en": "Offset of the FPS display",
+    "ja": "FPS表示のオフセット"
+  },
+  "sodium.extras.options.displayfps.margin.title": {
+    "en": "Text Margin",
+    "ja": "テキストの余白"
+  },
+  "sodium.extras.options.displayfps.mem": {
+    "en": "MEM",
+    "ja": "メモリ"
+  },
+  "sodium.extras.options.displayfps.min": {
+    "en": "MIN",
+    "ja": "最小"
+  },
+  "sodium.extras.options.displayfps.shadow.desc": {
+    "en": "Add a Shadow box onto FPS Display, at the pure style of F3",
+    "ja": "FPS表示に、F3画面と同じスタイルの影付きボックスを追加します"
+  },
+  "sodium.extras.options.displayfps.shadow.title": {
+    "en": "Use Text Shadow Box",
+    "ja": "テキストシャドウボックスを使用"
+  },
+  "sodium.extras.options.displayfps.system.desc": {
+    "en": "Displays memory usage and GPU usage beside FPS counter",
+    "ja": "FPSカウンターの横にメモリ使用量とGPU使用量を表示します"
+  },
+  "sodium.extras.options.displayfps.system.gpu": {
+    "en": "Graphics only",
+    "ja": "GPUのみ"
+  },
+  "sodium.extras.options.displayfps.system.ram": {
+    "en": "Memory only",
+    "ja": "メモリのみ"
+  },
+  "sodium.extras.options.displayfps.system.title": {
+    "en": "Display Metrics",
+    "ja": "指標を表示"
+  },
+  "sodium.extras.options.displayfps.title": {
+    "en": "Display FPS",
+    "ja": "FPSを表示"
+  },
+  "sodium.extras.options.dynlights.entities.desc": {
+    "en": "If enabled, dynamic lighting will be showed on entities (dropped items, mobs, etc).\n\nThis can drastically increase the amount of lighting updates, even when you're not holding a torch.",
+    "ja": "有効にすると、エンティティ（ドロップアイテム、モブなど）にダイナミックライトが表示されます。\n\nたいまつを持っていない場合でも、光の更新量が大幅に増加する可能性があります。"
+  },
+  "sodium.extras.options.dynlights.entities.title": {
+    "en": "Use for Entities",
+    "ja": "エンティティに使用"
+  },
+  "sodium.extras.options.dynlights.page": {
+    "en": "Dynamic Lights",
+    "ja": "ダイナミックライト"
+  },
+  "sodium.extras.options.dynlights.speed.desc": {
+    "en": "Controls how often dynamic lights will update.\n\nLighting recalculation can be expensive, so slower values will give better performance.",
+    "ja": "ダイナミックライトの更新頻度を制御します。\n\n光の再計算は負荷が高いため、値を遅くするとパフォーマンスが向上します。"
+  },
+  "sodium.extras.options.dynlights.speed.title": {
+    "en": "Light Updates Speed",
+    "ja": "光の更新速度"
+  },
+  "sodium.extras.options.dynlights.tiles.desc": {
+    "en": "If enabled, dynamic lighting will be showed on tile entities (furnaces, modded machines, etc).\n\nThis can drastically increase the amount of lighting updates, even when you're not around furnaces",
+    "ja": "有効にすると、ブロックエンティティ（かまど、MOD機械など）にダイナミックライトが表示されます。\n\nかまど周辺にいなくても、光の更新量が大幅に増加する可能性があります"
+  },
+  "sodium.extras.options.dynlights.tiles.title": {
+    "en": "Use for Block Entities",
+    "ja": "ブロックエンティティに使用"
+  },
+  "sodium.extras.options.fadein.desc": {
+    "en": "Controls how fast chunks fade in. No performance hit, Fancy simply takes longer, but looks a bit cooler. Currently not working",
+    "ja": "チャンクがフェードインする速度を制御します。パフォーマンスへの影響はなく、Fancyは単に時間がかかりますが、少し格好良く見えます。現在は動作していません"
+  },
+  "sodium.extras.options.fadein.title": {
+    "en": "Chunk Fade In Quality",
+    "ja": "チャンクフェードイン品質"
+  },
+  "sodium.extras.options.fastbeds.desc": {
+    "en": "If enabled, replaces dynamic bed model with a static model, like a normal block. Increases performance and also let you use custom models with resource packs",
+    "ja": "有効にすると、動的なベッドモデルを通常ブロックのような静的モデルに置き換えます。パフォーマンスが向上し、リソースパックでカスタムモデルを使用できるようになります"
+  },
+  "sodium.extras.options.fastbeds.title": {
+    "en": "Use Fast Beds",
+    "ja": "高速ベッドを使用"
+  },
+  "sodium.extras.options.fastchest.desc": {
+    "en": "If enabled, replaces chests model with a static model, like a normal block. Breaks chest animation but goes more faster on chest rooms\n\nOption has no effects with flywheel installed and running batching or instancing backend",
+    "ja": "有効にすると、チェストモデルを通常ブロックのような静的モデルに置き換えます。チェストのアニメーションは失われますが、チェストが多い部屋で高速になります\n\nFlywheelがインストールされバッチングまたはインスタンシングバックエンドで動作している場合、このオプションは効果がありません"
+  },
+  "sodium.extras.options.fastchest.title": {
+    "en": "Use Fast Chests",
+    "ja": "高速チェストを使用"
+  },
+  "sodium.extras.options.fog.desc": {
+    "en": "If disabled, removed fog effect only in the overworld",
+    "ja": "無効にすると、オーバーワールドのみで霧効果が除去されます"
+  },
+  "sodium.extras.options.fog.title": {
+    "en": "Use Fog",
+    "ja": "霧を使用"
+  },
+  "sodium.extras.options.fontshadow.desc": {
+    "en": "If disabled, text will stop rendering shadows giving a flat style.\nIncreases FPS depending of how much text is on the screen, specially with BetterF3 mods",
+    "ja": "無効にすると、テキストの影の描画が停止しフラットなスタイルになります。\n画面上のテキスト量に応じてFPSが向上します。特にBetterF3系MODで効果的です"
+  },
+  "sodium.extras.options.fontshadow.title": {
+    "en": "Font Shadows",
+    "ja": "フォントの影"
+  },
+  "sodium.extras.options.jei.desc": {
+    "en": "If enabled, JEI item list will be hidden unless you search for something. Press space to search for everything.",
+    "ja": "有効にすると、何かを検索するまでJEIのアイテム一覧が非表示になります。スペースキーで全アイテムを検索できます。"
+  },
+  "sodium.extras.options.jei.title": {
+    "en": "Hide JEI Until Searching",
+    "ja": "検索するまでJEIを隠す"
+  },
+  "sodium.extras.options.others.borderless.attachmode.desc": {
+    "en": "Configures how Borderless Fullscreen should be attached\n\nATTACH - Adds it between windowed and Fullscreen\nREPLACE - Replaced Fullscreen with Borderless Fullscreen\nOFF - Disables Borderless Fullscreen attachment to F11 key",
+    "ja": "ボーダーレスフルスクリーンの割り当て方法を設定します\n\nATTACH - ウィンドウモードとフルスクリーンの間に追加\nREPLACE - フルスクリーンをボーダーレスフルスクリーンに置き換え\nOFF - F11キーへのボーダーレスフルスクリーン割り当てを無効化"
+  },
+  "sodium.extras.options.others.borderless.attachmode.title": {
+    "en": "Borderless Fullscreen on F11",
+    "ja": "F11でボーダーレスフルスクリーン"
+  },
+  "sodium.extras.options.others.languagescreen.fastreload.desc": {
+    "en": "If enabled, Language updates only reload language instead of all resources, a 99.9% extra of speed",
+    "ja": "有効にすると、言語の更新時に全リソースではなく言語のみを再読み込みし、99.9%高速になります"
+  },
+  "sodium.extras.options.others.languagescreen.fastreload.title": {
+    "en": "Fast Language Reload",
+    "ja": "高速言語リロード"
+  },
+  "sodium.extras.options.others.page": {
+    "en": "Others",
+    "ja": "その他"
+  },
+  "sodium.extras.options.screen.borderless": {
+    "en": "Borderless",
+    "ja": "ボーダーレス"
+  },
+  "sodium.extras.options.screen.desc": {
+    "en": "Windowed - the game will display in a small window.\nBorderless - the game will be fullscreened, and locked to your monitor's refresh rate, but allow you to tab out easily.\nFullscreen - the game will display in native fullscreen mode.",
+    "ja": "ウィンドウ - ゲームが小さなウィンドウで表示されます。\nボーダーレス - ゲームがフルスクリーン表示され、モニターのリフレッシュレートに固定されますが、簡単にタブアウトできます。\nフルスクリーン - ゲームがネイティブフルスクリーンモードで表示されます。"
+  },
+  "sodium.extras.options.screen.title": {
+    "en": "Fullscreen Mode",
+    "ja": "フルスクリーンモード"
+  },
+  "sodium.extras.options.screen.windowed": {
+    "en": "Windowed",
+    "ja": "ウィンドウ"
+  },
+  "sodium.extras.options.zoom.cinematic.desc": {
+    "en": "Enable Cinematic Camera while zooming.\nIf you disable this, you should also try setting `zoomSmoothnessMs` to `0`",
+    "ja": "ズーム中にシネマティックカメラを有効にします。\nこれを無効にする場合は、`zoomSmoothnessMs`も`0`に設定することをお勧めします"
+  },
+  "sodium.extras.options.zoom.cinematic.title": {
+    "en": "Cinematic Zoom",
+    "ja": "シネマティックズーム"
+  },
+  "sodium.extras.options.zoom.default.desc": {
+    "en": "Default starting zoom percentage.",
+    "ja": "デフォルトの初期ズーム率。"
+  },
+  "sodium.extras.options.zoom.default.title": {
+    "en": "Default Zoom",
+    "ja": "デフォルトズーム"
+  },
+  "sodium.extras.options.zoom.easing.desc": {
+    "en": "Smoothing animation progress will be raised to this exponent for easing. Higher numbers will feel faster.\nIt is recommended to also increase `zoomSmoothnessMs` when increasing this.\nSet to `1` to disable.",
+    "ja": "スムージングアニメーションの進行度をこのイージング指数でべき乗します。値を大きくするとより速く感じられます。\nこの値を増やす場合は`zoomSmoothnessMs`も一緒に増やすことをお勧めします。\n`1`に設定すると無効になります。"
+  },
+  "sodium.extras.options.zoom.easing.title": {
+    "en": "Easing Exponent",
+    "ja": "イージング指数"
+  },
+  "sodium.extras.options.zoom.max.desc": {
+    "en": "Maximum zoom FOV.",
+    "ja": "最大ズームFOV。"
+  },
+  "sodium.extras.options.zoom.max.title": {
+    "en": "Maximum FOV",
+    "ja": "最大FOV"
+  },
+  "sodium.extras.options.zoom.min.desc": {
+    "en": "Maximum zoom FOV.",
+    "ja": "最大ズームFOV。"
+  },
+  "sodium.extras.options.zoom.min.title": {
+    "en": "Minimum FOV",
+    "ja": "最小FOV"
+  },
+  "sodium.extras.options.zoom.page": {
+    "en": "Zoom",
+    "ja": "ズーム"
+  },
+  "sodium.extras.options.zoom.quadratics.desc": {
+    "en": "Zoom percentage will be squared before being applied if `true`.\nMakes differences in FOV more uniform. You should probably keep this on if you don't understand what it does.",
+    "ja": "`true`の場合、ズーム率は適用前に二乗されます。\nFOVの差をより均一にします。この効果を理解していない場合は有効のままにしておくことをお勧めします。"
+  },
+  "sodium.extras.options.zoom.quadratics.title": {
+    "en": "Use Quadratics",
+    "ja": "二次関数を使用"
+  },
+  "sodium.extras.options.zoom.scrolling.desc": {
+    "en": "Allows you to zoom in and out by scrolling up and down on your mouse while zoom is active.\nThis will prevent you from scrolling through your hotbar while zooming if enabled.",
+    "ja": "ズーム中にマウスホイールを上下にスクロールしてズームイン・ズームアウトできるようにします。\n有効にすると、ズーム中にホットバーをスクロールで切り替えることができなくなります。"
+  },
+  "sodium.extras.options.zoom.scrolling.title": {
+    "en": "Zoom Scrolling",
+    "ja": "スクロールでズーム"
+  },
+  "sodium.extras.options.zoom.sensitive.desc": {
+    "en": "Mouse Sensitivity will not be reduced below this amount while zoomed in.\nSet to `1.0` to prevent it from being changed at all (not recommended without `enableCinematicZoom`)",
+    "ja": "ズーム中、マウス感度はこの値未満には下がりません。\n全く変化させたくない場合は`1.0`に設定してください（`enableCinematicZoom`なしでは非推奨）"
+  },
+  "sodium.extras.options.zoom.sensitive.title": {
+    "en": "Mouse Sensitive",
+    "ja": "マウス感度"
+  },
+  "sodium.extras.options.zoom.smoothness.desc": {
+    "en": "FOV changes will be spread out over this many milliseconds.\nSet to `0` to disable animations.",
+    "ja": "FOVの変化がこのミリ秒数にわたって分散されます。\n`0`に設定するとアニメーションが無効になります。"
+  },
+  "sodium.extras.options.zoom.smoothness.title": {
+    "en": "Zoom Smoothness in Millis",
+    "ja": "ズームのスムーズさ（ミリ秒）"
+  },
+  "sodium.extras.options.zoom.speed.desc": {
+    "en": "Speed for Zoom In/Out key binds & zoom scrolling (if enabled).",
+    "ja": "ズームイン/アウトのキーバインドおよびスクロールズーム（有効な場合）の速度。"
+  },
+  "sodium.extras.options.zoom.speed.title": {
+    "en": "Zoom Speed",
+    "ja": "ズーム速度"
+  },
+  "sodium.extras.options.zoom.toggle.desc": {
+    "en": "If `true`, the Zoom keybind will act as a toggle. If `false`, Zoom will only be active while the keybind is held.",
+    "ja": "`true`の場合、ズームのキーバインドはトグル式になります。`false`の場合、キーを押している間のみズームが有効になります。"
+  },
+  "sodium.extras.options.zoom.toggle.title": {
+    "en": "Toggle Mode",
+    "ja": "トグルモード"
+  }
+}

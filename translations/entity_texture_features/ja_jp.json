@@ -1,0 +1,1226 @@
+{
+  "config.entity_features": {
+    "en": "Entity Features mod settings",
+    "ja": "Entity Features MOD設定"
+  },
+  "config.entity_features.button_tooltip": {
+    "en": "Opens the Entity Features config screen.",
+    "ja": "Entity Featuresの設定画面を開きます。"
+  },
+  "config.entity_features.empty": {
+    "en": "No settings available",
+    "ja": "利用可能な設定がありません"
+  },
+  "config.entity_features.empty_emf": {
+    "en": "No settings available\nThe Entity Model Features mod is needed if you want OptiFine format Custom Entity Models.",
+    "ja": "利用可能な設定がありません\nOptiFine形式のカスタムエンティティモデルを使用するには、Entity Model Features MODが必要です。"
+  },
+  "config.entity_features.empty_esf": {
+    "en": "No settings available\nThe Entity Sound Features mod is needed if you want Varied Entity Sounds.",
+    "ja": "利用可能な設定がありません\n多様なエンティティサウンドを使用するには、Entity Sound Features MODが必要です。"
+  },
+  "config.entity_features.general_settings.title": {
+    "en": "Misc settings",
+    "ja": "その他の設定"
+  },
+  "config.entity_features.models_main": {
+    "en": "Models",
+    "ja": "モデル"
+  },
+  "config.entity_features.optifine_settings": {
+    "en": "OptiFine Compat",
+    "ja": "OptiFine互換性"
+  },
+  "config.entity_features.per_entity_settings": {
+    "en": "Per entity settings",
+    "ja": "エンティティ個別設定"
+  },
+  "config.entity_features.per_entity_settings.blocks": {
+    "en": "These block entity renderers might",
+    "ja": "これらのブロックエンティティレンダラーは"
+  },
+  "config.entity_features.per_entity_settings.blocks2": {
+    "en": " not actually use these features",
+    "ja": "実際にはこれらの機能を使用しない場合があります"
+  },
+  "config.entity_features.per_entity_settings.layer": {
+    "en": "RenderLayer override",
+    "ja": "描画レイヤーの上書き"
+  },
+  "config.entity_features.per_entity_settings.layer.tooltip": {
+    "en": "Enables ETF to try and override the render layer of an entity.\nAllowing transparency for example.\nThis will not always work properly...",
+    "ja": "ETFがエンティティの描画レイヤーを上書きしようとするのを有効化します。\n例えば透明度を許可します。\nこれは常に正しく動作するとは限りません..."
+  },
+  "config.entity_features.per_entity_settings.light": {
+    "en": "Light override",
+    "ja": "明るさの上書き"
+  },
+  "config.entity_features.per_entity_settings.light.tooltip": {
+    "en": "Enables ETF to try and override the default light level of an entity. E.G. you can stop Blazes & Allays from being bright by setting this to 0.",
+    "ja": "ETFがエンティティのデフォルトの明るさレベルを上書きしようとするのを有効化します。例えば、これを0に設定するとブレイズやアレイが明るく光らないようにできます。"
+  },
+  "config.entity_features.per_entity_settings.restrict": {
+    "en": "Property restrictions",
+    "ja": "プロパティ制限"
+  },
+  "config.entity_features.per_entity_settings.restrict.tooltip": {
+    "en": "Whether or not to allow or deny property\nrestrictions on a mob with a property that\nis restricted to its spawn conditions\ne.g. biomes",
+    "ja": "スポーン条件（バイオーム等）に制限されたプロパティを持つ\nMobに対して、そのプロパティ制限を許可するか\n拒否するかどうか"
+  },
+  "config.entity_features.search": {
+    "en": "Search...",
+    "ja": "検索..."
+  },
+  "config.entity_features.sounds_main": {
+    "en": "Sounds",
+    "ja": "サウンド"
+  },
+  "config.entity_features.textures_main": {
+    "en": "Textures",
+    "ja": "テクスチャ"
+  },
+  "config.entity_features.undo": {
+    "en": "Undo changes",
+    "ja": "変更を元に戻す"
+  },
+  "config.entity_features.warnings_main": {
+    "en": "§4Warnings",
+    "ja": "§4警告"
+  },
+  "config.entity_texture_features.Debug_log_mode.chat": {
+    "en": "Chat",
+    "ja": "チャット"
+  },
+  "config.entity_texture_features.Debug_log_mode.log": {
+    "en": "Log",
+    "ja": "ログ"
+  },
+  "config.entity_texture_features.Debug_log_mode.none": {
+    "en": "None",
+    "ja": "なし"
+  },
+  "config.entity_texture_features.allow_illegal_texture_paths.title": {
+    "en": "Allow broken texture paths",
+    "ja": "不正なテクスチャパスを許可"
+  },
+  "config.entity_texture_features.allow_illegal_texture_paths.tooltip": {
+    "en": "This setting allows you to overwrite the\nVanilla behaviour of prohibiting all\nnon [a-z0-9/._-] characters in texture paths.\nThis means textures with spaces or capitals\nare allowed to be used.\nDisabled by default as these problems should really\nbe fixed by the resource pack creator",
+    "ja": "この設定は、テクスチャパスに[a-z0-9/._-]以外の\n文字を禁止するバニラの挙動を\n上書きできるようにします。\nこれによりスペースや大文字を含む\nテクスチャの使用が許可されます。\nこうした問題は本来リソースパック作者が\n修正すべきものなので、デフォルトでは無効です"
+  },
+  "config.entity_texture_features.allow_unknown_restrict.title": {
+    "en": "Allow restricting unknown texture properties",
+    "ja": "不明なテクスチャプロパティの制限を許可"
+  },
+  "config.entity_texture_features.allow_unknown_restrict.tooltip": {
+    "en": "Sets whether or not to allow spawn condition restrictions\nFor all additional ETF, EMF, or other mod added properties",
+    "ja": "ETF、EMF、または他のMODが追加した全プロパティに対して\nスポーン条件制限を許可するかどうかを設定します"
+  },
+  "config.entity_texture_features.always_check_vanilla_emissive_suffix.title": {
+    "en": "Always check for '_e' emissive",
+    "ja": "常に'_e'の発光サフィックスを確認する"
+  },
+  "config.entity_texture_features.always_check_vanilla_emissive_suffix.tooltip": {
+    "en": "Most resource packs use the emissive suffix _e\nhowever this can be overridden by packs if they\nwant to use a different suffix.\nIf this is true the mod will always check for\n'_e' suffixes even when set differently by a resource pack",
+    "ja": "ほとんどのリソースパックは発光サフィックスとして_eを使用しますが、\nパック側で別のサフィックスを使いたい場合は上書きできます。\nこれをtrueにすると、リソースパックで別のサフィックスが\n設定されていても、MODは常に'_e'サフィックスを確認します"
+  },
+  "config.entity_texture_features.animation_compatibility": {
+    "en": "Automatic animation compat",
+    "ja": "自動アニメーション互換"
+  },
+  "config.entity_texture_features.animation_compatibility.tooltip": {
+    "en": "when enabled ETF will not tamper with any\ntexture that has an animation\ncurrently only if MoreMcmeta mod is present.\n\nNote: this may introduce z-fighting depending on your shader",
+    "ja": "有効にすると、ETFはアニメーションを持つテクスチャに\n干渉しなくなります\n現在はMoreMcmeta MODが導入されている場合のみ機能します。\n\n注意: シェーダーによってはZファイティングが発生する場合があります"
+  },
+  "config.entity_texture_features.armor_enable": {
+    "en": "Emissive armor & trims",
+    "ja": "発光防具＆トリム"
+  },
+  "config.entity_texture_features.armor_enable.tooltip": {
+    "en": "ETF's armor code is know to cause some issues with modded armor and it uses the old ETF system\n this setting exists to allow you to disable emissive armor and trims if you have an incompatibility\n until I am able to reimplement ETF into armor a better way",
+    "ja": "ETFの防具コードは古いETFシステムを使用しており、MOD追加の防具で問題を起こすことが知られています。\nより良い方法でETFを防具に再実装できるまでの間、非互換が起きた場合にこの設定で発光防具とトリムを無効化できます"
+  },
+  "config.entity_texture_features.blink_frequency.title": {
+    "en": "Blinking frequency",
+    "ja": "まばたきの頻度"
+  },
+  "config.entity_texture_features.blink_frequency.tooltip": {
+    "en": "Sets how often textures will randomly blink\nIf set to 100 mobs will blink randomly after\n1 second delay and then at a random time from\n1 to 100 ticks (0-5 seconds).\nThis can be set / overridden per mob\nby the resource pack.\nSee the mod download page for details.",
+    "ja": "テクスチャがランダムにまばたきする頻度を設定します\n100に設定すると、Mobは1秒の遅延の後、\n1～100ティック（0～5秒）のランダムな\n時間でまばたきします。\nこれはリソースパックによってMobごとに\n設定・上書きできます。\n詳細はMODのダウンロードページを参照してください。"
+  },
+  "config.entity_texture_features.blink_length.title": {
+    "en": "Blinking Length",
+    "ja": "まばたきの長さ"
+  },
+  "config.entity_texture_features.blink_length.tooltip": {
+    "en": "Sets how long textures will blink for\n0 = 1 tick, 19 = 20 ticks / 1 second\nThis can be set / overridden per mob\nby the resource pack.\nSee the mod download page for details.",
+    "ja": "テクスチャがまばたきする長さを設定します\n0=1ティック、19=20ティック/1秒\nこれはリソースパックによってMobごとに\n設定・上書きできます。\n詳細はMODのダウンロードページを参照してください。"
+  },
+  "config.entity_texture_features.blinking_mob_settings.title": {
+    "en": "Blinking mob textures",
+    "ja": "Mobテクスチャのまばたき"
+  },
+  "config.entity_texture_features.blinking_mob_settings.tooltip": {
+    "en": "Sets whether or not mobs will try to blink\nThe Mob must have a texture with it's eyes\nclosed named \"textureName_blink.png\".\nAnd an optional texture with it's eyes half\nclosed named 'textureName_blink2.png'.",
+    "ja": "Mobがまばたきを試みるかどうかを設定します\nそのMobには、目を閉じたテクスチャとして\n「テクスチャ名_blink.png」という名前のファイルが必要です。\nさらに任意で、目を半分閉じたテクスチャとして\n「テクスチャ名_blink2.png」も使用できます。"
+  },
+  "config.entity_texture_features.blinking_mob_settings_sub.title": {
+    "en": "Blinking mob settings",
+    "ja": "Mobのまばたき設定"
+  },
+  "config.entity_texture_features.custom_block_entity.title": {
+    "en": "Block entity random textures",
+    "ja": "ブロックエンティティのランダムテクスチャ"
+  },
+  "config.entity_texture_features.custom_block_entity.tooltip": {
+    "en": "Allows block entities to use a custom textures\nusing the OptiFine/ETF random format.\nIncompatible with the Enhanced Block Entities mod.",
+    "ja": "OptiFine/ETFのランダム形式を使用して\nブロックエンティティにカスタムテクスチャを使用できるようにします。\nEnhanced Block Entities MODとは非互換です。"
+  },
+  "config.entity_texture_features.debug_logging_mode.title": {
+    "en": "Debug logging mode",
+    "ja": "デバッグログモード"
+  },
+  "config.entity_texture_features.debug_logging_mode.tooltip": {
+    "en": "If enabled, this will write relevant ETF data\nabout any entity that has been right clicked\nto either the log file or the in-game chat",
+    "ja": "有効にすると、右クリックしたエンティティに関する\nETFの関連データをログファイルまたはゲーム内チャットに\n出力します"
+  },
+  "config.entity_texture_features.debug_screen.mass_log": {
+    "en": "Send ALL! ETF data to the log",
+    "ja": "全ETFデータをログに送信"
+  },
+  "config.entity_texture_features.debug_screen.mass_log.done": {
+    "en": "Send ALL! ETF data to the log",
+    "ja": "全ETFデータをログに送信"
+  },
+  "config.entity_texture_features.debug_screen.mass_log.tooltip": {
+    "en": "This setting will print out all of ETF's current texture data to the log.\n including all textures, all texture variation groups\n anything registered to ETF",
+    "ja": "この設定は、ETFの現在の全テクスチャデータをログに出力します。\n全テクスチャ、全テクスチャバリエーショングループ、\nETFに登録されている全ての情報を含みます"
+  },
+  "config.entity_texture_features.debug_screen.title": {
+    "en": "Debug settings",
+    "ja": "デバッグ設定"
+  },
+  "config.entity_texture_features.disable_default_directory.title": {
+    "en": "Disable using default directory",
+    "ja": "デフォルトディレクトリの使用を無効化"
+  },
+  "config.entity_texture_features.disable_default_directory.tooltip": {
+    "en": "By default you can use the vanilla directory for random textures\nThis will allow you to disable that and enforce the optifine and etf folders usage\nThis is intended to support mods that have entity textures named 'mob2.png' for some reason",
+    "ja": "デフォルトでは、ランダムテクスチャにバニラディレクトリを使用できます。\nこれを無効にして、optifineとetfフォルダの使用を強制できます。\nこれは何らかの理由で'mob2.png'のような名前のエンティティテクスチャを\n持つMODをサポートすることを意図しています"
+  },
+  "config.entity_texture_features.elytra_thickness_fix.title": {
+    "en": "Elytra size fix",
+    "ja": "エリトラのサイズ修正"
+  },
+  "config.entity_texture_features.elytra_thickness_fix.tooltip": {
+    "en": "The thickness of elytra is a bit larger than\nthe 2 pixels it is meant to be.\nThis option will 'fix' the scaling of the elytra to\nbe more consistent.\nRequires a resource reload (F3 + T)",
+    "ja": "エリトラの厚みは、本来の2ピクセルより\n少し大きくなっています。\nこのオプションはエリトラの拡大率を修正し、\nより一貫性のあるものにします。\nリソースの再読み込みが必要です（F3 + T）"
+  },
+  "config.entity_texture_features.emissive_block_entity.title": {
+    "en": "Block entity textures",
+    "ja": "ブロックエンティティのテクスチャ"
+  },
+  "config.entity_texture_features.emissive_block_entity.tooltip": {
+    "en": "Allows block entities to use emissive textures\nIncompatible with the Enhanced Block Entities mod",
+    "ja": "ブロックエンティティに発光テクスチャを使用できるようにします\nEnhanced Block Entities MODとは非互換です"
+  },
+  "config.entity_texture_features.emissive_fix.armour": {
+    "en": "Remove Armour pixels: ",
+    "ja": "防具のピクセルを除去: "
+  },
+  "config.entity_texture_features.emissive_fix.block_entity": {
+    "en": "Remove block entity pixels: ",
+    "ja": "ブロックエンティティのピクセルを除去: "
+  },
+  "config.entity_texture_features.emissive_fix.button": {
+    "en": "Fixes for emissive problems",
+    "ja": "発光問題の修正"
+  },
+  "config.entity_texture_features.emissive_fix.elytra": {
+    "en": "Remove elytra pixels: ",
+    "ja": "エリトラのピクセルを除去: "
+  },
+  "config.entity_texture_features.emissive_fix.mobs": {
+    "en": "Remove mob pixels: ",
+    "ja": "Mobのピクセルを除去: "
+  },
+  "config.entity_texture_features.emissive_fix.players": {
+    "en": "Remove player pixels: ",
+    "ja": "プレイヤーのピクセルを除去: "
+  },
+  "config.entity_texture_features.emissive_fix.title": {
+    "en": "Fixes for emissive problems",
+    "ja": "発光問題の修正"
+  },
+  "config.entity_texture_features.emissive_mode.bright": {
+    "en": "Brighter",
+    "ja": "明るく"
+  },
+  "config.entity_texture_features.emissive_mode.dull": {
+    "en": "Default",
+    "ja": "デフォルト"
+  },
+  "config.entity_texture_features.emissive_mode.title": {
+    "en": "Emissive rendering mode",
+    "ja": "発光描画モード"
+  },
+  "config.entity_texture_features.emissive_mode.tooltip": {
+    "en": "This sets whether emissives use 'Brighter' or 'Default' rendering\nThis is hard to describe, just try it out in-game :)\nBright rendering makes the emissive appear at max brightness if need be\nand is only partially compatible with shaders, etc.\nDefault rendering respects the default renderers effects on entities,\nthe direction of each surface will have slight brightness variation\nand the emissives will be a bit less bright overall\nas well as usually smaller bloom with shaders.",
+    "ja": "発光を「明るく」または「デフォルト」のどちらで描画するかを設定します\n言葉で説明するのは難しいので、ゲーム内で試してみてください：）\n「明るく」描画は必要に応じて発光を最大輝度で表示しますが、\nシェーダー等とは部分的にしか互換性がありません。\n「デフォルト」描画はエンティティに対するデフォルトの描画効果を尊重し、\n各面の向きによってわずかに明るさが変化し、\n発光は全体的に少し暗めで、シェーダー使用時のブルームも通常小さくなります。"
+  },
+  "config.entity_texture_features.emissive_select.title": {
+    "en": "Select your emissive pixels",
+    "ja": "発光させるピクセルを選択"
+  },
+  "config.entity_texture_features.emissive_settings.title": {
+    "en": "Emissive texture settings",
+    "ja": "発光テクスチャ設定"
+  },
+  "config.entity_texture_features.emissive_shield.title": {
+    "en": "Emissive shields",
+    "ja": "発光する盾"
+  },
+  "config.entity_texture_features.emissive_shield.tooltip": {
+    "en": "Enables emissive shield textures",
+    "ja": "盾の発光テクスチャを有効化します"
+  },
+  "config.entity_texture_features.enable_all": {
+    "en": "Enable all",
+    "ja": "全て有効化"
+  },
+  "config.entity_texture_features.enable_custom_textures.title": {
+    "en": "Enable OptiFine random mobs",
+    "ja": "OptiFineランダムMobを有効化"
+  },
+  "config.entity_texture_features.enable_custom_textures.tooltip": {
+    "en": "Enables randomized entity textures\nWorks with resource packs.\nAllows for entity texture customization\nusing the OptiFine format",
+    "ja": "ランダム化されたエンティティテクスチャを有効化します\nリソースパックと連携して動作します。\nOptiFine形式を使用した\nエンティティテクスチャのカスタマイズを可能にします"
+  },
+  "config.entity_texture_features.enable_elytra.title": {
+    "en": "Emissive elytras",
+    "ja": "発光するエリトラ"
+  },
+  "config.entity_texture_features.enable_elytra.tooltip": {
+    "en": "Allows elytras to use emissive textures\nElytras only have emissive support as the CIT mod\nalready handles customizing these and is fully\ncompatible with ETF's emissive textures.",
+    "ja": "エリトラに発光テクスチャを使用できるようにします\nエリトラのカスタマイズは既にCIT MODが処理しており、\nETFの発光テクスチャと完全に互換性があるため、\nエリトラは発光のみサポートしています。"
+  },
+  "config.entity_texture_features.enable_emissive_textures.title": {
+    "en": "Emissive entity textures",
+    "ja": "発光するエンティティテクスチャ"
+  },
+  "config.entity_texture_features.enable_emissive_textures.tooltip": {
+    "en": "Enables emissive entity textures\nWorks with resource packs\nusing the OptiFine format",
+    "ja": "発光するエンティティテクスチャを有効化します\nOptiFine形式を使用した\nリソースパックと連携して動作します"
+  },
+  "config.entity_texture_features.enable_enemy_team_players_skin_features.title": {
+    "en": "Enemy teams skin features",
+    "ja": "敵チームのスキン機能"
+  },
+  "config.entity_texture_features.enable_enemy_team_players_skin_features.tooltip": {
+    "en": "Allows player skin features to be enabled/disabled\nfor players on opposing teams in PvP games,\notherwise they may be harder to see\nand may affect balance\n///THIS SETTING REQUIRES A RESTART\\\\\\",
+    "ja": "PvPゲームで敵チームのプレイヤーに対して\nプレイヤースキン機能を有効/無効にできるようにします。\n無効にしないと、敵が見えにくくなったり\nバランスに影響したりすることがあります\n///この設定には再起動が必要です\\\\\\"
+  },
+  "config.entity_texture_features.enable_tridents.title": {
+    "en": "Custom tridents",
+    "ja": "カスタムトライデント"
+  },
+  "config.entity_texture_features.enable_tridents.tooltip": {
+    "en": "Allows tridents to use custom & emissive textures\nThis toggle is here to support possible future CIT mod updates\nThe trident item name will choose the texture file to use\nThe texture 'trident_bobbys_trident.png' will be chosen by the names:\n'Bobby's Trident', ' BoBb%Ys   Trid##en t' & 'bobbys_trident'.\nThe texture 'trident_bobbys_trident_e.png' will be emissive.",
+    "ja": "トライデントにカスタム・発光テクスチャを使用できるようにします\nこのトグルは、将来のCIT MODの更新に対応するために存在します\nトライデントのアイテム名によって使用するテクスチャファイルが選ばれます\nテクスチャ'trident_bobbys_trident.png'は、次の名前で選ばれます：\n'Bobby's Trident'、' BoBb%Ys   Trid##en t'、'bobbys_trident'。\nテクスチャ'trident_bobbys_trident_e.png'は発光します。"
+  },
+  "config.entity_texture_features.enchanted_enable": {
+    "en": "Enchanted entity textures",
+    "ja": "エンチャント済みエンティティテクスチャ"
+  },
+  "config.entity_texture_features.enchanted_enable.tooltip": {
+    "en": "Enables enchanted entity texture overlays\nJust like emissive textures but uses the \"_enchant\" suffix",
+    "ja": "エンチャント済みエンティティのテクスチャオーバーレイを有効化します\n発光テクスチャと同様ですが、「_enchant」サフィックスを使用します"
+  },
+  "config.entity_texture_features.enchanted_select.title": {
+    "en": "Select your enchanted pixels",
+    "ja": "エンチャント表示するピクセルを選択"
+  },
+  "config.entity_texture_features.error": {
+    "en": "Error!",
+    "ja": "エラー！"
+  },
+  "config.entity_texture_features.ignore_all": {
+    "en": "Ignore all",
+    "ja": "全て無視"
+  },
+  "config.entity_texture_features.ignore_description": {
+    "en": "If this warning / conflict\nis ignored it will no longer\naffect ETF settings",
+    "ja": "この警告/競合を無視すると、\n以後ETFの設定に影響しなくなります"
+  },
+  "config.entity_texture_features.ignore_warnings.title": {
+    "en": "Ignore / hide config warnings",
+    "ja": "設定の警告を無視/非表示"
+  },
+  "config.entity_texture_features.ignore_warnings.tooltip2": {
+    "en": "This option only appears if a warning is displayed or it is enabled\nIf enabled, ETF will ignore and hide warnings and will no longer disable\nfeatures automatically for compatibility reasons\nThe amount of warnings currently being ignored is ",
+    "ja": "このオプションは、警告が表示されているか有効な場合のみ表示されます\n有効にすると、ETFは警告を無視・非表示にし、互換性のために\n機能を自動的に無効化しなくなります\n現在無視されている警告の数は "
+  },
+  "config.entity_texture_features.illegal_path_mode.all": {
+    "en": "Everything",
+    "ja": "全て"
+  },
+  "config.entity_texture_features.illegal_path_mode.entity": {
+    "en": "Entities only",
+    "ja": "エンティティのみ"
+  },
+  "config.entity_texture_features.illegal_path_recommendation": {
+    "en": "ETF has detected a resource pack with a non [a-z0-9_.-] character in the file path.\nThis texture will be ignored by ETF unless you enable the [Allow broken texture paths] option in ETFs settings.\nThe Vanilla error message for the incorrect texture will now follow: ",
+    "ja": "ファイルパスに[a-z0-9_.-]以外の文字を含むリソースパックをETFが検出しました。\nETFの設定で[不正なテクスチャパスを許可]オプションを有効にしない限り、このテクスチャはETFに無視されます。\n不正なテクスチャに対するバニラのエラーメッセージは以下の通りです： "
+  },
+  "config.entity_texture_features.illegal_path_warn": {
+    "en": "ETF has allowed a resource with a non [a-z0-9_.-] character in the file path, it is recommended you fix this file name.",
+    "ja": "ETFは、ファイルパスに[a-z0-9_.-]以外の文字を含むリソースを許可しました。このファイル名は修正することをお勧めします。"
+  },
+  "config.entity_texture_features.log_creation": {
+    "en": "Log texture initialization",
+    "ja": "テクスチャの初期化をログに記録"
+  },
+  "config.entity_texture_features.log_creation.tooltip": {
+    "en": "Logs details about a texture when it is first initialized.\nE.G. what variants are found if any, what has emissives, etc",
+    "ja": "テクスチャが初めて初期化されたときの詳細をログに記録します。\n例：見つかったバリアント、発光の有無等"
+  },
+  "config.entity_texture_features.optifine.desc": {
+    "en": "These options are for backwards compatibility with OptiFine.\nSome will put limitations on certain features because OptiFine does.\nSome will enable some odd behaviours because OptiFine does.",
+    "ja": "これらのオプションはOptiFineとの後方互換性のためのものです。\nOptiFineがそうしているため、一部の機能に制限がかかります。\nOptiFineがそうしているため、一部の奇妙な挙動が有効になることがあります。"
+  },
+  "config.entity_texture_features.optifine.prevent_base.title": {
+    "en": "Prevent base texture overrides",
+    "ja": "基本テクスチャの上書きを防止"
+  },
+  "config.entity_texture_features.optifine.prevent_base.tooltip": {
+    "en": "This setting will prevent ETF from loading overrides for the 'base' texture if present in the optifine/etf directories\nE.G. optifine/random/entity/chicken.png will not act as an override to the vanilla texture.\nON is the default OptiFine behaviour.",
+    "ja": "この設定は、optifine/etfディレクトリに存在する場合でも、\nETFが「base」テクスチャの上書きを読み込まないようにします\n例：optifine/random/entity/chicken.pngはバニラテクスチャを\n上書きしなくなります。\nONがOptiFineのデフォルトの挙動です。"
+  },
+  "config.entity_texture_features.optifine.random_skips.title": {
+    "en": "Allow random suffix number skipping",
+    "ja": "ランダムサフィックス番号のスキップを許可"
+  },
+  "config.entity_texture_features.optifine.random_skips.tooltip": {
+    "en": "OptiFine allows random suffix variants, when not using .properties, to skip some numbers\nDoing so is considered a bad practise, they should always be sequential.\nThis setting will allow ETF to skip numbers like OptiFine.",
+    "ja": "OptiFineは、.propertiesを使用しない場合、ランダムサフィックスの\nバリアントでいくつかの番号をスキップすることを許可しています。\nこれは本来悪い慣習とされ、常に連番であるべきです。\nこの設定は、OptiFineと同様にETFでも番号のスキップを許可します。"
+  },
+  "config.entity_texture_features.optifine.variant_gap.title": {
+    "en": "Limit rule number gaps",
+    "ja": "ルール番号の間隔を制限"
+  },
+  "config.entity_texture_features.optifine.variant_gap.tooltip": {
+    "en": "OptiFine limits random .properties file rule numbers such that in\nsequential order the rule numbers do not exceed a gap of 9.\nThis setting enforces this limit in ETF if enabled, for OptiFine compatibility.",
+    "ja": "OptiFineは、ランダム.propertiesファイルのルール番号を、\n連続した順序で9を超える間隔にならないよう制限しています。\nこの設定を有効にすると、OptiFine互換性のためETFでもこの制限が適用されます。"
+  },
+  "config.entity_texture_features.pbr_compatibility": {
+    "en": "Automatic PBR compat",
+    "ja": "自動PBR互換"
+  },
+  "config.entity_texture_features.pbr_compatibility.tooltip": {
+    "en": "when enabled ETF will not tamper with any\ntexture that has PBR textures with them\nif shader mods are present.\n\nNote: this may introduce z-fighting depending on your shader",
+    "ja": "有効にすると、シェーダーMODが導入されている場合に\nPBRテクスチャを持つテクスチャにETFが干渉しなくなります。\n\n注意: シェーダーによってはZファイティングが発生する場合があります"
+  },
+  "config.entity_texture_features.player_skin_editor.add_features": {
+    "en": "Add ETF features to skin",
+    "ja": "スキンにETF機能を追加"
+  },
+  "config.entity_texture_features.player_skin_editor.allow_examples": {
+    "en": "Prevent example overlays?",
+    "ja": "例のオーバーレイを防止しますか？"
+  },
+  "config.entity_texture_features.player_skin_editor.allow_examples.off": {
+    "en": "Overlays prevented",
+    "ja": "オーバーレイを防止しました"
+  },
+  "config.entity_texture_features.player_skin_editor.allow_examples.tooltip": {
+    "en": "clicking this button will stop ETF from adding any example texture overlays into your skin\nsuch as adding example pixels where the eyes or nose textures should be placed",
+    "ja": "このボタンをクリックすると、目や鼻のテクスチャを配置すべき\n位置に例のピクセルを追加するといった、ETFが例のテクスチャオーバーレイを\nスキンに追加するのを停止します"
+  },
+  "config.entity_texture_features.player_skin_editor.blink_height.title": {
+    "en": "Eye position: ",
+    "ja": "目の位置: "
+  },
+  "config.entity_texture_features.player_skin_editor.blink_height.tooltip": {
+    "en": "What position on the head should blinking occur\n 1 = top of head\n8 = bottom of head",
+    "ja": "頭のどの位置でまばたきが発生するか\n1 = 頭の上部\n8 = 頭の下部"
+  },
+  "config.entity_texture_features.player_skin_editor.blink_message": {
+    "en": "Blinking has been enabled and slowed down",
+    "ja": "まばたきが有効になり、速度が遅くなりました"
+  },
+  "config.entity_texture_features.player_skin_editor.blink_type.1": {
+    "en": "Blink: 1 pixel tall eyes",
+    "ja": "まばたき: 1ピクセルの高さの目"
+  },
+  "config.entity_texture_features.player_skin_editor.blink_type.2": {
+    "en": "Blink: 2 pixel tall eyes",
+    "ja": "まばたき: 2ピクセルの高さの目"
+  },
+  "config.entity_texture_features.player_skin_editor.blink_type.4": {
+    "en": "Blink: 3-4 pixel tall eyes",
+    "ja": "まばたき: 3～4ピクセルの高さの目"
+  },
+  "config.entity_texture_features.player_skin_editor.blink_type.none": {
+    "en": "Blink: none",
+    "ja": "まばたき: なし"
+  },
+  "config.entity_texture_features.player_skin_editor.blink_type.tooltip": {
+    "en": "Select what kind of blinking your skin needs\nfor eyes of varying sizes.\n\nBlinking must be enabled in settings!",
+    "ja": "スキンの目のサイズに合わせて\nまばたきの種類を選択してください。\n\n設定でまばたきを有効にする必要があります！"
+  },
+  "config.entity_texture_features.player_skin_editor.blink_type.whole.1": {
+    "en": "Blink: entire face, 1 frame",
+    "ja": "まばたき: 顔全体、1フレーム"
+  },
+  "config.entity_texture_features.player_skin_editor.blink_type.whole.2": {
+    "en": "Blink: entire face, 2 frames",
+    "ja": "まばたき: 顔全体、2フレーム"
+  },
+  "config.entity_texture_features.player_skin_editor.button.disabled": {
+    "en": "Skin feature tool unavailable...",
+    "ja": "スキン機能ツールは利用できません..."
+  },
+  "config.entity_texture_features.player_skin_editor.button.enabled": {
+    "en": "Open skin feature tool",
+    "ja": "スキン機能ツールを開く"
+  },
+  "config.entity_texture_features.player_skin_editor.button_desc.1": {
+    "en": "An interactive tool to select and add",
+    "ja": "プレイヤースキン機能を選択して"
+  },
+  "config.entity_texture_features.player_skin_editor.button_desc.2": {
+    "en": "player skin features to your skin",
+    "ja": "スキンに追加するための対話型ツール"
+  },
+  "config.entity_texture_features.player_skin_editor.button_desc.fail2": {
+    "en": "Hover mouse over button for help.",
+    "ja": "ボタンにマウスを乗せるとヘルプが表示されます。"
+  },
+  "config.entity_texture_features.player_skin_editor.cape.button": {
+    "en": "Cape: ",
+    "ja": "マント: "
+  },
+  "config.entity_texture_features.player_skin_editor.cape.custom": {
+    "en": "Custom in skin",
+    "ja": "スキン内のカスタム"
+  },
+  "config.entity_texture_features.player_skin_editor.cape.etf": {
+    "en": "ETF",
+    "ja": "ETF"
+  },
+  "config.entity_texture_features.player_skin_editor.cape.minecraftcapes": {
+    "en": "minecraftcapes.net",
+    "ja": "minecraftcapes.net"
+  },
+  "config.entity_texture_features.player_skin_editor.cape.none": {
+    "en": "Vanilla",
+    "ja": "バニラ"
+  },
+  "config.entity_texture_features.player_skin_editor.cape.optifine": {
+    "en": "OptiFine",
+    "ja": "OptiFine"
+  },
+  "config.entity_texture_features.player_skin_editor.cape.tooltip": {
+    "en": "Lets you select between using various capes:\nOptiFine cape\nminecraftcapes.net cape \nThe ETF cape\nor texture your own custom cape in your skin",
+    "ja": "様々なマントから選択できます：\nOptiFineのマント\nminecraftcapes.netのマント\nETFのマント\nまたはスキンにカスタムマントをテクスチャする"
+  },
+  "config.entity_texture_features.player_skin_editor.coat_length.title": {
+    "en": "Extension length: ",
+    "ja": "拡張の長さ: "
+  },
+  "config.entity_texture_features.player_skin_editor.coat_length.tooltip": {
+    "en": "Choose how long the extension is\nfrom 1 - 8",
+    "ja": "拡張の長さを1～8から選択してください"
+  },
+  "config.entity_texture_features.player_skin_editor.coat_style.1": {
+    "en": "Jacket Extension: copy | thin | top",
+    "ja": "ジャケット拡張: コピー | 細い | 上部あり"
+  },
+  "config.entity_texture_features.player_skin_editor.coat_style.2": {
+    "en": "Jacket Extension: move | thin | top",
+    "ja": "ジャケット拡張: 移動 | 細い | 上部あり"
+  },
+  "config.entity_texture_features.player_skin_editor.coat_style.3": {
+    "en": "Jacket Extension: copy | wide | top",
+    "ja": "ジャケット拡張: コピー | 太い | 上部あり"
+  },
+  "config.entity_texture_features.player_skin_editor.coat_style.4": {
+    "en": "Jacket Extension: move | wide | top",
+    "ja": "ジャケット拡張: 移動 | 太い | 上部あり"
+  },
+  "config.entity_texture_features.player_skin_editor.coat_style.5": {
+    "en": "Jacket Extension: copy | thin | no top",
+    "ja": "ジャケット拡張: コピー | 細い | 上部なし"
+  },
+  "config.entity_texture_features.player_skin_editor.coat_style.6": {
+    "en": "Jacket Extension: move | thin | no top",
+    "ja": "ジャケット拡張: 移動 | 細い | 上部なし"
+  },
+  "config.entity_texture_features.player_skin_editor.coat_style.7": {
+    "en": "Jacket Extension: copy | wide | no top",
+    "ja": "ジャケット拡張: コピー | 太い | 上部なし"
+  },
+  "config.entity_texture_features.player_skin_editor.coat_style.8": {
+    "en": "Jacket Extension: move | wide | no top",
+    "ja": "ジャケット拡張: 移動 | 太い | 上部なし"
+  },
+  "config.entity_texture_features.player_skin_editor.coat_style.none": {
+    "en": "Jacket Extension: no extension",
+    "ja": "ジャケット拡張: 拡張なし"
+  },
+  "config.entity_texture_features.player_skin_editor.coat_style.tooltip": {
+    "en": "This feature provides extension options\non how Minecraft renders the\n'Jacket' layer of your skin\n(the second layer that floats above your body)\nand allows it to go up to 8 pixels further down.\nTypical uses could be for jackets,\ndresses, villager cloaks and robes.\nThe texturing is extremely straight forward,\nif enabled this feature will\n copy or move the contents of the top of\nthe legs floating skin layers and\n use them to build the extension.",
+    "ja": "この機能は、Minecraftがスキンの\n「ジャケット」レイヤー（体の上に浮いている第2レイヤー）を\nどのように描画するかを拡張するオプションを提供し、\n最大8ピクセル分下まで伸ばせるようにします。\n典型的な用途としては、ジャケット、\nドレス、村人のマントやローブなどがあります。\nテクスチャの作成は非常に簡単で、\n有効にすると、この機能は\n脚の浮いているスキンレイヤーの上部の内容を\nコピーまたは移動して\n拡張部分を構築します。"
+  },
+  "config.entity_texture_features.player_skin_editor.crouch_message": {
+    "en": "You can crouch before opening the menu to see it here",
+    "ja": "メニューを開く前にしゃがむと、ここで確認できます"
+  },
+  "config.entity_texture_features.player_skin_editor.emissive_enable.button": {
+    "en": "Emissive pixels: ",
+    "ja": "発光ピクセル: "
+  },
+  "config.entity_texture_features.player_skin_editor.emissive_enable.tooltip": {
+    "en": "Allows selecting pixels in your skin to be emissive",
+    "ja": "スキン内のピクセルを発光させるよう選択できるようにします"
+  },
+  "config.entity_texture_features.player_skin_editor.emissive_select.button": {
+    "en": "Select pixels",
+    "ja": "ピクセルを選択"
+  },
+  "config.entity_texture_features.player_skin_editor.enchant_enable.button": {
+    "en": "Enchanted pixels: ",
+    "ja": "エンチャント表示ピクセル: "
+  },
+  "config.entity_texture_features.player_skin_editor.enchant_enable.tooltip": {
+    "en": "Allows selecting pixels in your skin to be enchanted",
+    "ja": "スキン内のピクセルをエンチャント表示させるよう選択できるようにします"
+  },
+  "config.entity_texture_features.player_skin_editor.enchant_select.button": {
+    "en": "Select pixels",
+    "ja": "ピクセルを選択"
+  },
+  "config.entity_texture_features.player_skin_editor.info": {
+    "en": "Settings will not update for the skin tool until this config has been saved",
+    "ja": "この設定を保存するまで、スキンツールの設定は更新されません"
+  },
+  "config.entity_texture_features.player_skin_editor.nose.button": {
+    "en": "Nose: ",
+    "ja": "鼻: "
+  },
+  "config.entity_texture_features.player_skin_editor.nose.none": {
+    "en": "none",
+    "ja": "なし"
+  },
+  "config.entity_texture_features.player_skin_editor.nose.textured.1": {
+    "en": "Textured #1",
+    "ja": "テクスチャ #1"
+  },
+  "config.entity_texture_features.player_skin_editor.nose.textured.2": {
+    "en": "Textured #2",
+    "ja": "テクスチャ #2"
+  },
+  "config.entity_texture_features.player_skin_editor.nose.textured.3": {
+    "en": "Textured #3",
+    "ja": "テクスチャ #3"
+  },
+  "config.entity_texture_features.player_skin_editor.nose.textured.4": {
+    "en": "Textured #4",
+    "ja": "テクスチャ #4"
+  },
+  "config.entity_texture_features.player_skin_editor.nose.textured.5": {
+    "en": "Textured #5",
+    "ja": "テクスチャ #5"
+  },
+  "config.entity_texture_features.player_skin_editor.nose.tooltip": {
+    "en": "Select a nose type for your skin\nVillager #1 uses the villager texture\nVillager #2 uses your skin for the texture\n (positioned like in the villager texture)\nThe textured options are flat noses using\n various different locations in the skin",
+    "ja": "スキンの鼻のタイプを選択してください\n村人#1は村人のテクスチャを使用します\n村人#2はあなたのスキンをテクスチャとして使用します\n（村人のテクスチャと同じ位置に配置）\nテクスチャオプションは、スキン内の様々な\n位置を使用した平面的な鼻です"
+  },
+  "config.entity_texture_features.player_skin_editor.nose.villager": {
+    "en": "Villager normal",
+    "ja": "村人（通常）"
+  },
+  "config.entity_texture_features.player_skin_editor.nose.villager2": {
+    "en": "Villager textured",
+    "ja": "村人（テクスチャ）"
+  },
+  "config.entity_texture_features.player_skin_editor.nose.villager3": {
+    "en": "Villager normal, remove face pixels",
+    "ja": "村人（通常、顔ピクセル除去）"
+  },
+  "config.entity_texture_features.player_skin_editor.nose.villager4": {
+    "en": "Villager textured, remove face pixels",
+    "ja": "村人（テクスチャ、顔ピクセル除去）"
+  },
+  "config.entity_texture_features.player_skin_editor.print_skin.open": {
+    "en": "Open skin folder",
+    "ja": "スキンフォルダを開く"
+  },
+  "config.entity_texture_features.player_skin_editor.print_skin.result": {
+    "en": "Skin file saving",
+    "ja": "スキンファイルの保存"
+  },
+  "config.entity_texture_features.player_skin_editor.print_skin.result.fail": {
+    "en": "Skin file failed to save to file.\nCheck you latest.log for errors.",
+    "ja": "スキンファイルの保存に失敗しました。\n最新のログでエラーを確認してください。"
+  },
+  "config.entity_texture_features.player_skin_editor.print_skin.result.success": {
+    "en": "Skin file has been saved successfully.",
+    "ja": "スキンファイルの保存に成功しました。"
+  },
+  "config.entity_texture_features.player_skin_editor.reason_0": {
+    "en": "The skin tool could not be enabled because: \n",
+    "ja": "以下の理由でスキンツールを有効化できませんでした：\n"
+  },
+  "config.entity_texture_features.player_skin_editor.reason_1": {
+    "en": "-ETF skin features are not enabled.\n You must enable them, then close and reopen the settings to apply it.\n",
+    "ja": "-ETFのスキン機能が有効になっていません。\n有効にした後、設定を閉じて再度開いて適用してください。\n"
+  },
+  "config.entity_texture_features.player_skin_editor.reason_2": {
+    "en": "-Fabric API was not found.\n It is required for the skin tool to work on Fabric.\n",
+    "ja": "-Fabric APIが見つかりませんでした。\nFabricでスキンツールを動作させるには必要です。\n"
+  },
+  "config.entity_texture_features.player_skin_editor.reason_3": {
+    "en": "-The client player data was null.\n Make sure you have a world open and\n your skin has loaded before you try to use the tool.\n",
+    "ja": "-クライアントプレイヤーデータがnullでした。\nワールドを開き、ツールを使用する前に\nスキンが読み込まれていることを確認してください。\n"
+  },
+  "config.entity_texture_features.player_skin_editor.reason_4": {
+    "en": "-ETF has not yet had the chance to parse the client players skin,\n try open a world and open third person or your inventory\n to see yourself for a few seconds first.",
+    "ja": "-ETFがまだクライアントプレイヤーのスキンを解析できていません。\nワールドを開いて三人称視点かインベントリを開き、\n数秒間自分自身を見てから試してください。"
+  },
+  "config.entity_texture_features.player_skin_editor.remove_features": {
+    "en": "Remove ETF features from skin.",
+    "ja": "スキンからETF機能を削除する。"
+  },
+  "config.entity_texture_features.player_skin_editor.title": {
+    "en": "Player skin feature tool",
+    "ja": "プレイヤースキン機能ツール"
+  },
+  "config.entity_texture_features.player_skin_editor.transparency.button": {
+    "en": "Transparency: ",
+    "ja": "透明度: "
+  },
+  "config.entity_texture_features.player_skin_editor.transparency.tooltip": {
+    "en": "Allows this skin to use ETF transparent skin features\notherwise forces the inner-skin to be opaque like vanilla",
+    "ja": "このスキンにETFの透明スキン機能を使用できるようにします\n無効にすると、バニラのように内側のスキンが不透明になります"
+  },
+  "config.entity_texture_features.player_skin_editor.upload_skin": {
+    "en": "Upload skin changes to Minecraft profile",
+    "ja": "スキンの変更をMinecraftプロフィールにアップロード"
+  },
+  "config.entity_texture_features.player_skin_editor.upload_skin.fail": {
+    "en": "Skin upload failed!",
+    "ja": "スキンのアップロードに失敗しました！"
+  },
+  "config.entity_texture_features.player_skin_editor.upload_skin_v2.success": {
+    "en": "Skin uploaded successfully",
+    "ja": "スキンのアップロードに成功しました"
+  },
+  "config.entity_texture_features.player_skin_editor.upload_skin_v2.success_local_fail": {
+    "en": "Skin uploaded successfully, but could not be updated in-game without restart",
+    "ja": "スキンのアップロードに成功しましたが、再起動しないとゲーム内で更新できませんでした"
+  },
+  "config.entity_texture_features.player_skin_features.title": {
+    "en": "Player skin features",
+    "ja": "プレイヤースキン機能"
+  },
+  "config.entity_texture_features.player_skin_features.tooltip": {
+    "en": "Allows player skins to use the features added by this mod.\nFeatures are set in the players skin file.\n - Use the skin tool to select features\n - Documentation can be found on the mod page\n - This can be disabled for enemy team players for PvP\nFeatures include:\n - Emissive pixels\n - Enchanted pixels\n - Blinking & closed eyes when sleeping\n - maybe more...",
+    "ja": "このMODが追加する機能をプレイヤースキンで使用できるようにします。\n機能はプレイヤーのスキンファイルで設定されます。\n - スキンツールを使用して機能を選択\n - ドキュメントはMODページで確認できます\n - PvPで敵チームのプレイヤーに対して無効化できます\n機能には以下が含まれます：\n - 発光ピクセル\n - エンチャント表示ピクセル\n - 睡眠時のまばたきと閉じた目\n - その他もあるかもしれません..."
+  },
+  "config.entity_texture_features.player_skin_settings.title": {
+    "en": "Player skin settings",
+    "ja": "プレイヤースキン設定"
+  },
+  "config.entity_texture_features.player_skin_transparent_sub.title": {
+    "en": "Transparent skin settings",
+    "ja": "透明スキン設定"
+  },
+  "config.entity_texture_features.player_skin_transparent_sub.tooltip": {
+    "en": "",
+    "ja": ""
+  },
+  "config.entity_texture_features.property_explanation.angry": {
+    "en": "Angry \nETF Only!\nSelect whether a Mob must be in their angered / attacking state or not\nworks for Endermen, Blazes, Guardians, Vindicators and Evokers\nTriggers when these mobs display their client side 'angered or attacking state' (e.g. open mouth for endermen & blazes igniting)\nExample: angry.1=true\n§aangry.<n>=<true|false>",
+    "ja": "怒り \nETF専用！\nMobが怒り/攻撃状態にある必要があるかどうかを選択します\nエンダーマン、ブレイズ、ガーディアン、ヴィンディケーター、エボーカーで機能します\nこれらのMobがクライアント側で「怒り/攻撃状態」を表示したときに発動します（例：エンダーマンの口を開ける、ブレイズの発火）\n例: angry.1=true\n§aangry.<n>=<true|false>"
+  },
+  "config.entity_texture_features.property_explanation.baby": {
+    "en": "Baby \nOnly valid for mobs\n§ababy.<n>=<true/false>",
+    "ja": "子供 \nMobにのみ有効\n§ababy.<n>=<true/false>"
+  },
+  "config.entity_texture_features.property_explanation.biome": {
+    "en": "List of biomes\nThe vanilla biome names are listed here: https://minecraft.gamepedia.com/Biome#Biome_IDs\nBiomes added by mods can also be used but require \"modID:biomeName\", whereas vanilla biomes can be either \"minecraft:plains\" or just \"plains\".\nWith ETF only, you can also use regex: iregex: pattern: and ipattern: like the Name property\n§abiomes.<n>=<biome_list>",
+    "ja": "バイオームのリスト\nバニラのバイオーム名はこちらに一覧があります: https://minecraft.gamepedia.com/Biome#Biome_IDs\nMOD追加のバイオームも使用できますが「modID:バイオーム名」の形式が必要です。バニラのバイオームは「minecraft:plains」または単に「plains」のいずれかで指定できます。\nETFのみでは、Nameプロパティと同様にregex:、iregex:、pattern:、ipattern:も使用できます\n§abiomes.<n>=<biome_list>"
+  },
+  "config.entity_texture_features.property_explanation.biome_tag": {
+    "en": "Biome Tag \nSelect which Biome Tags the entities spawn biome can have\nExample: biomeTag.1=is_river magic_mod:magical_biomes\n§abiomeTag.<n>=<list>",
+    "ja": "バイオームタグ \nエンティティのスポーンバイオームが持ちうるバイオームタグを選択します\n例: biomeTag.1=is_river magic_mod:magical_biomes\n§abiomeTag.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.block": {
+    "en": "Blocks\nsets the texture for the entity based on the block it is on\nthis also checks the block it is inside allowing things like water, cave_air, flowers, etc. to be used\nBlocks added by mods can also be used but require \"modID:blockName\", whereas vanilla blocks can be either \"minecraft:stone\" or just \"stone\".\nas of v4.4 this property also allows comparing additional block properties as per the OptiFine spec here https://optifine.readthedocs.io/syntax.html#blocks-and-items\n§ablocks.<n>=<block_list>",
+    "ja": "ブロック\nエンティティが乗っているブロックに基づいてテクスチャを設定します\n乗っているブロックの内部（水、洞窟の空気、花など）も確認され使用できます\nMOD追加のブロックも使用できますが「modID:ブロック名」の形式が必要です。バニラのブロックは「minecraft:stone」または単に「stone」のいずれかで指定できます。\nv4.4以降、このプロパティはOptiFineの仕様（https://optifine.readthedocs.io/syntax.html#blocks-and-items）に従って追加のブロックプロパティの比較も許可します\n§ablocks.<n>=<block_list>"
+  },
+  "config.entity_texture_features.property_explanation.block_above": {
+    "en": "Block Above \nVary based on the first non-air block above the entity, no matter the distance\nExample: blockAbove.1=oak_leaves\n§ablockAbove.<n>=<list>",
+    "ja": "上のブロック \n距離に関わらず、エンティティの上にある最初の非空気ブロックに基づいて変化します\n例: blockAbove.1=oak_leaves\n§ablockAbove.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.block_above_solid": {
+    "en": "Block Above Solid \nVary based on the first solid non-air block above the entity, no matter the distance, only triggers for the first solid block found.\nExample: blockAboveSolid.1=stone\n§ablockAboveSolid.<n>=<list>",
+    "ja": "上の頑丈なブロック \n距離に関わらず、エンティティの上にある最初の頑丈な非空気ブロックに基づいて変化し、最初に見つかった頑丈なブロックにのみ発動します。\n例: blockAboveSolid.1=stone\n§ablockAboveSolid.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.block_below": {
+    "en": "Block Below \nVary based on the first non-air block below the entity, no matter the distance\nExample: blockBelow.1=oak_leaves\n§ablockBelow.<n>=<list>",
+    "ja": "下のブロック \n距離に関わらず、エンティティの下にある最初の非空気ブロックに基づいて変化します\n例: blockBelow.1=oak_leaves\n§ablockBelow.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.block_below_solid": {
+    "en": "Block Below Solid \nVary based on the first solid non-air block below the entity, no matter the distance, only triggers for the first solid block found.\nExample: blockBelowSolid.1=oak_leaves\n§ablockBelowSolid.<n>=<list>",
+    "ja": "下の頑丈なブロック \n距離に関わらず、エンティティの下にある最初の頑丈な非空気ブロックに基づいて変化し、最初に見つかった頑丈なブロックにのみ発動します。\n例: blockBelowSolid.1=oak_leaves\n§ablockBelowSolid.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.block_spawned": {
+    "en": "Blocks spawned\nsets the texture for the entity based on the block it spawned on or first appeared on\nthis also checks the block it spawned inside allowing things like water, cave_air, flowers, etc. to be used\nBlocks added by mods can also be used but require \"modID:blockName\", whereas vanilla blocks can be either \"minecraft:stone\" or just \"stone\".\nas of v4.4 this property also allows comparing additional block properties as per the OptiFine spec here https://optifine.readthedocs.io/syntax.html#blocks-and-items\n§ablockSpawned.<n>=<block_list>",
+    "ja": "スポーン時のブロック\nエンティティがスポーンした、または最初に出現したブロックに基づいてテクスチャを設定します\nスポーンした内部ブロック（水、洞窟の空気、花など）も確認され使用できます\nMOD追加のブロックも使用できますが「modID:ブロック名」の形式が必要です。バニラのブロックは「minecraft:stone」または単に「stone」のいずれかで指定できます。\nv4.4以降、このプロパティはOptiFineの仕様（https://optifine.readthedocs.io/syntax.html#blocks-and-items）に従って追加のブロックプロパティの比較も許可します\n§ablockSpawned.<n>=<block_list>"
+  },
+  "config.entity_texture_features.property_explanation.client": {
+    "en": "Client Player \nETF Only!\nSelect whether a mob must be the client player\ntrue = client player, false = not the client player\n§aisClientPlayer.<n>=<true|false>",
+    "ja": "クライアントプレイヤー \nETF専用！\nMobがクライアントプレイヤーである必要があるかどうかを選択します\ntrue = クライアントプレイヤー、false = クライアントプレイヤーではない\n§aisClientPlayer.<n>=<true|false>"
+  },
+  "config.entity_texture_features.property_explanation.client_game_mode": {
+    "en": "List of game modes of the client player\nIn vanilla these are: 0=survival, 1=creative, 2=adventure, 3=spectator\n§aclientGameMode.<n>=<list>",
+    "ja": "クライアントプレイヤーのゲームモードのリスト\nバニラでは: 0=サバイバル、1=クリエイティブ、2=アドベンチャー、3=スペクテイター\n§aclientGameMode.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.color": {
+    "en": "Colors \nList of wolf/cat collar colors or sheep/llama colors\nETF also supports shulker colors & tropical fish colours (but only for the base fish texture)\nColors: white orange magenta light_blue yellow lime pink gray light_gray cyan purple blue brown green red black\nExample:\n  colors.2=pink magenta purple\nThe legacy property \"collarColors\" is also recognized\n§acolors.<n>=<colors>",
+    "ja": "色 \nオオカミ/ネコの首輪の色、または羊/ラマの色のリスト\nETFはシュルカーの色と熱帯魚の色（ただし基本の魚テクスチャのみ）もサポートしています\n色: white orange magenta light_blue yellow lime pink gray light_gray cyan purple blue brown green red black\n例：\n  colors.2=pink magenta purple\n旧来のプロパティ「collarColors」も認識されます\n§acolors.<n>=<colors>"
+  },
+  "config.entity_texture_features.property_explanation.created": {
+    "en": "Player Created Golem \nETF Only!\nSelect whether an Iron Golem must be player created or naturally spawned\ntrue = player made, false = naturally spawned\n§aplayerCreated.<n>=<true|false>",
+    "ja": "プレイヤーが作成したゴーレム \nETF専用！\nアイアンゴーレムがプレイヤーによって作られたものか、自然にスポーンしたものかを選択します\ntrue = プレイヤーが作成、false = 自然にスポーン\n§aplayerCreated.<n>=<true|false>"
+  },
+  "config.entity_texture_features.property_explanation.creative": {
+    "en": "Creative \nETF Only!\nSelect whether a player must be in creative mode or not\ntrue = creative mode, false = survival mode\n§aisCreative.<n>=<true|false>",
+    "ja": "クリエイティブ \nETF専用！\nプレイヤーがクリエイティブモードである必要があるかどうかを選択します\ntrue = クリエイティブモード、false = サバイバルモード\n§aisCreative.<n>=<true|false>"
+  },
+  "config.entity_texture_features.property_explanation.creeper": {
+    "en": "Charged Creeper \nETF Only!\nSelect whether a Creeper needs to be charged by lightning or not\ntrue = charged, false = normal\n§acreeperCharged.<n>=<true|false>",
+    "ja": "帯電クリーパー \nETF専用！\nクリーパーが雷で帯電している必要があるかどうかを選択します\ntrue = 帯電、false = 通常\n§acreeperCharged.<n>=<true|false>"
+  },
+  "config.entity_texture_features.property_explanation.day_time": {
+    "en": "Day time \nList of day times in ticks (0-24000)\nExample\n  dayTime.1=2000-10000\n  dayTime.2=0-1000 18000-24000\n§adayTime.<n>=<list>",
+    "ja": "時刻 \nティック単位（0～24000）の時刻のリスト\n例\n  dayTime.1=2000-10000\n  dayTime.2=0-1000 18000-24000\n§adayTime.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.difficulty": {
+    "en": "List of difficulties\nVanilla difficulties are: 0=peaceful, 1=easy, 2=normal, 3=hard\n§adifficulty.<n>=<list>",
+    "ja": "難易度のリスト\nバニラの難易度: 0=ピースフル、1=イージー、2=ノーマル、3=ハード\n§adifficulty.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.dimension": {
+    "en": "Dimension \nETF Only!\nSelect which dimension a mob must be in\nCan prefix with \"print:\" to always print the dimension the mob is in to the log\nhelps to identify modded dimension names\nExample: dimension.1=minecraft:overworld\n§adimension.<n>=<overworld|the_nether|the_end|<modded_dimension_name>>",
+    "ja": "ディメンション \nETF専用！\nMobがいるべきディメンションを選択します\n先頭に「print:」を付けると、そのMobがいるディメンションを常にログに出力できます\nMOD追加のディメンション名を特定するのに役立ちます\n例: dimension.1=minecraft:overworld\n§adimension.<n>=<overworld|the_nether|the_end|<modded_dimension_name>>"
+  },
+  "config.entity_texture_features.property_explanation.distance": {
+    "en": "Distance from player \nETF Only!\nSelect what distance from the Player a mob must match\nValues are in blocks, ranges can be used like: 1-5\nExample: distanceFromPlayer.1= 3 5 15-20 25 27-50\n§adistance.<n>=<list>",
+    "ja": "プレイヤーからの距離 \nETF専用！\nMobがプレイヤーから一致すべき距離を選択します\n値はブロック単位で、1-5のような範囲も使用できます\n例: distanceFromPlayer.1= 3 5 15-20 25 27-50\n§adistance.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.gene": {
+    "en": "Panda Hidden Gene \nETF Only!\nSelect what hidden gene a panda must have\n§ahiddenGene.<n>=<normal|lazy|worried|playful|brown|weak|aggressive>",
+    "ja": "パンダの隠れ遺伝子 \nETF専用！\nパンダが持つべき隠れ遺伝子を選択します\n§ahiddenGene.<n>=<normal|lazy|worried|playful|brown|weak|aggressive>"
+  },
+  "config.entity_texture_features.property_explanation.goat": {
+    "en": "Screaming Goats \nETF Only!\nSelect whether a Goat needs to be the screaming variant or not\ntrue = must be screaming goat, false = must be normal goat\n§ascreamingGoat.<n>=<true|false>",
+    "ja": "叫ぶヤギ \nETF専用！\nヤギが叫ぶ亜種である必要があるかどうかを選択します\ntrue = 叫ぶヤギが必要、false = 通常のヤギが必要\n§ascreamingGoat.<n>=<true|false>"
+  },
+  "config.entity_texture_features.property_explanation.hardcore": {
+    "en": "Hardcore\nIf the world is hardcore mode or not\n§ahardcore.<n>=<true/false>",
+    "ja": "ハードコア\nワールドがハードコアモードかどうか\n§ahardcore.<n>=<true/false>"
+  },
+  "config.entity_texture_features.property_explanation.health": {
+    "en": "Health \nRange of health values, can also be given in percent.\nOnly valid for mobs.\nExample:\n  health.1=10\n  health.2=5-8 10-12\n  health.3=0-50%\n§ahealth.<n>=<list>",
+    "ja": "体力 \n体力値の範囲。パーセントでも指定できます。\nMobにのみ有効です。\n例：\n  health.1=10\n  health.2=5-8 10-12\n  health.3=0-50%\n§ahealth.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.height": {
+    "en": "Height ranges\nReplaces legacy minHeight and maxHeight properties.\nSince 1.18 negative values may be specified for height. When used in a range they can be put in brackets for Optifine but will function as written for ETF.\nETF supports:             1 2-4   -65-2  -65--2   1-4   (-65)-2  (-65)-(-2)\nOptifine supports only:   1 2-4                   1-4   (-65)-2  (-65)-(-2)\n§aheights.<n>=<height_ranges>\n\nHeight legacy\nETF also supports the legacy minHeight and maxHeight properties.\nthey can be a single number from -64 to 319\n§aminHeight.<n>=<height>\n§amaxHeight.<n>=<height>",
+    "ja": "高さの範囲\n旧来のminHeightとmaxHeightプロパティを置き換えます。\n1.18以降、高さには負の値を指定できます。範囲で使用する場合、OptiFineでは括弧で囲む必要がありますが、ETFでは書いた通りに機能します。\nETFがサポート:             1 2-4   -65-2  -65--2   1-4   (-65)-2  (-65)-(-2)\nOptifineのサポートのみ:   1 2-4                   1-4   (-65)-2  (-65)-(-2)\n§aheights.<n>=<height_ranges>\n\n高さ（旧形式）\nETFは旧来のminHeightとmaxHeightプロパティもサポートしています。\n-64～319の単一の数値を指定できます\n§aminHeight.<n>=<height>\n§amaxHeight.<n>=<height>"
+  },
+  "config.entity_texture_features.property_explanation.hour": {
+    "en": "Hour \nSelect which hour of the day it must be in 24 hour format from 0 - 23\nExample: hour.1=0-6 18-23\n§ahour.<n>=<list>",
+    "ja": "時 \n0～23の24時間形式で、一日のうち何時である必要があるかを選択します\n例: hour.1=0-6 18-23\n§ahour.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.items": {
+    "en": "Items \nSelect whether a mob must have certain, or any, items equipped or held\nExample: items.1=minecraft:book cool_mod:sunglasses   (matches a mob holding or wearing one of these items)\nExample: items.1=any                                  (matches a mob holding or wearing any item)\nExample: items.1=wearing                              (matches a mob wearing any item)\nExample: items.1=none                                 (matches a mob holding or wearing no items)\n§aitems.<n>=<list|none|any|holding|wearing>",
+    "ja": "アイテム \nMobが特定の、または任意のアイテムを装備・所持している必要があるかどうかを選択します\n例: items.1=minecraft:book cool_mod:sunglasses   （これらのいずれかを持っている/装備しているMobに一致）\n例: items.1=any                                  （何らかのアイテムを持っている/装備しているMobに一致）\n例: items.1=wearing                              （何らかのアイテムを装備しているMobに一致）\n例: items.1=none                                 （アイテムを何も持っていない/装備していないMobに一致）\n§aitems.<n>=<list|none|any|holding|wearing>"
+  },
+  "config.entity_texture_features.property_explanation.jump": {
+    "en": "Jump Strength \nETF Only!\nSelect a range of Jump Strength a mob must match\nFunctional for Horses, Donkeys & Mules\nHorse, Donkey & Mule jump strengths exist within a range of: 0.4 - 1.0\nThe \"-\" and two numbers either side are necessary\n§ajumpStrength.<n>=minimum_strength - maximum_strength",
+    "ja": "ジャンプ力 \nETF専用！\nMobが一致すべきジャンプ力の範囲を選択します\\ウマ、ロバ、ラバに対して機能します\nウマ、ロバ、ラバのジャンプ力は0.4～1.0の範囲内にあります\n「-」とその両側の2つの数値が必要です\n§ajumpStrength.<n>=最小値 - 最大値"
+  },
+  "config.entity_texture_features.property_explanation.lang": {
+    "en": "Language \nSelect which language the game must be set to\nExample: language.1=en_us\n§alanguage.<n>=<language_code>",
+    "ja": "言語 \nゲームが設定されるべき言語を選択します\n例: language.1=en_us\n§alanguage.<n>=<language_code>"
+  },
+  "config.entity_texture_features.property_explanation.light": {
+    "en": "Light \nETF Only!\nSelect which light level a mob must be in from 0-15\nExample: light.1=0-7 9 14\n§alight.<n>=<list>",
+    "ja": "明るさ \nETF専用！\nMobがいるべき明るさレベル（0～15）を選択します\n例: light.1=0-7 9 14\n§alight.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.llama": {
+    "en": "Llama Inventory Slots \nETF Only!\nSelect Inventory size values a llama must match\nFunctional for Llamas only\nLlama inventory sizes exist within a range of: 1 - 5\nExample: llamaInventory.1= 1 4-5\n§allamaInventory.<n>=<list>",
+    "ja": "ラマのインベントリスロット \nETF専用！\nラマが一致すべきインベントリサイズを選択します\nラマにのみ機能します\nラマのインベントリサイズは1～5の範囲内にあります\n例: llamaInventory.1= 1 4-5\n§allamaInventory.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.max_health": {
+    "en": "Max Health \nETF Only!\nSelect Max Health values a mob must match\nFunctional for all mobs but intended for Horses, Donkeys & Mules\nHorse, Donkey & Mule max health exist within a range of: 15 - 30\nExample: maxHealth.1= 3 5 15-20 25 27-29\n§amaxHealth.<n>=<list>",
+    "ja": "最大体力 \nETF専用！\nMobが一致すべき最大体力値を選択します\n全てのMobに機能しますが、ウマ、ロバ、ラバを想定しています\nウマ、ロバ、ラバの最大体力は15～30の範囲内にあります\n例: maxHealth.1= 3 5 15-20 25 27-29\n§amaxHealth.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.mc_version": {
+    "en": "Minecraft Version \nSelect which minecraft version it must be\nExample: minecraftVersion.1=1.18.2 1.17 1.20-1.99\n§aminecraftVersion.<n>=<list>",
+    "ja": "Minecraftバージョン \nゲームがそのバージョンである必要があるかを選択します\n例: minecraftVersion.1=1.18.2 1.17 1.20-1.99\n§aminecraftVersion.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.min": {
+    "en": "Minute \nSelect which minute of the hour it must be from 0 - 59\nExample: minute.1=0-30\n§aminute.<n>=<list>",
+    "ja": "分 \n0～59で、時のうち何分である必要があるかを選択します\n例: minute.1=0-30\n§aminute.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.mod_rule": {
+    "en": "Mods Loaded \nSelect what mods must be loaded\nfor instance if you need to disable or modify certain textures or animations for certain mod compatibilites\nExample: modLoaded.1=sodium iris\n§amodLoaded.<n>=<list>",
+    "ja": "読み込まれているMOD \n読み込まれている必要があるMODを選択します\n例えば特定のMOD互換性のためにテクスチャやアニメーションを無効化・変更する必要がある場合に使用します\n例: modLoaded.1=sodium iris\n§amodLoaded.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.month": {
+    "en": "Month \nSelect which month of the year it must be from 0 - 11\nExample: month.1=1-6\n§amonth.<n>=<list>",
+    "ja": "月 \n0～11で、一年のうち何月である必要があるかを選択します\n例: month.1=1-6\n§amonth.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.month_day": {
+    "en": "Month Day \nSelect which day of the month it must be from 1 - 31\nExample: monthDay.1=1-15\n§amonthDay.<n>=<list>",
+    "ja": "日（月内） \n1～31で、月のうち何日である必要があるかを選択します\n例: monthDay.1=1-15\n§amonthDay.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.moon": {
+    "en": "Moon phase \nList of moon phases (0-7)\nExample\n  moonPhase.1=3\n  moonPhase.2=0 1 2\n  moonPhase.1=0-2 4-7\n§amoonPhase.<n>=<list>",
+    "ja": "月相 \n月相のリスト（0～7）\n例\n  moonPhase.1=3\n  moonPhase.2=0 1 2\n  moonPhase.1=0-2 4-7\n§amoonPhase.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.moving": {
+    "en": "Moving \nSelect whether a mob must be moving or standing still\nNote: functionally this only detects horizontal movement as vertical velocity is quite unstable in the code\nExample: moving.1=false   (matches only a mob standing still)\n§amoving.<n>=<true|false>",
+    "ja": "移動中 \nMobが移動中か静止中である必要があるかを選択します\n注意: 垂直方向の速度はコード上非常に不安定なため、これは機能的に水平移動のみを検出します\n例: moving.1=false   （静止しているMobにのみ一致）\n§amoving.<n>=<true|false>"
+  },
+  "config.entity_texture_features.property_explanation.name": {
+    "en": "Name\nMatches to an entities name.\nA value starting with \"!\" performs a negative match (not).\nExamples:\n - Match string: \"name=Pinky pinkyyy\"\n - Match special formatting: \"name=\\u00a74\\u00a7oPinky\"\n   (for best compatibility, use the escape sequence '\\u00a7' instead of \"§\")\n - Wildcards using \"?\" and \"*\": \"name=pattern:Pinky*\"\n - Wildcards, case insensitive: \"name=ipattern:Pinky*\"\n - Java regular expressions: \"name=regex:Pin(k)+y\"\n   (see http://docs.oracle.com/javase/6/docs/api/java/util/regex/Pattern.html)\n - Java regular expressions, case insensitive: \"name=iregex:Pin(k)+y\"\nAny backslashes in the match string must be doubled.\nLiteral backslashes within a regular expression or wildcard must be quadrupled.\nCorrect:\n  name=regex:\\\\d+\n  name=regex:\\\\\\\\\n  name=/\\\\/\\\\\nWrong:\n  name=regex:\\d+\n  name=regex:\\\\\n  name=/\\/\\\n§anames.<n>=<name_list|regex|pattern>",
+    "ja": "名前\nエンティティの名前に一致させます。\n「!」から始まる値は否定（not）の一致になります。\n例：\n - 文字列の一致: 「name=Pinky pinkyyy」\n - 特殊な書式を一致: 「name=\\u00a74\\u00a7oPinky」\n   （互換性のため、「§」の代わりにエスケープシーケンス'\\u00a7'を使用してください）\n - 「?」と「*」を使ったワイルドカード: 「name=pattern:Pinky*」\n - 大文字小文字を無視したワイルドカード: 「name=ipattern:Pinky*」\n - Java正規表現: 「name=regex:Pin(k)+y」\n   （http://docs.oracle.com/javase/6/docs/api/java/util/regex/Pattern.html 参照）\n - Java正規表現、大文字小文字を無視: 「name=iregex:Pin(k)+y」\n一致文字列内のバックスラッシュは全て2重にする必要があります。\n正規表現やワイルドカード内のリテラルなバックスラッシュは4重にする必要があります。\n正しい例:\n  name=regex:\\\\d+\n  name=regex:\\\\\\\\\n  name=/\\\\/\\\\\n誤った例:\n  name=regex:\\d+\n  name=regex:\\\\\n  name=/\\/\\\n§anames.<n>=<name_list|regex|pattern>"
+  },
+  "config.entity_texture_features.property_explanation.nbt": {
+    "en": "NBT \nSelect whether a mob must have matching NBT data values\nNote: this is an OptiFine feature that has not yet received official documentation,\nETF has copied the syntax listed in https://optifine.readthedocs.io/syntax.html#nbt for now.\nNBT requires an additional value in the key this is called <nbtPath>.\n- nbtPath must match the exact name of the nbt element and is case-sensitive\n- nbtPath supports matching nested nbt elements by defining the full nbt path with '.' marking a separation\n- E.G. the Villager profession level nbtPath is \"VillagerData.level\" meaning the full property key would be \"nbt.<n>.VillagerData.level\"\nNBT can be used in several ways see this link https://optifine.readthedocs.io/syntax.html#nbt for details\nAdditionally ETF adds a variation to the \"raw:\" syntax called \"print_raw:\" which will act just like \"raw:\" but will\nalso print what that raw value is to the log for testing purposes,\nETF also allows you to start the string with \"print:\" to always print the full NBT data of the entity\n§anbt.<n>.<nbtPath>=<exists:|raw:|print_raw:|print:|range:|regex:|iregex:|pattern:|ipattern:|string_list>",
+    "ja": "NBT \nMobが一致するNBTデータ値を持つ必要があるかどうかを選択します\n注意: これはまだ公式ドキュメントを受けていないOptiFineの機能です。\nETFは現時点でhttps://optifine.readthedocs.io/syntax.html#nbt に記載されている構文をコピーしています。\nNBTにはキーに<nbtPath>という追加の値が必要です。\n- nbtPathはnbt要素の正確な名前と一致する必要があり、大文字小文字を区別します\n- nbtPathは「.」で区切って完全なnbtパスを指定することでネストされたnbt要素の一致をサポートします\n- 例: 村人の職業レベルのnbtPathは「VillagerData.level」なので、完全なプロパティキーは「nbt.<n>.VillagerData.level」になります\nNBTはいくつかの方法で使用できます。詳細はこちら: https://optifine.readthedocs.io/syntax.html#nbt\nさらにETFは「raw:」構文のバリエーションとして「print_raw:」を追加しており、これは「raw:」と同様に動作しますが、\nテスト目的でその生の値をログにも出力します。\nETFではまた、文字列の先頭に「print:」を付けることで、常にそのエンティティの完全なNBTデータを出力できます\n§anbt.<n>.<nbtPath>=<exists:|raw:|print_raw:|print:|range:|regex:|iregex:|pattern:|ipattern:|string_list>"
+  },
+  "config.entity_texture_features.property_explanation.nbt_client": {
+    "en": "NBT Client \nSelect whether the client player must have matching NBT data values\nWorks exactly like the NBT property but for the client players nbt\n§anbtClient.<n>.<nbtPath>=<exists:|raw:|print_raw:|print:|range:|regex:|iregex:|pattern:|ipattern:|string_list>",
+    "ja": "NBTクライアント \nクライアントプレイヤーが一致するNBTデータ値を持つ必要があるかどうかを選択します\nクライアントプレイヤーのNBTを対象とすること以外はNBTプロパティと全く同様に動作します\n§anbtClient.<n>.<nbtPath>=<exists:|raw:|print_raw:|print:|range:|regex:|iregex:|pattern:|ipattern:|string_list>"
+  },
+  "config.entity_texture_features.property_explanation.nbt_vehicle": {
+    "en": "NBT Vehicle \nSelect whether a mob's ridden entity must have matching NBT data values\nWorks exactly like the NBT property but for the ridden entity, false if it doesn't exist\n§anbtVehicle.<n>.<nbtPath>=<exists:|raw:|print_raw:|print:|range:|regex:|iregex:|pattern:|ipattern:|string_list>",
+    "ja": "NBT乗り物 \nMobが乗っているエンティティが一致するNBTデータ値を持つ必要があるかどうかを選択します\n乗っているエンティティを対象とすること以外はNBTプロパティと全く同様に動作し、存在しない場合はfalseになります\n§anbtVehicle.<n>.<nbtPath>=<exists:|raw:|print_raw:|print:|range:|regex:|iregex:|pattern:|ipattern:|string_list>"
+  },
+  "config.entity_texture_features.property_explanation.profession": {
+    "en": "Professions \nList of villager professions with levels\nEntry format\n  <profession>[:level1,level2,...]\nProfessions: none, armorer, butcher, cartographer, cleric, farmer, fisherman, fletcher,\n             leatherworker, librarian, mason, nitwit, shepherd, toolsmith, weaponsmith\nExample:\nProfessions farmer (all levels) or librarian (levels 1,3,4)\n  professions=farmer librarian:1,3-4\n  professions=minecraft:farmer minecraft:librarian:1,3-4\nProfessions full\n  professions=fisherman shepherd minecraft:nitwit villager_mod:town_mayor\n  professions=minecraft:fisherman minecraft:shepherd minecraft:nitwit\n§aprofessions.<n>=<professions>",
+    "ja": "職業 \nレベル付きの村人職業のリスト\nエントリの形式\n  <profession>[:level1,level2,...]\n職業: none, armorer, butcher, cartographer, cleric, farmer, fisherman, fletcher,\n             leatherworker, librarian, mason, nitwit, shepherd, toolsmith, weaponsmith\n例：\n農民（全レベル）または司書（レベル1、3、4）の職業\n  professions=farmer librarian:1,3-4\n  professions=minecraft:farmer minecraft:librarian:1,3-4\n職業の完全な例\n  professions=fisherman shepherd minecraft:nitwit villager_mod:town_mayor\n  professions=minecraft:fisherman minecraft:shepherd minecraft:nitwit\n§aprofessions.<n>=<professions>"
+  },
+  "config.entity_texture_features.property_explanation.regional_difficulty": {
+    "en": "List of regional difficulties\n ranges between 0.0 to 6.75 different per chunk\n see https://minecraft.wiki/w/Difficulty#Regional_difficulty\n§aregionalDifficulty.<n>=<list>",
+    "ja": "地域難易度のリスト\n チャンクごとに異なる0.0～6.75の範囲\n 詳細: https://minecraft.wiki/w/Difficulty#Regional_difficulty\n§aregionalDifficulty.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.sec": {
+    "en": "Second \nSelect which second of the minute it must be from 0 - 59\nExample: second.1=0-30\n§asecond.<n>=<list>",
+    "ja": "秒 \n0～59で、分のうち何秒である必要があるかを選択します\n例: second.1=0-30\n§asecond.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.size": {
+    "en": "Sizes \nOnly valid for mobs with multiple sizes (0-255 for slimes and magma cubes and 0-64 for phantoms)\nSlimes and magma cubes naturally spawn in three sizes: 0=small, 1=medium, 3=big.\nNaturally spawning phantoms only spawn in one size: 0.\nExample\n  sizes.1=3\n  sizes.2=0 1 3\n  sizes.3=0-2 4-7\n§asizes.<n>=<list>",
+    "ja": "サイズ \n複数サイズを持つMobにのみ有効（スライムとマグマキューブは0～255、ファントムは0～64）\nスライムとマグマキューブは自然には3種類のサイズでスポーンします: 0=小, 1=中, 3=大。\n自然スポーンのファントムは1種類のサイズ（0）のみです。\n例\n  sizes.1=3\n  sizes.2=0 1 3\n  sizes.3=0-2 4-7\n§asizes.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.spawner": {
+    "en": "Spawner \nETF Only!\nSelect whether a mob must be a miniature mob inside a mob spawner block\nExample: isSpawner.1=true\n§aisSpawner.<n>=<true|false>",
+    "ja": "スポナー \nETF専用！\nMobがモブスポナーブロック内のミニチュアMobである必要があるかどうかを選択します\n例: isSpawner.1=true\n§aisSpawner.<n>=<true|false>"
+  },
+  "config.entity_texture_features.property_explanation.speed": {
+    "en": "Speed Ranges \nETF Only!\nSelect a range of top speeds a mob must match\nFunctional for all mobs but intended for Horses, Donkeys & Mules\nHorse, Donkey & Mule speeds exist within a range of: 0.1125 - 0.3375\nThe \"-\" and two numbers either side are necessary\n§aspeed.<n>=minimum_speed - maximum_speed",
+    "ja": "速度の範囲 \nETF専用！\nMobが一致すべき最高速度の範囲を選択します\n全てのMobに機能しますが、ウマ、ロバ、ラバを想定しています\nウマ、ロバ、ラバの速度は0.1125～0.3375の範囲内にあります\n「-」とその両側の2つの数値が必要です\n§aspeed.<n>=最小速度 - 最大速度"
+  },
+  "config.entity_texture_features.property_explanation.team": {
+    "en": "Teams\nETF only!\nThis is identical to the Names property behaviour however allows definition by way of scoreboard teams\nsupports grouping names between \"\" quotations.\nyou can also use regex: iregex: pattern: and ipattern: like the Name property\nExample:\n - teams.1=Red red red_team \"red team\"\n§ateams.<n>=<teams>",
+    "ja": "チーム\nETF専用！\nこれはNameプロパティの挙動と同一ですが、スコアボードチームによる定義が可能です\n「」で名前をグループ化することもサポートしています。\nNameプロパティと同様にregex:、iregex:、pattern:、ipattern:も使用できます\n例：\n - teams.1=Red red red_team \"red team\"\n§ateams.<n>=<teams>"
+  },
+  "config.entity_texture_features.property_explanation.teammate": {
+    "en": "Teammate \nETF Only!\nSelect whether a mob must be a teammate of the player\ntrue = teammate, false = not a teammate\n§aisTeammate.<n>=<true|false>",
+    "ja": "チームメイト \nETF専用！\nMobがプレイヤーのチームメイトである必要があるかどうかを選択します\ntrue = チームメイト、false = チームメイトではない\n§aisTeammate.<n>=<true|false>"
+  },
+  "config.entity_texture_features.property_explanation.temperature": {
+    "en": "Temperature \nSelect what temperature it must be at the entities spawn location, this is internally driven by Biome settings as well as world height, for example if the biome has precipitation it will snow if the position is below 0.15 temperature\nExample: temperature.1=0.2-0.15\n§atemperature.<n>=<list>",
+    "ja": "気温 \nエンティティのスポーン位置における気温を選択します。これはバイオーム設定とワールドの高さに内部的に基づいており、例えばバイオームに降水があり気温0.15未満の位置では雪が降ります\n例: temperature.1=0.2-0.15\n§atemperature.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.texture_rule": {
+    "en": "Texture Rule (Optional)\nmatches the last random texture rule number that the entities texture matched against\ndefaults to 0\nExample: textureRule.1= 2 4 6\n§atextureRule.<n>=<list>",
+    "ja": "テクスチャルール（任意）\nそのエンティティのテクスチャが一致した最後のランダムテクスチャルール番号に一致します\nデフォルトは0\n例: textureRule.1= 2 4 6\n§atextureRule.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.texture_suffix": {
+    "en": "Texture Suffix (Optional)\nmatches the last random texture suffix number that the entities texture was set to\ndefaults to 0\nExample: textureSuffix.1= 2 4 6\n§atextureSuffix.<n>=<list>",
+    "ja": "テクスチャサフィックス（任意）\nそのエンティティのテクスチャが設定された最後のランダムテクスチャサフィックス番号に一致します\nデフォルトは0\n例: textureSuffix.1= 2 4 6\n§atextureSuffix.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.variant": {
+    "en": "Variant \nETF Only!\nSelect which variant a mob must be\nThis property will work with any vanilla or modded entity that implements the VariantHolder class and\nwill use the string representation of the type, e.g. \"black\" for a cat, \"oak\" for a boat.\nThis property also works uniquely with these block entities:\n- signs (wood)\n- bed (color)\n- shulkerbox (color)\n- Decorated pot (all 4 sherd face types)\n- skulls(appending facing direction at the end)\nFor all other regular & block entities it returns the EntityType or BlockEntityType registry id.\nThis allows for the separation of different entity types that might use the same model or texture.\nCan prefix with \"print:\" to always print the variant the mob appears as to the log\nExample: variant.1=black yellow\n§avariant.<n>=<list>",
+    "ja": "バリアント \nETF専用！\nMobが持つべきバリアントを選択します\nこのプロパティは、VariantHolderクラスを実装した任意のバニラまたはMOD追加のエンティティに対応し、\nその型の文字列表現を使用します。例：ネコなら「black」、ボートなら「oak」。\nこのプロパティは以下のブロックエンティティに対しても独自に機能します：\n- 看板（木材）\n- ベッド（色）\n- シュルカーボックス（色）\n- 装飾された壺（4種類全ての破片面）\n- 頭（末尾に向きを付加）\nその他の通常のブロックエンティティに対しては、EntityTypeまたはBlockEntityTypeのレジストリIDを返します。\nこれにより、同じモデルやテクスチャを使用する可能性のある異なるエンティティタイプを区別できます。\n先頭に「print:」を付けると、そのMobが表示されているバリアントを常にログに出力できます\n例: variant.1=black yellow\n§avariant.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.weather": {
+    "en": "Weather \nSeveral values can be specified, separated by space\nfor example \"weather=clear rain thunder\"\n§aweather.<n>=<clear|rain|thunder>",
+    "ja": "天気 \nスペースで区切って複数の値を指定できます\n例: 「weather=clear rain thunder」\n§aweather.<n>=<clear|rain|thunder>"
+  },
+  "config.entity_texture_features.property_explanation.week_day": {
+    "en": "Week day \nSelect which day of the week it must be from 1 - 7 with 1 being Sunday and 7 being Saturday\nExample: weekDay.1=1-4\n§aweekDay.<n>=<list>",
+    "ja": "曜日 \n1～7で、1が日曜日、7が土曜日として、週の何曜日である必要があるかを選択します\n例: weekDay.1=1-4\n§aweekDay.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.year": {
+    "en": "Year \nSelect which year it must be from 0 - 9999\nExample: year.1=2020-2022\n§ayear.<n>=<list>",
+    "ja": "年 \n0～9999で、何年である必要があるかを選択します\n例: year.1=2020-2022\n§ayear.<n>=<list>"
+  },
+  "config.entity_texture_features.property_explanation.year_day": {
+    "en": "Year Day \nSelect which day of the year it must be from 1 - 366\nExample: yearDay.1=1-100\n§ayearDay.<n>=<list>",
+    "ja": "年内日数 \n1～366で、一年のうち何日目である必要があるかを選択します\n例: yearDay.1=1-100\n§ayearDay.<n>=<list>"
+  },
+  "config.entity_texture_features.random_settings.title": {
+    "en": "Random / Custom mobs settings",
+    "ja": "ランダム/カスタムMob設定"
+  },
+  "config.entity_texture_features.remove_pixels.info": {
+    "en": "ETF removes pixels underneath\n emissive textures to prevent Z-fighting\nwith shaders.\n \nDisabling these settings may:\n\n- Cause Z-fighting emissives with\nsome shaders.\n\n- Fix Iris PBR textures not working\nfor mobs with emissive textures.\n\n- Fix animated textures having missing\npixels with animation mods.\n\n- Break armour legging emissives when\n a chestplate is equipped.",
+    "ja": "ETFは、シェーダーとのZファイティングを防ぐため、\n発光テクスチャの下にあるピクセルを除去します。\n \nこれらの設定を無効にすると：\n\n- 一部のシェーダーで発光がZファイティングを\n起こす可能性があります。\n\n- 発光テクスチャを持つMobでIrisのPBRテクスチャが\n機能しない問題が修正される場合があります。\n\n- アニメーションMODでアニメーションテクスチャの\nピクセルが欠ける問題が修正される場合があります。\n\n- チェストプレートを装備しているときの防具の\nレギンスの発光が壊れる場合があります。"
+  },
+  "config.entity_texture_features.render_layer.end": {
+    "en": "The End",
+    "ja": "ジ・エンド"
+  },
+  "config.entity_texture_features.render_layer.outline": {
+    "en": "Outline",
+    "ja": "アウトライン"
+  },
+  "config.entity_texture_features.render_layer.translucent": {
+    "en": "Translucent",
+    "ja": "半透明"
+  },
+  "config.entity_texture_features.render_layer.translucent_cull": {
+    "en": "Translucent Cull",
+    "ja": "半透明カリング"
+  },
+  "config.entity_texture_features.restrict_update_properties.allow": {
+    "en": "Enable random property",
+    "ja": "ランダムプロパティを有効化"
+  },
+  "config.entity_texture_features.restrict_update_properties.allow.tooltip": {
+    "en": "Enables the property to be used\ndisabled ones will be ignored in resource packs",
+    "ja": "このプロパティを使用可能にします\n無効化されたものはリソースパック内で無視されます"
+  },
+  "config.entity_texture_features.restrict_update_properties.lock": {
+    "en": "Locked to Spawn Conditions",
+    "ja": "スポーン条件に固定"
+  },
+  "config.entity_texture_features.restrict_update_properties.lock.tooltip": {
+    "en": "Sets whether this property is locked to the\nspawn conditions of the entity\nIf locked, the property will only apply to the entities initial spawn conditions\nIf not locked, the property will apply to the entities current conditions",
+    "ja": "このプロパティがエンティティのスポーン条件に\n固定されるかどうかを設定します\n固定されている場合、プロパティはエンティティの初期スポーン条件にのみ適用されます\n固定されていない場合、プロパティはエンティティの現在の条件に適用されます"
+  },
+  "config.entity_texture_features.restrict_update_properties2": {
+    "en": "Property settings",
+    "ja": "プロパティ設定"
+  },
+  "config.entity_texture_features.settings.button": {
+    "en": "Settings",
+    "ja": "設定"
+  },
+  "config.entity_texture_features.settings_button_loc.title": {
+    "en": "Settings button location",
+    "ja": "設定ボタンの位置"
+  },
+  "config.entity_texture_features.settings_button_loc.tooltip": {
+    "en": "Sets where the ETF settings button will appear in the resource pack menu.\nor disable it entirely.",
+    "ja": "ETFの設定ボタンがリソースパックメニューのどこに表示されるかを設定します。\nまたは完全に無効化します。"
+  },
+  "config.entity_texture_features.skin_editor.overlays.1": {
+    "en": "ETF tried to apply an example texture overlay that would overwrite pixels in your skin.",
+    "ja": "ETFはあなたのスキンのピクセルを上書きする例のテクスチャオーバーレイを適用しようとしました。"
+  },
+  "config.entity_texture_features.skin_editor.overlays.2": {
+    "en": "This is purely an example overlay to show you where you need to draw things yourself.",
+    "ja": "これは、どこに自分で描画する必要があるかを示すための単なる例のオーバーレイです。"
+  },
+  "config.entity_texture_features.skin_editor.overlays.3": {
+    "en": "Allow this?  press NO to not apply overwriting example overlays, but still apply skin settings.",
+    "ja": "これを許可しますか？「いいえ」を押すと、上書きする例のオーバーレイは適用されませんが、スキン設定はそのまま適用されます。"
+  },
+  "config.entity_texture_features.skin_feature_print.title": {
+    "en": "Save a copy of your skin with the skin feature template applied",
+    "ja": "スキン機能テンプレートを適用したスキンのコピーを保存する"
+  },
+  "config.entity_texture_features.skin_feature_print.tooltip": {
+    "en": "To help you setup your skin for skin features\nThis setting will save a copy of your skin with\nthe skin feature template applied onto it\nto the minecraft directory.\nAfter enabling this setting open a game, enter third person & press F3+T.\nYou will get a message in chat telling you when it is finished.",
+    "ja": "スキン機能の設定を助けるため、\nこの設定はスキン機能テンプレートを適用した\nスキンのコピーをminecraftディレクトリに\n保存します。\nこの設定を有効にした後、ゲームを開き、三人称視点にしてF3+Tを押してください。\n完了するとチャットにメッセージが表示されます。"
+  },
+  "config.entity_texture_features.skin_features_enable_full_transparency.title": {
+    "en": "Player skin 100% transparency",
+    "ja": "プレイヤースキンの100%透明化"
+  },
+  "config.entity_texture_features.skin_features_enable_full_transparency.tooltip": {
+    "en": "Allows player skins to be 100% transparent\nWARNING: this overrides the 60% transparency check\n for player skins so they can be completely invisible\n this option only changes what you can see and will\n not make you invisible to others, it is meant for fun.\n//REQUIRES RESTART\\\\",
+    "ja": "プレイヤースキンを100%透明にできるようにします\n警告：これはプレイヤースキンの60%透明度チェックを\n上書きするため、完全に見えなくなることがあります\nこのオプションは自分に見える見た目のみを変更し、\n他人から見て自分が透明になるわけではありません。娯楽目的です。\n//再起動が必要\\\\"
+  },
+  "config.entity_texture_features.skin_features_enable_transparency.title": {
+    "en": "Player skin transparency",
+    "ja": "プレイヤースキンの透明化"
+  },
+  "config.entity_texture_features.skin_features_enable_transparency.tooltip": {
+    "en": "Allows player skins to be transparent on the base texture\nthe texture can only be an average of\n 60% transparent to prevent abuse\n- uses transparency in the skin texture itself",
+    "ja": "プレイヤースキンの基本テクスチャを透明にできるようにします\n悪用防止のため、テクスチャの透明度は平均で\n最大60%までです\n- スキンテクスチャ自体の透明度を使用します"
+  },
+  "config.entity_texture_features.skin_features_try_transparency_for_all.title": {
+    "en": "Enable transparency in ALL skins",
+    "ja": "全てのスキンで透明化を有効化"
+  },
+  "config.entity_texture_features.skin_features_try_transparency_for_all.tooltip": {
+    "en": "this will attempt to enabled transparent skin rendering\n for ALL skins not just ETF enabled skins\n WARNING this bypasses the 100% transparency check",
+    "ja": "ETF対応のスキンだけでなく、\n全てのスキンで透明スキン描画を有効化しようとします\n警告：これは100%透明度チェックを回避します"
+  },
+  "config.entity_texture_features.skin_layers_patch.title": {
+    "en": "3D skin layers mod patch",
+    "ja": "3D Skin Layers MODのパッチ"
+  },
+  "config.entity_texture_features.skin_layers_patch.tooltip": {
+    "en": "You are seeing this as the 3D skin layers mod is detected.\nETF contains a patch to allow skin features to\nrender correctly with the excellent 3d Skin Layers mod\nfuture changes to that mod might break this so the patch is optional\n\nRESTART REQUIRED after changing this",
+    "ja": "3D Skin Layers MODが検出されたため、これが表示されています。\nETFには、優れた3D Skin Layers MODでスキン機能が\n正しく描画されるようにするパッチが含まれています。\nそのMODの将来の変更でこれが壊れる可能性があるため、パッチは任意です\n\nこの設定を変更した後は再起動が必要です"
+  },
+  "config.entity_texture_features.skin_select.hint": {
+    "en": "Click a pixel in your skin to select those colours",
+    "ja": "スキン内のピクセルをクリックしてその色を選択"
+  },
+  "config.entity_texture_features.skin_select.warn": {
+    "en": "WARNING: you have selected too many different colours, some may not work",
+    "ja": "警告：選択した色数が多すぎるため、一部が機能しない場合があります"
+  },
+  "config.entity_texture_features.special_emissive_settings.title": {
+    "en": "Special case emissive settings",
+    "ja": "特殊ケースの発光設定"
+  },
+  "config.entity_texture_features.special_emissive_settings.tooltip": {
+    "en": "This option is provided as these cases\nmay not fit into the typical users expectation of entity.",
+    "ja": "これらのケースは通常のユーザーが\nエンティティに期待する挙動に当てはまらない可能性があるため、\nこのオプションが用意されています。"
+  },
+  "config.entity_texture_features.texture_update_frequency.title": {
+    "en": "Texture update frequency",
+    "ja": "テクスチャ更新頻度"
+  },
+  "config.entity_texture_features.texture_update_frequency.tooltip": {
+    "en": "Sets how often a mobs textures will\nupdate for changes like health & age\nNever = never update\nSlow = 3-5 seconds\nFast = less than a second\nInstant = instant (possible lag with hundred of mobs)",
+    "ja": "体力や年齢などの変化に対して\nMobのテクスチャがどれくらいの頻度で\n更新されるかを設定します\n決してしない = 更新しない\n遅い = 3～5秒\n速い = 1秒未満\n瞬時 = 瞬時（数百のMobがいると重くなる可能性あり）"
+  },
+  "config.entity_texture_features.title": {
+    "en": "Entity Texture Features",
+    "ja": "Entity Texture Features"
+  },
+  "config.entity_texture_features.transparent_skins.all": {
+    "en": "All skins",
+    "ja": "全てのスキン"
+  },
+  "config.entity_texture_features.transparent_skins.etf": {
+    "en": "ETF skins only",
+    "ja": "ETF対応スキンのみ"
+  },
+  "config.entity_texture_features.transparent_skins.title": {
+    "en": "Allow skin transparency",
+    "ja": "スキンの透明化を許可"
+  },
+  "config.entity_texture_features.transparent_skins.tooltip": {
+    "en": "Sets how ETF should enable transparent skins\nBy default this is only enabled for skins using ETF skin features",
+    "ja": "ETFが透明スキンをどのように有効化するかを設定します\nデフォルトでは、ETFのスキン機能を使用しているスキンにのみ有効です"
+  },
+  "config.entity_texture_features.transparent_skins.vanilla": {
+    "en": "OFF",
+    "ja": "オフ"
+  },
+  "config.entity_texture_features.transparent_skins_extra.title": {
+    "en": "Better vanilla skin transparency",
+    "ja": "改善版バニラスキン透明化"
+  },
+  "config.entity_texture_features.transparent_skins_extra.tooltip": {
+    "en": "Tweaks the vanilla skin transparency code to make it not affect all the extra pixels that aren't actually used in your skin\nThis allows transparency in these extra pixels without affecting the vanilla skin behaviour\nVery useful for custom player models",
+    "ja": "バニラのスキン透明化コードを調整し、\nスキン内で実際には使用されていない余分なピクセル全てに\n影響しないようにします\nこれにより、バニラのスキンの挙動に影響を与えることなく、\nこれらの余分なピクセルで透明度を使用できるようになります\nカスタムプレイヤーモデルに非常に便利です"
+  },
+  "config.entity_texture_features.update_frequency.average": {
+    "en": "Average",
+    "ja": "普通"
+  },
+  "config.entity_texture_features.update_frequency.fast": {
+    "en": "Fast",
+    "ja": "速い"
+  },
+  "config.entity_texture_features.update_frequency.instant": {
+    "en": "Instant",
+    "ja": "瞬時"
+  },
+  "config.entity_texture_features.update_frequency.never": {
+    "en": "Never",
+    "ja": "決してしない"
+  },
+  "config.entity_texture_features.update_frequency.slow": {
+    "en": "Slow",
+    "ja": "遅い"
+  },
+  "config.entity_texture_features.warden.title": {
+    "en": "Allow warden glowing textures for full model",
+    "ja": "ウォーデンの発光テクスチャを全身モデルで許可"
+  },
+  "config.entity_texture_features.warden.tooltip": {
+    "en": "The vanilla game only allows the wardens glowing textures like\n 'warden_heart.png'\nto render for the one body part it applies too\n enabling this setting will let that texture apply to the entire model",
+    "ja": "バニラのゲームでは、ウォーデンの発光テクスチャ（例：'warden_heart.png'）は\n適用される一部位にのみ描画が許可されます。\nこの設定を有効にすると、そのテクスチャがモデル全体に適用されるようになります"
+  },
+  "config.entity_texture_features.warn.ebe.text.1": {
+    "en": "Enhanced Block Entities",
+    "ja": "Enhanced Block Entities"
+  },
+  "config.entity_texture_features.warn.ebe.text.2": {
+    "en": "ETF block entity features don't apply to EBE block entities.",
+    "ja": "ETFのブロックエンティティ機能はEBEのブロックエンティティには適用されません。"
+  },
+  "config.entity_texture_features.warn.figura.text.1": {
+    "en": "Figura",
+    "ja": "Figura"
+  },
+  "config.entity_texture_features.warn.figura.text.2": {
+    "en": "ETF skin features are disabled for compatibility.",
+    "ja": "互換性のため、ETFのスキン機能は無効化されています。"
+  },
+  "config.entity_texture_features.warn.ignore": {
+    "en": "Ignored: ",
+    "ja": "無視: "
+  },
+  "config.entity_texture_features.warn.iris_3d.text.1": {
+    "en": "Emissive trims",
+    "ja": "発光トリム"
+  },
+  "config.entity_texture_features.warn.iris_3d.text.2": {
+    "en": "For an unidentified reason, 3D Skin Layers and Iris together break emissive armor trims.",
+    "ja": "不明な理由で、3D Skin LayersとIrisを併用すると発光防具トリムが壊れます。"
+  },
+  "config.entity_texture_features.warn.no_emf.text.1": {
+    "en": "Custom Entity Models won't work",
+    "ja": "カスタムエンティティモデルは機能しません"
+  },
+  "config.entity_texture_features.warn.no_emf.text.2": {
+    "en": "Entity Model Features(EMF) is needed if you want OptiFine format Custom Entity Models.",
+    "ja": "OptiFine形式のカスタムエンティティモデルを使用するには、Entity Model Features(EMF)が必要です。"
+  },
+  "config.entity_texture_features.warn.quark.text.3": {
+    "en": "Quark",
+    "ja": "Quark"
+  },
+  "config.entity_texture_features.warn.quark.text.4": {
+    "en": "Quark's [Variant Animal Textures] must be disabled for ETF random textures to work.",
+    "ja": "ETFのランダムテクスチャを機能させるには、Quarkの[Variant Animal Textures]を無効にする必要があります。"
+  },
+  "config.entity_texture_features.warn_config_load": {
+    "en": "The ETF config file was either corrupt or could not be loaded! Default settings are being used...",
+    "ja": "ETFの設定ファイルが破損しているか読み込めませんでした！デフォルト設定を使用しています..."
+  },
+  "config.entity_texture_features.warn_instruction": {
+    "en": "Some warnings disable the conflicting ETF settings, unless ignored",
+    "ja": "一部の警告は、無視しない限り競合するETF設定を無効化します"
+  },
+  "config.entity_texture_features.warnings.title": {
+    "en": "Mod conflicts / warnings",
+    "ja": "MOD競合/警告"
+  }
+}

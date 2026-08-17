@@ -1,0 +1,14 @@
+{
+  "attribute.name.generic.soulmaster.soul_fuse_modifier": {
+    "en": "Soul Fuse",
+    "ja": "魂の融合"
+  },
+  "effect.soulmaster.soul_barq_esna": {
+    "en": "Flames of Baraqijal",
+    "ja": "バラキジャルの炎"
+  },
+  "effect.soulmaster.soul_overflow": {
+    "en": "Soul Overflow",
+    "ja": "ソウルオーバーフロー"
+  }
+}

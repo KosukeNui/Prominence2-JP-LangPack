@@ -1,0 +1,142 @@
+{
+  "chat.ae2wtlib.NetworkNotPowered": {
+    "en": "Network Not Powered",
+    "ja": "ネットワークに電力が供給されていません"
+  },
+  "gui.ae2wtlib.Magnet": {
+    "en": "Magnet Filter",
+    "ja": "マグネットフィルター"
+  },
+  "gui.ae2wtlib.blacklist": {
+    "en": "Blacklist",
+    "ja": "ブラックリスト"
+  },
+  "gui.ae2wtlib.copy_insert": {
+    "en": "Copy to Insert",
+    "ja": "挿入設定にコピー"
+  },
+  "gui.ae2wtlib.copy_pickup": {
+    "en": "Copy to Pickup",
+    "ja": "回収設定にコピー"
+  },
+  "gui.ae2wtlib.creativetab": {
+    "en": "AE2 Wireless Terminals (AE2WTLib)",
+    "ja": "AE2ワイヤレス端末（AE2WTLib）"
+  },
+  "gui.ae2wtlib.cycle_terminal.desc": {
+    "en": "Open next Terminal",
+    "ja": "次の端末を開く"
+  },
+  "gui.ae2wtlib.insert_filter": {
+    "en": "Insert Filter: ",
+    "ja": "挿入フィルター: "
+  },
+  "gui.ae2wtlib.magnetcard": {
+    "en": "Magnet Card",
+    "ja": "マグネットカード"
+  },
+  "gui.ae2wtlib.magnetcard.desc.inv": {
+    "en": "Pickup to Inventory",
+    "ja": "インベントリへ回収"
+  },
+  "gui.ae2wtlib.magnetcard.desc.me": {
+    "en": "Pickup to ME",
+    "ja": "MEへ回収"
+  },
+  "gui.ae2wtlib.magnetcard.desc.off": {
+    "en": "Off",
+    "ja": "オフ"
+  },
+  "gui.ae2wtlib.magnetcard.hotkey": {
+    "en": "Magnet Card: ",
+    "ja": "マグネットカード: "
+  },
+  "gui.ae2wtlib.off": {
+    "en": "Off",
+    "ja": "オフ"
+  },
+  "gui.ae2wtlib.on": {
+    "en": "On",
+    "ja": "オン"
+  },
+  "gui.ae2wtlib.pickup_filter": {
+    "en": "Pickup Filter: ",
+    "ja": "回収フィルター: "
+  },
+  "gui.ae2wtlib.restock": {
+    "en": "Restock: ",
+    "ja": "補充: "
+  },
+  "gui.ae2wtlib.slot.magnetcard.desc": {
+    "en": "Magnet Card",
+    "ja": "マグネットカード"
+  },
+  "gui.ae2wtlib.switch": {
+    "en": "Switch Filters",
+    "ja": "フィルターを切り替え"
+  },
+  "gui.ae2wtlib.trash": {
+    "en": "Trash",
+    "ja": "ゴミ箱"
+  },
+  "gui.ae2wtlib.whitelist": {
+    "en": "Whitelist",
+    "ja": "ホワイトリスト"
+  },
+  "item.ae2wtlib.magnet_card": {
+    "en": "Magnet Card",
+    "ja": "マグネットカード"
+  },
+  "item.ae2wtlib.magnet_card.desc": {
+    "en": "Magnet upgrade for the Wireless Crafting Terminal",
+    "ja": "ワイヤレスクラフト端末用のマグネットアップグレード"
+  },
+  "item.ae2wtlib.quantum_bridge_card": {
+    "en": "Quantum Bridge Card",
+    "ja": "量子ブリッジカード"
+  },
+  "item.ae2wtlib.quantum_bridge_card.desc": {
+    "en": "Allows wireless terminals to connect to a quantum bridge, allowing for unlimited range",
+    "ja": "ワイヤレス端末を量子ブリッジに接続できるようにし、無制限の範囲を実現する"
+  },
+  "item.ae2wtlib.wireless_pattern_access_terminal": {
+    "en": "Wireless Pattern Access Terminal",
+    "ja": "ワイヤレスパターンアクセス端末"
+  },
+  "item.ae2wtlib.wireless_pattern_encoding_terminal": {
+    "en": "Wireless Pattern Encoding Terminal",
+    "ja": "ワイヤレスパターン記述端末"
+  },
+  "item.ae2wtlib.wireless_universal_terminal": {
+    "en": "Wireless Universal Terminal",
+    "ja": "ワイヤレス汎用端末"
+  },
+  "item.ae2wtlib.wireless_universal_terminal.desc": {
+    "en": "Installed Terminals:",
+    "ja": "インストール済みの端末:"
+  },
+  "key.ae2.ae2wtlib_magnet": {
+    "en": "Toggle Magnet Card",
+    "ja": "マグネットカードを切り替え"
+  },
+  "key.ae2.ae2wtlib_restock": {
+    "en": "Toggle Restock",
+    "ja": "補充を切り替え"
+  },
+  "key.ae2.wireless_pattern_access_terminal": {
+    "en": "Open Wireless Pattern Access Terminal",
+    "ja": "ワイヤレスパターンアクセス端末を開く"
+  },
+  "key.ae2.wireless_pattern_encoding_terminal": {
+    "en": "Open Wireless Pattern Encoding Terminal",
+    "ja": "ワイヤレスパターン記述端末を開く"
+  },
+  "text.autoconfig.de/mari_023/ae2wtlib.option.magnetCardRange": {
+    "en": "Magnet Card Range",
+    "ja": "マグネットカードの範囲"
+  },
+  "text.autoconfig.de/mari_023/ae2wtlib.title": {
+    "en": "AE2 Wireless Terminals",
+    "ja": "AE2ワイヤレス端末"
+  }
+}

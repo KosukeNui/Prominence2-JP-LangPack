@@ -1,0 +1,378 @@
+{
+  "ftbquesttransl.batch.all_chapters": {
+    "en": "Translate all chapters",
+    "ja": "全ての章を翻訳"
+  },
+  "ftbquesttransl.batch.already_running": {
+    "en": "Translation already running!",
+    "ja": "既に翻訳を実行中です！"
+  },
+  "ftbquesttransl.batch.apply": {
+    "en": "Apply",
+    "ja": "適用"
+  },
+  "ftbquesttransl.batch.cache_empty": {
+    "en": "Mass translation cache is empty.",
+    "ja": "一括翻訳キャッシュは空です。"
+  },
+  "ftbquesttransl.batch.chat_cache_cleared": {
+    "en": "[TFQ] Translation cache cleared.",
+    "ja": "【TFQ】翻訳キャッシュをクリアしました。"
+  },
+  "ftbquesttransl.batch.chat_cancelled": {
+    "en": "[TFQ] Mass translation cancelled.",
+    "ja": "【TFQ】一括翻訳をキャンセルしました。"
+  },
+  "ftbquesttransl.batch.chat_completed": {
+    "en": "[TFQ] Mass translation completed successfully!",
+    "ja": "【TFQ】一括翻訳が正常に完了しました！"
+  },
+  "ftbquesttransl.batch.chat_paused": {
+    "en": "[TFQ] Mass translation paused.",
+    "ja": "【TFQ】一括翻訳を一時停止しました。"
+  },
+  "ftbquesttransl.batch.chat_progress": {
+    "en": "[TFQ] Mass translation progress: %s%% (%s/%s)",
+    "ja": "【TFQ】一括翻訳の進捗: %s%% (%s/%s)"
+  },
+  "ftbquesttransl.batch.chat_started": {
+    "en": "[TFQ] Mass translation started. Target language: %s. Quests remaining: %s",
+    "ja": "【TFQ】一括翻訳を開始しました。対象言語: %s。残りクエスト数: %s"
+  },
+  "ftbquesttransl.batch.chat_stopped": {
+    "en": "Batch translation stopped.",
+    "ja": "一括翻訳を停止しました。"
+  },
+  "ftbquesttransl.batch.clear_all": {
+    "en": "Clear all chapters",
+    "ja": "全ての章をクリア"
+  },
+  "ftbquesttransl.batch.clear_cache": {
+    "en": "Clear translation cache",
+    "ja": "翻訳キャッシュをクリア"
+  },
+  "ftbquesttransl.batch.clear_current": {
+    "en": "Clear current chapter",
+    "ja": "現在の章をクリア"
+  },
+  "ftbquesttransl.batch.confirm_new_over_old": {
+    "en": "Restart Batch?",
+    "ja": "バッチを再開しますか？"
+  },
+  "ftbquesttransl.batch.confirm_new_over_old_desc": {
+    "en": "Are you sure you want to discard the previous progress?",
+    "ja": "以前の進捗を破棄してもよろしいですか？"
+  },
+  "ftbquesttransl.batch.confirm_restart": {
+    "en": "Restart Chapter Translation?",
+    "ja": "章の翻訳をやり直しますか？"
+  },
+  "ftbquesttransl.batch.confirm_restart_all": {
+    "en": "Restart All Chapters Translation?",
+    "ja": "全ての章の翻訳をやり直しますか？"
+  },
+  "ftbquesttransl.batch.confirm_restart_desc": {
+    "en": "This chapter has already been translated. Translating it again will restart the process and clear the existing translation cache for this chapter. Do you wish to continue?",
+    "ja": "この章は既に翻訳済みです。再度翻訳すると処理が最初からやり直され、この章の既存の翻訳キャッシュがクリアされます。続行しますか？"
+  },
+  "ftbquesttransl.batch.continue_old": {
+    "en": "Continue (%s/%s)",
+    "ja": "続行 (%s/%s)"
+  },
+  "ftbquesttransl.batch.current_chapter": {
+    "en": "Translate current chapter",
+    "ja": "現在の章を翻訳"
+  },
+  "ftbquesttransl.batch.delete_cache": {
+    "en": "Delete Cache",
+    "ja": "キャッシュを削除"
+  },
+  "ftbquesttransl.batch.filter_all": {
+    "en": "ALL",
+    "ja": "全て"
+  },
+  "ftbquesttransl.batch.menu_cancel": {
+    "en": "Cancel mass translation",
+    "ja": "一括翻訳をキャンセル"
+  },
+  "ftbquesttransl.batch.menu_progress": {
+    "en": "Progress: %s%% (%s/%s)",
+    "ja": "進捗: %s%% (%s/%s)"
+  },
+  "ftbquesttransl.batch.no_quests": {
+    "en": "No quests in this chapter",
+    "ja": "この章にはクエストがありません"
+  },
+  "ftbquesttransl.batch.select_all": {
+    "en": "Select All",
+    "ja": "全て選択"
+  },
+  "ftbquesttransl.batch.start_new": {
+    "en": "Start New Batch",
+    "ja": "新規バッチを開始"
+  },
+  "ftbquesttransl.batch.stop": {
+    "en": "Stop Batch Translation",
+    "ja": "一括翻訳を停止"
+  },
+  "ftbquesttransl.batch.title": {
+    "en": "Batch Translation Options",
+    "ja": "一括翻訳オプション"
+  },
+  "ftbquesttransl.batch.toggle": {
+    "en": "Toggle Batch Translation",
+    "ja": "一括翻訳を切り替え"
+  },
+  "ftbquesttransl.cache_cleared": {
+    "en": "Translation cache cleared successfully!",
+    "ja": "翻訳キャッシュを正常にクリアしました！"
+  },
+  "ftbquesttransl.clear_cache": {
+    "en": "Clear Translation Cache",
+    "ja": "翻訳キャッシュをクリア"
+  },
+  "ftbquesttransl.click_to_restore": {
+    "en": "Click to show original",
+    "ja": "クリックで原文を表示"
+  },
+  "ftbquesttransl.configuration": {
+    "en": "Translation Options",
+    "ja": "翻訳オプション"
+  },
+  "ftbquesttransl.configuration.deepLApiKey": {
+    "en": "DeepL API Key (Required for DeepL)",
+    "ja": "DeepL APIキー（DeepL使用時に必須）"
+  },
+  "ftbquesttransl.configuration.deepLApiKey.tooltip": {
+    "en": "Authentication key for DeepL translation service (get from deepl.com)",
+    "ja": "DeepL翻訳サービスの認証キー（deepl.comで取得）"
+  },
+  "ftbquesttransl.configuration.enableCaching": {
+    "en": "Enable Caching",
+    "ja": "キャッシュを有効化"
+  },
+  "ftbquesttransl.configuration.enableCaching.tooltip": {
+    "en": "Cache translations in memory to avoid re-translating the same text",
+    "ja": "同じテキストを再翻訳しないよう、翻訳結果をメモリにキャッシュする"
+  },
+  "ftbquesttransl.configuration.enableLargeTextWarning": {
+    "en": "Large Text Warning",
+    "ja": "長文の警告"
+  },
+  "ftbquesttransl.configuration.enableLargeTextWarning.tooltip": {
+    "en": "Show a confirmation popup before translating extremely large quests to save API quota",
+    "ja": "APIクォータ節約のため、非常に長いクエストを翻訳する前に確認ポップアップを表示する"
+  },
+  "ftbquesttransl.configuration.enableTranslateButton": {
+    "en": "Show Translate Button",
+    "ja": "翻訳ボタンを表示"
+  },
+  "ftbquesttransl.configuration.enableTranslatedAnimation": {
+    "en": "Translated Animation",
+    "ja": "翻訳済みアニメーション"
+  },
+  "ftbquesttransl.configuration.enableTranslatedAnimation.tooltip": {
+    "en": "Show green wave animation when a quest has been translated",
+    "ja": "クエストが翻訳済みの時に緑色の波アニメーションを表示する"
+  },
+  "ftbquesttransl.configuration.enableTranslatingAnimation": {
+    "en": "Translating Animation",
+    "ja": "翻訳中アニメーション"
+  },
+  "ftbquesttransl.configuration.enableTranslatingAnimation.tooltip": {
+    "en": "Show yellow wave animation while a quest is being translated",
+    "ja": "クエストを翻訳している間、黄色の波アニメーションを表示する"
+  },
+  "ftbquesttransl.configuration.enableTtsButton": {
+    "en": "Show TTS Button",
+    "ja": "TTSボタンを表示"
+  },
+  "ftbquesttransl.configuration.enableTtsLoadingAnimation": {
+    "en": "TTS Rings Animation (Loading)",
+    "ja": "TTSリングアニメーション（読み込み中）"
+  },
+  "ftbquesttransl.configuration.enableTtsLoadingAnimation.tooltip": {
+    "en": "Enable yellow colored ring animations around the TTS button while loading audio",
+    "ja": "音声読み込み中にTTSボタン周囲に黄色のリングアニメーションを表示する"
+  },
+  "ftbquesttransl.configuration.enableTtsPlayingAnimation": {
+    "en": "TTS Rings Animation (Playing)",
+    "ja": "TTSリングアニメーション（再生中）"
+  },
+  "ftbquesttransl.configuration.enableTtsPlayingAnimation.tooltip": {
+    "en": "Enable colored ring animations around the TTS button while playing audio",
+    "ja": "音声再生中にTTSボタン周囲に色付きリングアニメーションを表示する"
+  },
+  "ftbquesttransl.configuration.largeTextThreshold": {
+    "en": "Large Text Threshold",
+    "ja": "長文の閾値"
+  },
+  "ftbquesttransl.configuration.largeTextThreshold.tooltip": {
+    "en": "Character count threshold for the large text warning",
+    "ja": "長文警告を表示する文字数の閾値"
+  },
+  "ftbquesttransl.configuration.targetLanguage": {
+    "en": "Target Language",
+    "ja": "翻訳先言語"
+  },
+  "ftbquesttransl.configuration.targetLanguage.tooltip": {
+    "en": "Target language for translation (ISO 639-1 code). Set to 'auto' to use Minecraft's language setting.",
+    "ja": "翻訳先の言語（ISO 639-1コード）。Minecraftの言語設定を使用する場合は'auto'に設定。"
+  },
+  "ftbquesttransl.configuration.translationAnimationDuration": {
+    "en": "Translation Animation Duration (ms)",
+    "ja": "翻訳アニメーションの表示時間（ミリ秒）"
+  },
+  "ftbquesttransl.configuration.translationAnimationDuration.tooltip": {
+    "en": "How long the green translation animation should be shown in milliseconds",
+    "ja": "緑色の翻訳アニメーションを表示する時間（ミリ秒）"
+  },
+  "ftbquesttransl.configuration.translationProvider": {
+    "en": "Translation Provider",
+    "ja": "翻訳プロバイダー"
+  },
+  "ftbquesttransl.configuration.translationProvider.tooltip": {
+    "en": "Which translation API to use (GOOGLE, MYMEMORY, DEEPL)",
+    "ja": "使用する翻訳API（GOOGLE、MYMEMORY、DEEPL）"
+  },
+  "ftbquesttransl.configuration.ttsPitch": {
+    "en": "TTS Voice Pitch",
+    "ja": "TTS音声のピッチ"
+  },
+  "ftbquesttransl.configuration.ttsPitch.tooltip": {
+    "en": "Pitch multiplier for the reader voice (Default: 1.0)",
+    "ja": "読み上げ音声のピッチ倍率（デフォルト: 1.0）"
+  },
+  "ftbquesttransl.configuration.ttsRate": {
+    "en": "TTS Voice Rate",
+    "ja": "TTS音声の速度"
+  },
+  "ftbquesttransl.configuration.ttsRate.tooltip": {
+    "en": "Speed multiplier for the reader voice (Default: 1.0)",
+    "ja": "読み上げ音声の速度倍率（デフォルト: 1.0）"
+  },
+  "ftbquesttransl.error": {
+    "en": "Translation failed",
+    "ja": "翻訳に失敗しました"
+  },
+  "ftbquesttransl.error.connection": {
+    "en": "Connection error!",
+    "ja": "接続エラー！"
+  },
+  "ftbquesttransl.error.connection_desc": {
+    "en": "Translation server is unreachable.",
+    "ja": "翻訳サーバーに到達できません。"
+  },
+  "ftbquesttransl.error.missing_api": {
+    "en": "DEEPL API KEY IS MISSING!",
+    "ja": "DEEPL APIキーが設定されていません！"
+  },
+  "ftbquesttransl.error.missing_api_desc": {
+    "en": "Please configure your DeepL API key in the Translation Options.",
+    "ja": "翻訳オプションでDeepL APIキーを設定してください。"
+  },
+  "ftbquesttransl.error.unsupported": {
+    "en": "Language Unsupported!",
+    "ja": "サポートされていない言語です！"
+  },
+  "ftbquesttransl.error.unsupported_desc": {
+    "en": "Translation API doesn't support this language.",
+    "ja": "翻訳APIはこの言語をサポートしていません。"
+  },
+  "ftbquesttransl.glossary": {
+    "en": "Glossary",
+    "ja": "用語集"
+  },
+  "ftbquesttransl.glossary.accept": {
+    "en": "Accept",
+    "ja": "承認"
+  },
+  "ftbquesttransl.glossary.add_term": {
+    "en": "Add Term",
+    "ja": "用語を追加"
+  },
+  "ftbquesttransl.glossary.cancel": {
+    "en": "Cancel",
+    "ja": "キャンセル"
+  },
+  "ftbquesttransl.glossary.edit": {
+    "en": "Edit",
+    "ja": "編集"
+  },
+  "ftbquesttransl.glossary.edit_term": {
+    "en": "Edit Term",
+    "ja": "用語を編集"
+  },
+  "ftbquesttransl.glossary.info.all_mode": {
+    "en": "ALL mode: the rule applies to any language.",
+    "ja": "ALLモード: このルールは全ての言語に適用されます。"
+  },
+  "ftbquesttransl.glossary.info.desc": {
+    "en": "The glossary replaces specific words before or after translation.",
+    "ja": "用語集は翻訳の前後で特定の単語を置換します。"
+  },
+  "ftbquesttransl.glossary.info.lang": {
+    "en": "Lang: the target language for this rule.",
+    "ja": "言語: このルールの対象言語。"
+  },
+  "ftbquesttransl.glossary.info.original": {
+    "en": "Original Word: the word or phrase to find in the quest.",
+    "ja": "原文の単語: クエスト内で検索する単語やフレーズ。"
+  },
+  "ftbquesttransl.glossary.info.title": {
+    "en": "How the glossary works?",
+    "ja": "用語集の仕組み"
+  },
+  "ftbquesttransl.glossary.info.translated": {
+    "en": "Translated Word: what to replace it with.",
+    "ja": "翻訳後の単語: 置換後の内容。"
+  },
+  "ftbquesttransl.glossary.original_word": {
+    "en": "Original Word",
+    "ja": "原文の単語"
+  },
+  "ftbquesttransl.glossary.remove": {
+    "en": "Remove",
+    "ja": "削除"
+  },
+  "ftbquesttransl.glossary.translated_word": {
+    "en": "Translated Word",
+    "ja": "翻訳後の単語"
+  },
+  "ftbquesttransl.settings": {
+    "en": "FTB Quests Translator Settings",
+    "ja": "FTB Quests Translator 設定"
+  },
+  "ftbquesttransl.supported_language": {
+    "en": "Quests Translation Supported",
+    "ja": "クエスト翻訳対応言語"
+  },
+  "ftbquesttransl.supported_language_regional": {
+    "en": "Language supported, but will be translated to base language (%s)",
+    "ja": "対応言語ですが、基本言語（%s）に翻訳されます"
+  },
+  "ftbquesttransl.translate": {
+    "en": "Translate Quest",
+    "ja": "クエストを翻訳"
+  },
+  "ftbquesttransl.translated": {
+    "en": "Translated",
+    "ja": "翻訳済み"
+  },
+  "ftbquesttransl.translating": {
+    "en": "Translating...",
+    "ja": "翻訳中..."
+  },
+  "ftbquesttransl.tts.read": {
+    "en": "Read Aloud (TTS)",
+    "ja": "読み上げ（TTS）"
+  },
+  "ftbquesttransl.tts.unsupported": {
+    "en": "TTS Unsupported for this language",
+    "ja": "この言語ではTTSに対応していません"
+  },
+  "ftbquesttransl.warning.large_quest": {
+    "en": "Large text volume (%s chars). Translate?",
+    "ja": "テキスト量が多いです（%s文字）。翻訳しますか？"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "block.grassoverhaul.crimson_nylium_sod_block": {
+    "en": "Crimson Nylium Sod Block",
+    "ja": "真紅の菌糸の芝ブロック"
+  },
+  "block.grassoverhaul.crimson_nylium_sod_patch": {
+    "en": "Crimson Nylium Sod Patch",
+    "ja": "真紅の菌糸の芝生"
+  },
+  "block.grassoverhaul.crimson_nylium_sod_slab": {
+    "en": "Crimson Nylium Sod Slab",
+    "ja": "真紅の菌糸の芝のハーフブロック"
+  },
+  "block.grassoverhaul.crimson_nylium_sod_stairs": {
+    "en": "Crimson Nylium Sod Stairs",
+    "ja": "真紅の菌糸の芝の階段"
+  },
+  "block.grassoverhaul.dirt_sod_patch": {
+    "en": "Dirt Sod Patch",
+    "ja": "土の芝生"
+  },
+  "block.grassoverhaul.dirt_sod_slab": {
+    "en": "Dirt Sod Slab",
+    "ja": "土の芝のハーフブロック"
+  },
+  "block.grassoverhaul.dirt_sod_stairs": {
+    "en": "Dirt Sod Stairs",
+    "ja": "土の芝の階段"
+  },
+  "block.grassoverhaul.grass_slab": {
+    "en": "Grass Slab",
+    "ja": "草のハーフブロック"
+  },
+  "block.grassoverhaul.grass_sod_block": {
+    "en": "Grass Sod Block",
+    "ja": "草の芝ブロック"
+  },
+  "block.grassoverhaul.grass_sod_patch": {
+    "en": "Grass Sod Patch",
+    "ja": "草の芝生"
+  },
+  "block.grassoverhaul.grass_sod_slab": {
+    "en": "Grass Sod Slab",
+    "ja": "草の芝のハーフブロック"
+  },
+  "block.grassoverhaul.grass_sod_stairs": {
+    "en": "Grass Sod Stairs",
+    "ja": "草の芝の階段"
+  },
+  "block.grassoverhaul.mycelium_sod_block": {
+    "en": "Mycelium Sod Block",
+    "ja": "菌糸の芝ブロック"
+  },
+  "block.grassoverhaul.mycelium_sod_patch": {
+    "en": "Mycelium Sod Patch",
+    "ja": "菌糸の芝生"
+  },
+  "block.grassoverhaul.mycelium_sod_slab": {
+    "en": "Mycelium Sod Slab",
+    "ja": "菌糸の芝のハーフブロック"
+  },
+  "block.grassoverhaul.mycelium_sod_stairs": {
+    "en": "Mycelium Sod Stairs",
+    "ja": "菌糸の芝の階段"
+  },
+  "block.grassoverhaul.path_sod_block": {
+    "en": "Path Sod Block",
+    "ja": "土の道の芝ブロック"
+  },
+  "block.grassoverhaul.path_sod_patch": {
+    "en": "Path Sod Patch",
+    "ja": "土の道の芝生"
+  },
+  "block.grassoverhaul.path_sod_slab": {
+    "en": "Path Sod Slab",
+    "ja": "土の道の芝のハーフブロック"
+  },
+  "block.grassoverhaul.path_sod_stairs": {
+    "en": "Path Sod Stairs",
+    "ja": "土の道の芝の階段"
+  },
+  "block.grassoverhaul.podzol_sod_block": {
+    "en": "Podzol Sod Block",
+    "ja": "ポドゾルの芝ブロック"
+  },
+  "block.grassoverhaul.podzol_sod_patch": {
+    "en": "Podzol Sod Patch",
+    "ja": "ポドゾルの芝生"
+  },
+  "block.grassoverhaul.podzol_sod_slab": {
+    "en": "Podzol Sod Slab",
+    "ja": "ポドゾルの芝のハーフブロック"
+  },
+  "block.grassoverhaul.podzol_sod_stairs": {
+    "en": "Podzol Sod Stairs",
+    "ja": "ポドゾルの芝の階段"
+  },
+  "block.grassoverhaul.warped_nylium_sod_block": {
+    "en": "Warped Nylium Sod Block",
+    "ja": "歪んだ菌糸の芝ブロック"
+  },
+  "block.grassoverhaul.warped_nylium_sod_patch": {
+    "en": "Warped Nylium Sod Patch",
+    "ja": "歪んだ菌糸の芝生"
+  },
+  "block.grassoverhaul.warped_nylium_sod_slab": {
+    "en": "Warped Nylium Sod Slab",
+    "ja": "歪んだ菌糸の芝のハーフブロック"
+  },
+  "block.grassoverhaul.warped_nylium_sod_stairs": {
+    "en": "Warped Nylium Sod Stairs",
+    "ja": "歪んだ菌糸の芝の階段"
+  },
+  "itemGroup.grassoverhaul.tabsod": {
+    "en": "Grass Overhaul",
+    "ja": "Grass Overhaul"
+  }
+}

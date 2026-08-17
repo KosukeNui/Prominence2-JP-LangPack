@@ -1,0 +1,46 @@
+{
+  "Use /locate structure betterjungletemples:jungle_temple instead!": {
+    "en": "Use /locate structure betterjungletemples:jungle_temple instead!",
+    "ja": "代わりに /locate structure betterjungletemples:jungle_temple を使用してください！"
+  },
+  "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples": {
+    "en": "YUNG's Better Jungle Temples",
+    "ja": "YUNG's Better Jungle Temples"
+  },
+  "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.compat": {
+    "en": "Mod Compatibility",
+    "ja": "MOD互換性"
+  },
+  "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.compat.@Tooltip": {
+    "en": "Mod Compatibility Settings",
+    "ja": "MOD互換性の設定"
+  },
+  "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.compat.pickYourPoisonEnabled": {
+    "en": "Enable Pick Your Poison Compatibility",
+    "ja": "Pick Your Poison互換を有効化"
+  },
+  "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.compat.pickYourPoisonEnabled.@Tooltip": {
+    "en": "Whether PYP poison darts should spawn in Better Jungle Temples.",
+    "ja": "Better Jungle TemplesにPYPの毒矢を出現させるかどうか。"
+  },
+  "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.general": {
+    "en": "General",
+    "ja": "一般"
+  },
+  "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.general.@Tooltip": {
+    "en": "General Settings",
+    "ja": "一般設定"
+  },
+  "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.general.disableVanillaJungleTemples": {
+    "en": "Disable Vanilla Jungle Temples",
+    "ja": "バニラのジャングルの寺院を無効化"
+  },
+  "text.autoconfig.betterjungletemples-fabric-1_20.option.betterJungleTemples.general.disableVanillaJungleTemples.@Tooltip": {
+    "en": "Whether vanilla Jungle Temples should be disabled.",
+    "ja": "バニラのジャングルの寺院を無効化するかどうか。"
+  },
+  "text.autoconfig.betterjungletemples-fabric-1_20.title": {
+    "en": "YUNG's Better Jungle Temples",
+    "ja": "YUNG's Better Jungle Temples"
+  }
+}

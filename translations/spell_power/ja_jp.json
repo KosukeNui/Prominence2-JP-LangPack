@@ -1,0 +1,206 @@
+{
+  "attribute.name.spell_power.air": {
+    "en": "Air Spell Power",
+    "ja": "風呪文力"
+  },
+  "attribute.name.spell_power.arcane": {
+    "en": "Arcane Spell Power",
+    "ja": "秘術呪文力"
+  },
+  "attribute.name.spell_power.blood": {
+    "en": "Blood Spell Power",
+    "ja": "血呪文力"
+  },
+  "attribute.name.spell_power.critical_chance": {
+    "en": "Spell Critical Chance",
+    "ja": "呪文クリティカル率"
+  },
+  "attribute.name.spell_power.critical_damage": {
+    "en": "Spell Critical Damage",
+    "ja": "呪文クリティカルダメージ"
+  },
+  "attribute.name.spell_power.earth": {
+    "en": "Earth Spell Power",
+    "ja": "大地呪文力"
+  },
+  "attribute.name.spell_power.fire": {
+    "en": "Fire Spell Power",
+    "ja": "炎呪文力"
+  },
+  "attribute.name.spell_power.frost": {
+    "en": "Frost Spell Power",
+    "ja": "氷呪文力"
+  },
+  "attribute.name.spell_power.haste": {
+    "en": "Spell Haste",
+    "ja": "呪文ヘイスト"
+  },
+  "attribute.name.spell_power.healing": {
+    "en": "Healing Power",
+    "ja": "治癒呪文力"
+  },
+  "attribute.name.spell_power.holy": {
+    "en": "Holy Spell Power",
+    "ja": "神聖呪文力"
+  },
+  "attribute.name.spell_power.lightning": {
+    "en": "Lightning Spell Power",
+    "ja": "雷呪文力"
+  },
+  "attribute.name.spell_power.nature": {
+    "en": "Nature Spell Power",
+    "ja": "自然呪文力"
+  },
+  "attribute.name.spell_power.resistance.generic": {
+    "en": "Spell Resistance",
+    "ja": "呪文耐性"
+  },
+  "attribute.name.spell_power.shadow": {
+    "en": "Shadow Spell Power",
+    "ja": "闇呪文力"
+  },
+  "attribute.name.spell_power.soul": {
+    "en": "Soul Spell Power",
+    "ja": "魂呪文力"
+  },
+  "attribute.name.spell_power.unholy": {
+    "en": "Unholy Spell Power",
+    "ja": "邪悪呪文力"
+  },
+  "attribute.name.spell_power.water": {
+    "en": "Water Spell Power",
+    "ja": "水呪文力"
+  },
+  "effect.spell_power.air": {
+    "en": "Air Power",
+    "ja": "風の力"
+  },
+  "effect.spell_power.arcane": {
+    "en": "Arcane Power",
+    "ja": "秘術の力"
+  },
+  "effect.spell_power.blood": {
+    "en": "Blood Power",
+    "ja": "血の力"
+  },
+  "effect.spell_power.critical_chance": {
+    "en": "Spell Volatility",
+    "ja": "呪文の不安定性"
+  },
+  "effect.spell_power.critical_damage": {
+    "en": "Amplify Spell",
+    "ja": "呪文の増幅"
+  },
+  "effect.spell_power.earth": {
+    "en": "Earth Power",
+    "ja": "大地の力"
+  },
+  "effect.spell_power.fire": {
+    "en": "Fire Power",
+    "ja": "炎の力"
+  },
+  "effect.spell_power.frost": {
+    "en": "Frost Power",
+    "ja": "氷の力"
+  },
+  "effect.spell_power.haste": {
+    "en": "Spell Haste",
+    "ja": "呪文ヘイスト"
+  },
+  "effect.spell_power.healing": {
+    "en": "Healing Power",
+    "ja": "治癒の力"
+  },
+  "effect.spell_power.holy": {
+    "en": "Holy Power",
+    "ja": "神聖の力"
+  },
+  "effect.spell_power.lightning": {
+    "en": "Lightning Power",
+    "ja": "雷の力"
+  },
+  "effect.spell_power.nature": {
+    "en": "Nature Power",
+    "ja": "自然の力"
+  },
+  "effect.spell_power.shadow": {
+    "en": "Shadow Power",
+    "ja": "闇の力"
+  },
+  "effect.spell_power.soul": {
+    "en": "Soul Power",
+    "ja": "魂の力"
+  },
+  "effect.spell_power.unholy": {
+    "en": "Unholy Power",
+    "ja": "邪悪の力"
+  },
+  "effect.spell_power.water": {
+    "en": "Water Power",
+    "ja": "水の力"
+  },
+  "enchantment.spell_power.critical_chance": {
+    "en": "Spell Volatility",
+    "ja": "呪文の不安定性"
+  },
+  "enchantment.spell_power.critical_chance.desc": {
+    "en": "Increases chance of critical strikes done with spells",
+    "ja": "呪文によるクリティカル発生率を上昇させる"
+  },
+  "enchantment.spell_power.critical_damage": {
+    "en": "Amplify Spell",
+    "ja": "呪文の増幅"
+  },
+  "enchantment.spell_power.critical_damage.desc": {
+    "en": "Increases damage/healing of critical strikes done with spells",
+    "ja": "呪文によるクリティカルのダメージ・回復量を上昇させる"
+  },
+  "enchantment.spell_power.energize": {
+    "en": "Energize",
+    "ja": "エナジャイズ"
+  },
+  "enchantment.spell_power.energize.desc": {
+    "en": "Increases healing and lightning spell damage you deal",
+    "ja": "与える治癒力と雷の呪文ダメージを上昇させる"
+  },
+  "enchantment.spell_power.haste": {
+    "en": "Spell Haste",
+    "ja": "呪文ヘイスト"
+  },
+  "enchantment.spell_power.haste.desc": {
+    "en": "Increases casting speed of your spells",
+    "ja": "呪文の詠唱速度を上昇させる"
+  },
+  "enchantment.spell_power.magic_protection": {
+    "en": "Magic Protection",
+    "ja": "魔法防御"
+  },
+  "enchantment.spell_power.magic_protection.desc": {
+    "en": "Reduces damage from hostile magic",
+    "ja": "敵対的な魔法からのダメージを軽減する"
+  },
+  "enchantment.spell_power.soulfrost": {
+    "en": "Soulfrost",
+    "ja": "ソウルフロスト"
+  },
+  "enchantment.spell_power.soulfrost.desc": {
+    "en": "Increases soul and frost spell damage you deal",
+    "ja": "与える魂と氷の呪文ダメージを上昇させる"
+  },
+  "enchantment.spell_power.spell_power": {
+    "en": "Spell Power",
+    "ja": "呪文力"
+  },
+  "enchantment.spell_power.spell_power.desc": {
+    "en": "Increases all kinds of spell damage you deal",
+    "ja": "与えるあらゆる種類の呪文ダメージを上昇させる"
+  },
+  "enchantment.spell_power.sunfire": {
+    "en": "Sunfire",
+    "ja": "サンファイア"
+  },
+  "enchantment.spell_power.sunfire.desc": {
+    "en": "Increases arcane and fire spell damage you deal",
+    "ja": "与える秘術と炎の呪文ダメージを上昇させる"
+  }
+}

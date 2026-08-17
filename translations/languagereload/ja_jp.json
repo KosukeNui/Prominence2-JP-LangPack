@@ -1,0 +1,72 @@
+{
+  "debug.reload_languages.help": {
+    "en": "F3 + J = Reload languages (shift to cycle languages)",
+    "en_changed": false,
+    "ja": "F3 + J = 言語を再読み込み（Shiftと同時押しで言語を入れ替え)"
+  },
+  "debug.reload_languages.message": {
+    "en": "Reloaded languages",
+    "en_changed": false,
+    "ja": "言語を再読み込みしました。"
+  },
+  "debug.reload_languages.switch.failure": {
+    "en": "Couldn't cycle languages. Switch to another language in the settings and try again",
+    "en_changed": false,
+    "ja": "言語の入れ替えに失敗しました。設定で他の言語を選択してからもう一度試してください。"
+  },
+  "debug.reload_languages.switch.success": {
+    "en": "Set language to %s",
+    "en_changed": false,
+    "ja": "言語を %s に設定しました。"
+  },
+  "language.default.tooltip": {
+    "en": "The default language of Minecraft",
+    "en_changed": false,
+    "ja": "Minecraftのデフォルト言語"
+  },
+  "modmenu.descriptionTranslation.languagereload": {
+    "en": "Speeds up language switching, introduces a search box and multi-selection in the language menu, makes item search multilingual, adds debug features to cycle languages with Shift + F3 + J and to reload them with F3 + J.",
+    "en_changed": false,
+    "ja": "言語の切り替えを高速化、言語メニューに検索ボックスと複数選択を導入、アイテム検索を多言語化、\nShift + F3 + J で言語を入れ替え、\nF3 + J で言語を再読み込みするデバッグ機能を追加します。"
+  },
+  "modmenu.summaryTranslation.languagereload": {
+    "en": "Reduces load times and adds fallbacks for languages.",
+    "en_changed": false,
+    "ja": "言語のフォールバックを追加し、ロード時間を短縮します。"
+  },
+  "options.languagereload.multilingualItemSearch": {
+    "en": "Multilingual Search",
+    "en_changed": false,
+    "ja": "多言語検索"
+  },
+  "options.languagereload.multilingualItemSearch.tooltip": {
+    "en": "Enables searching in any of selected languages in the creative inventory and the recipe book.",
+    "en_changed": false,
+    "ja": "クリエイティブインベントリやレシピ本で、選択した複数の言語で検索できるようになります。"
+  },
+  "options.languagereload.removableDefaultLanguage": {
+    "en": "Default Language",
+    "ja": "デフォルト言語"
+  },
+  "options.languagereload.removableDefaultLanguage.fixed": {
+    "en": "Fixed",
+    "ja": "固定"
+  },
+  "options.languagereload.removableDefaultLanguage.fixed.tooltip": {
+    "en": "Prevents English (US) from being unselected.",
+    "ja": "英語(US)を選択解除できないようにします。"
+  },
+  "options.languagereload.removableDefaultLanguage.removable": {
+    "en": "Removable",
+    "ja": "解除可能"
+  },
+  "options.languagereload.removableDefaultLanguage.removable.tooltip": {
+    "en": "Allows English (US) to be unselected. May be useful for debugging.",
+    "ja": "英語(US)を選択解除できるようにします。デバッグ時に便利です。"
+  },
+  "options.languagereload.title": {
+    "en": "Language Reload Options",
+    "en_changed": false,
+    "ja": "Language Reload 設定"
+  }
+}

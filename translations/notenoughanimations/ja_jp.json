@@ -1,0 +1,438 @@
+{
+  "text.nea.animateLanterns": {
+    "en": "Animate Lanterns",
+    "ja": "ランタンをアニメーション化"
+  },
+  "text.nea.animateLanterns.tooltip": {
+    "en": "Adds a swinging animation to lanterns while held",
+    "ja": "手に持っている間、ランタンに揺れるアニメーションを追加する"
+  },
+  "text.nea.disableLegSmoothing": {
+    "en": "Disable Leg Smoothing",
+    "ja": "脚のスムージングを無効化"
+  },
+  "text.nea.disableLegSmoothing.tooltip": {
+    "en": "Disables the smoothing of the legs",
+    "ja": "脚のスムージングを無効化する"
+  },
+  "text.nea.enable.animationsmoothing": {
+    "en": "Animation Smoothing",
+    "en_changed": false,
+    "ja": "アニメーション補間"
+  },
+  "text.nea.enable.animationsmoothing.tooltip": {
+    "en": "Smooths out the arm/leg animations to make them look more natural and less jumpy",
+    "ja": "腕/脚のアニメーションを滑らかにし、より自然でカクつきの少ない見た目にする"
+  },
+  "text.nea.enable.applyRotationLockToEveryone": {
+    "en": "Apply Rotation Lock To Everyone",
+    "ja": "回転ロックを全員に適用"
+  },
+  "text.nea.enable.applyRotationLockToEveryone.tooltip": {
+    "en": "Apply rotation lock to everyone and not just the player",
+    "ja": "プレイヤーだけでなく全員に回転ロックを適用する"
+  },
+  "text.nea.enable.bowAnimation": {
+    "en": "Bow Animation",
+    "ja": "弓のアニメーション"
+  },
+  "text.nea.enable.bowAnimation.CUSTOM_V1": {
+    "en": "Custom V1",
+    "ja": "カスタムV1"
+  },
+  "text.nea.enable.bowAnimation.VANILLA": {
+    "en": "Vanilla",
+    "ja": "バニラ"
+  },
+  "text.nea.enable.bowAnimation.tooltip": {
+    "en": "The type of bow animation to use",
+    "ja": "使用する弓のアニメーションの種類"
+  },
+  "text.nea.enable.burningAnimation": {
+    "en": "Burning Animation",
+    "ja": "炎上アニメーション"
+  },
+  "text.nea.enable.burningAnimation.tooltip": {
+    "en": "Adds an animation for when the player is on fire.",
+    "ja": "プレイヤーが炎上している時のアニメーションを追加する。"
+  },
+  "text.nea.enable.clampCrossbowAnimations": {
+    "en": "Clamp Crossbow Animations",
+    "ja": "クロスボウアニメーションをクランプ"
+  },
+  "text.nea.enable.clampCrossbowAnimations.tooltip": {
+    "en": "Clamps the animations",
+    "ja": "アニメーションをクランプする"
+  },
+  "text.nea.enable.crawling": {
+    "en": "Crawling Animation",
+    "en_changed": false,
+    "ja": "這いずりアニメーション"
+  },
+  "text.nea.enable.crawling.tooltip": {
+    "en": "Adds an animation for crawling, replacing the vanilla 'crawling'(swimming) animation",
+    "ja": "バニラの「はう」（水泳）アニメーションを置き換える、はうアニメーションを追加する"
+  },
+  "text.nea.enable.customBowRotationLock": {
+    "en": "Custom Bow Rotation Lock",
+    "ja": "カスタム弓回転ロック"
+  },
+  "text.nea.enable.customBowRotationLock.tooltip": {
+    "en": "Puts the body at an angle while using the custom bow animation",
+    "ja": "カスタム弓アニメーション使用時に体を斜めにする"
+  },
+  "text.nea.enable.dontholditemsinbed": {
+    "en": "No Sleep Items",
+    "en_changed": false,
+    "ja": "就寝時アイテム非表示"
+  },
+  "text.nea.enable.dontholditemsinbed.tooltip": {
+    "en": "Prevents the player from holding items while in bed",
+    "ja": "ベッドにいる間、プレイヤーがアイテムを持たないようにする"
+  },
+  "text.nea.enable.eatdrinkanimation": {
+    "en": "Eat/Drink Animation",
+    "ja": "飲食アニメーション"
+  },
+  "text.nea.enable.eatdrinkanimation.tooltip": {
+    "en": "Adds an animation for eating and drinking",
+    "ja": "飲食時のアニメーションを追加する"
+  },
+  "text.nea.enable.enableHorseLegAnimation": {
+    "en": "Horse Riding Leg Animation",
+    "ja": "騎乗時の脚アニメーション"
+  },
+  "text.nea.enable.enableHorseLegAnimation.tooltip": {
+    "en": "Animates the player's legs in a different pose when riding a horse",
+    "ja": "馬に乗っている時、プレイヤーの脚を異なるポーズにする"
+  },
+  "text.nea.enable.enableInWorldBookRendering": {
+    "en": "[WIP]In-World Books",
+    "en_changed": false,
+    "ja": "[WIP]ワールド内書籍"
+  },
+  "text.nea.enable.enableInWorldBookRendering.tooltip": {
+    "en": "Renders books in the world with their text. This is still a work in progress and may not work properly",
+    "ja": "ワールド内で本にそのテキストを描画する。まだ開発途中のため正常に動作しないことがある"
+  },
+  "text.nea.enable.fallingAnimation": {
+    "en": "[WIP]Falling Animation",
+    "en_changed": false,
+    "ja": "[WIP]落下アニメーション"
+  },
+  "text.nea.enable.fallingAnimation.tooltip": {
+    "en": "Adds an animation for falling",
+    "ja": "落下時のアニメーションを追加する"
+  },
+  "text.nea.enable.freezearmsinbed": {
+    "en": "No Sleep Movement",
+    "en_changed": false,
+    "ja": "就寝時腕動作停止"
+  },
+  "text.nea.enable.freezearmsinbed.tooltip": {
+    "en": "Prevents the player from moving their arms while in bed",
+    "ja": "ベッドにいる間、プレイヤーが腕を動かせないようにする"
+  },
+  "text.nea.enable.freezingAnimation": {
+    "en": "Freezing Animation",
+    "en_changed": false,
+    "ja": "凍結アニメーション"
+  },
+  "text.nea.enable.freezingAnimation.tooltip": {
+    "en": "Adds an animation for freezing",
+    "ja": "凍結時のアニメーションを追加する"
+  },
+  "text.nea.enable.holdUpOnlySelf": {
+    "en": "Hold Up Only Self",
+    "ja": "自分にのみ掲げる"
+  },
+  "text.nea.enable.holdUpOnlySelf.tooltip": {
+    "en": "Only apply the hold up effect to the own player, not other players",
+    "ja": "掲げる効果を自分自身にのみ適用し、他のプレイヤーには適用しない"
+  },
+  "text.nea.enable.horseanimation": {
+    "en": "Horse Riding Animation",
+    "en_changed": false,
+    "ja": "馬乗りアニメーション"
+  },
+  "text.nea.enable.horseanimation.tooltip": {
+    "en": "Adds an animation for riding a horse",
+    "ja": "馬に乗っている時のアニメーションを追加する"
+  },
+  "text.nea.enable.huggingAnimation": {
+    "en": "Simple Hugging Animation",
+    "en_changed": false,
+    "ja": "シンプルハグアニメーション"
+  },
+  "text.nea.enable.huggingAnimation.tooltip": {
+    "en": "Adds an animation for hugging. Look at another player while sneaking to 'hug' them",
+    "ja": "ハグのアニメーションを追加する。スニークしながら他のプレイヤーを見ると「ハグ」する"
+  },
+  "text.nea.enable.inworldmaprendering": {
+    "en": "In-World Map Rendering",
+    "en_changed": false,
+    "ja": "ワールド内マップレンダリング"
+  },
+  "text.nea.enable.inworldmaprendering.tooltip": {
+    "en": "Renders the map in the world instead of just in first person",
+    "ja": "一人称視点だけでなく、ワールド内に地図を描画する"
+  },
+  "text.nea.enable.itemSwapAnimation": {
+    "en": "Item Swap Animation",
+    "en_changed": false,
+    "ja": "アイテム切替アニメーション"
+  },
+  "text.nea.enable.itemSwapAnimation.tooltip": {
+    "en": "Adds an animation for swapping items from the main hand to the off hand and vice versa",
+    "ja": "メインハンドとサブハンドでアイテムを入れ替える際のアニメーションを追加する"
+  },
+  "text.nea.enable.ladderanimation": {
+    "en": "Ladder Animation",
+    "en_changed": false,
+    "ja": "はしごアニメーション"
+  },
+  "text.nea.enable.ladderanimation.tooltip": {
+    "en": "Adds an animation for climbing ladders(note: only ladders, not vines, scaffolding, etc.)",
+    "ja": "はしごを登る時のアニメーションを追加する（注: はしごのみ。ツタや足場等には適用されない）"
+  },
+  "text.nea.enable.limitRotationLockToFP": {
+    "en": "Limit Rotation Lock To FP",
+    "ja": "回転ロックを一人称視点のみに制限"
+  },
+  "text.nea.enable.limitRotationLockToFP.tooltip": {
+    "en": "Only apply the rotation lock effect in first person",
+    "ja": "回転ロック効果を一人称視点でのみ適用する"
+  },
+  "text.nea.enable.narutoRunning": {
+    "en": "❝Naruto Running❞",
+    "en_changed": false,
+    "ja": "❝ナルト走り❞"
+  },
+  "text.nea.enable.narutoRunning.tooltip": {
+    "en": "Adds an animation for running in the style of Naruto(easter egg)",
+    "ja": "NARUTO風の走り方のアニメーションを追加する（イースターエッグ）"
+  },
+  "text.nea.enable.offhandhiding": {
+    "en": "Bow Animation Fixes",
+    "en_changed": false,
+    "ja": "弓アニメーション修正"
+  },
+  "text.nea.enable.offhandhiding.tooltip": {
+    "en": "Hide offhand items when pulling a bow",
+    "ja": "弓を引いている時、サブハンドのアイテムを隠す"
+  },
+  "text.nea.enable.petAnimation": {
+    "en": "Pet Wolfs/Cats",
+    "en_changed": false,
+    "ja": "ペットのオオカミ/ネコ"
+  },
+  "text.nea.enable.petAnimation.tooltip": {
+    "en": "Adds an animation for petting wolfs and cats. Look at the wolf/cat while sneaking to pet it",
+    "ja": "オオカミやネコを撫でるアニメーションを追加する。スニークしながらオオカミ/ネコを見ると撫でる"
+  },
+  "text.nea.enable.rotatetoladder": {
+    "en": "Snap Body To Ladder",
+    "en_changed": false,
+    "ja": "はしごに体を固定"
+  },
+  "text.nea.enable.rotatetoladder.tooltip": {
+    "en": "Rotates the player's body to face the ladder when climbing it",
+    "ja": "はしごを登る時、プレイヤーの体をはしごの方向に向ける"
+  },
+  "text.nea.enable.rotationlocking": {
+    "en": "Animation Rotation Locking",
+    "en_changed": false,
+    "ja": "アニメーション回転ロック"
+  },
+  "text.nea.enable.rotationlocking.tooltip": {
+    "en": "Locks the rotation of the player's body to the rotation of the player's head",
+    "ja": "プレイヤーの体の向きを頭の向きに固定する"
+  },
+  "text.nea.enable.rowboatanimation": {
+    "en": "Boat Rowing Animation",
+    "en_changed": false,
+    "ja": "ボート漕ぎアニメーション"
+  },
+  "text.nea.enable.rowboatanimation.tooltip": {
+    "en": "Adds an animation for rowing a boat",
+    "ja": "ボートを漕ぐ時のアニメーションを追加する"
+  },
+  "text.nea.enable.showlastusedsword": {
+    "en": "[Deprecated]Scabbard Sword",
+    "ja": "【非推奨】鞘の剣"
+  },
+  "text.nea.enable.showlastusedsword.tooltip": {
+    "en": "[Deprecated for removal! Use other mods for this feature!] Shows the last used sword on the player. This is just a visual effect without knowledge of the actual inventory. Please don't report 'bugs' that the sword is still rendered after throwing it away/putting it in a chest/etc.",
+    "ja": "【削除予定のため非推奨！この機能には他のMODを使用してください！】プレイヤーに最後に使用した剣を表示する。これは実際のインベントリを参照しない見た目だけの効果です。剣を捨てた/チェストにしまった後も表示され続けるという「バグ」は報告しないでください。"
+  },
+  "text.nea.enable.tweakElytraAnimation": {
+    "en": "Tweak Elytra Flying",
+    "en_changed": false,
+    "ja": "エリトラ飛行の調整"
+  },
+  "text.nea.enable.tweakElytraAnimation.tooltip": {
+    "en": "Tweaks the elytra flying animation to make it look more natural",
+    "ja": "エリトラ飛行のアニメーションを調整し、より自然な見た目にする"
+  },
+  "text.nea.holdUpCameraOffset": {
+    "en": "Hold Up Camera Offset",
+    "ja": "掲げる際のカメラオフセット"
+  },
+  "text.nea.holdUpCameraOffset.tooltip": {
+    "en": "Modify how much the arm is offset to the sides when holding up items in Camera mode",
+    "ja": "カメラモードでアイテムを掲げる際、腕を横にどれだけずらすかを変更する"
+  },
+  "text.nea.holdUpItemOffset": {
+    "en": "Holding Up Offset",
+    "ja": "掲げるオフセット"
+  },
+  "text.nea.holdUpItemOffset.tooltip": {
+    "en": "Modify how much the item is held up",
+    "ja": "アイテムをどれだけ掲げるかを変更する"
+  },
+  "text.nea.holdUpItemsMode": {
+    "en": "Holding Up Mode",
+    "ja": "アイテムを掲げるモード"
+  },
+  "text.nea.holdUpItemsMode.ALL": {
+    "en": "All Items",
+    "ja": "全てのアイテム"
+  },
+  "text.nea.holdUpItemsMode.CONFIG": {
+    "en": "Only Config Items",
+    "ja": "設定済みアイテムのみ"
+  },
+  "text.nea.holdUpItemsMode.CONFIG_INVERTED": {
+    "en": "Not Config Items",
+    "ja": "設定済みアイテム以外"
+  },
+  "text.nea.holdUpItemsMode.NONE": {
+    "en": "No Items",
+    "ja": "アイテムなし"
+  },
+  "text.nea.holdUpItemsMode.tooltip": {
+    "en": "Makes the player to hold up items(like they are looking at them/holding them in front of them)",
+    "ja": "プレイヤーがアイテムを掲げる（見つめている/目の前に持っているかのような）ようにする"
+  },
+  "text.nea.holdUpTarget": {
+    "en": "Hold Up Target",
+    "ja": "掲げる対象"
+  },
+  "text.nea.holdUpTarget.CAMERA": {
+    "en": "Camera",
+    "ja": "カメラ"
+  },
+  "text.nea.holdUpTarget.NONE": {
+    "en": "None",
+    "ja": "なし"
+  },
+  "text.nea.holdUpTarget.tooltip": {
+    "en": "Changes where the item points at when held up",
+    "ja": "掲げた時にアイテムがどこを向くかを変更する"
+  },
+  "text.nea.ladderAnimationAmplifier": {
+    "en": "Ladder Arm Amplifier",
+    "en_changed": false,
+    "ja": "はしご腕の動き量"
+  },
+  "text.nea.ladderAnimationAmplifier.tooltip": {
+    "en": "The amount of movement to apply to the arms when climbing a ladder",
+    "ja": "はしごを登る際に腕に適用する動きの量"
+  },
+  "text.nea.ladderAnimationArmHeight": {
+    "en": "Ladder Arm Height",
+    "en_changed": false,
+    "ja": "はしご腕の高さ"
+  },
+  "text.nea.ladderAnimationArmHeight.tooltip": {
+    "en": "The height of the arms when climbing a ladder",
+    "ja": "はしごを登る際の腕の高さ"
+  },
+  "text.nea.ladderAnimationArmSpeed": {
+    "en": "Ladder Arm Speed",
+    "en_changed": false,
+    "ja": "はしご腕の速度"
+  },
+  "text.nea.ladderAnimationArmSpeed.tooltip": {
+    "en": "The speed of the arms when climbing a ladder",
+    "ja": "はしごを登る際の腕の速さ"
+  },
+  "text.nea.line.animations": {
+    "en": "Animations",
+    "ja": "アニメーション"
+  },
+  "text.nea.line.fixes": {
+    "en": "Fixes",
+    "ja": "修正"
+  },
+  "text.nea.line.fun": {
+    "en": "Fun",
+    "ja": "お楽しみ"
+  },
+  "text.nea.line.holdup": {
+    "en": "Hold Up",
+    "ja": "掲げる"
+  },
+  "text.nea.line.legacy": {
+    "en": "Unfinished/Deprecated",
+    "ja": "未完成/非推奨"
+  },
+  "text.nea.line.rotation": {
+    "en": "Rotation",
+    "ja": "回転"
+  },
+  "text.nea.line.smoothing": {
+    "en": "Smoothing",
+    "ja": "スムージング"
+  },
+  "text.nea.rotationlock": {
+    "en": "Rotation Lock",
+    "en_changed": false,
+    "ja": "回転ロック"
+  },
+  "text.nea.rotationlock.FIXED": {
+    "en": "Fixed",
+    "en_changed": false,
+    "ja": "固定"
+  },
+  "text.nea.rotationlock.NONE": {
+    "en": "None",
+    "en_changed": false,
+    "ja": "なし"
+  },
+  "text.nea.rotationlock.SMOOTH": {
+    "en": "Smooth",
+    "en_changed": false,
+    "ja": "スムーズ"
+  },
+  "text.nea.rotationlock.tooltip": {
+    "en": "The type of rotation locking to use",
+    "ja": "使用する回転ロックの種類"
+  },
+  "text.nea.smoothingSpeed": {
+    "en": "Smoothing Amount",
+    "en_changed": false,
+    "ja": "補間量"
+  },
+  "text.nea.smoothingSpeed.tooltip": {
+    "en": "The amount of smoothing to apply to the arm/leg animations",
+    "ja": "腕/脚のアニメーションに適用するスムージングの量"
+  },
+  "text.nea.tab.holdup": {
+    "en": "Hold Up Items",
+    "ja": "アイテムを掲げる"
+  },
+  "text.nea.tab.lantern": {
+    "en": "Lanterns",
+    "ja": "ランタン"
+  },
+  "text.nea.tab.settings": {
+    "en": "Settings",
+    "ja": "設定"
+  },
+  "text.nea.title": {
+    "en": "Not Enough Animations Settings",
+    "en_changed": false,
+    "ja": "Not Enough Animations 設定"
+  }
+}

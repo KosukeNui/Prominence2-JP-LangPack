@@ -1,0 +1,2878 @@
+{
+  "emi.category.ae2.charger": {
+    "en": "Charger",
+    "ja": "チャージャー"
+  },
+  "emi.category.ae2.inscriber": {
+    "en": "Inscriber",
+    "ja": "刻印機"
+  },
+  "emi.category.extra-mod-integrations.fluid_from_container": {
+    "en": "Fluid from Container",
+    "ja": "容器から流体を取り出す"
+  },
+  "emi.category.extra-mod-integrations.fluid_into_container": {
+    "en": "Fluid into Container",
+    "ja": "容器へ流体を入れる"
+  },
+  "emi.category.indrev.compress": {
+    "en": "Compressing",
+    "ja": "圧縮"
+  },
+  "emi.category.indrev.condenser": {
+    "en": "Condensing",
+    "ja": "凝縮"
+  },
+  "emi.category.indrev.electrolysis": {
+    "en": "Electrolysing",
+    "ja": "電気分解"
+  },
+  "emi.category.indrev.fluid_infuse": {
+    "en": "Fluid Infusing",
+    "ja": "流体注入"
+  },
+  "emi.category.indrev.infuse": {
+    "en": "Infusing",
+    "ja": "注入"
+  },
+  "emi.category.indrev.laser": {
+    "en": "Lasering",
+    "ja": "レーザー加工"
+  },
+  "emi.category.indrev.modules": {
+    "en": "Module Crafting",
+    "ja": "モジュールクラフト"
+  },
+  "emi.category.indrev.pulverize": {
+    "en": "Pulverizing",
+    "ja": "粉砕"
+  },
+  "emi.category.indrev.recycle": {
+    "en": "Recycling",
+    "ja": "リサイクル"
+  },
+  "emi.category.indrev.sawmill": {
+    "en": "Milling",
+    "ja": "製材"
+  },
+  "emi.category.indrev.smelter": {
+    "en": "Smelting",
+    "ja": "製錬"
+  },
+  "emi.category.techreborn.alloy_smelter": {
+    "en": "Alloy Smelting",
+    "ja": "合金精錬"
+  },
+  "emi.category.techreborn.assembling_machine": {
+    "en": "Assembling",
+    "ja": "組み立て"
+  },
+  "emi.category.techreborn.blast_furnace": {
+    "en": "Blast Furnace",
+    "ja": "溶鉱炉"
+  },
+  "emi.category.techreborn.centrifuge": {
+    "en": "Centrifuge",
+    "ja": "遠心分離"
+  },
+  "emi.category.techreborn.chemical_reactor": {
+    "en": "Chemical Reacting",
+    "ja": "化学反応"
+  },
+  "emi.category.techreborn.compressor": {
+    "en": "Compressing",
+    "ja": "圧縮"
+  },
+  "emi.category.techreborn.diesel_generator": {
+    "en": "Diesel Generator",
+    "ja": "ディーゼル発電機"
+  },
+  "emi.category.techreborn.distillation_tower": {
+    "en": "Distillation Tower",
+    "ja": "蒸留塔"
+  },
+  "emi.category.techreborn.extractor": {
+    "en": "Extracting",
+    "ja": "抽出"
+  },
+  "emi.category.techreborn.fluid_replicator": {
+    "en": "Fluid Replicating",
+    "ja": "流体複製"
+  },
+  "emi.category.techreborn.fusion_reactor": {
+    "en": "Fusion Reactor",
+    "ja": "核融合炉"
+  },
+  "emi.category.techreborn.gas_turbine": {
+    "en": "Gas Turbine",
+    "ja": "ガスタービン"
+  },
+  "emi.category.techreborn.grinder": {
+    "en": "Grinding",
+    "ja": "粉砕"
+  },
+  "emi.category.techreborn.implosion_compressor": {
+    "en": "Implosion Compressing",
+    "ja": "爆縮圧縮"
+  },
+  "emi.category.techreborn.industrial_electrolyzer": {
+    "en": "Electrolyzing",
+    "ja": "電気分解"
+  },
+  "emi.category.techreborn.industrial_grinder": {
+    "en": "Industrial Grinding",
+    "ja": "工業粉砕"
+  },
+  "emi.category.techreborn.industrial_sawmill": {
+    "en": "Sawmilling",
+    "ja": "工業製材"
+  },
+  "emi.category.techreborn.plasma_generator": {
+    "en": "Plasma Generator",
+    "ja": "プラズマ発電機"
+  },
+  "emi.category.techreborn.rolling_machine": {
+    "en": "Rolling Machine",
+    "ja": "圧延機"
+  },
+  "emi.category.techreborn.scrapbox": {
+    "en": "Scrapbox",
+    "ja": "スクラップボックス"
+  },
+  "emi.category.techreborn.semi_fluid_generator": {
+    "en": "Semi Fluid Generator",
+    "ja": "半流体発電機"
+  },
+  "emi.category.techreborn.solid_canning_machine": {
+    "en": "Solid Canning",
+    "ja": "固体缶詰機"
+  },
+  "emi.category.techreborn.thermal_generator": {
+    "en": "Thermal Generator",
+    "ja": "熱発電機"
+  },
+  "emi.category.techreborn.vacuum_freezer": {
+    "en": "Vacuum Freezing",
+    "ja": "真空冷凍機"
+  },
+  "emi.category.techreborn.wire_mill": {
+    "en": "Wire Milling",
+    "ja": "製線機"
+  },
+  "gui.extra-mod-integrations.ae2.charger": {
+    "en": "10 turns or 1600 AE",
+    "ja": "10ターンまたは1600AE"
+  },
+  "gui.extra-mod-integrations.ae2.explosion": {
+    "en": "Explosion",
+    "ja": "爆発"
+  },
+  "gui.extra-mod-integrations.ae2.submerge_in": {
+    "en": "Submerge In",
+    "ja": "浸す先"
+  },
+  "gui.extra-mod-integrations.cook_time": {
+    "en": "%f s",
+    "ja": "%f 秒"
+  },
+  "gui.extra-mod-integrations.indrev.energy": {
+    "en": "%s LF",
+    "ja": "%s LF"
+  },
+  "gui.extra-mod-integrations.metric.format.0": {
+    "en": "%.2f",
+    "ja": "%.2f"
+  },
+  "gui.extra-mod-integrations.metric.format.1": {
+    "en": "%.1f",
+    "ja": "%.1f"
+  },
+  "gui.extra-mod-integrations.metric.format.2": {
+    "en": "%.0f",
+    "ja": "%.0f"
+  },
+  "gui.extra-mod-integrations.metric.format.3": {
+    "en": "%.2f k",
+    "ja": "%.2f k"
+  },
+  "gui.extra-mod-integrations.metric.format.4": {
+    "en": "%.1f k",
+    "ja": "%.1f k"
+  },
+  "gui.extra-mod-integrations.metric.format.5": {
+    "en": "%.0f k",
+    "ja": "%.0f k"
+  },
+  "gui.extra-mod-integrations.metric.format.6": {
+    "en": "%.2f M",
+    "ja": "%.2f M"
+  },
+  "gui.extra-mod-integrations.metric.format.7": {
+    "en": "%.1f M",
+    "ja": "%.1f M"
+  },
+  "gui.extra-mod-integrations.metric.format.8": {
+    "en": "%.0f M",
+    "ja": "%.0f M"
+  },
+  "gui.extra-mod-integrations.metric.format.9": {
+    "en": "%.2f G",
+    "ja": "%.2f G"
+  },
+  "gui.extra-mod-integrations.techreborn.heat": {
+    "en": "%d Heat",
+    "ja": "熱量 %d"
+  },
+  "gui.extra-mod-integrations.techreborn.min_size": {
+    "en": "Min Size: %d",
+    "ja": "最小サイズ: %d"
+  },
+  "gui.extra-mod-integrations.techreborn.start_e": {
+    "en": "%d Start E",
+    "ja": "開始E: %d"
+  },
+  "tag.fluid.c.beetroot_soup": {
+    "en": "Beetroot Soup",
+    "ja": "ビートルートスープ"
+  },
+  "tag.fluid.c.ender": {
+    "en": "Ender",
+    "ja": "エンダー"
+  },
+  "tag.fluid.c.honey": {
+    "en": "Honey",
+    "ja": "ハチミツ"
+  },
+  "tag.fluid.c.magma": {
+    "en": "Magma",
+    "ja": "マグマ"
+  },
+  "tag.fluid.c.molten_aluminum": {
+    "en": "Molten Aluminum",
+    "ja": "溶融したアルミニウム"
+  },
+  "tag.fluid.c.molten_amethyst_bronze": {
+    "en": "Molten Amethyst Bronze",
+    "ja": "溶融したアメジスト青銅"
+  },
+  "tag.fluid.c.molten_brass": {
+    "en": "Molten Brass",
+    "ja": "溶融した真鍮"
+  },
+  "tag.fluid.c.molten_bronze": {
+    "en": "Molten Bronze",
+    "ja": "溶融した青銅"
+  },
+  "tag.fluid.c.molten_cobalt": {
+    "en": "Molten Cobalt",
+    "ja": "溶融したコバルト"
+  },
+  "tag.fluid.c.molten_constantan": {
+    "en": "Molten Constantan",
+    "ja": "溶融したコンスタンタン"
+  },
+  "tag.fluid.c.molten_copper": {
+    "en": "Molten Copper",
+    "ja": "溶融した銅"
+  },
+  "tag.fluid.c.molten_electrum": {
+    "en": "Molten Electrum",
+    "ja": "溶融したエレクトラム"
+  },
+  "tag.fluid.c.molten_enderium": {
+    "en": "Molten Enderium",
+    "ja": "溶融したエンダリウム"
+  },
+  "tag.fluid.c.molten_gold": {
+    "en": "Molten Gold",
+    "ja": "溶融した金"
+  },
+  "tag.fluid.c.molten_hepatizon": {
+    "en": "Molten Hepatizon",
+    "ja": "溶融したヘパタイズン"
+  },
+  "tag.fluid.c.molten_invar": {
+    "en": "Molten Invar",
+    "ja": "溶融したインバー"
+  },
+  "tag.fluid.c.molten_iron": {
+    "en": "Molten Iron",
+    "ja": "溶融した鉄"
+  },
+  "tag.fluid.c.molten_lead": {
+    "en": "Molten Lead",
+    "ja": "溶融した鉛"
+  },
+  "tag.fluid.c.molten_lumium": {
+    "en": "Molten Lumium",
+    "ja": "溶融したルミウム"
+  },
+  "tag.fluid.c.molten_manyullyn": {
+    "en": "Molten Manyullyn",
+    "ja": "溶融したマニュリン"
+  },
+  "tag.fluid.c.molten_netherite": {
+    "en": "Molten Netherite",
+    "ja": "溶融したネザライト"
+  },
+  "tag.fluid.c.molten_nickel": {
+    "en": "Molten Nickel",
+    "ja": "溶融したニッケル"
+  },
+  "tag.fluid.c.molten_osmium": {
+    "en": "Molten Osmium",
+    "ja": "溶融したオスミウム"
+  },
+  "tag.fluid.c.molten_pewter": {
+    "en": "Molten Pewter",
+    "ja": "溶融したピューター"
+  },
+  "tag.fluid.c.molten_platinum": {
+    "en": "Molten Platinum",
+    "ja": "溶融したプラチナ"
+  },
+  "tag.fluid.c.molten_refined_glowstone": {
+    "en": "Molten Refined Glowstone",
+    "ja": "溶融した精製されたグロウストーン"
+  },
+  "tag.fluid.c.molten_refined_obsidian": {
+    "en": "Molten Refined Obsidian",
+    "ja": "溶融した精製された黒曜石"
+  },
+  "tag.fluid.c.molten_rose_gold": {
+    "en": "Molten Rose Gold",
+    "ja": "溶融したローズゴールド"
+  },
+  "tag.fluid.c.molten_signalum": {
+    "en": "Molten Signalum",
+    "ja": "溶融したシグナラム"
+  },
+  "tag.fluid.c.molten_silver": {
+    "en": "Molten Silver",
+    "ja": "溶融した銀"
+  },
+  "tag.fluid.c.molten_steel": {
+    "en": "Molten Steel",
+    "ja": "溶融した鋼"
+  },
+  "tag.fluid.c.molten_tin": {
+    "en": "Molten Tin",
+    "ja": "溶融した錫"
+  },
+  "tag.fluid.c.molten_tungsten": {
+    "en": "Molten Tungsten",
+    "ja": "溶融したタングステン"
+  },
+  "tag.fluid.c.molten_uranium": {
+    "en": "Molten Uranium",
+    "ja": "溶融したウラン"
+  },
+  "tag.fluid.c.molten_zinc": {
+    "en": "Molten Zinc",
+    "ja": "溶融した亜鉛"
+  },
+  "tag.fluid.c.mushroom_stew": {
+    "en": "Mushroom Stew",
+    "ja": "キノコシチュー"
+  },
+  "tag.fluid.c.potion": {
+    "en": "Potion",
+    "ja": "ポーション"
+  },
+  "tag.fluid.c.rabbit_stew": {
+    "en": "Rabbit Stew",
+    "ja": "ウサギシチュー"
+  },
+  "tag.fluid.c.slime": {
+    "en": "Slime",
+    "ja": "スライム"
+  },
+  "tag.fluid.tconstruct.blazing_blood": {
+    "en": "Blazing Blood",
+    "ja": "燃え盛る血"
+  },
+  "tag.fluid.tconstruct.blood": {
+    "en": "Blood",
+    "ja": "血"
+  },
+  "tag.fluid.tconstruct.earth_slime": {
+    "en": "Earth Slime",
+    "ja": "大地スライム"
+  },
+  "tag.fluid.tconstruct.ender_slime": {
+    "en": "Ender Slime",
+    "ja": "エンダースライム"
+  },
+  "tag.fluid.tconstruct.liquid_soul": {
+    "en": "Liquid Soul",
+    "ja": "液体ソウル"
+  },
+  "tag.fluid.tconstruct.molten_amethyst": {
+    "en": "Molten Amethyst",
+    "ja": "溶融したアメジスト"
+  },
+  "tag.fluid.tconstruct.molten_clay": {
+    "en": "Molten Clays",
+    "ja": "溶融した粘土"
+  },
+  "tag.fluid.tconstruct.molten_debris": {
+    "en": "Molten Debris",
+    "ja": "溶融した残骸"
+  },
+  "tag.fluid.tconstruct.molten_diamond": {
+    "en": "Molten Diamond",
+    "ja": "溶融したダイヤモンド"
+  },
+  "tag.fluid.tconstruct.molten_emerald": {
+    "en": "Molten Emerald",
+    "ja": "溶融したエメラルド"
+  },
+  "tag.fluid.tconstruct.molten_ender": {
+    "en": "Molten Ender",
+    "ja": "溶融したエンダー"
+  },
+  "tag.fluid.tconstruct.molten_glass": {
+    "en": "Molten Glass",
+    "ja": "溶融したガラス"
+  },
+  "tag.fluid.tconstruct.molten_knightslime": {
+    "en": "Molten Knightslime",
+    "ja": "溶融したナイトスライム"
+  },
+  "tag.fluid.tconstruct.molten_obsidian": {
+    "en": "Molten Obsidian",
+    "ja": "溶融した黒曜石"
+  },
+  "tag.fluid.tconstruct.molten_pig_iron": {
+    "en": "Molten Pig Iron",
+    "ja": "溶融した銑鉄"
+  },
+  "tag.fluid.tconstruct.molten_porcelain": {
+    "en": "Molten Porcelain",
+    "ja": "溶融した磁器"
+  },
+  "tag.fluid.tconstruct.molten_quartz": {
+    "en": "Molten Quartz",
+    "ja": "溶融したクォーツ"
+  },
+  "tag.fluid.tconstruct.molten_queens_slime": {
+    "en": "Molten Queen's Slime",
+    "ja": "溶融した女王のスライム"
+  },
+  "tag.fluid.tconstruct.molten_slimesteel": {
+    "en": "Molten Slimesteel",
+    "ja": "溶融したスライムスチール"
+  },
+  "tag.fluid.tconstruct.molten_soulsteel": {
+    "en": "Molten Soulsteel",
+    "ja": "溶融したソウルスチール"
+  },
+  "tag.fluid.tconstruct.scorched_stone": {
+    "en": "Scorched Stone",
+    "ja": "焦げた石"
+  },
+  "tag.fluid.tconstruct.seared_stone": {
+    "en": "Seared Stone",
+    "ja": "焼き固められた石"
+  },
+  "tag.fluid.tconstruct.sky_slime": {
+    "en": "Sky Slime",
+    "ja": "空スライム"
+  },
+  "tag.fluid.tconstruct.venom": {
+    "en": "Venom",
+    "ja": "毒"
+  },
+  "tag.item.ae2.all_certus_quartz": {
+    "en": "All Certus Quartz",
+    "ja": "全てのケルタスクォーツ"
+  },
+  "tag.item.ae2.all_fluix": {
+    "en": "All Fluix",
+    "ja": "全てのフルーシュ"
+  },
+  "tag.item.ae2.all_nether_quartz": {
+    "en": "All Nether Quartz",
+    "ja": "全てのネザークォーツ"
+  },
+  "tag.item.ae2.all_quartz": {
+    "en": "All Quartz",
+    "ja": "全てのクォーツ"
+  },
+  "tag.item.ae2.all_quartz_dust": {
+    "en": "All Quartz Dust",
+    "ja": "全てのクォーツの粉"
+  },
+  "tag.item.ae2.can_remove_color": {
+    "en": "Can Remove Color",
+    "ja": "色を除去可能"
+  },
+  "tag.item.ae2.covered_cable": {
+    "en": "Covered Cable",
+    "ja": "被覆されたケーブル"
+  },
+  "tag.item.ae2.covered_dense_cable": {
+    "en": "Covered Dense Cable",
+    "ja": "被覆された高密度のケーブル"
+  },
+  "tag.item.ae2.glass_cable": {
+    "en": "Glass Cable",
+    "ja": "ガラスケーブル"
+  },
+  "tag.item.ae2.illuminated_panel": {
+    "en": "Illuminated Panel",
+    "ja": "発光するパネル"
+  },
+  "tag.item.ae2.inscriber_presses": {
+    "en": "Inscriber Press",
+    "ja": "刻印機のプレス"
+  },
+  "tag.item.ae2.interface": {
+    "en": "Interface",
+    "ja": "インターフェース"
+  },
+  "tag.item.ae2.knife": {
+    "en": "Knife",
+    "ja": "ナイフ"
+  },
+  "tag.item.ae2.metal_ingots": {
+    "en": "Metal Ingots",
+    "ja": "金属インゴット"
+  },
+  "tag.item.ae2.p2p_attunements.fe_p2p_tunnel": {
+    "en": "Energy P2P Tunnel Attunement",
+    "ja": "エネルギーP2Pトンネルの適合"
+  },
+  "tag.item.ae2.p2p_attunements.fluid_p2p_tunnel": {
+    "en": "Fluid P2P Tunnel Attunement",
+    "ja": "流体P2Pトンネルの適合"
+  },
+  "tag.item.ae2.p2p_attunements.item_p2p_tunnel": {
+    "en": "Item P2P Tunnel Attunement",
+    "ja": "アイテムP2Pトンネルの適合"
+  },
+  "tag.item.ae2.p2p_attunements.light_p2p_tunnel": {
+    "en": "Light P2P Tunnel Attunement",
+    "ja": "光P2Pトンネルの適合"
+  },
+  "tag.item.ae2.p2p_attunements.me_p2p_tunnel": {
+    "en": "ME P2P Tunnel Attunement",
+    "ja": "MEP2Pトンネルの適合"
+  },
+  "tag.item.ae2.p2p_attunements.redstone_p2p_tunnel": {
+    "en": "Redstone P2P Tunnel Attunement",
+    "ja": "レッドストーンP2Pトンネルの適合"
+  },
+  "tag.item.ae2.paint_balls": {
+    "en": "Paint Balls",
+    "ja": "ペイントボール"
+  },
+  "tag.item.ae2.pattern_provider": {
+    "en": "Pattern Provider",
+    "ja": "パターンプロバイダー"
+  },
+  "tag.item.ae2.quartz_axe": {
+    "en": "Quartz Axe",
+    "ja": "クォーツ斧"
+  },
+  "tag.item.ae2.quartz_hoe": {
+    "en": "Quartz Hoe",
+    "ja": "クォーツクワ"
+  },
+  "tag.item.ae2.quartz_pickaxe": {
+    "en": "Quartz Pickaxe",
+    "ja": "クォーツツルハシ"
+  },
+  "tag.item.ae2.quartz_shovel": {
+    "en": "Quartz Shovel",
+    "ja": "クォーツシャベル"
+  },
+  "tag.item.ae2.quartz_sword": {
+    "en": "Quartz Sword",
+    "ja": "クォーツ剣"
+  },
+  "tag.item.ae2.quartz_wrench": {
+    "en": "Quartz Wrench",
+    "ja": "クォーツレンチ"
+  },
+  "tag.item.ae2.smart_cable": {
+    "en": "Smart Cable",
+    "ja": "スマートケーブル"
+  },
+  "tag.item.ae2.smart_dense_cable": {
+    "en": "Smart Dense Cable",
+    "ja": "スマート高密度のケーブル"
+  },
+  "tag.item.c.advanced_alloy_blocks": {
+    "en": "Advanced Alloy Blocks",
+    "ja": "上級の合金ブロック"
+  },
+  "tag.item.c.advanced_alloy_ingots": {
+    "en": "Advanced Alloy Ingots",
+    "ja": "上級の合金インゴット"
+  },
+  "tag.item.c.advanced_alloy_plates": {
+    "en": "Advanced Alloy Plates",
+    "ja": "上級の合金プレート"
+  },
+  "tag.item.c.almandine_dusts": {
+    "en": "Almandine Dusts",
+    "ja": "アルマンディンの粉"
+  },
+  "tag.item.c.almandine_small_dusts": {
+    "en": "Almandine Small Dusts",
+    "ja": "小さなアルマンディンの粉"
+  },
+  "tag.item.c.aluminum_blocks": {
+    "en": "Aluminum Blocks",
+    "ja": "アルミニウムブロック"
+  },
+  "tag.item.c.aluminum_dusts": {
+    "en": "Aluminum Dusts",
+    "ja": "アルミニウムの粉"
+  },
+  "tag.item.c.aluminum_ingots": {
+    "en": "Aluminum Ingots",
+    "ja": "アルミニウムインゴット"
+  },
+  "tag.item.c.aluminum_nuggets": {
+    "en": "Aluminum Nuggets",
+    "ja": "アルミニウムナゲット"
+  },
+  "tag.item.c.aluminum_plates": {
+    "en": "Aluminum Plates",
+    "ja": "アルミニウムプレート"
+  },
+  "tag.item.c.amethyst_bronze_blocks": {
+    "en": "Amethyst Bronze Blocks",
+    "ja": "アメジスト青銅ブロック"
+  },
+  "tag.item.c.amethyst_bronze_ingots": {
+    "en": "Amethyst Bronze Ingots",
+    "ja": "アメジスト青銅インゴット"
+  },
+  "tag.item.c.amethyst_bronze_nuggets": {
+    "en": "Amethyst Bronze Nuggets",
+    "ja": "アメジスト青銅ナゲット"
+  },
+  "tag.item.c.ancient_debris_ores": {
+    "en": "Ancient Debris Ores",
+    "ja": "古代の残骸鉱石"
+  },
+  "tag.item.c.andesite": {
+    "en": "Andesite",
+    "ja": "安山岩"
+  },
+  "tag.item.c.andesite_dusts": {
+    "en": "Andesite Dusts",
+    "ja": "安山岩の粉"
+  },
+  "tag.item.c.andesite_small_dusts": {
+    "en": "Andesite Small Dusts",
+    "ja": "小さな安山岩の粉"
+  },
+  "tag.item.c.andradite_dusts": {
+    "en": "Andradite Dusts",
+    "ja": "アンドラダイトの粉"
+  },
+  "tag.item.c.andradite_small_dusts": {
+    "en": "Andradite Small Dusts",
+    "ja": "小さなアンドラダイトの粉"
+  },
+  "tag.item.c.ashes_dusts": {
+    "en": "Ashes Dusts",
+    "ja": "灰の粉"
+  },
+  "tag.item.c.ashes_small_dusts": {
+    "en": "Ashes Small Dusts",
+    "ja": "小さな灰の粉"
+  },
+  "tag.item.c.basalt": {
+    "en": "Basalt",
+    "ja": "玄武岩"
+  },
+  "tag.item.c.basalt_dusts": {
+    "en": "Basalt Dusts",
+    "ja": "玄武岩の粉"
+  },
+  "tag.item.c.basalt_small_dusts": {
+    "en": "Basalt Small Dusts",
+    "ja": "小さな玄武岩の粉"
+  },
+  "tag.item.c.bauxite_dusts": {
+    "en": "Bauxite Dusts",
+    "ja": "ボーキサイトの粉"
+  },
+  "tag.item.c.bauxite_ores": {
+    "en": "Bauxite Ores",
+    "ja": "ボーキサイト鉱石"
+  },
+  "tag.item.c.bauxite_small_dusts": {
+    "en": "Bauxite Small Dusts",
+    "ja": "小さなボーキサイトの粉"
+  },
+  "tag.item.c.berries": {
+    "en": "Berries",
+    "ja": "ベリー"
+  },
+  "tag.item.c.blackstone": {
+    "en": "Blackstone",
+    "ja": "ブラックストーン"
+  },
+  "tag.item.c.books": {
+    "en": "Books",
+    "ja": "本"
+  },
+  "tag.item.c.books.guide": {
+    "en": "Guide Books",
+    "ja": "ガイドブック"
+  },
+  "tag.item.c.bottles.lingering": {
+    "en": "Lingering Bottles",
+    "ja": "残留の瓶"
+  },
+  "tag.item.c.bottles.splash": {
+    "en": "Splash Bottles",
+    "ja": "スプラッシュの瓶"
+  },
+  "tag.item.c.brass_blocks": {
+    "en": "Brass Blocks",
+    "ja": "真鍮ブロック"
+  },
+  "tag.item.c.brass_dusts": {
+    "en": "Brass Dusts",
+    "ja": "真鍮の粉"
+  },
+  "tag.item.c.brass_ingots": {
+    "en": "Brass Ingots",
+    "ja": "真鍮インゴット"
+  },
+  "tag.item.c.brass_nuggets": {
+    "en": "Brass Nuggets",
+    "ja": "真鍮ナゲット"
+  },
+  "tag.item.c.brass_plates": {
+    "en": "Brass Plates",
+    "ja": "真鍮プレート"
+  },
+  "tag.item.c.bread": {
+    "en": "Bread",
+    "ja": "パン"
+  },
+  "tag.item.c.bread.wheat": {
+    "en": "Wheat Bread",
+    "ja": "小麦のパン"
+  },
+  "tag.item.c.bronze_blocks": {
+    "en": "Bronze Blocks",
+    "ja": "青銅ブロック"
+  },
+  "tag.item.c.bronze_dusts": {
+    "en": "Bronze Dusts",
+    "ja": "青銅の粉"
+  },
+  "tag.item.c.bronze_ingots": {
+    "en": "Bronze Ingots",
+    "ja": "青銅インゴット"
+  },
+  "tag.item.c.bronze_nuggets": {
+    "en": "Bronze Nuggets",
+    "ja": "青銅ナゲット"
+  },
+  "tag.item.c.bronze_plates": {
+    "en": "Bronze Plates",
+    "ja": "青銅プレート"
+  },
+  "tag.item.c.calcite_dusts": {
+    "en": "Calcite Dusts",
+    "ja": "方解石の粉"
+  },
+  "tag.item.c.calcite_small_dusts": {
+    "en": "Calcite Small Dusts",
+    "ja": "小さな方解石の粉"
+  },
+  "tag.item.c.carbon_plates": {
+    "en": "Carbon Plates",
+    "ja": "炭素プレート"
+  },
+  "tag.item.c.certus_quartz": {
+    "en": "Certus Quartz",
+    "ja": "ケルタスクォーツ"
+  },
+  "tag.item.c.certus_quartz_blocks": {
+    "en": "Certus Quartz Blocks",
+    "ja": "ケルタスクォーツブロック"
+  },
+  "tag.item.c.certus_quartz_dusts": {
+    "en": "Certus Quartz Dusts",
+    "ja": "ケルタスクォーツの粉"
+  },
+  "tag.item.c.charcoal_dusts": {
+    "en": "Charcoal Dusts",
+    "ja": "木炭の粉"
+  },
+  "tag.item.c.charcoal_small_dusts": {
+    "en": "Charcoal Small Dusts",
+    "ja": "小さな木炭の粉"
+  },
+  "tag.item.c.chromium_blocks": {
+    "en": "Chromium Blocks",
+    "ja": "クロムブロック"
+  },
+  "tag.item.c.chromium_dusts": {
+    "en": "Chromium Dusts",
+    "ja": "クロムの粉"
+  },
+  "tag.item.c.chromium_ingots": {
+    "en": "Chromium Ingots",
+    "ja": "クロムインゴット"
+  },
+  "tag.item.c.chromium_nuggets": {
+    "en": "Chromium Nuggets",
+    "ja": "クロムナゲット"
+  },
+  "tag.item.c.chromium_plates": {
+    "en": "Chromium Plates",
+    "ja": "クロムプレート"
+  },
+  "tag.item.c.chromium_small_dusts": {
+    "en": "Chromium Small Dusts",
+    "ja": "小さなクロムの粉"
+  },
+  "tag.item.c.cinnabar_dusts": {
+    "en": "Cinnabar Dusts",
+    "ja": "辰砂の粉"
+  },
+  "tag.item.c.cinnabar_ores": {
+    "en": "Cinnabar Ores",
+    "ja": "辰砂鉱石"
+  },
+  "tag.item.c.cinnabar_small_dusts": {
+    "en": "Cinnabar Small Dusts",
+    "ja": "小さな辰砂の粉"
+  },
+  "tag.item.c.clay_dusts": {
+    "en": "Clay Dusts",
+    "ja": "粘土の粉"
+  },
+  "tag.item.c.clay_small_dusts": {
+    "en": "Clay Small Dusts",
+    "ja": "小さな粘土の粉"
+  },
+  "tag.item.c.coal_dusts": {
+    "en": "Coal Dusts",
+    "ja": "石炭の粉"
+  },
+  "tag.item.c.coal_ores": {
+    "en": "Coal Ores",
+    "ja": "石炭鉱石"
+  },
+  "tag.item.c.coal_plates": {
+    "en": "Coal Plates",
+    "ja": "石炭プレート"
+  },
+  "tag.item.c.coal_small_dusts": {
+    "en": "Coal Small Dusts",
+    "ja": "小さな石炭の粉"
+  },
+  "tag.item.c.cobalt_blocks": {
+    "en": "Cobalt Blocks",
+    "ja": "コバルトブロック"
+  },
+  "tag.item.c.cobalt_ingots": {
+    "en": "Cobalt Ingots",
+    "ja": "コバルトインゴット"
+  },
+  "tag.item.c.cobalt_nuggets": {
+    "en": "Cobalt Nuggets",
+    "ja": "コバルトナゲット"
+  },
+  "tag.item.c.cobalt_ores": {
+    "en": "Cobalt Ores",
+    "ja": "コバルト鉱石"
+  },
+  "tag.item.c.cooked_bacon": {
+    "en": "Cooked Bacon",
+    "ja": "焼いたベーコン"
+  },
+  "tag.item.c.cooked_beef": {
+    "en": "Cooked Beef",
+    "ja": "焼いた牛肉"
+  },
+  "tag.item.c.cooked_chicken": {
+    "en": "Cooked Chicken",
+    "ja": "焼いた鶏肉"
+  },
+  "tag.item.c.cooked_eggs": {
+    "en": "Cooked Eggs",
+    "ja": "焼いた卵"
+  },
+  "tag.item.c.cooked_fishes": {
+    "en": "Cooked Fishes",
+    "ja": "焼いた魚"
+  },
+  "tag.item.c.cooked_fishes.cod": {
+    "en": "Cooked Cod",
+    "ja": "焼いたタラ"
+  },
+  "tag.item.c.cooked_fishes.salmon": {
+    "en": "Cooked Salmon",
+    "ja": "焼いたサケ"
+  },
+  "tag.item.c.cooked_meat": {
+    "en": "Cooked Meat",
+    "ja": "焼いた肉"
+  },
+  "tag.item.c.cooked_mutton": {
+    "en": "Cooked Mutton",
+    "ja": "焼いたマトン"
+  },
+  "tag.item.c.cooked_pork": {
+    "en": "Cooked Pork",
+    "ja": "焼いた豚肉"
+  },
+  "tag.item.c.copper_ores": {
+    "en": "Copper Ores",
+    "ja": "銅鉱石"
+  },
+  "tag.item.c.copper_plates": {
+    "en": "Copper Plates",
+    "ja": "銅プレート"
+  },
+  "tag.item.c.coral_blocks": {
+    "en": "Coral Blocks",
+    "ja": "サンゴブロック"
+  },
+  "tag.item.c.coral_fans": {
+    "en": "Coral Fans",
+    "ja": "サンゴファン"
+  },
+  "tag.item.c.coral_plants": {
+    "en": "Coral Plants",
+    "ja": "サンゴ植物"
+  },
+  "tag.item.c.crops.cabbage": {
+    "en": "Cabbage Crop",
+    "ja": "キャベツの作物"
+  },
+  "tag.item.c.crops.onion": {
+    "en": "Onion Crop",
+    "ja": "タマネギの作物"
+  },
+  "tag.item.c.crops.rice": {
+    "en": "Rice Crop",
+    "ja": "米の作物"
+  },
+  "tag.item.c.crops.tomato": {
+    "en": "Tomato",
+    "ja": "トマト"
+  },
+  "tag.item.c.dark_ashes_dusts": {
+    "en": "Dark Ashes Dusts",
+    "ja": "ダーク灰の粉"
+  },
+  "tag.item.c.dark_ashes_small_dusts": {
+    "en": "Dark Ashes Small Dusts",
+    "ja": "小さなダーク灰の粉"
+  },
+  "tag.item.c.dead_coral_blocks": {
+    "en": "Dead Coral Blocks",
+    "ja": "枯れたサンゴブロック"
+  },
+  "tag.item.c.dead_coral_fans": {
+    "en": "Dead Coral Fans",
+    "ja": "枯れたサンゴファン"
+  },
+  "tag.item.c.dead_coral_plants": {
+    "en": "Dead Coral Plants",
+    "ja": "枯れたサンゴ植物"
+  },
+  "tag.item.c.deepslate": {
+    "en": "Deepslate",
+    "ja": "深層岩"
+  },
+  "tag.item.c.diamond_nuggets": {
+    "en": "Diamond Nuggets",
+    "ja": "ダイヤモンドナゲット"
+  },
+  "tag.item.c.diamond_ores": {
+    "en": "Diamond Ores",
+    "ja": "ダイヤモンド鉱石"
+  },
+  "tag.item.c.diamond_plates": {
+    "en": "Diamond Plates",
+    "ja": "ダイヤモンドプレート"
+  },
+  "tag.item.c.diamond_small_dusts": {
+    "en": "Diamond Small Dusts",
+    "ja": "小さなダイヤモンドの粉"
+  },
+  "tag.item.c.diorite": {
+    "en": "Diorite",
+    "ja": "閃緑岩"
+  },
+  "tag.item.c.diorite_dusts": {
+    "en": "Diorite Dusts",
+    "ja": "閃緑岩の粉"
+  },
+  "tag.item.c.diorite_small_dusts": {
+    "en": "Diorite Small Dusts",
+    "ja": "小さな閃緑岩の粉"
+  },
+  "tag.item.c.dough": {
+    "en": "Dough",
+    "ja": "生地"
+  },
+  "tag.item.c.electrum_blocks": {
+    "en": "Electrum Blocks",
+    "ja": "エレクトラムブロック"
+  },
+  "tag.item.c.electrum_dusts": {
+    "en": "Electrum Dusts",
+    "ja": "エレクトラムの粉"
+  },
+  "tag.item.c.electrum_ingots": {
+    "en": "Electrum Ingots",
+    "ja": "エレクトラムインゴット"
+  },
+  "tag.item.c.electrum_nuggets": {
+    "en": "Electrum Nuggets",
+    "ja": "エレクトラムナゲット"
+  },
+  "tag.item.c.electrum_plates": {
+    "en": "Electrum Plates",
+    "ja": "エレクトラムプレート"
+  },
+  "tag.item.c.electrum_small_dusts": {
+    "en": "Electrum Small Dusts",
+    "ja": "小さなエレクトラムの粉"
+  },
+  "tag.item.c.emerald_dusts": {
+    "en": "Emerald Dusts",
+    "ja": "エメラルドの粉"
+  },
+  "tag.item.c.emerald_nuggets": {
+    "en": "Emerald Nuggets",
+    "ja": "エメラルドナゲット"
+  },
+  "tag.item.c.emerald_ores": {
+    "en": "Emerald Ores",
+    "ja": "エメラルド鉱石"
+  },
+  "tag.item.c.emerald_plates": {
+    "en": "Emerald Plates",
+    "ja": "エメラルドプレート"
+  },
+  "tag.item.c.emerald_small_dusts": {
+    "en": "Emerald Small Dusts",
+    "ja": "小さなエメラルドの粉"
+  },
+  "tag.item.c.ender_eye_dusts": {
+    "en": "Ender Eye Dusts",
+    "ja": "エンダーアイの粉"
+  },
+  "tag.item.c.ender_eye_small_dusts": {
+    "en": "Ender Eye Small Dusts",
+    "ja": "小さなエンダーアイの粉"
+  },
+  "tag.item.c.ender_pearl_small_dusts": {
+    "en": "Ender Pearl Small Dusts",
+    "ja": "小さなエンダーパールの粉"
+  },
+  "tag.item.c.endstone_dusts": {
+    "en": "Endstone Dusts",
+    "ja": "エンドストーンの粉"
+  },
+  "tag.item.c.endstone_small_dusts": {
+    "en": "Endstone Small Dusts",
+    "ja": "小さなエンドストーンの粉"
+  },
+  "tag.item.c.flint_dusts": {
+    "en": "Flint Dusts",
+    "ja": "火打石の粉"
+  },
+  "tag.item.c.flint_small_dusts": {
+    "en": "Flint Small Dusts",
+    "ja": "小さな火打石の粉"
+  },
+  "tag.item.c.fluix": {
+    "en": "Fluix",
+    "ja": "フルーシュ"
+  },
+  "tag.item.c.fluix_dusts": {
+    "en": "Fluix Dusts",
+    "ja": "フルーシュの粉"
+  },
+  "tag.item.c.froglights": {
+    "en": "Froglights",
+    "ja": "カエルの光"
+  },
+  "tag.item.c.galena_dusts": {
+    "en": "Galena Dusts",
+    "ja": "方鉛鉱の粉"
+  },
+  "tag.item.c.galena_ores": {
+    "en": "Galena Ores",
+    "ja": "方鉛鉱鉱石"
+  },
+  "tag.item.c.galena_small_dusts": {
+    "en": "Galena Small Dusts",
+    "ja": "小さな方鉛鉱の粉"
+  },
+  "tag.item.c.glowstone_dusts": {
+    "en": "Glowstone Dusts",
+    "ja": "グロウストーンの粉"
+  },
+  "tag.item.c.glowstone_small_dusts": {
+    "en": "Glowstone Small Dusts",
+    "ja": "小さなグロウストーンの粉"
+  },
+  "tag.item.c.gold_ores": {
+    "en": "Gold Ores",
+    "ja": "金鉱石"
+  },
+  "tag.item.c.gold_plates": {
+    "en": "Gold Plates",
+    "ja": "金プレート"
+  },
+  "tag.item.c.grain": {
+    "en": "Grain",
+    "ja": "穀物"
+  },
+  "tag.item.c.grain.rice": {
+    "en": "Rice Grain",
+    "ja": "米穀物"
+  },
+  "tag.item.c.grain.wheat": {
+    "en": "Wheat Grain",
+    "ja": "小麦穀物"
+  },
+  "tag.item.c.granite": {
+    "en": "Granite",
+    "ja": "花崗岩"
+  },
+  "tag.item.c.granite_dusts": {
+    "en": "Granite Dusts",
+    "ja": "花崗岩の粉"
+  },
+  "tag.item.c.granite_small_dusts": {
+    "en": "Granite Small Dusts",
+    "ja": "小さな花崗岩の粉"
+  },
+  "tag.item.c.grass_variants": {
+    "en": "Grass Variants",
+    "ja": "草バリアント"
+  },
+  "tag.item.c.grossular_dusts": {
+    "en": "Grossular Dusts",
+    "ja": "グロッシュラーの粉"
+  },
+  "tag.item.c.grossular_small_dusts": {
+    "en": "Grossular Small Dusts",
+    "ja": "小さなグロッシュラーの粉"
+  },
+  "tag.item.c.hepatizon_blocks": {
+    "en": "Hepatizon Blocks",
+    "ja": "ヘパタイズンブロック"
+  },
+  "tag.item.c.hepatizon_ingots": {
+    "en": "Hepatizon Ingots",
+    "ja": "ヘパタイズンインゴット"
+  },
+  "tag.item.c.hepatizon_nuggets": {
+    "en": "Hepatizon Nuggets",
+    "ja": "ヘパタイズンナゲット"
+  },
+  "tag.item.c.hot_tungstensteel_blocks": {
+    "en": "Hot Tungstensteel Blocks",
+    "ja": "高温のタングステンスチールブロック"
+  },
+  "tag.item.c.hot_tungstensteel_ingots": {
+    "en": "Hot Tungstensteel Ingots",
+    "ja": "高温のタングステンスチールインゴット"
+  },
+  "tag.item.c.hot_tungstensteel_nuggets": {
+    "en": "Hot Tungstensteel Nuggets",
+    "ja": "高温のタングステンスチールナゲット"
+  },
+  "tag.item.c.invar_blocks": {
+    "en": "Invar Blocks",
+    "ja": "インバーブロック"
+  },
+  "tag.item.c.invar_dusts": {
+    "en": "Invar Dusts",
+    "ja": "インバーの粉"
+  },
+  "tag.item.c.invar_ingots": {
+    "en": "Invar Ingots",
+    "ja": "インバーインゴット"
+  },
+  "tag.item.c.invar_nuggets": {
+    "en": "Invar Nuggets",
+    "ja": "インバーナゲット"
+  },
+  "tag.item.c.invar_plates": {
+    "en": "Invar Plates",
+    "ja": "インバープレート"
+  },
+  "tag.item.c.invar_small_dusts": {
+    "en": "Invar Small Dusts",
+    "ja": "小さなインバーの粉"
+  },
+  "tag.item.c.iridium_alloy_ingots": {
+    "en": "Iridium Alloy Ingots",
+    "ja": "イリジウム合金インゴット"
+  },
+  "tag.item.c.iridium_alloy_plates": {
+    "en": "Iridium Alloy Plates",
+    "ja": "イリジウム合金プレート"
+  },
+  "tag.item.c.iridium_blocks": {
+    "en": "Iridium Blocks",
+    "ja": "イリジウムブロック"
+  },
+  "tag.item.c.iridium_ingots": {
+    "en": "Iridium Ingots",
+    "ja": "イリジウムインゴット"
+  },
+  "tag.item.c.iridium_nuggets": {
+    "en": "Iridium Nuggets",
+    "ja": "イリジウムナゲット"
+  },
+  "tag.item.c.iridium_ores": {
+    "en": "Iridium Ores",
+    "ja": "イリジウム鉱石"
+  },
+  "tag.item.c.iridium_plates": {
+    "en": "Iridium Plates",
+    "ja": "イリジウムプレート"
+  },
+  "tag.item.c.iridium_reinforced_stone_blocks": {
+    "en": "Iridium Reinforced Stone Blocks",
+    "ja": "イリジウム強化された石ブロック"
+  },
+  "tag.item.c.iridium_reinforced_tungstensteel_blocks": {
+    "en": "Iridium Reinforced Tungstensteel Blocks",
+    "ja": "イリジウム強化されたタングステンスチールブロック"
+  },
+  "tag.item.c.iron_ores": {
+    "en": "Iron Ores",
+    "ja": "鉄鉱石"
+  },
+  "tag.item.c.iron_plates": {
+    "en": "Iron Plates",
+    "ja": "鉄プレート"
+  },
+  "tag.item.c.knightslime_blocks": {
+    "en": "Knightslime Blocks",
+    "ja": "ナイトスライムブロック"
+  },
+  "tag.item.c.knightslime_ingots": {
+    "en": "Knightslime Ingots",
+    "ja": "ナイトスライムインゴット"
+  },
+  "tag.item.c.knightslime_nuggets": {
+    "en": "Knightslime Nuggets",
+    "ja": "ナイトスライムナゲット"
+  },
+  "tag.item.c.lapis_ores": {
+    "en": "Lapis Ores",
+    "ja": "ラピスラズリ鉱石"
+  },
+  "tag.item.c.lapis_plates": {
+    "en": "Lapis Plates",
+    "ja": "ラピスラズリプレート"
+  },
+  "tag.item.c.lazurite_dusts": {
+    "en": "Lazurite Dusts",
+    "ja": "ラズライトの粉"
+  },
+  "tag.item.c.lazurite_plates": {
+    "en": "Lazurite Plates",
+    "ja": "ラズライトプレート"
+  },
+  "tag.item.c.lazurite_small_dusts": {
+    "en": "Lazurite Small Dusts",
+    "ja": "小さなラズライトの粉"
+  },
+  "tag.item.c.lead_blocks": {
+    "en": "Lead Blocks",
+    "ja": "鉛ブロック"
+  },
+  "tag.item.c.lead_dusts": {
+    "en": "Lead Dusts",
+    "ja": "鉛の粉"
+  },
+  "tag.item.c.lead_ingots": {
+    "en": "Lead Ingots",
+    "ja": "鉛インゴット"
+  },
+  "tag.item.c.lead_nuggets": {
+    "en": "Lead Nuggets",
+    "ja": "鉛ナゲット"
+  },
+  "tag.item.c.lead_ores": {
+    "en": "Lead Ores",
+    "ja": "鉛鉱石"
+  },
+  "tag.item.c.lead_plates": {
+    "en": "Lead Plates",
+    "ja": "鉛プレート"
+  },
+  "tag.item.c.living_coral_blocks": {
+    "en": "Living Coral Blocks",
+    "ja": "生けるサンゴブロック"
+  },
+  "tag.item.c.living_coral_fans": {
+    "en": "Living Coral Fans",
+    "ja": "生けるサンゴファン"
+  },
+  "tag.item.c.living_coral_plants": {
+    "en": "Living Coral Plants",
+    "ja": "生けるサンゴ植物"
+  },
+  "tag.item.c.magnalium_plates": {
+    "en": "Magnalium Plates",
+    "ja": "マグナリウムプレート"
+  },
+  "tag.item.c.magnesium_dusts": {
+    "en": "Magnesium Dusts",
+    "ja": "マグネシウムの粉"
+  },
+  "tag.item.c.magnesium_small_dusts": {
+    "en": "Magnesium Small Dusts",
+    "ja": "小さなマグネシウムの粉"
+  },
+  "tag.item.c.manganese_dusts": {
+    "en": "Manganese Dusts",
+    "ja": "マンガンの粉"
+  },
+  "tag.item.c.manganese_small_dusts": {
+    "en": "Manganese Small Dusts",
+    "ja": "小さなマンガンの粉"
+  },
+  "tag.item.c.manyullyn_blocks": {
+    "en": "Manyullyn Blocks",
+    "ja": "マニュリンブロック"
+  },
+  "tag.item.c.manyullyn_ingots": {
+    "en": "Manyullyn Ingots",
+    "ja": "マニュリンインゴット"
+  },
+  "tag.item.c.manyullyn_nuggets": {
+    "en": "Manyullyn Nuggets",
+    "ja": "マニュリンナゲット"
+  },
+  "tag.item.c.marble_dusts": {
+    "en": "Marble Dusts",
+    "ja": "大理石の粉"
+  },
+  "tag.item.c.marble_small_dusts": {
+    "en": "Marble Small Dusts",
+    "ja": "小さな大理石の粉"
+  },
+  "tag.item.c.milk": {
+    "en": "Milk",
+    "ja": "ミルク"
+  },
+  "tag.item.c.milk.milk": {
+    "en": "Milk Milk",
+    "ja": "ミルクミルク"
+  },
+  "tag.item.c.milk.milk_bottle": {
+    "en": "Milk Bottle",
+    "ja": "ミルク瓶"
+  },
+  "tag.item.c.mixed_metal_ingots": {
+    "en": "Mixed Metal Ingots",
+    "ja": "混合金属インゴット"
+  },
+  "tag.item.c.netherite_nuggets": {
+    "en": "Netherite Nuggets",
+    "ja": "ネザライトナゲット"
+  },
+  "tag.item.c.netherite_scrap_ingots": {
+    "en": "Netherite Scrap Ingots",
+    "ja": "ネザライトスクラップインゴット"
+  },
+  "tag.item.c.netherite_scrap_nuggets": {
+    "en": "Netherite Scrap Nuggets",
+    "ja": "ネザライトスクラップナゲット"
+  },
+  "tag.item.c.netherrack_dusts": {
+    "en": "Netherrack Dusts",
+    "ja": "ネザーラックの粉"
+  },
+  "tag.item.c.netherrack_small_dusts": {
+    "en": "Netherrack Small Dusts",
+    "ja": "小さなネザーラックの粉"
+  },
+  "tag.item.c.nickel_blocks": {
+    "en": "Nickel Blocks",
+    "ja": "ニッケルブロック"
+  },
+  "tag.item.c.nickel_dusts": {
+    "en": "Nickel Dusts",
+    "ja": "ニッケルの粉"
+  },
+  "tag.item.c.nickel_ingots": {
+    "en": "Nickel Ingots",
+    "ja": "ニッケルインゴット"
+  },
+  "tag.item.c.nickel_nuggets": {
+    "en": "Nickel Nuggets",
+    "ja": "ニッケルナゲット"
+  },
+  "tag.item.c.nickel_plates": {
+    "en": "Nickel Plates",
+    "ja": "ニッケルプレート"
+  },
+  "tag.item.c.nickel_small_dusts": {
+    "en": "Nickel Small Dusts",
+    "ja": "小さなニッケルの粉"
+  },
+  "tag.item.c.nikolite_ores": {
+    "en": "Nikolite Ores",
+    "ja": "ニコライト鉱石"
+  },
+  "tag.item.c.normal_stone": {
+    "en": "Normal Stone",
+    "ja": "通常石"
+  },
+  "tag.item.c.obsidian_dusts": {
+    "en": "Obsidian Dusts",
+    "ja": "黒曜石の粉"
+  },
+  "tag.item.c.obsidian_plates": {
+    "en": "Obsidian Plates",
+    "ja": "黒曜石プレート"
+  },
+  "tag.item.c.obsidian_small_dusts": {
+    "en": "Obsidian Small Dusts",
+    "ja": "小さな黒曜石の粉"
+  },
+  "tag.item.c.olivine_dusts": {
+    "en": "Olivine Dusts",
+    "ja": "かんらん石の粉"
+  },
+  "tag.item.c.olivine_small_dusts": {
+    "en": "Olivine Small Dusts",
+    "ja": "小さなかんらん石の粉"
+  },
+  "tag.item.c.pasta": {
+    "en": "Pasta",
+    "ja": "パスタ"
+  },
+  "tag.item.c.pasta.raw_pasta": {
+    "en": "Raw Pasta",
+    "ja": "生のパスタ"
+  },
+  "tag.item.c.peridot_blocks": {
+    "en": "Peridot Blocks",
+    "ja": "ペリドットブロック"
+  },
+  "tag.item.c.peridot_dusts": {
+    "en": "Peridot Dusts",
+    "ja": "ペリドットの粉"
+  },
+  "tag.item.c.peridot_gems": {
+    "en": "Peridot Gems",
+    "ja": "ペリドット宝石"
+  },
+  "tag.item.c.peridot_ores": {
+    "en": "Peridot Ores",
+    "ja": "ペリドット鉱石"
+  },
+  "tag.item.c.peridot_plates": {
+    "en": "Peridot Plates",
+    "ja": "ペリドットプレート"
+  },
+  "tag.item.c.peridot_small_dusts": {
+    "en": "Peridot Small Dusts",
+    "ja": "小さなペリドットの粉"
+  },
+  "tag.item.c.phosphorous_dusts": {
+    "en": "Phosphorous Dusts",
+    "ja": "リンの粉"
+  },
+  "tag.item.c.phosphorous_small_dusts": {
+    "en": "Phosphorous Small Dusts",
+    "ja": "小さなリンの粉"
+  },
+  "tag.item.c.phosphorus_dusts": {
+    "en": "Phosphorus Dusts",
+    "ja": "リンの粉"
+  },
+  "tag.item.c.phosphorus_small_dusts": {
+    "en": "Phosphorus Small Dusts",
+    "ja": "小さなリンの粉"
+  },
+  "tag.item.c.pig_iron_blocks": {
+    "en": "Pig Iron Blocks",
+    "ja": "銑鉄ブロック"
+  },
+  "tag.item.c.pig_iron_ingots": {
+    "en": "Pig Iron Ingots",
+    "ja": "銑鉄インゴット"
+  },
+  "tag.item.c.pig_iron_nuggets": {
+    "en": "Pig Iron Nuggets",
+    "ja": "銑鉄ナゲット"
+  },
+  "tag.item.c.planks_that_burn": {
+    "en": "Planks That Burn",
+    "ja": "板材その燃焼"
+  },
+  "tag.item.c.platinum_blocks": {
+    "en": "Platinum Blocks",
+    "ja": "プラチナブロック"
+  },
+  "tag.item.c.platinum_dusts": {
+    "en": "Platinum Dusts",
+    "ja": "プラチナの粉"
+  },
+  "tag.item.c.platinum_ingots": {
+    "en": "Platinum Ingots",
+    "ja": "プラチナインゴット"
+  },
+  "tag.item.c.platinum_nuggets": {
+    "en": "Platinum Nuggets",
+    "ja": "プラチナナゲット"
+  },
+  "tag.item.c.platinum_plates": {
+    "en": "Platinum Plates",
+    "ja": "プラチナプレート"
+  },
+  "tag.item.c.platinum_small_dusts": {
+    "en": "Platinum Small Dusts",
+    "ja": "小さなプラチナの粉"
+  },
+  "tag.item.c.pyrite_dusts": {
+    "en": "Pyrite Dusts",
+    "ja": "黄鉄鉱の粉"
+  },
+  "tag.item.c.pyrite_ores": {
+    "en": "Pyrite Ores",
+    "ja": "黄鉄鉱鉱石"
+  },
+  "tag.item.c.pyrite_small_dusts": {
+    "en": "Pyrite Small Dusts",
+    "ja": "小さな黄鉄鉱の粉"
+  },
+  "tag.item.c.pyrope_dusts": {
+    "en": "Pyrope Dusts",
+    "ja": "パイロープの粉"
+  },
+  "tag.item.c.pyrope_small_dusts": {
+    "en": "Pyrope Small Dusts",
+    "ja": "小さなパイロープの粉"
+  },
+  "tag.item.c.quartz_dusts": {
+    "en": "Quartz Dusts",
+    "ja": "クォーツの粉"
+  },
+  "tag.item.c.quartz_plates": {
+    "en": "Quartz Plates",
+    "ja": "クォーツプレート"
+  },
+  "tag.item.c.quartz_small_dusts": {
+    "en": "Quartz Small Dusts",
+    "ja": "小さなクォーツの粉"
+  },
+  "tag.item.c.queens_slime_blocks": {
+    "en": "Queen's Slime Blocks",
+    "ja": "女王のスライムブロック"
+  },
+  "tag.item.c.queens_slime_ingots": {
+    "en": "Queen's Slime Ingots",
+    "ja": "女王のスライムインゴット"
+  },
+  "tag.item.c.queens_slime_nuggets": {
+    "en": "Queen's Slime Nuggets",
+    "ja": "女王のスライムナゲット"
+  },
+  "tag.item.c.raw_bacon": {
+    "en": "Raw Bacon",
+    "ja": "生のベーコン"
+  },
+  "tag.item.c.raw_beef": {
+    "en": "Raw Beef",
+    "ja": "生の牛肉"
+  },
+  "tag.item.c.raw_chicken": {
+    "en": "Raw Chicken",
+    "ja": "生の鶏肉"
+  },
+  "tag.item.c.raw_cobalt_blocks": {
+    "en": "Raw Cobalt Blocks",
+    "ja": "生のコバルトブロック"
+  },
+  "tag.item.c.raw_fishes": {
+    "en": "Raw Fishes",
+    "ja": "生の魚"
+  },
+  "tag.item.c.raw_fishes.cod": {
+    "en": "Raw Cod",
+    "ja": "生のタラ"
+  },
+  "tag.item.c.raw_fishes.salmon": {
+    "en": "Raw Salmon",
+    "ja": "生のサケ"
+  },
+  "tag.item.c.raw_fishes.tropical_fish": {
+    "en": "Raw Tropical Fish",
+    "ja": "生の熱帯の魚"
+  },
+  "tag.item.c.raw_iridium_blocks": {
+    "en": "Raw Iridium Blocks",
+    "ja": "生のイリジウムブロック"
+  },
+  "tag.item.c.raw_iridium_ores": {
+    "en": "Raw Iridium Ores",
+    "ja": "生のイリジウム鉱石"
+  },
+  "tag.item.c.raw_lead_blocks": {
+    "en": "Raw Lead Blocks",
+    "ja": "生の鉛ブロック"
+  },
+  "tag.item.c.raw_lead_ores": {
+    "en": "Raw Lead Ores",
+    "ja": "生の鉛鉱石"
+  },
+  "tag.item.c.raw_materials.cobalt": {
+    "en": "Raw Cobalt Ores",
+    "ja": "生のコバルト鉱石"
+  },
+  "tag.item.c.raw_meat": {
+    "en": "Raw Meat",
+    "ja": "生の肉"
+  },
+  "tag.item.c.raw_mutton": {
+    "en": "Raw Mutton",
+    "ja": "生のマトン"
+  },
+  "tag.item.c.raw_pork": {
+    "en": "Raw Pork",
+    "ja": "生の豚肉"
+  },
+  "tag.item.c.raw_silver_blocks": {
+    "en": "Raw Silver Blocks",
+    "ja": "生の銀ブロック"
+  },
+  "tag.item.c.raw_silver_ores": {
+    "en": "Raw Silver Ores",
+    "ja": "生の銀鉱石"
+  },
+  "tag.item.c.raw_tin_blocks": {
+    "en": "Raw Tin Blocks",
+    "ja": "生の錫ブロック"
+  },
+  "tag.item.c.raw_tin_ores": {
+    "en": "Raw Tin Ores",
+    "ja": "生の錫鉱石"
+  },
+  "tag.item.c.raw_tungsten_blocks": {
+    "en": "Raw Tungsten Blocks",
+    "ja": "生のタングステンブロック"
+  },
+  "tag.item.c.raw_tungsten_ores": {
+    "en": "Raw Tungsten Ores",
+    "ja": "生のタングステン鉱石"
+  },
+  "tag.item.c.red_garnet_blocks": {
+    "en": "Red Garnet Blocks",
+    "ja": "赤ガーネットブロック"
+  },
+  "tag.item.c.red_garnet_dusts": {
+    "en": "Red Garnet Dusts",
+    "ja": "赤ガーネットの粉"
+  },
+  "tag.item.c.red_garnet_gems": {
+    "en": "Red Garnet Gems",
+    "ja": "赤ガーネット宝石"
+  },
+  "tag.item.c.red_garnet_plates": {
+    "en": "Red Garnet Plates",
+    "ja": "赤ガーネットプレート"
+  },
+  "tag.item.c.red_garnet_small_dusts": {
+    "en": "Red Garnet Small Dusts",
+    "ja": "小さな赤ガーネットの粉"
+  },
+  "tag.item.c.redstone_plates": {
+    "en": "Redstone Plates",
+    "ja": "レッドストーンプレート"
+  },
+  "tag.item.c.redstone_small_dusts": {
+    "en": "Redstone Small Dusts",
+    "ja": "小さなレッドストーンの粉"
+  },
+  "tag.item.c.refined_iron_blocks": {
+    "en": "Refined Iron Blocks",
+    "ja": "精製された鉄ブロック"
+  },
+  "tag.item.c.refined_iron_ingots": {
+    "en": "Refined Iron Ingots",
+    "ja": "精製された鉄インゴット"
+  },
+  "tag.item.c.refined_iron_nuggets": {
+    "en": "Refined Iron Nuggets",
+    "ja": "精製された鉄ナゲット"
+  },
+  "tag.item.c.refined_iron_plates": {
+    "en": "Refined Iron Plates",
+    "ja": "精製された鉄プレート"
+  },
+  "tag.item.c.rose_gold_blocks": {
+    "en": "Rose Gold Blocks",
+    "ja": "ローズゴールドブロック"
+  },
+  "tag.item.c.rose_gold_ingots": {
+    "en": "Rose Gold Ingots",
+    "ja": "ローズゴールドインゴット"
+  },
+  "tag.item.c.rose_gold_nuggets": {
+    "en": "Rose Gold Nuggets",
+    "ja": "ローズゴールドナゲット"
+  },
+  "tag.item.c.rubies": {
+    "en": "Rubies",
+    "ja": "ルビー"
+  },
+  "tag.item.c.ruby_blocks": {
+    "en": "Ruby Blocks",
+    "ja": "ルビーブロック"
+  },
+  "tag.item.c.ruby_dusts": {
+    "en": "Ruby Dusts",
+    "ja": "ルビーの粉"
+  },
+  "tag.item.c.ruby_ores": {
+    "en": "Ruby Ores",
+    "ja": "ルビー鉱石"
+  },
+  "tag.item.c.ruby_plates": {
+    "en": "Ruby Plates",
+    "ja": "ルビープレート"
+  },
+  "tag.item.c.ruby_small_dusts": {
+    "en": "Ruby Small Dusts",
+    "ja": "小さなルビーの粉"
+  },
+  "tag.item.c.salad_ingredients": {
+    "en": "Salad Ingredients",
+    "ja": "サラダ材料"
+  },
+  "tag.item.c.salad_ingredients.cabbage": {
+    "en": "Cabbage Salad Ingredients",
+    "ja": "キャベツサラダ材料"
+  },
+  "tag.item.c.saltpeter_dusts": {
+    "en": "Saltpeter Dusts",
+    "ja": "硝石の粉"
+  },
+  "tag.item.c.saltpeter_small_dusts": {
+    "en": "Saltpeter Small Dusts",
+    "ja": "小さな硝石の粉"
+  },
+  "tag.item.c.sapphire_blocks": {
+    "en": "Sapphire Blocks",
+    "ja": "サファイアブロック"
+  },
+  "tag.item.c.sapphire_dusts": {
+    "en": "Sapphire Dusts",
+    "ja": "サファイアの粉"
+  },
+  "tag.item.c.sapphire_ores": {
+    "en": "Sapphire Ores",
+    "ja": "サファイア鉱石"
+  },
+  "tag.item.c.sapphire_plates": {
+    "en": "Sapphire Plates",
+    "ja": "サファイアプレート"
+  },
+  "tag.item.c.sapphire_small_dusts": {
+    "en": "Sapphire Small Dusts",
+    "ja": "小さなサファイアの粉"
+  },
+  "tag.item.c.sapphires": {
+    "en": "Sapphires",
+    "ja": "サファイア"
+  },
+  "tag.item.c.saw_dusts": {
+    "en": "Saw Dusts",
+    "ja": "ノコギリの粉"
+  },
+  "tag.item.c.saw_small_dusts": {
+    "en": "Saw Small Dusts",
+    "ja": "小さなノコギリの粉"
+  },
+  "tag.item.c.screwdrivers": {
+    "en": "Screwdrivers",
+    "ja": "ドライバー"
+  },
+  "tag.item.c.seeds.cabbage": {
+    "en": "Cabbage Seeds",
+    "ja": "キャベツ種"
+  },
+  "tag.item.c.seeds.rice": {
+    "en": "Rice Seeds",
+    "ja": "米種"
+  },
+  "tag.item.c.seeds.tomato": {
+    "en": "Tomato Seeds",
+    "ja": "トマト種"
+  },
+  "tag.item.c.sheldonite_ores": {
+    "en": "Sheldonite Ores",
+    "ja": "シェルドン鉱鉱石"
+  },
+  "tag.item.c.silica_glass_panes": {
+    "en": "Silica Glass Panes",
+    "ja": "シリカガラス板ガラス"
+  },
+  "tag.item.c.silicon": {
+    "en": "Silicon",
+    "ja": "シリコン"
+  },
+  "tag.item.c.silicon_plates": {
+    "en": "Silicon Plates",
+    "ja": "シリコンプレート"
+  },
+  "tag.item.c.silver_blocks": {
+    "en": "Silver Blocks",
+    "ja": "銀ブロック"
+  },
+  "tag.item.c.silver_dusts": {
+    "en": "Silver Dusts",
+    "ja": "銀の粉"
+  },
+  "tag.item.c.silver_ingots": {
+    "en": "Silver Ingots",
+    "ja": "銀インゴット"
+  },
+  "tag.item.c.silver_nuggets": {
+    "en": "Silver Nuggets",
+    "ja": "銀ナゲット"
+  },
+  "tag.item.c.silver_ores": {
+    "en": "Silver Ores",
+    "ja": "銀鉱石"
+  },
+  "tag.item.c.silver_plates": {
+    "en": "Silver Plates",
+    "ja": "銀プレート"
+  },
+  "tag.item.c.slimeball.blood": {
+    "en": "Blood Slimeballs",
+    "ja": "血スライムボール"
+  },
+  "tag.item.c.slimeball.earth": {
+    "en": "Earth Slimeballs",
+    "ja": "大地スライムボール"
+  },
+  "tag.item.c.slimeball.ender": {
+    "en": "Ender Slimeballs",
+    "ja": "エンダースライムボール"
+  },
+  "tag.item.c.slimeball.ichor": {
+    "en": "Ichor Slimeballs",
+    "ja": "イコルスライムボール"
+  },
+  "tag.item.c.slimeball.sky": {
+    "en": "Sky Slimeballs",
+    "ja": "空スライムボール"
+  },
+  "tag.item.c.slimesteel_blocks": {
+    "en": "Slimesteel Blocks",
+    "ja": "スライムスチールブロック"
+  },
+  "tag.item.c.slimesteel_ingots": {
+    "en": "Slimesteel Ingots",
+    "ja": "スライムスチールインゴット"
+  },
+  "tag.item.c.slimesteel_nuggets": {
+    "en": "Slimesteel Nuggets",
+    "ja": "スライムスチールナゲット"
+  },
+  "tag.item.c.small_corals_blue": {
+    "en": "Small Corals Blue",
+    "ja": "小さなサンゴ青"
+  },
+  "tag.item.c.small_corals_dead": {
+    "en": "Small Corals Dead",
+    "ja": "小さなサンゴ枯れた"
+  },
+  "tag.item.c.small_corals_pink": {
+    "en": "Small Corals Pink",
+    "ja": "小さなサンゴピンク"
+  },
+  "tag.item.c.small_corals_purple": {
+    "en": "Small Corals Purple",
+    "ja": "小さなサンゴ紫"
+  },
+  "tag.item.c.small_corals_red": {
+    "en": "Small Corals Red",
+    "ja": "小さなサンゴ赤"
+  },
+  "tag.item.c.small_corals_yellow": {
+    "en": "Small Corals Yellow",
+    "ja": "小さなサンゴ黄色"
+  },
+  "tag.item.c.sodalite_dusts": {
+    "en": "Sodalite Dusts",
+    "ja": "方ソーダ石の粉"
+  },
+  "tag.item.c.sodalite_ores": {
+    "en": "Sodalite Ores",
+    "ja": "方ソーダ石鉱石"
+  },
+  "tag.item.c.sodalite_small_dusts": {
+    "en": "Sodalite Small Dusts",
+    "ja": "小さな方ソーダ石の粉"
+  },
+  "tag.item.c.soulsteel_blocks": {
+    "en": "Soulsteel Blocks",
+    "ja": "ソウルスチールブロック"
+  },
+  "tag.item.c.soulsteel_ingots": {
+    "en": "Soulsteel Ingots",
+    "ja": "ソウルスチールインゴット"
+  },
+  "tag.item.c.soulsteel_nuggets": {
+    "en": "Soulsteel Nuggets",
+    "ja": "ソウルスチールナゲット"
+  },
+  "tag.item.c.spessartine_dusts": {
+    "en": "Spessartine Dusts",
+    "ja": "スペサルティンの粉"
+  },
+  "tag.item.c.spessartine_small_dusts": {
+    "en": "Spessartine Small Dusts",
+    "ja": "小さなスペサルティンの粉"
+  },
+  "tag.item.c.sphalerite_dusts": {
+    "en": "Sphalerite Dusts",
+    "ja": "閃亜鉛鉱の粉"
+  },
+  "tag.item.c.sphalerite_ores": {
+    "en": "Sphalerite Ores",
+    "ja": "閃亜鉛鉱鉱石"
+  },
+  "tag.item.c.sphalerite_small_dusts": {
+    "en": "Sphalerite Small Dusts",
+    "ja": "小さな閃亜鉛鉱の粉"
+  },
+  "tag.item.c.sponges": {
+    "en": "Sponges",
+    "ja": "スポンジ"
+  },
+  "tag.item.c.steel_blocks": {
+    "en": "Steel Blocks",
+    "ja": "鋼ブロック"
+  },
+  "tag.item.c.steel_boots": {
+    "en": "Steel Boots",
+    "ja": "鋼ブーツ"
+  },
+  "tag.item.c.steel_chestplates": {
+    "en": "Steel Chestplates",
+    "ja": "鋼チェストプレート"
+  },
+  "tag.item.c.steel_dusts": {
+    "en": "Steel Dusts",
+    "ja": "鋼の粉"
+  },
+  "tag.item.c.steel_helmets": {
+    "en": "Steel Helmets",
+    "ja": "鋼ヘルメット"
+  },
+  "tag.item.c.steel_ingots": {
+    "en": "Steel Ingots",
+    "ja": "鋼インゴット"
+  },
+  "tag.item.c.steel_leggings": {
+    "en": "Steel Leggings",
+    "ja": "鋼レギンス"
+  },
+  "tag.item.c.steel_nuggets": {
+    "en": "Steel Nuggets",
+    "ja": "鋼ナゲット"
+  },
+  "tag.item.c.steel_plates": {
+    "en": "Steel Plates",
+    "ja": "鋼プレート"
+  },
+  "tag.item.c.steel_small_dusts": {
+    "en": "Steel Small Dusts",
+    "ja": "小さな鋼の粉"
+  },
+  "tag.item.c.sulfur_dusts": {
+    "en": "Sulfur Dusts",
+    "ja": "硫黄の粉"
+  },
+  "tag.item.c.sulfur_small_dusts": {
+    "en": "Sulfur Small Dusts",
+    "ja": "小さな硫黄の粉"
+  },
+  "tag.item.c.sulfurs": {
+    "en": "Sulfurs",
+    "ja": "硫黄"
+  },
+  "tag.item.c.tin_blocks": {
+    "en": "Tin Blocks",
+    "ja": "錫ブロック"
+  },
+  "tag.item.c.tin_dusts": {
+    "en": "Tin Dusts",
+    "ja": "錫の粉"
+  },
+  "tag.item.c.tin_ingots": {
+    "en": "Tin Ingots",
+    "ja": "錫インゴット"
+  },
+  "tag.item.c.tin_nuggets": {
+    "en": "Tin Nuggets",
+    "ja": "錫ナゲット"
+  },
+  "tag.item.c.tin_ores": {
+    "en": "Tin Ores",
+    "ja": "錫鉱石"
+  },
+  "tag.item.c.tin_plates": {
+    "en": "Tin Plates",
+    "ja": "錫プレート"
+  },
+  "tag.item.c.titanium_blocks": {
+    "en": "Titanium Blocks",
+    "ja": "チタンブロック"
+  },
+  "tag.item.c.titanium_dusts": {
+    "en": "Titanium Dusts",
+    "ja": "チタンの粉"
+  },
+  "tag.item.c.titanium_ingots": {
+    "en": "Titanium Ingots",
+    "ja": "チタンインゴット"
+  },
+  "tag.item.c.titanium_nuggets": {
+    "en": "Titanium Nuggets",
+    "ja": "チタンナゲット"
+  },
+  "tag.item.c.titanium_plates": {
+    "en": "Titanium Plates",
+    "ja": "チタンプレート"
+  },
+  "tag.item.c.titanium_small_dusts": {
+    "en": "Titanium Small Dusts",
+    "ja": "小さなチタンの粉"
+  },
+  "tag.item.c.tools.knives": {
+    "en": "Knives",
+    "ja": "ナイフ"
+  },
+  "tag.item.c.tools.scythe": {
+    "en": "Scythes",
+    "ja": "大鎌"
+  },
+  "tag.item.c.tungsten_blocks": {
+    "en": "Tungsten Blocks",
+    "ja": "タングステンブロック"
+  },
+  "tag.item.c.tungsten_dusts": {
+    "en": "Tungsten Dusts",
+    "ja": "タングステンの粉"
+  },
+  "tag.item.c.tungsten_ingots": {
+    "en": "Tungsten Ingots",
+    "ja": "タングステンインゴット"
+  },
+  "tag.item.c.tungsten_nuggets": {
+    "en": "Tungsten Nuggets",
+    "ja": "タングステンナゲット"
+  },
+  "tag.item.c.tungsten_ores": {
+    "en": "Tungsten Ores",
+    "ja": "タングステン鉱石"
+  },
+  "tag.item.c.tungsten_plates": {
+    "en": "Tungsten Plates",
+    "ja": "タングステンプレート"
+  },
+  "tag.item.c.tungsten_small_dusts": {
+    "en": "Tungsten Small Dusts",
+    "ja": "小さなタングステンの粉"
+  },
+  "tag.item.c.tungstensteel_blocks": {
+    "en": "Tungstensteel Blocks",
+    "ja": "タングステンスチールブロック"
+  },
+  "tag.item.c.tungstensteel_ingots": {
+    "en": "Tungstensteel Ingots",
+    "ja": "タングステンスチールインゴット"
+  },
+  "tag.item.c.tungstensteel_nuggets": {
+    "en": "Tungstensteel Nuggets",
+    "ja": "タングステンスチールナゲット"
+  },
+  "tag.item.c.tungstensteel_plates": {
+    "en": "Tungstensteel Plates",
+    "ja": "タングステンスチールプレート"
+  },
+  "tag.item.c.uvarovite_dusts": {
+    "en": "Uvarovite Dusts",
+    "ja": "ウバロバイトの粉"
+  },
+  "tag.item.c.uvarovite_small_dusts": {
+    "en": "Uvarovite Small Dusts",
+    "ja": "小さなウバロバイトの粉"
+  },
+  "tag.item.c.vegetables": {
+    "en": "Vegetables",
+    "ja": "野菜"
+  },
+  "tag.item.c.vegetables.beetroot": {
+    "en": "Beetroot Vegetables",
+    "ja": "ビートルート野菜"
+  },
+  "tag.item.c.vegetables.carrot": {
+    "en": "Carrot Vegetables",
+    "ja": "ニンジン野菜"
+  },
+  "tag.item.c.vegetables.onion": {
+    "en": "Onion Vegetables",
+    "ja": "タマネギ野菜"
+  },
+  "tag.item.c.vegetables.potato": {
+    "en": "Potato Vegetables",
+    "ja": "ジャガイモ野菜"
+  },
+  "tag.item.c.vegetables.tomato": {
+    "en": "Tomato Vegetables",
+    "ja": "トマト野菜"
+  },
+  "tag.item.c.wither_bones": {
+    "en": "Wither Bones",
+    "ja": "ウィザー骨"
+  },
+  "tag.item.c.wood_plates": {
+    "en": "Wood Plates",
+    "ja": "木材プレート"
+  },
+  "tag.item.c.wooden_barrels": {
+    "en": "Wooden Barrels",
+    "ja": "木製の樽"
+  },
+  "tag.item.c.wooden_rods": {
+    "en": "Wooden Rods",
+    "ja": "木製の棒"
+  },
+  "tag.item.c.workbench": {
+    "en": "Workbench",
+    "ja": "作業台"
+  },
+  "tag.item.c.workbenches": {
+    "en": "Workbenches",
+    "ja": "作業台"
+  },
+  "tag.item.c.yellow_garnet_blocks": {
+    "en": "Yellow Garnet Blocks",
+    "ja": "黄色ガーネットブロック"
+  },
+  "tag.item.c.yellow_garnet_dusts": {
+    "en": "Yellow Garnet Dusts",
+    "ja": "黄色ガーネットの粉"
+  },
+  "tag.item.c.yellow_garnet_gems": {
+    "en": "Yellow Garnet Gems",
+    "ja": "黄色ガーネット宝石"
+  },
+  "tag.item.c.yellow_garnet_plates": {
+    "en": "Yellow Garnet Plates",
+    "ja": "黄色ガーネットプレート"
+  },
+  "tag.item.c.yellow_garnet_small_dusts": {
+    "en": "Yellow Garnet Small Dusts",
+    "ja": "小さな黄色ガーネットの粉"
+  },
+  "tag.item.c.zinc_blocks": {
+    "en": "Zinc Blocks",
+    "ja": "亜鉛ブロック"
+  },
+  "tag.item.c.zinc_dusts": {
+    "en": "Zinc Dusts",
+    "ja": "亜鉛の粉"
+  },
+  "tag.item.c.zinc_ingots": {
+    "en": "Zinc Ingots",
+    "ja": "亜鉛インゴット"
+  },
+  "tag.item.c.zinc_nuggets": {
+    "en": "Zinc Nuggets",
+    "ja": "亜鉛ナゲット"
+  },
+  "tag.item.c.zinc_plates": {
+    "en": "Zinc Plates",
+    "ja": "亜鉛プレート"
+  },
+  "tag.item.c.zinc_small_dusts": {
+    "en": "Zinc Small Dusts",
+    "ja": "小さな亜鉛の粉"
+  },
+  "tag.item.create.upright_on_belt": {
+    "en": "Upright on Belt",
+    "ja": "直立のの上にベルト"
+  },
+  "tag.item.dehydration.hydrating_drinks": {
+    "en": "Hydrating Drinks",
+    "ja": "水分補給の飲み物"
+  },
+  "tag.item.dehydration.hydrating_food": {
+    "en": "Hydrating Food",
+    "ja": "水分補給の食料"
+  },
+  "tag.item.dehydration.hydrating_stew": {
+    "en": "Hydrating Stew",
+    "ja": "水分補給のシチュー"
+  },
+  "tag.item.farmersdelight.cabbage_roll_ingredients": {
+    "en": "Cabbage Roll Ingredients",
+    "ja": "キャベツロール材料"
+  },
+  "tag.item.farmersdelight.cabinets": {
+    "en": "Cabinets",
+    "ja": "キャビネット"
+  },
+  "tag.item.farmersdelight.cabinets.wooden": {
+    "en": "Wooden Cabinets",
+    "ja": "木製のキャビネット"
+  },
+  "tag.item.farmersdelight.canvas_signs": {
+    "en": "Canvas Signs",
+    "ja": "キャンバス看板"
+  },
+  "tag.item.farmersdelight.comfort_foods": {
+    "en": "Comfort Foods",
+    "ja": "快適度食料"
+  },
+  "tag.item.farmersdelight.offhand_equipment": {
+    "en": "Offhand Equipment",
+    "ja": "オフハンド装備"
+  },
+  "tag.item.farmersdelight.straw_harvesters": {
+    "en": "Straw Harvesters",
+    "ja": "藁収穫機"
+  },
+  "tag.item.farmersdelight.wild_crops": {
+    "en": "Wild Crops",
+    "ja": "野生の作物"
+  },
+  "tag.item.farmersdelight.wolf_prey": {
+    "en": "Wolf Prey",
+    "ja": "オオカミ獲物"
+  },
+  "tag.item.indrev.coolers": {
+    "en": "Industrial Revolution Coolers",
+    "ja": "工業用のリボリューションクーラー"
+  },
+  "tag.item.reborncore.water_explosion": {
+    "en": "Water Explosion",
+    "ja": "水爆発"
+  },
+  "tag.item.tconstruct.anvil_metal": {
+    "en": "Anvil Metal",
+    "ja": "金床金属"
+  },
+  "tag.item.tconstruct.bloodshroom_logs": {
+    "en": "Bloodshroom Logs",
+    "ja": "ブラッドシュルーム原木"
+  },
+  "tag.item.tconstruct.casts": {
+    "en": "Casts",
+    "ja": "鋳型"
+  },
+  "tag.item.tconstruct.casts.empty.basin": {
+    "en": "Empty Basin Casts",
+    "ja": "空の盆地鋳型"
+  },
+  "tag.item.tconstruct.casts.empty.table": {
+    "en": "Empty Table Casts",
+    "ja": "空のテーブル鋳型"
+  },
+  "tag.item.tconstruct.casts.gold": {
+    "en": "Gold Casts",
+    "ja": "金鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use": {
+    "en": "Multi-use Casts",
+    "ja": "複数回使用鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.bow_grip": {
+    "en": "Multi-use Bow Grip Casts",
+    "ja": "複数回使用弓グリップ鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.bow_limb": {
+    "en": "Multi-use Bow Limb Casts",
+    "ja": "複数回使用弓脚部鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.broad_axe_head": {
+    "en": "Multi-use Broad Axe Head Casts",
+    "ja": "複数回使用ブロード斧頭鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.broad_blade": {
+    "en": "Multi-use Broad Blade Casts",
+    "ja": "複数回使用ブロード刃鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.coin": {
+    "en": "Multi-use Coin Casts",
+    "ja": "複数回使用コイン鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.gear": {
+    "en": "Multi-use Gear Casts",
+    "ja": "複数回使用歯車鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.gem": {
+    "en": "Multi-use Gem Casts",
+    "ja": "複数回使用宝石鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.hammer_head": {
+    "en": "Multi-use Hammer Head Casts",
+    "ja": "複数回使用ハンマー頭鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.ingot": {
+    "en": "Multi-use Ingot Casts",
+    "ja": "複数回使用インゴット鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.large_plate": {
+    "en": "Multi-use Large Plate Casts",
+    "ja": "複数回使用大きなプレート鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.nugget": {
+    "en": "Multi-use Nugget Casts",
+    "ja": "複数回使用ナゲット鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.pick_head": {
+    "en": "Multi-use Pick Head Casts",
+    "ja": "複数回使用ツルハシ頭鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.plate": {
+    "en": "Multi-use Plate Casts",
+    "ja": "複数回使用プレート鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.repair_kit": {
+    "en": "Multi-use Repair Kit Casts",
+    "ja": "複数回使用修理キット鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.rod": {
+    "en": "Multi-use Rod Casts",
+    "ja": "複数回使用棒鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.round_plate": {
+    "en": "Multi-use Round Plate Casts",
+    "ja": "複数回使用ラウンドプレート鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.small_axe_head": {
+    "en": "Multi-use Small Axe Head Casts",
+    "ja": "複数回使用小さな斧頭鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.small_blade": {
+    "en": "Multi-use Small Blade Casts",
+    "ja": "複数回使用小さな刃鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.tool_binding": {
+    "en": "Multi-use Tool Binding Casts",
+    "ja": "複数回使用道具結合鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.tool_handle": {
+    "en": "Multi-use Tool Handle Casts",
+    "ja": "複数回使用道具柄鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.tough_handle": {
+    "en": "Multi-use Tough Handle Casts",
+    "ja": "複数回使用タフな柄鋳型"
+  },
+  "tag.item.tconstruct.casts.multi_use.wire": {
+    "en": "Multi-use Wire Casts",
+    "ja": "複数回使用配線鋳型"
+  },
+  "tag.item.tconstruct.casts.red_sand": {
+    "en": "Red Sand Casts",
+    "ja": "赤砂鋳型"
+  },
+  "tag.item.tconstruct.casts.sand": {
+    "en": "Sand Casts",
+    "ja": "砂鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use": {
+    "en": "Single-use Casts",
+    "ja": "使い切りの鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.blank": {
+    "en": "Blank Single-use Casts",
+    "ja": "空白使い切りの鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.bow_grip": {
+    "en": "Single-use Bow Grip Casts",
+    "ja": "使い切りの弓グリップ鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.bow_limb": {
+    "en": "Single-use Bow Limb Casts",
+    "ja": "使い切りの弓脚部鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.broad_axe_head": {
+    "en": "Single-use Broad Axe Head Casts",
+    "ja": "使い切りのブロード斧頭鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.broad_blade": {
+    "en": "Single-use Broad Blade Casts",
+    "ja": "使い切りのブロード刃鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.coin": {
+    "en": "Single-use Coin Casts",
+    "ja": "使い切りのコイン鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.gear": {
+    "en": "Single-use Gear Casts",
+    "ja": "使い切りの歯車鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.gem": {
+    "en": "Single-use Gem Casts",
+    "ja": "使い切りの宝石鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.hammer_head": {
+    "en": "Single-use Hammer Head Casts",
+    "ja": "使い切りのハンマー頭鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.ingot": {
+    "en": "Single-use Ingot Casts",
+    "ja": "使い切りのインゴット鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.large_plate": {
+    "en": "Single-use Large Plate Casts",
+    "ja": "使い切りの大きなプレート鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.nugget": {
+    "en": "Single-use Nugget Casts",
+    "ja": "使い切りのナゲット鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.pick_head": {
+    "en": "Single-use Pick Head Casts",
+    "ja": "使い切りのツルハシ頭鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.plate": {
+    "en": "Single-use Plate Casts",
+    "ja": "使い切りのプレート鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.repair_kit": {
+    "en": "Single-use Repair Kit Casts",
+    "ja": "使い切りの修理キット鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.rod": {
+    "en": "Single-use Rod Casts",
+    "ja": "使い切りの棒鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.round_plate": {
+    "en": "Single-use Round Plate Casts",
+    "ja": "使い切りのラウンドプレート鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.small_axe_head": {
+    "en": "Single-use Small Axe Head Casts",
+    "ja": "使い切りの小さな斧頭鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.small_blade": {
+    "en": "Single-use Small Blade Casts",
+    "ja": "使い切りの小さな刃鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.tool_binding": {
+    "en": "Single-use Tool Binding Casts",
+    "ja": "使い切りの道具結合鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.tool_handle": {
+    "en": "Single-use Tool Handle Casts",
+    "ja": "使い切りの道具柄鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.tough_handle": {
+    "en": "Single-use Tough Handle Casts",
+    "ja": "使い切りのタフな柄鋳型"
+  },
+  "tag.item.tconstruct.casts.single_use.wire": {
+    "en": "Single-use Wire Casts",
+    "ja": "使い切りの配線鋳型"
+  },
+  "tag.item.tconstruct.chrysophilite_ores": {
+    "en": "Chrysophilite Ores",
+    "ja": "クリソフィライト鉱石"
+  },
+  "tag.item.tconstruct.congealed_slime": {
+    "en": "Congealed Slime",
+    "ja": "凝固したスライム"
+  },
+  "tag.item.tconstruct.copper_platforms": {
+    "en": "Copper Platforms",
+    "ja": "銅プラットフォーム"
+  },
+  "tag.item.tconstruct.duct_containers": {
+    "en": "Duct Containers",
+    "ja": "ダクトコンテナ"
+  },
+  "tag.item.tconstruct.fireballs": {
+    "en": "Fireballs",
+    "ja": "火球"
+  },
+  "tag.item.tconstruct.foundry": {
+    "en": "Foundry",
+    "ja": "鋳造所"
+  },
+  "tag.item.tconstruct.foundry_bricks": {
+    "en": "Foundry Bricks",
+    "ja": "鋳造所レンガ"
+  },
+  "tag.item.tconstruct.greenheart_logs": {
+    "en": "Greenheart Logs",
+    "ja": "グリーンハート原木"
+  },
+  "tag.item.tconstruct.guides": {
+    "en": "Guides",
+    "ja": "ガイド"
+  },
+  "tag.item.tconstruct.inventory_blacklist": {
+    "en": "Inventory Blacklist",
+    "ja": "インベントリブラックリスト"
+  },
+  "tag.item.tconstruct.modifiable": {
+    "en": "Modifiable",
+    "ja": "改造可能な"
+  },
+  "tag.item.tconstruct.modifiable.aoe": {
+    "en": "Modifiable AoE",
+    "ja": "改造可能な範囲"
+  },
+  "tag.item.tconstruct.modifiable.armor": {
+    "en": "Modifiable Armor",
+    "ja": "改造可能な防具"
+  },
+  "tag.item.tconstruct.modifiable.armor.boots": {
+    "en": "Modifiable Boots",
+    "ja": "改造可能なブーツ"
+  },
+  "tag.item.tconstruct.modifiable.armor.chestplate": {
+    "en": "Modifiable Chestplates",
+    "ja": "改造可能なチェストプレート"
+  },
+  "tag.item.tconstruct.modifiable.armor.held": {
+    "en": "Modifiable Held Armor",
+    "ja": "改造可能な保持中防具"
+  },
+  "tag.item.tconstruct.modifiable.armor.helmets": {
+    "en": "Modifiable Helmets",
+    "ja": "改造可能なヘルメット"
+  },
+  "tag.item.tconstruct.modifiable.armor.leggings": {
+    "en": "Modifiable Leggings",
+    "ja": "改造可能なレギンス"
+  },
+  "tag.item.tconstruct.modifiable.armor.worn": {
+    "en": "Modifiable Worn Amor",
+    "ja": "改造可能な装着中の鎧"
+  },
+  "tag.item.tconstruct.modifiable.durability": {
+    "en": "Modifiable Items with Durability",
+    "ja": "改造可能なアイテムを伴う耐久値"
+  },
+  "tag.item.tconstruct.modifiable.dyeable": {
+    "en": "Modifiable Dyeable Items",
+    "ja": "改造可能な染色可能なアイテム"
+  },
+  "tag.item.tconstruct.modifiable.embellishment.metal": {
+    "en": "Modifiable Items with Metal Embellishment",
+    "ja": "改造可能なアイテムを伴う金属装飾"
+  },
+  "tag.item.tconstruct.modifiable.embellishment.slime": {
+    "en": "Modifiable Items with Slime Embellishment",
+    "ja": "改造可能なアイテムを伴うスライム装飾"
+  },
+  "tag.item.tconstruct.modifiable.harvest": {
+    "en": "Modifiable Harvest Items",
+    "ja": "改造可能な収穫アイテム"
+  },
+  "tag.item.tconstruct.modifiable.harvest.primary": {
+    "en": "Modifiable Primary Harvest Items",
+    "ja": "改造可能な主要な収穫アイテム"
+  },
+  "tag.item.tconstruct.modifiable.harvest.stone": {
+    "en": "Modifiable Stone Harvest Items",
+    "ja": "改造可能な石収穫アイテム"
+  },
+  "tag.item.tconstruct.modifiable.held": {
+    "en": "Modifiable Held Items",
+    "ja": "改造可能な保持中アイテム"
+  },
+  "tag.item.tconstruct.modifiable.interactable": {
+    "en": "Modifiable Interactable Items",
+    "ja": "改造可能な操作可能なアイテム"
+  },
+  "tag.item.tconstruct.modifiable.interactable.armor": {
+    "en": "Modifiable Interactable Armor",
+    "ja": "改造可能な操作可能な防具"
+  },
+  "tag.item.tconstruct.modifiable.interactable.dual": {
+    "en": "Modifiable Interactable Dual-handed Items",
+    "ja": "改造可能な操作可能な両手持ちアイテム"
+  },
+  "tag.item.tconstruct.modifiable.interactable.left": {
+    "en": "Modifiable Interactable Off-handed Items",
+    "ja": "改造可能な操作可能なオフハンド持ちアイテム"
+  },
+  "tag.item.tconstruct.modifiable.interactable.right": {
+    "en": "Modifiable Interactable Main-handed Items",
+    "ja": "改造可能な操作可能なメインハンド持ちアイテム"
+  },
+  "tag.item.tconstruct.modifiable.melee": {
+    "en": "Modifiable Melee Items",
+    "ja": "改造可能な近接アイテム"
+  },
+  "tag.item.tconstruct.modifiable.melee.parry": {
+    "en": "Modifiable Melee Parry Items",
+    "ja": "改造可能な近接パリィアイテム"
+  },
+  "tag.item.tconstruct.modifiable.melee.primary": {
+    "en": "Modifiable Melee Primary Items",
+    "ja": "改造可能な近接主要なアイテム"
+  },
+  "tag.item.tconstruct.modifiable.melee.sword": {
+    "en": "Modifiable Swords",
+    "ja": "改造可能な剣"
+  },
+  "tag.item.tconstruct.modifiable.melee_or_harvest": {
+    "en": "Modifiable Melee or Harvest Items",
+    "ja": "改造可能な近接または収穫アイテム"
+  },
+  "tag.item.tconstruct.modifiable.melee_or_unarmed": {
+    "en": "Modifiable Melee or Unarmed Items",
+    "ja": "改造可能な近接または素手アイテム"
+  },
+  "tag.item.tconstruct.modifiable.multipart": {
+    "en": "Modifiable Multipart Items",
+    "ja": "改造可能なマルチパートアイテム"
+  },
+  "tag.item.tconstruct.modifiable.one_handed": {
+    "en": "Modifiable One-handed Items",
+    "ja": "改造可能な片手持ちアイテム"
+  },
+  "tag.item.tconstruct.modifiable.ranged": {
+    "en": "Modifiable Ranged Items",
+    "ja": "改造可能な遠隔アイテム"
+  },
+  "tag.item.tconstruct.modifiable.ranged.bows": {
+    "en": "Modifiable Bows",
+    "ja": "改造可能な弓"
+  },
+  "tag.item.tconstruct.modifiable.ranged.crossbows": {
+    "en": "Modifiable Crossbows",
+    "ja": "改造可能なクロスボウ"
+  },
+  "tag.item.tconstruct.modifiable.ranged.longbows": {
+    "en": "Modifiable Longbows",
+    "ja": "改造可能なロングボウ"
+  },
+  "tag.item.tconstruct.modifiable.shields": {
+    "en": "Modifiable Shields",
+    "ja": "改造可能な盾"
+  },
+  "tag.item.tconstruct.modifiable.staffs": {
+    "en": "Modifiable Staffs",
+    "ja": "改造可能な杖"
+  },
+  "tag.item.tconstruct.modifiable.unarmed": {
+    "en": "Modifiable Unarmed Items",
+    "ja": "改造可能な素手アイテム"
+  },
+  "tag.item.tconstruct.modifiable.unsalvageable": {
+    "en": "Modifiable Unsalvageable Items",
+    "ja": "改造可能な回収不能なアイテム"
+  },
+  "tag.item.tconstruct.parts": {
+    "en": "Parts",
+    "ja": "パーツ"
+  },
+  "tag.item.tconstruct.patterns": {
+    "en": "Patterns",
+    "ja": "パターン"
+  },
+  "tag.item.tconstruct.patterns.default": {
+    "en": "Default Patterns",
+    "ja": "デフォルトパターン"
+  },
+  "tag.item.tconstruct.patterns.reusable": {
+    "en": "Reusable Patterns",
+    "ja": "再利用可能なパターン"
+  },
+  "tag.item.tconstruct.planklike": {
+    "en": "Plank-like",
+    "ja": "板材状の"
+  },
+  "tag.item.tconstruct.scorched_blocks": {
+    "en": "Scorched Blocks",
+    "ja": "焦げたブロック"
+  },
+  "tag.item.tconstruct.scorched_tanks": {
+    "en": "Scorched Tanks",
+    "ja": "焦げたタンク"
+  },
+  "tag.item.tconstruct.seared_blocks": {
+    "en": "Seared Blocks",
+    "ja": "焼き固められたブロック"
+  },
+  "tag.item.tconstruct.seared_bricks": {
+    "en": "Seared Bricks",
+    "ja": "焼き固められたレンガ"
+  },
+  "tag.item.tconstruct.seared_tanks": {
+    "en": "Seared Tanks",
+    "ja": "焼き固められたタンク"
+  },
+  "tag.item.tconstruct.seeds": {
+    "en": "Seeds",
+    "ja": "種"
+  },
+  "tag.item.tconstruct.skyroot_logs": {
+    "en": "Skyroot Logs",
+    "ja": "スカイルート原木"
+  },
+  "tag.item.tconstruct.slime_block": {
+    "en": "Slime Blocks",
+    "ja": "スライムブロック"
+  },
+  "tag.item.tconstruct.slimeslings": {
+    "en": "Slimeslings",
+    "ja": "スライムスリング"
+  },
+  "tag.item.tconstruct.slimy_grass_seeds": {
+    "en": "Slimy Grass Seeds",
+    "ja": "スライム質の草種"
+  },
+  "tag.item.tconstruct.slimy_leaves": {
+    "en": "Slimy Leaves",
+    "ja": "スライム質の葉"
+  },
+  "tag.item.tconstruct.slimy_logs": {
+    "en": "Slimy Logs",
+    "ja": "スライム質の原木"
+  },
+  "tag.item.tconstruct.slimy_planks": {
+    "en": "Slimy Planks",
+    "ja": "スライム質の板材"
+  },
+  "tag.item.tconstruct.slimy_saplings": {
+    "en": "Slimy Saplings",
+    "ja": "スライム質の苗木"
+  },
+  "tag.item.tconstruct.smeltery": {
+    "en": "Smeltery",
+    "ja": "精錬所"
+  },
+  "tag.item.tconstruct.smeltery_bricks": {
+    "en": "Smeltery Bricks",
+    "ja": "精錬所レンガ"
+  },
+  "tag.item.tconstruct.stoneshields": {
+    "en": "Stoneshields",
+    "ja": "石の盾"
+  },
+  "tag.item.tconstruct.tables": {
+    "en": "Tables",
+    "ja": "テーブル"
+  },
+  "tag.item.tconstruct.tanks": {
+    "en": "Tanks",
+    "ja": "タンク"
+  },
+  "tag.item.tconstruct.wood_variants.logs": {
+    "en": "Log Wood Variants",
+    "ja": "原木木材バリアント"
+  },
+  "tag.item.tconstruct.wood_variants.planks": {
+    "en": "Plank Wood Variants",
+    "ja": "板材木材バリアント"
+  },
+  "tag.item.tconstruct.workstation_rock": {
+    "en": "Workstation Rock",
+    "ja": "作業場岩"
+  },
+  "tag.item.techreborn.calcite_dust_material": {
+    "en": "Calcite Dust Material",
+    "ja": "方解石粉素材"
+  },
+  "tag.item.techreborn.calcite_small_dust_material": {
+    "en": "Calcite Small Dust Material",
+    "ja": "方解石小さな粉素材"
+  },
+  "tag.item.techreborn.dusts": {
+    "en": "Tech Reborn Dusts",
+    "ja": "テックリボーンの粉"
+  },
+  "tag.item.techreborn.gems": {
+    "en": "Tech Reborn Gems",
+    "ja": "テックリボーン宝石"
+  },
+  "tag.item.techreborn.gravel_material": {
+    "en": "Gravel Material",
+    "ja": "砂利素材"
+  },
+  "tag.item.techreborn.ingots": {
+    "en": "Tech Reborn Ingots",
+    "ja": "テックリボーンインゴット"
+  },
+  "tag.item.techreborn.nuggets": {
+    "en": "Tech Reborn Nuggets",
+    "ja": "テックリボーンナゲット"
+  },
+  "tag.item.techreborn.ores": {
+    "en": "Tech Reborn Ores",
+    "ja": "テックリボーン鉱石"
+  },
+  "tag.item.techreborn.plantball_material": {
+    "en": "Tech Reborn Plantball Material",
+    "ja": "テックリボーンプラントボール素材"
+  },
+  "tag.item.techreborn.plates": {
+    "en": "Tech Reborn Plates",
+    "ja": "テックリボーンプレート"
+  },
+  "tag.item.techreborn.raw_metals": {
+    "en": "Tech Reborn Raw Metals",
+    "ja": "テックリボーン生の金属"
+  },
+  "tag.item.techreborn.rubber_logs": {
+    "en": "Tech Reborn Rubber Logs",
+    "ja": "テックリボーンゴム原木"
+  },
+  "tag.item.techreborn.small_dusts": {
+    "en": "Tech Reborn Small Dusts",
+    "ja": "小さなテックリボーンの粉"
+  },
+  "tag.item.techreborn.storage_blocks": {
+    "en": "Tech Reborn Storage Blocks",
+    "ja": "テックリボーンストレージブロック"
+  },
+  "tag.item.techreborn.storage_units": {
+    "en": "Tech Reborn Storage Units",
+    "ja": "テックリボーンストレージユニット"
+  },
+  "tooltip.extra-mod-integrations.techreborn.recipe_power": {
+    "en": "%d E/t",
+    "ja": "%d E/t"
+  },
+  "tooltip.extra-mod-integrations.techreborn.recipe_power.consumed": {
+    "en": "%d E/t Consumed",
+    "ja": "%d E/t 消費"
+  },
+  "tooltip.extra-mod-integrations.techreborn.recipe_power.produced": {
+    "en": "%d E/t Produced",
+    "ja": "%d E/t 生成"
+  },
+  "tooltip.extra-mod-integrations.techreborn.recipe_power_per_bucket": {
+    "en": "%d E/b",
+    "ja": "%d E/バケツ"
+  }
+}

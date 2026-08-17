@@ -1,0 +1,14 @@
+{
+  "item_obliterator.disabled_attacks": {
+    "en": "This item's attacks are disabled.",
+    "ja": "このアイテムでの攻撃は無効化されています。"
+  },
+  "item_obliterator.disabled_interaction": {
+    "en": "This item's interactions are disabled.",
+    "ja": "このアイテムでの操作は無効化されています。"
+  },
+  "item_obliterator.disabled_item": {
+    "en": "This item is disabled",
+    "ja": "このアイテムは無効化されています"
+  }
+}

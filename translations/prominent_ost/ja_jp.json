@@ -1,0 +1,70 @@
+{
+  "item.prominent_ost.music_disc_convergence": {
+    "en": "Music Disc",
+    "ja": "レコード"
+  },
+  "item.prominent_ost.music_disc_convergence.desc": {
+    "en": "Sideralis Music - Convergence (Prominence OST)",
+    "ja": "Sideralis Music - Convergence (Prominence OST)"
+  },
+  "item.prominent_ost.music_disc_dance_of_the_blades_part_1": {
+    "en": "Music Disc",
+    "ja": "レコード"
+  },
+  "item.prominent_ost.music_disc_dance_of_the_blades_part_1.desc": {
+    "en": "Sideralis Music - A Dance of the Blades (Part 1) (Prominence OST)",
+    "ja": "Sideralis Music - A Dance of the Blades (Part 1) (Prominence OST)"
+  },
+  "item.prominent_ost.music_disc_dance_of_the_blades_part_2": {
+    "en": "Music Disc",
+    "ja": "レコード"
+  },
+  "item.prominent_ost.music_disc_dance_of_the_blades_part_2.desc": {
+    "en": "Sideralis Music - A Dance of the Blades (Part 2) (Prominence OST)",
+    "ja": "Sideralis Music - A Dance of the Blades (Part 2) (Prominence OST)"
+  },
+  "item.prominent_ost.music_disc_festivities": {
+    "en": "Music Disc",
+    "ja": "レコード"
+  },
+  "item.prominent_ost.music_disc_festivities.desc": {
+    "en": "Sideralis Music - Prominent Festivities (Prominence OST)",
+    "ja": "Sideralis Music - Prominent Festivities (Prominence OST)"
+  },
+  "item.prominent_ost.music_disc_iv": {
+    "en": "Music Disc",
+    "ja": "レコード"
+  },
+  "item.prominent_ost.music_disc_iv.desc": {
+    "en": "Sideralis Music - IVᓭ⍑ᔑ↸𝙹∴ ╎リ ||ᒷꖎꖎ𝙹∴ (Prominence OST)",
+    "ja": "Sideralis Music - IVᓭ⍑ᔑ↸𝙹∴ ╎リ ||ᒷꖎꖎ𝙹∴ (Prominence OST)"
+  },
+  "item.prominent_ost.music_disc_promordial": {
+    "en": "Music Disc",
+    "ja": "レコード"
+  },
+  "item.prominent_ost.music_disc_promordial.desc": {
+    "en": "Sideralis Music - Promordial (Prominence OST)",
+    "ja": "Sideralis Music - Promordial (Prominence OST)"
+  },
+  "item.prominent_ost.music_disc_time_flows": {
+    "en": "Music Disc",
+    "ja": "レコード"
+  },
+  "item.prominent_ost.music_disc_time_flows.desc": {
+    "en": "Sideralis Music - Time Flows (Prominence OST)",
+    "ja": "Sideralis Music - Time Flows (Prominence OST)"
+  },
+  "item.prominent_ost.music_disc_void_core": {
+    "en": "Music Disc",
+    "ja": "レコード"
+  },
+  "item.prominent_ost.music_disc_void_core.desc": {
+    "en": "Sideralis Music - Void Core (Prominence OST)",
+    "ja": "Sideralis Music - Void Core (Prominence OST)"
+  },
+  "itemGroup.prominent_ost.tab": {
+    "en": "Prominence Original Soundtrack",
+    "ja": "Prominence オリジナルサウンドトラック"
+  }
+}

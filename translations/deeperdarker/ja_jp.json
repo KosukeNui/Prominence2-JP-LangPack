@@ -1,0 +1,1834 @@
+{
+  "advancements.deeperdarker.enter_otherside.description": {
+    "en": "Deep below the bedrock, the darkness awaits",
+    "en_changed": false,
+    "ja": "岩盤の奥底で、闇が待っている。"
+  },
+  "advancements.deeperdarker.enter_otherside.title": {
+    "en": "Below the Bedrock",
+    "en_changed": false,
+    "ja": "岩盤の下"
+  },
+  "advancements.deeperdarker.explore_otherside.description": {
+    "en": "Explore all Otherside biomes",
+    "en_changed": false,
+    "ja": "すべての種類の「向こう側」のバイオームを発見する"
+  },
+  "advancements.deeperdarker.explore_otherside.title": {
+    "en": "Echolocation",
+    "en_changed": false,
+    "ja": "エコーロケーション"
+  },
+  "advancements.deeperdarker.find_ancient_city.description": {
+    "en": "Find an Ancient City",
+    "en_changed": false,
+    "ja": "古代都市を見つける"
+  },
+  "advancements.deeperdarker.find_ancient_city.title": {
+    "en": "A Metropolis of Restless Souls",
+    "en_changed": false,
+    "ja": "落ち着きのない魂の大都市"
+  },
+  "advancements.deeperdarker.find_ancient_temple.description": {
+    "en": "Explore the depths for a temple",
+    "en_changed": false,
+    "ja": "深淵にある寺院を探索する"
+  },
+  "advancements.deeperdarker.find_ancient_temple.title": {
+    "en": "Abyssal Descent",
+    "en_changed": false,
+    "ja": "さらなる深淵へ"
+  },
+  "advancements.deeperdarker.kill_all_sculk_mobs.description": {
+    "en": "Kill one of every Sculk monster",
+    "en_changed": false,
+    "ja": "すべてのスカルク系モンスターを一度は仕留める"
+  },
+  "advancements.deeperdarker.kill_all_sculk_mobs.title": {
+    "en": "Sculk Slayer",
+    "en_changed": false,
+    "ja": "スカルクを狩る者"
+  },
+  "advancements.deeperdarker.kill_warden.description": {
+    "en": "Slay the Warden and take its heart",
+    "en_changed": false,
+    "ja": "ウォーデンを倒し、心臓を捧げさせる"
+  },
+  "advancements.deeperdarker.kill_warden.title": {
+    "en": "Phantom Thief",
+    "en_changed": false,
+    "ja": "怪盗"
+  },
+  "advancements.deeperdarker.obtain_reinforced_echo_shard.description": {
+    "en": "Reinforce an Echo Shard",
+    "en_changed": false,
+    "ja": "残響の欠片を強化する"
+  },
+  "advancements.deeperdarker.obtain_reinforced_echo_shard.title": {
+    "en": "Sculk Engineer",
+    "en_changed": false,
+    "ja": "スカルクエンジニア"
+  },
+  "advancements.deeperdarker.obtain_sculk_transmitter.description": {
+    "en": "Acquire a Sculk Transmitter",
+    "en_changed": false,
+    "ja": "スカルクトランスミッターを入手する"
+  },
+  "advancements.deeperdarker.obtain_sculk_transmitter.title": {
+    "en": "Remote Storage",
+    "en_changed": false,
+    "ja": "リモート倉庫"
+  },
+  "advancements.deeperdarker.obtain_sonorous_staff.description": {
+    "en": "Acquire a Sonorous Staff",
+    "ja": "ソノーラス・スタッフを入手する"
+  },
+  "advancements.deeperdarker.obtain_sonorous_staff.title": {
+    "en": "Noise Complaint",
+    "ja": "騒音苦情"
+  },
+  "advancements.deeperdarker.root.description": {
+    "en": "You feel something pulling you toward the source...",
+    "ja": "何かが発生源へとあなたを引き寄せている気がする..."
+  },
+  "advancements.deeperdarker.root.title": {
+    "en": "Sculk Story",
+    "en_changed": false,
+    "ja": "スカルク物語"
+  },
+  "advancements.deeperdarker.warden_armor.description": {
+    "en": "Protect yourself with a full set of Warden Armor",
+    "en_changed": false,
+    "ja": "頭からつま先までをウォーデンの防具で守る"
+  },
+  "advancements.deeperdarker.warden_armor.title": {
+    "en": "Cover Me with Sculk",
+    "en_changed": false,
+    "ja": "スカルクで私を覆って"
+  },
+  "biome.deeperdarker.blooming_caverns": {
+    "en": "Blooming Caverns",
+    "en_changed": false,
+    "ja": "花咲く洞窟"
+  },
+  "biome.deeperdarker.deeplands": {
+    "en": "Deeplands",
+    "en_changed": false,
+    "ja": "ディープランド"
+  },
+  "biome.deeperdarker.echoing_forest": {
+    "en": "Echoing Forest",
+    "en_changed": false,
+    "ja": "残響する森"
+  },
+  "biome.deeperdarker.overcast_columns": {
+    "en": "Overcast Columns",
+    "en_changed": false,
+    "ja": "陰鬱な柱"
+  },
+  "block.deeperdarker.ancient_vase": {
+    "en": "Ancient Vase",
+    "en_changed": false,
+    "ja": "古代の花瓶"
+  },
+  "block.deeperdarker.bloom_button": {
+    "en": "Bloom Button",
+    "ja": "ブルームのボタン"
+  },
+  "block.deeperdarker.bloom_door": {
+    "en": "Bloom Door",
+    "ja": "ブルームの扉"
+  },
+  "block.deeperdarker.bloom_fence": {
+    "en": "Bloom Fence",
+    "ja": "ブルームのフェンス"
+  },
+  "block.deeperdarker.bloom_fence_gate": {
+    "en": "Bloom Fence Gate",
+    "ja": "ブルームのフェンスゲート"
+  },
+  "block.deeperdarker.bloom_hanging_sign": {
+    "en": "Bloom Hanging Sign",
+    "ja": "ブルームの吊り看板"
+  },
+  "block.deeperdarker.bloom_planks": {
+    "en": "Bloom Planks",
+    "ja": "ブルームの板材"
+  },
+  "block.deeperdarker.bloom_pressure_plate": {
+    "en": "Bloom Pressure Plate",
+    "ja": "ブルームの感圧板"
+  },
+  "block.deeperdarker.bloom_sign": {
+    "en": "Bloom Sign",
+    "ja": "ブルームの看板"
+  },
+  "block.deeperdarker.bloom_slab": {
+    "en": "Bloom Slab",
+    "ja": "ブルームのハーフブロック"
+  },
+  "block.deeperdarker.bloom_stairs": {
+    "en": "Bloom Stairs",
+    "ja": "ブルームの階段"
+  },
+  "block.deeperdarker.bloom_trapdoor": {
+    "en": "Bloom Trapdoor",
+    "ja": "ブルームのトラップドア"
+  },
+  "block.deeperdarker.bloom_wall_hanging_sign": {
+    "en": "Bloom Wall Hanging Sign",
+    "ja": "壁掛けブルームの吊り看板"
+  },
+  "block.deeperdarker.bloom_wall_sign": {
+    "en": "Bloom Wall Sign",
+    "ja": "ブルームの壁掛け看板"
+  },
+  "block.deeperdarker.blooming_moss_block": {
+    "en": "Blooming Moss Block",
+    "en_changed": false,
+    "ja": "花咲くコケブロック"
+  },
+  "block.deeperdarker.blooming_sculk_stone": {
+    "en": "Blooming Sculk Stone",
+    "en_changed": false,
+    "ja": "花開いたスカルクストーン"
+  },
+  "block.deeperdarker.blooming_stem": {
+    "en": "Blooming Stem",
+    "en_changed": false,
+    "ja": "花開いた幹"
+  },
+  "block.deeperdarker.chiseled_gloomslate": {
+    "en": "Chiseled Gloomslate",
+    "en_changed": false,
+    "ja": "模様入りの暗影岩"
+  },
+  "block.deeperdarker.chiseled_sculk_stone": {
+    "en": "Chiseled Sculk Stone",
+    "en_changed": false,
+    "ja": "模様入りのスカルクストーン"
+  },
+  "block.deeperdarker.cobbled_gloomslate": {
+    "en": "Cobbled Gloomslate",
+    "en_changed": false,
+    "ja": "暗影岩の丸石"
+  },
+  "block.deeperdarker.cobbled_gloomslate_slab": {
+    "en": "Cobbled Gloomslate Slab",
+    "en_changed": false,
+    "ja": "暗影岩の丸石のハーフブロック"
+  },
+  "block.deeperdarker.cobbled_gloomslate_stairs": {
+    "en": "Cobbled Gloomslate Stairs",
+    "en_changed": false,
+    "ja": "暗影岩の丸石の階段"
+  },
+  "block.deeperdarker.cobbled_gloomslate_wall": {
+    "en": "Cobbled Gloomslate Wall",
+    "en_changed": false,
+    "ja": "暗影岩の丸石の塀"
+  },
+  "block.deeperdarker.cobbled_sculk_stone": {
+    "en": "Cobbled Sculk Stone",
+    "en_changed": false,
+    "ja": "スカルク丸石"
+  },
+  "block.deeperdarker.cobbled_sculk_stone_slab": {
+    "en": "Cobbled Sculk Stone Slab",
+    "en_changed": false,
+    "ja": "スカルク丸石のハーフブロック"
+  },
+  "block.deeperdarker.cobbled_sculk_stone_stairs": {
+    "en": "Cobbled Sculk Stone Stairs",
+    "en_changed": false,
+    "ja": "スカルク丸石の階段"
+  },
+  "block.deeperdarker.cobbled_sculk_stone_wall": {
+    "en": "Cobbled Sculk Stone Wall",
+    "en_changed": false,
+    "ja": "スカルク丸石の塀"
+  },
+  "block.deeperdarker.crystallized_amber": {
+    "en": "Crystallized Amber",
+    "en_changed": false,
+    "ja": "結晶化した琥珀"
+  },
+  "block.deeperdarker.cut_gloomslate": {
+    "en": "Cut Gloomslate",
+    "en_changed": false,
+    "ja": "切り込み入りの暗影岩"
+  },
+  "block.deeperdarker.cut_gloomslate_slab": {
+    "en": "Cut Gloomslate Slab",
+    "en_changed": false,
+    "ja": "切り込み入りの暗影岩のハーフブロック"
+  },
+  "block.deeperdarker.cut_gloomslate_stairs": {
+    "en": "Cut Gloomslate Stairs",
+    "en_changed": false,
+    "ja": "切り込み入りの暗影岩の階段"
+  },
+  "block.deeperdarker.cut_gloomslate_wall": {
+    "en": "Cut Gloomslate Wall",
+    "en_changed": false,
+    "ja": "切り込み入りの暗影岩の塀"
+  },
+  "block.deeperdarker.cut_sculk_stone": {
+    "en": "Cut Sculk Stone",
+    "en_changed": false,
+    "ja": "切り込み入りのスカルクストーン"
+  },
+  "block.deeperdarker.cut_sculk_stone_slab": {
+    "en": "Cut Sculk Stone Slab",
+    "en_changed": false,
+    "ja": "切り込み入りのスカルクストーンのハーフブロック"
+  },
+  "block.deeperdarker.cut_sculk_stone_stairs": {
+    "en": "Cut Sculk Stone Stairs",
+    "en_changed": false,
+    "ja": "切り込み入りのスカルクストーンの階段"
+  },
+  "block.deeperdarker.cut_sculk_stone_wall": {
+    "en": "Cut Sculk Stone Wall",
+    "en_changed": false,
+    "ja": "切り込み入りのスカルクストーンの塀"
+  },
+  "block.deeperdarker.echo_button": {
+    "en": "Echo Button",
+    "en_changed": false,
+    "ja": "残響のボタン"
+  },
+  "block.deeperdarker.echo_door": {
+    "en": "Echo Door",
+    "en_changed": false,
+    "ja": "残響のドア"
+  },
+  "block.deeperdarker.echo_fence": {
+    "en": "Echo Fence",
+    "en_changed": false,
+    "ja": "残響のフェンス"
+  },
+  "block.deeperdarker.echo_fence_gate": {
+    "en": "Echo Fence Gate",
+    "en_changed": false,
+    "ja": "残響のフェンスゲート"
+  },
+  "block.deeperdarker.echo_hanging_sign": {
+    "en": "Echo Hanging Sign",
+    "en_changed": false,
+    "ja": "残響の吊り看板"
+  },
+  "block.deeperdarker.echo_leaves": {
+    "en": "Echo Leaves",
+    "en_changed": false,
+    "ja": "残響の葉"
+  },
+  "block.deeperdarker.echo_log": {
+    "en": "Echo Log",
+    "en_changed": false,
+    "ja": "残響の原木"
+  },
+  "block.deeperdarker.echo_planks": {
+    "en": "Echo Planks",
+    "en_changed": false,
+    "ja": "残響の板材"
+  },
+  "block.deeperdarker.echo_pressure_plate": {
+    "en": "Echo Pressure Plate",
+    "en_changed": false,
+    "ja": "残響の感圧板"
+  },
+  "block.deeperdarker.echo_sapling": {
+    "en": "Echo Sapling",
+    "en_changed": false,
+    "ja": "残響の苗木"
+  },
+  "block.deeperdarker.echo_sign": {
+    "en": "Echo Sign",
+    "en_changed": false,
+    "ja": "残響の看板"
+  },
+  "block.deeperdarker.echo_slab": {
+    "en": "Echo Slab",
+    "en_changed": false,
+    "ja": "残響のハーフブロック"
+  },
+  "block.deeperdarker.echo_soil": {
+    "en": "Echo Soil",
+    "en_changed": false,
+    "ja": "残響の土"
+  },
+  "block.deeperdarker.echo_stairs": {
+    "en": "Echo Stairs",
+    "en_changed": false,
+    "ja": "残響の階段"
+  },
+  "block.deeperdarker.echo_trapdoor": {
+    "en": "Echo Trapdoor",
+    "en_changed": false,
+    "ja": "残響のトラップドア"
+  },
+  "block.deeperdarker.echo_wall_hanging_sign": {
+    "en": "Echo Wall Hanging Sign",
+    "en_changed": false,
+    "ja": "残響の壁掛け看板"
+  },
+  "block.deeperdarker.echo_wall_sign": {
+    "en": "Echo Wall Sign",
+    "en_changed": false,
+    "ja": "残響の壁掛け看板"
+  },
+  "block.deeperdarker.echo_wood": {
+    "en": "Echo Wood",
+    "en_changed": false,
+    "ja": "残響の木"
+  },
+  "block.deeperdarker.enriched_echo_log": {
+    "en": "Enriched Echo Log",
+    "ja": "エンリッチドエコー原木"
+  },
+  "block.deeperdarker.gloomslate": {
+    "en": "Gloomslate",
+    "en_changed": false,
+    "ja": "暗影岩"
+  },
+  "block.deeperdarker.gloomslate_brick_slab": {
+    "en": "Gloomslate Brick Slab",
+    "en_changed": false,
+    "ja": "暗影岩レンガのハーフブロック"
+  },
+  "block.deeperdarker.gloomslate_brick_stairs": {
+    "en": "Gloomslate Brick Stairs",
+    "en_changed": false,
+    "ja": "暗影岩レンガの階段"
+  },
+  "block.deeperdarker.gloomslate_brick_wall": {
+    "en": "Gloomslate Brick Wall",
+    "en_changed": false,
+    "ja": "暗影岩レンガの塀"
+  },
+  "block.deeperdarker.gloomslate_bricks": {
+    "en": "Gloomslate Bricks",
+    "en_changed": false,
+    "ja": "暗影岩レンガ"
+  },
+  "block.deeperdarker.gloomslate_coal_ore": {
+    "en": "Gloomslate Coal Ore",
+    "en_changed": false,
+    "ja": "暗影岩の石炭鉱石"
+  },
+  "block.deeperdarker.gloomslate_copper_ore": {
+    "en": "Gloomslate Copper Ore",
+    "en_changed": false,
+    "ja": "暗影岩の銅鉱石"
+  },
+  "block.deeperdarker.gloomslate_diamond_ore": {
+    "en": "Gloomslate Diamond Ore",
+    "en_changed": false,
+    "ja": "暗影岩のダイヤモンド鉱石"
+  },
+  "block.deeperdarker.gloomslate_emerald_ore": {
+    "en": "Gloomslate Emerald Ore",
+    "en_changed": false,
+    "ja": "暗影岩のエメラルド鉱石"
+  },
+  "block.deeperdarker.gloomslate_gold_ore": {
+    "en": "Gloomslate Gold Ore",
+    "en_changed": false,
+    "ja": "暗影岩の金鉱石"
+  },
+  "block.deeperdarker.gloomslate_iron_ore": {
+    "en": "Gloomslate Iron Ore",
+    "en_changed": false,
+    "ja": "暗影岩の鉄鉱石"
+  },
+  "block.deeperdarker.gloomslate_lapis_ore": {
+    "en": "Gloomslate Lapis Lazuli Ore",
+    "en_changed": false,
+    "ja": "暗影岩のラピスラズリ鉱石"
+  },
+  "block.deeperdarker.gloomslate_redstone_ore": {
+    "en": "Gloomslate Redstone Ore",
+    "en_changed": false,
+    "ja": "暗影岩のレッドストーン鉱石"
+  },
+  "block.deeperdarker.gloomslate_slab": {
+    "en": "Gloomslate Slab",
+    "en_changed": false,
+    "ja": "暗影岩のハーフブロック"
+  },
+  "block.deeperdarker.gloomslate_stairs": {
+    "en": "Gloomslate Stairs",
+    "en_changed": false,
+    "ja": "暗影岩の階段"
+  },
+  "block.deeperdarker.gloomslate_tile_slab": {
+    "en": "Gloomslate Tile Slab",
+    "en_changed": false,
+    "ja": "暗影岩タイルのハーフブロック"
+  },
+  "block.deeperdarker.gloomslate_tile_stairs": {
+    "en": "Gloomslate Tile Stairs",
+    "en_changed": false,
+    "ja": "暗影岩タイルの階段"
+  },
+  "block.deeperdarker.gloomslate_tile_wall": {
+    "en": "Gloomslate Tile Wall",
+    "en_changed": false,
+    "ja": "暗影岩タイルの塀"
+  },
+  "block.deeperdarker.gloomslate_tiles": {
+    "en": "Gloomslate Tiles",
+    "en_changed": false,
+    "ja": "暗影岩タイル"
+  },
+  "block.deeperdarker.gloomslate_wall": {
+    "en": "Gloomslate Wall",
+    "en_changed": false,
+    "ja": "暗影岩の塀"
+  },
+  "block.deeperdarker.gloomy_cactus": {
+    "en": "Gloomy Cactus",
+    "en_changed": false,
+    "ja": "薄暗いサボテン"
+  },
+  "block.deeperdarker.gloomy_geyser": {
+    "en": "Gloomy Geyser",
+    "en_changed": false,
+    "ja": "薄暗い間欠泉"
+  },
+  "block.deeperdarker.gloomy_grass": {
+    "en": "Gloomy Grass",
+    "en_changed": false,
+    "ja": "薄暗い草"
+  },
+  "block.deeperdarker.gloomy_sculk": {
+    "en": "Gloomy Sculk",
+    "en_changed": false,
+    "ja": "薄暗いスカルク"
+  },
+  "block.deeperdarker.glowing_flowers": {
+    "en": "Glowing Flowers",
+    "en_changed": false,
+    "ja": "発光する花"
+  },
+  "block.deeperdarker.glowing_grass": {
+    "en": "Glowing Grass",
+    "en_changed": false,
+    "ja": "発光する草"
+  },
+  "block.deeperdarker.glowing_roots": {
+    "en": "Glowing Roots",
+    "en_changed": false,
+    "ja": "輝く根"
+  },
+  "block.deeperdarker.glowing_roots_plant": {
+    "en": "Glowing Roots Plant",
+    "en_changed": false,
+    "ja": "輝く根の植物"
+  },
+  "block.deeperdarker.glowing_vines": {
+    "en": "Glowing Vines",
+    "en_changed": false,
+    "ja": "輝くツタ"
+  },
+  "block.deeperdarker.glowing_vines_plant": {
+    "en": "Glowing Vines Plant",
+    "en_changed": false,
+    "ja": "輝くツタの植物"
+  },
+  "block.deeperdarker.ice_lily": {
+    "en": "Ice Lily",
+    "ja": "アイスリリー"
+  },
+  "block.deeperdarker.infested_sculk": {
+    "en": "Infested Sculk",
+    "en_changed": false,
+    "ja": "虫食いスカルク"
+  },
+  "block.deeperdarker.lily_flower": {
+    "en": "Lily Flower",
+    "ja": "リリーフラワー"
+  },
+  "block.deeperdarker.linked": {
+    "en": "Linked transmitter",
+    "en_changed": false,
+    "ja": "接続されたトランスミッター"
+  },
+  "block.deeperdarker.not_found": {
+    "en": "The linked block is missing or unloaded",
+    "en_changed": false,
+    "ja": "接続されたブロックが存在しないか、読み込まれていません"
+  },
+  "block.deeperdarker.not_transmittable": {
+    "en": "Cannot link to block",
+    "en_changed": false,
+    "ja": "ブロックに接続できません"
+  },
+  "block.deeperdarker.otherside_portal": {
+    "en": "Otherside Portal",
+    "en_changed": false,
+    "ja": "向こう側のポータル"
+  },
+  "block.deeperdarker.polished_gloomslate": {
+    "en": "Polished Gloomslate",
+    "en_changed": false,
+    "ja": "磨かれた暗影岩"
+  },
+  "block.deeperdarker.polished_gloomslate_slab": {
+    "en": "Polished Gloomslate Slab",
+    "en_changed": false,
+    "ja": "磨かれた暗影岩のハーフブロック"
+  },
+  "block.deeperdarker.polished_gloomslate_stairs": {
+    "en": "Polished Gloomslate Stairs",
+    "en_changed": false,
+    "ja": "磨かれた暗影岩の階段"
+  },
+  "block.deeperdarker.polished_gloomslate_wall": {
+    "en": "Polished Gloomslate Wall",
+    "en_changed": false,
+    "ja": "磨かれた暗影岩の塀"
+  },
+  "block.deeperdarker.polished_sculk_stone": {
+    "en": "Polished Sculk Stone",
+    "en_changed": false,
+    "ja": "磨かれたスカルクストーン"
+  },
+  "block.deeperdarker.polished_sculk_stone_slab": {
+    "en": "Polished Sculk Stone Slab",
+    "en_changed": false,
+    "ja": "磨かれたスカルクストーンのハーフブロック"
+  },
+  "block.deeperdarker.polished_sculk_stone_stairs": {
+    "en": "Polished Sculk Stone Stairs",
+    "en_changed": false,
+    "ja": "磨かれたスカルクストーンの階段"
+  },
+  "block.deeperdarker.polished_sculk_stone_wall": {
+    "en": "Polished Sculk Stone Wall",
+    "en_changed": false,
+    "ja": "磨かれたスカルクストーンの塀"
+  },
+  "block.deeperdarker.potted_blooming_stem": {
+    "en": "Potted Blooming Stem",
+    "ja": "鉢植えのブルーミングステム"
+  },
+  "block.deeperdarker.potted_echo_sapling": {
+    "en": "Potted Echo Sapling",
+    "en_changed": false,
+    "ja": "植えられた残響の苗木"
+  },
+  "block.deeperdarker.sculk_gleam": {
+    "en": "Sculk Gleam",
+    "en_changed": false,
+    "ja": "きらめくスカルク"
+  },
+  "block.deeperdarker.sculk_grime": {
+    "en": "Sculk Grime",
+    "en_changed": false,
+    "ja": "スカルクグライム"
+  },
+  "block.deeperdarker.sculk_grime_brick_slab": {
+    "en": "Sculk Grime Brick Slab",
+    "en_changed": false,
+    "ja": "スカルクグライムレンガのハーフブロック"
+  },
+  "block.deeperdarker.sculk_grime_brick_stairs": {
+    "en": "Sculk Grime Brick Stairs",
+    "en_changed": false,
+    "ja": "スカルクグライムレンガの階段"
+  },
+  "block.deeperdarker.sculk_grime_brick_wall": {
+    "en": "Sculk Grime Brick Wall",
+    "en_changed": false,
+    "ja": "スカルクグライムレンガの塀"
+  },
+  "block.deeperdarker.sculk_grime_bricks": {
+    "en": "Sculk Grime Bricks",
+    "en_changed": false,
+    "ja": "スカルクグライムレンガ"
+  },
+  "block.deeperdarker.sculk_jaw": {
+    "en": "Sculk Jaw",
+    "en_changed": false,
+    "ja": "スカルクの顎"
+  },
+  "block.deeperdarker.sculk_stone": {
+    "en": "Sculk Stone",
+    "en_changed": false,
+    "ja": "スカルクストーン"
+  },
+  "block.deeperdarker.sculk_stone_brick_slab": {
+    "en": "Sculk Stone Brick Slab",
+    "en_changed": false,
+    "ja": "スカルクストーンレンガのハーフブロック"
+  },
+  "block.deeperdarker.sculk_stone_brick_stairs": {
+    "en": "Sculk Stone Brick Stairs",
+    "en_changed": false,
+    "ja": "スカルクストーンレンガの階段"
+  },
+  "block.deeperdarker.sculk_stone_brick_wall": {
+    "en": "Sculk Stone Brick Wall",
+    "en_changed": false,
+    "ja": "スカルクストーンレンガの塀"
+  },
+  "block.deeperdarker.sculk_stone_bricks": {
+    "en": "Sculk Stone Bricks",
+    "en_changed": false,
+    "ja": "スカルクストーンレンガ"
+  },
+  "block.deeperdarker.sculk_stone_coal_ore": {
+    "en": "Sculk Stone Coal Ore",
+    "en_changed": false,
+    "ja": "スカルクストーン石炭鉱石"
+  },
+  "block.deeperdarker.sculk_stone_copper_ore": {
+    "en": "Sculk Stone Copper Ore",
+    "en_changed": false,
+    "ja": "スカルクストーン銅鉱石"
+  },
+  "block.deeperdarker.sculk_stone_diamond_ore": {
+    "en": "Sculk Stone Diamond Ore",
+    "en_changed": false,
+    "ja": "スカルクストーンダイヤモンド鉱石"
+  },
+  "block.deeperdarker.sculk_stone_emerald_ore": {
+    "en": "Sculk Stone Emerald Ore",
+    "en_changed": false,
+    "ja": "スカルクストーンエメラルド鉱石"
+  },
+  "block.deeperdarker.sculk_stone_gold_ore": {
+    "en": "Sculk Stone Gold Ore",
+    "en_changed": false,
+    "ja": "スカルクストーン金鉱石"
+  },
+  "block.deeperdarker.sculk_stone_iron_ore": {
+    "en": "Sculk Stone Iron Ore",
+    "en_changed": false,
+    "ja": "スカルクストーン鉄鉱石"
+  },
+  "block.deeperdarker.sculk_stone_lapis_ore": {
+    "en": "Sculk Stone Lapis Lazuli Ore",
+    "en_changed": false,
+    "ja": "スカルクストーンラピスラズリ鉱石"
+  },
+  "block.deeperdarker.sculk_stone_redstone_ore": {
+    "en": "Sculk Stone Redstone Ore",
+    "en_changed": false,
+    "ja": "スカルクストーンレッドストーン鉱石"
+  },
+  "block.deeperdarker.sculk_stone_slab": {
+    "en": "Sculk Stone Slab",
+    "en_changed": false,
+    "ja": "スカルクストーンのハーフブロック"
+  },
+  "block.deeperdarker.sculk_stone_stairs": {
+    "en": "Sculk Stone Stairs",
+    "en_changed": false,
+    "ja": "スカルクストーンの階段"
+  },
+  "block.deeperdarker.sculk_stone_tile_slab": {
+    "en": "Sculk Stone Tile Slab",
+    "en_changed": false,
+    "ja": "スカルクストーンタイルのハーフブロック"
+  },
+  "block.deeperdarker.sculk_stone_tile_stairs": {
+    "en": "Sculk Stone Tile Stairs",
+    "en_changed": false,
+    "ja": "スカルクストーンタイルの階段"
+  },
+  "block.deeperdarker.sculk_stone_tile_wall": {
+    "en": "Sculk Stone Tile Wall",
+    "en_changed": false,
+    "ja": "スカルクストーンタイルの塀"
+  },
+  "block.deeperdarker.sculk_stone_tiles": {
+    "en": "Sculk Stone Tiles",
+    "en_changed": false,
+    "ja": "スカルクストーンタイル"
+  },
+  "block.deeperdarker.sculk_stone_wall": {
+    "en": "Sculk Stone Wall",
+    "en_changed": false,
+    "ja": "スカルクストーンの塀"
+  },
+  "block.deeperdarker.sculk_tendrils": {
+    "en": "Sculk Tendrils",
+    "en_changed": false,
+    "ja": "スカルクのつる"
+  },
+  "block.deeperdarker.sculk_tendrils_plant": {
+    "en": "Sculk Tendrils Plant",
+    "en_changed": false,
+    "ja": "スカルクのつるプラント"
+  },
+  "block.deeperdarker.sculk_vines": {
+    "en": "Sculk Vines",
+    "en_changed": false,
+    "ja": "スカルクツタ"
+  },
+  "block.deeperdarker.sculk_vines_plant": {
+    "en": "Sculk Vines Plant",
+    "en_changed": false,
+    "ja": "スカルクツタプラント"
+  },
+  "block.deeperdarker.shattered_head": {
+    "en": "Shattered Head",
+    "ja": "シャッタードの頭"
+  },
+  "block.deeperdarker.shattered_wall_head": {
+    "en": "Shattered Wall Head",
+    "ja": "シャッタードの壁掛けの頭"
+  },
+  "block.deeperdarker.smooth_gloomslate": {
+    "en": "Smooth Gloomslate",
+    "en_changed": false,
+    "ja": "滑らかな暗影岩"
+  },
+  "block.deeperdarker.smooth_gloomslate_slab": {
+    "en": "Smooth Gloomslate Slab",
+    "en_changed": false,
+    "ja": "滑らかな暗影岩のハーフブロック"
+  },
+  "block.deeperdarker.smooth_gloomslate_stairs": {
+    "en": "Smooth Gloomslate Stairs",
+    "en_changed": false,
+    "ja": "滑らかな暗影岩の階段"
+  },
+  "block.deeperdarker.smooth_gloomslate_wall": {
+    "en": "Smooth Gloomslate Wall",
+    "en_changed": false,
+    "ja": "滑らかな暗影岩の塀"
+  },
+  "block.deeperdarker.smooth_sculk_stone": {
+    "en": "Smooth Sculk Stone",
+    "en_changed": false,
+    "ja": "滑らかなスカルクストーン"
+  },
+  "block.deeperdarker.smooth_sculk_stone_slab": {
+    "en": "Smooth Sculk Stone Slab",
+    "en_changed": false,
+    "ja": "滑らかなスカルクストーンのハーフブロック"
+  },
+  "block.deeperdarker.smooth_sculk_stone_stairs": {
+    "en": "Smooth Sculk Stone Stairs",
+    "en_changed": false,
+    "ja": "滑らかなスカルクストーンの階段"
+  },
+  "block.deeperdarker.smooth_sculk_stone_wall": {
+    "en": "Smooth Sculk Stone Wall",
+    "en_changed": false,
+    "ja": "滑らかなスカルクストーンの塀"
+  },
+  "block.deeperdarker.soundproof_glass": {
+    "en": "Soundproof Glass",
+    "ja": "防音ガラス"
+  },
+  "block.deeperdarker.stripped_blooming_stem": {
+    "en": "Stripped Blooming Stem",
+    "ja": "樹皮を剥いだブルーミングステム"
+  },
+  "block.deeperdarker.stripped_echo_log": {
+    "en": "Stripped Echo Log",
+    "en_changed": false,
+    "ja": "樹皮を剥いだ残響の幹"
+  },
+  "block.deeperdarker.stripped_echo_wood": {
+    "en": "Stripped Echo Wood",
+    "en_changed": false,
+    "ja": "樹皮を剥いだ残響の木"
+  },
+  "block.deeperdarker.unlinked": {
+    "en": "Unlinked transmitter",
+    "en_changed": false,
+    "ja": "未接続のトランスミッター"
+  },
+  "death.attack.deeperdarker.bite": {
+    "en": "%s was devoured",
+    "en_changed": false,
+    "ja": "%sは貪られた"
+  },
+  "death.attack.deeperdarker.ring": {
+    "en": "%s was given a deadly case of tinnitus by %s",
+    "en_changed": false,
+    "ja": "%sは%sによって致命的な耳鳴りを与えられました"
+  },
+  "effect.deeperdarker.sculk_affinity": {
+    "en": "Sculk Affinity",
+    "en_changed": false,
+    "ja": "スカルク親和性"
+  },
+  "enchantment.deeperdarker.catalysis": {
+    "en": "Catalysis",
+    "en_changed": false,
+    "ja": "カタリシス"
+  },
+  "enchantment.deeperdarker.catalysis.desc": {
+    "en": "Spreads sculk when mobs are killed.",
+    "en_changed": false,
+    "ja": "モブを倒した時、スカルクを広める"
+  },
+  "enchantment.deeperdarker.sculk_smite": {
+    "en": "Sculk Smite",
+    "en_changed": false,
+    "ja": "スカルク特効"
+  },
+  "enchantment.deeperdarker.sculk_smite.desc": {
+    "en": "Increases damage against sculk mobs such as Shattered and the Warden.",
+    "en_changed": false,
+    "ja": "シャッタードやウォーデン等のスカルク系モブに対するダメージを増加させます。"
+  },
+  "entity.deeperdarker.angler_fish": {
+    "en": "Angler Fish",
+    "ja": "アングラーフィッシュ"
+  },
+  "entity.deeperdarker.boat": {
+    "en": "Boat",
+    "en_changed": false,
+    "ja": "ボート"
+  },
+  "entity.deeperdarker.chest_boat": {
+    "en": "Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きのボート"
+  },
+  "entity.deeperdarker.sculk_centipede": {
+    "en": "Sculk Centipede",
+    "en_changed": false,
+    "ja": "スカルクムカデ"
+  },
+  "entity.deeperdarker.sculk_leech": {
+    "en": "Sculk Leech",
+    "en_changed": false,
+    "ja": "スカルクヒル"
+  },
+  "entity.deeperdarker.sculk_snapper": {
+    "en": "Sculk Snapper",
+    "en_changed": false,
+    "ja": "スカルクスナッパー"
+  },
+  "entity.deeperdarker.shattered": {
+    "en": "Shattered",
+    "en_changed": false,
+    "ja": "シャッタード"
+  },
+  "entity.deeperdarker.shriek_worm": {
+    "en": "Shriek Worm",
+    "en_changed": false,
+    "ja": "シュリークワーム"
+  },
+  "entity.deeperdarker.sludge": {
+    "en": "Sludge",
+    "ja": "スラッジ"
+  },
+  "entity.deeperdarker.stalker": {
+    "en": "Stalker",
+    "en_changed": false,
+    "ja": "ストーカー"
+  },
+  "item.deeperdarker.angler_fish_spawn_egg": {
+    "en": "Angler Fish Spawn Egg",
+    "ja": "アングラーフィッシュのスポーンエッグ"
+  },
+  "item.deeperdarker.black_sculk_transmitter": {
+    "en": "Black Sculk Transmitter",
+    "ja": "黒色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.bloom_berries": {
+    "en": "Bloom Berries",
+    "en_changed": false,
+    "ja": "花開いたベリー"
+  },
+  "item.deeperdarker.bloom_boat": {
+    "en": "Bloom Boat",
+    "ja": "ブルームのボート"
+  },
+  "item.deeperdarker.bloom_chest_boat": {
+    "en": "Bloom Boat with Chest",
+    "ja": "チェスト付きブルームのボート"
+  },
+  "item.deeperdarker.blue_sculk_transmitter": {
+    "en": "Blue Sculk Transmitter",
+    "ja": "青色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.brown_sculk_transmitter": {
+    "en": "Brown Sculk Transmitter",
+    "ja": "茶色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.cyan_sculk_transmitter": {
+    "en": "Cyan Sculk Transmitter",
+    "ja": "空色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.echo_boat": {
+    "en": "Echo Boat",
+    "en_changed": false,
+    "ja": "残響のボート"
+  },
+  "item.deeperdarker.echo_chest_boat": {
+    "en": "Echo Boat with Chest",
+    "en_changed": false,
+    "ja": "チェスト付きの残響のボート"
+  },
+  "item.deeperdarker.gray_sculk_transmitter": {
+    "en": "Gray Sculk Transmitter",
+    "ja": "灰色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.green_sculk_transmitter": {
+    "en": "Green Sculk Transmitter",
+    "ja": "緑色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.grime_ball": {
+    "en": "Grime Ball",
+    "en_changed": false,
+    "ja": "グライムボール"
+  },
+  "item.deeperdarker.grime_brick": {
+    "en": "Grime Brick",
+    "en_changed": false,
+    "ja": "グライムレンガ"
+  },
+  "item.deeperdarker.heart_of_the_deep": {
+    "en": "Heart of the Deep",
+    "en_changed": false,
+    "ja": "深層の心"
+  },
+  "item.deeperdarker.light_blue_sculk_transmitter": {
+    "en": "Light Blue Sculk Transmitter",
+    "ja": "水色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.light_gray_sculk_transmitter": {
+    "en": "Light Gray Sculk Transmitter",
+    "ja": "薄灰色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.lily_flower": {
+    "en": "Lily Flower",
+    "ja": "リリーフラワー"
+  },
+  "item.deeperdarker.lime_sculk_transmitter": {
+    "en": "Lime Sculk Transmitter",
+    "ja": "黄緑色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.magenta_sculk_transmitter": {
+    "en": "Magenta Sculk Transmitter",
+    "ja": "赤紫色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.orange_sculk_transmitter": {
+    "en": "Orange Sculk Transmitter",
+    "ja": "オレンジ色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.perks.dampens_vibrations": {
+    "en": "Dampens Vibrations",
+    "ja": "振動軽減"
+  },
+  "item.deeperdarker.perks.immunity": {
+    "en": "Immunity to:",
+    "ja": "以下への耐性："
+  },
+  "item.deeperdarker.pink_sculk_transmitter": {
+    "en": "Pink Sculk Transmitter",
+    "ja": "ピンク色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.purple_sculk_transmitter": {
+    "en": "Purple Sculk Transmitter",
+    "ja": "紫色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.red_sculk_transmitter": {
+    "en": "Red Sculk Transmitter",
+    "ja": "赤色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.reinforced_echo_shard": {
+    "en": "Reinforced Echo Shard",
+    "en_changed": false,
+    "ja": "補強された残響の欠片"
+  },
+  "item.deeperdarker.resonarium": {
+    "en": "Resonarium",
+    "ja": "レゾナリウム"
+  },
+  "item.deeperdarker.resonarium_axe": {
+    "en": "Resonarium Axe",
+    "ja": "レゾナリウムの斧"
+  },
+  "item.deeperdarker.resonarium_boots": {
+    "en": "Resonarium Boots",
+    "ja": "レゾナリウムのブーツ"
+  },
+  "item.deeperdarker.resonarium_chestplate": {
+    "en": "Resonarium Chestplate",
+    "ja": "レゾナリウムのチェストプレート"
+  },
+  "item.deeperdarker.resonarium_helmet": {
+    "en": "Resonarium Helmet",
+    "ja": "レゾナリウムのヘルメット"
+  },
+  "item.deeperdarker.resonarium_hoe": {
+    "en": "Resonarium Hoe",
+    "ja": "レゾナリウムのクワ"
+  },
+  "item.deeperdarker.resonarium_leggings": {
+    "en": "Resonarium Leggings",
+    "ja": "レゾナリウムのレギンス"
+  },
+  "item.deeperdarker.resonarium_pickaxe": {
+    "en": "Resonarium Pickaxe",
+    "ja": "レゾナリウムのツルハシ"
+  },
+  "item.deeperdarker.resonarium_plate": {
+    "en": "Resonarium Plate",
+    "ja": "レゾナリウムのプレート"
+  },
+  "item.deeperdarker.resonarium_shovel": {
+    "en": "Resonarium Shovel",
+    "ja": "レゾナリウムのシャベル"
+  },
+  "item.deeperdarker.resonarium_sword": {
+    "en": "Resonarium Sword",
+    "ja": "レゾナリウムの剣"
+  },
+  "item.deeperdarker.sculk_bone": {
+    "en": "Sculk Bone",
+    "en_changed": false,
+    "ja": "スカルク骨"
+  },
+  "item.deeperdarker.sculk_centipede_spawn_egg": {
+    "en": "Sculk Centipede Spawn Egg",
+    "en_changed": false,
+    "ja": "スカルクムカデのスポーンエッグ"
+  },
+  "item.deeperdarker.sculk_leech_spawn_egg": {
+    "en": "Sculk Leech Spawn Egg",
+    "en_changed": false,
+    "ja": "スカルクヒルのスポーンエッグ"
+  },
+  "item.deeperdarker.sculk_snapper_spawn_egg": {
+    "en": "Sculk Snapper Spawn Egg",
+    "en_changed": false,
+    "ja": "スカルクスナッパーのスポーンエッグ"
+  },
+  "item.deeperdarker.sculk_transmitter": {
+    "en": "Sculk Transmitter",
+    "en_changed": false,
+    "ja": "スカルクトランスミッター"
+  },
+  "item.deeperdarker.sculk_transmitter.link_confirm": {
+    "en": "Press %s again to link",
+    "ja": "もう一度 %s を押すと接続します"
+  },
+  "item.deeperdarker.sculk_transmitter.unlink_confirm": {
+    "en": "Press %s again to unlink",
+    "ja": "もう一度 %s を押すと接続を解除します"
+  },
+  "item.deeperdarker.shattered_spawn_egg": {
+    "en": "Shattered Spawn Egg",
+    "en_changed": false,
+    "ja": "シャッタードのスポーンエッグ"
+  },
+  "item.deeperdarker.shriek_worm_spawn_egg": {
+    "en": "Shriek Worm Spawn Egg",
+    "en_changed": false,
+    "ja": "シュリークワームのスポーンエッグ"
+  },
+  "item.deeperdarker.sludge_spawn_egg": {
+    "en": "Sludge Spawn Egg",
+    "ja": "スラッジのスポーンエッグ"
+  },
+  "item.deeperdarker.smithing_template.warden_upgrade.additions_slot_description": {
+    "en": "Add Reinforced Echo Shard",
+    "en_changed": false,
+    "ja": "補強された残響の欠片を加える"
+  },
+  "item.deeperdarker.smithing_template.warden_upgrade.applies_to": {
+    "en": "Netherite Equipment",
+    "en_changed": false,
+    "ja": "ネザライト装備"
+  },
+  "item.deeperdarker.smithing_template.warden_upgrade.base_slot_description": {
+    "en": "Add netherite armor, weapon, or tool",
+    "en_changed": false,
+    "ja": "ネザライトの防具か武器、道具を加える"
+  },
+  "item.deeperdarker.smithing_template.warden_upgrade.ingredients": {
+    "en": "Reinforced Echo Shard",
+    "en_changed": false,
+    "ja": "補強された残響の欠片"
+  },
+  "item.deeperdarker.sonorous_staff": {
+    "en": "Sonorous Staff",
+    "en_changed": false,
+    "ja": "響きの杖"
+  },
+  "item.deeperdarker.soul_crystal": {
+    "en": "Soul Crystal",
+    "en_changed": false,
+    "ja": "ソウルクリスタル"
+  },
+  "item.deeperdarker.soul_dust": {
+    "en": "Soul Dust",
+    "en_changed": false,
+    "ja": "ソウルダスト"
+  },
+  "item.deeperdarker.soul_elytra": {
+    "en": "Soul Elytra",
+    "en_changed": false,
+    "ja": "ソウルエリトラ"
+  },
+  "item.deeperdarker.soul_elytra.boost": {
+    "en": "Press %s to Boost",
+    "ja": "%s を押してブースト"
+  },
+  "item.deeperdarker.soul_elytra.boost_disabled": {
+    "en": "Boost disabled",
+    "ja": "ブースト無効"
+  },
+  "item.deeperdarker.stalker_spawn_egg": {
+    "en": "Stalker Spawn Egg",
+    "en_changed": false,
+    "ja": "ストーカーのスポーンエッグ"
+  },
+  "item.deeperdarker.super_sculk_transmitter": {
+    "en": "Super Sculk Transmitter",
+    "ja": "スーパースカルクトランスミッター"
+  },
+  "item.deeperdarker.warden_axe": {
+    "en": "Warden Axe",
+    "en_changed": false,
+    "ja": "ウォーデンの斧"
+  },
+  "item.deeperdarker.warden_backtank": {
+    "en": "Warden Backtank",
+    "ja": "ウォーデンバックタンク"
+  },
+  "item.deeperdarker.warden_backtank.tooltip.behaviour1": {
+    "en": "Provides _Pressurized_ _Air_ to Equipment that requires it.",
+    "ja": "_加圧空気_を必要とする装備に供給する。"
+  },
+  "item.deeperdarker.warden_backtank.tooltip.behaviour2": {
+    "en": "_Collects_ _Pressurized_ _Air_ at a rate depending on the Rotational Speed.",
+    "ja": "回転速度に応じた速度で_加圧空気_を_収集する_。"
+  },
+  "item.deeperdarker.warden_backtank.tooltip.condition1": {
+    "en": "When Worn",
+    "ja": "装着時"
+  },
+  "item.deeperdarker.warden_backtank.tooltip.condition2": {
+    "en": "When placed, Powered by Kinetics",
+    "ja": "設置時、動力で駆動"
+  },
+  "item.deeperdarker.warden_backtank.tooltip.summary": {
+    "en": "A _Wearable_ _Tank_ for carrying Pressurized Air.",
+    "ja": "加圧空気を運ぶための_装着可能な_タンク_。"
+  },
+  "item.deeperdarker.warden_backtank_placeable": {
+    "en": "Warden Backtank Placeable",
+    "ja": "設置可能なウォーデンバックタンク"
+  },
+  "item.deeperdarker.warden_boots": {
+    "en": "Warden Boots",
+    "en_changed": false,
+    "ja": "ウォーデンのブーツ"
+  },
+  "item.deeperdarker.warden_carapace": {
+    "en": "Warden Carapace",
+    "en_changed": false,
+    "ja": "ウォーデンの甲羅"
+  },
+  "item.deeperdarker.warden_chestplate": {
+    "en": "Warden Chestplate",
+    "en_changed": false,
+    "ja": "ウォーデンのチェストプレート"
+  },
+  "item.deeperdarker.warden_diving_boots": {
+    "en": "Warden Diving Boots",
+    "ja": "ウォーデンダイビングブーツ"
+  },
+  "item.deeperdarker.warden_diving_boots.tooltip.behaviour1": {
+    "en": "Wielder _descends_ more _quickly_ in liquids. Grants the ability to _walk_ and _jump_ underwater. Wielder also is no longer affected by _Mechanical_ _Belts_.",
+    "ja": "装着者は液体中で_より速く_沈む_。水中での_歩行_と_ジャンプ_が可能になる。また、_機械式ベルト_の影響を受けなくなる。"
+  },
+  "item.deeperdarker.warden_diving_boots.tooltip.condition1": {
+    "en": "When Worn",
+    "ja": "装着時"
+  },
+  "item.deeperdarker.warden_diving_boots.tooltip.summary": {
+    "en": "A pair of _heavy_ _boots_, allowing for better traversal of the Ocean floor, including Oceans made of Lava.",
+    "ja": "_重い_ブーツ_で、溶岩でできた海も含め、海底の移動を助ける。"
+  },
+  "item.deeperdarker.warden_diving_helmet": {
+    "en": "Warden Diving Helmet",
+    "ja": "ウォーデンダイビングヘルメット"
+  },
+  "item.deeperdarker.warden_diving_helmet.tooltip.behaviour1": {
+    "en": "Provides immunity to _Fire_ and _Lava_, slowly draining _Air Pressure_ from the Backtank. Also grants _improved vision_ in Lava",
+    "ja": "_炎_と_溶岩_への耐性を得るが、バックタンクの_空気圧_がゆっくり減少する。また、溶岩中での_視界が向上する_"
+  },
+  "item.deeperdarker.warden_diving_helmet.tooltip.condition1": {
+    "en": "When Worn (Full set)",
+    "ja": "装着時（フルセット）"
+  },
+  "item.deeperdarker.warden_diving_helmet.tooltip.summary": {
+    "en": "Together with a _Netherite_ or _Warden Backtank_, this can protect you from _extreme heat_. To be effective, _Legs and Feet_ have to be covered in _Netherite_ or _Warden_.",
+    "ja": "_ネザライト_または_ウォーデン_バックタンク_と組み合わせることで、_極限の熱_から身を守れる。効果を発揮するには_脚と足_を_ネザライト_または_ウォーデン_装備で覆う必要がある。"
+  },
+  "item.deeperdarker.warden_helmet": {
+    "en": "Warden Helmet",
+    "en_changed": false,
+    "ja": "ウォーデンのヘルメット"
+  },
+  "item.deeperdarker.warden_hoe": {
+    "en": "Warden Hoe",
+    "en_changed": false,
+    "ja": "ウォーデンのクワ"
+  },
+  "item.deeperdarker.warden_leggings": {
+    "en": "Warden Leggings",
+    "en_changed": false,
+    "ja": "ウォーデンのレギンス"
+  },
+  "item.deeperdarker.warden_pickaxe": {
+    "en": "Warden Pickaxe",
+    "en_changed": false,
+    "ja": "ウォーデンのツルハシ"
+  },
+  "item.deeperdarker.warden_shovel": {
+    "en": "Warden Shovel",
+    "en_changed": false,
+    "ja": "ウォーデンのシャベル"
+  },
+  "item.deeperdarker.warden_sword": {
+    "en": "Warden Sword",
+    "en_changed": false,
+    "ja": "ウォーデンの剣"
+  },
+  "item.deeperdarker.white_sculk_transmitter": {
+    "en": "White Sculk Transmitter",
+    "ja": "白色のスカルクトランスミッター"
+  },
+  "item.deeperdarker.yellow_sculk_transmitter": {
+    "en": "Yellow Sculk Transmitter",
+    "ja": "黄色のスカルクトランスミッター"
+  },
+  "item.minecraft.lingering_potion.effect.long_sculk_affinity": {
+    "en": "Lingering Potion of Sculk Affinity",
+    "en_changed": false,
+    "ja": "スカルク親和性の残留ポーション"
+  },
+  "item.minecraft.lingering_potion.effect.sculk_affinity": {
+    "en": "Lingering Potion of Sculk Affinity",
+    "en_changed": false,
+    "ja": "スカルク親和性の残留ポーション"
+  },
+  "item.minecraft.potion.effect.long_sculk_affinity": {
+    "en": "Potion of Sculk Affinity",
+    "en_changed": false,
+    "ja": "スカルク親和性のポーション"
+  },
+  "item.minecraft.potion.effect.sculk_affinity": {
+    "en": "Potion of Sculk Affinity",
+    "en_changed": false,
+    "ja": "スカルク親和性のポーション"
+  },
+  "item.minecraft.smithing_template": {
+    "en": "Smithing Template",
+    "en_changed": false,
+    "ja": "鍛冶型"
+  },
+  "item.minecraft.splash_potion.effect.long_sculk_affinity": {
+    "en": "Splash Potion of Sculk Affinity",
+    "en_changed": false,
+    "ja": "スカルク親和性のスプラッシュポーション"
+  },
+  "item.minecraft.splash_potion.effect.sculk_affinity": {
+    "en": "Splash Potion of Sculk Affinity",
+    "en_changed": false,
+    "ja": "スカルク親和性のスプラッシュポーション"
+  },
+  "item.minecraft.tipped_arrow.effect.long_sculk_affinity": {
+    "en": "Arrow of Sculk Affinity",
+    "en_changed": false,
+    "ja": "スカルク親和性の矢"
+  },
+  "item.minecraft.tipped_arrow.effect.sculk_affinity": {
+    "en": "Arrow of Sculk Affinity",
+    "en_changed": false,
+    "ja": "スカルク親和性の矢"
+  },
+  "itemGroup.deeperdarker": {
+    "en": "Deeper and Darker",
+    "ja": "Deeper and Darker"
+  },
+  "key.categories.deeperdarker": {
+    "en": "Deeper and Darker",
+    "ja": "Deeper and Darker"
+  },
+  "key.deeperdarker.boost": {
+    "en": "Boost Soul Elytra",
+    "ja": "ソウルエリトラをブースト"
+  },
+  "key.deeperdarker.transmit": {
+    "en": "Use Sculk Transmitter",
+    "ja": "スカルクトランスミッターを使用"
+  },
+  "painting.deeperdarker.abstraction.author": {
+    "en": "Pedro Ricardo",
+    "ja": "Pedro Ricardo"
+  },
+  "painting.deeperdarker.abstraction.title": {
+    "en": "Abstraction",
+    "ja": "抽象"
+  },
+  "painting.deeperdarker.adventure.author": {
+    "en": "Pedro Ricardo",
+    "ja": "Pedro Ricardo"
+  },
+  "painting.deeperdarker.adventure.title": {
+    "en": "Adventure",
+    "ja": "冒険"
+  },
+  "painting.deeperdarker.carrot.author": {
+    "en": "Pedro Ricardo",
+    "ja": "Pedro Ricardo"
+  },
+  "painting.deeperdarker.carrot.title": {
+    "en": "Back to Your Roots",
+    "ja": "原点回帰"
+  },
+  "painting.deeperdarker.clouds.author": {
+    "en": "Pedro Ricardo",
+    "ja": "Pedro Ricardo"
+  },
+  "painting.deeperdarker.clouds.title": {
+    "en": "Clouds",
+    "ja": "雲"
+  },
+  "painting.deeperdarker.echoer.author": {
+    "en": "Pedro Ricardo",
+    "ja": "Pedro Ricardo"
+  },
+  "painting.deeperdarker.echoer.title": {
+    "en": "Echoer",
+    "ja": "エコーアー"
+  },
+  "painting.deeperdarker.millipede.author": {
+    "en": "Pedro Ricardo",
+    "ja": "Pedro Ricardo"
+  },
+  "painting.deeperdarker.millipede.title": {
+    "en": "Millipede",
+    "ja": "ヤスデ"
+  },
+  "painting.deeperdarker.ooze.author": {
+    "en": "Pedro Ricardo",
+    "ja": "Pedro Ricardo"
+  },
+  "painting.deeperdarker.ooze.title": {
+    "en": "Ooze",
+    "ja": "ウーズ"
+  },
+  "subtitles.ambience.otherside_portal.groan": {
+    "en": "The Otherside forebodes",
+    "en_changed": false,
+    "ja": "「向こう側」が予見する"
+  },
+  "subtitles.ambient.otherside.additions": {
+    "en": "Warden dreams",
+    "en_changed": false,
+    "ja": "ウォーデンの夢"
+  },
+  "subtitles.entity.angler_fish.death": {
+    "en": "Angler Fish dies",
+    "ja": "アングラーフィッシュが死ぬ"
+  },
+  "subtitles.entity.angler_fish.flop": {
+    "en": "Angler Fish flops",
+    "ja": "アングラーフィッシュがバタつく"
+  },
+  "subtitles.entity.angler_fish.hurt": {
+    "en": "Angler Fish hurts",
+    "ja": "アングラーフィッシュがダメージを受ける"
+  },
+  "subtitles.entity.leech.hurt": {
+    "en": "Sculk Leech hurts",
+    "en_changed": false,
+    "ja": "スカルクヒルが傷つく"
+  },
+  "subtitles.entity.shattered.ambient": {
+    "en": "Shattered growls",
+    "en_changed": false,
+    "ja": "シャッタードが唸る"
+  },
+  "subtitles.entity.shattered.death": {
+    "en": "Shattered dies",
+    "en_changed": false,
+    "ja": "シャッタードが死ぬ"
+  },
+  "subtitles.entity.shattered.hurt": {
+    "en": "Shattered hurts",
+    "en_changed": false,
+    "ja": "シャッタードが傷つく"
+  },
+  "subtitles.entity.shattered.notice": {
+    "en": "Shattered takes notice",
+    "ja": "シャッタードが気づく"
+  },
+  "subtitles.entity.shriek_worm.ambient": {
+    "en": "Shriek Worm cries",
+    "en_changed": false,
+    "ja": "シュリークワームが鳴く"
+  },
+  "subtitles.entity.shriek_worm.death": {
+    "en": "Shriek Worm dies",
+    "en_changed": false,
+    "ja": "シュリークワームが死ぬ"
+  },
+  "subtitles.entity.shriek_worm.hurt": {
+    "en": "Shriek Worm hurts",
+    "en_changed": false,
+    "ja": "シュリークワームが傷つく"
+  },
+  "subtitles.entity.sludge.death": {
+    "en": "Sludge dies",
+    "ja": "スラッジが死ぬ"
+  },
+  "subtitles.entity.sludge.hurt": {
+    "en": "Sludge hurts",
+    "ja": "スラッジがダメージを受ける"
+  },
+  "subtitles.entity.sludge.squish": {
+    "en": "Sludge squishes",
+    "ja": "スラッジがぐちゃっと音を立てる"
+  },
+  "subtitles.entity.snapper.ambient": {
+    "en": "Sculk Snapper breathes",
+    "en_changed": false,
+    "ja": "スカルクスナッパーが呼吸する"
+  },
+  "subtitles.entity.snapper.bite": {
+    "en": "Sculk Snapper bites",
+    "en_changed": false,
+    "ja": "スカルクスナッパーが噛みつく"
+  },
+  "subtitles.entity.snapper.hurt": {
+    "en": "Sculk Snapper hurts",
+    "en_changed": false,
+    "ja": "スカルクスナッパーが傷つく"
+  },
+  "subtitles.entity.snapper.sniff": {
+    "en": "Sculk Snapper sniffs",
+    "en_changed": false,
+    "ja": "スカルクスナッパーが鼻息を立てる"
+  },
+  "subtitles.entity.stalker.ambient": {
+    "en": "Stalker chirps",
+    "en_changed": false,
+    "ja": "ストーカーが鳴く"
+  },
+  "subtitles.entity.stalker.death": {
+    "en": "Stalker dies",
+    "en_changed": false,
+    "ja": "ストーカーが死ぬ"
+  },
+  "subtitles.entity.stalker.hurt": {
+    "en": "Stalker hurts",
+    "en_changed": false,
+    "ja": "ストーカーが傷つく"
+  },
+  "subtitles.entity.stalker.notice": {
+    "en": "Stalker takes notice",
+    "ja": "ストーカーが気づく"
+  },
+  "subtitles.item.sonorous_staff.sonic_boom": {
+    "en": "Sonorous Staff booms",
+    "ja": "ソノーラス・スタッフが轟音を鳴らす"
+  },
+  "subtitles.item.transmitter.error": {
+    "en": "Transmitter fails",
+    "en_changed": false,
+    "ja": "トランスミッター　失敗"
+  },
+  "subtitles.item.transmitter.link": {
+    "en": "Transmitter links",
+    "en_changed": false,
+    "ja": "トランスミッター　接続"
+  },
+  "subtitles.item.transmitter.open": {
+    "en": "Transmitter transmits",
+    "en_changed": false,
+    "ja": "トランスミッター　送信"
+  },
+  "subtitles.item.transmitter.unlink": {
+    "en": "Transmitter unlinks",
+    "en_changed": false,
+    "ja": "トランスミッター　未接続"
+  },
+  "tag.item.deeperdarker.blooming_stems": {
+    "en": "Blooming Stems",
+    "ja": "ブルーミングステム"
+  },
+  "tag.item.deeperdarker.dampens_vibrations": {
+    "en": "Dampens Vibrations",
+    "ja": "振動軽減"
+  },
+  "tag.item.deeperdarker.echo_logs": {
+    "en": "Echo Logs",
+    "ja": "エコー原木"
+  },
+  "tag.item.deeperdarker.paintings": {
+    "en": "Paintings",
+    "ja": "絵画"
+  },
+  "tag.item.deeperdarker.scutes": {
+    "en": "Scutes",
+    "ja": "スキュート"
+  },
+  "text.config.deeperdarker.category.client": {
+    "en": "Client",
+    "en_changed": false,
+    "ja": "クライアント側"
+  },
+  "text.config.deeperdarker.category.server": {
+    "en": "Server",
+    "en_changed": false,
+    "ja": "サーバー側"
+  },
+  "text.config.deeperdarker.option.client.changePhantomTextures": {
+    "en": "Change Phantom Textures",
+    "en_changed": false,
+    "ja": "ファントムのテクスチャを変える"
+  },
+  "text.config.deeperdarker.option.client.changePhantomTextures.tooltip": {
+    "en": "Determines if Phantoms should have a\ndifferent texture in the Deeplands.",
+    "ja": "ファントムがディープランズで異なるテクスチャを持つかどうかを決定します。"
+  },
+  "text.config.deeperdarker.option.client.paintingFix": {
+    "en": "Fix Ancient Paintings",
+    "ja": "古代の絵画を修正"
+  },
+  "text.config.deeperdarker.option.client.paintingFix.tooltip": {
+    "en": "Fixes desync that happens upon placing ancient\npaintings in places where they do not fit.",
+    "ja": "収まらない場所に古代の絵画を設置した際に発生する同期ずれを修正します。"
+  },
+  "text.config.deeperdarker.option.client.renderWardenHelmetHorns": {
+    "en": "Render Warden Helmet Horns",
+    "en_changed": false,
+    "ja": "ウォーデンのヘルメットの角を描画"
+  },
+  "text.config.deeperdarker.option.client.renderWardenHelmetHorns.tooltip": {
+    "en": "Determines if the horns in the Warden\nHelmet should be rendered.",
+    "ja": "ウォーデンヘルメットの角を描画するかどうかを決定します。"
+  },
+  "text.config.deeperdarker.option.client.sculkTransmitterLinkCooldownSeconds": {
+    "en": "Sculk Transmitter Cooldown",
+    "ja": "スカルクトランスミッターのクールダウン"
+  },
+  "text.config.deeperdarker.option.client.sculkTransmitterLinkCooldownSeconds.tooltip": {
+    "en": "Measured in seconds. The cooldown to unlink or\nlink an already linked Sculk Transmitter.",
+    "ja": "秒単位で測定されます。既に接続されているスカルクトランスミッターの接続解除・接続にかかるクールダウンです。"
+  },
+  "text.config.deeperdarker.option.client.wardenHeartPulses": {
+    "en": "Heart of the Deep Pulses",
+    "en_changed": false,
+    "ja": "深層の心の鼓動"
+  },
+  "text.config.deeperdarker.option.client.wardenHeartPulses.tooltip": {
+    "en": "Determines if the Heart of the Deep should\nemit a random pulsing sound.",
+    "ja": "深淵の心臓がランダムに脈動音を発するかどうかを決定します。"
+  },
+  "text.config.deeperdarker.option.server.generatedPortalHeight": {
+    "en": "Generated Portal Height",
+    "en_changed": false,
+    "ja": "生成されたポータルの高さ"
+  },
+  "text.config.deeperdarker.option.server.generatedPortalHeight.tooltip": {
+    "en": "The height of Otherside portals generated when\ntraveling through dimensions and no portal is\navailable. Making this too large may cause problems.",
+    "ja": "ディメンション間を移動する際にポータルが存在せず自動生成される場合の、アザーサイドポータルの高さです。大きくしすぎると問題が発生する場合があります。"
+  },
+  "text.config.deeperdarker.option.server.generatedPortalWidth": {
+    "en": "Generated Portal Width",
+    "en_changed": false,
+    "ja": "生成されたポータルの幅"
+  },
+  "text.config.deeperdarker.option.server.generatedPortalWidth.tooltip": {
+    "en": "The width of Otherside portals generated when\ntraveling through dimensions and no portal is\navailable. Making this too large may cause problems.",
+    "ja": "ディメンション間を移動する際にポータルが存在せず自動生成される場合の、アザーサイドポータルの幅です。大きくしすぎると問題が発生する場合があります。"
+  },
+  "text.config.deeperdarker.option.server.geyserLaunchVelocity": {
+    "en": "Gloomy Geyser Launch Velocity",
+    "en_changed": false,
+    "ja": "薄暗い間欠泉の発射速度"
+  },
+  "text.config.deeperdarker.option.server.geyserLaunchVelocity.tooltip": {
+    "en": "Defines the velocity applied when a player is\nlaunched by a Gloomy Geyser.",
+    "ja": "プレイヤーがグルーミーガイザーによって打ち上げられる際に適用される速度を定義します。"
+  },
+  "text.config.deeperdarker.option.server.geysersApplySlowFalling": {
+    "en": "Geysers Apply Slow Falling",
+    "en_changed": false,
+    "ja": "間欠泉による落下速度低下の付与"
+  },
+  "text.config.deeperdarker.option.server.geysersApplySlowFalling.tooltip": {
+    "en": "Determines if stepping on a Gloomy Geyser\ngrants the player Slow Falling.",
+    "ja": "グルーミーガイザーを踏んだプレイヤーに落下速度低下を付与するかどうかを決定します。"
+  },
+  "text.config.deeperdarker.option.server.portalMaxHeight": {
+    "en": "Maximum Portal Height",
+    "en_changed": false,
+    "ja": "ポータルの最大高度"
+  },
+  "text.config.deeperdarker.option.server.portalMaxHeight.tooltip": {
+    "en": "Defines the maximum height (not counting the\nframe) for an Otherside portal to be valid.",
+    "ja": "アザーサイドポータルが有効と判定される最大の高さ（フレームを除く）を定義します。"
+  },
+  "text.config.deeperdarker.option.server.portalMaxSearchHeight": {
+    "en": "Maximum Portal Search Height",
+    "en_changed": false,
+    "ja": "ポータルの最大生成高度"
+  },
+  "text.config.deeperdarker.option.server.portalMaxSearchHeight.tooltip": {
+    "en": "Defines the highest Y coordinate to search to\ngenerate an Otherside portal. We recommend\nthat you set this to a value greater than or\nequal to 0 and less than or equal to (126 - the\ngenerated portal's height).",
+    "ja": "アザーサイドポータルを生成するために探索する最も高いY座標を定義します。0以上かつ（126 - 生成されるポータルの高さ）以下の値に設定することを推奨します。"
+  },
+  "text.config.deeperdarker.option.server.portalMaxWidth": {
+    "en": "Maximum Portal Width",
+    "en_changed": false,
+    "ja": "ポータルの最大幅"
+  },
+  "text.config.deeperdarker.option.server.portalMaxWidth.tooltip": {
+    "en": "Defines the maximum width (not counting the\nframe) for an Otherside portal to be valid.",
+    "ja": "アザーサイドポータルが有効と判定される最大の幅（フレームを除く）を定義します。"
+  },
+  "text.config.deeperdarker.option.server.portalMinHeight": {
+    "en": "Minimum Portal Height",
+    "en_changed": false,
+    "ja": "ポータルの最小高度"
+  },
+  "text.config.deeperdarker.option.server.portalMinHeight.tooltip": {
+    "en": "Defines the minimum height (not counting the\nframe) for an Otherside portal to be valid.",
+    "ja": "アザーサイドポータルが有効と判定される最小の高さ（フレームを除く）を定義します。"
+  },
+  "text.config.deeperdarker.option.server.portalMinSearchHeight": {
+    "en": "Minimum Portal Search Height",
+    "en_changed": false,
+    "ja": "ポータルの最小生成高度"
+  },
+  "text.config.deeperdarker.option.server.portalMinSearchHeight.tooltip": {
+    "en": "Defines the lowest Y coordinate to search to\ngenerate an Otherside portal. We recommend\nthat you set this to a value greater than or\nequal to 0 and less than the maximum portal\nsearch height.",
+    "ja": "アザーサイドポータルを生成するために探索する最も低いY座標を定義します。0以上かつ最大探索高さ未満の値に設定することを推奨します。"
+  },
+  "text.config.deeperdarker.option.server.portalMinWidth": {
+    "en": "Minimum Portal Width",
+    "en_changed": false,
+    "ja": "ポータルの最小幅"
+  },
+  "text.config.deeperdarker.option.server.portalMinWidth.tooltip": {
+    "en": "Defines the minimum width (not counting the\nframe) for an Otherside portal to be valid.",
+    "ja": "アザーサイドポータルが有効と判定される最小の幅（フレームを除く）を定義します。"
+  },
+  "text.config.deeperdarker.option.server.sculkLeechesFromAncientVaseChance": {
+    "en": "Sculk Leech Spawn Chance",
+    "en_changed": false,
+    "ja": "スカルクヒルの出現確立"
+  },
+  "text.config.deeperdarker.option.server.sculkLeechesFromAncientVaseChance.tooltip": {
+    "en": "Defines the chance of Sculk Leeches spawning\nfrom an Ancient Vase if the setting above ends up\nbeing true. If a mob should spawn and this\nsetting ends up being false, a Stalker will spawn.",
+    "ja": "上記の設定が有効な場合に、古代の壺からスカルクリーチがスポーンする確率を定義します。Mobがスポーンすべきでこの設定が無効な場合、代わりにストーカーがスポーンします。"
+  },
+  "text.config.deeperdarker.option.server.snapperDropLimit": {
+    "en": "Sculk Snapper Drop Limit",
+    "ja": "スカルクスナッパーのドロップ上限"
+  },
+  "text.config.deeperdarker.option.server.snapperDropLimit.tooltip": {
+    "en": "Determines the maximum amount of books dropped\nby each Sculk Snapper. Set to -1 for infinite books.",
+    "ja": "各スカルクスナッパーがドロップする本の最大数を決定します。-1に設定すると無制限になります。"
+  },
+  "text.config.deeperdarker.option.server.sonorousStaffCooldown": {
+    "en": "Sonorous Staff Cooldown",
+    "ja": "ソノーラス・スタッフのクールダウン"
+  },
+  "text.config.deeperdarker.option.server.sonorousStaffCooldown.tooltip": {
+    "en": "Determines the cooldown of the Sonorous Staff\nbefore the player can use it again.",
+    "ja": "プレイヤーが再び使用できるようになるまでのソノーラス・スタッフのクールダウンを決定します。"
+  },
+  "text.config.deeperdarker.option.server.sonorousStaffDamage": {
+    "en": "Sonorous Staff Damage",
+    "ja": "ソノーラス・スタッフのダメージ"
+  },
+  "text.config.deeperdarker.option.server.sonorousStaffDamage.tooltip": {
+    "en": "Determines the damage of the Sonorous Staff's sonic\nboom.",
+    "ja": "ソノーラス・スタッフのソニックブームのダメージを決定します。"
+  },
+  "text.config.deeperdarker.option.server.sonorousStaffKnockback": {
+    "en": "Sonorous Staff Knockback",
+    "ja": "ソノーラス・スタッフのノックバック"
+  },
+  "text.config.deeperdarker.option.server.sonorousStaffKnockback.tooltip": {
+    "en": "Determines the knockback of the Sonorous Staff's\nsonic boom applied to living entities.",
+    "ja": "ソノーラス・スタッフのソニックブームが生物エンティティに与えるノックバックを決定します。"
+  },
+  "text.config.deeperdarker.option.server.sonorousStaffRange": {
+    "en": "Sonorous Staff Range",
+    "ja": "ソノーラス・スタッフの範囲"
+  },
+  "text.config.deeperdarker.option.server.sonorousStaffRange.tooltip": {
+    "en": "Determines the range of the Sonorous Staff's sonic\nboom.",
+    "ja": "ソノーラス・スタッフのソニックブームの範囲を決定します。"
+  },
+  "text.config.deeperdarker.option.server.soulElytraBoostStrength": {
+    "en": "Soul Elytra Boost Strength",
+    "ja": "ソウルエリトラのブースト強度"
+  },
+  "text.config.deeperdarker.option.server.soulElytraBoostStrength.tooltip": {
+    "en": "Determines the strength of the boost provided\nwhen boosting with Soul Elytra.",
+    "ja": "ソウルエリトラでブーストする際に得られる推進力の強さを決定します。"
+  },
+  "text.config.deeperdarker.option.server.soulElytraCooldown": {
+    "en": "Soul Elytra Cooldown",
+    "ja": "ソウルエリトラのクールダウン"
+  },
+  "text.config.deeperdarker.option.server.soulElytraCooldown.tooltip": {
+    "en": "Determines the cooldown of the boost provided when\nboosting with Soul Elytra. Set to -1 to disable boost.",
+    "ja": "ソウルエリトラでブーストする際のクールダウンを決定します。-1に設定するとブーストが無効になります。"
+  },
+  "text.config.deeperdarker.option.server.spawnSomethingFromAncientVaseChance": {
+    "en": "Ancient Vase Mob Spawn Chance",
+    "en_changed": false,
+    "ja": "古代の花瓶からのモブ出現確立"
+  },
+  "text.config.deeperdarker.option.server.spawnSomethingFromAncientVaseChance.tooltip": {
+    "en": "Defines the chance of a mob (Stalker or\nSculk Leech) spawning from an Ancient Vase.",
+    "ja": "古代の壺からMob（ストーカーまたはスカルクリーチ）がスポーンする確率を定義します。"
+  },
+  "text.config.deeperdarker.title": {
+    "en": "Deeper and Darker",
+    "ja": "Deeper and Darker"
+  },
+  "tooltips.deeperdarker.ice_lily.flowerless": {
+    "en": "Flowerless",
+    "ja": "花なし"
+  },
+  "tooltips.deeperdarker.sculk_transmitter.linked": {
+    "en": "Linked to %1$s",
+    "en_changed": false,
+    "ja": "%1$s　に接続"
+  },
+  "tooltips.deeperdarker.sculk_transmitter.location": {
+    "en": "Located at %1$s, %2$s, %3$s",
+    "en_changed": false,
+    "ja": "%1$s, %2$s, %3$s　に位置"
+  },
+  "tooltips.deeperdarker.sculk_transmitter.location_advanced": {
+    "en": "Dimension: %s",
+    "ja": "ディメンション: %s"
+  },
+  "tooltips.deeperdarker.sculk_transmitter.not_linked": {
+    "en": "Unlinked",
+    "en_changed": false,
+    "ja": "未接続"
+  },
+  "upgrade.deeperdarker.warden_upgrade": {
+    "en": "Warden Upgrade",
+    "en_changed": false,
+    "ja": "ウォーデン・アップグレード"
+  }
+}

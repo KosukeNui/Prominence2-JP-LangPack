@@ -1,0 +1,34 @@
+{
+  "button.howto": {
+    "en": "Open guide",
+    "ja": "ガイドを開く"
+  },
+  "button.stopremind": {
+    "en": "Stop showing",
+    "ja": "今後表示しない"
+  },
+  "warning.32bit": {
+    "en": "You're using 32bit java on a 64bit system, please install 64bit java.",
+    "ja": "64bitシステムで32bit版Javaを使用しています。64bit版Javaをインストールしてください。"
+  },
+  "warning.overrecommended": {
+    "en": "More memory allocated(%s mb) than recommended for your system, recommended is: %s mb.\n",
+    "ja": "お使いのシステムの推奨量より多くのメモリ(%s mb)が割り当てられています。推奨量: %s mb。\n"
+  },
+  "warning.recommendedbelowmin": {
+    "en": "Recommended %s for your system is lower than the required minimum of %s mb for this pack. You may experience issues like frequent stutters.\n",
+    "ja": "お使いのシステムへの推奨量%sは、このパックに必要な最小メモリ%s mbを下回っています。頻繁なカクつき等の問題が発生する可能性があります。\n"
+  },
+  "warning.toolow": {
+    "en": "Less memory allocated(%s mb) than recommended for this pack, minimum is: %s mb. Recommended amount for your system is:  %s mb.\n",
+    "ja": "このパックの推奨量より少ないメモリ(%s mb)が割り当てられています。最小量: %s mb。お使いのシステムへの推奨量: %s mb。\n"
+  },
+  "warning.toomuch": {
+    "en": "More memory allocated(%s mb) than recommended for this pack, maximum is: %s mb.Recommended amount for your system is: %s mb.\n",
+    "ja": "このパックの推奨量より多くのメモリ(%s mb)が割り当てられています。最大量: %s mb。お使いのシステムへの推奨量: %s mb。\n"
+  },
+  "warning.underrecommended": {
+    "en": "Less memory allocated(%s mb) than recommended for your system, recommended is: %s mb.\n",
+    "ja": "お使いのシステムの推奨量より少ないメモリ(%s mb)が割り当てられています。推奨量: %s mb。\n"
+  }
+}

@@ -1,0 +1,1130 @@
+{
+  "entity_model_features.config.animate_once": {
+    "en": "Animate models once per entity",
+    "ja": "エンティティごとにモデルを1回だけアニメーションさせる"
+  },
+  "entity_model_features.config.animate_once.tooltip": {
+    "en": "On by default\nthis setting makes it so entity models will animate only once per each entity rendered\nthis will be entirely normal in game however mobs visible in\n inventory screens may flicker weirdly\n especially if it represents a real mob in the world you can already see",
+    "ja": "デフォルトでオン\nこの設定は、描画される各エンティティに対してエンティティモデルが1回だけアニメーションするようにします。\nゲーム内では通常問題ありませんが、インベントリ画面に表示されるMobは、\n特にすでにワールド内で見えている実際のMobを表している場合、\n不自然にちらつくことがあります"
+  },
+  "entity_model_features.config.armor_hack": {
+    "en": "Armor copies custom animations",
+    "ja": "防具がカスタムアニメーションをコピーする"
+  },
+  "entity_model_features.config.armor_hack.tooltip": {
+    "en": "In 1.21.9+ armor no longer naturally copies the custom animations of the base model, this replicates that old behaviour.",
+    "ja": "1.21.9以降、防具はベースモデルのカスタムアニメーションを自動的にコピーしなくなりました。この設定は以前の挙動を再現します。"
+  },
+  "entity_model_features.config.debug": {
+    "en": "Debugging",
+    "ja": "デバッグ"
+  },
+  "entity_model_features.config.debug.tooltip": {
+    "en": "Debug options, can be helpful to figure some things out",
+    "ja": "デバッグオプションです。問題の原因究明に役立つことがあります"
+  },
+  "entity_model_features.config.debug_hover": {
+    "en": "Debug render only on hover",
+    "ja": "ホバー中のみデバッグ描画"
+  },
+  "entity_model_features.config.debug_hover.tooltip": {
+    "en": "Makes the above render setting only apply to entity being hovered over by the client.\nI.E. directly looked at by you.",
+    "ja": "上記の描画設定を、クライアントがホバー中のエンティティ（つまり直接見ているエンティティ）にのみ適用します。"
+  },
+  "entity_model_features.config.debug_right_click": {
+    "en": "Show EMF debug data on entity right click",
+    "ja": "エンティティ右クリックでEMFデバッグデータを表示"
+  },
+  "entity_model_features.config.debug_right_click.tooltip": {
+    "en": "If enabled, this will print out EMf debug info into\nthe log and chat when an entity is right clicked.",
+    "ja": "有効にすると、エンティティを右クリックした際にEMFのデバッグ情報をログとチャットに出力します。"
+  },
+  "entity_model_features.config.double_chest_fix": {
+    "en": "Fix double chest model log errors",
+    "ja": "ダブルチェストモデルのログエラーを修正"
+  },
+  "entity_model_features.config.double_chest_fix.tooltip": {
+    "en": "Because the double chest model, 'chest_large.jem', has to be split into 2 half models in the code\nthere can be excessive log spam about the missing left/right half.\nThis option fixes that if enabled and also somewhat fixes animations referring to the opposite side of the chest.\nYou are still highly recommended to keep the left and right half animations separate.\nThis is an option because other mods affecting chest models may potentially have an issue with this.",
+    "ja": "ダブルチェストモデル「chest_large.jem」はコード上2つの半分モデルに分割する必要があるため、\n左/右半分が見つからないという過剰なログスパムが発生することがあります。\nこのオプションを有効にするとこれを修正し、チェストの反対側を参照するアニメーションもある程度修正されます。\nそれでも、左右の半分のアニメーションは分けておくことを強くお勧めします。\nこれがオプションになっているのは、チェストモデルに影響する他のMODがこれと問題を起こす可能性があるためです。"
+  },
+  "entity_model_features.config.ebe_config_modify": {
+    "en": "Enhanced Block Entities (EBE) Mod patch",
+    "ja": "Enhanced Block Entities (EBE) MODパッチ"
+  },
+  "entity_model_features.config.ebe_config_modify.tooltip": {
+    "en": "If enabled, this will allow EMF to modify the EBE Mod's config\nto disable EBE for certain block entities if that\nBlock Entity actually has a custom EMF model loaded.\nEMF cannot automatically re enable these settings afterwards,\n you will have to do that manually if desired.",
+    "ja": "有効にすると、EMFはEBE MODの設定を変更できるようになり、\nそのブロックエンティティに実際にカスタムEMFモデルが読み込まれている場合、\n該当するブロックエンティティのEBEを無効化します。\nEMFはその後これらの設定を自動的に再有効化できないため、\n必要であれば手動で行う必要があります。"
+  },
+  "entity_model_features.config.ebe_warn.1": {
+    "en": "Some EBE mod options have been forcibly disabled by EMF",
+    "ja": "一部のEBE MODオプションがEMFによって強制的に無効化されました"
+  },
+  "entity_model_features.config.ebe_warn.2": {
+    "en": "This happens because a resource-pack is loading a custom model for that block entity",
+    "ja": "これは、リソースパックがそのブロックエンティティ用のカスタムモデルを読み込んでいるために発生します"
+  },
+  "entity_model_features.config.ebe_warn.3": {
+    "en": "Currently disabling these options: ",
+    "ja": "現在無効化されているオプション: "
+  },
+  "entity_model_features.config.ebe_warn.4": {
+    "en": "This can be changed in EMF's model settings",
+    "ja": "これはEMFのモデル設定で変更できます"
+  },
+  "entity_model_features.config.export_rotations": {
+    "en": "Export rotations",
+    "ja": "回転をエクスポート"
+  },
+  "entity_model_features.config.export_rotations.tooltip": {
+    "en": "exported jem models should not include the rotation values as they will inherit these from the vanilla parts\n however some model editors may like to have these values included\n this option will include them in the exported jem files",
+    "ja": "エクスポートされたjemモデルには、バニラパーツから継承されるため\n通常回転値は含まれません。\nただし一部のモデルエディタはこれらの値が含まれていることを好む場合があります。\nこのオプションを有効にすると、エクスポートするjemファイルにこれらの値が含まれます"
+  },
+  "entity_model_features.config.force_models": {
+    "en": "Try to prevent EMF models being overridden",
+    "ja": "EMFモデルの上書きを防ごうとする"
+  },
+  "entity_model_features.config.force_models.tooltip": {
+    "en": "Will try and force entity renderers to use the models set by EMF\n this can override vanilla models changed by other mods\n this wont work with all mods",
+    "ja": "EMFが設定したモデルを使用するようエンティティレンダラーに強制しようとします。\nこれにより他のMODが変更したバニラモデルを上書きできる場合がありますが、\n全てのMODで機能するわけではありません"
+  },
+  "entity_model_features.config.function_explanation.abs": {
+    "en": "abs(x)\nGet the absolute value of a number. Will turn negative numbers positive",
+    "ja": "abs(x)\n数値の絶対値を取得します。負の数を正の数に変換します"
+  },
+  "entity_model_features.config.function_explanation.acos": {
+    "en": "acos(x)\nGet the arc cosine of x",
+    "ja": "acos(x)\nxの逆余弦（アークコサイン）を取得します"
+  },
+  "entity_model_features.config.function_explanation.asin": {
+    "en": "asin(x)\nGet the arc sine of x",
+    "ja": "asin(x)\nxの逆正弦（アークサイン）を取得します"
+  },
+  "entity_model_features.config.function_explanation.atan": {
+    "en": "atan(x)\nGet the arc tangent of x",
+    "ja": "atan(x)\nxの逆正接（アークタンジェント）を取得します"
+  },
+  "entity_model_features.config.function_explanation.atan2": {
+    "en": "atan2(y, x)\nGet the angle between the positive x-axis and the point (x, y)",
+    "ja": "atan2(y, x)\nX軸正方向と点(x, y)の間の角度を取得します"
+  },
+  "entity_model_features.config.function_explanation.between": {
+    "en": "between(x, min, max)\nCheck if a value is between min and max values",
+    "ja": "between(x, min, max)\n値がminとmaxの間にあるかを確認します"
+  },
+  "entity_model_features.config.function_explanation.catch": {
+    "en": "catch(x,c,id)\nWill return x, however if x is NaN or causes some other animation error then c will get returned instead.\nid is optional, if it is added the catch function will print the reason c was used to the game log with this id\nPrimarily intended for animation debugging, if there is a chance something will trigger this you should really be fixing that instead.",
+    "ja": "catch(x,c,id)\nxを返しますが、xがNaNまたは何らかのアニメーションエラーを引き起こす場合は代わりにcが返されます。\nidは任意で、指定するとcが使用された理由をこのidと共にゲームログに出力します。\n主にアニメーションのデバッグを目的としています。何かがこれを発動させる可能性がある場合は、そもそもそれを修正すべきです。"
+  },
+  "entity_model_features.config.function_explanation.catmullrom": {
+    "en": "catmullrom(k, x, y, z, w)\nInterpolates between x and y using the catmull-rom spline function with control points z and w",
+    "ja": "catmullrom(k, x, y, z, w)\n制御点zとwを使い、catmull-romスプライン関数でxとyの間を補間します"
+  },
+  "entity_model_features.config.function_explanation.ceil": {
+    "en": "ceil(x)\nRound x up to the nearest whole number",
+    "ja": "ceil(x)\nxを最も近い整数に切り上げます"
+  },
+  "entity_model_features.config.function_explanation.clamp": {
+    "en": "clamp(x, min, max)\nLimits a number to be between min and max values",
+    "ja": "clamp(x, min, max)\n数値をminとmaxの間に制限します"
+  },
+  "entity_model_features.config.function_explanation.cos": {
+    "en": "cos(x)\nGet the cosine of x",
+    "ja": "cos(x)\nxのコサインを取得します"
+  },
+  "entity_model_features.config.function_explanation.cubicbezier": {
+    "en": "cubicbezier(k, x, y, z, w)\nInterpolates between x and y using the cubic bezier spline function with control points z and w",
+    "ja": "cubicbezier(k, x, y, z, w)\n制御点zとwを使い、3次ベジェスプライン関数でxとyの間を補間します"
+  },
+  "entity_model_features.config.function_explanation.degdiff": {
+    "en": "degdiff(x, y)\nReturns the shortest angular degree difference between two degree values x and y",
+    "ja": "degdiff(x, y)\n2つの度数値xとyの間の最短角度差を度数で返します"
+  },
+  "entity_model_features.config.function_explanation.easeinback": {
+    "en": "easeinback(k, x, y)\nInterpolates between x and y using the ease in back function\n\nexamples here: https://easings.net/",
+    "ja": "easeinback(k, x, y)\nease inのback関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinbounce": {
+    "en": "easeinbounce(k, x, y)\nInterpolates between x and y using the ease in bounce function\n\nexamples here: https://easings.net/",
+    "ja": "easeinbounce(k, x, y)\nease inのbounce関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeincirc": {
+    "en": "easeincirc(k, x, y)\nInterpolates between x and y using the ease in circ function\n\nexamples here: https://easings.net/",
+    "ja": "easeincirc(k, x, y)\nease inのcirc関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeincubic": {
+    "en": "easeincubic(k, x, y)\nInterpolates between x and y using the ease in cubic function\n\nexamples here: https://easings.net/",
+    "ja": "easeincubic(k, x, y)\nease inのcubic関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinelastic": {
+    "en": "easeinelastic(k, x, y)\nInterpolates between x and y using the ease in elastic function\n\nexamples here: https://easings.net/",
+    "ja": "easeinelastic(k, x, y)\nease inのelastic関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinexpo": {
+    "en": "easeinexpo(k, x, y)\nInterpolates between x and y using the ease in expo function\n\nexamples here: https://easings.net/",
+    "ja": "easeinexpo(k, x, y)\nease inのexpo関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinoutback": {
+    "en": "easeinoutback(k, x, y)\nInterpolates between x and y using the ease in and ease out back function\n\nexamples here: https://easings.net/",
+    "ja": "easeinoutback(k, x, y)\nease inとease outのback関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinoutbounce": {
+    "en": "easeinoutbounce(k, x, y)\nInterpolates between x and y using the ease in and ease out bounce function\n\nexamples here: https://easings.net/",
+    "ja": "easeinoutbounce(k, x, y)\nease inとease outのbounce関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinoutcirc": {
+    "en": "easeinoutcirc(k, x, y)\nInterpolates between x and y using the ease in and ease out circ function\n\nexamples here: https://easings.net/",
+    "ja": "easeinoutcirc(k, x, y)\nease inとease outのcirc関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinoutcubic": {
+    "en": "easeinoutcubic(k, x, y)\nInterpolates between x and y using the ease in and ease out cubic function\n\nexamples here: https://easings.net/",
+    "ja": "easeinoutcubic(k, x, y)\nease inとease outのcubic関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinoutelastic": {
+    "en": "easeinoutelastic(k, x, y)\nInterpolates between x and y using the ease in and ease out elastic function\n\nexamples here: https://easings.net/",
+    "ja": "easeinoutelastic(k, x, y)\nease inとease outのelastic関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinoutexpo": {
+    "en": "easeinoutexpo(k, x, y)\nInterpolates between x and y using the ease in and ease out expo function\n\nexamples here: https://easings.net/",
+    "ja": "easeinoutexpo(k, x, y)\nease inとease outのexpo関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinoutquad": {
+    "en": "easeinoutquad(k, x, y)\nInterpolates between x and y using the ease in and ease out quad function\n\nexamples here: https://easings.net/",
+    "ja": "easeinoutquad(k, x, y)\nease inとease outのquad関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinoutquart": {
+    "en": "easeinoutquart(k, x, y)\nInterpolates between x and y using the ease in and ease out quart function\n\nexamples here: https://easings.net/",
+    "ja": "easeinoutquart(k, x, y)\nease inとease outのquart関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinoutquint": {
+    "en": "easeinoutquint(k, x, y)\nInterpolates between x and y using the ease in and ease out quint function\n\nexamples here: https://easings.net/",
+    "ja": "easeinoutquint(k, x, y)\nease inとease outのquint関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinoutsine": {
+    "en": "easeinoutsine(k, x, y)\nInterpolates between x and y using the ease in and ease out sine function\n\nexamples here: https://easings.net/",
+    "ja": "easeinoutsine(k, x, y)\nease inとease outのsine関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinquad": {
+    "en": "easeinquad(k, x, y)\nInterpolates between x and y using the ease in quad function\n\nexamples here: https://easings.net/",
+    "ja": "easeinquad(k, x, y)\nease inのquad関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinquart": {
+    "en": "easeinquart(k, x, y)\nInterpolates between x and y using the ease in quart function\n\nexamples here: https://easings.net/",
+    "ja": "easeinquart(k, x, y)\nease inのquart関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinquint": {
+    "en": "easeinquint(k, x, y)\nInterpolates between x and y using the ease in quint function\n\nexamples here: https://easings.net/",
+    "ja": "easeinquint(k, x, y)\nease inのquint関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeinsine": {
+    "en": "easeinsine(k, x, y)\nInterpolates between x and y using the ease in sine function\n\nexamples here: https://easings.net/",
+    "ja": "easeinsine(k, x, y)\nease inのsine関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeoutback": {
+    "en": "easeoutback(k, x, y)\nInterpolates between x and y using the ease out back function\n\nexamples here: https://easings.net/",
+    "ja": "easeoutback(k, x, y)\nease outのback関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeoutbounce": {
+    "en": "easeoutbounce(k, x, y)\nInterpolates between x and y using the ease out bounce function\n\nexamples here: https://easings.net/",
+    "ja": "easeoutbounce(k, x, y)\nease outのbounce関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeoutcirc": {
+    "en": "easeoutcirc(k, x, y)\nInterpolates between x and y using the ease out circ function\n\nexamples here: https://easings.net/",
+    "ja": "easeoutcirc(k, x, y)\nease outのcirc関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeoutcubic": {
+    "en": "easeoutcubic(k, x, y)\nInterpolates between x and y using the ease out cubic function\n\nexamples here: https://easings.net/",
+    "ja": "easeoutcubic(k, x, y)\nease outのcubic関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeoutelastic": {
+    "en": "easeoutelastic(k, x, y)\nInterpolates between x and y using the ease out elastic function\n\nexamples here: https://easings.net/",
+    "ja": "easeoutelastic(k, x, y)\nease outのelastic関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeoutexpo": {
+    "en": "easeoutexpo(k, x, y)\nInterpolates between x and y using the ease out expo function\n\nexamples here: https://easings.net/",
+    "ja": "easeoutexpo(k, x, y)\nease outのexpo関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeoutquad": {
+    "en": "easeoutquad(k, x, y)\nInterpolates between x and y using the ease out quad function\n\nexamples here: https://easings.net/",
+    "ja": "easeoutquad(k, x, y)\nease outのquad関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeoutquart": {
+    "en": "easeoutquart(k, x, y)\nInterpolates between x and y using the ease out quart function\n\nexamples here: https://easings.net/",
+    "ja": "easeoutquart(k, x, y)\nease outのquart関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeoutquint": {
+    "en": "easeoutquint(k, x, y)\nInterpolates between x and y using the ease out quint function\n\nexamples here: https://easings.net/",
+    "ja": "easeoutquint(k, x, y)\nease outのquint関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.easeoutsine": {
+    "en": "easeoutsine(k, x, y)\nInterpolates between x and y using the ease out sine function\n\nexamples here: https://easings.net/",
+    "ja": "easeoutsine(k, x, y)\nease outのsine関数を使ってxとyの間を補間します\n\n例はこちら: https://easings.net/"
+  },
+  "entity_model_features.config.function_explanation.equals": {
+    "en": "equals(x, y, epsilon)\nCompare two float values with error margin",
+    "ja": "equals(x, y, epsilon)\n誤差範囲を考慮して2つの浮動小数点値を比較します"
+  },
+  "entity_model_features.config.function_explanation.exp": {
+    "en": "exp(x)\nGet e (Euler's constant) raised to the power of x",
+    "ja": "exp(x)\ne（オイラー数）のx乗を取得します"
+  },
+  "entity_model_features.config.function_explanation.floor": {
+    "en": "floor(x)\nRound x down to the nearest whole number",
+    "ja": "floor(x)\nxを最も近い整数に切り捨てます"
+  },
+  "entity_model_features.config.function_explanation.fmod": {
+    "en": "fmod(x, y)\nSimilar to the % operator, but the returned value always has the same sign as the divisor",
+    "ja": "fmod(x, y)\n%演算子に似ていますが、返り値は常に除数と同じ符号になります"
+  },
+  "entity_model_features.config.function_explanation.frac": {
+    "en": "frac(x)\nGet the fractional part of x (what's behind the decimal point)",
+    "ja": "frac(x)\nxの小数部分（小数点以下）を取得します"
+  },
+  "entity_model_features.config.function_explanation.hermite": {
+    "en": "hermite(k, x, y, z, w)\nInterpolates between x and y using the hermite spline function with control points z and w",
+    "ja": "hermite(k, x, y, z, w)\n制御点zとwを使い、エルミートスプライン関数でxとyの間を補間します"
+  },
+  "entity_model_features.config.function_explanation.if": {
+    "en": "if(cond, val, [cond2, val2, ...], val_else)\nSelect a value based one or more conditions",
+    "ja": "if(cond, val, [cond2, val2, ...], val_else)\n1つ以上の条件に基づいて値を選択します"
+  },
+  "entity_model_features.config.function_explanation.ifb": {
+    "en": "if(cond, val, [cond2, val2, ...], val_else)\nSelect a value based one or more conditions\nOnly returns boolean values",
+    "ja": "if(cond, val, [cond2, val2, ...], val_else)\n1つ以上の条件に基づいて値を選択します\n真偽値のみを返します"
+  },
+  "entity_model_features.config.function_explanation.in": {
+    "en": "in(x, val1, val2, ...)\nCheck if a value equals one of several values",
+    "ja": "in(x, val1, val2, ...)\n値が複数の値のいずれかに等しいかを確認します"
+  },
+  "entity_model_features.config.function_explanation.keyframe": {
+    "en": "keyframe(k, a, b, c,...)\nInterpolates smoothly between values based on the current frame 'k' and the keyframes. 'a' is 'k=0', 'b' is 'k=1', 'c' is 'k=2' etc.",
+    "ja": "keyframe(k, a, b, c,...)\n現在のフレーム「k」とキーフレームに基づいて値を滑らかに補間します。「a」がk=0、「b」がk=1、「c」がk=2、というように対応します。"
+  },
+  "entity_model_features.config.function_explanation.keyframeloop": {
+    "en": "keyframeloop(k, a, b, c,...)\nInterpolates smoothly between values based on the current frame 'k' and the keyframes. 'a' is 'k=0', 'b' is 'k=1', 'c' is 'k=2' etc. but loops the animation back to frame 'a' when 'k' is greater than the number of keyframes",
+    "ja": "keyframeloop(k, a, b, c,...)\n現在のフレーム「k」とキーフレームに基づいて値を滑らかに補間します。「a」がk=0、「b」がk=1、「c」がk=2、というように対応しますが、「k」がキーフレーム数を超えるとアニメーションはフレーム「a」にループします"
+  },
+  "entity_model_features.config.function_explanation.lerp": {
+    "en": "lerp(k, x, y)\nLinear interpolation between X and Y",
+    "ja": "lerp(k, x, y)\nXとYの間の線形補間"
+  },
+  "entity_model_features.config.function_explanation.log": {
+    "en": "log(x)\nGet the natural logarithm of x",
+    "ja": "log(x)\nxの自然対数を取得します"
+  },
+  "entity_model_features.config.function_explanation.max": {
+    "en": "max(x, y, ...)\nGet the largest number from a list of numbers",
+    "ja": "max(x, y, ...)\n数値のリストから最大値を取得します"
+  },
+  "entity_model_features.config.function_explanation.min": {
+    "en": "min(x, y ,...)\nGet the smallest number from a list of numbers",
+    "ja": "min(x, y ,...)\n数値のリストから最小値を取得します"
+  },
+  "entity_model_features.config.function_explanation.nbt": {
+    "en": "nbt(x,y)\nBoolean function that returns true if the entity has the NBT tag x matching the query y.\nx is equivalent to what comes after 'nbt.<n>.' in the NBT random property.\ny is equivalent to what comes after the '=' in the NBT random property.\ne.g. 'nbt.1.SleepingX=exists:true' in the NBT property will be 'nbt(SleepingX,exists:true) in the animation function'.",
+    "ja": "nbt(x,y)\nエンティティがNBTタグxを持ち、それがクエリyに一致する場合にtrueを返す真偽値関数です。\nxはNBTランダムプロパティの「nbt.<n>.」の後に来る部分に相当します。\nyはNBTランダムプロパティの「=」の後に来る部分に相当します。\n例：NBTプロパティの「nbt.1.SleepingX=exists:true」は、アニメーション関数では「nbt(SleepingX,exists:true)」になります。"
+  },
+  "entity_model_features.config.function_explanation.pow": {
+    "en": "pow(x, y)\nGet x raised to the power of y",
+    "ja": "pow(x, y)\nxのy乗を取得します"
+  },
+  "entity_model_features.config.function_explanation.print": {
+    "en": "print(id, n, x)\nPrints the value \"x\" every N-th frame",
+    "ja": "print(id, n, x)\nNフレームごとに値「x」を出力します"
+  },
+  "entity_model_features.config.function_explanation.printb": {
+    "en": "printb(id, n, x)\nPrints the boolean value \"x\" every N-th frame",
+    "ja": "printb(id, n, x)\nNフレームごとに真偽値「x」を出力します"
+  },
+  "entity_model_features.config.function_explanation.quadbezier": {
+    "en": "quadbezier(k, x, y, z)\nInterpolates between x and y using the quadratic bezier spline function with control point z",
+    "ja": "quadbezier(k, x, y, z)\n制御点zを使い、2次ベジェスプライン関数でxとyの間を補間します"
+  },
+  "entity_model_features.config.function_explanation.raddiff": {
+    "en": "raddiff(x, y)\nReturns the shortest angular radian difference between two radian values x and y",
+    "ja": "raddiff(x, y)\n2つのラジアン値xとyの間の最短角度差をラジアンで返します"
+  },
+  "entity_model_features.config.function_explanation.random": {
+    "en": "random(seed)\nRandom number from 0 to 1. Providing a seed will always return the same result. The seed is optional",
+    "ja": "random(seed)\n0から1のランダムな数値。seedを指定すると常に同じ結果が返されます。seedは任意です"
+  },
+  "entity_model_features.config.function_explanation.randomb": {
+    "en": "random(seed)\nRandom boolean true|false. Providing a seed will always return the same result. The seed is optional",
+    "ja": "random(seed)\nランダムな真偽値true|false。seedを指定すると常に同じ結果が返されます。seedは任意です"
+  },
+  "entity_model_features.config.function_explanation.round": {
+    "en": "round(x)\nRound x to nearest whole number",
+    "ja": "round(x)\nxを最も近い整数に丸めます"
+  },
+  "entity_model_features.config.function_explanation.signum": {
+    "en": "signum(x)\nGet the sign of x (positive or negative)",
+    "ja": "signum(x)\nxの符号（正または負）を取得します"
+  },
+  "entity_model_features.config.function_explanation.sin": {
+    "en": "sin(x)\nGet the sine of x",
+    "ja": "sin(x)\nxのサインを取得します"
+  },
+  "entity_model_features.config.function_explanation.sqrt": {
+    "en": "sqrt(x)\nGet the square root of x",
+    "ja": "sqrt(x)\nxの平方根を取得します"
+  },
+  "entity_model_features.config.function_explanation.tan": {
+    "en": "tan(x)\nGet the tangent of x",
+    "ja": "tan(x)\nxのタンジェントを取得します"
+  },
+  "entity_model_features.config.function_explanation.todeg": {
+    "en": "todeg(rad)\nConvert radians to degrees",
+    "ja": "todeg(rad)\nラジアンを度に変換します"
+  },
+  "entity_model_features.config.function_explanation.torad": {
+    "en": "torad(deg)\nConvert degrees to radians",
+    "ja": "torad(deg)\n度をラジアンに変換します"
+  },
+  "entity_model_features.config.function_explanation.wrapdeg": {
+    "en": "wrapdeg(x)\nWraps the degree value x to the range -180 to 180 that it matches",
+    "ja": "wrapdeg(x)\n度数値xを-180～180の範囲に一致するようラップします"
+  },
+  "entity_model_features.config.function_explanation.wraprad": {
+    "en": "wraprad(x)\nWraps the radian value x to the range -pi to pi that it matches",
+    "ja": "wraprad(x)\nラジアン値xを-pi～piの範囲に一致するようラップします"
+  },
+  "entity_model_features.config.functions": {
+    "en": "Functions",
+    "ja": "関数"
+  },
+  "entity_model_features.config.functions.explain": {
+    "en": "A list of all the math functions currently registered for use in EMF custom entity model animations.\nEach function will provide more details when clicked on.",
+    "ja": "EMFのカスタムエンティティモデルアニメーションで現在使用可能な全ての数学関数の一覧です。\n各関数をクリックすると詳細が表示されます。"
+  },
+  "entity_model_features.config.general": {
+    "en": "General",
+    "ja": "一般"
+  },
+  "entity_model_features.config.general.tooltip": {
+    "en": "General settings",
+    "ja": "一般設定"
+  },
+  "entity_model_features.config.iris_shadow_skip": {
+    "en": "Skip animating Iris shadow pass",
+    "ja": "Irisのシャドウパスのアニメーションをスキップ"
+  },
+  "entity_model_features.config.iris_shadow_skip.tooltip": {
+    "en": "This will make it so the entity model doesn't animate twice\neach frame for both the render and the iris shadow pass\nthis should always be ON and is only here in case of\nfuture breaking iris api changes",
+    "ja": "これにより、エンティティモデルは各フレームで\n描画パスとIrisのシャドウパスの両方に対して2回アニメーションすることがなくなります。\nこれは常にオンにしておくべきで、将来的なIris APIの破壊的変更に\n備えてここに用意されているだけです"
+  },
+  "entity_model_features.config.large_mob_lod": {
+    "en": "Retain LOD for larger mobs",
+    "ja": "大型Mobに対してLODを維持する"
+  },
+  "entity_model_features.config.large_mob_lod.tooltip": {
+    "en": "If enabled this will reduce the Level of Detail (LOD)\nimpact of the above setting according to the mobs size.\nLarger mobs will have less noticeable skipped frames\nthan smaller mobs",
+    "ja": "有効にすると、上記の設定によるLOD（詳細度）の影響を\nMobのサイズに応じて軽減します。\n大型のMobは小型のMobよりもフレームスキップが\n目立ちにくくなります"
+  },
+  "entity_model_features.config.load_warn.1": {
+    "en": "EMF encountered loading errors",
+    "ja": "EMFで読み込みエラーが発生しました"
+  },
+  "entity_model_features.config.load_warn.2": {
+    "en": "EMF can log these errors again from, models > debug >",
+    "ja": "EMFは models > debug > からこれらのエラーを再度ログに出力できます"
+  },
+  "entity_model_features.config.load_warn.3": {
+    "en": "Check your log or EMF settings for details",
+    "ja": "詳細はログまたはEMF設定を確認してください"
+  },
+  "entity_model_features.config.load_warn.title": {
+    "en": "Log all loading errors again",
+    "ja": "全ての読み込みエラーを再度ログに出力"
+  },
+  "entity_model_features.config.load_warn.title2": {
+    "en": "Log all loading errors again (with stacktrace)",
+    "ja": "全ての読み込みエラーを再度ログに出力（スタックトレース付き）"
+  },
+  "entity_model_features.config.load_warn.tooltip": {
+    "en": "This option will re-print all the encountered EMF loading errors, from the last resource reload, back into the log in the order they were encountered\nNot all errors here will be very helpful as they may be missing surrounding log context",
+    "ja": "このオプションは、最後のリソース再読み込み以降に発生した全てのEMF読み込みエラーを、発生順にログに再出力します\nここに表示される全てのエラーが役立つとは限りません。前後のログの文脈が欠けている場合があります"
+  },
+  "entity_model_features.config.lod": {
+    "en": "Animation LOD distance",
+    "ja": "アニメーションLOD距離"
+  },
+  "entity_model_features.config.lod.tooltip": {
+    "en": "Sets the distance at which animations will begin to skip frames,\nlower the Level of Detail (LOD), This can help with performance\nNone = no frame skipping\n16 = will skip 1 frame for every 16 blocks distance from player\nLower numbers mean more skipped frames and more performance gain\nbut of course animations will become more noticeably lower\nframerate the closer the LOD distance is set",
+    "ja": "アニメーションがフレームスキップを開始する距離を設定し、\nLOD（詳細度）を下げます。パフォーマンス改善に役立ちます\nなし = フレームスキップなし\n16 = プレイヤーからの距離16ブロックごとに1フレームスキップ\n数値が小さいほどスキップされるフレームが増えパフォーマンスが向上しますが、\nもちろんLOD距離を小さく設定するほど\nアニメーションのフレームレート低下が目立ちやすくなります"
+  },
+  "entity_model_features.config.log_math": {
+    "en": "Log animation calculations",
+    "ja": "アニメーション計算をログに記録"
+  },
+  "entity_model_features.config.log_math.tooltip": {
+    "en": "Prints animation math debug data to the log\nWARNING EXTREMELY LAG INDUCING!",
+    "ja": "アニメーションの数学計算デバッグデータをログに出力します\n警告：非常に重くなります！"
+  },
+  "entity_model_features.config.log_models": {
+    "en": "Log model construction info",
+    "ja": "モデル構築情報をログに記録"
+  },
+  "entity_model_features.config.log_models.tooltip": {
+    "en": "Prints model creation debug data to the log",
+    "ja": "モデル作成のデバッグデータをログに出力します"
+  },
+  "entity_model_features.config.low_fps_lod": {
+    "en": "Retain LOD at low fps",
+    "ja": "低fps時にLODを維持する"
+  },
+  "entity_model_features.config.low_fps_lod.tooltip": {
+    "en": "If enabled this will reduce the Level of Detail (LOD)\nimpact of the above setting according to your fps.\nOnly applies when below 60 fps as skipped frames\nbecome increasingly noticeable at lower fps",
+    "ja": "有効にすると、上記の設定によるLOD（詳細度）の影響を\n現在のfpsに応じて軽減します。\n60fps未満のときのみ適用されます。fpsが低いほど\nフレームスキップが目立ちやすくなるためです"
+  },
+  "entity_model_features.config.math": {
+    "en": "Animation math details",
+    "ja": "アニメーション数式の詳細"
+  },
+  "entity_model_features.config.math.explain": {
+    "en": "This section provides details on the math functions and variables available for use in EMF custom entity model animations.\nIncluding anything added to EMF from another mod using it's API.\nEach function and variable will provide more details when clicked on.",
+    "ja": "このセクションでは、EMFのカスタムエンティティモデルアニメーションで使用可能な数学関数と変数の詳細を説明します。\n他のMODがAPI経由でEMFに追加したものも含みます。\n各関数・変数をクリックすると詳細が表示されます。"
+  },
+  "entity_model_features.config.models": {
+    "en": "All models",
+    "ja": "全てのモデル"
+  },
+  "entity_model_features.config.models.arrows": {
+    "en": "arrow.jem & spectral_arrow.jem will not appear here, but are both supported",
+    "ja": "arrow.jemとspectral_arrow.jemはここには表示されませんが、両方ともサポートされています"
+  },
+  "entity_model_features.config.models.cape": {
+    "en": "\nplayer_cape.jem will not appear here, but is also supported, it is an exact copy of player.jem but only the 'cloak' part",
+    "ja": "\nplayer_cape.jemはここには表示されませんが、こちらもサポートされています。player.jemの完全なコピーで、「マント」部分のみを含みます"
+  },
+  "entity_model_features.config.models.enabled": {
+    "en": "Enable model",
+    "ja": "モデルを有効化"
+  },
+  "entity_model_features.config.models.enabled.tooltip": {
+    "en": "Sets whether or not to load the given .jem model file",
+    "ja": "指定した.jemモデルファイルを読み込むかどうかを設定します"
+  },
+  "entity_model_features.config.models.explain": {
+    "en": "Not all parts visible here may export\nonly declared parts will.\nYou can find out the missing part's transform details by checking the game log after exporting.",
+    "ja": "ここに表示される全てのパーツがエクスポートされるとは限りません。\n宣言されたパーツのみがエクスポートされます。\n欠けているパーツの変形の詳細は、エクスポート後にゲームログを確認すると分かります。"
+  },
+  "entity_model_features.config.models.export": {
+    "en": "Export model as .jem file",
+    "ja": "モデルを.jemファイルとしてエクスポート"
+  },
+  "entity_model_features.config.models.export.fail": {
+    "en": "Model cannot be exported, because:",
+    "ja": "モデルをエクスポートできません。理由："
+  },
+  "entity_model_features.config.models.export.success": {
+    "en": "Exported model successfully",
+    "ja": "モデルのエクスポートに成功しました"
+  },
+  "entity_model_features.config.models.export.tooltip": {
+    "en": "Exports this model as .jem file to the directory \"MC_DIRECTORY/emf/export\"\nThis file can be opened in Blockbench and contains all the necessary data for a custom model\nincluding pivot points, boxes, and UVs\nAdditional data will also be printed in the log, such as where to put this .jem file for use in a resource pack.",
+    "ja": "このモデルを「MC_DIRECTORY/emf/export」ディレクトリに.jemファイルとしてエクスポートします\nこのファイルはBlockbenchで開くことができ、ピボット位置、ボックス、UVなど\nカスタムモデルに必要な全てのデータを含みます\nリソースパックで使用するためにこの.jemファイルをどこに置くべきかなど、追加のデータもログに出力されます。"
+  },
+  "entity_model_features.config.models.file_names": {
+    "en": "File names & Locations",
+    "ja": "ファイル名と場所"
+  },
+  "entity_model_features.config.models.part_names": {
+    "en": "Part names for this model",
+    "ja": "このモデルのパーツ名"
+  },
+  "entity_model_features.config.models_text": {
+    "en": "These are all the models modifiable via EMF\nThese screens will only show / export information about these models unmodified state\nIf you want to see the current state of a model you will have to look at the model in game",
+    "ja": "これらはEMFで変更可能な全てのモデルです\nこの画面は、これらのモデルの未変更状態に関する情報のみを表示/エクスポートします\nモデルの現在の状態を確認したい場合は、ゲーム内でモデルを見る必要があります"
+  },
+  "entity_model_features.config.only_client": {
+    "en": "Only modify your player model",
+    "ja": "自分のプレイヤーモデルのみ変更する"
+  },
+  "entity_model_features.config.only_client.tooltip": {
+    "en": "If enabled this will only apply custom player models to your own player\nignoring all others in multiplayer",
+    "ja": "有効にすると、カスタムプレイヤーモデルは自分自身のプレイヤーにのみ適用され、\nマルチプレイヤーの他のプレイヤーには適用されません"
+  },
+  "entity_model_features.config.optifine_fallback_properties": {
+    "en": "Use fallback .properties",
+    "ja": "フォールバック.propertiesを使用"
+  },
+  "entity_model_features.config.optifine_fallback_properties.tooltip": {
+    "en": "If enabled this will make EMF try to load a fallback .properties file if the regular one cannot be found\nE.G. pig_baby.jem will fall back to using pig.properties if pig_baby.properties doesn't exist.\nOptiFine only works with these fallbacks and in fact does not allow the per model example like pig_baby.properties",
+    "ja": "有効にすると、通常の.propertiesファイルが見つからない場合、EMFはフォールバック.propertiesファイルの読み込みを試みます\n例：pig_baby.jemは、pig_baby.propertiesが存在しない場合pig.propertiesにフォールバックします。\nOptiFineはこのフォールバックでのみ機能し、実際にはpig_baby.propertiesのようなモデルごとの例は許可していません"
+  },
+  "entity_model_features.config.optifine_floor": {
+    "en": "Floor box UVs",
+    "ja": "ボックスUVを切り捨てる"
+  },
+  "entity_model_features.config.optifine_floor.tooltip": {
+    "en": "OptiFine floors all UV values in custom box UV's\ni.e. it makes them all whole numbers.\nThis setting will make EMF do the same\nEMF will also log if it finds a model that doesn't have floored UVs",
+    "ja": "OptiFineはカスタムボックスUVの全てのUV値を切り捨てます\nつまり全て整数にします。\nこの設定を有効にするとEMFも同様に動作します\nまた、EMFはUVが切り捨てられていないモデルを見つけた場合にログに出力します"
+  },
+  "entity_model_features.config.optifine_subfolders": {
+    "en": "Subfolder models MUST variate",
+    "ja": "サブフォルダのモデルは必ずバリエーションが必要"
+  },
+  "entity_model_features.config.optifine_subfolders.tooltip": {
+    "en": "In OptiFine the subfolder option for model files only works if that model variates.\nE.G. 'optifine/cem/skeleton/skeleton.jem' will only load if it has variants\nsuch as 'optifine/cem/skeleton/skeleton2.jem' or a .properties file\nThis setting will make EMF also enforce this,\nEMF will log this if it finds a model that doesn't variate",
+    "ja": "OptiFineでは、モデルファイルのサブフォルダオプションはそのモデルがバリエーションを持つ場合にのみ機能します。\n例：「optifine/cem/skeleton/skeleton.jem」は、「optifine/cem/skeleton/skeleton2.jem」のような\nバリアントや.propertiesファイルがある場合のみ読み込まれます\nこの設定を有効にするとEMFもこれを強制し、\nバリエーションを持たないモデルが見つかった場合にログに出力します"
+  },
+  "entity_model_features.config.optifine_syntax": {
+    "en": "CEM animation syntax limits",
+    "ja": "CEMアニメーション構文の制限"
+  },
+  "entity_model_features.config.optifine_syntax.tooltip": {
+    "en": "If enabled this will enforce OptiFine's CEM syntax limitations, such as\nbone ids in animations cannot start with _ or numbers.\nnumbers cannot start with '.' such as '.9'\nbones named 'render' cannot be referenced by animations\nThis setting when enabled will log errors for any animations that violate these rules and invalidate them.",
+    "ja": "有効にすると、OptiFineのCEM構文の制限（アニメーション内のボーンIDは_や数字で始められない、\n数字は「.9」のように「.」で始められない、\n「render」という名前のボーンはアニメーションから参照できない等）を強制します。\nこの設定を有効にすると、これらのルールに違反するアニメーションのエラーをログに出力し、無効化します。"
+  },
+  "entity_model_features.config.optimizations": {
+    "en": "Optimization",
+    "ja": "最適化"
+  },
+  "entity_model_features.config.optimizations.tooltip": {
+    "en": "Settings related to animation optimization",
+    "ja": "アニメーションの最適化に関する設定"
+  },
+  "entity_model_features.config.options": {
+    "en": "Options & fixes",
+    "ja": "オプションと修正"
+  },
+  "entity_model_features.config.options.tooltip": {
+    "en": "Various options for fundamental features or mod compatibility fixes",
+    "ja": "基本機能やMOD互換性修正のための各種オプション"
+  },
+  "entity_model_features.config.performance": {
+    "en": "Performance settings",
+    "ja": "パフォーマンス設定"
+  },
+  "entity_model_features.config.physics": {
+    "en": "Physics mod patch",
+    "ja": "Physics MODパッチ"
+  },
+  "entity_model_features.config.physics.1": {
+    "en": "Use vanilla model",
+    "ja": "バニラモデルを使用"
+  },
+  "entity_model_features.config.physics.2": {
+    "en": "Use EMF (CEM) model",
+    "ja": "EMF (CEM)モデルを使用"
+  },
+  "entity_model_features.config.physics.tooltip": {
+    "en": "Will only render the original vanilla model parts on death if physics mod is enabled\n this partially works but is not a perfect solution",
+    "ja": "Physics MODが有効な場合、死亡時に元のバニラモデルパーツのみを描画します\nこれは部分的に機能しますが、完璧な解決策ではありません"
+  },
+  "entity_model_features.config.player_settings": {
+    "en": "Player settings",
+    "ja": "プレイヤー設定"
+  },
+  "entity_model_features.config.prevent_hand": {
+    "en": "Prevent first person hand animations",
+    "ja": "一人称視点の手のアニメーションを防止"
+  },
+  "entity_model_features.config.prevent_hand.tooltip": {
+    "en": "If enabled this will forcibly prevent all custom EMF animations from playing on the first person hand model",
+    "ja": "有効にすると、一人称視点の手のモデルでの全てのカスタムEMFアニメーション再生を強制的に防止します"
+  },
+  "entity_model_features.config.print_mode": {
+    "en": "Model exporting",
+    "ja": "モデルのエクスポート"
+  },
+  "entity_model_features.config.print_mode.all_log": {
+    "en": "All models - Log only",
+    "ja": "全モデル - ログのみ"
+  },
+  "entity_model_features.config.print_mode.all_log_jem": {
+    "en": "All models - Log & .jem",
+    "ja": "全モデル - ログ＆.jem"
+  },
+  "entity_model_features.config.print_mode.log": {
+    "en": "Unknown models - Log only",
+    "ja": "不明なモデル - ログのみ"
+  },
+  "entity_model_features.config.print_mode.log_jem": {
+    "en": "Unknown models - Log & .jem",
+    "ja": "不明なモデル - ログ＆.jem"
+  },
+  "entity_model_features.config.print_mode.tooltip": {
+    "en": "this will print out the part information or a complete .jem file\nfor any model that EMF can access EVERY RELOAD!!\nThe .jem files can be found in \"MC_DIRECTORY/emf/export\" after a reload\nThe .jem files are Blockbench ready with\ncorrect pivots boxes and uvs\nUnknown models refers to models not supported by OptiFine CEM",
+    "ja": "毎回の再読み込みで、EMFがアクセスできる全てのモデルについて\nパーツ情報または完全な.jemファイルを出力します！！\n.jemファイルは再読み込み後「MC_DIRECTORY/emf/export」にあります\n.jemファイルは正しいピボット・ボックス・UVを持つBlockbench対応の状態です\n「不明なモデル」とはOptiFine CEMがサポートしていないモデルを指します"
+  },
+  "entity_model_features.config.render": {
+    "en": "Debug render mode",
+    "ja": "デバッグ描画モード"
+  },
+  "entity_model_features.config.render.green": {
+    "en": "Flash green",
+    "ja": "緑に点滅"
+  },
+  "entity_model_features.config.render.lines": {
+    "en": "Wireframe only",
+    "ja": "ワイヤーフレームのみ"
+  },
+  "entity_model_features.config.render.lines_texture": {
+    "en": "Wireframe over texture",
+    "ja": "テクスチャの上にワイヤーフレーム"
+  },
+  "entity_model_features.config.render.lines_texture_flash": {
+    "en": "Wireframe flashing over texture",
+    "ja": "テクスチャの上に点滅するワイヤーフレーム"
+  },
+  "entity_model_features.config.render.none": {
+    "en": "Disabled",
+    "ja": "無効"
+  },
+  "entity_model_features.config.render.normal": {
+    "en": "Normal",
+    "ja": "通常"
+  },
+  "entity_model_features.config.render.tooltip": {
+    "en": "Changes how custom model parts are rendered, this does not affect vanilla model parts.\nNormal = normal rendering\nFlash green = the custom parts will flash green\nOutlines = the outlines of the model parts will render\nDisabled = custom model parts will not render",
+    "ja": "カスタムモデルパーツの描画方法を変更します。バニラモデルパーツには影響しません。\n通常 = 通常の描画\n緑に点滅 = カスタムパーツが緑色に点滅します\nアウトライン = モデルパーツの輪郭が描画されます\n無効 = カスタムモデルパーツが描画されません"
+  },
+  "entity_model_features.config.reset_player": {
+    "en": "Reset player model every render",
+    "ja": "描画のたびにプレイヤーモデルをリセット"
+  },
+  "entity_model_features.config.reset_player.tooltip": {
+    "en": "This makes EMF reset all the vanilla part transforms of player models well before every render.\nOnly applies if custom models are present for the player.\nThis is not the typical behaviour however with how many mods alter player animations\nthis setting vastly reduces the difficulty of player animation compatibility between mods and animation packs.\nE.G. player emote mods.\nThis compatibility still requires work on the pack makers end.",
+    "ja": "これにより、EMFは各描画の直前にプレイヤーモデルの全てのバニラパーツの変形をリセットします。\nプレイヤーにカスタムモデルが存在する場合のみ適用されます。\nこれは典型的な挙動ではありませんが、多くのMODがプレイヤーのアニメーションを変更する中で、\nこの設定はMODとアニメーションパック間のプレイヤーアニメーション互換性の難しさを大幅に軽減します。\n例：プレイヤーのエモートMOD。\nこの互換性には、パック作成者側での作業も引き続き必要です。"
+  },
+  "entity_model_features.config.show_reload_error_toast": {
+    "en": "Show reload error toast",
+    "ja": "再読み込みエラーのトーストを表示"
+  },
+  "entity_model_features.config.show_reload_error_toast.tooltip": {
+    "en": "If enabled, this will show a toast message when errors occurred during a resource reload\nThis can be helpful to know if something went wrong during the reload",
+    "ja": "有効にすると、リソースの再読み込み中にエラーが発生した際にトーストメッセージを表示します\n再読み込み中に何か問題が発生したかどうかを知るのに役立ちます"
+  },
+  "entity_model_features.config.substitute_vanilla": {
+    "en": "Substitute missing model parts",
+    "ja": "欠けているモデルパーツを代替する"
+  },
+  "entity_model_features.config.substitute_vanilla.tooltip": {
+    "en": "EMF will try to replace missing part in the .jem\n model file with the vanilla counterpart",
+    "ja": "EMFは.jemモデルファイルの欠けているパーツを\nバニラの対応パーツで置き換えようとします"
+  },
+  "entity_model_features.config.texture_override_mode": {
+    "en": "Sub-model texture handling",
+    "ja": "サブモデルのテクスチャ処理"
+  },
+  "entity_model_features.config.texture_override_mode.dont": {
+    "en": "Ignore texture overrides",
+    "ja": "テクスチャの上書きを無視"
+  },
+  "entity_model_features.config.texture_override_mode.emf": {
+    "en": "Try with EMF code",
+    "ja": "EMFのコードで試みる"
+  },
+  "entity_model_features.config.texture_override_mode.iris": {
+    "en": "Try with Iris first",
+    "ja": "まずIrisで試みる"
+  },
+  "entity_model_features.config.texture_override_mode.tooltip": {
+    "en": "This controls how EMF handles rendering sub-models that have an override texture set\nfor example if a creeper model has a separate texture for the head sub-model\nThere are two ways to do this, rely on my code, or rely on a quirk of the Iris mod\nMy code 'works' but I am not an expert with render buffers and it may cause issues\nThe Iris quirk uses a pretty straightforward and seemingly safe/stable method but i'm told its not intended Iris behaviour\nThe Iris option will default to the EMF code if Iris isn't installed\nthis should almost always be left on default except when debugging texture overrides in sub-models",
+    "ja": "これは、上書きテクスチャが設定されたサブモデル（例えばクリーパーモデルの頭部サブモデルに別のテクスチャがある場合）を\nEMFがどう描画するかを制御します\n方法は2つあります。私のコードに頼るか、Irisの挙動の特性に頼るかです\n私のコードは「機能」しますが、私はレンダーバッファの専門家ではないため問題が起きる可能性があります\nIrisの特性はかなり単純で一見安全/安定した方法を使いますが、意図されたIrisの挙動ではないと言われています\nIrisオプションは、Irisが導入されていない場合デフォルトでEMFのコードにフォールバックします\nこれは、サブモデルのテクスチャ上書きをデバッグしている場合を除き、ほぼ常にデフォルトのままにしておくべきです"
+  },
+  "entity_model_features.config.tools": {
+    "en": "Tools",
+    "ja": "ツール"
+  },
+  "entity_model_features.config.tools.tooltip": {
+    "en": "Optional tools to help with model making or distinguishing custom models",
+    "ja": "モデル作成やカスタムモデルの識別に役立つ任意のツール"
+  },
+  "entity_model_features.config.update": {
+    "en": "Model update rate",
+    "ja": "モデル更新頻度"
+  },
+  "entity_model_features.config.update.tooltip": {
+    "en": "Sets how often a mobs model will\nupdate for changes like health & age\nNever = never update\nSlow = 3-5 seconds\nAverage = about 1 second\nFast = less than a second\nInstant = instant (possible lag with hundred of mobs)",
+    "ja": "体力や年齢などの変化に対して\nMobのモデルがどれくらいの頻度で\n更新されるかを設定します\n決してしない = 更新しない\n遅い = 3～5秒\n普通 = 約1秒\n速い = 1秒未満\n瞬時 = 瞬時（数百のMobがいると重くなる可能性あり）"
+  },
+  "entity_model_features.config.vanilla_render": {
+    "en": "Vanilla model display mode",
+    "ja": "バニラモデルの表示モード"
+  },
+  "entity_model_features.config.vanilla_render.normal": {
+    "en": "normal",
+    "ja": "通常"
+  },
+  "entity_model_features.config.vanilla_render.offset": {
+    "en": "offset",
+    "ja": "オフセット"
+  },
+  "entity_model_features.config.vanilla_render.tooltip": {
+    "en": "This setting will render the vanilla model alongside the custom one for comparison\nIt will not animate and thus might be positioned a bit weird",
+    "ja": "この設定は、比較のためバニラモデルをカスタムモデルと並べて描画します\nアニメーションせず、そのため位置が少し不自然になる場合があります"
+  },
+  "entity_model_features.config.variable_explanation.age": {
+    "en": "Age in ticks",
+    "ja": "ティック単位の経過時間"
+  },
+  "entity_model_features.config.variable_explanation.anger_time": {
+    "en": "The remaining entity angry time in ticks. Starts with 400-780 while agressive, and then counts down to 0 when the target is lost",
+    "ja": "エンティティの怒り状態の残りティック数です。攻撃的な間は400～780から始まり、ターゲットを見失うと0までカウントダウンします"
+  },
+  "entity_model_features.config.variable_explanation.anger_time_start": {
+    "en": "The start value of anger_time ",
+    "ja": "anger_timeの開始値"
+  },
+  "entity_model_features.config.variable_explanation.day_count": {
+    "en": "The current day count",
+    "ja": "現在の日数"
+  },
+  "entity_model_features.config.variable_explanation.day_time": {
+    "en": "The current day time in ticks (0-24000)",
+    "ja": "現在の時刻（ティック単位、0～24000）"
+  },
+  "entity_model_features.config.variable_explanation.death_time": {
+    "en": "The time the entity is dead. Counts up from 0 to 20",
+    "ja": "エンティティが死んでからの時間です。0から20までカウントアップします"
+  },
+  "entity_model_features.config.variable_explanation.dimension": {
+    "en": "The current dimension. Overworld: 0, Nether: -1, End: 1",
+    "ja": "現在のディメンション。オーバーワールド: 0、ネザー: -1、エンド: 1"
+  },
+  "entity_model_features.config.variable_explanation.distance": {
+    "en": "The entities distance from the client player in blocks\n\nwhile the distance variable was added for convenience, the same can be achieved on OptiFine with the following code:\n\"var.distance\": \"sqrt(pow(pos_x  -player_pos_x, 2) + pow(pos_y - player_pos_y, 2) + pow(pos_z - player_pos_z, 2))\"",
+    "ja": "クライアントプレイヤーからのエンティティの距離（ブロック単位）\n\nこのdistance変数は利便性のために追加されましたが、OptiFineでは以下のコードで同じことが実現できます：\n\"var.distance\": \"sqrt(pow(pos_x  -player_pos_x, 2) + pow(pos_y - player_pos_y, 2) + pow(pos_z - player_pos_z, 2))\""
+  },
+  "entity_model_features.config.variable_explanation.e": {
+    "en": "Euler's number\n2.718281.....",
+    "ja": "オイラー数\n2.718281....."
+  },
+  "entity_model_features.config.variable_explanation.entity_variable": {
+    "en": "Entity variables are specified in the format \"var.<name>\" (float) or \"varb.<name>\" (boolean) \n\nThe name can be any string, for example \"var.xyz\", \"var.last_rx\", etc.\n\nThe variable is attached to the rendered entity and has a default value 0 or false.\n\nEntity variables are useful for storing animation data between frames.",
+    "ja": "エンティティ変数は「var.<name>」（浮動小数点）または「varb.<name>」（真偽値）の形式で指定します\n\n名前は任意の文字列にできます。例：「var.xyz」「var.last_rx」等。\n\nこの変数は描画されているエンティティに紐づき、デフォルト値は0またはfalseです。\n\nエンティティ変数はフレーム間でアニメーションデータを保存するのに便利です。"
+  },
+  "entity_model_features.config.variable_explanation.entity_variable.title": {
+    "en": "Entity variables",
+    "ja": "エンティティ変数"
+  },
+  "entity_model_features.config.variable_explanation.false": {
+    "en": "Constant value\nfalse",
+    "ja": "定数値\nfalse"
+  },
+  "entity_model_features.config.variable_explanation.fluid_depth": {
+    "en": "The depth of the fluid above and below a submerged entity, 0 if not submerged",
+    "ja": "水没しているエンティティの上下にある流体の深さです。水没していない場合は0です"
+  },
+  "entity_model_features.config.variable_explanation.fluid_depth_down": {
+    "en": "The depth of the fluid below a submerged entity, 0 if not submerged",
+    "ja": "水没しているエンティティの下にある流体の深さです。水没していない場合は0です"
+  },
+  "entity_model_features.config.variable_explanation.fluid_depth_up": {
+    "en": "The depth of the fluid above a submerged entity, 0 if not submerged",
+    "ja": "水没しているエンティティの上にある流体の深さです。水没していない場合は0です"
+  },
+  "entity_model_features.config.variable_explanation.frame_counter": {
+    "en": "The index of the current frame (0 to 720719, then resets to 0)",
+    "ja": "現在のフレームのインデックス（0～720719、その後0にリセット）"
+  },
+  "entity_model_features.config.variable_explanation.frame_time": {
+    "en": "The time in seconds since the last frame",
+    "ja": "前フレームからの経過秒数"
+  },
+  "entity_model_features.config.variable_explanation.global_variable": {
+    "en": "Global variables are specified in the format \"global_var.<name>\" (float) or \"global_varb.<name>\" (boolean) \nThe name can be any string, for example \"global_var.xyz\", \"global_var.last_rx\", etc.\nThe variable is globally saved and has a default value 0 or false.\nGlobal variables are useful for storing animation data used by multiple entities.",
+    "ja": "グローバル変数は「global_var.<name>」（浮動小数点）または「global_varb.<name>」（真偽値）の形式で指定します\n名前は任意の文字列にできます。例：「global_var.xyz」「global_var.last_rx」等。\nこの変数はグローバルに保存され、デフォルト値は0またはfalseです。\nグローバル変数は複数のエンティティで使用されるアニメーションデータを保存するのに便利です。"
+  },
+  "entity_model_features.config.variable_explanation.global_variable.title": {
+    "en": "Global variables",
+    "ja": "グローバル変数"
+  },
+  "entity_model_features.config.variable_explanation.head_pitch": {
+    "en": "Head pitch (x Rotation)",
+    "ja": "頭のピッチ（X回転）"
+  },
+  "entity_model_features.config.variable_explanation.head_yaw": {
+    "en": "Head yaw   (y rotation)",
+    "ja": "頭のヨー（Y回転）"
+  },
+  "entity_model_features.config.variable_explanation.health": {
+    "en": "The entity's current health",
+    "ja": "エンティティの現在の体力"
+  },
+  "entity_model_features.config.variable_explanation.height_above_ground": {
+    "en": "The distance the entity is above the ground\nground being the highest point below the entity with a collidable block",
+    "ja": "エンティティが地面から離れている距離です\n「地面」とはエンティティの下にある、当たり判定のあるブロックの最も高い位置を指します"
+  },
+  "entity_model_features.config.variable_explanation.hurt_time": {
+    "en": "The time the entity is hurt for. Counts down from 10 to 0",
+    "ja": "エンティティがダメージを受けている時間です。10から0までカウントダウンします"
+  },
+  "entity_model_features.config.variable_explanation.id": {
+    "en": "A unique numeric identifier for the entity\nalways the same for the same entity",
+    "ja": "エンティティの一意な数値識別子です\n同じエンティティには常に同じ値になります"
+  },
+  "entity_model_features.config.variable_explanation.is_aggressive": {
+    "en": "If the entity is aggressive towards a player or another entity",
+    "ja": "エンティティがプレイヤーまたは他のエンティティに対して攻撃的かどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_alive": {
+    "en": "If the entity is alive",
+    "ja": "エンティティが生きているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_blocking": {
+    "en": "If the entity is blocking with a shield",
+    "ja": "エンティティが盾でブロックしているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_burning": {
+    "en": "If the entity is on fire",
+    "ja": "エンティティが燃えているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_child": {
+    "en": "If the entity is in its baby state",
+    "ja": "エンティティが子供状態かどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_climbing": {
+    "en": "If the entity is climbing a climbable block or is a spider on a wall",
+    "ja": "エンティティが登れるブロックを登っているか、またはクモが壁にいるかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_crawling": {
+    "en": "If the entity is crawling",
+    "ja": "エンティティがはいずっているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_first_person_hand": {
+    "en": "If the game is currently rendering the first person hand",
+    "ja": "ゲームが現在一人称視点の手を描画しているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_gliding": {
+    "en": "If the entity is gliding",
+    "ja": "エンティティが滑空しているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_glowing": {
+    "en": "If the entity has the Glowing effect",
+    "ja": "エンティティが発光効果を持っているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_holding_item_left": {
+    "en": "If an item is held in the entities left hand slot",
+    "ja": "エンティティの左手スロットにアイテムが持たれているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_holding_item_right": {
+    "en": "If an item is held in the entities right hand slot",
+    "ja": "エンティティの右手スロットにアイテムが持たれているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_hurt": {
+    "en": "If the entity is taking damage",
+    "ja": "エンティティがダメージを受けているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_in_ground": {
+    "en": "If a trident is impaled in the ground",
+    "ja": "トライデントが地面に突き刺さっているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_in_gui": {
+    "en": "If the entity is inside the GUI",
+    "ja": "エンティティがGUI内にあるかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_in_hand": {
+    "en": "If the entity is being held in your hand",
+    "ja": "エンティティが手に持たれているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_in_item_frame": {
+    "en": "If the entity is in an item frame",
+    "ja": "エンティティがアイテムフレーム内にあるかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_in_lava": {
+    "en": "If the entity is touching lava",
+    "ja": "エンティティが溶岩に触れているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_in_water": {
+    "en": "If the entity is touching water",
+    "ja": "エンティティが水に触れているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_invisible": {
+    "en": "If the entity has the Invisibility effect/NBT tag",
+    "ja": "エンティティが透明化効果/NBTタグを持っているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_jumping": {
+    "en": "If a living mob is jumping",
+    "ja": "生物Mobがジャンプしているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_on_ground": {
+    "en": "If the entity is touching the ground",
+    "ja": "エンティティが地面に触れているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_on_head": {
+    "en": "If the entity is worn on another entity's head",
+    "ja": "エンティティが他のエンティティの頭に装着されているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_on_shoulder": {
+    "en": "If a parrot is sitting on your shoulder",
+    "ja": "オウムが肩に乗っているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_ridden": {
+    "en": "If the entity is being ridden by another entity",
+    "ja": "エンティティが他のエンティティに乗られているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_riding": {
+    "en": "If the entity is riding another entity",
+    "ja": "エンティティが他のエンティティに乗っているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_right_handed": {
+    "en": "If the player is right handed",
+    "ja": "プレイヤーが右利きかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_sitting": {
+    "en": "If a cat/wolf/parrot is sitting",
+    "ja": "ネコ/オオカミ/オウムが座っているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_sneaking": {
+    "en": "If a cat/ocelot is sneaking",
+    "ja": "ネコ/オセロットがスニークしているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_sprinting": {
+    "en": "If a cat/ocelot is sprinting",
+    "ja": "ネコ/オセロットがダッシュしているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_swimming": {
+    "en": "If the entity is swimming",
+    "ja": "エンティティが泳いでいるかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_swinging_left_arm": {
+    "en": "True if the entity is swinging its left arm. Note false does not mean the other arm is swinging",
+    "ja": "エンティティが左腕を振っている場合true。falseだからといってもう片方の腕を振っているとは限らない点に注意"
+  },
+  "entity_model_features.config.variable_explanation.is_swinging_right_arm": {
+    "en": "True if the entity is swinging its right arm. Note false does not mean the other arm is swinging",
+    "ja": "エンティティが右腕を振っている場合true。falseだからといってもう片方の腕を振っているとは限らない点に注意"
+  },
+  "entity_model_features.config.variable_explanation.is_tamed": {
+    "en": "If a cat/wolf/parrot is tamed",
+    "ja": "ネコ/オオカミ/オウムがテイムされているかどうか"
+  },
+  "entity_model_features.config.variable_explanation.is_using_item": {
+    "en": "If the entity is currently using an item, e.g. player right clicking with a bucket",
+    "ja": "エンティティが現在アイテムを使用中かどうか。例：プレイヤーがバケツで右クリック中"
+  },
+  "entity_model_features.config.variable_explanation.is_wet": {
+    "en": "If the entity is inside water/rain",
+    "ja": "エンティティが水中/雨の中にいるかどうか"
+  },
+  "entity_model_features.config.variable_explanation.limb_speed": {
+    "en": "Limb movement speed. Ranges from 0 to 1 (still = 0, sprinting = 1)",
+    "ja": "手足の動く速さです。0から1の範囲（静止=0、ダッシュ=1）"
+  },
+  "entity_model_features.config.variable_explanation.limb_swing": {
+    "en": "Limb animation counter. Counts up in ticks when the entity moves",
+    "ja": "手足のアニメーションカウンターです。エンティティが動くとティック単位でカウントアップします"
+  },
+  "entity_model_features.config.variable_explanation.max_health": {
+    "en": "The entity's maximum health",
+    "ja": "エンティティの最大体力"
+  },
+  "entity_model_features.config.variable_explanation.model_part": {
+    "en": "Model variables are specified in the format\n \"<model>.<variable_name>\"\n\nThe model can be:\n \"this\" - current custom model\n \"part\" - the original part model to which the custom model is attached\n \"<part>\" - original model by part name\n \"<id>\" - custom model by ID\n \"<part>:<sub_id>:<sub_sub_id>:...\" - (hierarchical) start with original model by part name, then find children by ID\n \"<id>:<sub_id>:<sub_sub_id>:...\" - (hierarchical) start with model by ID, then find children by ID\n\nThe first model found by part name or ID is used if there are duplicates.\nThe model search by ID is deep, also when used in a hierarchical specification. \n\nThe hierarchical specification allows model groups (json part models) to be reused for different parts. \nFor example one hand model (\"shoulder:upper_arm:elbow:forearm:palm:finger[1.5]\" can be used for both left and right hand.\nThe animation can use \"left_hand:finger1\" for the left thumb and \"right_hand:finger1\" for the right thumb. \nThe intermediate parents in the hierarchical specification can be skipped. \n\nVariable names\n tx, ty, tz    - Translation x, y, z\n rx, ry, rz    - Rotation x, y, z\n sx, sy, sz    - Scale x, y, z\n visible       - Show model and submodels (boolean)\n visible_boxes - Show model only, does not affect submodels (boolean)",
+    "ja": "モデル変数は次の形式で指定します\n「<model>.<variable_name>」\n\nmodelには以下を指定できます：\n「this」 - 現在のカスタムモデル\n「part」 - カスタムモデルが付随している元のパーツモデル\n「<part>」 - パーツ名による元のモデル\n「<id>」 - IDによるカスタムモデル\n「<part>:<sub_id>:<sub_sub_id>:...」 - （階層的）パーツ名で元のモデルから開始し、IDで子を探す\n「<id>:<sub_id>:<sub_sub_id>:...」 - （階層的）IDでモデルから開始し、IDで子を探す\n\n重複がある場合、パーツ名またはIDで最初に見つかったモデルが使用されます。\nIDによるモデル検索は深く、階層的な指定内でも同様です。\n\n階層的な指定により、モデルグループ（jsonパーツモデル）を異なるパーツで再利用できます。\n例えば、片手のモデル（「shoulder:upper_arm:elbow:forearm:palm:finger[1.5]」）は左右両方の手に使用できます。\nアニメーションでは左の親指に「left_hand:finger1」、右の親指に「right_hand:finger1」を使用できます。\n階層的な指定の中間の親はスキップできます。\n\n変数名\n tx, ty, tz    - X, Y, Z方向の移動\n rx, ry, rz    - X, Y, Z方向の回転\n sx, sy, sz    - X, Y, Z方向の拡大率\n visible       - モデルとサブモデルの表示（真偽値）\n visible_boxes - モデルのみ表示、サブモデルには影響しません（真偽値）"
+  },
+  "entity_model_features.config.variable_explanation.model_part.title": {
+    "en": "Model part variables",
+    "ja": "モデルパーツ変数"
+  },
+  "entity_model_features.config.variable_explanation.move_forward": {
+    "en": "The entity's current movement in the direction they are facing. Ranges from -1 to 1 denoting the Y axis intercept of a unit circle of the players current movement vector. 1 is forward, -1 is backward",
+    "ja": "向いている方向へのエンティティの現在の移動です。-1から1の範囲で、プレイヤーの現在の移動ベクトルの単位円におけるY軸切片を表します。1が前進、-1が後退です"
+  },
+  "entity_model_features.config.variable_explanation.move_strafing": {
+    "en": "The entity's current movement in the direction 90 degrees to the right of their facing direction. Ranges from -1 to 1 denoting the X axis intercept of a unit circle of the players current movement vector.",
+    "ja": "向いている方向から時計回りに90度の方向へのエンティティの現在の移動です。-1から1の範囲で、プレイヤーの現在の移動ベクトルの単位円におけるX軸切片を表します。"
+  },
+  "entity_model_features.config.variable_explanation.nan": {
+    "en": "Not a number\nthrows an exception during runtime\nused for debugging",
+    "ja": "非数（Not a Number）\n実行時に例外を発生させます\nデバッグ用です"
+  },
+  "entity_model_features.config.variable_explanation.optifine_parts": {
+    "en": "OptiFine part names:",
+    "ja": "OptiFineのパーツ名："
+  },
+  "entity_model_features.config.variable_explanation.pi": {
+    "en": "Constant value\n3.1415926",
+    "ja": "定数値\n3.1415926"
+  },
+  "entity_model_features.config.variable_explanation.player_pos": {
+    "en": "The client players current world position",
+    "ja": "クライアントプレイヤーの現在のワールド座標"
+  },
+  "entity_model_features.config.variable_explanation.player_rot": {
+    "en": "The client players current world rotation. North is 0",
+    "ja": "クライアントプレイヤーの現在のワールド回転。北が0です"
+  },
+  "entity_model_features.config.variable_explanation.pos": {
+    "en": "The entities current world position",
+    "ja": "エンティティの現在のワールド座標"
+  },
+  "entity_model_features.config.variable_explanation.render_variable": {
+    "en": "Render variables\n render.shadow_size\n - The size of the shadow underneath an entity\n render.shadow_opacity\n - How transparent the shadow is\n render.shadow_offset_x, render.shadow_offset_z\n - The location of the shadow\n  render.leash_offset_x, render.leash_offset_y, render.leash_offset_z\n - The position of the point the leash attaches to",
+    "ja": "描画変数\n render.shadow_size\n - エンティティの下の影のサイズ\n render.shadow_opacity\n - 影の透明度\n render.shadow_offset_x, render.shadow_offset_z\n - 影の位置\n  render.leash_offset_x, render.leash_offset_y, render.leash_offset_z\n - リードが取り付けられる点の位置"
+  },
+  "entity_model_features.config.variable_explanation.render_variable.title": {
+    "en": "Render variables",
+    "ja": "描画変数"
+  },
+  "entity_model_features.config.variable_explanation.rot": {
+    "en": "The entities current world rotation. North is 0",
+    "ja": "エンティティの現在のワールド回転。北が0です"
+  },
+  "entity_model_features.config.variable_explanation.rule_index": {
+    "en": "The index of the current matching random models rule. Defaults to 0",
+    "ja": "現在一致しているランダムモデルルールのインデックスです。デフォルトは0です"
+  },
+  "entity_model_features.config.variable_explanation.swing_progress": {
+    "en": "How far through an attack the entity is. Counts up from 0 to 1",
+    "ja": "エンティティが攻撃をどこまで進めているかです。0から1までカウントアップします"
+  },
+  "entity_model_features.config.variable_explanation.time": {
+    "en": "The total game time in ticks, not related to the daylight cycle",
+    "ja": "ゲーム内総経過時間（ティック単位）で、昼夜サイクルとは関係ありません"
+  },
+  "entity_model_features.config.variable_explanation.true": {
+    "en": "Constant value\ntrue",
+    "ja": "定数値\ntrue"
+  },
+  "entity_model_features.config.variable_explanation.unknown_parts": {
+    "en": "Un mapped part names:",
+    "ja": "マッピングされていないパーツ名："
+  },
+  "entity_model_features.config.variables": {
+    "en": "Variables",
+    "ja": "変数"
+  },
+  "entity_model_features.config.variables.explain": {
+    "en": "A list of all the math variables currently registered for use in EMF custom entity model animations.\nEach variable will provide more details when clicked on.",
+    "ja": "EMFのカスタムエンティティモデルアニメーションで現在使用可能な全ての数学変数の一覧です。\n各変数をクリックすると詳細が表示されます。"
+  },
+  "entity_model_features.config.variation_base": {
+    "en": "Require base models for variation",
+    "ja": "バリエーションにベースモデルを要求する"
+  },
+  "entity_model_features.config.variation_base.tooltip": {
+    "en": "It is a best practise with OptiFine to require a 'base' model for variation, as this can be very inconsistent with OptiFine. With the setting enabled this will mean 'pig2.jem' will not variate without a 'pig.jem'.\nEMF does not require this, but will enforce it if enabled here as it is best to preserve OptiFine compatibility where possible.\nYou can easily get a default model by exporting it in the EMF settings via 'models > allmodels > *model* > export'.\nOr just disable this setting.",
+    "ja": "OptiFineでは、バリエーションに「ベース」モデルを要求するのがベストプラクティスです。これはOptiFineでは非常に不安定になりうるためです。この設定を有効にすると、「pig2.jem」は「pig.jem」なしではバリエーションしなくなります。\nEMFはこれを要求しませんが、ここで有効にすると、OptiFine互換性をできる限り維持するためこれを強制します。\nEMF設定の「models > allmodels > *model* > export」からエクスポートすることで、簡単にデフォルトモデルを入手できます。\nまたは、この設定を単に無効化してください。"
+  },
+  "entity_model_features.global_var_property": {
+    "en": "Global Variable Float (Optional)\nmatches the CEM animation global variable value\ndefaults to 0\nExample: (for animation variable 'global_var.xyz') global_var.1.xyz= 2 4 6\n§aglobal_var.<n>.<variable>=<list>",
+    "ja": "グローバル変数の浮動小数点（任意）\nCEMアニメーションのグローバル変数値に一致します\nデフォルトは0\n例：（アニメーション変数「global_var.xyz」の場合）global_var.1.xyz= 2 4 6\n§aglobal_var.<n>.<variable>=<list>"
+  },
+  "entity_model_features.global_varb_property": {
+    "en": "Global Variable Boolean (Optional)\nmatches the CEM animation global variable value\ndefaults to false\nExample: (for animation variable 'global_varb.xyz') global_varb.1.xyz=true\n§aglobal_varb.<n>.<variable>=<true|false>",
+    "ja": "グローバル変数の真偽値（任意）\nCEMアニメーションのグローバル変数値に一致します\nデフォルトはfalse\n例：（アニメーション変数「global_varb.xyz」の場合）global_varb.1.xyz=true\n§aglobal_varb.<n>.<variable>=<true|false>"
+  },
+  "entity_model_features.rule_property": {
+    "en": "Model Rule (Optional)\nmatches the last random model rule number that the entities model matched against\ndefaults to 0\nExample: modelRule.1= 2 4 6\n§amodelRule.<n>=<list>",
+    "ja": "モデルルール（任意）\nそのエンティティのモデルが一致した最後のランダムモデルルール番号に一致します\nデフォルトは0\n例：modelRule.1= 2 4 6\n§amodelRule.<n>=<list>"
+  },
+  "entity_model_features.suffix_property": {
+    "en": "Model Suffix (Optional)\nmatches the last random model suffix number that the entities model was set to\ndefaults to 0\nExample: modelSuffix.1= 2 4 6\n§amodelSuffix.<n>=<list>",
+    "ja": "モデルサフィックス（任意）\nそのエンティティのモデルが設定された最後のランダムモデルサフィックス番号に一致します\nデフォルトは0\n例：modelSuffix.1= 2 4 6\n§amodelSuffix.<n>=<list>"
+  },
+  "entity_model_features.title": {
+    "en": "Entity Model Features",
+    "ja": "Entity Model Features"
+  },
+  "entity_model_features.var_property": {
+    "en": "Entity Variable Float (Optional)\nmatches the CEM animation variable value of the entity\ndefaults to 0\nExample: (for animation variable 'var.xyz') var.1.xyz= 2 4 6\n§avar.<n>.<variable>=<list>",
+    "ja": "エンティティ変数の浮動小数点（任意）\nそのエンティティのCEMアニメーション変数値に一致します\nデフォルトは0\n例：（アニメーション変数「var.xyz」の場合）var.1.xyz= 2 4 6\n§avar.<n>.<variable>=<list>"
+  },
+  "entity_model_features.varb_property": {
+    "en": "Entity Variable Boolean (Optional)\nmatches the CEM animation variable value of the entity\ndefaults to false\nExample: (for animation variable 'varb.xyz') varb.1.xyz=true\n§avarb.<n>.<variable>=<true|false>",
+    "ja": "エンティティ変数の真偽値（任意）\nそのエンティティのCEMアニメーション変数値に一致します\nデフォルトはfalse\n例：（アニメーション変数「varb.xyz」の場合）varb.1.xyz=true\n§avarb.<n>.<variable>=<true|false>"
+  }
+}

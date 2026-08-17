@@ -1,0 +1,126 @@
+{
+  "sts.tooltip_dimensions_screen.category.compatibility": {
+    "en": "Compatibility Config",
+    "ja": "互換性設定"
+  },
+  "sts.tooltip_dimensions_screen.category.custom_dimensions": {
+    "en": "Custom Dimensions Config",
+    "ja": "カスタムサイズ設定"
+  },
+  "sts.tooltip_dimensions_screen.category.scrolling": {
+    "en": "Scrolling Config",
+    "ja": "スクロール設定"
+  },
+  "sts.tooltip_dimensions_screen.category.title_options": {
+    "en": "Title Options Config",
+    "ja": "タイトルオプション設定"
+  },
+  "sts.tooltip_dimensions_screen.enable_custom_dimensions": {
+    "en": "Enable custom tooltip dimensions",
+    "ja": "カスタムツールチップサイズを有効化"
+  },
+  "sts.tooltip_dimensions_screen.enable_custom_dimensions.description": {
+    "en": "Enables setting §6custom maximum dimensions§r for tooltips and §6tooltip scrolling§r.",
+    "ja": "ツールチップの§6カスタム最大サイズ§rと§6ツールチップのスクロール§rの設定を有効にします。"
+  },
+  "sts.tooltip_dimensions_screen.enable_title_centering": {
+    "en": "Center Tooltip Title",
+    "ja": "ツールチップタイトルを中央揃え"
+  },
+  "sts.tooltip_dimensions_screen.enable_title_centering.description": {
+    "en": "If enabled, automatically centers the §6item title§r horizontally within the tooltip space.",
+    "ja": "有効にすると、ツールチップの空間内で§6アイテムタイトル§rを自動的に水平方向中央揃えにします。"
+  },
+  "sts.tooltip_dimensions_screen.lock_container_scrolling": {
+    "en": "Lock container scrolling",
+    "ja": "コンテナスクロールをロック"
+  },
+  "sts.tooltip_dimensions_screen.lock_container_scrolling.description": {
+    "en": "If scrolling in different containers simultaneously is locked or disabled. This prevents scrolling a tooltip while in the creative menu for example. If disabled, both scroll at the same time.",
+    "ja": "異なるコンテナで同時にスクロールすることをロック（無効化）するかどうか。例えばクリエイティブメニューを開いている間にツールチップがスクロールするのを防ぎます。無効にすると両方が同時にスクロールします。"
+  },
+  "sts.tooltip_dimensions_screen.lock_container_scrolling.warning": {
+    "en": "\n§4§lWarning:§r §cYou probably don't want to disable this.§r",
+    "ja": "\n§4§l警告:§r §cこれを無効にすることはおそらく望んでいないはずです。§r"
+  },
+  "sts.tooltip_dimensions_screen.max_height_percentage": {
+    "en": "Maximum height percentage",
+    "ja": "最大高さの割合"
+  },
+  "sts.tooltip_dimensions_screen.max_height_percentage.description": {
+    "en": "Maximum percentage of the Minecraft window allowed as the §6Tooltip Height§r.",
+    "ja": "§6ツールチップの高さ§rとして許容されるMinecraftウィンドウの最大割合。"
+  },
+  "sts.tooltip_dimensions_screen.max_width_percentage": {
+    "en": "Maximum width percentage",
+    "ja": "最大幅の割合"
+  },
+  "sts.tooltip_dimensions_screen.max_width_percentage.description": {
+    "en": "Maximum percentage of the Minecraft window allowed as the §6Tooltip Width§r.",
+    "ja": "§6ツールチップの幅§rとして許容されるMinecraftウィンドウの最大割合。"
+  },
+  "sts.tooltip_dimensions_screen.obscure_compat": {
+    "en": "Obscure Tooltips Compatibility",
+    "ja": "Obscure Tooltips互換性"
+  },
+  "sts.tooltip_dimensions_screen.obscure_compat.description": {
+    "en": "Enables dynamic dimensions, pinned headers, 3D preview support, and smooth scrolling compatibility with §6Obscure Tooltips§r.",
+    "ja": "§6Obscure Tooltips§rとの動的サイズ・固定ヘッダー・3Dプレビュー対応・スムーズスクロール互換性を有効にします。"
+  },
+  "sts.tooltip_dimensions_screen.puffish_compat": {
+    "en": "Pufferfish's Skills Compatibility",
+    "ja": "Pufferfish's Skills 互換性"
+  },
+  "sts.tooltip_dimensions_screen.puffish_compat.description": {
+    "en": "Enables dynamic width wrapping, height limiting, and scrolling compatibility for skill trees from §6Pufferfish's Skills§r.",
+    "ja": "§6Pufferfish's Skills§rのスキルツリーに対する動的幅折り返し・高さ制限・スクロール互換性を有効にします。"
+  },
+  "sts.tooltip_dimensions_screen.scroll_smoothness": {
+    "en": "Scroll Smoothness",
+    "ja": "スクロールの滑らかさ"
+  },
+  "sts.tooltip_dimensions_screen.scroll_smoothness.description": {
+    "en": "Adjusts the smoothness of the tooltip scroll animation.\n\n§60.0§r: Instant scroll (no animation)\n§61.0§r: Maximum smoothness",
+    "ja": "ツールチップのスクロールアニメーションの滑らかさを調整します。\n\n§60.0§r: 瞬時にスクロール（アニメーションなし）\n§61.0§r: 最大限に滑らか"
+  },
+  "sts.tooltip_dimensions_screen.title": {
+    "en": "Scroll & Custom Tooltip Dimensions",
+    "ja": "スクロール＆カスタムツールチップサイズ"
+  },
+  "sts.tooltip_dimensions_screen.title_overflow_mode": {
+    "en": "Title Overflow Mode",
+    "ja": "タイトルオーバーフローモード"
+  },
+  "sts.tooltip_dimensions_screen.title_overflow_mode.description": {
+    "en": "Selects the behavior if the hovered item's name is larger than the maximum width of a Tooltip.\n\n§6Wrap:§r Wraps the name (separates it in multiple lines)\n§6Truncate:§r Truncates the name to the maximum tooltip width and adds '...' at the end.\n§6Horizontal Scroll:§r Smoothly scrolls the text horizontally forwards and then backwards to show the entire name in a single line.",
+    "ja": "カーソルを合わせたアイテムの名前がツールチップの最大幅を超えた場合の挙動を選択します。\n\n§6折り返し:§r 名前を折り返します（複数行に分けます）\n§6省略:§r 名前をツールチップの最大幅まで切り詰め、末尾に「...」を追加します。\n§6水平スクロール:§r テキストを水平方向に前後へ滑らかにスクロールさせ、名前全体を1行で表示します。"
+  },
+  "sts.tooltip_dimensions_screen.title_overflow_mode.scroll": {
+    "en": "Horizontal Scroll",
+    "ja": "水平スクロール"
+  },
+  "sts.tooltip_dimensions_screen.title_overflow_mode.truncate": {
+    "en": "Truncate",
+    "ja": "省略"
+  },
+  "sts.tooltip_dimensions_screen.title_overflow_mode.wrap": {
+    "en": "Wrap",
+    "ja": "折り返し"
+  },
+  "sts.tooltip_dimensions_screen.title_scroll_pause_time": {
+    "en": "Title Scroll pause duration (ms)",
+    "ja": "タイトルスクロールの一時停止時間（ミリ秒）"
+  },
+  "sts.tooltip_dimensions_screen.title_scroll_pause_time.description": {
+    "en": "The pause duration in milliseconds before and after horizontal title scrolling when §6Title Overflow Mode§r is set to §6Horizontal Scroll§r.",
+    "ja": "§6タイトルオーバーフローモード§rが§6水平スクロール§rに設定されている時、水平タイトルスクロールの前後に発生する一時停止時間（ミリ秒）。"
+  },
+  "sts.tooltip_dimensions_screen.title_scroll_speed": {
+    "en": "Title Scroll Speed",
+    "ja": "タイトルスクロール速度"
+  },
+  "sts.tooltip_dimensions_screen.title_scroll_speed.description": {
+    "en": "Adjusts the speed of the horizontal scrolling text animation when §6Title Overflow Mode§r is set to §6Horizontal Scroll§r.",
+    "ja": "§6タイトルオーバーフローモード§rが§6水平スクロール§rに設定されている時の、水平スクロールテキストアニメーションの速度を調整します。"
+  }
+}

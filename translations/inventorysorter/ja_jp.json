@@ -1,0 +1,190 @@
+{
+  "key.categories.inventorysorter": {
+    "en": "Inventory Sorting",
+    "ja": "インベントリソート"
+  },
+  "key.inventorysorter.cmd.addblacklist": {
+    "en": "Added to blacklist: ",
+    "ja": "ブラックリストに追加しました: "
+  },
+  "key.inventorysorter.cmd.doubleClickSort": {
+    "en": "Set Double click slot to sort to ",
+    "ja": "ダブルクリックのソートスロットを次に設定しました: "
+  },
+  "key.inventorysorter.cmd.invalidscreen": {
+    "en": "Screen ID not valid",
+    "ja": "無効な画面IDです"
+  },
+  "key.inventorysorter.cmd.middleClickSort": {
+    "en": "Set Middle click slot to sort to ",
+    "ja": "中クリックのソートスロットを次に設定しました: "
+  },
+  "key.inventorysorter.cmd.updatesortingtype": {
+    "en": "Updated Sorting Type",
+    "ja": "ソート方式を更新しました"
+  },
+  "key.inventorysorter.config": {
+    "en": "Inventory Sorting Config",
+    "ja": "Inventory Sorting 設定"
+  },
+  "key.inventorysorter.config.blacklistURL": {
+    "en": "External Blacklist URL",
+    "ja": "外部ブラックリストURL"
+  },
+  "key.inventorysorter.config.category.activation": {
+    "en": "Activation",
+    "ja": "発動方法"
+  },
+  "key.inventorysorter.config.category.blacklist": {
+    "en": "Blacklist",
+    "ja": "ブラックリスト"
+  },
+  "key.inventorysorter.config.category.display": {
+    "en": "Display",
+    "ja": "表示"
+  },
+  "key.inventorysorter.config.category.logic": {
+    "en": "Logic",
+    "ja": "ロジック"
+  },
+  "key.inventorysorter.config.debugtooltip": {
+    "en": "The tooltip when hovering over a sort button \nwill list instruction to blacklist that inv",
+    "ja": "ソートボタンにカーソルを合わせた際のツールチップに\nそのインベントリをブラックリストに追加する方法が表示されます"
+  },
+  "key.inventorysorter.config.displaysort": {
+    "en": "Display button in inventory",
+    "ja": "インベントリにボタンを表示"
+  },
+  "key.inventorysorter.config.displaytooltip": {
+    "en": "Display Sort Button Tooltip",
+    "ja": "ソートボタンのツールチップを表示"
+  },
+  "key.inventorysorter.config.doubleclick": {
+    "en": "Double click slot to sort inventory",
+    "ja": "ダブルクリックでインベントリをソート"
+  },
+  "key.inventorysorter.config.downloadListButton": {
+    "en": "Download List",
+    "ja": "リストをダウンロード"
+  },
+  "key.inventorysorter.config.hidesort": {
+    "en": "Hide Both Sort Buttons",
+    "ja": "両方のソートボタンを隠す"
+  },
+  "key.inventorysorter.config.hidetooltip": {
+    "en": "Neither the opened inventory, nor your player inventory \nwill be sortable when this inventory is opened",
+    "ja": "このインベントリを開いている時、\n開いたインベントリもプレイヤーのインベントリもソートできなくなります"
+  },
+  "key.inventorysorter.config.middleclick": {
+    "en": "Middle click slot to sort inventory",
+    "ja": "中クリックでインベントリをソート"
+  },
+  "key.inventorysorter.config.nosort": {
+    "en": "Only show player inv sort",
+    "ja": "プレイヤーインベントリのソートのみ表示"
+  },
+  "key.inventorysorter.config.nosorttooltip": {
+    "en": "The opened inventory's sort button will not be visible, \nonly the player's when this inventory is opened",
+    "ja": "このインベントリを開いている時、開いたインベントリのソートボタンは表示されず、\nプレイヤーのもののみ表示されます"
+  },
+  "key.inventorysorter.config.seperatebtn": {
+    "en": "Always display button for player inv",
+    "ja": "プレイヤーインベントリ用ボタンを常に表示"
+  },
+  "key.inventorysorter.config.showdebug": {
+    "en": "Show Debug text",
+    "ja": "デバッグテキストを表示"
+  },
+  "key.inventorysorter.config.sortmousehighlighted": {
+    "en": "Sorting sorts mouse hovered inventory",
+    "ja": "ソートはマウスがホバーしているインベントリをソートする"
+  },
+  "key.inventorysorter.config.sortplayer": {
+    "en": "Sorting also sorts player inv",
+    "ja": "ソート時にプレイヤーインベントリもソートする"
+  },
+  "key.inventorysorter.config.sorttype": {
+    "en": "Sorting method",
+    "ja": "ソート方式"
+  },
+  "key.inventorysorter.sort": {
+    "en": "Sort Inventory",
+    "ja": "インベントリをソート"
+  },
+  "key.inventorysorter.sortbtn.clickhere": {
+    "en": "Click Here",
+    "ja": "ここをクリック"
+  },
+  "key.inventorysorter.sortbtn.debug": {
+    "en": "Click while holding LEFTCONTROL",
+    "ja": "左CTRLを押しながらクリックすると"
+  },
+  "key.inventorysorter.sortbtn.debug2": {
+    "en": "to blacklist this inventory",
+    "ja": "このインベントリをブラックリストに追加"
+  },
+  "key.inventorysorter.sortbtn.dndadd": {
+    "en": " to automatically add to the Hide Sort Buttons list",
+    "ja": "でソートボタン非表示リストに自動追加"
+  },
+  "key.inventorysorter.sortbtn.dnsadd": {
+    "en": " to automatically add to the Do Not Sort Inv list",
+    "ja": "でソート対象外リストに自動追加"
+  },
+  "key.inventorysorter.sortbtn.error": {
+    "en": "Un-blacklistable screen, or screen is already blacklisted",
+    "ja": "ブラックリストに追加できない画面か、既にブラックリスト登録済みです"
+  },
+  "key.inventorysorter.sortbtn.sort": {
+    "en": "Sort by: ",
+    "ja": "並び順: "
+  },
+  "key.inventorysorter.sorting.error": {
+    "en": "Could not sort inventory",
+    "ja": "インベントリをソートできませんでした"
+  },
+  "key.inventorysorter.sorting.failed": {
+    "en": "Sorting inventory failed",
+    "ja": "インベントリのソートに失敗しました"
+  },
+  "key.inventorysorter.sorting.invalid": {
+    "en": "Not looking at a valid inventory",
+    "ja": "有効なインベントリを見ていません"
+  },
+  "key.inventorysorter.sorting.notsortable": {
+    "en": "This inventory is not sortable",
+    "ja": "このインベントリはソートできません"
+  },
+  "key.inventorysorter.sorting.sorted": {
+    "en": "Sorted inventory",
+    "ja": "インベントリをソートしました"
+  },
+  "key.inventorysorter.sorttype.category": {
+    "en": "Category",
+    "ja": "カテゴリ"
+  },
+  "key.inventorysorter.sorttype.id": {
+    "en": "Id",
+    "ja": "ID"
+  },
+  "key.inventorysorter.sorttype.mod": {
+    "en": "Mod",
+    "ja": "MOD"
+  },
+  "key.inventorysorter.sorttype.name": {
+    "en": "Name",
+    "ja": "名前"
+  },
+  "key.inventorysorter.toast.error": {
+    "en": "Download Error",
+    "ja": "ダウンロードエラー"
+  },
+  "key.inventorysorter.toast.error2": {
+    "en": "See logs for more info",
+    "ja": "詳細はログを確認してください"
+  },
+  "key.inventorysorter.toast.pass": {
+    "en": "Successfully Downloaded",
+    "ja": "ダウンロードに成功しました"
+  }
+}

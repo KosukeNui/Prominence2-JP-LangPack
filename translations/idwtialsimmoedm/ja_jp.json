@@ -1,0 +1,357 @@
+{
+  "effect.minecraft.absorption.desc": {
+    "en": "Temporary, non-regenerating extra health",
+    "ja": "一時的で自然回復しない追加体力"
+  },
+  "effect.minecraft.bad_omen.desc": {
+    "en": "Entering a village area causes mayhem",
+    "ja": "村に入ると騒動が起こる"
+  },
+  "effect.minecraft.blindness.desc": {
+    "en": "Hampered, short vision and partial slowness",
+    "ja": "視界が悪化し短くなり、行動がわずかに鈍る"
+  },
+  "effect.minecraft.conduit_power.desc": {
+    "en": "Infinite oxygen, improved vision and mining speed while underwater",
+    "ja": "水中で無限の酸素、視界とマイニング速度の向上"
+  },
+  "effect.minecraft.darkness.desc": {
+    "en": "More potent blindness",
+    "ja": "より強力な暗闇による視界不良"
+  },
+  "effect.minecraft.dolphins_grace.desc": {
+    "en": "Extreme agility improvements while swimming",
+    "ja": "水中での機敏さが大幅に向上する"
+  },
+  "effect.minecraft.fire_resistance.desc": {
+    "en": "Immunity to fire damage",
+    "ja": "炎によるダメージを無効化する"
+  },
+  "effect.minecraft.glowing.desc": {
+    "en": "The affected becomes visible through walls",
+    "ja": "対象が壁越しに見えるようになる"
+  },
+  "effect.minecraft.haste.desc": {
+    "en": "Improved mining speed",
+    "ja": "採掘速度が向上する"
+  },
+  "effect.minecraft.health_boost.desc": {
+    "en": "Temporary extra health",
+    "ja": "一時的な追加体力"
+  },
+  "effect.minecraft.hero_of_the_village.desc": {
+    "en": "Trading benefits and random gifts from nearby villagers",
+    "ja": "近隣の村人との取引優遇とランダムな贈り物"
+  },
+  "effect.minecraft.hunger.desc": {
+    "en": "Hunger depletes more quickly",
+    "ja": "満腹度の減少が速くなる"
+  },
+  "effect.minecraft.instant_damage.desc": {
+    "en": "Instant, one-time magic damage",
+    "ja": "即時発生・一度きりの魔法ダメージ"
+  },
+  "effect.minecraft.instant_health.desc": {
+    "en": "Instant, one-time health boost",
+    "ja": "即時発生・一度きりの体力回復"
+  },
+  "effect.minecraft.invisibility.desc": {
+    "en": "The body of the affected becomes invisible",
+    "ja": "対象の体が透明になる"
+  },
+  "effect.minecraft.jump_boost.desc": {
+    "en": "Greater jump height",
+    "ja": "ジャンプの高さが上昇する"
+  },
+  "effect.minecraft.levitation.desc": {
+    "en": "The affected flies upwards against their will",
+    "ja": "対象の意思に反して上空へ浮かび上がる"
+  },
+  "effect.minecraft.luck.desc": {
+    "en": "Improved luck in some circumstances, primarily fishing",
+    "ja": "一部の状況、主に釣りにおいて運が向上する"
+  },
+  "effect.minecraft.mining_fatigue.desc": {
+    "en": "Significantly lessened mining speed",
+    "ja": "採掘速度が大幅に低下する"
+  },
+  "effect.minecraft.nausea.desc": {
+    "en": "Nauseating visual effects",
+    "ja": "吐き気を催す視覚エフェクト"
+  },
+  "effect.minecraft.night_vision.desc": {
+    "en": "Improved vision in darkness",
+    "ja": "暗闇での視界が向上する"
+  },
+  "effect.minecraft.poison.desc": {
+    "en": "Significantly damages the affected over time, but does not kill",
+    "ja": "対象に継続的な大きなダメージを与えるが、死には至らない"
+  },
+  "effect.minecraft.regeneration.desc": {
+    "en": "Slowly heals the affected over time",
+    "ja": "対象の体力をゆっくりと回復させる"
+  },
+  "effect.minecraft.resistance.desc": {
+    "en": "Substantial resistance do damage from all sources",
+    "ja": "あらゆる種類のダメージに対する大幅な耐性"
+  },
+  "effect.minecraft.saturation.desc": {
+    "en": "Slowly replenishes hunger over time",
+    "ja": "満腹度をゆっくりと回復させる"
+  },
+  "effect.minecraft.slow_falling.desc": {
+    "en": "The effects of gravity are reduced",
+    "ja": "重力の影響が軽減される"
+  },
+  "effect.minecraft.slowness.desc": {
+    "en": "Significantly decreased movement speed on ground",
+    "ja": "地上での移動速度が大幅に低下する"
+  },
+  "effect.minecraft.speed.desc": {
+    "en": "Greater movement speed while on ground",
+    "ja": "地上での移動速度が上昇する"
+  },
+  "effect.minecraft.strength.desc": {
+    "en": "Greater attack strength",
+    "ja": "攻撃力が上昇する"
+  },
+  "effect.minecraft.unluck.desc": {
+    "en": "Bad luck in some circumstances, primarily fishing",
+    "ja": "一部の状況、主に釣りにおいて運が悪化する"
+  },
+  "effect.minecraft.water_breathing.desc": {
+    "en": "Infinite oxygen while underwater",
+    "ja": "水中で無限に呼吸できる"
+  },
+  "effect.minecraft.weakness.desc": {
+    "en": "Significantly reduced attack strength",
+    "ja": "攻撃力が大幅に低下する"
+  },
+  "effect.minecraft.wither.desc": {
+    "en": "Applies damage to the affected over time",
+    "ja": "対象に継続的にダメージを与える"
+  },
+  "enchantment.minecraft.aqua_affinity.desc": {
+    "en": "Increased underwater mining speed",
+    "en_changed": false,
+    "ja": "水中での採掘速度を上昇"
+  },
+  "enchantment.minecraft.bane_of_arthropods.desc": {
+    "en": "Increased damage to arthropods like Spiders and Bees",
+    "en_changed": false,
+    "ja": "クモやハチなどの節足動物へのダメージを上昇"
+  },
+  "enchantment.minecraft.binding_curse.desc": {
+    "en": "The cursed item cannot be removed from an armor slot anymore",
+    "en_changed": false,
+    "ja": "呪われたアイテムを防具スロットから外せなくなる"
+  },
+  "enchantment.minecraft.blast_protection.desc": {
+    "en": "High resistance to explosions and fireworks",
+    "en_changed": false,
+    "ja": "爆発と花火に対する高い耐性"
+  },
+  "enchantment.minecraft.channeling.desc": {
+    "en": "The Trident will summon a Lightning Bolt on impact, given this happens during a Thunderstorm",
+    "en_changed": false,
+    "ja": "雷雨の際、トライデントが命中時に落雷を召喚する"
+  },
+  "enchantment.minecraft.depth_strider.desc": {
+    "en": "Increased underwater movement speed",
+    "en_changed": false,
+    "ja": "水中での移動速度が上昇する"
+  },
+  "enchantment.minecraft.efficiency.desc": {
+    "en": "Increased mining speed",
+    "en_changed": false,
+    "ja": "採掘速度を上昇"
+  },
+  "enchantment.minecraft.feather_falling.desc": {
+    "en": "Reduced fall and Ender Pearl damage",
+    "en_changed": false,
+    "ja": "落下ダメージとエンダーパールのダメージを軽減"
+  },
+  "enchantment.minecraft.fire_aspect.desc": {
+    "en": "Attacks set enemies on fire",
+    "en_changed": false,
+    "ja": "攻撃した敵を燃やす"
+  },
+  "enchantment.minecraft.fire_protection.desc": {
+    "en": "High resistance to fire damage and reduced burn time if you're set ablaze",
+    "en_changed": false,
+    "ja": "火炎ダメージへの高い耐性と、燃えた際の延焼時間の短縮"
+  },
+  "enchantment.minecraft.flame.desc": {
+    "en": "Sets arrows and enemies shot with the Bow on fire",
+    "en_changed": false,
+    "ja": "弓で撃たれた矢と敵を燃やす"
+  },
+  "enchantment.minecraft.fortune.desc": {
+    "en": "Ores and crops have a chance to drop more items when mined",
+    "en_changed": false,
+    "ja": "鉱石や作物を採掘・収穫した際、より多くのアイテムをドロップする確率がある"
+  },
+  "enchantment.minecraft.frost_walker.desc": {
+    "en": "Water under your feet temporarily turns into Ice",
+    "en_changed": false,
+    "ja": "足元の水が一時的に氷に変わる"
+  },
+  "enchantment.minecraft.impaling.desc": {
+    "en": "Increased damage when the Trident is used to attack an Aquatic Mob",
+    "en_changed": false,
+    "ja": "水生モブへの攻撃時、トライデントのダメージが上昇する"
+  },
+  "enchantment.minecraft.infinity.desc": {
+    "en": "Allows the Bow to shoot infinite normal arrows, given you have at least a single one present",
+    "en_changed": false,
+    "ja": "矢を最低1本所持していれば、弓が無限に通常の矢を放てるようになる"
+  },
+  "enchantment.minecraft.knockback.desc": {
+    "en": "Attacks knock enemies back further",
+    "en_changed": false,
+    "ja": "攻撃時に敵をより遠くへノックバックさせる"
+  },
+  "enchantment.minecraft.looting.desc": {
+    "en": "Better chance to get rare loot and overall increased loot output",
+    "en_changed": false,
+    "ja": "レアな戦利品を得る確率が上がり、全体的な戦利品の量も増加する"
+  },
+  "enchantment.minecraft.loyalty.desc": {
+    "en": "The Trident will return to you after being thrown",
+    "en_changed": false,
+    "ja": "投げたトライデントが戻ってくるようになる"
+  },
+  "enchantment.minecraft.luck_of_the_sea.desc": {
+    "en": "Rare loot is more common and common loot more rare when fishing",
+    "en_changed": false,
+    "ja": "釣りの際、レアな戦利品がより出やすくなり、ありふれた戦利品はより出にくくなる"
+  },
+  "enchantment.minecraft.lure.desc": {
+    "en": "Fish will bite the hook more quickly",
+    "en_changed": false,
+    "ja": "魚がより早く針にかかるようになる"
+  },
+  "enchantment.minecraft.mending.desc": {
+    "en": "The enchanted item can be repaired by picking up experience orbs",
+    "en_changed": false,
+    "ja": "経験値オーブを回収すると、エンチャントされたアイテムが修復される"
+  },
+  "enchantment.minecraft.multishot.desc": {
+    "en": "A single shot will fire multiple arrows from the Crossbow",
+    "en_changed": false,
+    "ja": "クロスボウの一射で複数の矢が同時に発射される"
+  },
+  "enchantment.minecraft.piercing.desc": {
+    "en": "Arrows fired from the Crossbow will pierce through multiple enemies at once",
+    "en_changed": false,
+    "ja": "クロスボウから放たれた矢が、複数の敵を同時に貫通する"
+  },
+  "enchantment.minecraft.power.desc": {
+    "en": "Arrows fired from the Bow deal more damage",
+    "en_changed": false,
+    "ja": "弓から放たれる矢のダメージが上昇する"
+  },
+  "enchantment.minecraft.projectile_protection.desc": {
+    "en": "High protection against projectile attacks",
+    "en_changed": false,
+    "ja": "飛翔体攻撃に対する高い防御力"
+  },
+  "enchantment.minecraft.protection.desc": {
+    "en": "Moderate damage resistance to most sources",
+    "en_changed": false,
+    "ja": "ほとんどの攻撃に対する中程度のダメージ軽減"
+  },
+  "enchantment.minecraft.punch.desc": {
+    "en": "Arrows fired from the Bow punch enemies farther",
+    "en_changed": false,
+    "ja": "弓から放たれる矢が敵をより遠くへ弾き飛ばす"
+  },
+  "enchantment.minecraft.quick_charge.desc": {
+    "en": "Decreased charge time for the Crossbow",
+    "en_changed": false,
+    "ja": "クロスボウのチャージ時間が短縮される"
+  },
+  "enchantment.minecraft.respiration.desc": {
+    "en": "Improved underwater breathing time and vision",
+    "en_changed": false,
+    "ja": "水中での呼吸可能時間と視界を改善"
+  },
+  "enchantment.minecraft.riptide.desc": {
+    "en": "Allows the Trident to launch you when standing in rain or water",
+    "en_changed": false,
+    "ja": "雨の中や水中にいる時、トライデントで自身を発射できるようになる"
+  },
+  "enchantment.minecraft.sharpness.desc": {
+    "en": "Increased overall damage",
+    "en_changed": false,
+    "ja": "全体的なダメージを上昇"
+  },
+  "enchantment.minecraft.silk_touch.desc": {
+    "en": "Certain blocks like Glass or Iron Ore drop themselves when mined",
+    "en_changed": false,
+    "ja": "ガラスや鉄鉱石などの特定のブロックが、採掘した際にそのままドロップする"
+  },
+  "enchantment.minecraft.smite.desc": {
+    "en": "Increased damage to undead mobs",
+    "en_changed": false,
+    "ja": "アンデッドモブへのダメージを上昇"
+  },
+  "enchantment.minecraft.soul_speed.desc": {
+    "en": "Greater walking speed on Soul Sand and Soul Soil",
+    "en_changed": false,
+    "ja": "ソウルサンドとソウルソイルの上での移動速度が上昇する"
+  },
+  "enchantment.minecraft.sweeping.desc": {
+    "en": "Increased damage to enemies caught in the sweeping attack of a sword",
+    "en_changed": false,
+    "ja": "剣の掃討攻撃に巻き込まれた敵へのダメージが上昇する"
+  },
+  "enchantment.minecraft.swift_sneak.desc": {
+    "en": "Enhanced movement speed while sneaking",
+    "ja": "しゃがみ移動中の移動速度が上昇する"
+  },
+  "enchantment.minecraft.thorns.desc": {
+    "en": "Getting attacked has a chance to deal damage to the enemy",
+    "en_changed": false,
+    "ja": "攻撃を受けた際に、敵にダメージを与える確率がある"
+  },
+  "enchantment.minecraft.unbreaking.desc": {
+    "en": "Lower durability cost when using the item",
+    "en_changed": false,
+    "ja": "アイテム使用時の耐久値消費を軽減"
+  },
+  "enchantment.minecraft.vanishing_curse.desc": {
+    "en": "The cursed item will disappear when you die",
+    "en_changed": false,
+    "ja": "呪われたアイテムは死亡時に消滅する"
+  },
+  "text.idwtialsimmoedm.config.field.descriptionIndent": {
+    "en": "description indentation (lines 2+)",
+    "en_changed": false,
+    "ja": "説明文のインデント（2行目以降）"
+  },
+  "text.idwtialsimmoedm.config.field.descriptionPrefix": {
+    "en": "description prefix (line 1)",
+    "en_changed": false,
+    "ja": "説明文の接頭辞（1行目）"
+  },
+  "text.idwtialsimmoedm.config.field.displayOnBooksOnly": {
+    "en": "display only on enchanted books",
+    "en_changed": false,
+    "ja": "エンチャント本のみに表示"
+  },
+  "text.idwtialsimmoedm.config.field.displayOnlyWhenShiftIsHeld": {
+    "en": "display only when shift is held",
+    "en_changed": false,
+    "ja": "Shift長押し時のみ表示"
+  },
+  "text.idwtialsimmoedm.config.field.hideMissingDescriptions": {
+    "en": "hide missing descriptions",
+    "ja": "説明未定義のものを非表示にする"
+  },
+  "text.idwtialsimmoedm.config.title": {
+    "en": "idwtialsimmoedm configuration",
+    "en_changed": false,
+    "ja": "idwtialsimmoedm 設定"
+  }
+}

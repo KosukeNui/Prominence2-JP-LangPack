@@ -1,0 +1,112 @@
+{
+  "key.category.minecraft.text.entityculling.title": {
+    "en": "EntityCulling",
+    "ja": "EntityCulling"
+  },
+  "key.entityculling.toggle": {
+    "en": "Debug toggle culling",
+    "en_changed": false,
+    "ja": "カリングのデバッグ切り替え"
+  },
+  "key.entityculling.toggleBoxes": {
+    "en": "Show culling boxes",
+    "ja": "カリングボックスを表示"
+  },
+  "text.entityculling.blockEntityFrustumCulling": {
+    "en": "Block entity frustum culling",
+    "ja": "ブロックエンティティの視錐台カリング"
+  },
+  "text.entityculling.blockEntityFrustumCulling.tooltip": {
+    "en": "When turned on, block entity state extraction will be culled based on the camera's view frustum. This can improve performance in case your modloader/another mod doesn't do this already.",
+    "ja": "有効にすると、カメラの視錐台に基づいてブロックエンティティの状態抽出がカリングされます。MODローダーや他のMODがまだこれを行っていない場合、パフォーマンスが向上することがあります。"
+  },
+  "text.entityculling.disableF3": {
+    "en": "Disable F3 debug info",
+    "ja": "F3デバッグ情報を無効化"
+  },
+  "text.entityculling.disableF3.tooltip": {
+    "en": "When turned on, the F3 debug info will not show culling information.",
+    "ja": "有効にすると、F3デバッグ情報にカリング情報が表示されなくなります。"
+  },
+  "text.entityculling.forceDisplayCulling": {
+    "en": "Force display culling",
+    "ja": "ディスプレイカリングを強制"
+  },
+  "text.entityculling.forceDisplayCulling.tooltip": {
+    "en": "When turned on, display entities without a bounding box will get assigned a default bounding box for culling purposes. This can improve performance for maps/servers that do not configure their display entities correctly, but can cause visual issues.",
+    "ja": "有効にすると、バウンディングボックスを持たないディスプレイエンティティに、カリング用のデフォルトバウンディングボックスが割り当てられます。ディスプレイエンティティが正しく設定されていないマップ・サーバーでパフォーマンスが向上しますが、見た目の問題が発生することがあります。"
+  },
+  "text.entityculling.renderNametagsThroughWalls": {
+    "en": "Render nametags through walls",
+    "ja": "壁越しにネームタグを描画"
+  },
+  "text.entityculling.renderNametagsThroughWalls.tooltip": {
+    "en": "When turned off, culled entities will not have their nametags rendered through walls.",
+    "ja": "無効にすると、カリングされたエンティティのネームタグは壁越しに描画されなくなります。"
+  },
+  "text.entityculling.skipBlockEntityCulling": {
+    "en": "Skip block entity culling",
+    "ja": "ブロックエンティティのカリングをスキップ"
+  },
+  "text.entityculling.skipBlockEntityCulling.tooltip": {
+    "en": "When turned on, culling of block entities will be skipped entirely. This can be useful for debugging or when you want to disable culling temporarily.",
+    "ja": "有効にすると、ブロックエンティティのカリングが完全にスキップされます。デバッグ時や一時的にカリングを無効化したい場合に便利です。"
+  },
+  "text.entityculling.skipEntityCulling": {
+    "en": "Skip entity culling",
+    "ja": "エンティティのカリングをスキップ"
+  },
+  "text.entityculling.skipEntityCulling.tooltip": {
+    "en": "When turned on, culling of entities will be skipped entirely. This can be useful for debugging or when you want to disable culling temporarily.",
+    "ja": "有効にすると、エンティティのカリングが完全にスキップされます。デバッグ時や一時的にカリングを無効化したい場合に便利です。"
+  },
+  "text.entityculling.solidLeaves": {
+    "en": "Solid leaves",
+    "ja": "葉を不透明として扱う"
+  },
+  "text.entityculling.solidLeaves.tooltip": {
+    "en": "When turned on, leaves will be treated as solid for culling purposes. This can improve performance in forests, but also cause visual issues. Useful when setting 'See-Through Leaves' to Off, or using a bushy leaves resource pack.",
+    "ja": "有効にすると、カリングの目的で葉が不透明として扱われます。森でのパフォーマンスが向上しますが、見た目の問題が発生することもあります。「透過する葉」をオフにしている場合や、繁った葉のリソースパックを使用している場合に便利です。"
+  },
+  "text.entityculling.tab.block_entity_culling": {
+    "en": "Skip Blockent.",
+    "ja": "ブロックエンティティ除外"
+  },
+  "text.entityculling.tab.block_entity_culling.tooltip": {
+    "en": "Block entities selected in this tab will not be culled at all. This is mainly needed for block entities that need to be rendered regardless of their visibility.",
+    "ja": "このタブで選択したブロックエンティティは一切カリングされません。可視性に関わらず描画される必要があるブロックエンティティに主に必要です。"
+  },
+  "text.entityculling.tab.entity_culling": {
+    "en": "Skip Entities",
+    "ja": "エンティティ除外"
+  },
+  "text.entityculling.tab.entity_culling.tooltip": {
+    "en": "Entities selected in this tab will not be culled at all. This is mainly needed for client-side entities or entities that need to be rendered regardless of their visibility.",
+    "ja": "このタブで選択したエンティティは一切カリングされません。クライアント側のエンティティや、可視性に関わらず描画される必要があるエンティティに主に必要です。"
+  },
+  "text.entityculling.tab.general_options": {
+    "en": "General",
+    "ja": "全般"
+  },
+  "text.entityculling.tab.tick_culling": {
+    "en": "Skip Tick Culling",
+    "ja": "Tickカリング除外"
+  },
+  "text.entityculling.tab.tick_culling.tooltip": {
+    "en": "Entities selected in this tab will not have their tick method optimized when culled. This can be useful for entities that need to tick for certain functionality, such as Boats.",
+    "ja": "このタブで選択したエンティティは、カリングされてもtick処理が最適化されません。ボート等、特定の機能のためにtickが必要なエンティティに便利です。"
+  },
+  "text.entityculling.tickCulling": {
+    "en": "Tick culling",
+    "ja": "Tickカリング"
+  },
+  "text.entityculling.tickCulling.tooltip": {
+    "en": "When turned on, entities that are culled will not tick. This can improve performance in some cases, but may cause issues with certain mods. Consider the finer control options in the other tab.",
+    "ja": "有効にすると、カリングされたエンティティはtickしなくなります。場合によってはパフォーマンスが向上しますが、特定のMODで問題が発生することがあります。他のタブの詳細な制御オプションも検討してください。"
+  },
+  "text.entityculling.title": {
+    "en": "EntityCulling",
+    "en_changed": false,
+    "ja": "EntityCulling"
+  }
+}

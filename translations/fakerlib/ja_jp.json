@@ -1,0 +1,42 @@
+{
+  "fakerlib.cmd.not_found": {
+    "en": "%s was not found.",
+    "ja": "%sが見つかりませんでした。"
+  },
+  "fakerlib.cmd.serialize_failure": {
+    "en": "An error occured during the serialization process.",
+    "ja": "シリアライズ処理中にエラーが発生しました。"
+  },
+  "fakerlib.cmd.serialize_success": {
+    "en": "Saved %s to %s.",
+    "ja": "%sを%sに保存しました。"
+  },
+  "fakerlib.toggleTrails": {
+    "en": "Toggle Patreon Trails",
+    "ja": "Patreonトレイルの切り替え"
+  },
+  "fakerlib.toggleTrailsOff": {
+    "en": "Toggle Patreon Trails off",
+    "ja": "Patreonトレイルを無効化"
+  },
+  "fakerlib.toggleTrailsOn": {
+    "en": "Toggle Patreon Trails on",
+    "ja": "Patreonトレイルを有効化"
+  },
+  "fakerlib.toggleWings": {
+    "en": "Toggle Patreon Wings",
+    "ja": "Patreonウィングの切り替え"
+  },
+  "fakerlib.toggleWingsOff": {
+    "en": "Toggle Patreon Wings off",
+    "ja": "Patreonウィングを無効化"
+  },
+  "fakerlib.toggleWingsOn": {
+    "en": "Toggle Patreon Wings on",
+    "ja": "Patreonウィングを有効化"
+  },
+  "key.categories.fakerlib": {
+    "en": "FakerLib",
+    "ja": "FakerLib"
+  }
+}

@@ -1,0 +1,930 @@
+{
+  "advancements.archon.channel.description": {
+    "en": "Used a channeler to produce items",
+    "ja": "チャネラーを使ってアイテムを生成した"
+  },
+  "advancements.archon.channel.title": {
+    "en": "Zip Zap",
+    "ja": "ジッザップ"
+  },
+  "advancements.archon.druid_boots.description": {
+    "en": "Craft Druid Boots",
+    "ja": "ドルイドブーツをクラフトする"
+  },
+  "advancements.archon.druid_boots.title": {
+    "en": "One with Nature",
+    "ja": "自然との一体化"
+  },
+  "advancements.archon.kill_ayla.description": {
+    "en": "Defeat Ayla",
+    "ja": "アイラを倒す"
+  },
+  "advancements.archon.kill_ayla.title": {
+    "en": "Fall of the Sky",
+    "ja": "空の落日"
+  },
+  "advancements.archon.kill_inigo.description": {
+    "en": "Defeat Inigo",
+    "ja": "イニーゴを倒す"
+  },
+  "advancements.archon.kill_inigo.title": {
+    "en": "Reduced to Ashes",
+    "ja": "灰燼に帰す"
+  },
+  "advancements.archon.kill_leven.description": {
+    "en": "Defeat Leven",
+    "ja": "レヴンを倒す"
+  },
+  "advancements.archon.kill_leven.title": {
+    "en": "Washed Away",
+    "ja": "波にさらわれて"
+  },
+  "advancements.archon.kill_null.description": {
+    "en": "Defeat Null",
+    "ja": "ナルを倒す"
+  },
+  "advancements.archon.kill_null.title": {
+    "en": "Endless Void",
+    "ja": "果てなき虚無"
+  },
+  "advancements.archon.kill_tar.description": {
+    "en": "Defeat Tar",
+    "ja": "ターを倒す"
+  },
+  "advancements.archon.kill_tar.title": {
+    "en": "Rocky Rumble",
+    "ja": "岩の轟き"
+  },
+  "advancements.archon.learn_all_spells.description": {
+    "en": "Learn every spell",
+    "ja": "全ての呪文を習得する"
+  },
+  "advancements.archon.learn_all_spells.title": {
+    "en": "Master Spellcaster",
+    "ja": "マスター魔導師"
+  },
+  "advancements.archon.learn_spell.description": {
+    "en": "Learn a spell",
+    "ja": "呪文を1つ習得する"
+  },
+  "advancements.archon.learn_spell.title": {
+    "en": "Novice Spellcaster",
+    "ja": "見習い魔導師"
+  },
+  "advancements.archon.mana_catalyst.description": {
+    "en": "Place a Mana Catalyst",
+    "ja": "マナ触媒を設置する"
+  },
+  "advancements.archon.mana_catalyst.title": {
+    "en": "Buffed Up",
+    "ja": "強化完了"
+  },
+  "advancements.archon.mask_of_power.description": {
+    "en": "Craft a Mask of Power",
+    "ja": "力の仮面をクラフトする"
+  },
+  "advancements.archon.mask_of_power.title": {
+    "en": "Unrivaled Power",
+    "ja": "無双の力"
+  },
+  "advancements.archon.obtain_essence.description": {
+    "en": "Obtain some elemental essence",
+    "ja": "属性のエッセンスを入手する"
+  },
+  "advancements.archon.obtain_essence.title": {
+    "en": "Essence-tial",
+    "ja": "エッセンシャル"
+  },
+  "advancements.archon.obtain_harvester.description": {
+    "en": "Craft a harvester",
+    "ja": "ハーベスターをクラフトする"
+  },
+  "advancements.archon.obtain_harvester.title": {
+    "en": "Harvest Season",
+    "ja": "収穫の季節"
+  },
+  "advancements.archon.obtain_wand.description": {
+    "en": "Craft an elemental wand",
+    "ja": "属性のワンドをクラフトする"
+  },
+  "advancements.archon.obtain_wand.title": {
+    "en": "Let's Get Casting",
+    "ja": "詠唱を始めよう"
+  },
+  "advancements.archon.root.description": {
+    "en": "Welcome to Archon!",
+    "ja": "Archonへようこそ！"
+  },
+  "advancements.archon.root.title": {
+    "en": "Archon",
+    "ja": "Archon"
+  },
+  "advancements.archon.soul_scythe.description": {
+    "en": "Obtain a Soul Scythe",
+    "ja": "ソウルサイズを入手する"
+  },
+  "advancements.archon.soul_scythe.title": {
+    "en": "Your Soul Shall Be Mine",
+    "ja": "汝の魂は我がものとなる"
+  },
+  "advancements.archon.summon_undead.description": {
+    "en": "Summon a Skelt using necromancy",
+    "ja": "死霊術でスケルトを召喚する"
+  },
+  "advancements.archon.summon_undead.title": {
+    "en": "Friend From Below",
+    "ja": "地の底からの友"
+  },
+  "attribute.name.archon.earth": {
+    "en": "Earth Spell Power",
+    "ja": "大地呪文力"
+  },
+  "attribute.name.archon.void": {
+    "en": "Void Spell Power",
+    "ja": "虚無呪文力"
+  },
+  "attribute.name.generic.max_mana": {
+    "en": "Max Mana",
+    "ja": "最大マナ"
+  },
+  "block.archon.cloud_iron": {
+    "en": "Cloud Iron",
+    "ja": "クラウドアイアン"
+  },
+  "block.archon.diamond_mana_catalyst": {
+    "en": "Diamond Mana Catalyst",
+    "ja": "ダイヤモンドマナ触媒"
+  },
+  "block.archon.earth_node": {
+    "en": "Earth Node",
+    "ja": "大地のノード"
+  },
+  "block.archon.end_node": {
+    "en": "End Node",
+    "ja": "エンドのノード"
+  },
+  "block.archon.fire_node": {
+    "en": "Fire Node",
+    "ja": "炎のノード"
+  },
+  "block.archon.glisteel_block": {
+    "en": "Glisteel Block",
+    "ja": "グリスティールブロック"
+  },
+  "block.archon.magical_bookshelf": {
+    "en": "Magical Bookshelf",
+    "ja": "魔法の本棚"
+  },
+  "block.archon.mana_berry_bush": {
+    "en": "Mana Berry Bush",
+    "ja": "マナベリーの茂み"
+  },
+  "block.archon.mana_catalyst": {
+    "en": "Mana Catalyst",
+    "ja": "マナ触媒"
+  },
+  "block.archon.netherite_mana_catalyst": {
+    "en": "Netherite Mana Catalyst",
+    "ja": "ネザライトマナ触媒"
+  },
+  "block.archon.scripture_table": {
+    "en": "Scripture Table",
+    "ja": "経典台"
+  },
+  "block.archon.sky_node": {
+    "en": "Sky Node",
+    "ja": "空のノード"
+  },
+  "block.archon.solid_cloud": {
+    "en": "Solid Cloud",
+    "ja": "硬化した雲"
+  },
+  "block.archon.summoning_pedestal": {
+    "en": "Summoning Pedestal",
+    "ja": "召喚台座"
+  },
+  "block.archon.water_node": {
+    "en": "Water Node",
+    "ja": "水のノード"
+  },
+  "category.archon.archon": {
+    "en": "Archon",
+    "ja": "Archon"
+  },
+  "command.archon.mana_add_multiple": {
+    "en": "Added %s mana to %s players",
+    "ja": "%sマナを%s人のプレイヤーに追加しました"
+  },
+  "command.archon.mana_add_one": {
+    "en": "Added %s mana to %s",
+    "ja": "%sマナを%sに追加しました"
+  },
+  "command.archon.mana_set_multiple": {
+    "en": "Set max mana %s players to %s",
+    "ja": "%s人のプレイヤーの最大マナを%sに設定しました"
+  },
+  "command.archon.mana_set_one": {
+    "en": "Set max mana of %s for %s",
+    "ja": "%sの最大マナを%sに設定しました"
+  },
+  "command.archon.spell.no_spells": {
+    "en": "Selected player does not know any spells",
+    "ja": "選択したプレイヤーは呪文を習得していません"
+  },
+  "command.archon.spell.not_found": {
+    "en": "Player does not have that spell",
+    "ja": "プレイヤーはその呪文を持っていません"
+  },
+  "command.archon.spell.removed": {
+    "en": "Removed 1 spell from %s",
+    "ja": "%sから呪文を1つ削除しました"
+  },
+  "container.archon.add_xp": {
+    "en": "Add XP",
+    "ja": "経験値を追加"
+  },
+  "container.archon.remove_xp": {
+    "en": "Remove XP",
+    "ja": "経験値を削除"
+  },
+  "container.archon.scripture": {
+    "en": "Scripture Table",
+    "ja": "経典台"
+  },
+  "effect.archon.aqua_shield": {
+    "en": "Aqua Shield",
+    "ja": "アクアシールド"
+  },
+  "effect.archon.mana_boost": {
+    "en": "Mana Boost",
+    "ja": "マナブースト"
+  },
+  "effect.archon.obstructed": {
+    "en": "Obstructed",
+    "ja": "妨害"
+  },
+  "effect.archon.rage": {
+    "en": "Rage",
+    "ja": "レイジ"
+  },
+  "effect.archon.sturdy": {
+    "en": "Sturdy",
+    "ja": "頑丈"
+  },
+  "emi.category.archon.channeling": {
+    "en": "Channeling",
+    "ja": "チャネリング"
+  },
+  "emi.category.archon.scripting": {
+    "en": "Scripting",
+    "ja": "スクリプティング"
+  },
+  "enchantment.archon.arcane": {
+    "en": "Arcane",
+    "ja": "秘術"
+  },
+  "enchantment.archon.arcane.desc": {
+    "en": "Reduces the mana cost of weapons by 10% per level",
+    "ja": "武器のマナ消費をレベルごとに10%%軽減する"
+  },
+  "enchantment.archon.reaping": {
+    "en": "Reaping",
+    "ja": "刈り取り"
+  },
+  "enchantment.archon.reaping.desc": {
+    "en": "Mobs drop their souls upon death",
+    "ja": "モブが死亡時に魂をドロップする"
+  },
+  "entity.archon.ayla": {
+    "en": "Ayla",
+    "ja": "アイラ"
+  },
+  "entity.archon.inigo": {
+    "en": "Inigo",
+    "ja": "イニーゴ"
+  },
+  "entity.archon.leven": {
+    "en": "Leven",
+    "ja": "レヴン"
+  },
+  "entity.archon.mana_leech": {
+    "en": "Mana Leech",
+    "ja": "マナリーチ"
+  },
+  "entity.archon.null": {
+    "en": "Null",
+    "ja": "ナル"
+  },
+  "entity.archon.omega_skelt": {
+    "en": "Omega Skelt",
+    "ja": "オメガスケルト"
+  },
+  "entity.archon.prime_skelt": {
+    "en": "Prime Skelt",
+    "ja": "プライムスケルト"
+  },
+  "entity.archon.skelt": {
+    "en": "Skelt",
+    "ja": "スケルト"
+  },
+  "entity.archon.tar": {
+    "en": "Tar",
+    "ja": "ター"
+  },
+  "entity.archon.water_bolt": {
+    "en": "Water Bolt",
+    "ja": "ウォーターボルト"
+  },
+  "entity.minecraft.villager.wizard": {
+    "en": "Wizard",
+    "ja": "魔導師"
+  },
+  "item.archon.accelerate_scroll": {
+    "en": "Ancient Scroll",
+    "ja": "古代の巻物"
+  },
+  "item.archon.angelic_star": {
+    "en": "Angelic Star",
+    "ja": "天使の星"
+  },
+  "item.archon.breezy_harvester": {
+    "en": "Breezy Harvester",
+    "ja": "そよ風のハーベスター"
+  },
+  "item.archon.capacity_scroll": {
+    "en": "Ancient Scroll",
+    "ja": "古代の巻物"
+  },
+  "item.archon.channeler": {
+    "en": "Channeler",
+    "ja": "チャネラー"
+  },
+  "item.archon.charred_eye": {
+    "en": "Charred Eye",
+    "ja": "焦げた目"
+  },
+  "item.archon.combustion_charge": {
+    "en": "Combustion Charge",
+    "ja": "燃焼チャージ"
+  },
+  "item.archon.druid_boots": {
+    "en": "Druid Boots",
+    "ja": "ドルイドブーツ"
+  },
+  "item.archon.earth_essence": {
+    "en": "Earth Essence",
+    "ja": "大地のエッセンス"
+  },
+  "item.archon.earth_wand": {
+    "en": "Earth Wand",
+    "ja": "大地のワンド"
+  },
+  "item.archon.end_essence": {
+    "en": "End Essence",
+    "ja": "エンドのエッセンス"
+  },
+  "item.archon.end_wand": {
+    "en": "End Wand",
+    "ja": "エンドのワンド"
+  },
+  "item.archon.ender_blade": {
+    "en": "Ender Blade",
+    "ja": "エンダーブレード"
+  },
+  "item.archon.experience_pouch": {
+    "en": "Experience Pouch",
+    "ja": "経験値ポーチ"
+  },
+  "item.archon.fire_essence": {
+    "en": "Fire Essence",
+    "ja": "炎のエッセンス"
+  },
+  "item.archon.fire_wand": {
+    "en": "Fire Wand",
+    "ja": "炎のワンド"
+  },
+  "item.archon.fist_of_fury": {
+    "en": "Fist of Fury",
+    "ja": "怒りの拳"
+  },
+  "item.archon.flaming_harvester": {
+    "en": "Flaming Harvester",
+    "ja": "燃え盛るハーベスター"
+  },
+  "item.archon.frost_sword": {
+    "en": "Frost Sword",
+    "ja": "フロストソード"
+  },
+  "item.archon.glisteel_ingot": {
+    "en": "Glisteel Ingot",
+    "ja": "グリスティールインゴット"
+  },
+  "item.archon.grimoire": {
+    "en": "Grimoire",
+    "ja": "魔導書"
+  },
+  "item.archon.heat_ranger": {
+    "en": "Heat Ranger",
+    "ja": "ヒートレンジャー"
+  },
+  "item.archon.heaven_dial": {
+    "en": "Heaven's Dial",
+    "ja": "天空のダイヤル"
+  },
+  "item.archon.infernal_coat": {
+    "en": "Infernal Coat",
+    "ja": "インフェルナルコート"
+  },
+  "item.archon.lightning_bottle": {
+    "en": "Lightning In A Bottle",
+    "ja": "瓶詰めの稲妻"
+  },
+  "item.archon.mana_berries": {
+    "en": "Mana Berries",
+    "ja": "マナベリー"
+  },
+  "item.archon.mana_leech_spawn_egg": {
+    "en": "Mana Leech Spawn Egg",
+    "ja": "マナリーチのスポーンエッグ"
+  },
+  "item.archon.mask_of_power": {
+    "en": "Mask Of Power",
+    "ja": "力の仮面"
+  },
+  "item.archon.pixie_leaves": {
+    "en": "Pixie Leaves",
+    "ja": "ピクシーリーフ"
+  },
+  "item.archon.removal_scroll": {
+    "en": "Ancient Scroll",
+    "ja": "古代の巻物"
+  },
+  "item.archon.rocky_harvester": {
+    "en": "Rocky Harvester",
+    "ja": "岩のハーベスター"
+  },
+  "item.archon.sea_master_charm": {
+    "en": "Sea Master Charm",
+    "ja": "海の主のお守り"
+  },
+  "item.archon.seeking_amulet": {
+    "en": "Seeking Amulet",
+    "ja": "探索のアミュレット"
+  },
+  "item.archon.sky_essence": {
+    "en": "Sky Essence",
+    "ja": "空のエッセンス"
+  },
+  "item.archon.sky_wand": {
+    "en": "Sky Wand",
+    "ja": "空のワンド"
+  },
+  "item.archon.soaking_harvester": {
+    "en": "Soaking Harvester",
+    "ja": "水浸しのハーベスター"
+  },
+  "item.archon.soul": {
+    "en": "Soul",
+    "ja": "魂"
+  },
+  "item.archon.soul_crusher": {
+    "en": "Soul Crusher",
+    "ja": "ソウルクラッシャー"
+  },
+  "item.archon.soul_scythe": {
+    "en": "Soul Scythe",
+    "ja": "ソウルサイズ"
+  },
+  "item.archon.soul_tome": {
+    "en": "Soul Tome",
+    "ja": "魂の書"
+  },
+  "item.archon.soulless_eye": {
+    "en": "Soulless Eye",
+    "ja": "魂なき目"
+  },
+  "item.archon.spell_tome": {
+    "en": "Spell Tome",
+    "ja": "呪文の書"
+  },
+  "item.archon.spry_dust": {
+    "en": "Spry Dust",
+    "ja": "軽快な粉塵"
+  },
+  "item.archon.storm_cleaver": {
+    "en": "Storm Cleaver",
+    "ja": "ストームクリーバー"
+  },
+  "item.archon.super_experience_pouch": {
+    "en": "Super Experience Pouch",
+    "ja": "スーパー経験値ポーチ"
+  },
+  "item.archon.terrain_mace": {
+    "en": "Terrain Mace",
+    "ja": "テレインメイス"
+  },
+  "item.archon.terranean_axe": {
+    "en": "Terranean Axe",
+    "ja": "テレニアンアックス"
+  },
+  "item.archon.terranite_stone": {
+    "en": "Terranite Stone",
+    "ja": "テラナイトストーン"
+  },
+  "item.archon.thunder_staff": {
+    "en": "Thunder Staff",
+    "ja": "雷の杖"
+  },
+  "item.archon.undead_staff": {
+    "en": "Staff of Undead",
+    "ja": "アンデッドの杖"
+  },
+  "item.archon.void_scepter": {
+    "en": "Void Scepter",
+    "ja": "虚無の笏"
+  },
+  "item.archon.warping_harvester": {
+    "en": "Warping Harvester",
+    "ja": "歪みのハーベスター"
+  },
+  "item.archon.water_essence": {
+    "en": "Water Essence",
+    "ja": "水のエッセンス"
+  },
+  "item.archon.water_scepter": {
+    "en": "Water Scepter",
+    "ja": "水の笏"
+  },
+  "item.archon.water_wand": {
+    "en": "Water Wand",
+    "ja": "水のワンド"
+  },
+  "item.archon.wave_crystal": {
+    "en": "Wave Crystal",
+    "ja": "波のクリスタル"
+  },
+  "item.archon.wither_stave": {
+    "en": "Wither Stave",
+    "ja": "ウィザーの杖"
+  },
+  "itemGroup.archon.archon": {
+    "en": "Archon",
+    "ja": "Archon"
+  },
+  "key.archon.infernal_coat": {
+    "en": "Infernal Coat Implode",
+    "ja": "インフェルナルコート爆発"
+  },
+  "rei.archon.angelic_star": {
+    "en": "Dropped from killing the boss Ayla. Craft and read the Grimoire for more information.",
+    "ja": "ボス「アイラ」を倒すとドロップする。詳しくは魔導書をクラフトして読むこと。"
+  },
+  "rei.archon.channeling": {
+    "en": "Channeling",
+    "ja": "チャネリング"
+  },
+  "rei.archon.charred_eye": {
+    "en": "Dropped from killing the boss Inigo. Craft and read the Grimoire for more information.",
+    "ja": "ボス「イニーゴ」を倒すとドロップする。詳しくは魔導書をクラフトして読むこと。"
+  },
+  "rei.archon.scripting": {
+    "en": "Scripting",
+    "ja": "スクリプティング"
+  },
+  "rei.archon.soulless_eye": {
+    "en": "Dropped from killing the boss Null. Craft and read the Grimoire for more information.",
+    "ja": "ボス「ナル」を倒すとドロップする。詳しくは魔導書をクラフトして読むこと。"
+  },
+  "rei.archon.terranite_stone": {
+    "en": "Dropped from killing the boss Tar. Craft and read the Grimoire for more information.",
+    "ja": "ボス「ター」を倒すとドロップする。詳しくは魔導書をクラフトして読むこと。"
+  },
+  "rei.archon.wave_crystal": {
+    "en": "Dropped from killing the boss Leven. Craft and read the Grimoire for more information.",
+    "ja": "ボス「レヴン」を倒すとドロップする。詳しくは魔導書をクラフトして読むこと。"
+  },
+  "spell.archon.aqua_shield": {
+    "en": "Aqua Shield",
+    "ja": "アクアシールド"
+  },
+  "spell.archon.astrofall": {
+    "en": "Astrofall",
+    "ja": "アストロフォール"
+  },
+  "spell.archon.bubble_beam": {
+    "en": "Bubble Beam",
+    "ja": "バブルビーム"
+  },
+  "spell.archon.clearing_breeze": {
+    "en": "Clearing Breeze",
+    "ja": "クリアリングブリーズ"
+  },
+  "spell.archon.cloudshot": {
+    "en": "Cloudshot",
+    "ja": "クラウドショット"
+  },
+  "spell.archon.crush": {
+    "en": "Crush",
+    "ja": "クラッシュ"
+  },
+  "spell.archon.darkball": {
+    "en": "Darkball",
+    "ja": "ダークボール"
+  },
+  "spell.archon.ender": {
+    "en": "Ender",
+    "ja": "エンダー"
+  },
+  "spell.archon.fireball": {
+    "en": "Fireball",
+    "ja": "ファイアーボール"
+  },
+  "spell.archon.freeze": {
+    "en": "Freeze",
+    "ja": "フリーズ"
+  },
+  "spell.archon.gust": {
+    "en": "Gust",
+    "ja": "ガスト"
+  },
+  "spell.archon.hellbeam": {
+    "en": "Hellbeam",
+    "ja": "ヘルビーム"
+  },
+  "spell.archon.incombustible": {
+    "en": "Incombustible",
+    "ja": "インコンバスティブル"
+  },
+  "spell.archon.mend": {
+    "en": "Mend",
+    "ja": "メンド"
+  },
+  "spell.archon.overcast": {
+    "en": "Overcast",
+    "ja": "オーバーキャスト"
+  },
+  "spell.archon.propel": {
+    "en": "Propel",
+    "ja": "プロペル"
+  },
+  "spell.archon.rage": {
+    "en": "Rage",
+    "ja": "レイジ"
+  },
+  "spell.archon.rumble": {
+    "en": "Rumble",
+    "ja": "ランブル"
+  },
+  "spell.archon.scorch": {
+    "en": "Scorch",
+    "ja": "スコーチ"
+  },
+  "spell.archon.shadow": {
+    "en": "Shadow",
+    "ja": "シャドウ"
+  },
+  "spell.archon.spike": {
+    "en": "Spike",
+    "ja": "スパイク"
+  },
+  "spell.archon.swap": {
+    "en": "Swap",
+    "ja": "スワップ"
+  },
+  "spell.archon.terrain_toss": {
+    "en": "Terrain Toss",
+    "ja": "テレイントス"
+  },
+  "spell.archon.thunder_strike": {
+    "en": "Thunder Strike",
+    "ja": "サンダーストライク"
+  },
+  "spell.archon.vacuum": {
+    "en": "Vacuum",
+    "ja": "バキューム"
+  },
+  "spell.archon.warp": {
+    "en": "Warp",
+    "ja": "ワープ"
+  },
+  "summon.archon.archer": {
+    "en": "Archer",
+    "ja": "アーチャー"
+  },
+  "summon.archon.deathstrider": {
+    "en": "Deathstrider",
+    "ja": "デスストライダー"
+  },
+  "summon.archon.hound_pack": {
+    "en": "Pack of Hounds",
+    "ja": "ハウンドの群れ"
+  },
+  "summon.archon.silver_swarm": {
+    "en": "Silver Swarm",
+    "ja": "シルバースウォーム"
+  },
+  "summon.archon.titan": {
+    "en": "The Titan",
+    "ja": "ザ・タイタン"
+  },
+  "summon.archon.twin_knights": {
+    "en": "Twin Knights",
+    "ja": "双子の騎士"
+  },
+  "text.archon.accelerate": {
+    "en": "Accelerate",
+    "ja": "加速"
+  },
+  "text.archon.alya.kill": {
+    "en": "[Ayla] Delightful!",
+    "ja": "【アイラ】愉快だこと！"
+  },
+  "text.archon.alya.spawn": {
+    "en": "[Ayla] Oh my, such lovely specimen",
+    "ja": "【アイラ】あら、なんて素敵な標本かしら"
+  },
+  "text.archon.book.landing_text": {
+    "en": "This magical book will guide you through your adventures as a sorcerer",
+    "ja": "この魔導書はあなたの魔導師としての冒険を導いてくれる"
+  },
+  "text.archon.book.subtitle": {
+    "en": "A sorcerer's guide",
+    "ja": "魔導師のガイド"
+  },
+  "text.archon.capacity": {
+    "en": "Capacity",
+    "ja": "容量"
+  },
+  "text.archon.current_spell": {
+    "en": "Spell: %s",
+    "ja": "呪文: %s"
+  },
+  "text.archon.current_summon": {
+    "en": "Summon: %s",
+    "ja": "召喚: %s"
+  },
+  "text.archon.dial_mode_blind": {
+    "en": "Dial Set To: Blind",
+    "ja": "ダイヤル設定: 盲目"
+  },
+  "text.archon.dial_mode_heal": {
+    "en": "Dial Set To: Heal",
+    "ja": "ダイヤル設定: 回復"
+  },
+  "text.archon.has_scroll": {
+    "en": "You already have a scroll",
+    "ja": "既に巻物を持っています"
+  },
+  "text.archon.heaven_dial1": {
+    "en": "Heals all players, villagers, pets, and iron golems",
+    "ja": "全てのプレイヤー・村人・ペット・アイアンゴーレムを"
+  },
+  "text.archon.heaven_dial2": {
+    "en": "to full health and replenishes hunger",
+    "ja": "全回復させ、満腹度も回復する"
+  },
+  "text.archon.infernal_coat1": {
+    "en": "Grants permanent fire resistance",
+    "ja": "永続的な火炎耐性を付与する"
+  },
+  "text.archon.infernal_coat2": {
+    "en": "Press the infernal coat key to create an",
+    "ja": "インフェルナルコートのキーを押すと"
+  },
+  "text.archon.infernal_coat3": {
+    "en": "explosion dealing more damage the more mana you have",
+    "ja": "マナが多いほどダメージが増加する爆発を起こす"
+  },
+  "text.archon.inigo.kill": {
+    "en": "[Inigo] Target dispatched.",
+    "ja": "【イニーゴ】対象を排除した。"
+  },
+  "text.archon.inigo.spawn": {
+    "en": "[Inigo] Primed. Begin melting.",
+    "ja": "【イニーゴ】準備完了。溶解を開始する。"
+  },
+  "text.archon.invalid_book": {
+    "en": "Patchouli is not installed!",
+    "ja": "Patchouliがインストールされていません！"
+  },
+  "text.archon.invalid_spell": {
+    "en": "You have no spells of this element!",
+    "ja": "この属性の呪文を持っていません！"
+  },
+  "text.archon.invalid_summon": {
+    "en": "Must have air above pedestal!",
+    "ja": "台座の上に空間が必要です！"
+  },
+  "text.archon.known_spell": {
+    "en": "You already know this spell!",
+    "ja": "この呪文は既に習得しています！"
+  },
+  "text.archon.learn_spell": {
+    "en": "You learned a new spell!",
+    "ja": "新しい呪文を習得しました！"
+  },
+  "text.archon.leven.kill": {
+    "en": "[Leven] Good try",
+    "ja": "【レヴン】いい試みだったわ"
+  },
+  "text.archon.leven.spawn": {
+    "en": "[Leven] Embrace the sea, fall into the waves!",
+    "ja": "【レヴン】海を抱き、波の中に落ちなさい！"
+  },
+  "text.archon.mana_cost": {
+    "en": "Mana Cost: %s",
+    "ja": "マナ消費: %s"
+  },
+  "text.archon.mana_cost_all": {
+    "en": "Mana Cost: All",
+    "ja": "マナ消費: 全て"
+  },
+  "text.archon.no_summons": {
+    "en": "This staff has no summons!",
+    "ja": "この杖には召喚がありません！"
+  },
+  "text.archon.none": {
+    "en": "Spell: None",
+    "ja": "呪文: なし"
+  },
+  "text.archon.null.kill": {
+    "en": "[Null] Consumed by the void...",
+    "ja": "【ナル】虚無に消えて…"
+  },
+  "text.archon.null.spawn": {
+    "en": "[Null] All things must end. This will be yours.",
+    "ja": "【ナル】全ては終わる運命だ。お前もそうなる。"
+  },
+  "text.archon.obj": {
+    "en": "%s",
+    "ja": "%s"
+  },
+  "text.archon.removal": {
+    "en": "Removal",
+    "ja": "削除"
+  },
+  "text.archon.removed_scroll": {
+    "en": "Removed Scroll: %s",
+    "ja": "削除した巻物: %s"
+  },
+  "text.archon.sea_charm1": {
+    "en": "Grants water breathing",
+    "ja": "水中呼吸を付与する"
+  },
+  "text.archon.sea_charm2": {
+    "en": "Allows the user to walk on water",
+    "ja": "手に持っている間"
+  },
+  "text.archon.sea_charm3": {
+    "en": "when held in hand",
+    "ja": "水上を歩けるようになる"
+  },
+  "text.archon.seeking_amulet1": {
+    "en": "Shift-right click to set a position",
+    "ja": "シフト+右クリックで位置を設定"
+  },
+  "text.archon.seeking_amulet2": {
+    "en": "Right click to teleport to that position from anywhere",
+    "ja": "右クリックでどこからでもその位置へテレポート"
+  },
+  "text.archon.set_pos": {
+    "en": "Set teleport pos to %s, %s, %s",
+    "ja": "テレポート位置を %s, %s, %s に設定しました"
+  },
+  "text.archon.shift": {
+    "en": "Hold Shift For Info",
+    "ja": "シフトを押して情報を表示"
+  },
+  "text.archon.skelt_sit": {
+    "en": "Skelt stopped following",
+    "ja": "スケルトが追従を停止しました"
+  },
+  "text.archon.skelt_stand": {
+    "en": "Skelt will now follow",
+    "ja": "スケルトが追従するようになります"
+  },
+  "text.archon.summon_none": {
+    "en": "Summon: None",
+    "ja": "召喚: なし"
+  },
+  "text.archon.tar.kill": {
+    "en": "[Tar] Ha! This is too easy!",
+    "ja": "【ター】ハッ！こんなの簡単すぎるぜ！"
+  },
+  "text.archon.tar.spawn": {
+    "en": "[Tar] You think you can challenge me? HOW FOOLISH!",
+    "ja": "【ター】俺様に挑もうってのか？なんて愚かな！"
+  },
+  "text.archon.terranean1": {
+    "en": "Gain resistance and deflect projectiles for 20s",
+    "ja": "20秒間、耐性を得て飛び道具を弾き返す"
+  },
+  "text.archon.undead.power": {
+    "en": "Soul Power: %s",
+    "ja": "魂の力: %s"
+  },
+  "text.archon.undead.souls": {
+    "en": "Souls: %s",
+    "ja": "魂: %s"
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "Use /locate structure #bettermineshafts:better_mineshafts instead!": {
+    "en": "Use /locate structure #bettermineshafts:better_mineshafts instead!",
+    "ja": "代わりに /locate structure #bettermineshafts:better_mineshafts を使用してください！"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.category.default": {
+    "en": "Main Settings",
+    "ja": "メイン設定"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.category.ores": {
+    "en": "Ore Deposits",
+    "ja": "鉱石鉱床"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.category.spawnrates": {
+    "en": "Spawn Rates & More",
+    "ja": "出現率など"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.disableVanillaMineshafts": {
+    "en": "Disable Vanilla Mineshafts",
+    "ja": "バニラ廃坑を無効化"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.disableVanillaMineshafts.@Tooltip": {
+    "en": "Whether or not vanilla mineshafts should be disabled.",
+    "ja": "バニラの廃坑を無効化するかどうか。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.maxY": {
+    "en": "Maximum y-coordinate",
+    "ja": "最大Y座標"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.maxY.@Tooltip": {
+    "en": "The highest the floor of a mineshaft can be.",
+    "ja": "廃坑の床がなり得る最も高い位置。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.minY": {
+    "en": "Minimum y-coordinate",
+    "ja": "最小Y座標"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.minY.@Tooltip": {
+    "en": "The lowest the floor of a mineshaft can be.",
+    "ja": "廃坑の床がなり得る最も低い位置。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores": {
+    "en": "Ore Deposits",
+    "ja": "鉱石鉱床"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.@Tooltip[0]": {
+    "en": "Configure ore deposit spawn chances.",
+    "ja": "鉱石鉱床の出現確率を設定します。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.@Tooltip[1]": {
+    "en": "MAKE SURE ALL THE VALUES ADD UP TO 100,",
+    "ja": "全ての値の合計が100になるようにしてください。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.@Tooltip[2]": {
+    "en": "or things won't work the way you want them to!!",
+    "ja": "そうしないと意図した通りに動作しません！！"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.coal": {
+    "en": "Coal Spawn Chance",
+    "ja": "石炭の出現確率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.coal.@Tooltip": {
+    "en": "Percent chance of an ore deposit containing coal.",
+    "ja": "鉱石鉱床が石炭を含む確率（％）。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.cobble": {
+    "en": "Cobble Spawn Chance (Empty deposit)",
+    "ja": "丸石の出現確率（空の鉱床）"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.cobble.@Tooltip": {
+    "en": "Percent chance of an ore deposit being cobblestone only.",
+    "ja": "鉱石鉱床が丸石のみになる確率（％）。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.diamond": {
+    "en": "Diamond Spawn Chance",
+    "ja": "ダイヤモンドの出現確率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.diamond.@Tooltip": {
+    "en": "Percent chance of an ore deposit containing diamond.",
+    "ja": "鉱石鉱床がダイヤモンドを含む確率（％）。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.emerald": {
+    "en": "Emerald Spawn Chance",
+    "ja": "エメラルドの出現確率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.emerald.@Tooltip": {
+    "en": "Percent chance of an ore deposit containing emerald.",
+    "ja": "鉱石鉱床がエメラルドを含む確率（％）。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.enabled": {
+    "en": "Enable Ore Deposits",
+    "ja": "鉱石鉱床を有効化"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.gold": {
+    "en": "Gold Spawn Chance",
+    "ja": "金の出現確率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.gold.@Tooltip": {
+    "en": "Percent chance of an ore deposit containing gold.",
+    "ja": "鉱石鉱床が金を含む確率（％）。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.iron": {
+    "en": "Iron Spawn Chance",
+    "ja": "鉄の出現確率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.iron.@Tooltip": {
+    "en": "Percent chance of an ore deposit containing iron.",
+    "ja": "鉱石鉱床が鉄を含む確率（％）。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.lapis": {
+    "en": "Lapis Spawn Chance",
+    "ja": "ラピスラズリの出現確率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.lapis.@Tooltip": {
+    "en": "Percent chance of an ore deposit containing lapis.",
+    "ja": "鉱石鉱床がラピスラズリを含む確率（％）。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.redstone": {
+    "en": "Redstone Spawn Chance",
+    "ja": "レッドストーンの出現確率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.ores.redstone.@Tooltip": {
+    "en": "Percent chance of an ore deposit containing redstone.",
+    "ja": "鉱石鉱床がレッドストーンを含む確率（％）。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates": {
+    "en": "Spawn Rates & More",
+    "ja": "出現率など"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.@Tooltip": {
+    "en": "Customize spawn rates for various mineshaft parts and decorations.",
+    "ja": "廃坑の各部位・装飾の出現率をカスタマイズします。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.cobwebSpawnRate": {
+    "en": "Cobweb Spawn Rate",
+    "ja": "クモの巣の出現率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.cobwebSpawnRate.@Tooltip": {
+    "en": "The spawn rate for cobwebs.",
+    "ja": "クモの巣の出現率。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.lanternSpawnRate": {
+    "en": "Lantern Spawn Rate",
+    "ja": "ランタンの出現率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.lanternSpawnRate.@Tooltip": {
+    "en": "The spawn rate for lanterns in the main shaft.",
+    "ja": "メインシャフト内のランタンの出現率。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.mainShaftChestMinecartSpawnRate": {
+    "en": "Main Shaft Chest Minecart Spawn Rate",
+    "ja": "メインシャフトのチェスト付きトロッコの出現率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.mainShaftChestMinecartSpawnRate.@Tooltip": {
+    "en": "The spawn rate for minecarts holding chests in the main shaft.",
+    "ja": "メインシャフト内のチェストを積んだトロッコの出現率。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.mainShaftTntMinecartSpawnRate": {
+    "en": "Main Shaft TNT  Minecart Spawn Rate",
+    "ja": "メインシャフトのTNT付きトロッコの出現率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.mainShaftTntMinecartSpawnRate.@Tooltip": {
+    "en": "The spawn rate for minecarts holding TNT in the main shaft.",
+    "ja": "メインシャフト内のTNTを積んだトロッコの出現率。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftChestMinecartSpawnRate": {
+    "en": "Small Shaft Chest Minecart Spawn Rate",
+    "ja": "小シャフトのチェスト付きトロッコの出現率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftChestMinecartSpawnRate.@Tooltip": {
+    "en": "The spawn rate for minecarts holding chests in small shafts.",
+    "ja": "小シャフト内のチェストを積んだトロッコの出現率。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftPieceChainLength": {
+    "en": "Small Shaft Piece Chain Length",
+    "ja": "小シャフトのパーツ連結数"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftPieceChainLength.@Tooltip[0]": {
+    "en": "The number of \"pieces\" (e.g. straight, turn, etc) in a single small shaft.",
+    "ja": "1つの小シャフトに含まれる「パーツ」（直線・曲がり角など）の数。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftPieceChainLength.@Tooltip[1]": {
+    "en": "This determines the overall size of small shafts.",
+    "ja": "これにより小シャフトの全体的な大きさが決まります。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftSpawnRate": {
+    "en": "Small Shaft Spawn Rate",
+    "ja": "小シャフトの出現率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftSpawnRate.@Tooltip": {
+    "en": "The spawn rate for smaller tunnels that generate along the main shaft.",
+    "ja": "メインシャフトに沿って生成される小さなトンネルの出現率。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftTntMinecartSpawnRate": {
+    "en": "Small Shaft TNT Minecart Spawn Rate",
+    "ja": "小シャフトのTNT付きトロッコの出現率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftTntMinecartSpawnRate.@Tooltip": {
+    "en": "The spawn rate for minecarts holding TNT in small shafts.",
+    "ja": "小シャフト内のTNTを積んだトロッコの出現率。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.torchSpawnRate": {
+    "en": "Torch Spawn Rate",
+    "ja": "たいまつの出現率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.torchSpawnRate.@Tooltip": {
+    "en": "The spawn rate for torches in small shafts.",
+    "ja": "小シャフト内のたいまつの出現率。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.workstationDungeonSpawnRate": {
+    "en": "Workstation Cellar Spawn Rate",
+    "ja": "作業台地下室の出現率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.workstationDungeonSpawnRate.@Tooltip": {
+    "en": "The spawn rate for workstation cellars below workstations along the main shaft.",
+    "ja": "メインシャフトに沿った作業台の下にある地下室の出現率。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.workstationSpawnRate": {
+    "en": "Workstation Spawn Rate",
+    "ja": "作業台の出現率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.workstationSpawnRate.@Tooltip": {
+    "en": "The spawn rate for workstation side rooms along the main shaft.",
+    "ja": "メインシャフトに沿った作業台の側室の出現率。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.zombieVillagerRoomSpawnChance": {
+    "en": "Abandoned Miners' Outpost Spawn Rate",
+    "ja": "廃坑夫の前哨基地の出現率"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.zombieVillagerRoomSpawnChance.@Tooltip[0]": {
+    "en": "Percent chance of an Abandoned Miners' Outpost to spawn",
+    "ja": "廃坑夫の前哨基地が出現する確率（％）"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.zombieVillagerRoomSpawnChance.@Tooltip[1]": {
+    "en": "at the end of a small mineshaft tunnel.",
+    "ja": "小さな廃坑トンネルの終端に出現します。"
+  },
+  "text.autoconfig.bettermineshafts-fabric-1_20.title": {
+    "en": "YUNG's Better Mineshafts",
+    "ja": "YUNG's Better Mineshafts"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "mavapi.bucket.format": {
+    "en": "%s %s (%s)",
+    "ja": "%s %s (%s)"
+  },
+  "mavapi.bucket.translation.adult": {
+    "en": "Adult",
+    "ja": "成体"
+  },
+  "mavapi.bucket.translation.baby": {
+    "en": "Baby",
+    "ja": "幼体"
+  },
+  "mavapi.mod.minecraft": {
+    "en": "Minecraft",
+    "ja": "Minecraft"
+  },
+  "mavapi.variant.minecraft.blue": {
+    "en": "Blue",
+    "ja": "青"
+  },
+  "mavapi.variant.minecraft.cyan": {
+    "en": "Cyan",
+    "ja": "シアン"
+  },
+  "mavapi.variant.minecraft.gold": {
+    "en": "Gold",
+    "ja": "金色"
+  },
+  "mavapi.variant.minecraft.lucy": {
+    "en": "Lucy",
+    "ja": "ルーシー"
+  },
+  "mavapi.variant.minecraft.wild": {
+    "en": "Wild",
+    "ja": "ワイルド"
+  }
+}

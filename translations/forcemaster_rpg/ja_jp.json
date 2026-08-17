@@ -1,0 +1,210 @@
+{
+  "advancements.more_rpg_content.forcemaster_spells.description": {
+    "en": "Obtain all Monk Spells",
+    "ja": "モンクの呪文を全て習得する"
+  },
+  "advancements.more_rpg_content.forcemaster_spells.title": {
+    "en": "Path of the Monk",
+    "ja": "モンクの道"
+  },
+  "advancements.more_rpg_content.knuckle.description": {
+    "en": "Obtain an Iron Knuckle!",
+    "ja": "鉄のナックルを入手する！"
+  },
+  "advancements.more_rpg_content.knuckle.title": {
+    "en": "Punch em!",
+    "ja": "殴れ！"
+  },
+  "advancements.more_rpg_content.phasleb.description": {
+    "en": "Obtain all Phasleb Set parts.",
+    "ja": "ファスレブセットの全パーツを入手する。"
+  },
+  "advancements.more_rpg_content.phasleb.title": {
+    "en": "Fused Power",
+    "ja": "融合した力"
+  },
+  "effect.forcemaster_rpg.arcane_overflow": {
+    "en": "Arcane Overflow",
+    "ja": "秘術の氾濫"
+  },
+  "effect.forcemaster_rpg.barq_esna": {
+    "en": "Light of Baraqijal",
+    "ja": "バラキジャルの光"
+  },
+  "effect.forcemaster_rpg.stone_hand": {
+    "en": "Stonehand",
+    "ja": "ストーンハンド"
+  },
+  "item.forcemaster_rpg.aeternium_knuckle": {
+    "en": "Aeternium Knuckle",
+    "ja": "エターニウムナックル"
+  },
+  "item.forcemaster_rpg.aken_chest": {
+    "en": "Aken Suit",
+    "ja": "アケンのスーツ"
+  },
+  "item.forcemaster_rpg.aken_feet": {
+    "en": "Aken Boots",
+    "ja": "アケンのブーツ"
+  },
+  "item.forcemaster_rpg.aken_head": {
+    "en": "Aken Headdress",
+    "ja": "アケンの頭飾り"
+  },
+  "item.forcemaster_rpg.aken_legs": {
+    "en": "Aken Pants",
+    "ja": "アケンのパンツ"
+  },
+  "item.forcemaster_rpg.bloody_knuckle": {
+    "en": "Bloody Knuckle",
+    "ja": "血まみれのナックル"
+  },
+  "item.forcemaster_rpg.diamond_knuckle": {
+    "en": "Diamond Knuckle",
+    "ja": "ダイヤモンドナックル"
+  },
+  "item.forcemaster_rpg.elder_guardian_knuckle": {
+    "en": "Fist of Tides",
+    "ja": "潮の拳"
+  },
+  "item.forcemaster_rpg.ender_dragon_knuckle": {
+    "en": "Wyrm's Claw",
+    "ja": "ワイアームの爪"
+  },
+  "item.forcemaster_rpg.forcemaster_spell_book": {
+    "en": "Way of the Spirit Fist",
+    "ja": "精霊拳の道"
+  },
+  "item.forcemaster_rpg.glacial_knuckle": {
+    "en": "Glacial Fist",
+    "ja": "氷河の拳"
+  },
+  "item.forcemaster_rpg.golden_knuckle": {
+    "en": "Gold Knuckle",
+    "ja": "金のナックル"
+  },
+  "item.forcemaster_rpg.guardian_knuckle": {
+    "en": "Guardian Knuckle",
+    "ja": "ガーディアンナックル"
+  },
+  "item.forcemaster_rpg.iron_knuckle": {
+    "en": "Iron Knuckle",
+    "ja": "鉄のナックル"
+  },
+  "item.forcemaster_rpg.legendary_golden_knuckle": {
+    "en": "Legendary Golden Gloves",
+    "ja": "伝説の金のグローブ"
+  },
+  "item.forcemaster_rpg.netherite_knuckle": {
+    "en": "Netherite Knuckle",
+    "ja": "ネザライトナックル"
+  },
+  "item.forcemaster_rpg.oriene_chest": {
+    "en": "Oriene Suit",
+    "ja": "オリエンのスーツ"
+  },
+  "item.forcemaster_rpg.oriene_feet": {
+    "en": "Oriene Boots",
+    "ja": "オリエンのブーツ"
+  },
+  "item.forcemaster_rpg.oriene_head": {
+    "en": "Oriene Band",
+    "ja": "オリエンのバンド"
+  },
+  "item.forcemaster_rpg.oriene_legs": {
+    "en": "Oriene Pants",
+    "ja": "オリエンのパンツ"
+  },
+  "item.forcemaster_rpg.phasleb_chest": {
+    "en": "Phasleb Suit",
+    "ja": "ファスレブのスーツ"
+  },
+  "item.forcemaster_rpg.phasleb_feet": {
+    "en": "Phasleb Boots",
+    "ja": "ファスレブのブーツ"
+  },
+  "item.forcemaster_rpg.phasleb_head": {
+    "en": "Phasleb Headdress",
+    "ja": "ファスレブの頭飾り"
+  },
+  "item.forcemaster_rpg.phasleb_legs": {
+    "en": "Phasleb Pants",
+    "ja": "ファスレブのパンツ"
+  },
+  "item.forcemaster_rpg.ruby_knuckle": {
+    "en": "Ruby Knuckle",
+    "ja": "ルビーのナックル"
+  },
+  "item.forcemaster_rpg.stone_knuckle": {
+    "en": "Stone Knuckle",
+    "ja": "石のナックル"
+  },
+  "item.forcemaster_rpg.wither_knuckle": {
+    "en": "Wither's Bash",
+    "ja": "ウィザーの一撃"
+  },
+  "item.forcemaster_rpg.wooden_knuckle": {
+    "en": "Wooden Knuckle",
+    "ja": "木のナックル"
+  },
+  "itemGroup.forcemaster_rpg.general": {
+    "en": "Monk",
+    "ja": "Monk"
+  },
+  "spell.forcemaster_rpg.arcane_blast.description": {
+    "en": "Charges up blasts that pierce through {pierce} targets and deal {damage} arcane damage.",
+    "ja": "{pierce}体の対象を貫通する爆撃をチャージし、{damage}の秘術ダメージを与える。"
+  },
+  "spell.forcemaster_rpg.arcane_blast.name": {
+    "en": "Arcane Blast",
+    "ja": "アルケインブラスト"
+  },
+  "spell.forcemaster_rpg.asal.description": {
+    "en": "A devastating charged punch that deals {damage_1} soul damage and {damage_2} physical damage. Makes the target more vulnerable to soul damage and exhausts the caster.",
+    "ja": "{damage_1}の魂ダメージと{damage_2}の物理ダメージを与える強烈なチャージパンチ。対象を魂ダメージに対してより脆弱にし、詠唱者を消耗させる。"
+  },
+  "spell.forcemaster_rpg.asal.name": {
+    "en": "Asalraalaikum",
+    "ja": "アサルラアライクム"
+  },
+  "spell.forcemaster_rpg.barq_esna.description": {
+    "en": "Makes a target more vulnerable to soul damage, weakens their attack, and increases your critical hit chance against them.",
+    "ja": "対象を魂ダメージに対してより脆弱にし、その攻撃を弱め、対象へのクリティカル率を上昇させる。"
+  },
+  "spell.forcemaster_rpg.barq_esna.name": {
+    "en": "Baraqijal Esna",
+    "ja": "バラキジャル・エスナ"
+  },
+  "spell.forcemaster_rpg.belial_smashing.description": {
+    "en": "Charges in a direction, knocking targets up and dealing {damage_1} arcane and {damage_2} physical damage.",
+    "ja": "指定方向へ突進し、対象を打ち上げて{damage_1}の秘術ダメージと{damage_2}の物理ダメージを与える。"
+  },
+  "spell.forcemaster_rpg.belial_smashing.name": {
+    "en": "Belial Smashing",
+    "ja": "ベリアル・スマッシング"
+  },
+  "spell.forcemaster_rpg.burstcrack.description": {
+    "en": "Smashes the ground hard, dealing {damage} physical damage and knocking targets up. The caster gets 5 levels of Soul Overflow instantly.",
+    "ja": "地面を激しく叩きつけ、{damage}の物理ダメージを与えつつ対象を打ち上げる。詠唱者は即座にソウルオーバーフローを5レベル得る。"
+  },
+  "spell.forcemaster_rpg.burstcrack.name": {
+    "en": "Burst Crack",
+    "ja": "バーストクラック"
+  },
+  "spell.forcemaster_rpg.sonichand.description": {
+    "en": "Continuously punches the air, creating a vacuum that deals {damage_1} soul and {damage_2} physical damage. The caster gets a level of Soul Overflow per hit, up to 3 levels.",
+    "ja": "空中を連続で殴り、真空を作り出して{damage_1}の魂ダメージと{damage_2}の物理ダメージを与える。詠唱者は命中ごとにソウルオーバーフローを1レベル得る（最大3レベル）。"
+  },
+  "spell.forcemaster_rpg.sonichand.name": {
+    "en": "Sonichand",
+    "ja": "ソニックハンド"
+  },
+  "spell.forcemaster_rpg.stonehand.description": {
+    "en": "Gives the caster the Stonehand Effect for {effect_duration} seconds. Knuckle attacks have a 10% chance to stun targets.",
+    "ja": "詠唱者に{effect_duration}秒間ストーンハンド効果を付与する。ナックルの攻撃が10%%の確率で対象をスタンさせる。"
+  },
+  "spell.forcemaster_rpg.stonehand.name": {
+    "en": "Stonehand",
+    "ja": "ストーンハンド"
+  }
+}

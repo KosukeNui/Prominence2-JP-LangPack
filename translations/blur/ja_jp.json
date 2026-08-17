@@ -1,0 +1,54 @@
+{
+  "blur.midnightconfig.blurExclusions": {
+    "en": "Blur Exclusions",
+    "ja": "ぼかし除外画面"
+  },
+  "blur.midnightconfig.category.screens": {
+    "en": "Screens",
+    "ja": "画面"
+  },
+  "blur.midnightconfig.category.style": {
+    "en": "Style",
+    "ja": "スタイル"
+  },
+  "blur.midnightconfig.ease": {
+    "en": "Ease Animation",
+    "ja": "イージングアニメーション"
+  },
+  "blur.midnightconfig.fadeOutTimeMillis": {
+    "en": "Fade Out Time (in milliseconds)",
+    "ja": "フェードアウト時間（ミリ秒）"
+  },
+  "blur.midnightconfig.fadeTimeMillis": {
+    "en": "Fade Time (in milliseconds)",
+    "ja": "フェード時間（ミリ秒）"
+  },
+  "blur.midnightconfig.gradientEnd": {
+    "en": "Gradient End Color",
+    "ja": "グラデーション終端の色"
+  },
+  "blur.midnightconfig.gradientEndAlpha": {
+    "en": "Gradient End Alpha",
+    "ja": "グラデーション終端の透明度"
+  },
+  "blur.midnightconfig.gradientStart": {
+    "en": "Gradient Start Color",
+    "ja": "グラデーション始端の色"
+  },
+  "blur.midnightconfig.gradientStartAlpha": {
+    "en": "Gradient Start Alpha",
+    "ja": "グラデーション始端の透明度"
+  },
+  "blur.midnightconfig.radius": {
+    "en": "Radius",
+    "ja": "半径"
+  },
+  "blur.midnightconfig.showScreenTitle": {
+    "en": "Log screen title",
+    "ja": "画面タイトルをログに出力"
+  },
+  "blur.midnightconfig.title": {
+    "en": "Blur Config",
+    "ja": "Blur 設定"
+  }
+}
