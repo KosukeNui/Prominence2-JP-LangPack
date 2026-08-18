@@ -2,82 +2,82 @@
   "advancements.zenith.100ench": {
     "en": "Draconic Enchanting",
     "en_changed": false,
-    "ja": "竜の付呪"
+    "ja": "竜の魔術"
   },
   "advancements.zenith.100ench.desc": {
     "en": "Enchant an item at level 100.",
     "en_changed": false,
-    "ja": "レベル100でアイテムをエンチャントする。"
+    "ja": "アイテムをレベル100エンチャントする。"
   },
   "advancements.zenith.30ench": {
     "en": "The Basics",
     "en_changed": false,
-    "ja": "基本"
+    "ja": "基礎知識"
   },
   "advancements.zenith.30ench.desc": {
     "en": "Enchant an item at level 30.",
     "en_changed": false,
-    "ja": "レベル30でアイテムをエンチャントする。"
+    "ja": "アイテムをレベル30エンチャントする。"
   },
   "advancements.zenith.60ench": {
     "en": "Mastering Hell and Sea",
     "en_changed": false,
-    "ja": "地獄と海の制覇"
+    "ja": "地獄と海を制する"
   },
   "advancements.zenith.60ench.desc": {
     "en": "Enchant an item at level 60.",
     "en_changed": false,
-    "ja": "レベル60でアイテムをエンチャントする。"
+    "ja": "アイテムをレベル60エンチャントする。"
   },
   "advancements.zenith.80ench": {
     "en": "Enchantments from the Depths",
     "en_changed": false,
-    "ja": "深淵からのエンチャント"
+    "ja": "深淵の魔術"
   },
   "advancements.zenith.80ench.desc": {
     "en": "Enchant an item at level 80.",
     "en_changed": false,
-    "ja": "レベル80でアイテムをエンチャントする。"
+    "ja": "アイテムをレベル80エンチャントする。"
   },
   "advancements.zenith.affix": {
     "en": "Zenith Affixes",
     "en_changed": false,
-    "ja": "ゼニス特性"
+    "ja": "Zenith称号"
   },
   "advancements.zenith.affix.desc": {
     "en": "Find an item with a Zenith Affix.",
     "en_changed": false,
-    "ja": "ゼニス特性を持つアイテムを見つける。"
+    "ja": "Zenith称号を持つアイテムを見つけよう"
   },
   "advancements.zenith.altar": {
     "en": "Oceanic Transformation",
     "en_changed": false,
-    "ja": "海洋の変容"
+    "ja": "海洋の変貌"
   },
   "advancements.zenith.altar.desc": {
     "en": "Create an Altar of the Seas, which can turn unwanted enchanted items into a new book.",
     "en_changed": false,
-    "ja": "海の祭壇を作成する。不要なエンチャント済みアイテムを新しい本に変えることができる。"
+    "ja": "不要なエンチャントアイテムを新しい本に変えることができる、海洋の祭壇を作る。"
   },
   "advancements.zenith.ancient": {
     "en": "Lost Treasures of the Gods",
     "en_changed": false,
-    "ja": "神々の失われし秘宝"
+    "ja": "失われた神々の秘宝"
   },
   "advancements.zenith.ancient.desc": {
     "en": "Find an Ancient item.",
     "en_changed": false,
-    "ja": "古代のアイテムを見つける。"
+    "ja": "エンシェントアイテムを探す"
   },
   "advancements.zenith.ancient_gem": {
     "en": "Infinity Stones",
     "en_changed": false,
-    "ja": "無限の石"
+    "ja": "無限の原石"
   },
   "advancements.zenith.ancient_gem.desc": {
     "en": "Using the Gem Cutting Table, create a Perfect Gemstone.",
     "en_changed": false,
-    "ja": "宝石研磨台を使い、完璧な宝石を作成する。"
+    "ja": "ジェム加工台を使って、完全なジェムをつくる"
   },
   "advancements.zenith.anvilench": {
     "en": "Anvil Enchanter",
@@ -87,7 +87,7 @@
   "advancements.zenith.anvilench.desc": {
     "en": "Enchant an anvil",
     "en_changed": false,
-    "ja": "金床にエンチャントする"
+    "ja": "金床にエンチャントをする"
   },
   "advancements.zenith.arcana100": {
     "en": "Arcane Power",
@@ -97,62 +97,62 @@
   "advancements.zenith.arcana100.desc": {
     "en": "Enchant an item at 100% Arcana.",
     "en_changed": false,
-    "ja": "アルケイン100%でアイテムをエンチャントする。"
+    "ja": "アルカナが100%の状態でアイテムをエンチャントする。"
   },
   "advancements.zenith.arcana50": {
     "en": "Magical Energy",
     "en_changed": false,
-    "ja": "魔力"
+    "ja": "魔法のエネルギー"
   },
   "advancements.zenith.arcana50.desc": {
     "en": "Enchant an item at 50% Arcana.",
     "en_changed": false,
-    "ja": "アルケイン50%でアイテムをエンチャントする。"
+    "ja": "アルカナが50%の状態でアイテムをエンチャントする。"
   },
   "advancements.zenith.bookshelf": {
     "en": "Local Librarian",
     "en_changed": false,
-    "ja": "地元の司書"
+    "ja": "地方司書"
   },
   "advancements.zenith.bookshelf.desc": {
     "en": "Create a bookshelf.",
     "en_changed": false,
-    "ja": "本棚を作成する。"
+    "ja": "本棚を作る。"
   },
   "advancements.zenith.boss": {
     "en": "He Wasn't So Strong",
     "en_changed": false,
-    "ja": "大したことなかった"
+    "ja": "あいつはそれ程強くない"
   },
   "advancements.zenith.boss.desc": {
     "en": "Slay a Zenith Boss, and retrieve their affix item.",
     "en_changed": false,
-    "ja": "ゼニスのボスを倒し、その特性アイテムを回収する。"
+    "ja": "Zenithボスを倒し、称号付きアイテムを手に入れる"
   },
   "advancements.zenith.capturing": {
     "en": "Captured!",
     "en_changed": false,
-    "ja": "捕獲した！"
+    "ja": "捕獲！"
   },
   "advancements.zenith.capturing.desc": {
     "en": "Get a spawn egg from a mob using the Capturing enchantment",
     "en_changed": false,
-    "ja": "「捕獲」エンチャントを使ってモブからスポーンエッグを入手する"
+    "ja": "捕獲エンチャントを使ってMobからスポーンエッグを手に入れる。"
   },
   "advancements.zenith.chests": {
     "en": "I Found It Underground",
     "en_changed": false,
-    "ja": "地下で見つけた"
+    "ja": "地下で発見したもの"
   },
   "advancements.zenith.chests.desc": {
     "en": "Find an affix item in a chest.",
     "en_changed": false,
-    "ja": "チェストの中で特性アイテムを見つける。"
+    "ja": "チェストから称号付きアイテムを見つける"
   },
   "advancements.zenith.conditions": {
     "en": "Unchecked Spawning",
     "en_changed": false,
-    "ja": "無制限のスポーン"
+    "ja": "スポーンが確認できません"
   },
   "advancements.zenith.conditions.desc": {
     "en": "Disable spawn conditions for a spawner",
@@ -162,72 +162,72 @@
   "advancements.zenith.deepshelf": {
     "en": "Delving Into Darkness",
     "en_changed": false,
-    "ja": "闇へ潜る"
+    "ja": "暗闇の中へ"
   },
   "advancements.zenith.deepshelf.desc": {
     "en": "Activate a Dormant Deepshelf.",
     "en_changed": false,
-    "ja": "休眠中のディープシェルフを起動する。"
+    "ja": "休眠状態の深淵の本棚を活性化する。"
   },
   "advancements.zenith.enchanting_stats": {
     "en": "Eterna, Quanta, Arcana",
     "en_changed": false,
-    "ja": "エターナ、クアンタ、アルケイン"
+    "ja": "エテルナ、クアンタ, アルカナ"
   },
   "advancements.zenith.enchanting_stats.desc": {
     "en": "Enchant an item while having at least 10 of each stat.",
     "en_changed": false,
-    "ja": "各ステータスを10以上持った状態でアイテムをエンチャントする。"
+    "ja": "各ステータスが10以上ある状態でアイテムをエンチャントする。"
   },
   "advancements.zenith.enchantment": {
     "en": "The Secrets of Enchanting",
     "en_changed": false,
-    "ja": "エンチャントの秘密"
+    "ja": "エンチャントの極意"
   },
   "advancements.zenith.enchantment.desc": {
     "en": "Obtain an enchanting table, and begin to unveil the mystery.",
     "en_changed": false,
-    "ja": "附呪台を入手し、その謎を解き明かし始める。"
+    "ja": "エンチャントテーブルを手に入れ、謎を解き明かす。"
   },
   "advancements.zenith.endshelf": {
     "en": "Dragon-Slaying Enchanter",
     "en_changed": false,
-    "ja": "ドラゴン討伐のエンチャンター"
+    "ja": "竜殺しのエンチャンター"
   },
   "advancements.zenith.endshelf.desc": {
     "en": "Acquire Infused Dragon's Breath, and create an Endshelf.",
     "en_changed": false,
-    "ja": "注入されしドラゴンブレスを入手し、エンドシェルフを作成する。"
+    "ja": "注入されたドラゴンブレスを獲得し、エンドの本棚を作成する"
   },
   "advancements.zenith.epic": {
     "en": "Epic!",
     "en_changed": false,
-    "ja": "エピック！"
+    "ja": "エピック!"
   },
   "advancements.zenith.epic.desc": {
     "en": "Find an epic affix item.",
     "en_changed": false,
-    "ja": "エピックの特性アイテムを見つける。"
+    "ja": "エピック称号付きアイテムを見つける"
   },
   "advancements.zenith.gem": {
     "en": "Not a Diamond",
     "en_changed": false,
-    "ja": "ダイヤモンドじゃない"
+    "ja": "ダイヤモンドではありません"
   },
   "advancements.zenith.gem.desc": {
     "en": "Find a Zenith Gem, which can be socketed into Affix Items.",
     "en_changed": false,
-    "ja": "ゼニスの宝石を見つける。特性アイテムにソケット可能。"
+    "ja": "称号付きアイテムにソケットできるZenithジェムを見つける"
   },
   "advancements.zenith.gem_cut": {
     "en": "The Lapidary",
     "en_changed": false,
-    "ja": "宝石研磨師"
+    "ja": "宝石細工職人"
   },
   "advancements.zenith.gem_cut.desc": {
     "en": "Use the Gem Cutting Table to upgrade a Zenith Gem.",
     "en_changed": false,
-    "ja": "宝石研磨台を使い、ゼニスの宝石をアップグレードする。"
+    "ja": "ジェム加工台を使ってZenithジェムをアップグレードする"
   },
   "advancements.zenith.hellshelf": {
     "en": "The Chaos of Hell",
@@ -237,7 +237,7 @@
   "advancements.zenith.hellshelf.desc": {
     "en": "Obtain a Hellshelf.",
     "en_changed": false,
-    "ja": "ヘルシェルフを入手する。"
+    "ja": "地獄の本棚を手に入れる"
   },
   "advancements.zenith.infuse_hellshelf": {
     "en": "Hell Infusion",
@@ -247,17 +247,17 @@
   "advancements.zenith.infuse_hellshelf.desc": {
     "en": "Obtain an Infused Hellshelf through Infusion Enchanting.",
     "en_changed": false,
-    "ja": "注入エンチャントを通じて注入されしヘルシェルフを入手する。"
+    "ja": "注入エンチャントで注入された地獄の本棚を手に入れる。"
   },
   "advancements.zenith.infuse_seashelf": {
     "en": "Sea Infusion",
     "en_changed": false,
-    "ja": "海の注入"
+    "ja": "海洋エネルギー"
   },
   "advancements.zenith.infuse_seashelf.desc": {
     "en": "Obtain an Infused Seashelf through Infusion Enchanting.",
     "en_changed": false,
-    "ja": "注入エンチャントを通じて注入されしシーシェルフを入手する。"
+    "ja": "注入エンチャントで注入された海の本棚を手に入れる"
   },
   "advancements.zenith.level20": {
     "en": "Unlimited Power",
@@ -267,27 +267,27 @@
   "advancements.zenith.level20.desc": {
     "en": "Obtain an item with an enchantment at level XX or higher",
     "en_changed": false,
-    "ja": "レベルXX以上のエンチャントが付いたアイテムを入手する"
+    "ja": "レベルXX以上のエンチャントアイテムを入手する"
   },
   "advancements.zenith.light": {
     "en": "Who Needs Darkness?",
     "en_changed": false,
-    "ja": "闇なんて要らない"
+    "ja": "暗闇って必要？"
   },
   "advancements.zenith.light.desc": {
     "en": "Make your spawner work in any light level.",
     "en_changed": false,
-    "ja": "スポナーをどの明るさでも動作するようにする。"
+    "ja": "どんな明るさでもスポナーが機能するようにする。"
   },
   "advancements.zenith.max_rectified": {
     "en": "Only the Best",
     "en_changed": false,
-    "ja": "最高のものだけ"
+    "ja": "唯一無二"
   },
   "advancements.zenith.max_rectified.desc": {
     "en": "Enchant an item with max stats and max rectification.",
     "en_changed": false,
-    "ja": "最大ステータス・最大精製率でアイテムをエンチャントする。"
+    "ja": "最大ステータスと最大補正を持つアイテムをエンチャントする。"
   },
   "advancements.zenith.max_stable": {
     "en": "Stable Power",
@@ -297,87 +297,87 @@
   "advancements.zenith.max_stable.desc": {
     "en": "Enchant an item while having max Eterna and Arcana, but 0% Quanta.",
     "en_changed": false,
-    "ja": "エターナとアルケインを最大、クアンタを0%にしてアイテムをエンチャントする。"
+    "ja": "エテルナとアルカナが最大で、クアンタが0%の状態でアイテムをエンチャントする。"
   },
   "advancements.zenith.max_stats": {
     "en": "Maximum Strength",
     "en_changed": false,
-    "ja": "最大の力"
+    "ja": "最高強度"
   },
   "advancements.zenith.max_stats.desc": {
     "en": "Enchant an item while having all stats at maximum.",
     "en_changed": false,
-    "ja": "全ステータスを最大にしてアイテムをエンチャントする。"
+    "ja": "全てのステータスが最大の状態でアイテムをエンチャントする。"
   },
   "advancements.zenith.maxdelay": {
     "en": "Time-Warped Spawner",
     "en_changed": false,
-    "ja": "時を歪めたスポナー"
+    "ja": "時の歪んだスポナー"
   },
   "advancements.zenith.maxdelay.desc": {
     "en": "Decrease the maximum spawn delay of a spawner to 20",
     "en_changed": false,
-    "ja": "スポナーの最大スポーン遅延を20まで減少させる"
+    "ja": "スポナーの最大スポーン遅延を20に減らす"
   },
   "advancements.zenith.merchant": {
     "en": "I Got Deals",
     "en_changed": false,
-    "ja": "掘り出し物を手に入れた"
+    "ja": "取引成立"
   },
   "advancements.zenith.merchant.desc": {
     "en": "Purchase an affix item from the wandering trader.",
     "en_changed": false,
-    "ja": "行商人から特性アイテムを購入する。"
+    "ja": "行商人から称号付きアイテムを購入する"
   },
   "advancements.zenith.mindelay": {
     "en": "I Am The Fast",
     "en_changed": false,
-    "ja": "私は最速だ"
+    "ja": "俺は速いぜ"
   },
   "advancements.zenith.mindelay.desc": {
     "en": "Decrease the minimum spawn delay of a spawner to 20",
     "en_changed": false,
-    "ja": "スポナーの最小スポーン遅延を20まで減少させる"
+    "ja": "スポナーの最小スポーン遅延を20に減らす"
   },
   "advancements.zenith.modifier": {
     "en": "Just a Few Tweaks...",
     "en_changed": false,
-    "ja": "ちょっとした調整…"
+    "ja": "ほんの微調整..."
   },
   "advancements.zenith.modifier.desc": {
     "en": "Use a spawner modifier to change the stats of a spawner.",
     "en_changed": false,
-    "ja": "スポナー改造アイテムを使い、スポナーのステータスを変更する。"
+    "ja": "スポナーの能力を変更するには、スポナー編集機能を使います。"
   },
   "advancements.zenith.mythic": {
     "en": "Titan-Forged",
     "en_changed": false,
-    "ja": "タイタン鍛造"
+    "ja": "巨人の鍛冶屋"
   },
   "advancements.zenith.mythic.desc": {
     "en": "Find a mythic affix item.",
     "en_changed": false,
-    "ja": "神話級の特性アイテムを見つける。"
+    "ja": "ミスティック称号付きアイテムを見つける"
   },
   "advancements.zenith.mythic_gem": {
     "en": "Flawless Crystals",
     "en_changed": false,
-    "ja": "完全無欠な結晶"
+    "ja": "完璧な結晶"
   },
   "advancements.zenith.mythic_gem.desc": {
     "en": "Acquire a Flawless Gem.",
     "en_changed": false,
-    "ja": "完全無欠な宝石を入手する。"
+    "ja": "完璧なジェムを入手する"
   },
   "advancements.zenith.nearbyents": {
     "en": "Creating a Horde",
     "en_changed": false,
-    "ja": "大群を作り出す"
+    "ja": "大群の形成"
   },
   "advancements.zenith.nearbyents.desc": {
     "en": "Raise the max nearby entities of a spawner to 32",
     "en_changed": false,
-    "ja": "スポナーの周囲最大エンティティ数を32まで上昇させる"
+    "ja": "スポナー周辺のエンティティの最大値を32に引き上げる"
   },
   "advancements.zenith.noai": {
     "en": "Brain Drain",
@@ -387,7 +387,7 @@
   "advancements.zenith.noai.desc": {
     "en": "Disable Mob AI for a spawner.",
     "en_changed": false,
-    "ja": "スポナーのモブAIを無効化する。"
+    "ja": "スポナーのMob AIを無効にする"
   },
   "advancements.zenith.playerrange": {
     "en": "Far from the Fight",
@@ -397,87 +397,87 @@
   "advancements.zenith.playerrange.desc": {
     "en": "Raise the player activation range of a spawner to 48",
     "en_changed": false,
-    "ja": "スポナーのプレイヤー起動範囲を48まで上昇させる"
+    "ja": "スポナーのプレーヤー探知範囲を48に引き上げる"
   },
   "advancements.zenith.players": {
     "en": "Factory-Ready",
     "en_changed": false,
-    "ja": "量産準備完了"
+    "ja": "工業化準備"
   },
   "advancements.zenith.players.desc": {
     "en": "Disable the need for nearby players for a spawner",
     "en_changed": false,
-    "ja": "スポナーの近くにプレイヤーが必要な条件を無効化する"
+    "ja": "スポナーの付近にプレーヤーを必要としない状態にする。"
   },
   "advancements.zenith.quanta0": {
     "en": "Begone, Flux",
     "en_changed": false,
-    "ja": "去れ、フラックス"
+    "ja": "フラックスよ、消えろ"
   },
   "advancements.zenith.quanta0.desc": {
     "en": "Enchant an item at 0% Quanta.",
     "en_changed": false,
-    "ja": "クアンタ0%でアイテムをエンチャントする。"
+    "ja": "クアンタが0%の状態でアイテムをエンチャントする"
   },
   "advancements.zenith.quanta100": {
     "en": "Rolling the Dice",
     "en_changed": false,
-    "ja": "サイコロを振る"
+    "ja": "賽は投げられた"
   },
   "advancements.zenith.quanta100.desc": {
     "en": "Enchant an item at 100% Quanta.",
     "en_changed": false,
-    "ja": "クアンタ100%でアイテムをエンチャントする。"
+    "ja": "クアンタが100%の状態でアイテムをエンチャントする"
   },
   "advancements.zenith.quanta50": {
     "en": "Introduction to Chaos",
     "en_changed": false,
-    "ja": "混沌への入門"
+    "ja": "カオス概論"
   },
   "advancements.zenith.quanta50.desc": {
     "en": "Enchant an item at 50% Quanta.",
     "en_changed": false,
-    "ja": "クアンタ50%でアイテムをエンチャントする。"
+    "ja": "クアンタが50%の状態でアイテムをエンチャントする"
   },
   "advancements.zenith.random": {
     "en": "How'd You Get This?",
     "en_changed": false,
-    "ja": "どうやって手に入れた？"
+    "ja": "どこでこれを入手した？"
   },
   "advancements.zenith.random.desc": {
     "en": "Retrieve an affix item from a random monster.",
     "en_changed": false,
-    "ja": "ランダムなモンスターから特性アイテムを回収する。"
+    "ja": "任意のモンスターから称号付きアイテムを入手する"
   },
   "advancements.zenith.rare": {
     "en": "Worthy Equipment",
     "en_changed": false,
-    "ja": "相応しき装備"
+    "ja": "価値ある装備"
   },
   "advancements.zenith.rare.desc": {
     "en": "Find a rare affix item.",
     "en_changed": false,
-    "ja": "レアの特性アイテムを見つける。"
+    "ja": "レア称号付きアイテムを見つける"
   },
   "advancements.zenith.rare_gem": {
     "en": "Far From Perfect",
     "en_changed": false,
-    "ja": "完璧には程遠い"
+    "ja": "完璧とは程遠い"
   },
   "advancements.zenith.rare_gem.desc": {
     "en": "Acquire a Flawed Gem.",
     "en_changed": false,
-    "ja": "傷ある宝石を入手する。"
+    "ja": "ひびの入ったジェムを入手する"
   },
   "advancements.zenith.redstone": {
     "en": "Adding a Switch",
     "en_changed": false,
-    "ja": "スイッチを追加する"
+    "ja": "スイッチを追加"
   },
   "advancements.zenith.redstone.desc": {
     "en": "Enable redstone control for a spawner",
     "en_changed": false,
-    "ja": "スポナーのレッドストーン制御を有効化する"
+    "ja": "スポナーのレッドストーン制御を有効にする"
   },
   "advancements.zenith.sculkshelf": {
     "en": "Embracing the Sculk",
@@ -487,27 +487,27 @@
   "advancements.zenith.sculkshelf.desc": {
     "en": "Create a Sculkshelf using a Warden Tendril.",
     "en_changed": false,
-    "ja": "ウォーデンの触手を使ってスカルクシェルフを作成する。"
+    "ja": "ウォーデンの巻きひげを使ってスカルクの本棚を作る"
   },
   "advancements.zenith.seashelf": {
     "en": "The Purity of the Seas",
     "en_changed": false,
-    "ja": "海の純粋さ"
+    "ja": "純粋な海"
   },
   "advancements.zenith.seashelf.desc": {
     "en": "Obtain a Seashelf",
     "en_changed": false,
-    "ja": "シーシェルフを入手する"
+    "ja": "海の本棚を手に入れる"
   },
   "advancements.zenith.sharp10": {
     "en": "Sharpestest",
     "en_changed": false,
-    "ja": "最も鋭いやつ"
+    "ja": "最も鋭い"
   },
   "advancements.zenith.sharp10.desc": {
     "en": "Enchant a weapon with Sharpness X or higher",
     "en_changed": false,
-    "ja": "ダメージ増加Xレベル以上のエンチャントを武器に付ける"
+    "ja": "ダメージ増加X以上の武器をエンチャントする。"
   },
   "advancements.zenith.shieldench": {
     "en": "Shield Enchanter",
@@ -517,67 +517,67 @@
   "advancements.zenith.shieldench.desc": {
     "en": "Enchant a shield",
     "en_changed": false,
-    "ja": "盾にエンチャントする"
+    "ja": "盾をエンチャントする"
   },
   "advancements.zenith.socket": {
     "en": "The Jeweler",
     "en_changed": false,
-    "ja": "宝石職人"
+    "ja": "宝石商"
   },
   "advancements.zenith.socket.desc": {
     "en": "Using a Smithing Table, socket a Gem into an item.",
     "en_changed": false,
-    "ja": "鍛冶台を使い、アイテムに宝石をソケットする。"
+    "ja": "鍛冶台を使い、ジェムをアイテムにソケットする"
   },
   "advancements.zenith.spawncount": {
     "en": "Look at the Size of His Spawner!",
     "en_changed": false,
-    "ja": "あいつのスポナーの大きさを見ろ！"
+    "ja": "このスポナーの規模を見ろよ！"
   },
   "advancements.zenith.spawncount.desc": {
     "en": "Raise the spawn count of a spawner to 16",
     "en_changed": false,
-    "ja": "スポナーのスポーン数を16まで上昇させる"
+    "ja": "スポナーのスポーン数を16に引き上げる"
   },
   "advancements.zenith.spawner": {
     "en": "Zenith Spawners",
     "en_changed": false,
-    "ja": "ゼニス・スポナー"
+    "ja": "Zenithスポナー"
   },
   "advancements.zenith.spawner.desc": {
     "en": "Collect a mob spawner using Silk Touch.",
     "en_changed": false,
-    "ja": "シルクタッチを使ってモブスポナーを回収する。"
+    "ja": "シルクタッチを使ってMobスポナーを回収する"
   },
   "advancements.zenith.spawner.root": {
     "en": "Zenith Spawners",
     "en_changed": false,
-    "ja": "ゼニス・スポナー"
+    "ja": "Zenithスポナー"
   },
   "advancements.zenith.spawner.root.desc": {
     "en": "Spawners can be collected and modified, see JEI for info.",
     "en_changed": false,
-    "ja": "スポナーは回収・改造できる。詳細はJEIを参照。"
+    "ja": "スポナーは回収、改造することができます。詳しくはJEIをご覧ください。"
   },
   "advancements.zenith.spawnrange": {
     "en": "Mobs for Miles",
     "en_changed": false,
-    "ja": "見渡す限りのモブ"
+    "ja": "長距離用モブ"
   },
   "advancements.zenith.spawnrange.desc": {
     "en": "Raise the spawn range of a spawner to 32",
     "en_changed": false,
-    "ja": "スポナーのスポーン範囲を32まで上昇させる"
+    "ja": "スポナーのスポーン範囲を32に引き上げる"
   },
   "advancements.zenith.splitting": {
     "en": "Enchantment Crusher",
     "en_changed": false,
-    "ja": "エンチャント破砕機"
+    "ja": "エンチャントクラッシャー"
   },
   "advancements.zenith.splitting.desc": {
     "en": "Successfully drop an anvil enchanted with Splitting on an enchanted book to split it apart",
     "en_changed": false,
-    "ja": "「分割」がエンチャントされた金床を、エンチャント本の上に落として分割を成功させる"
+    "ja": "エンチャントされた本の上に、分割のエンチャントが施された金床を落として、本を分割することに成功する。"
   },
   "advancements.zenith.ultimate_spawner": {
     "en": "The Ultimate Spawner",
@@ -587,37 +587,37 @@
   "advancements.zenith.ultimate_spawner.desc": {
     "en": "Create a spawner with minimal delays that has redstone control, no AI, ignores spawn conditions, and ignores players.",
     "en_changed": false,
-    "ja": "最小遅延・レッドストーン制御・AI無効・スポーン条件無視・プレイヤー無視のスポナーを作成する。"
+    "ja": "レッドストーン制御、AIなし、スポーン条件無視、プレイヤー無視の最小遅延のスポナーを作成する。"
   },
   "advancements.zenith.upgrade_endshelf": {
     "en": "The Final Bookshelf",
     "en_changed": false,
-    "ja": "最終の本棚"
+    "ja": "最後の本棚"
   },
   "advancements.zenith.upgrade_endshelf.desc": {
     "en": "Upgrade an Endshelf into a Draconic Endshelf.",
     "en_changed": false,
-    "ja": "エンドシェルフをドラコニック・エンドシェルフにアップグレードする。"
+    "ja": "エンドの本棚を竜のエンドの本棚にアップグレードする"
   },
   "advancements.zenith.upgrade_hellshelf": {
     "en": "Mastering the Inferno",
     "en_changed": false,
-    "ja": "業火の制覇"
+    "ja": "地獄の業火を飼いならせ"
   },
   "advancements.zenith.upgrade_hellshelf.desc": {
     "en": "Upgrade an Infused Hellshelf.",
     "en_changed": false,
-    "ja": "注入されしヘルシェルフをアップグレードする。"
+    "ja": "注入された地獄の本棚にアップグレードする。"
   },
   "advancements.zenith.upgrade_seashelf": {
     "en": "Sleeping in the Cold Below",
     "en_changed": false,
-    "ja": "冷たき深淵で眠る"
+    "ja": "冷たい海底に眠るもの"
   },
   "advancements.zenith.upgrade_seashelf.desc": {
     "en": "Upgrade an Infused Seashelf",
     "en_changed": false,
-    "ja": "注入されしシーシェルフをアップグレードする"
+    "ja": "注入された海の本棚をアップグレードする"
   },
   "affix.zenith.cooldown": {
     "en": "[⌛ %s]",
@@ -627,62 +627,62 @@
   "affix.zenith.stacking": {
     "en": "[Stacking]",
     "en_changed": false,
-    "ja": "[重複]"
+    "ja": "[スタックする]"
   },
   "affix.zenith.target.arrow_self": {
     "en": "On arrow hit, gain %s",
     "en_changed": false,
-    "ja": "矢が命中すると%sを得る"
+    "ja": "矢が当たった時に%sを得る"
   },
   "affix.zenith.target.arrow_target": {
     "en": "On arrow hit, inflict %s",
     "en_changed": false,
-    "ja": "矢が命中すると%sを与える"
+    "ja": "矢が当たった時に%sを与える"
   },
   "affix.zenith.target.attack_self": {
     "en": "On hit, gain %s",
     "en_changed": false,
-    "ja": "命中すると%sを得る"
+    "ja": "ヒット時に%sを得る"
   },
   "affix.zenith.target.attack_target": {
     "en": "On hit, inflict %s",
     "en_changed": false,
-    "ja": "命中すると%sを与える"
+    "ja": "ヒット時に%sを与える"
   },
   "affix.zenith.target.block_attacker": {
     "en": "Upon blocking, inflict %s",
     "en_changed": false,
-    "ja": "ブロックすると%sを与える"
+    "ja": "ブロック時に%sを与える"
   },
   "affix.zenith.target.block_self": {
     "en": "Upon blocking, gain %s",
     "en_changed": false,
-    "ja": "ブロックすると%sを得る"
+    "ja": "ブロック時に%sを得る"
   },
   "affix.zenith.target.break_self": {
     "en": "On block break, gain %s",
     "en_changed": false,
-    "ja": "ブロックを破壊すると%sを得る"
+    "ja": "ブロックブレイク時に%sを得る"
   },
   "affix.zenith.target.hurt_attacker": {
     "en": "When attacked, inflict %s",
     "en_changed": false,
-    "ja": "攻撃を受けると%sを与える"
+    "ja": "攻撃を受けた時に%sを与える"
   },
   "affix.zenith.target.hurt_self": {
     "en": "When attacked, gain %s",
     "en_changed": false,
-    "ja": "攻撃を受けると%sを得る"
+    "ja": "攻撃を受けた時に%sを得る"
   },
   "affix.zenith:armor/attribute/aquatic": {
     "en": "Aquatic",
     "en_changed": false,
-    "ja": "水生の"
+    "ja": "しっとりした"
   },
   "affix.zenith:armor/attribute/aquatic.suffix": {
     "en": "of the Ocean",
     "en_changed": false,
-    "ja": "大洋の"
+    "ja": "水練の"
   },
   "affix.zenith:armor/attribute/blessed": {
     "en": "Blessed",
@@ -692,32 +692,32 @@
   "affix.zenith:armor/attribute/blessed.suffix": {
     "en": "of Health",
     "en_changed": false,
-    "ja": "健康の"
+    "ja": "壮健な"
   },
   "affix.zenith:armor/attribute/elastic": {
     "en": "Elastic",
     "en_changed": false,
-    "ja": "弾力の"
+    "ja": "弾性のある"
   },
   "affix.zenith:armor/attribute/elastic.suffix": {
     "en": "of the Climb",
     "en_changed": false,
-    "ja": "登攀の"
+    "ja": "登山家の"
   },
   "affix.zenith:armor/attribute/fortunate": {
     "en": "Fortunate",
     "en_changed": false,
-    "ja": "幸運の"
+    "ja": "幸運な"
   },
   "affix.zenith:armor/attribute/fortunate.suffix": {
     "en": "of the Four-Leaf Clover",
     "en_changed": false,
-    "ja": "四つ葉のクローバーの"
+    "ja": "招き猫の"
   },
   "affix.zenith:armor/attribute/gravitational": {
     "en": "Gravitational",
     "en_changed": false,
-    "ja": "重力の"
+    "ja": "宙に浮く"
   },
   "affix.zenith:armor/attribute/gravitational.suffix": {
     "en": "of Gravity",
@@ -727,22 +727,22 @@
   "affix.zenith:armor/attribute/ironforged": {
     "en": "Ironforged",
     "en_changed": false,
-    "ja": "鉄鍛えの"
+    "ja": "鉄鍛造された"
   },
   "affix.zenith:armor/attribute/ironforged.suffix": {
     "en": "of Iron",
     "en_changed": false,
-    "ja": "鉄の"
+    "ja": "黒鉄の"
   },
   "affix.zenith:armor/attribute/spiritual": {
     "en": "Spiritual",
     "en_changed": false,
-    "ja": "精神の"
+    "ja": "霊的な"
   },
   "affix.zenith:armor/attribute/spiritual.suffix": {
     "en": "of the Witch Doctor",
     "en_changed": false,
-    "ja": "呪医の"
+    "ja": "杏林の"
   },
   "affix.zenith:armor/attribute/stalwart": {
     "en": "Stalwart",
@@ -752,42 +752,42 @@
   "affix.zenith:armor/attribute/stalwart.suffix": {
     "en": "of Stubbornness",
     "en_changed": false,
-    "ja": "頑固の"
+    "ja": "頑固者の"
   },
   "affix.zenith:armor/attribute/steel_touched": {
     "en": "Steel Touched",
     "en_changed": false,
-    "ja": "鋼に触れし"
+    "ja": "鍛えぬいた"
   },
   "affix.zenith:armor/attribute/steel_touched.suffix": {
     "en": "of the Defender",
     "en_changed": false,
-    "ja": "守護者の"
+    "ja": "守護神の"
   },
   "affix.zenith:armor/attribute/windswept": {
     "en": "Windswept",
     "en_changed": false,
-    "ja": "疾風の"
+    "ja": "吹きさらされた"
   },
   "affix.zenith:armor/attribute/windswept.suffix": {
     "en": "of the Current",
     "en_changed": false,
-    "ja": "潮流の"
+    "ja": "つむじ風の"
   },
   "affix.zenith:armor/attribute/winged": {
     "en": "Winged",
     "en_changed": false,
-    "ja": "翼ある"
+    "ja": "翼のある"
   },
   "affix.zenith:armor/attribute/winged.suffix": {
     "en": "of the Skies",
     "en_changed": false,
-    "ja": "大空の"
+    "ja": "天空の"
   },
   "affix.zenith:armor/dmg_reduction/blast_forged": {
     "en": "Blast-Forged",
     "en_changed": false,
-    "ja": "爆炎鍛えの"
+    "ja": "爆発する"
   },
   "affix.zenith:armor/dmg_reduction/blast_forged.suffix": {
     "en": "of the Forge God",
@@ -797,12 +797,12 @@
   "affix.zenith:armor/dmg_reduction/blockading": {
     "en": "Blockading",
     "en_changed": false,
-    "ja": "封鎖の"
+    "ja": "封鎖する"
   },
   "affix.zenith:armor/dmg_reduction/blockading.suffix": {
     "en": "of the Blockade",
     "en_changed": false,
-    "ja": "封鎖の"
+    "ja": "堅牢の"
   },
   "affix.zenith:armor/dmg_reduction/dwarven": {
     "en": "Dwarven",
@@ -812,77 +812,77 @@
   "affix.zenith:armor/dmg_reduction/dwarven.suffix": {
     "en": "of the Volcano",
     "en_changed": false,
-    "ja": "火山の"
+    "ja": "活火山の"
   },
   "affix.zenith:armor/dmg_reduction/feathery": {
     "en": "Feathery",
     "en_changed": false,
-    "ja": "羽毛の"
+    "ja": "羽毛のような"
   },
   "affix.zenith:armor/dmg_reduction/feathery.suffix": {
     "en": "of the Eagle",
     "en_changed": false,
-    "ja": "鷲の"
+    "ja": "羽衣の"
   },
   "affix.zenith:armor/dmg_reduction/runed": {
     "en": "Runed",
     "en_changed": false,
-    "ja": "ルーンの刻まれた"
+    "ja": "魔法をかけた"
   },
   "affix.zenith:armor/dmg_reduction/runed.suffix": {
     "en": "of the Spellwarden",
     "en_changed": false,
-    "ja": "呪文守りの"
+    "ja": "魔法障壁の"
   },
   "affix.zenith:armor/mob_effect/blinding": {
     "en": "Blinding",
     "en_changed": false,
-    "ja": "眩惑の"
+    "ja": "直視できない"
   },
   "affix.zenith:armor/mob_effect/blinding.suffix": {
     "en": "of Darkness",
     "en_changed": false,
-    "ja": "暗闇の"
+    "ja": "盲目の"
   },
   "affix.zenith:armor/mob_effect/bolstering": {
     "en": "Bolstering",
     "en_changed": false,
-    "ja": "補強の"
+    "ja": "強化する"
   },
   "affix.zenith:armor/mob_effect/bolstering.suffix": {
     "en": "of Fortitude",
     "en_changed": false,
-    "ja": "剛毅の"
+    "ja": "不屈の"
   },
   "affix.zenith:armor/mob_effect/bursting": {
     "en": "Bursting",
     "en_changed": false,
-    "ja": "破裂の"
+    "ja": "炸裂する"
   },
   "affix.zenith:armor/mob_effect/bursting.suffix": {
     "en": "of Vitality",
     "en_changed": false,
-    "ja": "活力の"
+    "ja": "生命力の"
   },
   "affix.zenith:armor/mob_effect/nimble": {
     "en": "Nimble",
     "en_changed": false,
-    "ja": "敏捷な"
+    "ja": "機敏な"
   },
   "affix.zenith:armor/mob_effect/nimble.suffix": {
     "en": "of the Fox",
     "en_changed": false,
-    "ja": "狐の"
+    "ja": "野狐の"
   },
   "affix.zenith:armor/mob_effect/revitalizing": {
     "en": "Revitalizing",
     "en_changed": false,
-    "ja": "活性化の"
+    "ja": "活性化する"
   },
   "affix.zenith:armor/mob_effect/revitalizing.suffix": {
     "en": "of the Wellspring",
     "en_changed": false,
-    "ja": "源泉の"
+    "ja": "湧水の"
   },
   "affix.zenith:breaker/attribute/destructive": {
     "en": "Destructive",
@@ -892,27 +892,27 @@
   "affix.zenith:breaker/attribute/destructive.suffix": {
     "en": "of Quarrying",
     "en_changed": false,
-    "ja": "採石の"
+    "ja": "採掘機の"
   },
   "affix.zenith:breaker/attribute/experienced": {
     "en": "Experienced",
     "en_changed": false,
-    "ja": "熟練の"
+    "ja": "熟練した"
   },
   "affix.zenith:breaker/attribute/experienced.suffix": {
     "en": "of the Scholar",
     "en_changed": false,
-    "ja": "学者の"
+    "ja": "蛍雪の"
   },
   "affix.zenith:breaker/attribute/lengthy": {
     "en": "Lengthy",
     "en_changed": false,
-    "ja": "長大な"
+    "ja": "長い"
   },
   "affix.zenith:breaker/attribute/lengthy.suffix": {
     "en": "of Grasping",
     "en_changed": false,
-    "ja": "把持の"
+    "ja": "如意棒の"
   },
   "affix.zenith:breaker/attribute/lucky": {
     "en": "Lucky",
@@ -922,17 +922,17 @@
   "affix.zenith:breaker/attribute/lucky.suffix": {
     "en": "of the Serendipitous",
     "en_changed": false,
-    "ja": "僥倖の"
+    "ja": "宝探しの"
   },
   "affix.zenith:breaker/mob_effect/spelunkers": {
     "en": "Spelunker's",
     "en_changed": false,
-    "ja": "洞窟探検家の"
+    "ja": "勇気ある"
   },
   "affix.zenith:breaker/mob_effect/spelunkers.suffix": {
     "en": "of Cave Exploration",
     "en_changed": false,
-    "ja": "洞窟探索の"
+    "ja": "冒険者の"
   },
   "affix.zenith:breaker/mob_effect/swift": {
     "en": "Swift",
@@ -942,197 +942,197 @@
   "affix.zenith:breaker/mob_effect/swift.suffix": {
     "en": "of Smashing",
     "en_changed": false,
-    "ja": "粉砕の"
+    "ja": "連撃の"
   },
   "affix.zenith:breaker/special/enlightened": {
     "en": "Enlightened",
     "en_changed": false,
-    "ja": "啓発された"
+    "ja": "明かりを灯す"
   },
   "affix.zenith:breaker/special/enlightened.desc": {
     "en": "This tool can place a torch at the cost of %s durability.",
     "en_changed": false,
-    "ja": "この道具は耐久値%sを消費して松明を設置できる。"
+    "ja": "このツールは、耐久度を%s犠牲にして松明を設置できる。"
   },
   "affix.zenith:breaker/special/enlightened.suffix": {
     "en": "of the Lightbringer",
     "en_changed": false,
-    "ja": "光をもたらす者の"
+    "ja": "ともし火の"
   },
   "affix.zenith:breaker/special/omnetic": {
     "en": "Omnetic",
     "en_changed": false,
-    "ja": "オムネティックの"
+    "ja": "万能な"
   },
   "affix.zenith:breaker/special/omnetic.desc": {
     "en": "This tool has %s effectiveness against all blocks.",
     "en_changed": false,
-    "ja": "この道具は全てのブロックに対して%sの効果を持つ。"
+    "ja": "このツールはあらゆるブロックに対して%sツールの効果を発揮します。"
   },
   "affix.zenith:breaker/special/omnetic.suffix": {
     "en": "of the Singularity",
     "en_changed": false,
-    "ja": "特異点の"
+    "ja": "《特異点》"
   },
   "affix.zenith:breaker/special/radial": {
     "en": "Radial",
     "en_changed": false,
-    "ja": "放射状の"
+    "ja": "放射する"
   },
   "affix.zenith:breaker/special/radial.desc": {
     "en": "This tool breaks in a %sx%s area.",
     "en_changed": false,
-    "ja": "この道具は %sx%s の範囲を破壊する。"
+    "ja": "このツールは%sx%sエリアを破壊します。"
   },
   "affix.zenith:breaker/special/radial.suffix": {
     "en": "of the Earthbreaker",
     "en_changed": false,
-    "ja": "大地砕きの"
+    "ja": "一括破壊の"
   },
   "affix.zenith:damage_reduction.desc": {
     "en": "%s damage taken is reduced by %s%%",
     "en_changed": false,
-    "ja": "受ける%sダメージが%s%%軽減される"
+    "ja": "%sダメージが%s%%減少します。"
   },
   "affix.zenith:durable": {
     "en": "Durable",
     "en_changed": false,
-    "ja": "頑丈な"
+    "ja": "丈夫な"
   },
   "affix.zenith:durable.desc": {
     "en": "This item ignores %s%% of durability damage.",
     "en_changed": false,
-    "ja": "このアイテムは耐久値ダメージの%s%%を無視する。"
+    "ja": "このアイテムは%s%%の耐久力ダメージを無視します。"
   },
   "affix.zenith:durable.suffix": {
     "en": "of Durability",
     "en_changed": false,
-    "ja": "耐久の"
+    "ja": "極上の"
   },
   "affix.zenith:heavy_weapon/attribute/annihilating": {
     "en": "Annihilating",
     "en_changed": false,
-    "ja": "殲滅の"
+    "ja": "殲滅する"
   },
   "affix.zenith:heavy_weapon/attribute/annihilating.suffix": {
     "en": "of the Titan",
     "en_changed": false,
-    "ja": "タイタンの"
+    "ja": "凶手の"
   },
   "affix.zenith:heavy_weapon/attribute/berserking": {
     "en": "Berserking",
     "en_changed": false,
-    "ja": "狂戦士の"
+    "ja": "恍惚なる"
   },
   "affix.zenith:heavy_weapon/attribute/berserking.suffix": {
     "en": "of the Berserker",
     "en_changed": false,
-    "ja": "バーサーカーの"
+    "ja": "狂戦士の"
   },
   "affix.zenith:heavy_weapon/attribute/decimating": {
     "en": "Decimating",
     "en_changed": false,
-    "ja": "撃滅の"
+    "ja": "解体する"
   },
   "affix.zenith:heavy_weapon/attribute/decimating.suffix": {
     "en": "of the God-King",
     "en_changed": false,
-    "ja": "神王の"
+    "ja": "皆殺しの"
   },
   "affix.zenith:heavy_weapon/attribute/forceful": {
     "en": "Forceful",
     "en_changed": false,
-    "ja": "剛力の"
+    "ja": "力強い"
   },
   "affix.zenith:heavy_weapon/attribute/forceful.suffix": {
     "en": "of the Bull",
     "en_changed": false,
-    "ja": "雄牛の"
+    "ja": "暴れ牛の"
   },
   "affix.zenith:heavy_weapon/attribute/giant_slaying": {
     "en": "Giant Slaying",
     "en_changed": false,
-    "ja": "巨人殺しの"
+    "ja": "鬼も殺す"
   },
   "affix.zenith:heavy_weapon/attribute/giant_slaying.suffix": {
     "en": "of Colossal Strikes",
     "en_changed": false,
-    "ja": "巨大な一撃の"
+    "ja": "巨人狩りの"
   },
   "affix.zenith:heavy_weapon/attribute/murderous": {
     "en": "Murderous",
     "en_changed": false,
-    "ja": "殺意の"
+    "ja": "殺人的な"
   },
   "affix.zenith:heavy_weapon/attribute/murderous.suffix": {
     "en": "of the Minotaur",
     "en_changed": false,
-    "ja": "ミノタウロスの"
+    "ja": "紫電一閃の"
   },
   "affix.zenith:heavy_weapon/attribute/nullifying": {
     "en": "Nullifying",
     "en_changed": false,
-    "ja": "無効化の"
+    "ja": "無効化する"
   },
   "affix.zenith:heavy_weapon/attribute/nullifying.suffix": {
     "en": "of the Magebreaker",
     "en_changed": false,
-    "ja": "魔道士殺しの"
+    "ja": "魔女狩りの"
   },
   "affix.zenith:heavy_weapon/attribute/shredding": {
     "en": "Shredding",
     "en_changed": false,
-    "ja": "切り裂きの"
+    "ja": "そぎ落とす"
   },
   "affix.zenith:heavy_weapon/attribute/shredding.suffix": {
     "en": "of Penetration",
     "en_changed": false,
-    "ja": "貫通の"
+    "ja": "裁断者の"
   },
   "affix.zenith:heavy_weapon/mob_effect/bloodletting": {
     "en": "Caustic",
     "en_changed": false,
-    "ja": "腐食性の"
+    "ja": "引き裂く"
   },
   "affix.zenith:heavy_weapon/mob_effect/bloodletting.suffix": {
     "en": "of the Slayer",
     "en_changed": false,
-    "ja": "殺戮者の"
+    "ja": "血の池の"
   },
   "affix.zenith:heavy_weapon/mob_effect/caustic": {
     "en": "Caustic",
     "en_changed": false,
-    "ja": "腐食性の"
+    "ja": "焼けただれる"
   },
   "affix.zenith:heavy_weapon/mob_effect/caustic.suffix": {
     "en": "of the Caustic Realm",
     "en_changed": false,
-    "ja": "腐食領域の"
+    "ja": "浸蝕の"
   },
   "affix.zenith:heavy_weapon/special/cleaving": {
     "en": "Cleaving",
     "en_changed": false,
-    "ja": "両断の"
+    "ja": "薙ぎ払う"
   },
   "affix.zenith:heavy_weapon/special/cleaving.desc": {
     "en": "Attacks have a %s%% chance to also hit up to %s nearby enemies.",
     "en_changed": false,
-    "ja": "攻撃は%s%%の確率で、周囲最大%s体の敵にも同時にヒットする。"
+    "ja": "%s%%の確率で近くの敵に%sまで命中する。"
   },
   "affix.zenith:heavy_weapon/special/cleaving.suffix": {
     "en": "of the Butcher",
     "en_changed": false,
-    "ja": "屠殺者の"
+    "ja": "肉切包丁の"
   },
   "affix.zenith:heavy_weapon/special/executing": {
     "en": "Executing",
     "en_changed": false,
-    "ja": "処刑の"
+    "ja": "執行する"
   },
   "affix.zenith:heavy_weapon/special/executing.desc": {
     "en": "Enemies below %s%% max health will be executed.",
     "en_changed": false,
-    "ja": "最大HPの%s%%未満の敵は処刑される。"
+    "ja": "最大体力が%s%%以下の敵を処刑します。"
   },
   "affix.zenith:heavy_weapon/special/executing.suffix": {
     "en": "of the Executioner",
@@ -1142,12 +1142,12 @@
   "affix.zenith:melee_weapon/mob_effect/detonating": {
     "en": "Detonating",
     "en_changed": false,
-    "ja": "爆破の"
+    "ja": "爆発する"
   },
   "affix.zenith:melee_weapon/mob_effect/detonating.suffix": {
     "en": "of the Elemental Flame",
     "en_changed": false,
-    "ja": "元素の炎の"
+    "ja": "炎元素の"
   },
   "affix.zenith:ranged/attribute/agile": {
     "en": "Agile",
@@ -1157,22 +1157,22 @@
   "affix.zenith:ranged/attribute/agile.suffix": {
     "en": "of Dexterity",
     "en_changed": false,
-    "ja": "器用さの"
+    "ja": "射手の"
   },
   "affix.zenith:ranged/attribute/elven": {
     "en": "Elven",
     "en_changed": false,
-    "ja": "エルフの"
+    "ja": "森に住む"
   },
   "affix.zenith:ranged/attribute/elven.suffix": {
     "en": "of the First Archer",
     "en_changed": false,
-    "ja": "最初の射手の"
+    "ja": "正鵠の"
   },
   "affix.zenith:ranged/attribute/streamlined": {
     "en": "Streamlined",
     "en_changed": false,
-    "ja": "洗練された"
+    "ja": "合理化された"
   },
   "affix.zenith:ranged/attribute/streamlined.suffix": {
     "en": "of the Sniper",
@@ -1182,27 +1182,27 @@
   "affix.zenith:ranged/attribute/windswept": {
     "en": "Windswept",
     "en_changed": false,
-    "ja": "疾風の"
+    "ja": "吹きさらされた"
   },
   "affix.zenith:ranged/attribute/windswept.suffix": {
     "en": "of the Current",
     "en_changed": false,
-    "ja": "潮流の"
+    "ja": "つむじ風の"
   },
   "affix.zenith:ranged/mob_effect/acidic": {
     "en": "Acidic",
     "en_changed": false,
-    "ja": "酸性の"
+    "ja": "ピリピリする"
   },
   "affix.zenith:ranged/mob_effect/acidic.suffix": {
     "en": "of Corrosion",
     "en_changed": false,
-    "ja": "腐食の"
+    "ja": "腐食な"
   },
   "affix.zenith:ranged/mob_effect/ensnaring": {
     "en": "Ensnaring",
     "en_changed": false,
-    "ja": "罠かける"
+    "ja": "罠にかける"
   },
   "affix.zenith:ranged/mob_effect/ensnaring.suffix": {
     "en": "of the Predator",
@@ -1212,47 +1212,47 @@
   "affix.zenith:ranged/mob_effect/fleeting": {
     "en": "Fleeting",
     "en_changed": false,
-    "ja": "はかない"
+    "ja": "軽快な"
   },
   "affix.zenith:ranged/mob_effect/fleeting.suffix": {
     "en": "of the Ranger",
     "en_changed": false,
-    "ja": "レンジャーの"
+    "ja": "遊撃手の"
   },
   "affix.zenith:ranged/mob_effect/grievous": {
     "en": "Grievous",
     "en_changed": false,
-    "ja": "重傷の"
+    "ja": "残忍な"
   },
   "affix.zenith:ranged/mob_effect/grievous.suffix": {
     "en": "of Wounding",
     "en_changed": false,
-    "ja": "傷害の"
+    "ja": "咎人の"
   },
   "affix.zenith:ranged/mob_effect/ivy_laced": {
     "en": "Ivy Laced",
     "en_changed": false,
-    "ja": "ツタを織り込んだ"
+    "ja": "毒々しい"
   },
   "affix.zenith:ranged/mob_effect/ivy_laced.suffix": {
     "en": "of Natural Toxins",
     "en_changed": false,
-    "ja": "天然毒の"
+    "ja": "毒素の"
   },
   "affix.zenith:ranged/mob_effect/satanic": {
     "en": "Satanic",
     "en_changed": false,
-    "ja": "悪魔の"
+    "ja": "悪魔的な"
   },
   "affix.zenith:ranged/mob_effect/satanic.suffix": {
     "en": "of the Burning Hells",
     "en_changed": false,
-    "ja": "業火地獄の"
+    "ja": "地獄炎の"
   },
   "affix.zenith:ranged/mob_effect/shulkers": {
     "en": "Shulk-Touched",
     "en_changed": false,
-    "ja": "シュルカーに触れし"
+    "ja": "質量がおかしい"
   },
   "affix.zenith:ranged/mob_effect/shulkers.suffix": {
     "en": "of Levitation",
@@ -1262,42 +1262,42 @@
   "affix.zenith:ranged/special/magical": {
     "en": "Magical",
     "en_changed": false,
-    "ja": "魔法の"
+    "ja": "幻想的な"
   },
   "affix.zenith:ranged/special/magical.desc": {
     "en": "Your arrows deal magic damage.",
     "en_changed": false,
-    "ja": "あなたの矢は魔法ダメージを与える。"
+    "ja": "矢で魔法ダメージを与えられます。"
   },
   "affix.zenith:ranged/special/magical.suffix": {
     "en": "of the Arcane",
     "en_changed": false,
-    "ja": "秘術の"
+    "ja": "魔矢の"
   },
   "affix.zenith:ranged/special/spectral": {
     "en": "Spectral",
     "en_changed": false,
-    "ja": "幽霊の"
+    "ja": "おぼろげな"
   },
   "affix.zenith:ranged/special/spectral.desc": {
     "en": "You have a %s%% chance to shoot a second arrow.",
     "en_changed": false,
-    "ja": "%s%%の確率で2本目の矢を放つ。"
+    "ja": "%s%%の確率で2本目の矢を放ちます。"
   },
   "affix.zenith:ranged/special/spectral.suffix": {
     "en": "of the Forlorn",
     "en_changed": false,
-    "ja": "見捨てられし者の"
+    "ja": "鏡影の"
   },
   "affix.zenith:shield/attribute/ironforged": {
     "en": "Ironforged",
     "en_changed": false,
-    "ja": "鉄鍛えの"
+    "ja": "鉄鍛造された"
   },
   "affix.zenith:shield/attribute/ironforged.suffix": {
     "en": "of Iron",
     "en_changed": false,
-    "ja": "鉄の"
+    "ja": "黒鉄の"
   },
   "affix.zenith:shield/attribute/stalwart": {
     "en": "Stalwart",
@@ -1307,87 +1307,87 @@
   "affix.zenith:shield/attribute/stalwart.suffix": {
     "en": "of Stubbornness",
     "en_changed": false,
-    "ja": "頑固の"
+    "ja": "頑固者の"
   },
   "affix.zenith:shield/attribute/steel_touched": {
     "en": "Steel Touched",
     "en_changed": false,
-    "ja": "鋼に触れし"
+    "ja": "鍛えぬいた"
   },
   "affix.zenith:shield/attribute/steel_touched.suffix": {
     "en": "of the Defender",
     "en_changed": false,
-    "ja": "守護者の"
+    "ja": "守護神の"
   },
   "affix.zenith:shield/mob_effect/devilish": {
     "en": "Devilish",
     "en_changed": false,
-    "ja": "悪魔的な"
+    "ja": "小悪魔な"
   },
   "affix.zenith:shield/mob_effect/devilish.suffix": {
     "en": "of the Veteran",
     "en_changed": false,
-    "ja": "古参兵の"
+    "ja": "百戦錬磨の"
   },
   "affix.zenith:shield/mob_effect/venomous": {
     "en": "Venomous",
     "en_changed": false,
-    "ja": "有毒な"
+    "ja": "毒々しい"
   },
   "affix.zenith:shield/mob_effect/venomous.suffix": {
     "en": "of the Snake",
     "en_changed": false,
-    "ja": "蛇の"
+    "ja": "毒蛇の"
   },
   "affix.zenith:shield/mob_effect/withering": {
     "en": "Withering",
     "en_changed": false,
-    "ja": "衰弱の"
+    "ja": "虚ろな"
   },
   "affix.zenith:shield/mob_effect/withering.suffix": {
     "en": "of the Dark Skeleton",
     "en_changed": false,
-    "ja": "暗黒スケルトンの"
+    "ja": "闇骸骨の"
   },
   "affix.zenith:shield/special/catalyzing": {
     "en": "Catalyzing",
     "en_changed": false,
-    "ja": "触媒の"
+    "ja": "触媒する"
   },
   "affix.zenith:shield/special/catalyzing.desc": {
     "en": "Blocking an explosion will grant you great strength.",
     "en_changed": false,
-    "ja": "爆発をブロックすると強大な力を得る。"
+    "ja": "爆発をブロックすると、強力な力を得られます。"
   },
   "affix.zenith:shield/special/catalyzing.suffix": {
     "en": "of the Converted",
     "en_changed": false,
-    "ja": "転向者の"
+    "ja": "衝撃吸収の"
   },
   "affix.zenith:shield/special/psychic": {
     "en": "Psychic",
     "en_changed": false,
-    "ja": "念動の"
+    "ja": "跳ね返す"
   },
   "affix.zenith:shield/special/psychic.desc": {
     "en": "Blocking a projectile deals %s%% of the damage to the shooter.",
     "en_changed": false,
-    "ja": "飛び道具をブロックすると、そのダメージの%s%%を発射者に与える。"
+    "ja": "弾を防ぐと、射手に%s%%のダメージを与えます。"
   },
   "affix.zenith:shield/special/psychic.suffix": {
     "en": "of the Vengeful",
     "en_changed": false,
-    "ja": "復讐者の"
+    "ja": "復讐の"
   },
   "affix.zenith:shield/special/retreating": {
     "en": "Retreating",
     "en_changed": false,
-    "ja": "退避の"
+    "ja": "後退する"
   },
   "affix.zenith:shield/special/retreating.desc": {
     "en": "You will leap back when blocking in melee.",
     "en_changed": false,
-    "ja": "近接攻撃をブロックすると後方へ跳躍する。"
+    "ja": "近接攻撃をブロックすると、後ろにジャンプします。"
   },
   "affix.zenith:shield/special/retreating.suffix": {
     "en": "of the Jester",
@@ -1397,117 +1397,117 @@
   "affix.zenith:socket.desc": {
     "en": "Socketed (%s)",
     "en_changed": false,
-    "ja": "ソケット装着済み (%s)"
+    "ja": "ソケット付き (%s)"
   },
   "affix.zenith:sword/attribute/elongated": {
     "en": "Elongated",
     "en_changed": false,
-    "ja": "延伸の"
+    "ja": "細長い"
   },
   "affix.zenith:sword/attribute/elongated.suffix": {
     "en": "of Distant Battles",
     "en_changed": false,
-    "ja": "遠隔戦の"
+    "ja": "達人の"
   },
   "affix.zenith:sword/attribute/glacial": {
     "en": "Glacial",
     "en_changed": false,
-    "ja": "氷河の"
+    "ja": "凍てつく"
   },
   "affix.zenith:sword/attribute/glacial.suffix": {
     "en": "of the Frostlands",
     "en_changed": false,
-    "ja": "霜の大地の"
+    "ja": "氷河の"
   },
   "affix.zenith:sword/attribute/graceful": {
     "en": "Graceful",
     "en_changed": false,
-    "ja": "優美な"
+    "ja": "優雅な"
   },
   "affix.zenith:sword/attribute/graceful.suffix": {
     "en": "of the Duelist",
     "en_changed": false,
-    "ja": "決闘者の"
+    "ja": "剣舞の"
   },
   "affix.zenith:sword/attribute/infernal": {
     "en": "Infernal",
     "en_changed": false,
-    "ja": "業火の"
+    "ja": "燃えたぎる"
   },
   "affix.zenith:sword/attribute/infernal.suffix": {
     "en": "of the Sun",
     "en_changed": false,
-    "ja": "太陽の"
+    "ja": "日輪の"
   },
   "affix.zenith:sword/attribute/intricate": {
     "en": "Intricate",
     "en_changed": false,
-    "ja": "精巧な"
+    "ja": "複雑な"
   },
   "affix.zenith:sword/attribute/intricate.suffix": {
     "en": "of Critical Thinking",
     "en_changed": false,
-    "ja": "批判的思考の"
+    "ja": "首はね兎の"
   },
   "affix.zenith:sword/attribute/lacerating": {
     "en": "Lacerating",
     "en_changed": false,
-    "ja": "裂傷の"
+    "ja": "鋭い"
   },
   "affix.zenith:sword/attribute/lacerating.suffix": {
     "en": "of Surgical Precision",
     "en_changed": false,
-    "ja": "外科的精密さの"
+    "ja": "一撃必殺の"
   },
   "affix.zenith:sword/attribute/piercing": {
     "en": "Piercing",
     "en_changed": false,
-    "ja": "貫通の"
+    "ja": "貫通する"
   },
   "affix.zenith:sword/attribute/piercing.suffix": {
     "en": "of the Sunderer",
     "en_changed": false,
-    "ja": "引き裂く者の"
+    "ja": "肉斬骨断の"
   },
   "affix.zenith:sword/attribute/spellbreaking": {
     "en": "Spellbreaking",
     "en_changed": false,
-    "ja": "呪文破りの"
+    "ja": "魔法を解く"
   },
   "affix.zenith:sword/attribute/spellbreaking.suffix": {
     "en": "of the Petricite Golem",
     "en_changed": false,
-    "ja": "ペトリサイトゴーレムの"
+    "ja": "分解の"
   },
   "affix.zenith:sword/attribute/vampiric": {
     "en": "Vampiric",
     "en_changed": false,
-    "ja": "吸血の"
+    "ja": "血に飢えた"
   },
   "affix.zenith:sword/attribute/vampiric.suffix": {
     "en": "of Bloodletting",
     "en_changed": false,
-    "ja": "瀉血の"
+    "ja": "吸魂の"
   },
   "affix.zenith:sword/attribute/violent": {
     "en": "Violent",
     "en_changed": false,
-    "ja": "凶暴な"
+    "ja": "暴力的な"
   },
   "affix.zenith:sword/attribute/violent.suffix": {
     "en": "of Slaying",
     "en_changed": false,
-    "ja": "殺戮の"
+    "ja": "悪逆の"
   },
   "affix.zenith:sword/mob_effect/elusive": {
     "en": "Elusive",
     "en_changed": false,
-    "ja": "捉えどころのない"
+    "ja": "自由自在な"
   },
   "affix.zenith:sword/mob_effect/elusive.suffix": {
     "en": "of Evasion",
     "en_changed": false,
-    "ja": "回避の"
+    "ja": "神出鬼没の"
   },
   "affix.zenith:sword/mob_effect/sophisticated": {
     "en": "Sophisticated",
@@ -1517,67 +1517,67 @@
   "affix.zenith:sword/mob_effect/sophisticated.suffix": {
     "en": "of the Ancient Library",
     "en_changed": false,
-    "ja": "古の図書館の"
+    "ja": "温故知新の"
   },
   "affix.zenith:sword/mob_effect/weakening": {
     "en": "Weakening",
     "en_changed": false,
-    "ja": "弱体化の"
+    "ja": "弱体化する"
   },
   "affix.zenith:sword/mob_effect/weakening.suffix": {
     "en": "of Weakness",
     "en_changed": false,
-    "ja": "弱体化の"
+    "ja": "冥土の"
   },
   "affix.zenith:sword/special/festive": {
     "en": "Festive",
     "en_changed": false,
-    "ja": "祝祭の"
+    "ja": "ウキウキする"
   },
   "affix.zenith:sword/special/festive.desc": {
     "en": "Slain enemies have a %s%% chance to be a Loot Piñata",
     "en_changed": false,
-    "ja": "倒した敵は%s%%の確率で戦利品ピニャータになる"
+    "ja": "敵を倒すと%s%%の確率でピニャータの戦利品が手に入ります。"
   },
   "affix.zenith:sword/special/festive.suffix": {
     "en": "of Partying",
     "en_changed": false,
-    "ja": "宴の"
+    "ja": "祝祭の"
   },
   "affix.zenith:sword/special/thunderstruck": {
     "en": "Thunderstruck",
     "en_changed": false,
-    "ja": "落雷の"
+    "ja": "轟く"
   },
   "affix.zenith:sword/special/thunderstruck.desc": {
     "en": "Your attacks deal %s damage to nearby enemies.",
     "en_changed": false,
-    "ja": "あなたの攻撃は周囲の敵に%sダメージを与える。"
+    "ja": "周囲の敵に%sダメージを与えます。"
   },
   "affix.zenith:sword/special/thunderstruck.suffix": {
     "en": "of the Storm",
     "en_changed": false,
-    "ja": "嵐の"
+    "ja": "衝撃の"
   },
   "affix.zenith:telepathic": {
     "en": "Telepathic",
     "en_changed": false,
-    "ja": "テレパシーの"
+    "ja": "引き寄せる"
   },
   "affix.zenith:telepathic.desc.tool": {
     "en": "Block drops will teleport to you.",
     "en_changed": false,
-    "ja": "ブロックのドロップ品はあなたの元へ瞬間移動する。"
+    "ja": "モブドロップが自分にテレポートしてきます。"
   },
   "affix.zenith:telepathic.desc.weapon": {
     "en": "Mob drops will teleport to you.",
     "en_changed": false,
-    "ja": "モブのドロップ品はあなたの元へ瞬間移動する。"
+    "ja": "モブドロップが自分にテレポートしてきます。"
   },
   "affix.zenith:telepathic.suffix": {
     "en": "of Space and Time",
     "en_changed": false,
-    "ja": "時空の"
+    "ja": "念動力の"
   },
   "block.reeds": {
     "en": "Sugar Cane",
@@ -1587,152 +1587,152 @@
   "block.zenith.augmenting_table": {
     "en": "Augmenting Table",
     "en_changed": false,
-    "ja": "拡張台"
+    "ja": "補強テーブル"
   },
   "block.zenith.augmenting_table.desc": {
     "en": "Uses Sigils of Enhancement to augment individual affixes",
     "en_changed": false,
-    "ja": "強化のシジルを使用して個々の特性を拡張する"
+    "ja": "それぞれの称号を強化の紋章を使用し強化する。"
   },
   "block.zenith.beeshelf": {
     "en": "Beeshelf",
     "en_changed": false,
-    "ja": "ビーシェルフ"
+    "ja": "蜂の本棚"
   },
   "block.zenith.blazing_hellshelf": {
     "en": "Blazing Hellshelf",
     "en_changed": false,
-    "ja": "燃え盛るヘルシェルフ"
+    "ja": "燃える地獄の本棚"
   },
   "block.zenith.boss_spawner": {
     "en": "Boss Spawner",
     "en_changed": false,
-    "ja": "ボス・スポナー"
+    "ja": "ボススポナー"
   },
   "block.zenith.crystal_seashelf": {
     "en": "Crystalline Seashelf",
     "en_changed": false,
-    "ja": "結晶のシーシェルフ"
+    "ja": "澄んだ海の本棚"
   },
   "block.zenith.deepshelf": {
     "en": "Deepshelf",
     "en_changed": false,
-    "ja": "ディープシェルフ"
+    "ja": "深淵の本棚"
   },
   "block.zenith.dormant_deepshelf": {
     "en": "Dormant Deepshelf",
     "en_changed": false,
-    "ja": "休眠中のディープシェルフ"
+    "ja": "休眠する深淵の本棚"
   },
   "block.zenith.draconic_endshelf": {
     "en": "Draconic Endshelf",
     "en_changed": false,
-    "ja": "ドラコニック・エンドシェルフ"
+    "ja": "竜のエンドの本棚"
   },
   "block.zenith.echoing_deepshelf": {
     "en": "Echoing Deepshelf",
     "en_changed": false,
-    "ja": "反響するディープシェルフ"
+    "ja": "反響する深淵の本棚"
   },
   "block.zenith.echoing_sculkshelf": {
     "en": "Echoing Sculkshelf",
     "en_changed": false,
-    "ja": "反響するスカルクシェルフ"
+    "ja": "反響するスカルクの本棚"
   },
   "block.zenith.ender_library": {
     "en": "Library of Alexandria",
     "en_changed": false,
-    "ja": "アレクサンドリアの図書館"
+    "ja": "アレクサンドリア書庫"
   },
   "block.zenith.endshelf": {
     "en": "Endshelf",
     "en_changed": false,
-    "ja": "エンドシェルフ"
+    "ja": "エンドの本棚"
   },
   "block.zenith.filtering_shelf": {
     "en": "Seashelf of Aquatic Filtration",
     "en_changed": false,
-    "ja": "水生濾過のシーシェルフ"
+    "ja": "水生濾過の海の本棚"
   },
   "block.zenith.gem_cutting_table": {
     "en": "Gem Cutting Table",
     "en_changed": false,
-    "ja": "宝石研磨台"
+    "ja": "ジェム加工台"
   },
   "block.zenith.gem_cutting_table.desc": {
     "en": "Uses Gem Dust and Rarity Materials to upgrade Gems",
     "en_changed": false,
-    "ja": "宝石の粉とレアリティ素材を使用して宝石をアップグレードする"
+    "ja": "ジェムの粉とレアリティ素材を使ってジェムをアップグレードします"
   },
   "block.zenith.glowing_hellshelf": {
     "en": "Glowing Hellshelf",
     "en_changed": false,
-    "ja": "光り輝くヘルシェルフ"
+    "ja": "輝く地獄の本棚"
   },
   "block.zenith.heart_seashelf": {
     "en": "Heart-Forged Seashelf",
     "en_changed": false,
-    "ja": "心鍛えのシーシェルフ"
+    "ja": "心宿る海の本棚"
   },
   "block.zenith.hellshelf": {
     "en": "Hellshelf",
     "en_changed": false,
-    "ja": "ヘルシェルフ"
+    "ja": "地獄の本棚"
   },
   "block.zenith.infused_endshelf": {
     "en": "Infused Endshelf",
     "en_changed": false,
-    "ja": "注入されしエンドシェルフ"
+    "ja": "注入されたエンドの本棚"
   },
   "block.zenith.infused_hellshelf": {
     "en": "Infused Hellshelf",
     "en_changed": false,
-    "ja": "注入されしヘルシェルフ"
+    "ja": "注入された地獄の本棚"
   },
   "block.zenith.infused_seashelf": {
     "en": "Infused Seashelf",
     "en_changed": false,
-    "ja": "注入されしシーシェルフ"
+    "ja": "注入された海の本棚"
   },
   "block.zenith.library": {
     "en": "Enchantment Library",
     "en_changed": false,
-    "ja": "エンチャントライブラリ"
+    "ja": "エンチャント書庫"
   },
   "block.zenith.melonshelf": {
     "en": "Melonshelf",
     "en_changed": false,
-    "ja": "メロンシェルフ"
+    "ja": "スイカの本棚"
   },
   "block.zenith.pearl_endshelf": {
     "en": "Pearlescent Endshelf",
     "en_changed": false,
-    "ja": "真珠光沢のエンドシェルフ"
+    "ja": "真珠輝くエンドの本棚"
   },
   "block.zenith.rectifier": {
     "en": "Shelf of Seabound Rectification",
     "en_changed": false,
-    "ja": "海の精製のシェルフ"
+    "ja": "調和する海の本棚"
   },
   "block.zenith.rectifier_t2": {
     "en": "Shelf of Hellbound Rectification",
     "en_changed": false,
-    "ja": "地獄の精製のシェルフ"
+    "ja": "調和する地獄の本棚"
   },
   "block.zenith.rectifier_t3": {
     "en": "Shelf of End-Fused Rectification",
     "en_changed": false,
-    "ja": "エンド融合精製のシェルフ"
+    "ja": "調和するエンドの本棚"
   },
   "block.zenith.reforging_table": {
     "en": "Reforging Table",
     "en_changed": false,
-    "ja": "リフォージ台"
+    "ja": "再鍛造テーブル"
   },
   "block.zenith.reforging_table.desc": {
     "en": "Uses Sigils of Rebirth and Rarity Materials to reforge items",
     "en_changed": false,
-    "ja": "再生のシジルとレアリティ素材を使用してアイテムをリフォージする"
+    "ja": "再誕の紋章とレアリティ素材を使用してアイテムを再鍛造します"
   },
   "block.zenith.reforging_table.desc2": {
     "en": "Max Rarity: %s",
@@ -1742,92 +1742,92 @@
   "block.zenith.salvaging_table": {
     "en": "Salvaging Table",
     "en_changed": false,
-    "ja": "サルベージ台"
+    "ja": "解体作業台"
   },
   "block.zenith.salvaging_table.desc": {
     "en": "Breaks down Affix Items into Rarity Materials",
     "en_changed": false,
-    "ja": "特性アイテムを分解してレアリティ素材にする"
+    "ja": "称号付きアイテムを解体してレアリティ素材を取得します"
   },
   "block.zenith.seashelf": {
     "en": "Seashelf",
     "en_changed": false,
-    "ja": "シーシェルフ"
+    "ja": "海の本棚"
   },
   "block.zenith.sightshelf": {
     "en": "Hellshelf of Sight",
     "en_changed": false,
-    "ja": "千里眼のヘルシェルフ"
+    "ja": "展望の地獄の本棚"
   },
   "block.zenith.sightshelf_t2": {
     "en": "Hellshelf of Masterful Sight",
     "en_changed": false,
-    "ja": "達人の千里眼のヘルシェルフ"
+    "ja": "達観の地獄の本棚"
   },
   "block.zenith.simple_reforging_table": {
     "en": "Simple Reforging Table",
     "en_changed": false,
-    "ja": "簡易リフォージ台"
+    "ja": "簡易再鍛造テーブル"
   },
   "block.zenith.soul_touched_deepshelf": {
     "en": "Soul-Touched Deepshelf",
     "en_changed": false,
-    "ja": "魂に触れしディープシェルフ"
+    "ja": "魂宿る深淵の本棚"
   },
   "block.zenith.soul_touched_sculkshelf": {
     "en": "Soul-Touched Sculkshelf",
     "en_changed": false,
-    "ja": "魂に触れしスカルクシェルフ"
+    "ja": "魂宿るスカルクの本棚"
   },
   "block.zenith.stoneshelf": {
     "en": "Stoneshelf",
     "en_changed": false,
-    "ja": "ストーンシェルフ"
+    "ja": "石の本棚"
   },
   "block.zenith.treasure_shelf": {
     "en": "Deepshelf of Arcane Treasures",
     "en_changed": false,
-    "ja": "秘術の秘宝のディープシェルフ"
+    "ja": "秘宝の深淵の本棚"
   },
   "bonus.zenith:all_stats.desc": {
     "en": "+%s%% to All Stats",
     "en_changed": false,
-    "ja": "全ステータス+%s%%"
+    "ja": "すべてのステータスを+%s%%。"
   },
   "bonus.zenith:bloody_arrow.desc": {
     "en": "When firing, you lose %s%% Max Health and deal %s%% damage. %s",
     "en_changed": false,
-    "ja": "発射時、最大HPの%s%%を失い、%s%%のダメージを与える。%s"
+    "ja": "発射時、最大体力を%s%%失い、%s%%のダメージを与える。 %s"
   },
   "bonus.zenith:durability.desc": {
     "en": "Ignores %s%% of durability damage",
     "en_changed": false,
-    "ja": "耐久値ダメージの%s%%を無視する"
+    "ja": "%s%%の耐久力ダメージを無視します。"
   },
   "bonus.zenith:enchantment.desc": {
     "en": "+%s %s to %s",
     "en_changed": false,
-    "ja": "%sに+%s %s"
+    "ja": "+%s%sの %s"
   },
   "bonus.zenith:enchantment.desc.global": {
     "en": "+%s %s to all existing enchantments",
     "en_changed": false,
-    "ja": "既存の全エンチャントに+%s %s"
+    "ja": "すべてのエンチャントに+%s%s加算する"
   },
   "bonus.zenith:enchantment.desc.mustExist": {
     "en": "+%s %s to existing %s",
     "en_changed": false,
-    "ja": "既存の%sに+%s %s"
+    "ja": "+%s%s %sを加算する"
   },
   "bonus.zenith:leech_block.desc": {
     "en": "Blocking an attack heals you for %s%% of the damage. %s",
     "en_changed": false,
-    "ja": "攻撃をブロックすると、そのダメージの%s%%分回復する。%s"
+    "ja": "攻撃をブロックすると、ダメージの%s%%回復する。 %s"
   },
   "bonus.zenith:mageslayer.desc": {
     "en": "Ignore %s%% of magic damage and heal for the same amount.",
     "en_changed": false,
-    "ja": "魔法ダメージの%s%%を無視し、同量分回復する。"
+    "ja": "魔法ダメージの%s%%を無視し、同量の回復を行う。"
   },
   "bonus.zenith:multi_attr.desc.and": {
     "en": "%s and %s",
@@ -1837,67 +1837,67 @@
   "bonus.zenith:multi_attr.desc.and_but": {
     "en": "%s and %s, but %s",
     "en_changed": false,
-    "ja": "%sと%s、ただし%s"
+    "ja": "%sと%s、代わりに%s"
   },
   "bonus.zenith:multi_attr.desc.but_and": {
     "en": "%s, but %s and %s",
     "en_changed": false,
-    "ja": "%s、ただし%sと%s"
+    "ja": "%s、代わりに%sと%s"
   },
   "bonus.zenith:twilight_fortification.desc": {
     "en": "Taking damage has a %s%% chance to fortify you with Twilight Shields. %s",
     "en_changed": false,
-    "ja": "ダメージを受けると%s%%の確率で「トワイライトシールド」を得る。%s"
+    "ja": "ダメージを受けると、%s%の確率でTwilight Shieldsを付与する。 %s"
   },
   "bonus.zenith:twilight_ore_magnet.desc": {
     "en": "Can be used as an Ore Magnet, costing an extra %s durability.",
     "en_changed": false,
-    "ja": "鉱石マグネットとして使用でき、追加で耐久値%sを消費する。"
+    "ja": "鉱石磁石として使用可能だが、追加で%sの耐久力を消費します。"
   },
   "bonus.zenith:twilight_treasure_goblin.desc": {
     "en": "Attacking an entity has a %s%% chance to summon a Treasure Goblin. %s",
     "en_changed": false,
-    "ja": "エンティティを攻撃すると%s%%の確率でトレジャーゴブリンを召喚する。%s"
+    "ja": "エンティティを攻撃すると、%s%% の確率でトレジャーゴブリンを召喚する。 %s"
   },
   "book.zenith.landing": {
     "en": "Welcome to the world of Zenith, the $(l)unofficial$() Apotheosis port.$(br2)Zenith is organized into $(#8080FF)Modules$(), and so is the content of this book.$(br2)Disabled modules are hidden.",
     "en_changed": false,
-    "ja": "ゼニスの世界へようこそ。これは$(l)非公式の$()アポセオシス移植版だ。$(br2)ゼニスは$(#8080FF)モジュール$()ごとに整理されており、この本の内容もそれに準じている。$(br2)無効化されたモジュールは非表示になる。"
+    "ja": "Zenithの世界へようこそ。これはApotheosisの$(l)非公式$()移植版です。$(br2)Zenithは$(#8080FF)モジュール$()で構成されており、本書の内容も同様です。$(br2)無効化されたモジュールは非表示になります。"
   },
   "book.zenith.name": {
     "en": "Chronicle of Shadows (Zenith Guide Book)",
     "en_changed": false,
-    "ja": "影の年代記（ゼニスガイドブック）"
+    "ja": "影の年代記（Zenithガイドブック）"
   },
   "book.zenith.subtitle": {
     "en": "Guide to Zenith",
     "en_changed": false,
-    "ja": "ゼニスの手引き"
+    "ja": "Zenithへの道しるべ"
   },
   "button.zenith.augmenting.max_level": {
     "en": "Already Max Level",
     "en_changed": false,
-    "ja": "既に最大レベル"
+    "ja": "すでに最大レベル"
   },
   "button.zenith.augmenting.no_alternatives": {
     "en": "No Alternative Affixes",
     "en_changed": false,
-    "ja": "代替特性なし"
+    "ja": "代わりの称号がありません。"
   },
   "button.zenith.augmenting.no_selection": {
     "en": "No Affix Selected",
     "en_changed": false,
-    "ja": "特性が選択されていません"
+    "ja": "称号は選択されていません。"
   },
   "button.zenith.augmenting.reroll": {
     "en": "Reroll Selected Affix",
     "en_changed": false,
-    "ja": "選択した特性を再抽選"
+    "ja": "選択した称号をリロールする"
   },
   "button.zenith.augmenting.upgrade": {
     "en": "Upgrade Selected Affix",
     "en_changed": false,
-    "ja": "選択した特性をアップグレード"
+    "ja": "選択した称号をアップグレード"
   },
   "button.zenith.augmenting.upgrade.cost": {
     "en": "Cost: %sx %s",
@@ -1917,17 +1917,17 @@
   "button.zenith.salvage": {
     "en": "Salvage Items",
     "en_changed": false,
-    "ja": "アイテムをサルベージ"
+    "ja": "解体アイテム"
   },
   "button.zenith.upgrade": {
     "en": "Upgrade Gem",
     "en_changed": false,
-    "ja": "宝石をアップグレード"
+    "ja": "ジェムをアップグレードする"
   },
   "button.zenith.upgrade.no": {
     "en": "Missing Inputs",
     "en_changed": false,
-    "ja": "素材が不足しています"
+    "ja": "入力がありません"
   },
   "comment_id": {
     "en": "/Emi",
@@ -1937,67 +1937,67 @@
   "config.jade.plugin_zenith.adventure": {
     "en": "Zenith Adventure Module",
     "en_changed": false,
-    "ja": "ゼニス・アドベンチャーモジュール"
+    "ja": "ゼニス アドベンチャー モジュール"
   },
   "config.jade.plugin_zenith.ench": {
     "en": "Zenith Enchantment Module",
     "en_changed": false,
-    "ja": "ゼニス・エンチャントモジュール"
+    "ja": "ゼニスエンチャモジュール"
   },
   "config.jade.plugin_zenith.spawner": {
     "en": "Zenith Spawner Module",
     "en_changed": false,
-    "ja": "ゼニス・スポナーモジュール"
+    "ja": "ゼニススポナーモジュール"
   },
   "container.zenith.reforge": {
     "en": "Reforge",
     "en_changed": false,
-    "ja": "リフォージ"
+    "ja": "再鍛造"
   },
   "container.zenith.salvage": {
     "en": "Salvage",
     "en_changed": false,
-    "ja": "サルベージ"
+    "ja": "解体"
   },
   "death.attack.zenith.execute": {
     "en": "%s was executed by %s",
     "en_changed": false,
-    "ja": "%s は %s に処刑された"
+    "ja": "%sは%sに殺された"
   },
   "death.attack.zenith.execute.item": {
     "en": "%s was executed by %s using %s",
     "en_changed": false,
-    "ja": "%s は %s に %s で処刑された"
+    "ja": "%sは%s%sを使用し殺された"
   },
   "death.attack.zenith:corrupted": {
     "en": "%s was drained by a corrupted enchantment.",
     "en_changed": false,
-    "ja": "%s は汚染されたエンチャントに生命力を吸われた。"
+    "ja": "%sは破損したエンチャントによって力尽きた"
   },
   "death.attack.zenith:corrupted.player": {
     "en": "%s was corrupted by %s.",
     "en_changed": false,
-    "ja": "%s は %s に汚染された。"
+    "ja": "%sは%s によって破損された"
   },
   "death.attack.zenith:execute": {
     "en": "%s was executed.",
     "en_changed": false,
-    "ja": "%s は処刑された。"
+    "ja": "%sは殺された"
   },
   "death.attack.zenith:execute.player": {
     "en": "%s was executed by %s.",
     "en_changed": false,
-    "ja": "%s は %s に処刑された。"
+    "ja": "%sは%sに殺された."
   },
   "death.attack.zenith:psychic": {
     "en": "%s was slain by a reflection.",
     "en_changed": false,
-    "ja": "%s は反射によって倒された。"
+    "ja": "%sは反射で殺された"
   },
   "death.attack.zenith:psychic.player": {
     "en": "%s attack was reflected by %s.",
     "en_changed": false,
-    "ja": "%s の攻撃は %s に反射された。"
+    "ja": "%sの攻撃は%sに反射された"
   },
   "emi.category.zenith.enchanting": {
     "en": "Enchanting",
@@ -2617,22 +2617,22 @@
   "enchantment.zenith.bane_of_illagers": {
     "en": "Bane of Illagers",
     "en_changed": false,
-    "ja": "イルアジャー特効"
+    "ja": "イリジャー特攻"
   },
   "enchantment.zenith.bane_of_illagers.desc": {
     "en": "Illagers take increased damage.",
     "en_changed": false,
-    "ja": "イルアジャーへのダメージが増加する。"
+    "ja": "イリジャーへのダメージが増加する。"
   },
   "enchantment.zenith.berserkers_fury": {
     "en": "Berserker's Fury",
     "en_changed": false,
-    "ja": "バーサーカーの怒り"
+    "ja": "狂戦士の怒り"
   },
   "enchantment.zenith.berserkers_fury.desc": {
     "en": "Become enraged when taking damage. [⌛ 0:45]",
     "en_changed": false,
-    "ja": "ダメージを受けると激昂する。[⌛ 0:45]"
+    "ja": "ダメージを受けると怒り狂う。 [⌛ 0:45]"
   },
   "enchantment.zenith.capturing": {
     "en": "Capturing",
@@ -2642,7 +2642,7 @@
   "enchantment.zenith.capturing.desc": {
     "en": "Makes mobs have a chance to drop their spawn egg.",
     "en_changed": false,
-    "ja": "モブが確率でスポーンエッグをドロップするようになる。"
+    "ja": "モブがスポーンエッグを落とす可能性があります"
   },
   "enchantment.zenith.chainsaw": {
     "en": "Chainsaw",
@@ -2652,37 +2652,37 @@
   "enchantment.zenith.chainsaw.desc": {
     "en": "Trees will be annihilated.",
     "en_changed": false,
-    "ja": "樹木を一瞬で伐採する。"
+    "ja": "樹木を一括破壊できる。"
   },
   "enchantment.zenith.chromatic": {
     "en": "Chromatic Aberration",
     "en_changed": false,
-    "ja": "色収差"
+    "ja": "玉虫色"
   },
   "enchantment.zenith.chromatic.desc": {
     "en": "Sheared wool will be changed to a random color.",
     "en_changed": false,
-    "ja": "刈り取った羊毛がランダムな色に変化する。"
+    "ja": "刈り取られた羊毛はランダムな色に変わる。"
   },
   "enchantment.zenith.crescendo": {
     "en": "Crescendo of Bolts",
     "en_changed": false,
-    "ja": "ボルトのクレッシェンド"
+    "ja": "クレッシェンド"
   },
   "enchantment.zenith.crescendo.desc": {
     "en": "Your crossbow may be fired additional times per reload.",
     "en_changed": false,
-    "ja": "クロスボウが1回のリロードで追加発射できることがある。"
+    "ja": "クロスボウを発射時に一定確率で追加の矢が増える。"
   },
   "enchantment.zenith.earths_boon": {
     "en": "Boon of the Earth",
     "en_changed": false,
-    "ja": "大地の恵み"
+    "ja": "大地の恩恵"
   },
   "enchantment.zenith.earths_boon.desc": {
     "en": "Ores may be found when mining stone.",
     "en_changed": false,
-    "ja": "石を採掘すると鉱石が見つかることがある。"
+    "ja": "石を採掘した時に一定確率で鉱石がドロップする。"
   },
   "enchantment.zenith.endless_quiver": {
     "en": "Endless Quiver",
@@ -2692,7 +2692,7 @@
   "enchantment.zenith.endless_quiver.desc": {
     "en": "Makes all arrows infinite.",
     "en_changed": false,
-    "ja": "全ての矢が無限になる。"
+    "ja": "全ての矢を無限にする。"
   },
   "enchantment.zenith.exploitation": {
     "en": "Worker Exploitation",
@@ -2702,17 +2702,17 @@
   "enchantment.zenith.exploitation.desc": {
     "en": "Wool received is doubled, but the sheep takes damage.",
     "en_changed": false,
-    "ja": "得られる羊毛が2倍になるが、羊がダメージを受ける。"
+    "ja": "羊毛の回収量は2倍になるが、羊はダメージを受ける。"
   },
   "enchantment.zenith.growth_serum": {
     "en": "Growth Serum",
     "en_changed": false,
-    "ja": "成長血清"
+    "ja": "成長促進"
   },
   "enchantment.zenith.growth_serum.desc": {
     "en": "Sheep have a 50% chance to instantly regrow their wool.",
     "en_changed": false,
-    "ja": "羊は50%の確率で羊毛が即座に再生する。"
+    "ja": "羊毛が50%の確率で即座に再生する。"
   },
   "enchantment.zenith.icy_thorns": {
     "en": "Icy Thorns",
@@ -2722,7 +2722,7 @@
   "enchantment.zenith.icy_thorns.desc": {
     "en": "Slows attackers.",
     "en_changed": false,
-    "ja": "攻撃者を鈍足化する。"
+    "ja": "攻撃者の動きを鈍らせます。"
   },
   "enchantment.zenith.infusion": {
     "en": "Infusion",
@@ -2732,67 +2732,67 @@
   "enchantment.zenith.infusion.desc": {
     "en": "Placeholder for Enchantment Crafting",
     "en_changed": false,
-    "ja": "エンチャントクラフトのプレースホルダー"
+    "ja": "エンチャントクラフト用のプレースホルダー"
   },
   "enchantment.zenith.knowledge": {
     "en": "Knowledge of the Ages",
     "en_changed": false,
-    "ja": "時代の叡智"
+    "ja": "温故知新"
   },
   "enchantment.zenith.knowledge.desc": {
     "en": "Enemy drops are directly converted to experience.",
     "en_changed": false,
-    "ja": "敵のドロップ品が直接経験値に変換される。"
+    "ja": "敵のドロップは経験値に変換される。"
   },
   "enchantment.zenith.life_mending": {
     "en": "Life-Mending",
     "en_changed": false,
-    "ja": "生命修繕"
+    "ja": "命の修復"
   },
   "enchantment.zenith.life_mending.desc": {
     "en": "Consumes received healing to repair items.",
     "en_changed": false,
-    "ja": "受けた回復量を消費してアイテムを修理する。"
+    "ja": "たまに自身のライフを消費して装備を修繕する。"
   },
   "enchantment.zenith.miners_fervor": {
     "en": "Miner's Fervor",
     "en_changed": false,
-    "ja": "採掘者の熱情"
+    "ja": "鉱夫の熱意"
   },
   "enchantment.zenith.miners_fervor.desc": {
     "en": "You will mine very fast, but never instantly.",
     "en_changed": false,
-    "ja": "採掘速度が非常に速くなるが、即座には破壊できない。"
+    "ja": "採掘速度が高速になるが、即座には採掘されません。"
   },
   "enchantment.zenith.natures_blessing": {
     "en": "Nature's Blessing",
     "en_changed": false,
-    "ja": "自然の祝福"
+    "ja": "自然の恩恵"
   },
   "enchantment.zenith.natures_blessing.desc": {
     "en": "Hoes may be used to bonemeal crops.",
     "en_changed": false,
-    "ja": "クワで作物に骨粉を使用できるようになる。"
+    "ja": "クワを骨粉として使うことができる"
   },
   "enchantment.zenith.obliteration": {
     "en": "Obliteration",
     "en_changed": false,
-    "ja": "消滅"
+    "ja": "細断"
   },
   "enchantment.zenith.obliteration.desc": {
     "en": "Allows anvils to split single enchantments from books they fall upon.",
     "en_changed": false,
-    "ja": "金床が、落下してきた本からエンチャントを1つ分離できるようになる。"
+    "ja": "高いレベルのエンチャント本の上に金床を落とすことで2つの低レベルエンチャント本に分解できる。"
   },
   "enchantment.zenith.rebounding": {
     "en": "Rebounding",
     "en_changed": false,
-    "ja": "跳ね返し"
+    "ja": "反発"
   },
   "enchantment.zenith.rebounding.desc": {
     "en": "Melee attackers may find themselves much further away.",
     "en_changed": false,
-    "ja": "近接攻撃者が大きく吹き飛ばされることがある。"
+    "ja": "近接攻撃を放った相手を数ブロック分だけ跳ね飛ばす。"
   },
   "enchantment.zenith.reflective": {
     "en": "Reflective Defenses",
@@ -2802,17 +2802,17 @@
   "enchantment.zenith.reflective.desc": {
     "en": "Blocked attacks may harm the attacker.",
     "en_changed": false,
-    "ja": "ブロックした攻撃が攻撃者を傷つけることがある。"
+    "ja": "ブロックした攻撃は、攻撃者にダメージを与える可能性がある。"
   },
   "enchantment.zenith.scavenger": {
     "en": "Scavenger",
     "en_changed": false,
-    "ja": "屍あさり"
+    "ja": "ゴミあさり"
   },
   "enchantment.zenith.scavenger.desc": {
     "en": "Mobs killed may roll their loot tables twice.",
     "en_changed": false,
-    "ja": "倒したモブのドロップ抽選が2回行われることがある。"
+    "ja": "Mobを倒した時のドロップ抽選が一定確率で2回になる。"
   },
   "enchantment.zenith.shield_bash": {
     "en": "Shield Bash",
@@ -2822,17 +2822,17 @@
   "enchantment.zenith.shield_bash.desc": {
     "en": "Empowers damage done by shields.",
     "en_changed": false,
-    "ja": "盾によるダメージを強化する。"
+    "ja": "シールドによるダメージを強化する。"
   },
   "enchantment.zenith.spearfishing": {
     "en": "Spearfishing",
     "en_changed": false,
-    "ja": "銛漁"
+    "ja": "モリ突き漁"
   },
   "enchantment.zenith.spearfishing.desc": {
     "en": "Kills with a thrown trident may catch a fish.",
     "en_changed": false,
-    "ja": "投げたトライデントで倒すと魚を釣ることがある。"
+    "ja": "投げたトライデントで魚を釣り上げることがある。"
   },
   "enchantment.zenith.splitting": {
     "en": "Splitting",
@@ -2842,32 +2842,32 @@
   "enchantment.zenith.splitting.desc": {
     "en": "Allows anvils to split multiple enchantments from books they fall upon.",
     "en_changed": false,
-    "ja": "金床が、落下してきた本から複数のエンチャントを分離できるようになる。"
+    "ja": "複数の効果を持つエンチャント本の上に金床を落とすことで個別のエンチャント本に分割できる。"
   },
   "enchantment.zenith.stable_footing": {
     "en": "Stable Footing",
     "en_changed": false,
-    "ja": "安定した足場"
+    "ja": "足場"
   },
   "enchantment.zenith.stable_footing.desc": {
     "en": "Negates the mining speed penalty for flying.",
     "en_changed": false,
-    "ja": "飛行中の採掘速度低下を無効化する。"
+    "ja": "飛行時の採掘速度ペナルティを無効化する。"
   },
   "enchantment.zenith.tempting": {
     "en": "Temptation",
     "en_changed": false,
-    "ja": "誘惑"
+    "ja": "フェロモン"
   },
   "enchantment.zenith.tempting.desc": {
     "en": "Entices nearby farm animals.",
     "en_changed": false,
-    "ja": "周囲の家畜を引き寄せる。"
+    "ja": "アイテムを持っている間、近くの家畜を引き寄せる。"
   },
   "entity.zenith.broadhead_arrow": {
     "en": "Broadhead Arrow",
     "en_changed": false,
-    "ja": "広鏃の矢"
+    "ja": "ブロードヘッドアロー"
   },
   "entity.zenith.explosive_arrow": {
     "en": "Explosive Arrow",
@@ -2892,12 +2892,12 @@
   "forge.swimSpeed": {
     "en": "Swim Speed",
     "en_changed": false,
-    "ja": "遊泳速度"
+    "ja": "泳ぐ速度"
   },
   "gem.zenith:overworld/royalty.bonus.pickaxe": {
     "en": "Breaking Iron Ore has a %s%% chance to drop Raw Gold instead.",
     "en_changed": false,
-    "ja": "鉄鉱石を破壊すると、%s%%の確率で代わりに生の金がドロップする。"
+    "ja": "鉄鉱石を壊すと、%s%%の確率で代わりに金の原石をドロップする。"
   },
   "gem_class.armor": {
     "en": "Armor",
@@ -2912,7 +2912,7 @@
   "gem_class.breaker": {
     "en": "Mining Tools",
     "en_changed": false,
-    "ja": "採掘道具"
+    "ja": "採掘ツール"
   },
   "gem_class.chestplate": {
     "en": "Chestplates",
@@ -2922,7 +2922,7 @@
   "gem_class.core_armor": {
     "en": "Core Armor",
     "en_changed": false,
-    "ja": "コア防具"
+    "ja": "上部アーマー"
   },
   "gem_class.heavy_weapon": {
     "en": "Heavy Weapons",
@@ -2942,7 +2942,7 @@
   "gem_class.light_ranged": {
     "en": "Light or Ranged Weapons",
     "en_changed": false,
-    "ja": "軽量または遠隔武器"
+    "ja": "近接武器または遠距離武器"
   },
   "gem_class.light_weapon": {
     "en": "Light Weapons",
@@ -2952,7 +2952,7 @@
   "gem_class.lower_armor": {
     "en": "Lower Armor",
     "en_changed": false,
-    "ja": "下半身防具"
+    "ja": "下部アーマー"
   },
   "gem_class.melee_weapon": {
     "en": "Melee Weapons",
@@ -2967,7 +2967,7 @@
   "gem_class.ranged_weapon": {
     "en": "Ranged Weapons",
     "en_changed": false,
-    "ja": "遠隔武器"
+    "ja": "遠距離武器"
   },
   "gem_class.shield": {
     "en": "Shields",
@@ -2982,7 +2982,7 @@
   "gem_class.weapon_or_tool": {
     "en": "Weapons or Tools",
     "en_changed": false,
-    "ja": "武器または道具"
+    "ja": "武器またはツール"
   },
   "generic.reachDistance": {
     "en": "Reach Distance",
@@ -2992,27 +2992,27 @@
   "gui.zenith.enchant.arcana": {
     "en": "Arcana",
     "en_changed": false,
-    "ja": "アルケイン"
+    "ja": "アルカナ"
   },
   "gui.zenith.enchant.arcana.desc": {
     "en": " - Ethereal Purity",
     "en_changed": false,
-    "ja": " - 天上の純度"
+    "ja": " - エーテルの純度"
   },
   "gui.zenith.enchant.arcana.desc2": {
     "en": "Makes rare enchantments more common",
     "en_changed": false,
-    "ja": "レアなエンチャントをより出現しやすくする"
+    "ja": "レアエンチャントをコモンにし、"
   },
   "gui.zenith.enchant.arcana.desc3": {
     "en": "and increases the number of enchantments",
     "en_changed": false,
-    "ja": "さらにエンチャントの数を増加させる"
+    "ja": "エンチャントの数を増やす。"
   },
   "gui.zenith.enchant.arcana.desc4": {
     "en": "Base Value: %s%%",
     "en_changed": false,
-    "ja": "基本値: %s%%"
+    "ja": "基準値: %s%%"
   },
   "gui.zenith.enchant.arcana.desc5": {
     "en": "Total Value: %s%%",
@@ -3022,22 +3022,22 @@
   "gui.zenith.enchant.eterna": {
     "en": "Eterna",
     "en_changed": false,
-    "ja": "エターナ"
+    "ja": "エテルナ"
   },
   "gui.zenith.enchant.eterna.desc": {
     "en": " - Magical Energy",
     "en_changed": false,
-    "ja": " - 魔力"
+    "ja": " - 魔法エネルギー"
   },
   "gui.zenith.enchant.eterna.desc2": {
     "en": "Set the max enchanting level",
     "en_changed": false,
-    "ja": "最大エンチャントレベルを設定する"
+    "ja": "エンチャントレベルの上限を設定します"
   },
   "gui.zenith.enchant.eterna.desc3": {
     "en": "Current Value: %s/%s",
     "en_changed": false,
-    "ja": "現在値: %s/%s"
+    "ja": "現在の値: %s/%s"
   },
   "gui.zenith.enchant.quanta": {
     "en": "Quanta",
@@ -3047,52 +3047,52 @@
   "gui.zenith.enchant.quanta.desc": {
     "en": " - Pure Chaos",
     "en_changed": false,
-    "ja": " - 純粋なる混沌"
+    "ja": " - 純粋な混沌"
   },
   "gui.zenith.enchant.quanta.desc2": {
     "en": "Increases underlying randomness",
     "en_changed": false,
-    "ja": "内在するランダム性を増加させる"
+    "ja": "基礎となるランダム性を高めます"
   },
   "gui.zenith.enchant.quanta.desc3": {
     "en": " lessens the negative effects",
     "en_changed": false,
-    "ja": " は負の効果を軽減する"
+    "ja": " 悪影響が軽減される"
   },
   "gui.zenith.enchant.quanta.desc4": {
     "en": "Current Value: %s%%",
     "en_changed": false,
-    "ja": "現在値: %s%%"
+    "ja": "現在の値: %s%%"
   },
   "gui.zenith.enchant.rectification": {
     "en": "Rectification",
     "en_changed": false,
-    "ja": "精製率"
+    "ja": "修正"
   },
   "info.apoth.modifier_disabled": {
     "en": "This Modifier is Disabled",
     "en_changed": false,
-    "ja": "この特性は無効化されています"
+    "ja": "このモディファイアは無効です"
   },
   "info.zenith.affix_item": {
     "en": "Zenith Affix Item",
     "en_changed": false,
-    "ja": "ゼニス特性アイテム"
+    "ja": "Zenith称号付きアイテム"
   },
   "info.zenith.all_available": {
     "en": "View all available enchantments",
     "en_changed": false,
-    "ja": "利用可能な全てのエンチャントを表示"
+    "ja": "利用可能なエンチャントをすべて表示"
   },
   "info.zenith.allows_treasure": {
     "en": " - Allows Treasure Enchantments",
     "en_changed": false,
-    "ja": " - トレジャーエンチャントを許可"
+    "ja": " - お宝エンチャントが可能になる"
   },
   "info.zenith.altar": {
     "en": "The Altar of the Sea is a focus for conversion of enchanted items.\\n\\nTo begin, place one enchanted item on each pillar. Once all items are provided, the altar will drain experience from nearby players.\\nIf experience cannot be drained, white particles will spawn.\\n\\nOnce complete, all items are consumed, and an enchanted book is generated.  Treasure enchantments can be obtained.",
     "en_changed": false,
-    "ja": "海の祭壇は、エンチャント済みアイテムを変換するための祭具である。\\n\\n開始するには、各柱にエンチャント済みアイテムを1つずつ置く。全てのアイテムが揃うと、祭壇は周囲のプレイヤーから経験値を吸い取る。\\n経験値を吸い取れない場合、白いパーティクルが発生する。\\n\\n完了すると全てのアイテムは消費され、エンチャント本が生成される。トレジャーエンチャントを得られることもある。"
+    "ja": "海の祭壇は、エンチャントされたアイテムを変換するための中心となります。\\n\\nまず、エンチャントされたアイテムを1つずつ柱に置きます。 すべてのアイテムが用意されると、祭壇は近くのプレイヤーから経験値を吸収します。\\n経験値を吸収できない場合、白いパーティクルが発生します。\\n\\n完了すると、すべてのアイテムがなくなり、エンチャント本が生成されます。お宝エンチャントが手に入ります。"
   },
   "info.zenith.anvil": {
     "en": "Can be enchanted.",
@@ -3102,27 +3102,27 @@
   "info.zenith.anvil_at": {
     "en": "Forging at Level %s",
     "en_changed": false,
-    "ja": "レベル%sで鍛造中"
+    "ja": "レベルの鍛造 %s"
   },
   "info.zenith.anvil_xp_cost": {
     "en": "Raw XP Cost: %s",
     "en_changed": false,
-    "ja": "純粋な経験値コスト: %s"
+    "ja": "純粋なXPコスト: %s"
   },
   "info.zenith.arcana": {
     "en": " - Arcana: %s%%",
     "en_changed": false,
-    "ja": " - アルケイン: %s%%"
+    "ja": " - アルカナ: %s%%"
   },
   "info.zenith.arcana.p": {
     "en": " - Arcana: +%s%%",
     "en_changed": false,
-    "ja": " - アルケイン: +%s%%"
+    "ja": " - アルカナ: +%s%%"
   },
   "info.zenith.arcana.t": {
     "en": "Arcana: %s%%",
     "en_changed": false,
-    "ja": "アルケイン: %s%%"
+    "ja": "アルカナ: %s%%"
   },
   "info.zenith.arcana_bonus": {
     "en": "Arcane Empowerments",
@@ -3132,37 +3132,37 @@
   "info.zenith.book_range": {
     "en": "Power Range: [%s, %s]",
     "en_changed": false,
-    "ja": "威力範囲: [%s, %s]"
+    "ja": "出力範囲: [%s, %s]"
   },
   "info.zenith.boots_tome": {
     "en": "Accepts boot enchantments",
     "en_changed": false,
-    "ja": "靴のエンチャントを受け付ける"
+    "ja": "ブーツのエンチャントを受け付けます。"
   },
   "info.zenith.boss": {
     "en": "%s Zenith Boss",
     "en_changed": false,
-    "ja": "%s ゼニス・ボス"
+    "ja": "%s Zenithボス"
   },
   "info.zenith.boss_item": {
     "en": "Will Drop: %s",
     "en_changed": false,
-    "ja": "ドロップ予定: %s"
+    "ja": "ドロップする: %s"
   },
   "info.zenith.boss_modifiers": {
     "en": "Boss Modifiers:",
     "en_changed": false,
-    "ja": "ボス特性:"
+    "ja": "ボスモディファイア:"
   },
   "info.zenith.boss_spawn": {
     "en": "%s has awoken nearby!",
     "en_changed": false,
-    "ja": "近くで %s が目覚めた！"
+    "ja": "%sが近くで目覚めた!"
   },
   "info.zenith.bow_tome": {
     "en": "Accepts bow enchantments.",
     "en_changed": false,
-    "ja": "弓のエンチャントを受け付ける。"
+    "ja": "弓のエンチャントを受け付けます。"
   },
   "info.zenith.broadhead_arrow": {
     "en": "Bleeding (0:15)",
@@ -3172,42 +3172,42 @@
   "info.zenith.capturing": {
     "en": "The capturing enchantment gives monsters a chance to drop their spawn egg.\\n \\nDrop Rate: 0.4%% per level",
     "en_changed": false,
-    "ja": "「捕獲」エンチャントは、モンスターに確率でスポーンエッグをドロップさせる。\\n \\nドロップ率: レベルごとに0.4%%"
+    "ja": "捕獲エンチャントはモンスターを捕獲してスポーンエッグをドロップする可能性を付与する。\\n \\nドロップ率:0.4%%/レベル"
   },
   "info.zenith.chestplate_tome": {
     "en": "Accepts chestplate enchantments.",
     "en_changed": false,
-    "ja": "胸当てのエンチャントを受け付ける。"
+    "ja": "チェストプレートのエンチャントを受け付けます。"
   },
   "info.zenith.clues": {
     "en": " - Enchanting Clues: %s",
     "en_changed": false,
-    "ja": " - エンチャントの手がかり: %s"
+    "ja": " - エンチャントのヒント: %s"
   },
   "info.zenith.clues.p": {
     "en": " - Enchanting Clues: +%s",
     "en_changed": false,
-    "ja": " - エンチャントの手がかり: +%s"
+    "ja": " - エンチャントのヒント: +%s"
   },
   "info.zenith.clues.t": {
     "en": "Enchanting Clues: %s",
     "en_changed": false,
-    "ja": "エンチャントの手がかり: %s"
+    "ja": "エンチャントのヒント: %s"
   },
   "info.zenith.cobweb": {
     "en": "Can be used to remove enchantments.",
     "en_changed": false,
-    "ja": "エンチャントを除去するために使用できる。"
+    "ja": "エンチャントの除去に使用できる。"
   },
   "info.zenith.containedentity": {
     "en": "Held Entity: %s",
     "en_changed": false,
-    "ja": "保持中のエンティティ: %s"
+    "ja": "保有エンティティ: %s"
   },
   "info.zenith.corrupted": {
     "en": "Corrupted",
     "en_changed": false,
-    "ja": "汚染された"
+    "ja": "呪い"
   },
   "info.zenith.discoverable": {
     "en": "Discoverable",
@@ -3222,17 +3222,17 @@
   "info.zenith.ench_at": {
     "en": "Enchanting at Level %s",
     "en_changed": false,
-    "ja": "レベル%sでエンチャント中"
+    "ja": "%sレベルエンチャント"
   },
   "info.zenith.ench_bonus": {
     "en": "Enchantability Bonus: %s%%",
     "en_changed": false,
-    "ja": "エンチャント適性ボーナス: %s%%"
+    "ja": "エンチャント可能性ボーナス: %s%%"
   },
   "info.zenith.ench_power": {
     "en": "Provides %s enchanting power.",
     "en_changed": false,
-    "ja": "エンチャント威力を%s提供する。"
+    "ja": "エンチャント出力を%s与える。"
   },
   "info.zenith.ench_stats": {
     "en": "Enchanting Stats:",
@@ -3242,12 +3242,12 @@
   "info.zenith.enchanting": {
     "en": "Enchanting tables can now exceed 30 levels.  Some enchantments may only show up past level 30.",
     "en_changed": false,
-    "ja": "エンチャントテーブルは今やレベル30を超えられる。エンチャントの中にはレベル30を超えないと表示されないものもある。"
+    "ja": "エンチャントテーブルは30レベルを超えられるようになりました。エンチャントによっては、レベル30以上でないと表示されない場合もあります。"
   },
   "info.zenith.enchinfo_chance": {
     "en": "Chance: %s",
     "en_changed": false,
-    "ja": "確率: %s"
+    "ja": "可能性: %s"
   },
   "info.zenith.enchinfo_level": {
     "en": "Level: %s",
@@ -3257,12 +3257,12 @@
   "info.zenith.enchinfo_maxpow": {
     "en": "Max Power: %s",
     "en_changed": false,
-    "ja": "最大威力: %s"
+    "ja": "最大出力: %s"
   },
   "info.zenith.enchinfo_minpow": {
     "en": "Min Power: %s",
     "en_changed": false,
-    "ja": "最小威力: %s"
+    "ja": "最低出力: %s"
   },
   "info.zenith.enchinfo_rarity": {
     "en": "Rarity: %s",
@@ -3282,7 +3282,7 @@
   "info.zenith.ender_lead": {
     "en": "The Ender Lead is an item that can be used to move animals around.  Punch an animal to capture, and right click to release it.  The leash will not work on other types of entities.",
     "en_changed": false,
-    "ja": "エンダー鉛は、動物を移動させるために使用できるアイテムだ。動物を殴ると捕獲し、右クリックで解放する。このリードは他の種類のエンティティには効果がない。"
+    "ja": "エンダーリードは動物を移動させるためのアイテムです。動物をパンチして捕獲し、右クリックでリリースします。この紐は、他のタイプのエンティティには使えません。"
   },
   "info.zenith.ender_lead_left_click": {
     "en": "Punch an animal to capture, and right click to release it. The leash will not work on other types of entities.",
@@ -3292,27 +3292,27 @@
   "info.zenith.eterna": {
     "en": " - Eterna: %s",
     "en_changed": false,
-    "ja": " - エターナ: %s"
+    "ja": " - エテルナ: %s"
   },
   "info.zenith.eterna.p": {
     "en": " - Eterna: +%s (Max %s)",
     "en_changed": false,
-    "ja": " - エターナ: +%s (最大 %s)"
+    "ja": " - エテルナ: +%s (最大 %s)"
   },
   "info.zenith.eterna.t": {
     "en": "Eterna: %s/%s",
     "en_changed": false,
-    "ja": "エターナ: %s/%s"
+    "ja": "エテルナ: %s/%s"
   },
   "info.zenith.eterna_at_least": {
     "en": "Requires at least: %s/%s",
     "en_changed": false,
-    "ja": "最低必要値: %s/%s"
+    "ja": "最低限必要な条件: %s/%s"
   },
   "info.zenith.eterna_at_most": {
     "en": "But no more than: %s/%s",
     "en_changed": false,
-    "ja": "ただし上限: %s/%s"
+    "ja": "だがこれ以上は不可: %s/%s"
   },
   "info.zenith.eterna_exact": {
     "en": "Requires exactly: %s/%s",
@@ -3332,12 +3332,12 @@
   "info.zenith.extraction_tome": {
     "en": "Extracts all of the enchantments from an item.",
     "en_changed": false,
-    "ja": "アイテムから全てのエンチャントを抽出する。"
+    "ja": "アイテムから全てのエンチャントを抽出します。"
   },
   "info.zenith.extraction_tome2": {
     "en": "Does not destroy the item.",
     "en_changed": false,
-    "ja": "アイテムは破壊されない。"
+    "ja": "使用しても元のアイテムは失われません。"
   },
   "info.zenith.filter": {
     "en": "Enchantment Filter:",
@@ -3347,82 +3347,82 @@
   "info.zenith.filtering_shelf": {
     "en": "Insert enchanted books to prevent them from appearing in the table.",
     "en_changed": false,
-    "ja": "エンチャント本を挿入すると、テーブルにそのエンチャントが出現しなくなる。"
+    "ja": "挿入したエンチャントの本がテーブルに表示されないようにします。"
   },
   "info.zenith.filtering_shelf2": {
     "en": "Gains eterna and arcana based on the number of inserted books.",
     "en_changed": false,
-    "ja": "挿入した本の数に応じてエターナとアルケインを得る。"
+    "ja": "挿入した本の数に応じてエテルナとアルカナを増加させます。"
   },
   "info.zenith.fishing_tome": {
     "en": "Accepts fishing pole enchantments.",
     "en_changed": false,
-    "ja": "釣り竿のエンチャントを受け付ける。"
+    "ja": "釣り竿のエンチャントを受け付けます。"
   },
   "info.zenith.gem_crushing": {
     "en": "Gem Dust is obtained by dropping any Zenith Gem the in world, and making an Anvil block fall onto it.",
     "en_changed": false,
-    "ja": "宝石の粉は、ゼニスの宝石をワールドにドロップさせ、その上に金床ブロックを落下させることで入手できる。"
+    "ja": "ジェムの粉はワールドにZenithジェムをドロップし、その上に金床を落下させることで手に入れられます。"
   },
   "info.zenith.gem_expulsion": {
     "en": "Used in a Smithing Table to unsocket Zenith Gems.\n\nThe gems will be destroyed in the process.",
     "en_changed": false,
-    "ja": "鍛冶台でゼニスの宝石を取り外すために使用する。\n\nこの過程で宝石は破壊される。"
+    "ja": "鍛冶台でZenithジェムをソケットから外すのに使用します。\n\nその過程でジェムは破壊されます。"
   },
   "info.zenith.gem_extraction": {
     "en": "Used in a Smithing Table to unsocket Zenith Gems.\n\nThe item will be destroyed in the process.",
     "en_changed": false,
-    "ja": "鍛冶台でゼニスの宝石を取り外すために使用する。\n\nこの過程でアイテムは破壊される。"
+    "ja": "鍛冶台でZenithジェムをソケットから外すのに使用します。\n\nその過程でアイテムは破壊されます。"
   },
   "info.zenith.gui_rectification": {
     "en": "Rectification: %s%%",
     "en_changed": false,
-    "ja": "精製率: %s%%"
+    "ja": "修正: %s%%"
   },
   "info.zenith.helmet_tome": {
     "en": "Accepts helmet enchantments.",
     "en_changed": false,
-    "ja": "兜のエンチャントを受け付ける。"
+    "ja": "ヘルメットのエンチャントを受け付けます。"
   },
   "info.zenith.improved_scrap_tome": {
     "en": "Extracts all of the enchantments from an item.",
     "en_changed": false,
-    "ja": "アイテムから全てのエンチャントを抽出する。"
+    "ja": "アイテムから全てのエンチャントを抽出します。"
   },
   "info.zenith.improved_scrap_tome2": {
     "en": "Destroys the item in the process.",
     "en_changed": false,
-    "ja": "この過程でアイテムは破壊される。"
+    "ja": "使用することで元のアイテムは失われます。"
   },
   "info.zenith.infusion_failed": {
     "en": "Infusion Criteria Not Met",
     "en_changed": false,
-    "ja": "注入条件を満たしていません"
+    "ja": "注入の基準を満たしていません"
   },
   "info.zenith.item_ench": {
     "en": "Item Enchantability: %s",
     "en_changed": false,
-    "ja": "アイテムのエンチャント適性: %s"
+    "ja": "エンチャント可能性: %s"
   },
   "info.zenith.leggings_tome": {
     "en": "Accepts legplate enchantments.",
     "en_changed": false,
-    "ja": "脚甲のエンチャントを受け付ける。"
+    "ja": "レギンスのエンチャントを受け付けます。"
   },
   "info.zenith.library": {
     "en": "The enchantment library is a block that stores enchantments.  Inserting an enchanted book will deposit it.  Left-clicking on a stored enchantment will extract one level of it.  Shift-clicking will extract the max level available.",
     "en_changed": false,
-    "ja": "エンチャントライブラリは、エンチャントを保存するブロックだ。エンチャント本を挿入すると預けられる。保存されたエンチャントを左クリックすると、そのレベルを1つ抽出する。シフトクリックすると、利用可能な最大レベルを抽出する。"
+    "ja": "エンチャント書庫はエンチャントを保存するブロックです。エンチャントされた本を入れると、その本が預けられます。保存されているエンチャントを左クリックすると、そのエンチャントが1レベル抽出されます。Shiftを押しながらクリックすると、利用可能な最大レベルが抽出されます。"
   },
   "info.zenith.lootable": {
     "en": "Lootable",
     "en_changed": false,
-    "ja": "戦利品として入手可能"
+    "ja": "略奪可能"
   },
   "info.zenith.lootable.not": {
     "en": "Not Lootable",
     "en_changed": false,
-    "ja": "戦利品として入手不可能"
+    "ja": "略奪不可能"
   },
   "info.zenith.masterwork": {
     "en": "Masterwork",
@@ -3432,52 +3432,52 @@
   "info.zenith.min_enchants": {
     "en": "Minimum %s Enchantments",
     "en_changed": false,
-    "ja": "最低%s個のエンチャント"
+    "ja": "最低%sエンチャント"
   },
   "info.zenith.mining_arrow.diamond": {
     "en": "Breaks blocks like a diamond pickaxe",
     "en_changed": false,
-    "ja": "ダイヤモンドのツルハシのようにブロックを破壊する"
+    "ja": "ダイヤモンドのツルハシのようにブロックを崩す"
   },
   "info.zenith.mining_arrow.iron": {
     "en": "Breaks blocks like an iron pickaxe",
     "en_changed": false,
-    "ja": "鉄のツルハシのようにブロックを破壊する"
+    "ja": "鉄のツルハシのようにブロックを壊す"
   },
   "info.zenith.no_clue": {
     "en": "The Runes Reveal Nothing",
     "en_changed": false,
-    "ja": "ルーンは何も明かさない"
+    "ja": "ルーン文字が明かすものはない"
   },
   "info.zenith.noentity": {
     "en": "Held Entity: Nothing",
     "en_changed": false,
-    "ja": "保持中のエンティティ: なし"
+    "ja": "保有エンティティ: 無し"
   },
   "info.zenith.num_clues": {
     "en": "Enchanting Clues: %s",
     "en_changed": false,
-    "ja": "エンチャントの手がかり: %s"
+    "ja": "エンチャントのヒント: %s"
   },
   "info.zenith.obsidian_arrow": {
     "en": "+20%% Damage",
     "en_changed": false,
-    "ja": "+20%% ダメージ"
+    "ja": "+20%%ダメージ"
   },
   "info.zenith.other_tome": {
     "en": "Accepts miscellaneous enchantments.",
     "en_changed": false,
-    "ja": "その他のエンチャントを受け付ける。"
+    "ja": "様々なエンチャントを受け付けます。"
   },
   "info.zenith.percent_at_least": {
     "en": "Requires at least: %s%%",
     "en_changed": false,
-    "ja": "最低必要値: %s%%"
+    "ja": "最低限必要な条件: %s%%"
   },
   "info.zenith.percent_at_most": {
     "en": "But no more than: %s%%",
     "en_changed": false,
-    "ja": "ただし上限: %s%%"
+    "ja": "だがこれ以上は不可: %s%%"
   },
   "info.zenith.percent_exact": {
     "en": "Requires exactly: %s%%",
@@ -3487,17 +3487,17 @@
   "info.zenith.pickaxe_tome": {
     "en": "Accepts pickaxe enchantments.",
     "en_changed": false,
-    "ja": "ツルハシのエンチャントを受け付ける。"
+    "ja": "ツルハシのエンチャントを受け付けます。"
   },
   "info.zenith.power_range": {
     "en": "Power Range: %s to %s",
     "en_changed": false,
-    "ja": "威力範囲: %s から %s"
+    "ja": "出力範囲: %sから%s"
   },
   "info.zenith.prismatic_cobweb": {
     "en": "Can be used to remove curses.",
     "en_changed": false,
-    "ja": "呪いを除去するために使用できる。"
+    "ja": "呪いを除去に使用できます。"
   },
   "info.zenith.quanta": {
     "en": " - Quanta: %s%%",
@@ -3517,17 +3517,17 @@
   "info.zenith.quanta_buff": {
     "en": "Quantic Warping",
     "en_changed": false,
-    "ja": "クアンタの歪曲"
+    "ja": "量子のゆがみ"
   },
   "info.zenith.quanta_growth": {
     "en": "Growth Potential: %s%%",
     "en_changed": false,
-    "ja": "成長ポテンシャル: %s%%"
+    "ja": "成長の可能性: %s%%"
   },
   "info.zenith.quanta_reduc": {
     "en": "Reduction Potential: %s%%",
     "en_changed": false,
-    "ja": "減少ポテンシャル: %s%%"
+    "ja": "削減の可能性: %s%%"
   },
   "info.zenith.rarity_material": {
     "en": "Rarity Material (%s)",
@@ -3537,77 +3537,77 @@
   "info.zenith.rectification": {
     "en": " - Rectification: %s%%",
     "en_changed": false,
-    "ja": " - 精製率: %s%%"
+    "ja": " - 修正: %s%%"
   },
   "info.zenith.rectification.p": {
     "en": " - Rectification: +%s%%",
     "en_changed": false,
-    "ja": " - 精製率: +%s%%"
+    "ja": " - 修正: +%s%%"
   },
   "info.zenith.rectification.t": {
     "en": "Rectification: %s%%",
     "en_changed": false,
-    "ja": "精製率: %s%%"
+    "ja": "修正: %s%%"
   },
   "info.zenith.rel_weights": {
     "en": "Relative Weights",
     "en_changed": false,
-    "ja": "相対重み"
+    "ja": "相対的重み"
   },
   "info.zenith.runes": {
     "en": "The Runes Reveal",
     "en_changed": false,
-    "ja": "ルーンが明かす"
+    "ja": "ルーン文字が明かす"
   },
   "info.zenith.runes_all": {
     "en": "The Runes Reveal All",
     "en_changed": false,
-    "ja": "ルーンが全てを明かす"
+    "ja": "ルーン文字がすべてを明かす"
   },
   "info.zenith.salvaging": {
     "en": "Rarity Materials are obtained by salvaging Affix Items in a Salvaging Table.",
     "en_changed": false,
-    "ja": "レアリティ素材は、サルベージ台で特性アイテムをサルベージすることで入手できる。"
+    "ja": "レアリティ素材は、解体作業台で称号付きアイテムを解体することで入手できます。"
   },
   "info.zenith.scrap_tome": {
     "en": "Extracts half of the enchantments from an item.",
     "en_changed": false,
-    "ja": "アイテムからエンチャントの半分を抽出する。"
+    "ja": "アイテムからエンチャントの半分を抽出します。 "
   },
   "info.zenith.scrap_tome2": {
     "en": "Destroys the item in the process.",
     "en_changed": false,
-    "ja": "この過程でアイテムは破壊される。"
+    "ja": "使用することで元のアイテムは失われます。"
   },
   "info.zenith.slider_power": {
     "en": "Power: %s",
     "en_changed": false,
-    "ja": "威力: %s"
+    "ja": "出力: %s"
   },
   "info.zenith.socketing": {
     "en": "Gems can be socketed with a Smithing Table. Item on the left, gem on the right.\n\nChoose wisely, as removing a socketed gem is costly.",
     "en_changed": false,
-    "ja": "宝石は鍛冶台でソケットできる。左にアイテム、右に宝石を置く。\n\nソケットした宝石の取り外しにはコストがかかるため、慎重に選ぶこと。"
+    "ja": "ジェムは鍛冶台でソケットすることができます。左がアイテムで、右がジェムです。\n\nソケット加工されたジェムを取り外すにはコストがかかるので、賢明な選択をしてください。"
   },
   "info.zenith.spawner": {
     "en": "Spawners can be collected with %s and may be modified with various items.",
     "en_changed": false,
-    "ja": "スポナーは %s で回収でき、様々なアイテムで改造できる。"
+    "ja": "スポーナーは%sで回収でき、さまざまなアイテムで改造することができます。"
   },
   "info.zenith.spawner.always_drop": {
     "en": "Spawners may be modified with various items, and will always drop when broken.",
     "en_changed": false,
-    "ja": "スポナーは様々なアイテムで改造でき、破壊すると必ずドロップする。"
+    "ja": "スポナーは様々なアイテムで改造することができ、壊すと必ずドロップします。"
   },
   "info.zenith.spawner.no_silk": {
     "en": "Spawners may be modified with various items, but collection with Silk Touch is currently disabled.",
     "en_changed": false,
-    "ja": "スポナーは様々なアイテムで改造できるが、現在シルクタッチによる回収は無効化されている。"
+    "ja": "スポナーは様々なアイテムで改造可能だが、シルクタッチでの収集は現在のところできなくなっています。"
   },
   "info.zenith.tome_error": {
     "en": "Bugged Item - Right click in the air to turn into an enchanted book.",
     "en_changed": false,
-    "ja": "不具合のあるアイテム - 何もない場所で右クリックするとエンチャント本になる。"
+    "ja": "バグのあるアイテム - 空中で右クリックするとエンチャント本に変わる。"
   },
   "info.zenith.tradeable": {
     "en": "Tradeable",
@@ -3622,27 +3622,27 @@
   "info.zenith.treasure": {
     "en": "Treasure",
     "en_changed": false,
-    "ja": "トレジャー"
+    "ja": "お宝"
   },
   "info.zenith.treasure.not": {
     "en": "Not Treasure",
     "en_changed": false,
-    "ja": "トレジャーではない"
+    "ja": "お宝ではない"
   },
   "info.zenith.twisted": {
     "en": "Twisted",
     "en_changed": false,
-    "ja": "歪んだ"
+    "ja": "諸刃"
   },
   "info.zenith.unnaming": {
     "en": "Used in a Smithing Table to remove the affix components from an item's name.",
     "en_changed": false,
-    "ja": "鍛冶台でアイテム名から特性要素を除去するために使用する。"
+    "ja": "鍛冶台で、アイテムの名前から称号成分を取り除くために使用します。"
   },
   "info.zenith.weapon_tome": {
     "en": "Accepts weapon enchantments.",
     "en_changed": false,
-    "ja": "武器のエンチャントを受け付ける。"
+    "ja": "武器のエンチャントを受け付けます。"
   },
   "info.zenith.weight": {
     "en": "%s: %s",
@@ -3652,22 +3652,22 @@
   "info.zenith.weights": {
     "en": "Weights",
     "en_changed": false,
-    "ja": "重み"
+    "ja": "比率"
   },
   "info.zenith.weights_changed": {
     "en": "Rarity Weights Changed",
     "en_changed": false,
-    "ja": "レアリティの重みが変更されました"
+    "ja": "レアリティ比重を変更する"
   },
   "info.zenith.xp_cost": {
     "en": "Raw XP Cost: %s (%s Levels)",
     "en_changed": false,
-    "ja": "純粋な経験値コスト: %s (%sレベル)"
+    "ja": "純粋なXPコスト: %s (%sレベル)"
   },
   "ingredient.zenith.ench": {
     "en": "Requires at least %s",
     "en_changed": false,
-    "ja": "最低%s必要"
+    "ja": "最低限必要 %s"
   },
   "item.minecraft.lingering_potion.effect.absorption": {
     "en": "Lingering Potion of Absorption",
@@ -3677,17 +3677,17 @@
   "item.minecraft.lingering_potion.effect.fatigue": {
     "en": "Lingering Potion of Mining Fatigue",
     "en_changed": false,
-    "ja": "採掘疲労の残留ポーション"
+    "ja": "採掘速度低下の残留ポーション"
   },
   "item.minecraft.lingering_potion.effect.flying": {
     "en": "Lingering Potion of Flying",
     "en_changed": false,
-    "ja": "飛行の残留ポーション"
+    "ja": "飛翔の残留ポーション"
   },
   "item.minecraft.lingering_potion.effect.grievous": {
     "en": "Lingering Potion of Healing Reduction",
     "en_changed": false,
-    "ja": "回復力低下の残留ポーション"
+    "ja": "致命傷の残留ポーション"
   },
   "item.minecraft.lingering_potion.effect.haste": {
     "en": "Lingering Potion of Haste",
@@ -3697,22 +3697,22 @@
   "item.minecraft.lingering_potion.effect.knowledge": {
     "en": "Lingering Potion of Ancient Knowledge",
     "en_changed": false,
-    "ja": "古の叡智の残留ポーション"
+    "ja": "古の知識の残留ポーション"
   },
   "item.minecraft.lingering_potion.effect.resistance": {
     "en": "Lingering Potion of Resistance",
     "en_changed": false,
-    "ja": "耐性の残留ポーション"
+    "ja": " 耐性の残留ポーション"
   },
   "item.minecraft.lingering_potion.effect.sundering": {
     "en": "Lingering Potion of Sundering",
     "en_changed": false,
-    "ja": "分断の残留ポーション"
+    "ja": "崩壊の残留ポーション"
   },
   "item.minecraft.lingering_potion.effect.vitality": {
     "en": "Lingering Potion of Healing Boost",
     "en_changed": false,
-    "ja": "回復力上昇の残留ポーション"
+    "ja": "漲る活力の残留ポーション"
   },
   "item.minecraft.lingering_potion.effect.wither": {
     "en": "Lingering Potion of Wither",
@@ -3727,17 +3727,17 @@
   "item.minecraft.potion.effect.fatigue": {
     "en": "Potion of Mining Fatigue",
     "en_changed": false,
-    "ja": "採掘疲労のポーション"
+    "ja": "採掘速度低下のポーション"
   },
   "item.minecraft.potion.effect.flying": {
     "en": "Potion of Flying",
     "en_changed": false,
-    "ja": "飛行のポーション"
+    "ja": "飛翔のポーション"
   },
   "item.minecraft.potion.effect.grievous": {
     "en": "Potion of Healing Reduction",
     "en_changed": false,
-    "ja": "回復力低下のポーション"
+    "ja": "致命傷のポーション"
   },
   "item.minecraft.potion.effect.haste": {
     "en": "Potion of Haste",
@@ -3747,7 +3747,7 @@
   "item.minecraft.potion.effect.knowledge": {
     "en": "Potion of Ancient Knowledge",
     "en_changed": false,
-    "ja": "古の叡智のポーション"
+    "ja": "古の知識のポーション"
   },
   "item.minecraft.potion.effect.resistance": {
     "en": "Potion of Resistance",
@@ -3757,12 +3757,12 @@
   "item.minecraft.potion.effect.sundering": {
     "en": "Potion of Sundering",
     "en_changed": false,
-    "ja": "分断のポーション"
+    "ja": "崩壊のポーション"
   },
   "item.minecraft.potion.effect.vitality": {
     "en": "Potion of Healing Boost",
     "en_changed": false,
-    "ja": "回復力上昇のポーション"
+    "ja": "漲る活力のポーション"
   },
   "item.minecraft.potion.effect.wither": {
     "en": "Potion of Wither",
@@ -3772,52 +3772,52 @@
   "item.minecraft.splash_potion.effect.absorption": {
     "en": "Splash Potion of Absorption",
     "en_changed": false,
-    "ja": "衝撃吸収のスプラッシュ・ポーション"
+    "ja": "衝撃吸収のスプラッシュポーション"
   },
   "item.minecraft.splash_potion.effect.fatigue": {
     "en": "Splash Potion of Mining Fatigue",
     "en_changed": false,
-    "ja": "採掘疲労のスプラッシュ・ポーション"
+    "ja": "採掘速度低下のスプラッシュポーション"
   },
   "item.minecraft.splash_potion.effect.flying": {
     "en": "Splash Potion of Flying",
     "en_changed": false,
-    "ja": "飛行のスプラッシュ・ポーション"
+    "ja": "飛翔のスプラッシュポーション"
   },
   "item.minecraft.splash_potion.effect.grievous": {
     "en": "Splash Potion of Healing Reduction",
     "en_changed": false,
-    "ja": "回復力低下のスプラッシュ・ポーション"
+    "ja": "致命傷のスプラッシュポーション"
   },
   "item.minecraft.splash_potion.effect.haste": {
     "en": "Splash Potion of Haste",
     "en_changed": false,
-    "ja": "採掘速度上昇のスプラッシュ・ポーション"
+    "ja": "採掘速度上昇のスプラッシュポーション"
   },
   "item.minecraft.splash_potion.effect.knowledge": {
     "en": "Splash Potion of Ancient Knowledge",
     "en_changed": false,
-    "ja": "古の叡智のスプラッシュ・ポーション"
+    "ja": "古の知識のスプラッシュポーション"
   },
   "item.minecraft.splash_potion.effect.resistance": {
     "en": "Splash Potion of Resistance",
     "en_changed": false,
-    "ja": "耐性のスプラッシュ・ポーション"
+    "ja": "耐性のスプラッシュポーション"
   },
   "item.minecraft.splash_potion.effect.sundering": {
     "en": "Splash Potion of Sundering",
     "en_changed": false,
-    "ja": "分断のスプラッシュ・ポーション"
+    "ja": "崩壊のスプラッシュポーション"
   },
   "item.minecraft.splash_potion.effect.vitality": {
     "en": "Splash Potion of Healing Boost",
     "en_changed": false,
-    "ja": "回復力上昇のスプラッシュ・ポーション"
+    "ja": "漲る活力のスプラッシュポーション"
   },
   "item.minecraft.splash_potion.effect.wither": {
     "en": "Splash Potion of Wither",
     "en_changed": false,
-    "ja": "衰弱のスプラッシュ・ポーション"
+    "ja": "衰弱のスプラッシュポーション"
   },
   "item.minecraft.tipped_arrow.effect.absorption": {
     "en": "Arrow of Absorption",
@@ -3827,17 +3827,17 @@
   "item.minecraft.tipped_arrow.effect.fatigue": {
     "en": "Arrow of Mining Fatigue",
     "en_changed": false,
-    "ja": "採掘疲労の矢"
+    "ja": "採掘速度低下の矢"
   },
   "item.minecraft.tipped_arrow.effect.flying": {
     "en": "Arrow of Flying",
     "en_changed": false,
-    "ja": "飛行の矢"
+    "ja": "飛翔の矢"
   },
   "item.minecraft.tipped_arrow.effect.grievous": {
     "en": "Arrow of Healing Reduction",
     "en_changed": false,
-    "ja": "回復力低下の矢"
+    "ja": "致命傷の矢"
   },
   "item.minecraft.tipped_arrow.effect.haste": {
     "en": "Arrow of Haste",
@@ -3847,7 +3847,7 @@
   "item.minecraft.tipped_arrow.effect.knowledge": {
     "en": "Arrow of Ancient Knowledge",
     "en_changed": false,
-    "ja": "古の叡智の矢"
+    "ja": "古の知識の矢"
   },
   "item.minecraft.tipped_arrow.effect.resistance": {
     "en": "Arrow of Resistance",
@@ -3857,12 +3857,12 @@
   "item.minecraft.tipped_arrow.effect.sundering": {
     "en": "Arrow of Sundering",
     "en_changed": false,
-    "ja": "分断の矢"
+    "ja": "崩壊の矢"
   },
   "item.minecraft.tipped_arrow.effect.vitality": {
     "en": "Arrow of Healing Boost",
     "en_changed": false,
-    "ja": "回復力上昇の矢"
+    "ja": "漲る活力のの矢"
   },
   "item.minecraft.tipped_arrow.effect.wither": {
     "en": "Arrow of Wither",
@@ -3892,47 +3892,47 @@
   "item.zenith.boots_tome": {
     "en": "Tome of Boots",
     "en_changed": false,
-    "ja": "靴の書"
+    "ja": "ブーツの書物"
   },
   "item.zenith.boss_summoner": {
     "en": "Zenith Boss Summoner",
     "en_changed": false,
-    "ja": "ゼニス・ボス召喚機"
+    "ja": "Zenithボスサモナー"
   },
   "item.zenith.bow_tome": {
     "en": "Tome of the Archers",
     "en_changed": false,
-    "ja": "射手の書"
+    "ja": "射手の書物"
   },
   "item.zenith.broadhead_arrow": {
     "en": "Broadhead Arrow",
     "en_changed": false,
-    "ja": "広鏃の矢"
+    "ja": "ブロードヘッドアロー"
   },
   "item.zenith.chestplate_tome": {
     "en": "Tome of Chestplates",
     "en_changed": false,
-    "ja": "胸当ての書"
+    "ja": "チェストプレートの書物"
   },
   "item.zenith.common_material": {
     "en": "Mysterious Scrap Metal",
     "en_changed": false,
-    "ja": "謎のスクラップ金属"
+    "ja": "神秘的な金属片"
   },
   "item.zenith.diamond_mining_arrow": {
     "en": "Diamond Mining Arrow",
     "en_changed": false,
-    "ja": "ダイヤモンド採掘の矢"
+    "ja": "ダイアモンドの採掘の矢"
   },
   "item.zenith.ender_lead": {
     "en": "Ender Lead",
     "en_changed": false,
-    "ja": "エンダー鉛"
+    "ja": "エンダーリード"
   },
   "item.zenith.epic_material": {
     "en": "Arcane Sands",
     "en_changed": false,
-    "ja": "秘術の砂"
+    "ja": "不可思議な砂"
   },
   "item.zenith.explosive_arrow": {
     "en": "Explosive Arrow",
@@ -3942,87 +3942,87 @@
   "item.zenith.extraction_tome": {
     "en": "Tome of Extraction",
     "en_changed": false,
-    "ja": "抽出の書"
+    "ja": "抽出の書物"
   },
   "item.zenith.fishing_tome": {
     "en": "Tome of the Fishers",
     "en_changed": false,
-    "ja": "漁師の書"
+    "ja": "漁師の書物"
   },
   "item.zenith.gem.zenith:ancient": {
     "en": "Perfect %s",
     "en_changed": false,
-    "ja": "完璧な%s"
+    "ja": "完全な%s"
   },
   "item.zenith.gem.zenith:common": {
     "en": "Cracked %s",
     "en_changed": false,
-    "ja": "ひび割れた%s"
+    "ja": "割れた%s"
   },
   "item.zenith.gem.zenith:core/ballast": {
     "en": "Ballast Gem",
     "en_changed": false,
-    "ja": "バラストの宝石"
+    "ja": "安定のジェム"
   },
   "item.zenith.gem.zenith:core/brawlers": {
     "en": "Brawler's Gem",
     "en_changed": false,
-    "ja": "喧嘩屋の宝石"
+    "ja": "乱闘者のジェム"
   },
   "item.zenith.gem.zenith:core/breach": {
     "en": "Breach Gem",
     "en_changed": false,
-    "ja": "突破の宝石"
+    "ja": "不和のジェム"
   },
   "item.zenith.gem.zenith:core/combatant": {
     "en": "Gem of the Combatant",
     "en_changed": false,
-    "ja": "戦闘者の宝石"
+    "ja": "戦士のジェム"
   },
   "item.zenith.gem.zenith:core/guardian": {
     "en": "Guardian Gem",
     "en_changed": false,
-    "ja": "守護者の宝石"
+    "ja": "守護者のジェム"
   },
   "item.zenith.gem.zenith:core/lightning": {
     "en": "Lightning Gem",
     "en_changed": false,
-    "ja": "雷の宝石"
+    "ja": "稲妻のジェム"
   },
   "item.zenith.gem.zenith:core/lunar": {
     "en": "Lunar Gem",
     "en_changed": false,
-    "ja": "月の宝石"
+    "ja": "月のジェム"
   },
   "item.zenith.gem.zenith:core/samurai": {
     "en": "Gem of the Samurai",
     "en_changed": false,
-    "ja": "侍の宝石"
+    "ja": "侍のジェム"
   },
   "item.zenith.gem.zenith:core/slipstream": {
     "en": "Slipstream Gem",
     "en_changed": false,
-    "ja": "スリップストリームの宝石"
+    "ja": "後流のジェム"
   },
   "item.zenith.gem.zenith:core/solar": {
     "en": "Solar Gem",
     "en_changed": false,
-    "ja": "太陽の宝石"
+    "ja": "太陽のジェム"
   },
   "item.zenith.gem.zenith:core/splendor": {
     "en": "Splendor Gem",
     "en_changed": false,
-    "ja": "栄華の宝石"
+    "ja": "光輝のジェム"
   },
   "item.zenith.gem.zenith:core/tyrannical": {
     "en": "Tyrannical Gem",
     "en_changed": false,
-    "ja": "暴虐の宝石"
+    "ja": "暴君のジェム"
   },
   "item.zenith.gem.zenith:core/warlord": {
     "en": "Gem of the Warlord",
     "en_changed": false,
-    "ja": "将軍の宝石"
+    "ja": "将軍のジェム"
   },
   "item.zenith.gem.zenith:epic": {
     "en": "%s",
@@ -4032,57 +4032,57 @@
   "item.zenith.gem.zenith:legacy": {
     "en": "Legacy Gem",
     "en_changed": false,
-    "ja": "遺産の宝石"
+    "ja": "伝承されたジェム"
   },
   "item.zenith.gem.zenith:mythic": {
     "en": "Flawless %s",
     "en_changed": false,
-    "ja": "完全無欠な%s"
+    "ja": "完璧な%s"
   },
   "item.zenith.gem.zenith:overworld/earth": {
     "en": "Gem of the Earth",
     "en_changed": false,
-    "ja": "大地の宝石"
+    "ja": "大地のジェム"
   },
   "item.zenith.gem.zenith:overworld/royalty": {
     "en": "Gem of the Royal Family",
     "en_changed": false,
-    "ja": "王家の宝石"
+    "ja": "王家のジェム"
   },
   "item.zenith.gem.zenith:rare": {
     "en": "Flawed %s",
     "en_changed": false,
-    "ja": "傷ある%s"
+    "ja": "ひびの入った%s"
   },
   "item.zenith.gem.zenith:the_end/endersurge": {
     "en": "Endersurge Gem",
     "en_changed": false,
-    "ja": "エンダーサージの宝石"
+    "ja": "高波のジェム"
   },
   "item.zenith.gem.zenith:the_end/mageslayer": {
     "en": "Gem of the Mageslayer",
     "en_changed": false,
-    "ja": "魔道士殺しの宝石"
+    "ja": "魔剣士のジェム"
   },
   "item.zenith.gem.zenith:the_nether/blood_lord": {
     "en": "Gem of the Ravenous Blood Lord",
     "en_changed": false,
-    "ja": "貪欲なる血の君主の宝石"
+    "ja": "貪欲王のジェム"
   },
   "item.zenith.gem.zenith:the_nether/inferno": {
     "en": "Gem of the Incandescent Inferno",
     "en_changed": false,
-    "ja": "白熱する業火の宝石"
+    "ja": "白熱地獄のジェム"
   },
   "item.zenith.gem.zenith:twilight/forest": {
     "en": "Gem of the Twilight Forest",
     "en_changed": false,
-    "ja": "トワイライトフォレストの宝石"
+    "ja": "黄昏の森のジェム"
   },
   "item.zenith.gem.zenith:twilight/queen": {
     "en": "Gem of the Frozen Queen",
     "en_changed": false,
-    "ja": "氷の女王の宝石"
+    "ja": "氷の女王のジェム"
   },
   "item.zenith.gem.zenith:uncommon": {
     "en": "Chipped %s",
@@ -4092,47 +4092,47 @@
   "item.zenith.gem_dust": {
     "en": "Gem Dust",
     "en_changed": false,
-    "ja": "宝石の粉"
+    "ja": "ジェムの粉"
   },
   "item.zenith.gem_dust.desc": {
     "en": "A Crushed Zenith Gemstone",
     "en_changed": false,
-    "ja": "砕かれたゼニスの宝石"
+    "ja": "砕けたZenithジェムストーン"
   },
   "item.zenith.gem_fused_slate": {
     "en": "Gem-Fused Slate",
     "en_changed": false,
-    "ja": "宝石融合スレート"
+    "ja": "ジェムが溶けた石版"
   },
   "item.zenith.helmet_tome": {
     "en": "Tome of Helmets",
     "en_changed": false,
-    "ja": "兜の書"
+    "ja": "ヘルメットの書物"
   },
   "item.zenith.improved_scrap_tome": {
     "en": "Tome of Superior Scrapping",
     "en_changed": false,
-    "ja": "上級解体の書"
+    "ja": "優れた解体の書物"
   },
   "item.zenith.inert_trident": {
     "en": "Inert Trident",
     "en_changed": false,
-    "ja": "不活性のトライデント"
+    "ja": "不活性なトライデント"
   },
   "item.zenith.infused_breath": {
     "en": "Infused Dragon's Breath",
     "en_changed": false,
-    "ja": "注入されしドラゴンブレス"
+    "ja": "注入されたドラゴンブレス"
   },
   "item.zenith.iron_mining_arrow": {
     "en": "Iron Mining Arrow",
     "en_changed": false,
-    "ja": "鉄採掘の矢"
+    "ja": "鉄の採掘の矢"
   },
   "item.zenith.leggings_tome": {
     "en": "Tome of Legplates",
     "en_changed": false,
-    "ja": "脚甲の書"
+    "ja": "レギンスの書物"
   },
   "item.zenith.lucky_foot": {
     "en": "Lucky Rabbit's Foot",
@@ -4142,7 +4142,7 @@
   "item.zenith.mythic_material": {
     "en": "Godforged Pearl",
     "en_changed": false,
-    "ja": "神鍛の真珠"
+    "ja": "神造真珠"
   },
   "item.zenith.obsidian_arrow": {
     "en": "Obsidian Arrow",
@@ -4152,17 +4152,17 @@
   "item.zenith.other_tome": {
     "en": "Tome of the Others",
     "en_changed": false,
-    "ja": "その他の書"
+    "ja": "その他の書物"
   },
   "item.zenith.pickaxe_tome": {
     "en": "Tome of the Miners",
     "en_changed": false,
-    "ja": "採掘者の書"
+    "ja": "鉱夫の書物"
   },
   "item.zenith.potion_charm": {
     "en": "Charm of %s",
     "en_changed": false,
-    "ja": "%sのお守り"
+    "ja": "%sのポーションチャーム"
   },
   "item.zenith.potion_charm.crafting_disabled": {
     "en": "Crafting of this charm is disabled!",
@@ -4172,17 +4172,17 @@
   "item.zenith.potion_charm.desc": {
     "en": "Applies %s when active and in the inventory.",
     "en_changed": false,
-    "ja": "有効化されインベントリ内にある間、%sを付与する。"
+    "ja": "アクティブでインベントリにある場合、%sを適用します。"
   },
   "item.zenith.potion_charm.desc2": {
     "en": "%s - Right click to toggle.",
     "en_changed": false,
-    "ja": "%s - 右クリックで切り替え。"
+    "ja": "%s - 右クリックして切り替えます。"
   },
   "item.zenith.potion_charm.desc3": {
     "en": "Source: %s",
     "en_changed": false,
-    "ja": "出典: %s"
+    "ja": "供給: %s"
   },
   "item.zenith.potion_charm.disabled": {
     "en": "Disabled",
@@ -4202,117 +4202,117 @@
   "item.zenith.potion_charm_broke": {
     "en": "Invalid Potion Charm",
     "en_changed": false,
-    "ja": "無効なポーションのお守り"
+    "ja": "無効なポーションチャーム"
   },
   "item.zenith.prismatic_web": {
     "en": "Prismatic Cobweb",
     "en_changed": false,
-    "ja": "プリズマティック・クモの巣"
+    "ja": "虹色のクモの巣"
   },
   "item.zenith.rare_material": {
     "en": "Luminous Crystal Shard",
     "en_changed": false,
-    "ja": "光る結晶の欠片"
+    "ja": "輝く水晶片"
   },
   "item.zenith.scrap_tome": {
     "en": "Tome of Scrapping",
     "en_changed": false,
-    "ja": "解体の書"
+    "ja": "解体の書物"
   },
   "item.zenith.sigil_of_enhancement": {
     "en": "Sigil of Enhancement",
     "en_changed": false,
-    "ja": "強化のシジル"
+    "ja": "強化の紋章"
   },
   "item.zenith.sigil_of_enhancement.desc": {
     "en": "Used to fuel the Augmentation Table",
     "en_changed": false,
-    "ja": "拡張台の燃料として使用する"
+    "ja": "補強テーブルの燃料として使用します"
   },
   "item.zenith.sigil_of_rebirth": {
     "en": "Sigil of Rebirth",
     "en_changed": false,
-    "ja": "再生のシジル"
+    "ja": "再誕の紋章"
   },
   "item.zenith.sigil_of_rebirth.desc": {
     "en": "Used to fuel the Reforging Table",
     "en_changed": false,
-    "ja": "リフォージ台の燃料として使用する"
+    "ja": "再鍛造テーブルの燃料として使用します"
   },
   "item.zenith.sigil_of_socketing": {
     "en": "Sigil of Socketing",
     "en_changed": false,
-    "ja": "ソケットのシジル"
+    "ja": "ソケットの紋章"
   },
   "item.zenith.sigil_of_socketing.desc": {
     "en": "Adds one socket to an item",
     "en_changed": false,
-    "ja": "アイテムにソケットを1つ追加する"
+    "ja": "アイテムにソケットを1つ追加します。"
   },
   "item.zenith.sigil_of_unnaming": {
     "en": "Sigil of Unnaming",
     "en_changed": false,
-    "ja": "命名解除のシジル"
+    "ja": "不名の紋章"
   },
   "item.zenith.sigil_of_unnaming.desc": {
     "en": "Removes the affixed name from an item",
     "en_changed": false,
-    "ja": "アイテムから付与された名前を除去する"
+    "ja": "アイテムから称号名を削除します。"
   },
   "item.zenith.sigil_of_withdrawal": {
     "en": "Sigil of Withdrawal",
     "en_changed": false,
-    "ja": "引き出しのシジル"
+    "ja": "撤回の紋章"
   },
   "item.zenith.sigil_of_withdrawal.desc": {
     "en": "Removes all socketed gems from an item",
     "en_changed": false,
-    "ja": "アイテムからソケットされた宝石を全て取り除く"
+    "ja": "アイテムからすべてのジェムを取り除きます。"
   },
   "item.zenith.spawner": {
     "en": "%s Spawner",
     "en_changed": false,
-    "ja": "%sスポナー"
+    "ja": "%sのスポナー"
   },
   "item.zenith.uncommon_material": {
     "en": "Timeworn Fabric",
     "en_changed": false,
-    "ja": "古びた織物"
+    "ja": "使い古された生地"
   },
   "item.zenith.vial_of_expulsion": {
     "en": "Vial of Searing Expulsion",
     "en_changed": false,
-    "ja": "灼熱放逐の小瓶"
+    "ja": "焼ける除霊の小瓶"
   },
   "item.zenith.vial_of_extraction": {
     "en": "Vial of Arcane Extraction",
     "en_changed": false,
-    "ja": "秘術抽出の小瓶"
+    "ja": "魔術抽出の小瓶"
   },
   "item.zenith.vial_of_unnaming": {
     "en": "Vial of Unnaming",
     "en_changed": false,
-    "ja": "命名解除の小瓶"
+    "ja": "名前のない小瓶"
   },
   "item.zenith.warden_tendril": {
     "en": "Warden Tendril",
     "en_changed": false,
-    "ja": "ウォーデンの触手"
+    "ja": "ウォーデンの巻きひげ"
   },
   "item.zenith.weapon_tome": {
     "en": "Tome of Weaponry",
     "en_changed": false,
-    "ja": "武具の書"
+    "ja": "武器の書物"
   },
   "itemGroup.zenith.adventure": {
     "en": "Zenith: Adventure Module",
     "en_changed": false,
-    "ja": "ゼニス: アドベンチャーモジュール"
+    "ja": "Zenith:冒険モジュール"
   },
   "itemGroup.zenith.ench": {
     "en": "Zenith: Enchanting Module",
     "en_changed": false,
-    "ja": "ゼニス: エンチャントモジュール"
+    "ja": "Zenith: エンチャントモジュール"
   },
   "key.categories.zenith": {
     "en": "Zenith",
@@ -4322,12 +4322,12 @@
   "key.zenith.toggle_radial_mining": {
     "en": "Change Radial Mining Mode",
     "en_changed": false,
-    "ja": "範囲採掘モードを切り替え"
+    "ja": "放射採掘モードの変更"
   },
   "menu.zenith.gem_cutting": {
     "en": "Gem Cutting",
     "en_changed": false,
-    "ja": "宝石研磨"
+    "ja": "ジェム加工"
   },
   "misc.zenith.affix_bounds": {
     "en": "[%s - %s]",
@@ -4337,27 +4337,27 @@
   "misc.zenith.affix_name.four": {
     "en": "%s %s %s %s",
     "en_changed": false,
-    "ja": "%s %s %s %s"
+    "ja": "%1$s%2$s%4$s%3$s"
   },
   "misc.zenith.affix_name.three": {
     "en": "%s %s %s",
     "en_changed": false,
-    "ja": "%s %s %s"
+    "ja": "%1$s%3$s%2$s"
   },
   "misc.zenith.affix_name.two": {
     "en": "%s %s",
     "en_changed": false,
-    "ja": "%s %s"
+    "ja": "%s%s"
   },
   "misc.zenith.banned": {
     "en": "Cannot be used on a Spawner",
     "en_changed": false,
-    "ja": "スポナーには使用できません"
+    "ja": "スポーナーには使用できません"
   },
   "misc.zenith.boss": {
     "en": "%s Zenith Boss",
     "en_changed": false,
-    "ja": "%s ゼニス・ボス"
+    "ja": "%s Zenithボス"
   },
   "misc.zenith.concat": {
     "en": "%s %s",
@@ -4367,7 +4367,7 @@
   "misc.zenith.ctrl_stats": {
     "en": "Hold Ctrl for Stats",
     "en_changed": false,
-    "ja": "Ctrlを押しながらでステータス表示"
+    "ja": "コントロール長押しで統計情報を表示"
   },
   "misc.zenith.diamond": {
     "en": "diamond",
@@ -4392,7 +4392,7 @@
   "misc.zenith.fire": {
     "en": "Fire",
     "en_changed": false,
-    "ja": "火炎"
+    "ja": "火上"
   },
   "misc.zenith.iron": {
     "en": "iron",
@@ -4417,17 +4417,17 @@
   "misc.zenith.mainhand": {
     "en": "Held in Main Hand",
     "en_changed": false,
-    "ja": "メインハンドに装備"
+    "ja": "メインハンドに持つ"
   },
   "misc.zenith.max_value": {
     "en": "This modifier cannot increase this above %s",
     "en_changed": false,
-    "ja": "この特性はこれを%sより上昇させることはできません"
+    "ja": "この修正は%sを上回ることはできません"
   },
   "misc.zenith.min_value": {
     "en": "This modifier cannot reduce this below %s",
     "en_changed": false,
-    "ja": "この特性はこれを%sより低下させることはできません"
+    "ja": "この修正は%sを下回ることはできません"
   },
   "misc.zenith.netherite": {
     "en": "netherite",
@@ -4442,7 +4442,7 @@
   "misc.zenith.offhand": {
     "en": "Held in Off Hand",
     "en_changed": false,
-    "ja": "オフハンドに装備"
+    "ja": "オフハンドに持つ"
   },
   "misc.zenith.physical": {
     "en": "Physical",
@@ -4467,12 +4467,12 @@
   "misc.zenith.radial_state.require_sneaking": {
     "en": "Enabled While Sneaking",
     "en_changed": false,
-    "ja": "スニーク中のみ有効"
+    "ja": "スニーク中は有効"
   },
   "misc.zenith.radial_state_updated": {
     "en": "Radial mining mode updated to \"%s\"",
     "en_changed": false,
-    "ja": "範囲採掘モードが「%s」に変更されました"
+    "ja": "放射状採掘モードを\"%s\"に更新"
   },
   "misc.zenith.random": {
     "en": "Random",
@@ -4482,12 +4482,12 @@
   "misc.zenith.rclick_spawner": {
     "en": "Right-Click the Spawner",
     "en_changed": false,
-    "ja": "スポナーを右クリック"
+    "ja": "スポナーを右クリックする"
   },
   "misc.zenith.shift_stats": {
     "en": "Hold Shift for Stats",
     "en_changed": false,
-    "ja": "Shiftを押しながらでステータス表示"
+    "ja": "シフト長押しで統計情報を表示"
   },
   "misc.zenith.value_concat": {
     "en": "%s: %s",
@@ -4497,47 +4497,47 @@
   "name.zenith.merch_axe": {
     "en": "Treecapitator",
     "en_changed": false,
-    "ja": "樹木伐採者"
+    "ja": "きこりの切斧"
   },
   "name.zenith.merch_axe2": {
     "en": "Bonesplitter",
     "en_changed": false,
-    "ja": "骨砕き"
+    "ja": "骨断ちの斧槍"
   },
   "name.zenith.merch_boots": {
     "en": "Rune-Forged Greaves",
     "en_changed": false,
-    "ja": "ルーン鍛えの脚甲"
+    "ja": "秘術のグリーブ"
   },
   "name.zenith.merch_chest": {
     "en": "Greatplate of Eternity",
     "en_changed": false,
-    "ja": "永遠の大鎧"
+    "ja": "永遠の重鎧"
   },
   "name.zenith.merch_helm": {
     "en": "Timeworn Visage",
     "en_changed": false,
-    "ja": "古びし面貌"
+    "ja": "古色の仮面"
   },
   "name.zenith.merch_legs": {
     "en": "Thunder-Forged Legguards",
     "en_changed": false,
-    "ja": "雷鍛えの脚当て"
+    "ja": "雷光の脚鎧"
   },
   "name.zenith.merch_pick": {
     "en": "Stonebreaker",
     "en_changed": false,
-    "ja": "石割り"
+    "ja": "ストーンブレーカー"
   },
   "name.zenith.merch_spider_sword": {
     "en": "Arachnid's Fear",
     "en_changed": false,
-    "ja": "蜘蛛の恐怖"
+    "ja": "アラクニドの恐怖"
   },
   "name.zenith.merch_sword": {
     "en": "Captive Dreams",
     "en_changed": false,
-    "ja": "囚われし夢"
+    "ja": "囚われた夢"
   },
   "name.zenith.treasure_goblin": {
     "en": "Treasure Goblin",
@@ -4577,7 +4577,7 @@
   "rarity.zenith:ancient": {
     "en": "Ancient",
     "en_changed": false,
-    "ja": "エインシェント"
+    "ja": "エンシェント"
   },
   "rarity.zenith:common": {
     "en": "Common",
@@ -4592,7 +4592,7 @@
   "rarity.zenith:mythic": {
     "en": "Mythic",
     "en_changed": false,
-    "ja": "神話級"
+    "ja": "ミシック"
   },
   "rarity.zenith:rare": {
     "en": "Rare",
@@ -4607,12 +4607,12 @@
   "reward.zenith.affix": {
     "en": "%s Affix Item",
     "en_changed": false,
-    "ja": "%s 特性アイテム"
+    "ja": "%s 称号付きアイテム"
   },
   "reward.zenith.random_affix": {
     "en": "Random Affix Item",
     "en_changed": false,
-    "ja": "ランダム特性アイテム"
+    "ja": "ランダム称号付きアイテム"
   },
   "socket.zenith.empty": {
     "en": "Empty Socket",
@@ -4622,42 +4622,42 @@
   "stat.zenith.baby": {
     "en": "Youthful",
     "en_changed": false,
-    "ja": "幼年"
+    "ja": "子供優先"
   },
   "stat.zenith.baby.desc": {
     "en": "The spawner will always spawn a baby entity when possible",
     "en_changed": false,
-    "ja": "可能な場合、スポナーは常に幼体を出現させる"
+    "ja": "スポナーは可能な場合、常に子供エンティティをスポーンする"
   },
   "stat.zenith.ignore_conditions": {
     "en": "Ignores Conditions",
     "en_changed": false,
-    "ja": "条件を無視"
+    "ja": "条件を無視する"
   },
   "stat.zenith.ignore_conditions.desc": {
     "en": "The spawner ignores spawn conditions",
     "en_changed": false,
-    "ja": "スポナーがスポーン条件を無視する"
+    "ja": "スポナーはスポーン条件を無視する"
   },
   "stat.zenith.ignore_light": {
     "en": "Ignores Light",
     "en_changed": false,
-    "ja": "明るさを無視"
+    "ja": "光を無視する"
   },
   "stat.zenith.ignore_light.desc": {
     "en": "The spawner ignores light levels",
     "en_changed": false,
-    "ja": "スポナーが明るさレベルを無視する"
+    "ja": "スポナーは明るさを無視する"
   },
   "stat.zenith.ignore_players": {
     "en": "Ignores Players",
     "en_changed": false,
-    "ja": "プレイヤーを無視"
+    "ja": "プレイヤーを無視する"
   },
   "stat.zenith.ignore_players.desc": {
     "en": "The spawner does not need a nearby player",
     "en_changed": false,
-    "ja": "スポナーは近くにプレイヤーが不要になる"
+    "ja": "近くにプレイヤーがいなくても、スポナーは動作する"
   },
   "stat.zenith.max_delay": {
     "en": "Max Spawn Delay",
@@ -4667,17 +4667,17 @@
   "stat.zenith.max_delay.desc": {
     "en": "The maximum number of ticks between spawns",
     "en_changed": false,
-    "ja": "スポーン間隔の最大ティック数"
+    "ja": "スポーン間の最大ティック数"
   },
   "stat.zenith.max_nearby_entities": {
     "en": "Max Entities",
     "en_changed": false,
-    "ja": "最大エンティティ数"
+    "ja": "最大エンティティ"
   },
   "stat.zenith.max_nearby_entities.desc": {
     "en": "The total number of entities allowed nearby",
     "en_changed": false,
-    "ja": "周囲に許容されるエンティティの総数"
+    "ja": "付近にいられるエンティティの総数"
   },
   "stat.zenith.min_delay": {
     "en": "Min Spawn Delay",
@@ -4687,47 +4687,47 @@
   "stat.zenith.min_delay.desc": {
     "en": "The minimum number of ticks between spawns",
     "en_changed": false,
-    "ja": "スポーン間隔の最小ティック数"
+    "ja": "スポーン間の最小ティック数"
   },
   "stat.zenith.no_ai": {
     "en": "No AI",
     "en_changed": false,
-    "ja": "AIなし"
+    "ja": "AIを使わない"
   },
   "stat.zenith.no_ai.desc": {
     "en": "Spawned entities will have no AI",
     "en_changed": false,
-    "ja": "出現したエンティティはAIを持たない"
+    "ja": "スポーンしたエンティティはAIを持たない"
   },
   "stat.zenith.redstone_control": {
     "en": "Redstone Control",
     "en_changed": false,
-    "ja": "レッドストーン制御"
+    "ja": "レッドストーンコントロール"
   },
   "stat.zenith.redstone_control.desc": {
     "en": "The spawner requires redstone to activate",
     "en_changed": false,
-    "ja": "スポナーの起動にレッドストーンが必要になる"
+    "ja": "スポナーを作動するにはレッドストーンが必要になる"
   },
   "stat.zenith.req_player_range": {
     "en": "Activation Range",
     "en_changed": false,
-    "ja": "起動範囲"
+    "ja": "作動範囲"
   },
   "stat.zenith.req_player_range.desc": {
     "en": "How far a player can be before spawning stops",
     "en_changed": false,
-    "ja": "プレイヤーがどれだけ離れるとスポーンが停止するか"
+    "ja": "スポーンが停止するまでの距離"
   },
   "stat.zenith.silent": {
     "en": "Silent",
     "en_changed": false,
-    "ja": "静音"
+    "ja": "無音"
   },
   "stat.zenith.silent.desc": {
     "en": "Spawned entities will make no noise",
     "en_changed": false,
-    "ja": "出現したエンティティは音を立てない"
+    "ja": "スポーンしたエンティティは音を立てない"
   },
   "stat.zenith.spawn_count": {
     "en": "Spawn Count",
@@ -4737,7 +4737,7 @@
   "stat.zenith.spawn_count.desc": {
     "en": "The number of entities spawned at once",
     "en_changed": false,
-    "ja": "一度にスポーンするエンティティの数"
+    "ja": "一度にスポーンするエンティティ数"
   },
   "stat.zenith.spawn_range": {
     "en": "Spawn Range",
@@ -4747,7 +4747,7 @@
   "stat.zenith.spawn_range.desc": {
     "en": "The radius (in blocks) that mobs can spawn in",
     "en_changed": false,
-    "ja": "モブがスポーンできる範囲の半径（ブロック単位）"
+    "ja": "モブがスポーンできる半径（ブロック単位）"
   },
   "tag.item.trinkets.hand.charm": {
     "en": "Charms",
@@ -4782,12 +4782,12 @@
   "text.zenith.alternative_page": {
     "en": "Page %s/%s (scroll to change)",
     "en_changed": false,
-    "ja": "ページ %s/%s（スクロールで変更）"
+    "ja": "ページ %s/%s (スクロールして変更します)"
   },
   "text.zenith.any_x_item": {
     "en": "Any %s Affix Item",
     "en_changed": false,
-    "ja": "任意の%s特性アイテム"
+    "ja": "任意の%s称号付きアイテム"
   },
   "text.zenith.anything": {
     "en": "Anything",
@@ -4827,12 +4827,12 @@
   "text.zenith.category.breaker": {
     "en": "Mining Tool",
     "en_changed": false,
-    "ja": "採掘道具"
+    "ja": "採掘ツール"
   },
   "text.zenith.category.breaker.plural": {
     "en": "Mining Tools",
     "en_changed": false,
-    "ja": "採掘道具"
+    "ja": "採掘ツール"
   },
   "text.zenith.category.chestplate": {
     "en": "Chestplate",
@@ -4857,12 +4857,12 @@
   "text.zenith.category.heavy_weapon": {
     "en": "Heavy Weapon",
     "en_changed": false,
-    "ja": "重量武器"
+    "ja": "重武器"
   },
   "text.zenith.category.heavy_weapon.plural": {
     "en": "Heavy Weapons",
     "en_changed": false,
-    "ja": "重量武器"
+    "ja": "重武器"
   },
   "text.zenith.category.helmet": {
     "en": "Helmet",
@@ -4887,12 +4887,12 @@
   "text.zenith.category.none": {
     "en": "Nothing",
     "en_changed": false,
-    "ja": "何もない"
+    "ja": "なし"
   },
   "text.zenith.category.none.plural": {
     "en": "Nothing",
     "en_changed": false,
-    "ja": "何もない"
+    "ja": "なし"
   },
   "text.zenith.category.pickaxe": {
     "en": "Pickaxe",
@@ -4952,7 +4952,7 @@
   "text.zenith.cut_cost": {
     "en": "Gem Cutting Cost",
     "en_changed": false,
-    "ja": "宝石研磨コスト"
+    "ja": "宝石カットコスト"
   },
   "text.zenith.dot_prefix": {
     "en": "• %s",
@@ -4967,7 +4967,7 @@
   "text.zenith.no_upgrade": {
     "en": "Max Upgrade Reached",
     "en_changed": false,
-    "ja": "最大アップグレードに到達"
+    "ja": "最大アップグレードに到達しました"
   },
   "text.zenith.one_rarity_mat": {
     "en": "Rarity Materials (1)",
@@ -4977,7 +4977,7 @@
   "text.zenith.potential_rerolls": {
     "en": "Potential Rerolls",
     "en_changed": false,
-    "ja": "再抽選可能回数"
+    "ja": "リロールの可能性"
   },
   "text.zenith.range": {
     "en": "%d-%d",
@@ -4987,7 +4987,7 @@
   "text.zenith.reforge_cost": {
     "en": "Reforge Cost",
     "en_changed": false,
-    "ja": "リフォージコスト"
+    "ja": "再鍛造コスト"
   },
   "text.zenith.results": {
     "en": "Results",
@@ -4997,42 +4997,42 @@
   "text.zenith.salvage_results": {
     "en": "Salvage Results",
     "en_changed": false,
-    "ja": "サルベージ結果"
+    "ja": "解体結果"
   },
   "text.zenith.socket_limit": {
     "en": "Max Sockets Applied: %s",
     "en_changed": false,
-    "ja": "適用済み最大ソケット数: %s"
+    "ja": "最大適用ソケット数: %s"
   },
   "text.zenith.socketable_into": {
     "en": "Fits In:",
     "en_changed": false,
-    "ja": "装着可能な装備:"
+    "ja": "適合:"
   },
   "text.zenith.unique": {
     "en": "Unique",
     "en_changed": false,
-    "ja": "ユニーク"
+    "ja": "個性的"
   },
   "text.zenith.upgraded_form": {
     "en": "Upgraded Form",
     "en_changed": false,
-    "ja": "アップグレード形態"
+    "ja": "アップグレードフォーム"
   },
   "title.zenith.salvaging": {
     "en": "Salvaging",
     "en_changed": false,
-    "ja": "サルベージ"
+    "ja": "解体"
   },
   "title.zenith.smithing": {
     "en": "Zenith Smithing",
     "en_changed": false,
-    "ja": "ゼニスの鍛冶"
+    "ja": "Zenith鍛冶"
   },
   "title.zenith.spawner": {
     "en": "Spawner Modification",
     "en_changed": false,
-    "ja": "スポナー改造"
+    "ja": "スポナーの改造"
   },
   "tooltip.enchlib.capacity": {
     "en": "Level Capacity: %s",
@@ -5047,7 +5047,7 @@
   "tooltip.enchlib.extracting": {
     "en": "Extracting Level %s",
     "en_changed": false,
-    "ja": "レベル%sを抽出中"
+    "ja": "取り出しレベル %s"
   },
   "tooltip.enchlib.ifilt": {
     "en": "Item Filter",
@@ -5057,12 +5057,12 @@
   "tooltip.enchlib.item": {
     "en": "Storing %d enchantments.",
     "en_changed": false,
-    "ja": "%d個のエンチャントを保存中。"
+    "ja": "%d個のエンチャントを保存しています。"
   },
   "tooltip.enchlib.max_lvl": {
     "en": "Max Level Available: %s",
     "en_changed": false,
-    "ja": "利用可能な最大レベル: %s"
+    "ja": "使用可能な最大レベル: %s"
   },
   "tooltip.enchlib.nfilt": {
     "en": "Name Filter",
@@ -5072,7 +5072,7 @@
   "tooltip.enchlib.points": {
     "en": "Points Stored: %s/%s",
     "en_changed": false,
-    "ja": "保存済みポイント: %s/%s"
+    "ja": "保有ポイント: %s/%s"
   },
   "tooltip.enchlib.unavailable": {
     "en": "Next Level Unavailable",
@@ -5087,7 +5087,7 @@
   "zenith.boss_gate_small": {
     "en": "Small Zenith Boss Gate",
     "en_changed": false,
-    "ja": "小さなゼニス・ボスゲート"
+    "ja": "小型Zenithボスゲート"
   },
   "zenith.container.enchant.limitedEnchantability": {
     "en": "Limited Enchantability",
@@ -5112,7 +5112,7 @@
   "zenith.ench.library": {
     "en": "Enchantment Library",
     "en_changed": false,
-    "ja": "エンチャントライブラリ"
+    "ja": "エンチャント書庫"
   },
   "zenith.recipes.enchanting": {
     "en": "Infusion Enchanting",
@@ -5122,6 +5122,6 @@
   "zenith.recipes.fletching": {
     "en": "Fletching",
     "en_changed": false,
-    "ja": "矢作り"
+    "ja": "矢細工"
   }
 }
