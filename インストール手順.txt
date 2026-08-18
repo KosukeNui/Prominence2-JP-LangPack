@@ -1,4 +1,4 @@
-Prominence II: Hasturian Era 日本語化パック v1.0.0 導入手順
+Prominence II: Hasturian Era 日本語化パック v1.0.1 導入手順
 ==========================================
 
 このパックは「リソースパック」と「config上書きデータ」の2つで構成されています。
@@ -12,7 +12,7 @@ Prominence II: Hasturian Era 日本語化パック v1.0.0 導入手順
 (1) リソースパックの導入
 ------------------------------------------
   (a) resourcepack フォルダ内の
-      Prominence-II-Hasturian-Era-LangPack-JP-1.0.0.zip を、
+      Prominence-II-Hasturian-Era-LangPack-JP-1.0.1.zip を、
       自分のProminence II: Hasturian Eraインスタンスの resourcepacks フォルダに
       コピーする（例: ...\Instances\Prominence II Hasturian Era\resourcepacks\）
       ※ zipファイルは解凍せず、そのままコピーしてください。
@@ -25,13 +25,14 @@ Prominence II: Hasturian Era 日本語化パック v1.0.0 導入手順
 (2) configデータの導入（FTBQuests・ローディング画面Tips）
 ------------------------------------------
   (a) config フォルダ内の
-      Prominence-II-Hasturian-Era-LangPack-JP-Config-1.0.0.zip を、
+      Prominence-II-Hasturian-Era-LangPack-JP-Config-1.0.1.zip を、
       自分のインスタンスのルートフォルダ（config フォルダと同じ階層）に展開する
       （例: ...\Instances\Prominence II Hasturian Era\ の直下で展開）
 
   (b) 展開すると以下のファイルが上書きされます:
       - config/ftbquests/quests/ 以下（クエスト本文）
       - config/fancymenu/assets/tips.txt（ローディング画面のTips）
+      - config/puffish_skills/categories/ 以下（タレント取得画面のタレント名・説明文）
 
   ※ サーバーでプレイしていて、既にクエストを進めている場合は、
      config/ftbquests/quests/ を上書きする前に必ずバックアップを取ってください。
