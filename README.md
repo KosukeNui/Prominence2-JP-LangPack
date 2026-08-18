@@ -17,8 +17,8 @@ Minecraft 1.20.1 (Fabric) 用の大型モッドパック **[Prominence II: Hastu
 ## 導入方法
 
 1. [Releases](../../releases) から以下2つのzipをダウンロード
-   - `Prominence-II-Hasturian-Era-LangPack-JP-1.0.1.zip`（MOD本体・リソースパック）
-   - `Prominence-II-Hasturian-Era-LangPack-JP-Config-1.0.1.zip`（FTBQuests・Tips）
+   - `Prominence-II-Hasturian-Era-LangPack-JP-1.0.2.zip`（MOD本体・リソースパック）
+   - `Prominence-II-Hasturian-Era-LangPack-JP-Config-1.0.2.zip`（FTBQuests・Tips）
 2. リソースパックのzipは解凍せず、そのまま自分のインスタンスの `resourcepacks/` フォルダにコピー
 3. Configのzipはインスタンスのルートフォルダ（`config/` と同じ階層）に展開し、既存の `config/ftbquests/quests/` と `config/fancymenu/assets/tips.txt` を上書き
 4. ゲームを起動し、オプション → リソースパック で、追加したパックを「選択中」リストの**一番上（最優先）**にして「完了」
