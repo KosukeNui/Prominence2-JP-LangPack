@@ -1,6 +1,13 @@
 ## Prominence II: Hasturian Era 日本語化パック v1.0.3
 
-Zenith Renewed（zenith）MODの翻訳品質を向上させるアップデートです。configのzipに変更はありません（v1.0.2のものをそのままお使いください）。
+Zenith Renewed（zenith）MODの翻訳品質を向上させるアップデートです。
+
+### ダウンロード（このリリースに添付されている全ファイル）
+
+- `Prominence-II-Hasturian-Era-LangPack-JP-1.0.3.zip` — MOD本体・リソースパック（**更新あり**）
+- `Prominence-II-Hasturian-Era-LangPack-JP-Config-1.0.2.zip` — FTBQuests・Tips・タレント画面（変更なし、v1.0.2から同一ファイル）
+
+導入には**両方のzipが必要**です。片方だけでは翻訳が一部しか反映されません。
 
 ### 変更内容
 
@@ -11,4 +18,4 @@ Zenith Renewed（zenith）MODの翻訳品質を向上させるアップデート
 
 ### 導入方法
 
-`resourcepack/`内のzip（`Prominence-II-Hasturian-Era-LangPack-JP-1.0.3.zip`）を再度導入してください。`config/`側の変更はないため、v1.0.2のconfigのzipをそのまま使い続けて問題ありません。
+同梱の [インストール手順.txt](./インストール手順.txt) を参照してください。
