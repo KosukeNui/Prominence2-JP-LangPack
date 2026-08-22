@@ -55,12 +55,13 @@ item_ids:
   <ItemImage id="red_paint_ball" scale="4" />
 </Row>
 
-ペイントボールは、<ItemLink id="color_applicator" />に入れて、[ケーブル](cables.md)や羊毛、テラコッタ、ガラス、コンクリートなど
-着色可能なブロックを塗装するために使います。また、<ItemLink id="matter_cannon" />に入れて小さな塗料の飛沫を撃ち出すこともできます。
+ペイントボールは、<ItemLink id="color_applicator" />で[ケーブル](cables.md)、ウール、テラコッタ、ガラス、コンクリートなどの  
+着色可能なブロックをペイントするために使用します。  
+また、<ItemLink id="matter_cannon" />で使用して、小さなペイントの斑点を発射することもできます。
 
 ## レシピ
 
-マターボール8個で染料を囲む
+染料の周りに8つのマターボール
 
 <Column>
   <Row>
@@ -96,12 +97,13 @@ item_ids:
   <ItemImage id="red_lumen_paint_ball" scale="4" />
 </Row>
 
-通常のペイントボールと全く同じ働きをしますが、<ItemLink id="matter_cannon" />で撃ち出したときに、塗料の飛沫が発光します。
-一種の発煙筒のような使い方ができるでしょう。
+通常のペイントボールと同じように動作しますが、<ItemLink id="matter_cannon" />から発射されると斑点が光を発します。
+
+一種のフレアガンとして役立つと思います。
 
 ## レシピ
 
-ペイントボール8個でグロウストーンダストを囲む
+グロウストーンダストの周りにペイントボール8個
 
 <Column>
   <Row>

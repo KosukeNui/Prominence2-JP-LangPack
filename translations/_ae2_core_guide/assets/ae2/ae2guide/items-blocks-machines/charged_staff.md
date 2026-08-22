@@ -14,9 +14,10 @@ item_ids:
 
 <ItemImage id="charged_staff" scale="4" />
 
-チャージ済みのスタッフは、先端に<ItemLink id="charged_certus_quartz_crystal" />が付いたスティックです。攻撃1回につき300 AEを消費し、6のダメージを与えます。
+チャージ済みのスタッフは、先端に<ItemLink id="charged_certus_quartz_crystal" />が付いた棒です。  
+攻撃ごとに 300 AE を消費し、6 ダメージを与えます。
 
-そのエネルギーは<ItemLink id="charger" />で再充電できます。
+エネルギーは<ItemLink id="charger" />で再チャージできます。
 
 ## レシピ
 

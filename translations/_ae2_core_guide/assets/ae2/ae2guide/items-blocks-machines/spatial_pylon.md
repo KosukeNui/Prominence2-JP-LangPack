@@ -14,11 +14,11 @@ item_ids:
 
 <BlockImage id="spatial_pylon" p:powered_on="true" scale="8" />
 
-空間標識は、[空間IO](../ae2-mechanics/spatial-io.md)において空間フィールドを生成し、対象となる体積を定義するために使います。
+空間標識は、[空間IO](../ae2-mechanics/spatial-io.md)で空間フィールドを生成し、影響を受けるボリュームを定義するために使用されます。
 
-連続した空間標識の列1本につき、[チャンネル](../ae2-mechanics/channels.md)を1個使用します。
+パイロンの連続ラインごとに1つの[チャンネル](../ae2-mechanics/channels.md)が使用されます。
 
-空間標識の列が機能するには、最低でも2ブロック以上の長さが必要です。
+パイロンのラインが機能するには、少なくとも2ブロックの長さが必要です。
 
 ## レシピ
 

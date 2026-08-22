@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: 装飾用ケルタスクォーツブロック
+  title: 装飾用ケルタスブロック
   icon: quartz_stairs
   position: 010
 categories:
@@ -32,14 +32,14 @@ item_ids:
 - ae2:chiseled_quartz_slab
 ---
 
-# 装飾用ケルタスクォーツブロック
+# 装飾用ケルタスブロック
 
 <GameScene zoom="3" background="transparent">
   <ImportStructure src="../assets/assemblies/decorative_certus.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-<ItemLink id="quartz_block" />は、クラフト・製錬・石切りによっていくつかの装飾用建築ブロックに加工できます。
+<ItemLink id="quartz_block" />はクラフト、精錬、石切りして装飾的な建築ブロックにすることができます。
 
 ## レシピ
 

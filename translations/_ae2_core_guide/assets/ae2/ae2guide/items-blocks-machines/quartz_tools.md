@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: クォーツ道具
+  title: クォーツツール
   icon: certus_quartz_pickaxe
   position: 410
 categories:
@@ -19,7 +19,7 @@ item_ids:
 - ae2:nether_quartz_sword
 ---
 
-# クォーツ道具
+# クォーツツール
 
 <Row>
   <ItemImage id="certus_quartz_axe" scale="4" />
@@ -45,8 +45,8 @@ item_ids:
   <ItemImage id="nether_quartz_sword" scale="4" />
 </Row>
 
-クォーツ道具は、ダメージ・耐久値・採掘速度などが鉄の道具と機能的に同一です。ネザークォーツ製と[ケルタスクォーツ](fluix_crystal.md)製の
-バリアントがあります。
+クォーツツールは機能的に鉄ツールと同一で、ダメージ、耐久性、採掘速度なども同じです。  
+ネザークォーツと[ケルタスクォーツ](fluix_crystal.md)のバリエーションがあります。
 
 ## レシピ
 

@@ -1,9 +1,9 @@
 ---
 navigation:
-  title: サンプル構成
+  title: 構築例
   position: 40
 ---
 
-# サンプル構成
+# 構築例
 
 <SubPages />

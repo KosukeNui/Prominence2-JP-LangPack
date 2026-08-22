@@ -14,18 +14,18 @@ item_ids:
 
 <BlockImage id="growth_accelerator" p:powered="true" scale="8"/>
 
-成長加速器は、芽生えたブロックに隣接して設置すると、[ケルタスクォーツやアメジストの成長](../ae2-mechanics/certus-growth.md)を大幅に加速します。
+成長加速器は、芽生えブロックの隣に置くと、ケルタスまたはアメジストの[成長](../ae2-mechanics/certus-growth.md)を大幅に促進します。
 
-不思議なことに、様々な植物の成長も*同様に*加速できます。
+興味深いことに、さまざまな植物の成長も促進できます。
 
 <GameScene zoom="6" interactive={true}>
   <ImportStructure src="../assets/assemblies/growth_accelerator.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-手動で電力を供給するには、上面または底面に<ItemLink id="crank" />を設置して右クリックします。
+手動で電源を入れるには、上部または下部に<ItemLink id="crank" />を配置して右クリックします。
 
-ケーブルとは、ピンク色のフルーシュのグリーブル（装飾部品）がある端でのみ接続します。
+ピンクの受付面がある端のケーブルにのみ接続します。
 
 <GameScene zoom="6" background="transparent">
 <ImportStructure src="../assets/assemblies/accelerator_connections.snbt" />

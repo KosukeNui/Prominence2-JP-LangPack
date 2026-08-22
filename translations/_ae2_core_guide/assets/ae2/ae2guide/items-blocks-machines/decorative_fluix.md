@@ -19,7 +19,7 @@ item_ids:
 <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-<ItemLink id="fluix_block" />は、クラフトや石切りによっていくつかの装飾用建築ブロックに加工できます。
+<ItemLink id="fluix_block" />はクラフトして石切りにすることができ、装飾的な建築ブロックにすることができます。
 
 ## レシピ
 

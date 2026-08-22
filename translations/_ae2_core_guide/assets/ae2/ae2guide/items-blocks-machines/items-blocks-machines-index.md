@@ -1,14 +1,14 @@
 ---
 navigation:
-  title: アイテム・ブロック・機械
+  title: アイテム、ブロック、マシン
   position: 50
 ---
 
-# アイテム・ブロック・機械
+# アイテム、ブロック、マシン
 
-MOD内のアイテム類の一覧です。他のページからリンクされ、その機能の説明が記載されています。
+他のページがリンクするためのmod内の項目のリストと、それらの機能の説明。
 
-## その他の素材とブロック
+## その他の材料とブロック
 
 <CategoryIndex category="misc ingredients blocks" />
 
@@ -20,7 +20,7 @@ MOD内のアイテム類の一覧です。他のページからリンクされ�
 
 <CategoryIndex category="devices" />
 
-## 機械
+## マシン
 
 <CategoryIndex category="machines" />
 

@@ -15,9 +15,11 @@ item_ids:
 
 <BlockImage id="quartz_glass" scale="8" />
 
-<ItemLink id="certus_quartz_dust" />から作られる、ほぼ透明なガラスです。多くのAE2の機械やアイテムを作るのに使われます。
+ほとんどが<ItemLink id="certus_quartz_dust" />で作られた透明なガラスです。
 
-光を放つ「彩光クォーツガラス」というバリアントもあります。
+多くのAE2マシンやアイテムの作成に使用されます。
+
+光を発する鮮やかな石英ガラスのバリエーションもあります。
 
 ## レシピ
 

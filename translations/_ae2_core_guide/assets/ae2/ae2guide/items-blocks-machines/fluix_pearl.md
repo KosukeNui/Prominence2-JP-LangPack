@@ -14,7 +14,8 @@ item_ids:
 
 <ItemImage id="fluix_pearl" scale="4" />
 
-<ItemLink id="fluix_crystal" />で覆われたエンダーパールで、AE2の様々なコンポーネントの生産に使用します。
+<ItemLink id="fluix_crystal" />でコーティングされたエンダーパール。  
+いくつかのAE2コンポーネントの製造に使用されます。
 
 ## レシピ
 

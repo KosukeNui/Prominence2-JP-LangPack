@@ -7,4 +7,4 @@ navigation:
 
 # 量子ネットワークブリッジ
 
-[量子ネットワークブリッジ](../items-blocks-machines/quantum_bridge.md)を参照してください
+[量子ネットワークブリッジ](../items-blocks-machines/quantum_bridge.md)を見てください

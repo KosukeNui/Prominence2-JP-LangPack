@@ -17,7 +17,8 @@ item_ids:
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-クランクは、電力にアクセスできない場合（または<ItemLink id="energy_acceptor" />が無い場合）に機械へ動力を供給するために使用します。序盤の苦労、わかりますよね？
+クランクは、電力(または<ItemLink id="energy_acceptor" />)にアクセスできない場合に、マシンに電力を供給するために使用されます。  
+ゲーム序盤の苦労ですよね?
 
 ## レシピ
 

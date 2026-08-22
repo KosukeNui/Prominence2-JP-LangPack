@@ -14,36 +14,40 @@ item_ids:
 
 <BlockImage id="controller" p:state="online" scale="8" />
 
-コントローラーは、[MEネットワーク](../ae2-mechanics/me-network-connections.md)のルーティングの中枢です。
-これが無いと、ネットワークは「アドホック」状態となり、チャンネルを使用する[デバイス](../ae2-mechanics/devices.md)は合計で最大8個までしか接続できません。
+コントローラは、[MEネットワーク](../ae2-mechanics/me-network-connections.md)のルーティングハブです。
 
-1つの[MEネットワーク](../ae2-mechanics/me-network-connections.md)にコントローラーを2つ持つことはできません。
+これがないと、ネットワークは「アドホック」になり、チャンネルを使用する[デバイス](../ae2-mechanics/devices.md)は合計で最大8個しか持てません。
 
-コントローラーは、面ごとに32[チャンネル](../ae2-mechanics/channels.md)を提供します。
+1つの[MEネットワーク](../ae2-mechanics/me-network-connections.md)に2つのコントローラを配置することはできません。
 
-コントローラーが機能するには、コントローラーブロック1つにつき6 AE/tが必要です。コントローラーブロック1つは8000 AEを蓄えられるため、より大きなネットワークでは追加のエネルギーストレージが必要になる場合があります。詳細は[エネルギー](../ae2-mechanics/energy.md)を参照してください。
+コントローラは、面ごとに32個の[チャンネル](../ae2-mechanics/channels.md)を提供します。
 
-マルチブロックのコントローラーは、かなり自由な形状で組み立てられます。
+コントローラが機能するには、コントローラブロックごとに6AE/tが必要です。各コントローラブロックには8000AEを保存できるため、  
+大規模なネットワークでは追加のエネルギーストレージが必要になる場合があります。  
+詳細については、[エネルギー](../ae2-mechanics/energy.md)を参照してください。
+
+マルチブロックコントローラは、かなり自由な形式で構築できます。
 
 <GameScene zoom="2" background="transparent">
   <ImportStructure src="../assets/assemblies/controllers.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-ただし、いくつか守らなければならないルールがあります。
+ただし、従わなければならないルールがいくつかあります:
 
-1.  [MEネットワーク](../ae2-mechanics/me-network-connections.md)上のすべてのコントローラーブロックは接続されていなければなりません。そうでない場合、ブロックは赤くなります。
-2.  コントローラーのサイズは7x7x7以内でなければなりません。そうでない場合は赤くなります。
-3.  コントローラーは、隣接するブロックをいずれか1つの軸方向にしか2つまで持てません。このルールに違反するブロックは無効化され、赤くなります。
+1. [MEネットワーク](../ae2-mechanics/me-network-connections.md)上のすべてのコントローラーブロックが接続されている必要があります。そうでない場合、ブロックは赤色に変わります。
+2. コントローラーのサイズは7x7x7以内である必要があります。そうでない場合、ブロックは赤色に変わります。
+3. コントローラーは、最大1つの軸に2つの隣接ブロックを持つことができます。  
+   ブロックがこのルールに違反すると、無効になり、赤色に変わります。
 
 <GameScene zoom="2" background="transparent">
   <ImportStructure src="../assets/assemblies/controller_rules.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-すべてのルールが守られ、電力が供給されていれば、コントローラーは光り、色が変化し続けるはずです。
+すべてのルールに従って電源が入っている限り、コントローラーは光り、色が変わります。
 
-コントローラーを右クリックすると、<ItemLink id="network_tool" />と同じGUIが開きます。
+コントローラーを右クリックすると、<ItemLink id="network_tool" />と同じGUIが表示されます。
 
 ## レシピ
 

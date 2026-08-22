@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: 外装ケーブル
+  title: ファサード
   icon: facade
   icon_nbt: '{item: "minecraft:stone"}'
   position: 110
@@ -11,37 +11,38 @@ item_ids:
 - ae2:facade
 ---
 
-# 外装ケーブル
+# ファサード
 
-外装ケーブルを使うと、拠点の見た目をよりすっきりさせられます。どちらのサイズのケーブルにも被せることができ、様々な種類のブロックで作れます。
+ファサードを使用すると、基地をよりすっきりと見せることができます。  
+ファサードは、両方のサイズのケーブルをカバーでき、さまざまな種類のブロックで作成できます。
 
 <GameScene zoom="6" background="transparent">
   <ImportStructure src="../assets/assemblies/facades_1.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-ケーブルのすべての面を覆えますが、[サブパーツ](../ae2-mechanics/cable-subparts.md)やケーブル接続部は突き出た状態のままになります。
+ケーブルのすべての側面を覆うことができますが、[サブパーツ](../ae2-mechanics/cable-subparts.md)とケーブル接続は突き出たままになります。
 
 <GameScene zoom="6"  interactive={true}>
   <ImportStructure src="../assets/assemblies/facades_2.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-工夫して使えば、拠点の見た目を良くしたり、面ごとに異なるテクスチャを持つブロックを作ったりできます。
+これらを巧みに活用してベースの美観を向上させたり、各面に異なるテクスチャを持つブロックを作成したりします。
 
 <GameScene zoom="4" interactive={true}>
   <ImportStructure src="../assets/assemblies/facades_3.snbt" />
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-## 外装ケーブルを隠す
+## ファサードを隠す
 
-外装ケーブルは、<a href="network_tool.md">ネットワークツール</a>をどちらかの手に持っている間は非表示になります。
+どちらかの手に<a href="network_tool.md">ネットワークツール</a>を持っている間は、ファサードは非表示になります。
 
-隠れた外装ケーブルの奥にあるブロックとは、外装ケーブルを取り外さなくても相互作用できます。
+最初にファサードを削除しなくても、非表示のファサードの背後にあるブロックを操作できます。
 
 ## レシピ
 
-作りたいテクスチャのブロックを、4つの<ItemLink id="cable_anchor" />で囲んで中央に置きます。
+テクスチャを適用したいブロックを4つの<ItemLink id="cable_anchor" />の中央に配置します。
 
-![Facade Recipe](../assets/diagrams/facade_recipe.png)
+![ファサードレシピ](../assets/diagrams/facade_recipe.png)

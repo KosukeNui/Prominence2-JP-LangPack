@@ -27,21 +27,23 @@ item_ids:
   <ItemImage id="engineering_processor" scale="4" />
 </Row>
 
-プロセッサは、AE2の[デバイス](../ae2-mechanics/devices.md)や機械の主要な材料の1つです。また、最初に直面する大きな自動化の
-課題でもあります。プロセッサには3種類あり、それぞれ金・<ItemLink id="certus_quartz_crystal" />・ダイヤモンドを使って作られます。
-これらは[金型](presses.md)を使って<ItemLink id="inscriber" />で、複数段階の工程を経て作られます(通常は複数の刻印機と
-フィルター付きパイプの連携によって実現されます)。
+プロセッサは、AE2[デバイス](../ae2-mechanics/devices.md)およびマシンの主要な構成要素の1つです。  
+また、最初の大きな自動化の課題の1つでもあります。  
+プロセッサには、それぞれ金、<ItemLink id="certus_quartz_crystal" />、ダイヤモンドで作られた3つのタイプがあります。  
+これらは、<ItemLink id="inscriber" />の[金型](presses.md)を使用して、複数のステップから成るプロセス  
+(通常は、一連のインスクライバーとフィルター付き配管によって実現)で製造されます。
 
-## 生産手順
+## 加工手順
 
 <Column gap="5">
-  1.  必要な材料(シリコン・レッドストーン・金・<ItemLink id="certus_quartz_crystal" />・ダイヤモンド)を集める/作る
+  1.  必要な材料を集めたり作ったりします:  
+  シリコン、レッドストーン、金、<ItemLink id="certus_quartz_crystal" />、ダイヤモンド。
 
   <RecipeFor id="silicon" />
 
   <br />
 
-  2.  前段階の回路基板をプレスする
+  2.  必要なプリント回路部品を挿入する
 
   <Row>
     <RecipeFor id="printed_silicon" />
@@ -57,7 +59,7 @@ item_ids:
 
   <br />
 
-  3.  最終組み立て
+  3.  最終組立
 
   <Row>
     <RecipeFor id="logic_processor" />

@@ -14,7 +14,8 @@ item_ids:
 
 <ItemImage id="certus_quartz_dust" scale="4" />
 
-<ItemLink id="certus_quartz_crystal" /> を<ItemLink id="inscriber" />で砕いたものです。AE2の様々な素材やコンポーネントの生産に使用します。
+<ItemLink id="inscriber" />によって粉砕された<ItemLink id="certus_quartz_crystal" />。  
+いくつかのAE2材料とコンポーネントの製造に使用されます。
 
 ## レシピ
 

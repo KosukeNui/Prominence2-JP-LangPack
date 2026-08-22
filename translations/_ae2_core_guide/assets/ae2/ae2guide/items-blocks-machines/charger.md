@@ -14,19 +14,27 @@ item_ids:
 
 <BlockImage id="charger" scale="8" />
 
-チャージャーは、対応するツールや<ItemLink id="certus_quartz_crystal" />を充電する手段を提供します。
+チャージャーは、サポートされているツールと<ItemLink id="certus_quartz_crystal" />を充電する方法を提供します。
 
-電力は上面または底面から供給でき、AE2の[ケーブル](cables.md)、または他のmodの電力ケーブルのどちらも使用できます。AE2の電力（AE）とForge Energy（FE）のどちらも受け入れ可能です。アイテムはどの面からでも挿入・取り出しができます。取り出せるのは結果物のみなので、ケルタス水晶がチャージ済みケルタスと間違って取り出されるのを防ぐためのフィルターは不要です。自動化を容易にするため、<ItemLink id="certus_quartz_wrench" />で回転させることができます。
+電源は、上部または下部、AE2の[ケーブル](cables.md)、またはその他のmod電源ケーブルを介して供給できます。
 
-<ItemLink id="certus_quartz_crystal" />から<ItemLink id="charged_certus_quartz_crystal" />を、<ItemLink id="minecraft:compass" />から<ItemLink id="meteorite_compass" />を作るのに使用できます。
+AE2の電源(AE)またはForge Energy(FE)のいずれかを受け入れることができます。  
+アイテムはどの側からでも搬入出できます。  
+搬出できるのは結果のみなので、  
+チャージ済みのケルタスクォーツではなくケルタスクォーツの水晶を搬出することを防ぐフィルターは必要ありません。  
+自動化を容易にするために、<ItemLink id="certus_quartz_wrench" />を使用して回転できます。
 
-手動で電力を供給するには、上面または底面に<ItemLink id="crank" />を設置し、アイテムがチャージされるまで右クリックし続けます。
+<ItemLink id="certus_quartz_crystal" />から<ItemLink id="charged_certus_quartz_crystal" />を作成し、  
+<ItemLink id="minecraft:compass" />から<ItemLink id="meteorite_compass" />を作成するために使用できます。
 
-また、AE2の村人の作業台としても機能します。
+手動で電源を入れるには、上部または下部に<ItemLink id="crank" />を配置し、  
+アイテムが充電されるまで右クリックします。
 
-## 簡易自動化
+AE2村人のワークステーションとしても機能します。
 
-一例として、回転できる性質を活かして、次のようにチャージャーを半自動化できます。
+## シンプルな自動化
+
+たとえば、回転機能により、次のように充電器を半自動化できます。
 
 <GameScene zoom="4" background="transparent">
   <ImportStructure src="../assets/assemblies/charger_hopper.snbt" />

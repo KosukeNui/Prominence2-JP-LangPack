@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: フルーシュ強化のスミシングテンプレート
+  title: フルーシュの鍛冶型
   icon: fluix_upgrade_smithing_template
   position: 410
 categories:
@@ -12,11 +12,11 @@ item_ids:
 
 <ItemImage id="fluix_upgrade_smithing_template" scale="8" />
 
-# フルーシュ強化のスミシングテンプレート
+# フルーシュの鍛冶型
 
-バニラのスミシングテンプレートとは異なり、これはゼロから作ることができます。
+バニラの鍛冶型とは異なり、これは最初から作成できます。
 
-[フルーシュ製ツール](fluix_tools.md)に必要です
+[フルーシュツール](fluix_tools.md)に必要です
 
 ## レシピ
 

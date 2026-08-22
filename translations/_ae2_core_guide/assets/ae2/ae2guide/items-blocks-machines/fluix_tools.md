@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: フルーシュ製ツール
+  title: フルーシュツール
   icon: fluix_pickaxe
   position: 410
 categories:
@@ -14,7 +14,7 @@ item_ids:
 - ae2:fluix_sword
 ---
 
-# フルーシュ製ツール
+# フルーシュツール
 
 <Row>
   <ItemImage id="fluix_axe" scale="4" />
@@ -28,11 +28,12 @@ item_ids:
   <ItemImage id="fluix_sword" scale="4" />
 </Row>
 
-[フルーシュ](fluix_crystal.md)製ツールは鉄ツールに近い性能で、耐久値が3倍あり、攻撃力と採掘速度もわずかに高くなっています。
+[フルーシュ](fluix_crystal.md)ツールは鉄のツールに似ており、耐久性が3倍、攻撃ダメージと採掘速度がわずかに高くなっています。
 
-すべてのフルーシュ製ツールは、幸運/戦利品レベル1相当の効果を常に持っているかのように振る舞います。エンチャントテーブルを使えるようになる前は特に便利です。
+すべてのフルーシュツールは、少なくとも幸運/略奪1を持っているかのように動作します。  
+これは、エンチャントテーブルにアクセスする前に役立ちます。
 
-<ItemLink id="fluix_upgrade_smithing_template" />を作る必要があります。
+<ItemLink id="fluix_upgrade_smithing_template" />を作成する必要があります。
 
 ## レシピ
 

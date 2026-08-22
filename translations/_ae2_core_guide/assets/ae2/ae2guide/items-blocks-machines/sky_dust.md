@@ -14,10 +14,10 @@ item_ids:
 
 <ItemImage id="sky_dust" scale="4" />
 
-<ItemLink id="inscriber" />で砕かれた<ItemLink id="sky_stone_block" />ブロックです。<ItemLink id="cell_component_256k" />や
-<ItemLink id="sky_stone_block" />の生産に使われます。
+<ItemLink id="inscriber" />によって押しつぶされた<ItemLink id="sky_stone_block" />ブロック。
+<ItemLink id="cell_component_256k" />および<ItemLink id="sky_stone_block" />の作成に使用されます。
 
-<ItemLink id="annihilation_plane" />をワールド高度上限で上向きに設置することでも入手できます。
+<ItemLink id="annihilation_plane" />をワールドの高さ制限まで上向きに向けることでも取得できます。
 
 ## レシピ
 

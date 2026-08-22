@@ -14,11 +14,13 @@ item_ids:
 
 <ItemImage id="fluix_crystal" scale="4" />
 
-*「フルーシュの水晶は、あるエネルギーの形態を別の形態へ吸収・変換する独特の能力を持ち、あらゆるマターエネルギー技術の基盤となっている」*
+*「フルーシュの水晶は、エネルギーを吸収してある形から別の形に変換する独自の能力を備えており、*  
+*すべてのMEテクノロジーの基礎となっています」*
 
-AE2のブロック、[デバイス](../ae2-mechanics/devices.md)、アイテムの主要な材料の一つ。ネザークォーツ、レッドストーン、<ItemLink id="charged_certus_quartz_crystal" />を水に投げ込むことで作られます。
+AE2ブロック、[デバイス](../ae2-mechanics/devices.md)、およびアイテムの主な材料の1つです。  
+ネザークォーツ、レッドストーン、および<ItemLink id="charged_certus_quartz_crystal" />を水中に投げ込むことで作成されます。
 
-<ItemLink id="formation_plane" />と<ItemLink id="annihilation_plane" />を使って[自動化](../example-setups/throw-in-water-automation.md)できます。
+<ItemLink id="formation_plane" />および<ItemLink id="annihilation_plane" />を使用して[自動化](../example-setups/throw-in-water-automation.md)できます。
 
 ## レシピ
 

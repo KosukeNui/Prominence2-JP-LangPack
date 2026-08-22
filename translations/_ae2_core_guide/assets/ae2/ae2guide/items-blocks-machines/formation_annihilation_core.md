@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: 形成コアと消滅コア
+  title: 形成/消滅コア
   icon: formation_core
   position: 010
 categories:
@@ -11,7 +11,7 @@ item_ids:
 - ae2:annihilation_core
 ---
 
-# 形成コアと消滅コア
+# 形成/消滅コア
 
 <Row>
   <ItemImage id="formation_core" scale="4" />
@@ -19,7 +19,9 @@ item_ids:
   <ItemImage id="annihilation_core" scale="4" />
 </Row>
 
-これらはAE2の入力・出力用[デバイス](../ae2-mechanics/devices.md)の主要なコンポーネントです。<ItemLink id="fluix_crystal" />と[論理プロセッサ](processors.md)の力を使い、デバイスがアイテム・ブロック・液体などを入出力できるようにします。（実際の機能は無く、単なるクラフトの中間素材です）
+これらは、AE2の入力および出力[デバイス](../ae2-mechanics/devices.md)の主要コンポーネントです。  
+<ItemLink id="fluix_crystal" />と[プロセッサ](processors.md)のパワーを使用して、  
+デバイスがアイテム、ブロック、流体などを入力および出力できるようにします(実際の機能はなく、作成の中間体にすぎません)
 
 ## レシピ
 

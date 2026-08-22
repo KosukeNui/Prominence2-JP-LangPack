@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: エネルギーセル
+  title: エナジーセル
   icon: energy_cell
   position: 110
 categories:
@@ -12,7 +12,7 @@ item_ids:
 - ae2:creative_energy_cell
 ---
 
-# エネルギーセル
+# エナジーセル
 
 <Row gap="20">
   <BlockImage id="energy_cell" scale="8" p:fullness="4" />
@@ -22,9 +22,12 @@ item_ids:
   <BlockImage id="creative_energy_cell" scale="8" />
 </Row>
 
-エネルギーセルは、ネットワークに[エネルギー](../ae2-mechanics/energy.md)の貯蔵容量を追加します。ある程度のエネルギーバッファがあると、大量のアイテムが挿入・取り出しされた際のエネルギー消費のスパイクを緩和でき、また貯蔵容量が大きいほど、エネルギーが生成されていない間（ソーラーパネルの夜間など）でもネットワークを稼働させたり、[空間ストレージ](../ae2-mechanics/spatial-io.md)の膨大な瞬間的エネルギー消費に対応したりできます。
+エネルギーセルは、ネットワークにより多くの[エネルギー](../ae2-mechanics/energy.md)ストレージを提供します。  
+ある程度のエネルギーバッファは、大量のアイテムが挿入または抽出されるときにエネルギー消費の急増を緩和するのに役立ちます。  
+また、大量のエネルギーストレージは、エネルギーが生成されていないとき(ソーラー パネルを使用した夜間など)にネットワークを実行したり、  
+[空間ストレージ](../ae2-mechanics/spatial-io.md)の大量の瞬間エネルギー消費を処理したりすることができます。
 
-## 残量バー
+## 塗りつぶしバー
 
 <Row>
 <BlockImage id="energy_cell" scale="4" p:fullness="0" />
@@ -34,19 +37,21 @@ item_ids:
 <BlockImage id="energy_cell" scale="4" p:fullness="4" />
 </Row>
 
-セルの側面にあるバーは、蓄えられているエネルギー量に対応します。
+セルの側面にあるバーは、そのセルのエネルギー量に対応しています。
 
-*   充電率25%未満で0
-*   充電率25%〜50%で1
-*   充電率50%〜75%で2
-*   充電率75%〜99%で3
-*   充電率99%超で4
+* 25% 未満の充電の場合 0
+* 25% から 50% の充電の場合 1
+* 50% から 75% の充電の場合 2
+* 75% から 99% の充電の場合 3
+* 99% を超える充電の場合 4
 
 ## セルの種類
 
-*   <ItemLink id="energy_cell" />は20万AEを蓄えられ、通常の使用に伴う電力の急な変動に難なく対応できるため、ほとんどの用途にはこれ1つで十分です。
-*   <ItemLink id="dense_energy_cell" />は160万AEを蓄えられ、蓄えた電力でネットワークを稼働させたい場合や、大規模な[空間ストレージ](../ae2-mechanics/spatial-io.md)構成の膨大な瞬間的エネルギー消費に対応したい場合に向いています。
-*   <ItemLink id="creative_energy_cell" />はテスト用のクリエイティブアイテムで、無限のパワァァァ、その他もろもろを提供します。
+* <ItemLink id="energy_cell" />は200kAEを保存でき、ほとんどの使用ケースでは1つで十分であり、  
+  通常のネットワーク使用時の電力サージを簡単に処理できます。
+* <ItemLink id="dense_energy_cell" />は1.6MAEを保存でき、保存された電力でネットワークを実行したい場合や、  
+  大規模な[空間ストレージ](../ae2-mechanics/spatial-io.md)セットアップの大量の瞬間エネルギー消費を処理する場合に使用します。
+* <ItemLink id="creative_energy_cell" />は、無制限のパワーなどを提供する、テスト用のクリエイティブアイテムです。
 
 ## レシピ
 

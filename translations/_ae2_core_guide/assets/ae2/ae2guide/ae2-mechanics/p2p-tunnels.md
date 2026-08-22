@@ -7,4 +7,4 @@ navigation:
 
 # P2Pトンネル
 
-[P2Pトンネル](../items-blocks-machines/p2p_tunnels.md)を参照してください
+[P2Pトンネル](../items-blocks-machines/p2p_tunnels.md)を見てください

@@ -14,24 +14,24 @@ item_ids:
 
 <BlockImage id="io_port" p:powered="true" scale="8" />
 
-IO Portを使うと、[ストレージセル](../items-blocks-machines/storage_cells.md)から[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)へ、
-あるいはその逆方向へ、高速に中身を出し入れできます。
+入出力ポートを使用すると、  
+[ストレージセル](../items-blocks-machines/storage_cells.md)を[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)にすばやく充填したり、空にしたりできます。
 
-<ItemLink id="certus_quartz_wrench" />で向きを変更できます。
+<ItemLink id="certus_quartz_wrench" /> を使用して回転できます。
 
 ## 設定
 
-*   IO Portは、セルが空になったとき・満杯になったとき・作業が完了したときに、セルを出力スロットへ移動するよう設定できます。
-*   <ItemLink id="redstone_card" />を挿入すると、さまざまなレッドストーン条件のオプションが追加されます。
-*   GUI中央には、アイテムをどちらの方向へ転送するか(セルから[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)へ、
-    またはストレージからセルへ)を設定する矢印があります。
+* 入出力ポートは、セルが空、満杯、または作業が完了したときにセルを出力スロットに移動するように設定できます。
+* <ItemLink id="redstone_card" />が挿入されている場合は、さまざまなレッドストーン条件のオプションが表示されます
+* GUIの中央には、アイテムをセルから[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)へ、  
+  またはストレージからセルへ転送する方向を設定する矢印があります。
 
 ## アップグレード
 
-IO Portは以下の[アップグレード](upgrade_cards.md)に対応しています。
+入出力ポートは、次の[アップグレード](upgrade_cards.md)をサポートします:
 
-*   <ItemLink id="speed_card" />: 1回の操作で移動する量が増加します
-*   <ItemLink id="redstone_card" />: レッドストーン制御を追加し、ハイ信号時に作動・ロー信号時に作動・パルスごとに1回作動、を選択できます
+* <ItemLink id="speed_card" />は、操作ごとに移動する物の量を増やします
+* <ItemLink id="redstone_card" />は、レッドストーン制御を追加し、高信号、低信号、またはパルスごとに1回アクティブにできるようにします
 
 ## レシピ
 

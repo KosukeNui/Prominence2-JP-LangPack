@@ -14,7 +14,7 @@ item_ids:
 
 <BlockImage id="fluix_block" scale="8" />
 
-<ItemLink id="fluix_crystal" />の保管用ブロックです。いくつかの機械のレシピにも使用されます。
+<ItemLink id="fluix_crystal" />の保管ブロック。いくつかのマシンのレシピでも使用されます。
 
 ## レシピ
 

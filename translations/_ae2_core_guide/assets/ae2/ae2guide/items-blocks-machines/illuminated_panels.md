@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: 照明パネル
+  title: 照光パネル
   icon: semi_dark_monitor
   position: 010
 categories:
@@ -12,14 +12,14 @@ item_ids:
 - ae2:dark_monitor
 ---
 
-# 照明パネル
+# 照光パネル
 
 <GameScene zoom="6" background="transparent">
   <ImportStructure src="../assets/assemblies/illuminated_panels.snbt" />
   <IsometricCamera yaw="-75" pitch="30" />
 </GameScene>
 
-照明パネルは装飾用の光源で、[ターミナル](terminals.md)の生産にも使用されます。
+照光パネルは装飾用の光源で、[ターミナル](terminals.md)の製造にも使用されます。
 
 これらは[ケーブルサブパーツ](../ae2-mechanics/cable-subparts.md)です。
 

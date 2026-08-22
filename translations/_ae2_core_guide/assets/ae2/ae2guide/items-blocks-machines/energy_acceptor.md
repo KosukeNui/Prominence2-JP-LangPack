@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: エネルギーアクセプター
+  title: エナジーアクセプター
   icon: energy_acceptor
   position: 110
 categories:
@@ -10,7 +10,7 @@ item_ids:
 - ae2:energy_acceptor
 ---
 
-# エネルギーアクセプター
+# エナジーアクセプター
 
 <Row gap="20">
 <BlockImage id="energy_acceptor" scale="8" /> 
@@ -20,20 +20,24 @@ item_ids:
 </GameScene>
 </Row>
 
-エネルギーアクセプターは、他のテックMODから供給される一般的な形式のエネルギーを、AE2内部の[エネルギー](../ae2-mechanics/energy.md)形式であるAEに変換します。<ItemLink id="controller" />も同様の変換ができますが、コントローラーの面は貴重なので、代わりにエネルギーアクセプターを使う方が良いことがよくあります。
+エナジーアクセプターは、他の技術モジュールからの一般的なエネルギー形式をAE2の内部形式の[エネルギー](../ae2-mechanics/energy.md)、AEに変換します。  
+<ItemLink id="controller" />でもこれを行うことができますが、コントローラーの面は貴重なので、  
+代わりにエナジーアクセプターを使用する方がよい場合がよくあります。
 
-Forge EnergyおよびTechreborn Energyの変換比率は次のとおりです。
+フォージエネルギーとテックリボーンエネルギーの変換比率は次のとおりです。
 
-*   2 FE = 1 AE（Forge）
-*   1 E  = 2 AE（Fabric）
+* 2 FE = 1 AE (フォージ)
+* 1 E = 2 AE (ファブリック)
 
-変換速度は、ネットワークがどれだけAEを蓄えられるかに完全に依存します。理由については[このページ](../ae2-mechanics/energy.md)で解説しています。
+変換速度は、ネットワークが保存できるAEの量に完全に依存します。  
+その理由は、[このページ](../ae2-mechanics/energy.md)で説明されています。
 
 ## バリエーション
 
-エネルギーアクセプターには通常タイプとフラット/[サブパーツ](../ae2-mechanics/cable-subparts.md)タイプの2種類があります。これにより、より省スペースな構成にできます。
+エナジーアクセプターには、通常とフラットの2種類があります/[サブパーツ](../ae2-mechanics/cable-subparts.md)。  
+これにより、一部のセットアップをよりコンパクトにすることができます。
 
-エネルギーアクセプターは、クラフトグリッドで通常タイプとフラットタイプを切り替えられます。
+エナジーアクセプターは、クラフトグリッド内で通常とフラットの間で入れ替えることができます。
 
 ## レシピ
 

@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: マターボール
+  title: 物質ボール
   icon: matter_ball
   position: 010
 categories:
@@ -10,10 +10,10 @@ item_ids:
 - ae2:matter_ball
 ---
 
-# マターボール
+# 物質ボール
 
 <ItemImage id="matter_ball" scale="4" />
 
-汎用物質の塊で、<ItemLink id="matter_cannon" />の弾薬や、[ペイントボール](paintballs.md)の生成に使えます。
+一般的な物質のボール。<ItemLink id="matter_cannon" />の弾薬として、または[ペイントボール](paintballs.md)の作成に便利です。
 
-<ItemLink id="condenser" />をマターボールモードにして、アイテムまたはバケツ256個で作られます。
+物質ボールモードの<ItemLink id="condenser" />で256個のアイテムまたはバケツを使用して作成します。

@@ -14,11 +14,12 @@ item_ids:
 
 <ItemImage id="certus_quartz_crystal" scale="4" />
 
-*「ケルタスクォーツの水晶は、その結晶格子に大量のエネルギーを取り込めるという独特の性質を持っている」*
+*「セルタスクォーツの水晶は、結晶マトリックスに大量のエネルギーを受け入れるというユニークな特性を持っています」*
 
-AE2のブロック、[デバイス](../ae2-mechanics/devices.md)、アイテムの主要な材料の一つ。[芽生えたケルタス](../ae2-mechanics/certus-growth.md)から成長させることで作られます。
+AE2ブロック、[デバイス](../ae2-mechanics/devices.md)、およびアイテムの主要材料の1つ。  
+[芽生えたケルタスクォーツ](../ae2-mechanics/certus-growth.md)から成長させて作られます。
 
-## 別の入手方法
+## 代替レシピ
 
 <Recipe id="misc/deconstruction_certus_quartz_block" />
 

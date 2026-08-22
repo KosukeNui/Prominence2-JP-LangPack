@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: クォーツナイフ
+  title: カッティングナイフ
   icon: certus_quartz_cutting_knife
   position: 410
 categories:
@@ -19,9 +19,10 @@ item_ids:
   <ItemImage id="nether_quartz_cutting_knife" scale="4" />
 </Row>
 
-クォーツナイフは、<ItemLink id="name_press" />や<ItemLink id="cable_anchor" />を作るのに使用します。
+カッティングナイフは、<ItemLink id="name_press" />や<ItemLink id="cable_anchor" />の作成に使用されます。
 
-名称の金型を作るには、クォーツナイフを右クリックして金属のインゴットを入れ、書き込みたい名前を入力してから、できあがったプレートを取り出すだけです。
+ネームプレスを作成するには、カッティングナイフを右クリックして金属のインゴットを挿入し、  
+プレートに書きたい名前を入力して、完成したプレートを取り出すだけです。
 
 ## レシピ
 

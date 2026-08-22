@@ -15,12 +15,12 @@ item_ids:
 
 <BlockImage id="sky_stone_block" scale="8" />
 
-[隕石](../ae2-mechanics/meteorites.md)を構成する素材で、<ItemLink id="sky_stone_tank" />、<ItemLink id="not_so_mysterious_cube" />、
-<ItemLink id="cell_component_256k" />のレシピに、そして何より重要な<ItemLink id="controller" />のレシピに使われます。
+材料[隕石](../ae2-mechanics/meteorites.md)は、<ItemLink id="sky_stone_tank" />、<ItemLink id="not_so_mysterious_cube" />、  
+<ItemLink id="cell_component_256k" />、そして最も重要な<ItemLink id="controller" />のレシピで使用されます。
 
 ## レシピ
 
-上向きに設置した消滅プレーンをワールド高度上限に配置すると、スカイストーンダストが手に入ります
+スカイ ストーンダストを取得するには、最大ワールド高度で上向きの消滅プレーンを配置します。
 
 <RecipeFor id="sky_stone_block" />
 

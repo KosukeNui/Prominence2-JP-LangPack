@@ -12,6 +12,7 @@ icon: fluix_glass_cable
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-AE2では、特定の[デバイス](devices.md)やコンポーネントを、ケーブルと同じブロックに設置できます。これはコンパクトなセットアップに便利です。
-<ItemLink id="certus_quartz_wrench" />や<ItemLink id="network_tool" />でシフト右クリックすると、そのブロック内の他の要素を壊さずに
-サブパーツ（またはケーブル）単体だけを壊すことができます。
+AE2では、特定の[デバイス](devices.md)とコンポーネントを同じブロック内のケーブルに配置できます。  
+これはコンパクトなセットアップに役立ちます。  
+<ItemLink id="certus_quartz_wrench" />または<ItemLink id="network_tool" />をShiftキーを押しながら右クリックすると、  
+そのブロック内のすべてを壊すことなく、単一のサブパーツ(またはケーブル)を切り離すことができます。

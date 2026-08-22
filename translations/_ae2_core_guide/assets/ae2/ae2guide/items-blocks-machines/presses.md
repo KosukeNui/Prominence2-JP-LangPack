@@ -16,7 +16,7 @@ item_ids:
 
 # 金型
 
-<ItemLink id="inscriber" />で使う金型は5種類あります。
+<ItemLink id="inscriber" />では5種類の金型が使用されています。
 
 <Row>
   <ItemImage id="silicon_press" scale="4" />
@@ -30,11 +30,13 @@ item_ids:
 
 <ItemImage id="name_press" scale="4" />
 
-## プロセッサ用金型
+## プロセッサプレス
 
-シリコン基盤・論理回路・演算回路・情報処理回路の金型は、[プロセッサ](processors.md)の生産に使われます。
-これら4種類の金型は、[隕石](../ae2-mechanics/meteorites.md)の中にある<ItemLink id="mysterious_cube" />を破壊することで入手できます。
-<ItemLink id="inscriber" />で複製することもできます。
+[プロセッサ](processors.md)の製造には、シリコン、基本、上級、発展の金型が使用されます。
+
+これらの4つの金型は、[隕石](../ae2-mechanics/meteorites.md)内の<ItemLink id="mysterious_cube" />を破壊することで取得できます。
+
+これらは<ItemLink id="inscriber" />で複製することもできます。
 
 <Column>
   <Row>
@@ -50,10 +52,11 @@ item_ids:
   </Row>
 </Column>
 
-## 名称の金型
+## 名称銘記プレス
 
-名称の金型は、刻印機の中でアイテムに名前を付けるために使え、金床と似た働きをします。
+名称銘記プレスは、金床のように、刻印機でアイテムに名前を付けるために使用できます。
 
-作成するには、<ItemLink id="certus_quartz_cutting_knife" />または<ItemLink id="nether_quartz_cutting_knife" />を右クリックして
-金属のインゴットを挿入し、プレートに書き込みたい名前を入力してから、完成したプレートを取り出すだけです。刻印機では
-一度に1枚または2枚のプレートを使用でき、2枚使う場合は上のスロット、下のスロットの順で両方の名前を組み合わせて印字します。
+作成するには、<ItemLink id="certus_quartz_cutting_knife" />または<ItemLink id="nether_quartz_cutting_knife" />を右クリックして金属のインゴットを挿入し、　　
+プレートに書きたい名前を入力して、完成したプレートを取り出すだけです。　　
+刻印機では一度に1枚または2枚のプレートを使用できます。
+2枚のプレートを使用する場合は、上部のスロット、次に下部のスロットの両方の名前の組み合わせを使用して名前が印刷されます。

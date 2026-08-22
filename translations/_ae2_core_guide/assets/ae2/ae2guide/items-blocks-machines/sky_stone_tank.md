@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: スカイストーンのタンク
+  title: スカイストーンタンク
   icon: sky_stone_tank
   position: 310
 categories:
@@ -10,11 +10,12 @@ item_ids:
 - ae2:sky_stone_tank
 ---
 
-# スカイストーンのタンク
+# スカイストーンタンク
 
 <BlockImage id="sky_stone_tank" scale="8" />
 
-液体バケツ16個分を貯蔵できる液体タンクです。回収しても中身は保持されません。それ以外、特に語ることはありません。
+16バケツ分の液体を貯蔵する液体タンクです。  
+持ち上げても中身は残りません。他に言うことはありません。
 
 ## レシピ
 

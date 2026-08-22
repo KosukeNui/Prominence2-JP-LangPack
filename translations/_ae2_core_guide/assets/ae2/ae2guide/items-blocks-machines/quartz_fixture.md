@@ -1,7 +1,7 @@
 ---
 navigation:
   parent: items-blocks-machines/items-blocks-machines-index.md
-  title: クォーツ電灯
+  title: クォーツ器具
   icon: quartz_fixture
   position: 010
 categories:
@@ -11,7 +11,7 @@ item_ids:
 - ae2:light_detector
 ---
 
-# クォーツ電灯
+# クォーツ器具
 
 <Row>
 <BlockImage id="quartz_fixture" scale="8" />
@@ -19,9 +19,9 @@ item_ids:
 <BlockImage id="light_detector" scale="8" />
 </Row>
 
-チャージ済みケルタスクォーツ電灯は、光を放つ小さな装飾ブロックです。
+充電されたクォーツ器具は、光を発する小さなグリーブルです。
 
-光検知器は、代わりに設置されたブロックの明るさレベルに応じてレッドストーン信号を出力します。
+代わりに、光検出器具は、ブロックの光レベルに応じてレッドストーン信号を発します。
 
 ## レシピ
 

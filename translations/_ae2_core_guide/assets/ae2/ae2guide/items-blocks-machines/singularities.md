@@ -15,24 +15,25 @@ item_ids:
 
 <ItemImage id="singularity" scale="4" />
 
-非常に濃縮された物質の塊です。
+非常にコンパクトな物質の球体。
 
-<ItemLink id="condenser" />をシンギュラリティモードにして、アイテムまたはバケツ256,000個で作られます。
+特異点モードの<ItemLink id="condenser" />で256,000個のアイテムまたはバケツを使用して作成されました。
 
 ## 量子もつれシンギュラリティ
 
 <ItemImage id="quantum_entangled_singularity" scale="4" />
 
-2つの[量子ネットワークブリッジ](quantum_bridge.md)の間に接続を作るために必要で、常に対になって生成されます。接続を作るには、
-対になった量子もつれシンギュラリティの片方を、両側それぞれのブリッジの<ItemLink id="quantum_link" />に入れます。
+2つの[量子ネットワークブリッジ](quantum_bridge.md)間の接続を作成するために必要なもので、常に一致するペアで生成されます。  
+接続を作成するには、量子もつれシンギュラリティのペアの1つを、両側のブリッジの<ItemLink id="quantum_link" />に配置します。
 
-<ItemLink id="minecraft:ender_pearl" />または<ItemLink id="ender_dust" />と<ItemLink id="singularity" />を反応させることで
-作られます。どんな爆発力でも反応を引き起こすには十分です。
+これらは、<ItemLink id="minecraft:ender_pearl" />または<ItemLink id="ender_dust" />\
+と<ItemLink id="singularity" />の間で反応を引き起こすことによって作成されます。  
+爆発力があれば、反応を引き起こすのに十分なはずです。
 
 <RecipeFor id="quantum_entangled_singularity" />
 
-***クリーパーによる爆発ですら、ほぼどんな爆発でも機能します。***
+***ほぼすべての爆発、クリーパーでも機能します。***
 
-常に対で生成されますが、必要な<ItemLink id="singularity" />は1個だけです。
+常にペアで生成されますが、必要なのは1つの<ItemLink id="singularity" />だけです。
 
-作成した際は、バニラの金床で名前を付けておくと良いでしょう。
+バニラの金床を使用して作成する場合は、名前を付けてラベルを付けることをお勧めします。

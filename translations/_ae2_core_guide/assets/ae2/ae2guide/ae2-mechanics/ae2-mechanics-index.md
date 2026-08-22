@@ -1,9 +1,9 @@
 ---
 navigation:
-  title: AE2の仕組み
+  title: AE2の機械
   position: 30
 ---
 
-# AE2の仕組み
+# AE2の機械
 
 <SubPages />

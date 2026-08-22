@@ -19,33 +19,33 @@ item_ids:
   <ItemImage id="wireless_crafting_terminal" scale="4" />
 </Row>
 
-無線ターミナルは、通常の有線[ターミナル](terminals.md)の携帯版です。有線版と全く同じUIを持ちますが、
-<ItemLink id="view_cell" />用のスロットの代わりに[アップグレードカード](upgrade_cards.md)用のスロットがあります。
+無線ターミナルは、通常の有線[ターミナル](terminals.md)のポータブルバージョンです。  
+有線ターミナルとまったく同じUIを備えていますが、<ItemLink id="view_cell" />のスロットの代わりに[アップグレードカード](upgrade_cards.md)のスロットがあります。
 
-ネットワークとペアリングするには、そのネットワークに接続された<ItemLink id="wireless_access_point" />の右上のスロット
-(無線ターミナルの絵とその下に矢印が描かれたスロット)にターミナルを挿入します。
+ネットワークとペアリングするには、そのネットワークに接続されている<ItemLink id="wireless_access_point" />の右上のスロットにターミナルを挿入します。  
+(無線ターミナルの絵とその下に矢印があるスロット)
 
-機能させるには<ItemLink id="wireless_access_point" />の範囲内にいる必要があります。
+機能するには、<ItemLink id="wireless_access_point" />の範囲内にある必要があります。
 
-エネルギーは<ItemLink id="charger" />で充電できます。
+<ItemLink id="charger" />でエネルギーを充電できます。
 
 # 無線ターミナル
 
 <ItemImage id="wireless_terminal" scale="4" />
 
-お馴染みの基本ターミナルが、今や携帯可能に!<ItemLink id="wireless_access_point" />の範囲内であれば、どこからでも
-[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)の内容を閲覧・操作したり、
-[オートクラフト](../ae2-mechanics/autocrafting.md)設備にクラフトをリクエストしたりできます。
+基本的なターミナルがポータブルになりました。  
+<ItemLink id="wireless_access_point" />の範囲内であればどこからでも[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)の内容を表示してアクセスし、  
+[自動クラフト](../ae2-mechanics/autocrafting.md)セットアップからリクエストできます。
 
-## UIについて
+## UI
 
-[ターミナル](terminals.md)を参照
+[ターミナル](terminals.md)を参照してください
 
 ## アップグレード
 
-無線ターミナルは以下の[アップグレード](upgrade_cards.md)に対応しています。
+無線ターミナルは、次の[アップグレード](upgrade_cards.md)をサポートしています:
 
-*   <ItemLink id="energy_card" />: バッテリー容量を増加させます
+* バッテリー容量を増やすための<ItemLink id="energy_card" />
 
 ## レシピ
 
@@ -55,19 +55,19 @@ item_ids:
 
 <ItemImage id="wireless_crafting_terminal" scale="4" />
 
-無線クラフトターミナルは、通常の無線ターミナルと似ており、全ての設定と区画が同じですが、
-[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)から自動的に補充されるクラフトグリッドが追加されています。
-出力をShiftクリックする際は注意してください!
+無線クラフトターミナルは、通常の無線ターミナルと似ており、  
+設定やセクションはすべて同じですが、クラフトグリッドが追加されており、[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)から自動的に補充されます。  
+出力をShiftキーを押しながらクリックするときは注意してください。
 
-## UIについて
+## UI
 
-[ターミナル](terminals.md)を参照
+[ターミナル](terminals.md)を参照してください。
 
 ## アップグレード
 
-無線クラフトターミナルは以下の[アップグレード](upgrade_cards.md)に対応しています。
+無線クラフトターミナルは、次の[アップグレード](upgrade_cards.md)をサポートしています。
 
-*   <ItemLink id="energy_card" />: バッテリー容量を増加させます
+* バッテリー容量を増やすための<ItemLink id="energy_card" />
 
 ## レシピ
 

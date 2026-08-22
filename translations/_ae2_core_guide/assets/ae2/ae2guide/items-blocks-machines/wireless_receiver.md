@@ -14,7 +14,7 @@ item_ids:
 
 <ItemImage id="wireless_receiver" scale="4" />
 
-反射板に組み込まれた<ItemLink id="fluix_pearl" />で、短距離無線ME技術の構成部品です。
+短距離無線MEテクノロジーのコンポーネントである反射皿内の<ItemLink id="fluix_pearl" />。
 
 ## レシピ
 

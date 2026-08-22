@@ -14,8 +14,9 @@ item_ids:
 
 <BlockImage id="quartz_block" scale="8" />
 
-<ItemLink id="certus_quartz_crystal" />の保管用ブロックです。[芽生えたケルタスクォーツブロック](budding_certus.md)や
-[装飾用ケルタスクォーツブロック](decorative_certus.md)を作るのに使えます。
+<ItemLink id="certus_quartz_crystal" />の保管ブロック。  
+[芽生えたケルタスブロック](budding_certus.md)
+または[装飾用ケルタスブロック](decorative_certus.md)の作成に使用できます。
 
 ## レシピ
 

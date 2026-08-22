@@ -11,14 +11,14 @@ navigation:
   <ImportStructure src="../assets/assemblies/meteor_interior.snbt" />
 </GameScene>
 
-隕石はAE2を使い始めるための出発点です。隕石には様々な種類の[芽生えたケルタスブロック](../items-blocks-machines/budding_certus.md)や、
-中心にある<ItemLink id="mysterious_cube" />といった重要な素材が含まれています。
+隕石は AE2 を使用するための出発点です。彼らは重要な資料を提供します:  
+さまざまなタイプの [芽生えたケルタスクォーツブロック](../items-blocks-machines/budding_certus.md)と中央にある<ItemLink id="mysterious_cube" />。
 
-隕石を見つけた後どうすればよいかは[はじめかた](../getting-started.md)で解説しています。
+[はじめ方](../getting-started.md)には、見つけた後に何をすべきかについての情報が記載されています。
 
 ## 隕石を見つける
 
-隕石はかなりよく見られ、地面に巨大な穴を残すため、既にいくつか見つけているかもしれません。もしまだなら、
-<ItemLink id="meteorite_compass" />を使うと最も近い神秘的なキューブの方向を指し示してくれます。
+隕石はかなり一般的で、地面に大きな穴を残すため、すでにいくつかを見つけているかもしれません。  
+そうでない場合は、<ItemLink id="meteorite_compass" />が最も近い神秘的なキューブを指します。
 
 ![Meteorite Crater](../assets/assemblies/meteorite-crater.png)

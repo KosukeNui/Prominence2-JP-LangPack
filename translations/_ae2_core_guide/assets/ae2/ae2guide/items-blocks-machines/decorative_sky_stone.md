@@ -34,7 +34,7 @@ item_ids:
   <BlockImage id="smooth_sky_stone_chest" scale="4" />
 </Row>
 
-<ItemLink id="sky_stone_block" />ブロックは、クラフトや石切りによっていくつかの装飾用建築ブロックに加工できます。
+<ItemLink id="sky_stone_block" />ブロックはクラフトしたり、石切りして装飾的な建築ブロックに加工することができます。
 
 ## レシピ
 

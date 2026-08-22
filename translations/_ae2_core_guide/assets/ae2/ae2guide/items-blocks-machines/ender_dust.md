@@ -14,7 +14,8 @@ item_ids:
 
 <ItemImage id="ender_dust" scale="4" />
 
-エンダーパールを<ItemLink id="inscriber" />で砕いたものです。<ItemLink id="wireless_booster" />や<ItemLink id="quantum_entangled_singularity" />のペアの生産に使用します。
+<ItemLink id="inscriber" />によって粉砕されたエンダーパール。  
+<ItemLink id="wireless_booster" />および<ItemLink id="quantum_entangled_singularity" />ペアの作成に使用されます。
 
 ## レシピ
 

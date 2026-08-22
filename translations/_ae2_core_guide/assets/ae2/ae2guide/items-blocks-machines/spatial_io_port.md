@@ -14,10 +14,9 @@ item_ids:
 
 <BlockImage id="spatial_io_port" p:powered="true" scale="8" />
 
-空間入出力ポートは、[空間IO](../ae2-mechanics/spatial-io.md)において[空間セル](spatial_cells.md)を保持し、空間IO操作を
-制御するために使います。
+空間入出力ポートは、[空間IO](../ae2-mechanics/spatial-io.md)で[空間セル](spatial_cells.md)を保持し、空間IO操作を制御するために使用されます。
 
-自動化したい場合、ホッパーやae2バスなど、あらゆるアイテム物流手段でセルを挿入・取り出しできます。
+自動化する場合は、ホッパーやAE2バスなどのアイテムロジスティクスによってセルを挿入および抽出できます。
 
 ## レシピ
 

@@ -14,12 +14,12 @@ item_ids:
 
 <BlockImage id="molecular_assembler" scale="8" />
 
-分子組立機は、投入されたアイテムを受け取り、隣接する<ItemLink id="pattern_provider" />で指定された操作、あるいは挿入された
-<ItemLink id="crafting_pattern" />、<ItemLink id="smithing_table_pattern" />、<ItemLink id="stonecutting_pattern" />で指定された
-操作を実行し、結果を隣接するインベントリへ送り出します。
+分子組立機は、入力されたアイテムを受け取り、隣接する<ItemLink id="pattern_provider" />、  
+または挿入された<ItemLink id="crafting_pattern" />、<ItemLink id="smithing_table_pattern" />、または<ItemLink id="stonecutting_pattern" />で定義された操作を実行し、  
+その結果を隣接するインベントリにプッシュします。
 
-この組立機には「オークの原木1個 = オークの板材4個」のレシピを指定するクラフトパターンが設定されています。オークの原木が
-上部のホッパーに投入されると、組立機はクラフトを行い、下部のホッパーへオークの板材を排出します。
+この分子組立機には、1本のオークの丸太 = 4本のオークの板のレシピを指定するクラフトパターンがあります。  
+オークの丸太が上部ホッパーに投入されると、分子組立機はオークの板をクラフトして下部ホッパーに吐き出します。
 
 <GameScene zoom="6" background="transparent">
   <ImportStructure src="../assets/assemblies/standalone_assembler.snbt" />
@@ -28,10 +28,10 @@ item_ids:
 
 ## 分子組立機の主な用途
 
-しかし、分子組立機の主な用途は<ItemLink id="pattern_provider" />に隣接させることです。この場合パターンプロバイダーは特別な
-挙動をし、材料と共に該当パターンの情報を隣接する組立機へ送信します。組立機はクラフト結果を自動で隣接インベントリへ排出する
-(つまりパターンプロバイダーの返却スロットへ排出する)ため、パターンプロバイダーの上に組立機を置くだけで、クラフトパターンの
-自動化に必要な作業は完了します。
+ただし、主な用途は<ItemLink id="pattern_provider" />の隣です。  
+パターンプロバイダーはこの場合特別な動作をし、関連するパターンに関する情報を材料とともに隣接する分子組立機に送信します。  
+分子組立機はクラフトの結果を隣接するインベントリ(つまりパターンプロバイダーの戻りスロット)に自動的に排出するため、  
+パターンプロバイダー上の分子組立機だけでパターンの作成を自動化できます。
 
 <GameScene zoom="4" background="transparent">
   <ImportStructure src="../assets/assemblies/assembler_tower.snbt" />
@@ -40,7 +40,7 @@ item_ids:
 
 ## アップグレード
 
-分子組立機は以下の[アップグレード](upgrade_cards.md)に対応しています。
+分子組立機は次の[アップグレード](upgrade_cards.md)をサポートしています。
 
 *   <ItemLink id="speed_card" />
 
@@ -50,4 +50,4 @@ item_ids:
 
 ## 注意
 
-Optifineは「隣接インベントリへ排出する」機能を破壊するため、組立機を使うほとんどのクラフト設備が動作しなくなります。
+Optifineは「隣接するインベントリにプッシュ」機能を無効にするため、分子組立機を使用したほとんどのクラフト設定は機能しません。

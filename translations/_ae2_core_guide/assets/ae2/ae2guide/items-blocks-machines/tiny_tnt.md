@@ -14,10 +14,11 @@ item_ids:
 
 <BlockImage id="tiny_tnt" scale="8" />
 
-小さな爆発を起こすための小さなTNTです。<ItemLink id="quantum_entangled_singularity" />の対を作るのに便利です。
+小さな爆発用の小さなTNT。  
+<ItemLink id="quantum_entangled_singularity" />ペアを作成するのに便利です。
 
-サーバーでTNTとクリーパーを無効化したい場合など、グリーフィングの心配なくシンギュラリティを作れるよう、
-コンフィグでブロックダメージを無効化できます。
+サーバー上でTNTとクリーパーを無効にしたい場合は、設定でブロックダメージを無効にして、  
+荒らしの可能性なしに特異点を作成できるようにすることができます。
 
 ## レシピ
 

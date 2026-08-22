@@ -25,14 +25,14 @@ item_ids:
     <ItemImage id="spatial_storage_cell_128" scale="4" />
   </Row>
 
-空間ストレージセルは[物理的な空間の体積を保存する](../ae2-mechanics/spatial-io.md)ために使います。
-<ItemLink id="spatial_io_port" />で使用します。
+空間ストレージセルは、[空間の物理的なボリュームを保存する](../ae2-mechanics/spatial-io.md)ために使用されます。
+
+これらは<ItemLink id="spatial_io_port" />で使用されます。
 
 [ストレージセル](../items-blocks-machines/storage_cells.md)とは異なり、空間セルは再フォーマットできません。
 
-繰り返しますが、**一度使用した空間セルはリセット・再フォーマット・サイズ変更できません。** 異なる寸法を使いたい場合は
-新しいセルを作成してください。
-
+繰り返しますが、**使用後の空間セルをリセット、再フォーマット、またはサイズ変更することはできません。**   
+異なる次元を使用する場合は、新しいセルを作成してください。
 
 ## レシピ
 
@@ -44,9 +44,10 @@ item_ids:
     <Recipe id="network/cells/spatial_storage_cell_128_cubed_storage" />
   </Row>
 
-# 筐体
+# ハウジング
 
-セルは空間コンポーネントと筐体を使って作るか、空間コンポーネントを囲む筐体のレシピで作ることができます。
+セルは、空間コンポーネントとハウジングを使用して作成することも、  
+空間コンポーネントの周囲にハウジングレシピを使用して作成することもできます。
 
 <Row>
   <Recipe id="network/cells/spatial_storage_cell_2_cubed" />
@@ -54,13 +55,14 @@ item_ids:
   <Recipe id="network/cells/spatial_storage_cell_2_cubed_storage" />
 </Row>
 
-筐体単体は次のようにクラフトします。
+ハウジング自体は次のように作られています:
 
   <RecipeFor id="item_cell_housing" />
 
 # 空間コンポーネント
 
-空間コンポーネントは空間ストレージセルの中核です。各ティアごとに、保存できる体積の寸法が8倍に増加します。
+空間コンポーネントは空間ストレージセルの中核です。  
+各層ごとに、保存できるボリュームの寸法が8倍に増えます。
 
   <Row>
     <RecipeFor id="spatial_cell_component_2" />

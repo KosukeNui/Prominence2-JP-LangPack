@@ -16,7 +16,8 @@ item_ids:
 
 <ItemImage id="fluix_dust" scale="4" />
 
-<ItemLink id="fluix_crystal" />を<ItemLink id="inscriber" />で砕いたものです。AE2の様々な機械やコンポーネントの生産に使用します。
+<ItemLink id="inscriber" />によって粉砕された<ItemLink id="fluix_crystal" />。  
+いくつかのAE2マシンとコンポーネントの製造に使用されます。
 
 ## レシピ
 

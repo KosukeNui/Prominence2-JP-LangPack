@@ -1,182 +1,195 @@
 ---
 navigation:
   parent: example-setups/example-setups-index.md
-  title: アイテム/液体「パイプ」サブネット
+  title: パイプサブネット
   icon: storage_bus
 ---
 
-# アイテム/液体「パイプ」サブネット
+# パイプサブネット
 
-AE2の[デバイス](../ae2-mechanics/devices.md)を使ってアイテムパイプや液体パイプを模倣するシンプルな方法で、
-アイテムパイプや液体パイプが使えそうな用途であれば何にでも役立ちます。これには、クラフト結果を
-<ItemLink id="pattern_provider" />に返す用途も含まれます。
+AE2[デバイス](../ae2-mechanics/devices.md)を使用してアイテムや流体パイプをエミュレートする簡単な方法。  
+アイテムや流体パイプを使用するあらゆる用途に役立ちます。  
+これには、クラフトの結果を<ItemLink id="pattern_provider" />に返すことも含まれます。
 
-これを実現する方法は、大きく分けて2種類あります。
+これを達成するには一般的に2つの方法があります:
 
-## インポートバス → ストレージバス
+## インポートバス -> ストレージバス
 
 <GameScene zoom="6" background="transparent">
   <ImportStructure src="../assets/assemblies/import_storage_pipe.snbt" />
 
-<BoxAnnotation color="#dddddd" min="3.7 0 0" max="4 1 1">
-        (1) インポートバス: フィルターできます。
+  <BoxAnnotation color="#dddddd" min="3.7 0 0" max="4 1 1">
+    (1) インポートバス: フィルタリングできます。
   </BoxAnnotation>
 
-<BoxAnnotation color="#dddddd" min="1 0 0" max="1.3 1 1">
-        (2) ストレージバス: フィルターできます。これ(および転送先にしたい他のストレージバス)は
-        ネットワーク上の唯一のストレージでなければなりません。
+  <BoxAnnotation color="#dddddd" min="1 0 0" max="1.3 1 1">
+    (2) ストレージバス:  
+    フィルターできます。  
+    このストレージバス(および宛先にする他のストレージバス)は、  
+    ネットワーク上の唯一のストレージである必要があります。
   </BoxAnnotation>
 
-<DiamondAnnotation pos="4.5 0.5 0.5" color="#00ff00">
-        転送元
-    </DiamondAnnotation>
+  <DiamondAnnotation pos="4.5 0.5 0.5" color="#00ff00">
+    搬出元
+  </DiamondAnnotation>
 
-<DiamondAnnotation pos="0.5 0.5 0.5" color="#00ff00">
-        転送先
-    </DiamondAnnotation>
+  <DiamondAnnotation pos="0.5 0.5 0.5" color="#00ff00">
+    搬出先
+  </DiamondAnnotation>
 
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-転送元のインベントリにある<ItemLink id="import_bus" />(1)がアイテムまたは液体をインポートし、
-[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)に保管しようとします。ネットワーク上の唯一のストレージが
-<ItemLink id="storage_bus" />(2)であるため(これがサブネットである理由であり、メインネットワークではない理由です)、
-アイテムまたは液体は転送先のインベントリに配置され、結果として転送が行われます。エネルギーは<ItemLink id="quartz_fiber" />を通じて供給されます。
-インポートバスとストレージバスはどちらもフィルターできますが、フィルターが設定されていない場合、アクセスできるものはすべて転送されます。
-この構成は複数のインポートバスと複数のストレージバスでも機能します。
+ソースインベントリの<ItemLink id="import_bus" /> (1) はアイテムまたは流体をインポートし、[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)に保存しようとします。
+ネットワーク上の唯一のストレージは<ItemLink id="storage_bus" /> (2)であるため(これがサブネットであり、メインネットワークではない理由です)、
+アイテムまたは流体は宛先インベントリに配置され、転送されます。エネルギーは<ItemLink id="quartz_fiber" />を通じて提供されます。
+インポートバスとストレージバスの両方をフィルターできますが、
+フィルターが適用されていない場合は、アクセスできるすべてのものが転送されます。
+このセットアップは、複数のインポートバスと複数のストレージバスでも機能します。
 
-## ストレージバス → エクスポートバス
+## ストレージバス -> エクスポートバス
 
 <GameScene zoom="6" background="transparent">
   <ImportStructure src="../assets/assemblies/storage_export_pipe.snbt" />
 
-<BoxAnnotation color="#dddddd" min="3.7 0 0" max="4 1 1">
-        (1) ストレージバス: フィルターできます。これ(および転送元にしたい他のストレージバス)は
-        ネットワーク上の唯一のストレージでなければなりません。
+  <BoxAnnotation color="#dddddd" min="3.7 0 0" max="4 1 1">
+    (1) ストレージバス:  
+    フィルターできます。  
+    このストレージバス(およびソースにする他のストレージバス)は、  
+    ネットワーク上の唯一のストレージである必要があります。
   </BoxAnnotation>
 
-<BoxAnnotation color="#dddddd" min="1 0 0" max="1.3 1 1">
-        (2) エクスポートバス: フィルターが必須です。
+  <BoxAnnotation color="#dddddd" min="1 0 0" max="1.3 1 1">
+    (2) エクスポートバス: フィルタリングする必要があります。
   </BoxAnnotation>
 
-<DiamondAnnotation pos="4.5 0.5 0.5" color="#00ff00">
-        転送元
-    </DiamondAnnotation>
+  <DiamondAnnotation pos="4.5 0.5 0.5" color="#00ff00">
+    搬出元
+  </DiamondAnnotation>
 
-<DiamondAnnotation pos="0.5 0.5 0.5" color="#00ff00">
-        転送先
-    </DiamondAnnotation>
+  <DiamondAnnotation pos="0.5 0.5 0.5" color="#00ff00">
+    搬出先
+  </DiamondAnnotation>
 
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-転送先のインベントリにある<ItemLink id="export_bus" />が、そのフィルターに合致するアイテムを
-[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)から引き出そうとします。ネットワーク上の唯一のストレージが
-<ItemLink id="storage_bus" />であるため(これがサブネットである理由であり、メインネットワークではない理由です)、
-アイテムまたは液体は転送元のインベントリから引き出され、結果として転送が行われます。エネルギーは<ItemLink id="quartz_fiber" />を通じて供給されます。
-エクスポートバスは機能するためにフィルターが必須なので、この構成はエクスポートバスをフィルターした場合にのみ動作します。
-この構成は複数のストレージバスと複数のエクスポートバスでも機能します。
+宛先インベントリの<ItemLink id="export_bus" />は、フィルター内のアイテムを[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)から取得しようとします。
+ネットワーク上の唯一のストレージは<ItemLink id="storage_bus" />であるため(これがサブネットであり、メインネットワークではない理由です)、
+アイテムまたは流体はソースインベントリから取得され、転送されます。
+エネルギーは<ItemLink id="quartz_fiber" />を通じて提供されます。
+エクスポートバスはフィルター処理されて機能する必要があるため、この設定はエクスポートバスをフィルター処理した場合にのみ機能します。
+この設定は、複数のストレージバスと複数のエクスポートバスでも機能します。
 
-## 機能しない構成(インポートバス → エクスポートバス)
+## 動作しない構成(インポートバス -> エクスポートバス)
 
 <GameScene zoom="6" background="transparent">
   <ImportStructure src="../assets/assemblies/import_export_pipe.snbt" />
 
-<BoxAnnotation color="#dd3333" min="3.7 0 0" max="4 1 1">
-        インポートバス: ネットワークにストレージがないため、インポート先がありません。
+  <BoxAnnotation color="#dd3333" min="3.7 0 0" max="4 1 1">
+    インポートバス:  
+    ネットワークにストレージがないため、  
+    インポートする場所がありません。
   </BoxAnnotation>
 
-<BoxAnnotation color="#dd3333" min="1 0 0" max="1.3 1 1">
-        (2) エクスポートバス: ネットワークにストレージがないため、エクスポートするものがありません。
+  <BoxAnnotation color="#dd3333" min="1 0 0" max="1.3 1 1">
+    (2) エクスポートバス:  
+    ネットワークにはストレージがないため、  
+    エクスポートするものがありません。
   </BoxAnnotation>
 
-<DiamondAnnotation pos="4.5 0.5 0.5" color="#ff0000">
-        転送元
-    </DiamondAnnotation>
+  <DiamondAnnotation pos="4.5 0.5 0.5" color="#ff0000">
+    搬出元
+  </DiamondAnnotation>
 
-<DiamondAnnotation pos="0.5 0.5 0.5" color="#ff0000">
-        転送先
-    </DiamondAnnotation>
+  <DiamondAnnotation pos="0.5 0.5 0.5" color="#ff0000">
+    搬出先
+  </DiamondAnnotation>
 
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-インポートバスとエクスポートバスだけの構成は機能しません。インポートバスは転送元のインベントリから引き出し、
-アイテムまたは液体をネットワークストレージに保管しようとします。エクスポートバスはネットワークストレージから引き出し、
-アイテムまたは液体を転送先のインベントリに配置しようとします。しかしこのネットワークには**ストレージが存在しない**ため、
-インポートバスはインポートできず、エクスポートバスもエクスポートできず、結果として何も起こりません。
+インポートバスとエクスポートバスのみのセットアップは機能しません。
+インポートバスはソースインベントリからアイテムまたは流体をプルし、ネットワークストレージに保管しようとします。
+エクスポートバスはネットワークストレージからアイテムまたは流体をプルし、宛先インベントリにアイテムまたは流体を保管しようとします。
+ただし、このネットワークには **ストレージがない**ため、
+インポートバスはインポートできず、エクスポートバスはエクスポートできず、何も起こりません。
 
-## 1つの面を通じて入出力する
+## 1つの面からの入力と出力
 
-入力を受け付け、その出力を1つの面から引き出せる機械があるとします(<ItemLink id="charger" />など)。
-その場合、2つのパイプサブネット方式を組み合わせることで、材料を押し込みつつ結果を引き出すことができます。
+入力を受け取り、その出力を1つの面から引き出すことができるマシンがあるとします。(<ItemLink id="charger" />のように)
+2つのパイプサブネットメソッドを組み合わせることで、材料を押し込み、結果を引き出すことができます:
 
 <GameScene zoom="6" background="transparent">
   <ImportStructure src="../assets/assemblies/import_storage_export_pipe.snbt" />
 
-<BoxAnnotation color="#dddddd" min="4 1 1" max="5 1.3 2">
-        (1) インポートバス: フィルターできます。
+  <BoxAnnotation color="#dddddd" min="4 1 1" max="5 1.3 2">
+    (1) インポートバス: フィルタリングできます。
   </BoxAnnotation>
 
-<BoxAnnotation color="#dddddd" min="2 1 1" max="3 1.3 2">
-        (2) ストレージバス: フィルターできます。これ(およびアイテムを押し込んだり引き出したりしたい他のストレージバス)は
-        ネットワーク上の唯一のストレージでなければなりません。
+  <BoxAnnotation color="#dddddd" min="2 1 1" max="3 1.3 2">
+    (2) ストレージバス:  
+    フィルターできます。
+    このストレージバス(およびアイテムをプッシュおよびプルする他のストレージバス)は、
+    ネットワーク上の唯一のストレージである必要があります。
   </BoxAnnotation>
 
-<BoxAnnotation color="#dddddd" min="2 0 1" max="3 1 2">
-        (3) 押し込み・引き出しの対象: この場合はチャージャーです。
+  <BoxAnnotation color="#dddddd" min="2 0 1" max="3 1 2">
+    (3) 搬入出したいもの、この場合は充電器。
   </BoxAnnotation>
 
-<BoxAnnotation color="#dddddd" min="0 1 1" max="1 1.3 2">
-        (4) エクスポートバス: フィルターが必須です。
+  <BoxAnnotation color="#dddddd" min="0 1 1" max="1 1.3 2">
+    (4) エクスポートバス: フィルタリングする必要があります。
   </BoxAnnotation>
 
-<DiamondAnnotation pos="4.5 0.5 1.5" color="#00ff00">
-        転送元
-    </DiamondAnnotation>
+  <DiamondAnnotation pos="4.5 0.5 1.5" color="#00ff00">
+    搬出元
+  </DiamondAnnotation>
 
-<DiamondAnnotation pos="0.5 0.5 1.5" color="#00ff00">
-        転送先
-    </DiamondAnnotation>
+  <DiamondAnnotation pos="0.5 0.5 1.5" color="#00ff00">
+    搬出先
+  </DiamondAnnotation>
 
   <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
 ## インターフェース
 
-実は、[デバイス](../ae2-mechanics/devices.md)の中には、インポートバスやエクスポートバス以外にも
-[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)へアイテムを押し込んだり引き出したりするものがあります!
-ここで関係するのは<ItemLink id="interface" />です。インターフェースがストックするよう設定されていないアイテムが挿入されると、
-インターフェースはそれをネットワークストレージに押し込みます。これはインポートバス→ストレージバスのパイプと同様に利用できます。
-インターフェースに何かをストックするよう設定すると、それはネットワークストレージから引き出されます。これはストレージバス→エクスポートバスの
-パイプと同様です。インターフェースは一部のものをストックし、他のものはストックしないよう設定できるため、
-そうしたい理由があれば、ストレージバスを介して間接的にアイテムを押し引きすることもできます。
+インポートバスとエクスポートバスの他に、[ネットワークストレージ](../ae2-mechanics/import-export-storage.md)にアイテムをプッシュしたり、  
+そこからアイテムをプルしたりする[デバイス](../ae2-mechanics/devices.md)があることがわかりました。  
+ここで重要なのは<ItemLink id="interface" />です。  
+インターフェースがストックに設定されていないアイテムが挿入されると、インターフェイスはそれをネットワークストレージにプッシュします。  
+これは、インポートバス -> ストレージバスパイプと同様に利用できます。  
+インターフェースを何らかのアイテムをストックするように設定すると、ストレージバス->エクスポートバスパイプと同様に、  
+ネットワークストレージからアイテムがプルされます。  
+インターフェースは、一部のアイテムをストックし、他のアイテムをストックしないように設定できるため、  
+何らかの理由でストレージバスを介してリモートでプッシュおよびプルできます。
 
 <GameScene zoom="6" background="transparent">
-<ImportStructure src="../assets/assemblies/interface_pipes.snbt" />
+  <ImportStructure src="../assets/assemblies/interface_pipes.snbt" />
 
-<BoxAnnotation color="#dddddd" min="3.7 0 0" max="4 1 1">
-        インターフェース
+  <BoxAnnotation color="#dddddd" min="3.7 0 0" max="4 1 1">
+    インターフェース
   </BoxAnnotation>
 
-<BoxAnnotation color="#dddddd" min="1 0 0" max="1.3 1 1">
-        ストレージバス
+  <BoxAnnotation color="#dddddd" min="1 0 0" max="1.3 1 1">
+    ストレージバス
   </BoxAnnotation>
 
-<BoxAnnotation color="#dddddd" min="3.7 0 2" max="4 1 3">
-        ストレージバス
+  <BoxAnnotation color="#dddddd" min="3.7 0 2" max="4 1 3">
+    ストレージバス
   </BoxAnnotation>
 
-<BoxAnnotation color="#dddddd" min="0 1 2" max="1 1.3 3">
-        ストレージバス
+  <BoxAnnotation color="#dddddd" min="0 1 2" max="1 1.3 3">
+    ストレージバス
   </BoxAnnotation>
 
-<IsometricCamera yaw="195" pitch="30" />
+  <IsometricCamera yaw="195" pitch="30" />
 </GameScene>
 
-## 1対多・多対1(および多対多)
+## 1対多と多対1（および多対多）
 
-もちろん、<ItemLink id="import_bus" />や<ItemLink id="export_bus" />、<ItemLink id="storage_bus" />を1つだけ使う必要はありません。
+もちろん、<ItemLink id="import_bus" />または<ItemLink id="export_bus" />または<ItemLink id="storage_bus" />のいずれか1つだけを使用する必要はありません。
 
 <GameScene zoom="3" background="transparent">
 <ImportStructure src="../assets/assemblies/many_to_many_pipe.snbt" />
@@ -184,32 +197,34 @@ AE2の[デバイス](../ae2-mechanics/devices.md)を使ってアイテムパイ�
 <IsometricCamera yaw="185" pitch="30" />
 </GameScene>
 
-## 複数箇所への供給
+## 複数の場所への提供
 
-ここまでの内容から、1つの<ItemLink id="pattern_provider" />の面から、機械の配列や1台の機械の複数の面といった、
-複数の異なる場所へ材料を送る方法を導き出せます。
+これらすべてから、1つの<ItemLink id="pattern_provider" />面から、
+マシンの配列や1台のマシンの複数の異なる面など、さまざまな場所に材料を送る方法を導き出すことができます。
 
-<ItemLink id="pattern_provider" />は実際には材料を保持しないため、インポート→ストレージのパイプやストレージ→エクスポートの
-パイプは使えません。プロバイダーは代わりに材料を隣接するインベントリに*押し込む*ので、アイテムをインポートできる
-隣接インベントリが必要です。
+<ItemLink id="pattern_provider" />には実際には材料が含まれていないため、
+インポート->ストレージパイプやストレージ->エクスポートパイプは必要ありません。
+代わりに、プロバイダーは材料を隣接するインベントリにプッシュするため、
+アイテムをインポートできる隣接するインベントリが必要です。
 
-これはつまり…<ItemLink id="interface" />です!
-プロバイダーが方向指定モードまたはフラット・サブパートモードになっているか、インターフェースがフラット・サブパートモードに
-なっていて、両者がネットワーク接続を形成しないようにしてください。
+これは...<ItemLink id="interface" />のようです!
+プロバイダーが方向性またはフラットサブパートモードになっているか、
+インターフェイスがフラットサブパートモードになっていることを確認してください。
+そうすることで、2つがネットワーク接続を形成しなくなります。
 
 <GameScene zoom="6" background="transparent">
 <ImportStructure src="../assets/assemblies/provider_interface_storage.snbt" />
 
-<BoxAnnotation color="#dddddd" min="2.7 0 1" max="3 1 2">
-        インターフェース(フラットである必要があり、フルブロックにはできません)
+  <BoxAnnotation color="#dddddd" min="2.7 0 1" max="3 1 2">
+    インターフェース（フルブロックではなくフラットである必要があります）
   </BoxAnnotation>
 
-<BoxAnnotation color="#dddddd" min="1 0 0" max="1.3 1 4">
-        ストレージバス群
+  <BoxAnnotation color="#dddddd" min="1 0 0" max="1.3 1 4">
+    ストレージバス
   </BoxAnnotation>
 
-<BoxAnnotation color="#dddddd" min="0 0 0" max="1 1 4">
-        パターンプロバイダーで供給したい場所(複数の機械、または1台の機械の複数の面)
+  <BoxAnnotation color="#dddddd" min="0 0 0" max="1 1 4">
+    パターン提供したい場所（複数台、または1台の複数面）
   </BoxAnnotation>
 
 <IsometricCamera yaw="185" pitch="30" />

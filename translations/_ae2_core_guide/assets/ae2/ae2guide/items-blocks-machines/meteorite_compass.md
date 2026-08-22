@@ -14,8 +14,8 @@ item_ids:
 
 <ItemImage id="meteorite_compass" scale="4" />
 
-隕石コンパスは最も近い<ItemLink id="mysterious_cube" />を指し示し、つまり最も近い[隕石](../ae2-mechanics/meteorites.md)を
-示すことになります。最初に作るべきAE2アイテムの1つです。
+隕石コンパスは最も近い<ItemLink id="mysterious_cube" />を指し、最も近い[隕石](../ae2-mechanics/meteorites.md)を指します。  
+これは、最初に作成する必要があるAE2アイテムの1つです。
 
 ## レシピ
 
