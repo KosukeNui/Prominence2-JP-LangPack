@@ -1,4 +1,4 @@
-Prominence II: Hasturian Era 日本語化パック v1.0.3 導入手順
+Prominence II: Hasturian Era 日本語化パック v1.0.4 導入手順
 ==========================================
 
 このパックは「リソースパック」と「config上書きデータ」の2つで構成されています。
@@ -12,7 +12,7 @@ Prominence II: Hasturian Era 日本語化パック v1.0.3 導入手順
 (1) リソースパックの導入
 ------------------------------------------
   (a) resourcepack フォルダ内の
-      Prominence-II-Hasturian-Era-LangPack-JP-1.0.3.zip を、
+      Prominence-II-Hasturian-Era-LangPack-JP-1.0.4.zip を、
       自分のProminence II: Hasturian Eraインスタンスの resourcepacks フォルダに
       コピーする（例: ...\Instances\Prominence II Hasturian Era\resourcepacks\）
       ※ zipファイルは解凍せず、そのままコピーしてください。

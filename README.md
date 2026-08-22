@@ -4,7 +4,8 @@ Minecraft 1.20.1 (Fabric) 用の大型モッドパック **[Prominence II: Hastu
 
 - 導入MOD 252 namespace分・約52,400キーのアイテム名・GUI・エンチャント・呪文・スキル等のMOD翻訳（リソースパック）
 - FTBQuestsの全クエスト本文を完全翻訳（31チャプター・3784文字列、章タイトル・クエスト説明・報酬文言・アーティファクト鍛造ロア等すべて含む）
-- Applied Energistics 2アドオン（ae2wtlib / megacells / merequester）のガイドブック（14ファイル）
+- Applied Energistics 2本体のガイドブック（AE2Guide、120ファイル）
+- Applied Energistics 2アドオン（ae2wtlib / megacells / merequester / ExtendedAE）のガイドブック（41ファイル）
 - ローディング画面のTips（豆知識、全17件）
 - タレント取得画面（Puffish Skills）の全タレント名・説明文（14カテゴリ・109ノード）
 
@@ -17,7 +18,7 @@ Minecraft 1.20.1 (Fabric) 用の大型モッドパック **[Prominence II: Hastu
 ## 導入方法
 
 1. [Releases](../../releases) から以下2つのzipをダウンロード
-   - `Prominence-II-Hasturian-Era-LangPack-JP-1.0.3.zip`（MOD本体・リソースパック）
+   - `Prominence-II-Hasturian-Era-LangPack-JP-1.0.4.zip`（MOD本体・リソースパック）
    - `Prominence-II-Hasturian-Era-LangPack-JP-Config-1.0.2.zip`（FTBQuests・Tips）
 2. リソースパックのzipは解凍せず、そのまま自分のインスタンスの `resourcepacks/` フォルダにコピー
 3. Configのzipはインスタンスのルートフォルダ（`config/` と同じ階層）に展開し、既存の `config/ftbquests/quests/` と `config/fancymenu/assets/tips.txt` を上書き
